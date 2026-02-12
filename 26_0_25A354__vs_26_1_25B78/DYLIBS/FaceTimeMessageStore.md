@@ -1,0 +1,254 @@
+## FaceTimeMessageStore
+
+> `/System/Library/PrivateFrameworks/FaceTimeMessageStore.framework/Versions/A/FaceTimeMessageStore`
+
+```diff
+
+-1575.100.1.1.14
+-  __TEXT.__text: 0x112b78
+-  __TEXT.__auth_stubs: 0x2870
+-  __TEXT.__objc_methlist: 0x1308
+-  __TEXT.__const: 0xebe0
+-  __TEXT.__cstring: 0x361b
+-  __TEXT.__constg_swiftt: 0x39f8
+-  __TEXT.__swift5_typeref: 0x415c
+-  __TEXT.__swift5_builtin: 0x168
+-  __TEXT.__swift5_reflstr: 0x1dfd
+-  __TEXT.__swift5_fieldmd: 0x31b8
++1576.200.81.1.2
++  __TEXT.__text: 0x1318ac
++  __TEXT.__auth_stubs: 0x2a00
++  __TEXT.__objc_methlist: 0x1360
++  __TEXT.__const: 0x10c60
++  __TEXT.__cstring: 0x3afb
++  __TEXT.__constg_swiftt: 0x3ce0
++  __TEXT.__swift5_typeref: 0x4574
++  __TEXT.__swift5_builtin: 0x17c
++  __TEXT.__swift5_reflstr: 0x1f6d
++  __TEXT.__swift5_fieldmd: 0x3400
+   __TEXT.__swift5_assocty: 0x650
+-  __TEXT.__swift5_proto: 0xd44
+-  __TEXT.__swift5_types: 0x3d8
+-  __TEXT.__oslogstring: 0x7286
+-  __TEXT.__swift5_capture: 0xd84
+-  __TEXT.__swift5_mpenum: 0x34
++  __TEXT.__swift5_proto: 0xe18
++  __TEXT.__swift5_types: 0x404
++  __TEXT.__oslogstring: 0x76f6
++  __TEXT.__swift5_capture: 0x1030
++  __TEXT.__swift_as_entry: 0x3ec
++  __TEXT.__swift_as_ret: 0x3f0
++  __TEXT.__swift5_mpenum: 0x3c
+   __TEXT.__swift5_protos: 0x84
+-  __TEXT.__swift_as_entry: 0x348
+-  __TEXT.__swift_as_ret: 0x34c
+-  __TEXT.__unwind_info: 0x4fe8
+-  __TEXT.__eh_frame: 0xa8cc
++  __TEXT.__unwind_info: 0x5660
++  __TEXT.__eh_frame: 0xb874
+   __TEXT.__objc_classname: 0xad
+-  __TEXT.__objc_methname: 0x406c
+-  __TEXT.__objc_methtype: 0xac1
+-  __DATA_CONST.__got: 0xa20
++  __TEXT.__objc_methname: 0x40a9
++  __TEXT.__objc_methtype: 0xb18
++  __DATA_CONST.__got: 0xa78
+   __DATA_CONST.__const: 0x710
+   __DATA_CONST.__objc_classlist: 0x140
+   __DATA_CONST.__objc_catlist: 0x10
+   __DATA_CONST.__objc_protolist: 0xe8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x1428
++  __DATA_CONST.__objc_selrefs: 0x1438
+   __DATA_CONST.__objc_protorefs: 0x90
+-  __AUTH_CONST.__auth_got: 0x1438
+-  __AUTH_CONST.__auth_ptr: 0xac0
+-  __AUTH_CONST.__const: 0x7830
+-  __AUTH_CONST.__objc_const: 0x4c78
+-  __AUTH.__objc_data: 0x2d8
+-  __AUTH.__data: 0x6a8
+-  __DATA.__data: 0x1a80
+-  __DATA.__bss: 0xfaf0
+-  __DATA.__common: 0xf8
++  __AUTH_CONST.__auth_got: 0x1500
++  __AUTH_CONST.__auth_ptr: 0xaf0
++  __AUTH_CONST.__const: 0x84a0
++  __AUTH_CONST.__objc_const: 0x4e10
++  __AUTH.__objc_data: 0x378
++  __AUTH.__data: 0x7e0
++  __DATA.__data: 0x24b0
++  __DATA.__bss: 0x11460
++  __DATA.__common: 0x180
+   __DATA_DIRTY.__objc_data: 0xbc0
+-  __DATA_DIRTY.__data: 0x3a18
+-  __DATA_DIRTY.__bss: 0x9e00
++  __DATA_DIRTY.__data: 0x3348
++  __DATA_DIRTY.__bss: 0x9f00
+   __DATA_DIRTY.__common: 0x378
+   - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 9EFA1343-2DAD-3BFB-9C90-9301F355C192
+-  Functions: 7688
+-  Symbols:   4273
++  UUID: 88903432-3F61-318F-8C0F-40AB30BB7BAB
++  Functions: 8294
++  Symbols:   4592
+   CStrings:  0
+ 
+Symbols:
++ _OBJC_CLASS_$_OS_dispatch_queue_serial
++ _OUTLINED_FUNCTION_204
++ _OUTLINED_FUNCTION_205
++ _OUTLINED_FUNCTION_206
++ _OUTLINED_FUNCTION_207
++ _OUTLINED_FUNCTION_208
++ _OUTLINED_FUNCTION_209
++ _OUTLINED_FUNCTION_210
++ _OUTLINED_FUNCTION_211
++ _OUTLINED_FUNCTION_212
++ _OUTLINED_FUNCTION_213
++ _PROTOCOLS__TtC20FaceTimeMessageStore24HistoryCoalescingManager.66
++ __OBJC_$_INSTANCE_METHODS__TtC20FaceTimeMessageStore24HistoryCoalescingManager(FaceTimeMessageStore)
++ __PROTOCOLS__TtC20FaceTimeMessageStore24HistoryCoalescingManager
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ _associated conformance 20FaceTimeMessageStore14ParticipantKeyV10CodingKeys33_39A8A24585B2BEBE9ED3CB42C766D7B1LLOSHAASQ
++ _associated conformance 20FaceTimeMessageStore14ParticipantKeyV10CodingKeys33_39A8A24585B2BEBE9ED3CB42C766D7B1LLOs0gF0AAs23CustomStringConvertible
++ _associated conformance 20FaceTimeMessageStore14ParticipantKeyV10CodingKeys33_39A8A24585B2BEBE9ED3CB42C766D7B1LLOs0gF0AAs28CustomDebugStringConvertible
++ _associated conformance 20FaceTimeMessageStore14ParticipantKeyVSHAASQ
++ _associated conformance 20FaceTimeMessageStore15VersionedChangeV10CodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOSHAASQ
++ _associated conformance 20FaceTimeMessageStore15VersionedChangeV10CodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 20FaceTimeMessageStore15VersionedChangeV10CodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 20FaceTimeMessageStore15VersionedChangeVSHAASQ
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO10CodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOSHAASQ
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO10CodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO10CodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO17DeletedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOSHAASQ
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO17DeletedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO17DeletedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO17UpdatedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOSHAASQ
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO17UpdatedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO17UpdatedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO18InsertedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOSHAASQ
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO18InsertedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO18InsertedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO25ContactsChangedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOSHAASQ
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO25ContactsChangedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0J3KeyAAs23CustomStringConvertible
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO25ContactsChangedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0J3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO30FinishedInitialFetchCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0K3KeyAAs23CustomStringConvertible
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventO30FinishedInitialFetchCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLOs0K3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 20FaceTimeMessageStore18HistoryChangeEventOSHAASQ
++ _flat unique So8NSObject_p
++ _get_enum_tag_for_layout_string 20FaceTimeMessageStore18HistoryChangeEventO
++ _os_state_add_handler
++ _strncpy
++ _swift_getTupleTypeLayout2
++ _symbolic SDy__________G 20FaceTimeMessageStore14ParticipantKeyV AA18GroupedHistoryItemV
++ _symbolic SS_ypt
++ _symbolic Say_____G 11CallHistory9MediaTypeO
++ _symbolic Say_____G 20FaceTimeMessageStore15VersionedChangeV
++ _symbolic Say_____G 20FaceTimeMessageStore18HistoryChangeEventO
++ _symbolic Sb12messagesDone_Sb05callsB0t
++ _symbolic Scsy___________pG 20FaceTimeMessageStore15VersionedChangeV s5ErrorP
++ _symbolic Scsy___________pG6stream______yAaB_p_G12continuationt 20FaceTimeMessageStore15VersionedChangeV s5ErrorP Scs12ContinuationV
++ _symbolic Shy_____G 20FaceTimeMessageStore14ParticipantKeyV
++ _symbolic So24OS_dispatch_queue_serialCSg
++ _symbolic _____ 10Foundation12NotificationV
++ _symbolic _____ 20FaceTimeMessageStore14ParticipantKeyV
++ _symbolic _____ 20FaceTimeMessageStore14ParticipantKeyV10CodingKeys33_39A8A24585B2BEBE9ED3CB42C766D7B1LLO
++ _symbolic _____ 20FaceTimeMessageStore15VersionedChangeV
++ _symbolic _____ 20FaceTimeMessageStore15VersionedChangeV10CodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____ 20FaceTimeMessageStore18HistoryChangeEventO
++ _symbolic _____ 20FaceTimeMessageStore18HistoryChangeEventO10CodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____ 20FaceTimeMessageStore18HistoryChangeEventO17DeletedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____ 20FaceTimeMessageStore18HistoryChangeEventO17UpdatedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____ 20FaceTimeMessageStore18HistoryChangeEventO18InsertedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____ 20FaceTimeMessageStore18HistoryChangeEventO25ContactsChangedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____ 20FaceTimeMessageStore18HistoryChangeEventO30FinishedInitialFetchCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____SbIegnd_ 20FaceTimeMessageStore11HistoryItemO
++ _symbolic _____Sg 20FaceTimeMessageStore16AsyncSerialQueueV
++ _symbolic _____Sg s6UInt64V
++ _symbolic _____SgXw 20FaceTimeMessageStore12BadgeManagerC
++ _symbolic _____SgXw 20FaceTimeMessageStore24HistoryCoalescingManagerC
++ _symbolic _____SgXwz_Xx 20FaceTimeMessageStore12BadgeManagerC
++ _symbolic __________Ieghgr_ 20FaceTimeMessageStore0C0C AA11HistoryItemO
++ _symbolic ___________t 10Foundation4UUIDV 20FaceTimeMessageStore11HistoryItemO
++ _symbolic ___________tSg 10Foundation4UUIDV 20FaceTimeMessageStore11HistoryItemO
++ _symbolic ______pIeghHzo_ s5ErrorP
++ _symbolic ______pSg So8NSObjectP
++ _symbolic _____ySSSaySo9CNContactCGG s17_NativeDictionaryV
++ _symbolic _____ySS______G SD8_VariantV 20FaceTimeMessageStore6PersonV
++ _symbolic _____ySSypG s18_DictionaryStorageC
++ _symbolic _____ySay_____GG s23_ContiguousArrayStorageC 10Foundation4UUIDV
++ _symbolic _____ySay_____GG s23_ContiguousArrayStorageC 20FaceTimeMessageStore0F0C
++ _symbolic _____yShy_____GG s23_ContiguousArrayStorageC 11CallHistory6HandleV
++ _symbolic _____yShy_____GSay_____GG s17_NativeDictionaryV 20FaceTimeMessageStore6PersonV AC11HistoryItemO
++ _symbolic _____y_____G s11_SetStorageC 20FaceTimeMessageStore14ParticipantKeyV
++ _symbolic _____y_____G s22KeyedDecodingContainerV 20FaceTimeMessageStore14ParticipantKeyV10CodingKeys33_39A8A24585B2BEBE9ED3CB42C766D7B1LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 20FaceTimeMessageStore15VersionedChangeV10CodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 20FaceTimeMessageStore18HistoryChangeEventO10CodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 20FaceTimeMessageStore18HistoryChangeEventO17DeletedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 20FaceTimeMessageStore18HistoryChangeEventO17UpdatedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 20FaceTimeMessageStore18HistoryChangeEventO18InsertedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 20FaceTimeMessageStore18HistoryChangeEventO25ContactsChangedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 20FaceTimeMessageStore18HistoryChangeEventO30FinishedInitialFetchCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 20FaceTimeMessageStore14ParticipantKeyV10CodingKeys33_39A8A24585B2BEBE9ED3CB42C766D7B1LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 20FaceTimeMessageStore15VersionedChangeV10CodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 20FaceTimeMessageStore18HistoryChangeEventO10CodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 20FaceTimeMessageStore18HistoryChangeEventO17DeletedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 20FaceTimeMessageStore18HistoryChangeEventO17UpdatedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 20FaceTimeMessageStore18HistoryChangeEventO18InsertedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 20FaceTimeMessageStore18HistoryChangeEventO25ContactsChangedCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 20FaceTimeMessageStore18HistoryChangeEventO30FinishedInitialFetchCodingKeys33_B95D1956E02560CE509FC19FC0E71B4CLLO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 11CallHistory9MediaTypeO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 20FaceTimeMessageStore15VersionedChangeV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 20FaceTimeMessageStore18HistoryChangeEventO
++ _symbolic _____y__________G s17_NativeDictionaryV 10Foundation4UUIDV 20FaceTimeMessageStore11HistoryItemO
++ _symbolic _____y__________G s17_NativeDictionaryV 20FaceTimeMessageStore14ParticipantKeyV AC18GroupedHistoryItemV
++ _symbolic _____y__________G s18_DictionaryStorageC 10Foundation4UUIDV 20FaceTimeMessageStore11HistoryItemO
++ _symbolic _____y___________p_G Scs12ContinuationV 20FaceTimeMessageStore15VersionedChangeV s5ErrorP
++ _symbolic _____y___________p__G Scs12ContinuationV11YieldResultO 20FaceTimeMessageStore15VersionedChangeV s5ErrorP
++ _symbolic _____y___________p__G Scs12ContinuationV15BufferingPolicyO 20FaceTimeMessageStore15VersionedChangeV s5ErrorP
++ _symbolic ytIegHr_
++ _type_layout_string 20FaceTimeMessageStore14ParticipantKeyV
++ _type_layout_string 20FaceTimeMessageStore15VersionedChangeV
++ _type_layout_string 20FaceTimeMessageStore18GroupedHistoryItemV
++ _type_layout_string 20FaceTimeMessageStore18HistoryChangeEventO
++ block_copy_helper.11
++ block_copy_helper.31
++ block_copy_helper.98
++ block_descriptor.100
++ block_descriptor.13
++ block_descriptor.33
++ block_destroy_helper.12
++ block_destroy_helper.32
++ block_destroy_helper.99
++ get_type_metadata 15Synchronization5MutexVy20FaceTimeMessageStore11BadgeCountsVG.8
++ objectdestroy.156Tm
++ objectdestroy.5Tm
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- _symbolic SDyShy_____G_____G 20FaceTimeMessageStore6PersonV AA18GroupedHistoryItemV
+- _symbolic So17OS_dispatch_queueCSg
+- _symbolic _____Sg 20FaceTimeMessageStore18GroupedHistoryItemV
+- _symbolic _____ySay_____G______p_G Scs12ContinuationV 20FaceTimeMessageStore18GroupedHistoryItemV s5ErrorP
+- _symbolic _____ySay_____G______p__G Scs12ContinuationV11YieldResultO 20FaceTimeMessageStore18GroupedHistoryItemV s5ErrorP
+- _symbolic _____ySay_____G______p__G Scs12ContinuationV15BufferingPolicyO 20FaceTimeMessageStore18GroupedHistoryItemV s5ErrorP
+- _symbolic _____yShy_____G_____G s17_NativeDictionaryV 20FaceTimeMessageStore6PersonV AC18GroupedHistoryItemV
+- _symbolic _____y_____SaySo9CNContactCGG s17_NativeDictionaryV 11CallHistory6HandleV
+- block_copy_helper.15
+- block_copy_helper.21
+- block_copy_helper.8
+- block_descriptor.10
+- block_descriptor.17
+- block_descriptor.23
+- block_destroy_helper.16
+- block_destroy_helper.22
+- block_destroy_helper.9
+- get_type_metadata 15Synchronization5MutexVy20FaceTimeMessageStore11BadgeCountsVG.4
+
+```

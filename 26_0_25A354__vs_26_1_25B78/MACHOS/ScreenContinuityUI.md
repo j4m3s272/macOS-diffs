@@ -1,0 +1,139 @@
+## ScreenContinuityUI
+
+> `/System/Applications/iPhone Mirroring.app/Contents/Frameworks/ScreenContinuityUI.framework/Versions/A/ScreenContinuityUI`
+
+```diff
+
+-75.400.0.0.0
+-  __TEXT.__text: 0xcb61c
+-  __TEXT.__auth_stubs: 0x3770
+-  __TEXT.__objc_methlist: 0x72c
+-  __TEXT.__const: 0x6f94
+-  __TEXT.__cstring: 0x8bb7
+-  __TEXT.__constg_swiftt: 0x3cc4
+-  __TEXT.__swift5_typeref: 0xa6fa
++92.6.0.0.0
++  __TEXT.__text: 0xd0d80
++  __TEXT.__auth_stubs: 0x3740
++  __TEXT.__objc_methlist: 0x7dc
++  __TEXT.__const: 0x8564
++  __TEXT.__cstring: 0x8e97
++  __TEXT.__constg_swiftt: 0x3d2c
++  __TEXT.__swift5_typeref: 0xa740
+   __TEXT.__swift5_builtin: 0xdc
+-  __TEXT.__swift5_reflstr: 0x3e9d
+-  __TEXT.__swift5_fieldmd: 0x2550
+-  __TEXT.__swift5_assocty: 0x500
+-  __TEXT.__swift5_capture: 0xa6c
++  __TEXT.__swift5_reflstr: 0x3f2d
++  __TEXT.__swift5_fieldmd: 0x259c
++  __TEXT.__swift5_assocty: 0x520
++  __TEXT.__swift5_capture: 0xa8c
+   __TEXT.__swift5_proto: 0x23c
+-  __TEXT.__swift5_types: 0x1e0
++  __TEXT.__swift5_types: 0x1e4
+   __TEXT.__swift_as_entry: 0x18c
+-  __TEXT.__objc_methname: 0xd4d
++  __TEXT.__objc_methname: 0xe43
+   __TEXT.__oslogstring: 0x3651
+   __TEXT.__swift5_protos: 0x2c
+-  __TEXT.__objc_classname: 0x4f
+-  __TEXT.__objc_methtype: 0x35f
++  __TEXT.__objc_classname: 0x78
++  __TEXT.__objc_methtype: 0x394
+   __TEXT.__swift_as_ret: 0x26c
+   __TEXT.__swift5_mpenum: 0x18
+-  __TEXT.__unwind_info: 0x2f30
+-  __TEXT.__eh_frame: 0x5f1c
+-  __DATA_CONST.__auth_got: 0x1bb8
++  __TEXT.__unwind_info: 0x2f48
++  __TEXT.__eh_frame: 0x5f14
++  __DATA_CONST.__auth_got: 0x1ba0
+   __DATA_CONST.__got: 0xd20
+-  __DATA_CONST.__auth_ptr: 0x1370
+-  __DATA_CONST.__const: 0x3aa0
+-  __DATA_CONST.__objc_classlist: 0x158
+-  __DATA_CONST.__objc_protolist: 0x40
++  __DATA_CONST.__auth_ptr: 0x1380
++  __DATA_CONST.__const: 0x3a68
++  __DATA_CONST.__objc_classlist: 0x160
++  __DATA_CONST.__objc_protolist: 0x50
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_protorefs: 0x20
+-  __DATA.__objc_const: 0x4198
+-  __DATA.__objc_selrefs: 0x580
+-  __DATA.__objc_data: 0x13d8
+-  __DATA.__data: 0x6930
++  __DATA_CONST.__objc_protorefs: 0x28
++  __DATA.__objc_const: 0x42d0
++  __DATA.__objc_selrefs: 0x5e0
++  __DATA.__objc_data: 0x14a8
++  __DATA.__data: 0x6ab8
+   __DATA.__objc_stublist: 0x8
+   __DATA.__bss: 0x4768
+   __DATA.__common: 0x360
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: B4B1F263-DEED-3F09-90C0-3A9A0B157595
+-  Functions: 3662
+-  Symbols:   1595
++  UUID: CFBC33D1-0F44-3F0B-AE07-3239995C5C00
++  Functions: 3696
++  Symbols:   1609
+   CStrings:  0
+ 
+Symbols:
++ _OBJC_CLASS_$__TtC18ScreenContinuityUI33LocalAuthenticationViewController
++ _OBJC_METACLASS_$__TtC18ScreenContinuityUI33LocalAuthenticationViewController
++ _PROTOCOLS__TtC18ScreenContinuityUI33LocalAuthenticationViewController.1
++ __DATA__TtC18ScreenContinuityUI33LocalAuthenticationViewController
++ __INSTANCE_METHODS__TtC18ScreenContinuityUI33LocalAuthenticationViewController
++ __IVARS__TtC18ScreenContinuityUI33LocalAuthenticationViewController
++ __METACLASS_DATA__TtC18ScreenContinuityUI33LocalAuthenticationViewController
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_LAUIAuthenticationViewControllerDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_LAUIAuthenticationViewControllerDelegate
++ __OBJC_$_PROTOCOL_REFS_LAUIAuthenticationViewControllerDelegate
++ __OBJC_LABEL_PROTOCOL_$_LAUIAuthenticationViewControllerDelegate
++ __OBJC_PROTOCOL_$_LAUIAuthenticationViewControllerDelegate
++ __PROTOCOLS__TtC18ScreenContinuityUI33LocalAuthenticationViewController
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ _symbolic $s16ScreenSharingKit16VendingWithInputP
++ _symbolic So32LAUIAuthenticationViewControllerCSg
++ _symbolic _____ 16ScreenSharingKit16ContinuityDeviceV
++ _symbolic _____ 18ScreenContinuityUI33LocalAuthenticationViewControllerC
++ _symbolic ________________pXj r0_l16ScreenSharingKit16VendingWithInput_px0F4TypeRts_q_06VendedG0RtsXPXGMq AA16ContinuityDeviceV AA30RemoteAuthenticationPrimitivesP
++ _symbolic _____y_____y_____y_____ABy_____y_____y_____y_____y__________GG_Qo______ySbGG_A2OtGADG_ACyAdByAEy_____yAL_Qo_ANG_A2OtGADGtGG_AAyAKG_____yAByAH___________yAHGA0_tGGSgt 7SwiftUI12CommandGroupV AA9TupleViewV AA7SectionV AA05EmptyF0V AA15ModifiedContentV AA0F0PAAE16keyboardShortcutyQrAA08KeyboardL0VFQO AA6ButtonV AA5LabelV AA4TextV AA5ImageV AA32_EnvironmentKeyTransformModifierV AmAEANyQrAPFQO AA0C4MenuV AA7DividerV AA6ToggleV
++ _symbolic _____y_____y_____y__________GGG 7SwiftUI12CommandGroupV AA6ButtonV AA5LabelV AA4TextV AA5ImageV
++ _symbolic _____y_____y_____y_____y_____ACy_____y_____y_____y_____y__________GG_Qo______ySbGG_A2PtGAEG_ADyAeCyAFy_____yAM_Qo_AOG_A2PtGAEGtGG_AByALG_____yACyAI___________yAIGA1_tGGSgtG 7SwiftUI19TupleCommandContentV AA0D5GroupV AA0C4ViewV AA7SectionV AA05EmptyG0V AA08ModifiedE0V AA0G0PAAE16keyboardShortcutyQrAA08KeyboardL0VFQO AA6ButtonV AA5LabelV AA4TextV AA5ImageV AA32_EnvironmentKeyTransformModifierV AoAEAPyQrARFQO AA0D4MenuV AA7DividerV AA6ToggleV
++ get_witness_table 7SwiftUI15ModifiedContentVyACyACyAA15StrokeShapeViewVyAA16RoundedRectangleVAA012HierarchicalF5StyleVAA05EmptyG0VGAA14_PaddingLayoutVGANGAA14_OpacityEffectVGAA0G0HPApaTHPAoaTHPAlaTHPyHC_AnA0G8ModifierHPyHCHC_AnaUHPyHCHC_AraUHPyHCHC.67
++ get_witness_table 7SwiftUI19TupleCommandContentVyAA0D5GroupVyAA0C4ViewVyAA7SectionVyAA05EmptyG0VAGyAA08ModifiedE0VyAA0G0PAAE16keyboardShortcutyQrAA08KeyboardL0VFQOyAA6ButtonVyAA5LabelVyAA4TextVAA5ImageVGG_Qo_AA32_EnvironmentKeyTransformModifierVySbGG_A5_A5_tGAKG_AIyAkGyAMyAoAEAPyQrARFQOyA1__Qo_A4_G_A5_A5_tGAKGtGG_AEyA0_GAA0D4MenuVyAGyAX_AA7DividerVAA6ToggleVyAXGA21_tGGSgtGAA8CommandsHPyHC.104
++ get_witness_table 7SwiftUI22_DelayedPreferenceViewVy016ScreenContinuityB008TitlebarD3KeyVAA0E0PAAE19containerBackground3for9alignment7contentQrAA09ContainerK9PlacementV_AA9AlignmentVqd__yXEtAaGRd__lFQOyAA15ModifiedContentVyARyAhAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAA01_e9Modifier_S0VyAD012WindowChromeX033_138FBDCCC704918F53878893DFAE95CCLLVG_SbQo_AD0y5ShapeX0AYLLVGAD06Devicez11InteractionX033_CB55CDF6377D1134743994757DFA6F93LLVG_ARyAA6ZStackVyAA05TupleE0VyAA06_ShapeE0VyAA9RectangleVAA8MaterialVG_AD06BorderE0AYLLVAA01_d7ReadingE0VyAfRyARyARyARyAD0fgH0VAA13_OffsetEffectVGAA017_ValueTransactionX0VySbGGAA14_OpacityEffectVGA30_GGtGGAD0kz11InteractionX0A5_LLVGQo_GAaGHPyHC.52
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE18windowContentShape_14sizingBehaviorQrqd___AA06Windowef6SizingH0VtAA0F0Rd__lFQOyAA01_c9Modifier_E0Vy016ScreenContinuityB00ifK033_138FBDCCC704918F53878893DFAE95CCLLVG_AA06OffsetF0VyAaHPAAE4size_6anchorQrSo6CGSizeV_AA9UnitPointVtFQOyAA07RotatedF0VyAA22UnevenRoundedRectangleVG_Qo_GQo_HO.66
++ keypath_set.326Tm
++ keypath_set.416Tm
++ objectdestroy.295Tm
++ objectdestroy.420Tm
++ objectdestroy.4Tm
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- _swift_retain_n
+- _symbolic So32LAUIAuthenticationViewControllerC
+- _symbolic ______p 16ScreenSharingKit36RemoteAuthenticationPrimitivesVendorP
+- _symbolic _____y_____y_____GG 7SwiftUI12CommandGroupV AA6ButtonV AA4TextV
+- _symbolic _____y_____y_____y_____ABy_____y_____y_____y_____y__________GG_Qo______ySbGG_A2OtGADG_ACyAdByAEy_____yAL_Qo_ANG_A2OtGADGtGG_AAyAFyAHGG_____yAByAH___________yAHGA1_tGGSgt 7SwiftUI12CommandGroupV AA9TupleViewV AA7SectionV AA05EmptyF0V AA15ModifiedContentV AA0F0PAAE16keyboardShortcutyQrAA08KeyboardL0VFQO AA6ButtonV AA5LabelV AA4TextV AA5ImageV AA32_EnvironmentKeyTransformModifierV AmAEANyQrAPFQO AA0C4MenuV AA7DividerV AA6ToggleV
+- _symbolic _____y_____y_____y_____y_____ACy_____y_____y_____y_____y__________GG_Qo______ySbGG_A2PtGAEG_ADyAeCyAFy_____yAM_Qo_AOG_A2PtGAEGtGG_AByAGyAIGG_____yACyAI___________yAIGA2_tGGSgtG 7SwiftUI19TupleCommandContentV AA0D5GroupV AA0C4ViewV AA7SectionV AA05EmptyG0V AA08ModifiedE0V AA0G0PAAE16keyboardShortcutyQrAA08KeyboardL0VFQO AA6ButtonV AA5LabelV AA4TextV AA5ImageV AA32_EnvironmentKeyTransformModifierV AoAEAPyQrARFQO AA0D4MenuV AA7DividerV AA6ToggleV
+- _type_layout_string 18ScreenContinuityUI20WindowChromeModifier33_138FBDCCC704918F53878893DFAE95CCLLV
+- get_witness_table 7SwiftUI15ModifiedContentVyACyACyAA15StrokeShapeViewVyAA16RoundedRectangleVAA012HierarchicalF5StyleVAA05EmptyG0VGAA14_PaddingLayoutVGANGAA14_OpacityEffectVGAA0G0HPApaTHPAoaTHPAlaTHPyHC_AnA0G8ModifierHPyHCHC_AnaUHPyHCHC_AraUHPyHCHC.57
+- get_witness_table 7SwiftUI19TupleCommandContentVyAA0D5GroupVyAA0C4ViewVyAA7SectionVyAA05EmptyG0VAGyAA08ModifiedE0VyAA0G0PAAE16keyboardShortcutyQrAA08KeyboardL0VFQOyAA6ButtonVyAA5LabelVyAA4TextVAA5ImageVGG_Qo_AA32_EnvironmentKeyTransformModifierVySbGG_A5_A5_tGAKG_AIyAkGyAMyAoAEAPyQrARFQOyA1__Qo_A4_G_A5_A5_tGAKGtGG_AEyATyAXGGAA0D4MenuVyAGyAX_AA7DividerVAA6ToggleVyAXGA22_tGGSgtGAA8CommandsHPyHC.104
+- get_witness_table 7SwiftUI22_DelayedPreferenceViewVy016ScreenContinuityB008TitlebarD3KeyVAA0E0PAAE19containerBackground3for9alignment7contentQrAA09ContainerK9PlacementV_AA9AlignmentVqd__yXEtAaGRd__lFQOyAA15ModifiedContentVyARyAhAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAA01_e9Modifier_S0VyAD012WindowChromeX033_138FBDCCC704918F53878893DFAE95CCLLVG_SbQo_AD0y5ShapeX0AYLLVGAD06Devicez11InteractionX033_CB55CDF6377D1134743994757DFA6F93LLVG_ARyAA6ZStackVyAA05TupleE0VyAA06_ShapeE0VyAA9RectangleVAA8MaterialVG_AD06BorderE0AYLLVAA01_d7ReadingE0VyAfRyARyARyARyAD0fgH0VAA13_OffsetEffectVGAA017_ValueTransactionX0VySbGGAA14_OpacityEffectVGA30_GGtGGAD0kz11InteractionX0A5_LLVGQo_GAaGHPyHC.42
+- get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE18windowContentShape_14sizingBehaviorQrqd___AA06Windowef6SizingH0VtAA0F0Rd__lFQOyAA01_c9Modifier_E0Vy016ScreenContinuityB00ifK033_138FBDCCC704918F53878893DFAE95CCLLVG_AA06OffsetF0VyAaHPAAE4size_6anchorQrSo6CGSizeV_AA9UnitPointVtFQOyAA07RotatedF0VyAA22UnevenRoundedRectangleVG_Qo_GQo_HO.56
+- keypath_set.325Tm
+- keypath_set.415Tm
+- objectdestroy.294Tm
+- objectdestroy.3Tm
+- objectdestroy.419Tm
+
+```

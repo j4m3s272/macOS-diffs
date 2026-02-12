@@ -1,0 +1,204 @@
+## SiriInformationSuggestionsPlugin
+
+> `/System/Library/Siri/DM/SiriSuggestions/Owners/SiriInformationSuggestionsPlugin.bundle/Contents/MacOS/SiriInformationSuggestionsPlugin`
+
+```diff
+
+-3500.67.2.0.0
+-  __TEXT.__text: 0x181d4
++3505.13.1.0.0
++  __TEXT.__text: 0x185ec
+   __TEXT.__auth_stubs: 0xec0
+-  __TEXT.__const: 0xda8
++  __TEXT.__const: 0xf58
+   __TEXT.__cstring: 0xc01
+   __TEXT.__swift5_typeref: 0x3e0
+   __TEXT.__swift5_capture: 0x1c0
+
+   __TEXT.__swift5_assocty: 0x60
+   __TEXT.__swift5_protos: 0x4
+   __TEXT.__unwind_info: 0x628
+-  __TEXT.__eh_frame: 0xb74
++  __TEXT.__eh_frame: 0xb7c
+   __DATA_CONST.__auth_got: 0x760
+   __DATA_CONST.__got: 0x1e0
+   __DATA_CONST.__auth_ptr: 0x2f8
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: DA6BC29E-832C-307F-B131-FF9FA46C9438
++  UUID: FECA8CC6-A780-3F1A-842A-CADDF58A126E
+   Functions: 436
+-  Symbols:   3655
++  Symbols:   3745
+   CStrings:  0
+ 
+Symbols:
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/DerivedSources/
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/InfoServerSuggestionDefinitionFactory.o
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/InformationSuggestions.o
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/InformationSuggestionsResolvers.o
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/Logger+SiriInformationSuggestionsPlugin.o
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/ParsecAlias.o
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/PommesResponse+SiriSuggestions.o
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/RelatedQuestionsDefinition.o
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/SiriInformationSuggestionsPlugin.swiftmodule
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/SiriInformationSuggestionsPlugin_vers.o
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/SuggestionConstants+SiriSuggestions.o
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Sources/SiriInformationPlugin/InformationFlowPlugin/Rendering/
++ /AppleInternal/Library/BuildRoots/4~B_xXugB9UQIOBbsiU-EqJOha__jKLdyNihMlWQk/Library/Caches/com.apple.xbs/Sources/SiriInformationPlugin/SiriInformationSuggestionsPlugin/
++ _$s10Foundation3URLVSgMR
++ _$s10Foundation3URLVSgMd
++ _$s11SiriKitFlow14TemplatingTextVSgMR
++ _$s11SiriKitFlow14TemplatingTextVSgMd
++ _$s13SiriUtilities11TransformerVyypypSgGMR
++ _$s13SiriUtilities11TransformerVyypypSgGMd
++ _$s16SiriDialogEngine15SpeakableStringVSgMR
++ _$s16SiriDialogEngine15SpeakableStringVSgMd
++ _$s18SiriSuggestionsKit0aB0O11IntentMatchVSgMR
++ _$s18SiriSuggestionsKit0aB0O11IntentMatchVSgMd
++ _$s18SiriSuggestionsKit0aB0O6IntentOSgMR
++ _$s18SiriSuggestionsKit0aB0O6IntentOSgMd
++ _$s18SiriSuggestionsKit10PreferenceVSgMR
++ _$s18SiriSuggestionsKit10PreferenceVSgMd
++ _$s18SiriSuggestionsKit15DeliveryVehicleOSgMR
++ _$s18SiriSuggestionsKit15DeliveryVehicleOSgMd
++ _$s18SiriSuggestionsKit15OwnerDefinition_pMR
++ _$s18SiriSuggestionsKit15OwnerDefinition_pMd
++ _$s18SiriSuggestionsKit19CandidateSuggestion_pMR
++ _$s18SiriSuggestionsKit19CandidateSuggestion_pMd
++ _$s18SiriSuggestionsKit5Clock_pMR
++ _$s18SiriSuggestionsKit5Clock_pMd
++ _$s18SiriSuggestionsKit5Clock_pSgMR
++ _$s18SiriSuggestionsKit5Clock_pSgMd
++ _$s18SiriSuggestionsKit5ImageOSgMR
++ _$s18SiriSuggestionsKit5ImageOSgMd
++ _$s18SiriSuggestionsKit8Resolver_pSgMR
++ _$s18SiriSuggestionsKit8Resolver_pSgMd
++ _$s20SiriInformationTypes29INInformationUseCaseUtteranceCSgMR
++ _$s20SiriInformationTypes29INInformationUseCaseUtteranceCSgMd
++ _$s32SiriInformationSuggestionsPlugin0B10SuggestionO_SDySS0aC3Kit19ResolvableParameterCGtMR
++ _$s32SiriInformationSuggestionsPlugin0B10SuggestionO_SDySS0aC3Kit19ResolvableParameterCGtMd
++ _$s32SiriInformationSuggestionsPlugin0B10SuggestionO_Say0aC3Kit6SignalCGtMR
++ _$s32SiriInformationSuggestionsPlugin0B10SuggestionO_Say0aC3Kit6SignalCGtMd
++ _$sSSSgMR
++ _$sSSSgMd
++ _$sSS_18SiriSuggestionsKit19ResolvableParameterCtMR
++ _$sSS_18SiriSuggestionsKit19ResolvableParameterCtMd
++ _$sSS_SStMR
++ _$sSS_SStMd
++ _$sSay32SiriInformationSuggestionsPlugin0B10SuggestionOGMR
++ _$sSay32SiriInformationSuggestionsPlugin0B10SuggestionOGMd
++ _$sSe_SEs8SendablepMR
++ _$sSe_SEs8SendablepMd
++ _$ss18_DictionaryStorageCy32SiriInformationSuggestionsPlugin0D10SuggestionOSDySS0cE3Kit19ResolvableParameterCGGMR
++ _$ss18_DictionaryStorageCy32SiriInformationSuggestionsPlugin0D10SuggestionOSDySS0cE3Kit19ResolvableParameterCGGMd
++ _$ss18_DictionaryStorageCy32SiriInformationSuggestionsPlugin0D10SuggestionOSay0cE3Kit6SignalCGGMR
++ _$ss18_DictionaryStorageCy32SiriInformationSuggestionsPlugin0D10SuggestionOSay0cE3Kit6SignalCGGMd
++ _$ss18_DictionaryStorageCyS2SGMR
++ _$ss18_DictionaryStorageCyS2SGMd
++ _$ss18_DictionaryStorageCySS18SiriSuggestionsKit19ResolvableParameterCGMR
++ _$ss18_DictionaryStorageCySS18SiriSuggestionsKit19ResolvableParameterCGMd
++ _$ss18_DictionaryStorageCySS32SiriInformationSuggestionsPlugin0D10SuggestionO_SDySS0cE3Kit19ResolvableParameterCGtGMR
++ _$ss18_DictionaryStorageCySS32SiriInformationSuggestionsPlugin0D10SuggestionO_SDySS0cE3Kit19ResolvableParameterCGtGMd
++ _$ss18_DictionaryStorageCySSSDySS32SiriInformationSuggestionsPlugin0D10SuggestionO_SDySS0cE3Kit19ResolvableParameterCGtGGMR
++ _$ss18_DictionaryStorageCySSSDySS32SiriInformationSuggestionsPlugin0D10SuggestionO_SDySS0cE3Kit19ResolvableParameterCGtGGMd
++ _$ss23_ContiguousArrayStorageCy10Foundation6LocaleVGMR
++ _$ss23_ContiguousArrayStorageCy10Foundation6LocaleVGMd
++ _$ss23_ContiguousArrayStorageCy11SiriKitFlow17TemplatingSectionVGMR
++ _$ss23_ContiguousArrayStorageCy11SiriKitFlow17TemplatingSectionVGMd
++ _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit10DeviceTypeOGMR
++ _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit10DeviceTypeOGMd
++ _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit15DeliveryVehicleOGMR
++ _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit15DeliveryVehicleOGMd
++ _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit15OwnerDefinition_pGMR
++ _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit15OwnerDefinition_pGMd
++ _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit19CandidateSuggestion_pGMR
++ _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit19CandidateSuggestion_pGMd
++ _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit19VersionedInvocationVGMR
++ _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit19VersionedInvocationVGMd
++ _$ss23_ContiguousArrayStorageCy32SiriInformationSuggestionsPlugin0E10SuggestionO_SDySS0dF3Kit19ResolvableParameterCGtGMR
++ _$ss23_ContiguousArrayStorageCy32SiriInformationSuggestionsPlugin0E10SuggestionO_SDySS0dF3Kit19ResolvableParameterCGtGMd
++ _$ss23_ContiguousArrayStorageCy32SiriInformationSuggestionsPlugin0E10SuggestionO_Say0dF3Kit6SignalCGtGMR
++ _$ss23_ContiguousArrayStorageCy32SiriInformationSuggestionsPlugin0E10SuggestionO_Say0dF3Kit6SignalCGtGMd
++ _$ss23_ContiguousArrayStorageCySSGMR
++ _$ss23_ContiguousArrayStorageCySSGMd
++ _$ss23_ContiguousArrayStorageCySS_18SiriSuggestionsKit19ResolvableParameterCtGMR
++ _$ss23_ContiguousArrayStorageCySS_18SiriSuggestionsKit19ResolvableParameterCtGMd
++ _$ss23_ContiguousArrayStorageCySS_SStGMR
++ _$ss23_ContiguousArrayStorageCySS_SStGMd
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMR
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMd
++ _$ss23_ContiguousArrayStorageCyyXlGMR
++ _$ss23_ContiguousArrayStorageCyyXlGMd
++ _$ss23_ContiguousArrayStorageCyypGMR
++ _$ss23_ContiguousArrayStorageCyypGMd
++ _$ss5Error_pMR
++ _$ss5Error_pMd
++ _$sypSgMR
++ _$sypSgMd
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/DerivedSources/
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/InfoServerSuggestionDefinitionFactory.o
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/InformationSuggestions.o
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/InformationSuggestionsResolvers.o
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/Logger+SiriInformationSuggestionsPlugin.o
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/ParsecAlias.o
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/PommesResponse+SiriSuggestions.o
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/RelatedQuestionsDefinition.o
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/SiriInformationSuggestionsPlugin.swiftmodule
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/SiriInformationSuggestionsPlugin_vers.o
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Binaries/SiriInformationPlugin/install/TempContent/Objects/SiriInformation.build/SiriInformationSuggestionsPlugin.build/Objects-normal/arm64e/SuggestionConstants+SiriSuggestions.o
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Sources/SiriInformationPlugin/InformationFlowPlugin/Rendering/
+- /AppleInternal/Library/BuildRoots/4~B6tPugB7H5CCyUVAQgFs-P0XsOfqeG8Bd3AsG2Y/Library/Caches/com.apple.xbs/Sources/SiriInformationPlugin/SiriInformationSuggestionsPlugin/
+- _$s10Foundation3URLVSgMD
+- _$s11SiriKitFlow14TemplatingTextVSgMD
+- _$s13SiriUtilities11TransformerVyypypSgGMD
+- _$s16SiriDialogEngine15SpeakableStringVSgMD
+- _$s18SiriSuggestionsKit0aB0O11IntentMatchVSgMD
+- _$s18SiriSuggestionsKit0aB0O6IntentOSgMD
+- _$s18SiriSuggestionsKit10PreferenceVSgMD
+- _$s18SiriSuggestionsKit15DeliveryVehicleOSgMD
+- _$s18SiriSuggestionsKit15OwnerDefinition_pMD
+- _$s18SiriSuggestionsKit19CandidateSuggestion_pMD
+- _$s18SiriSuggestionsKit5Clock_pMD
+- _$s18SiriSuggestionsKit5Clock_pSgMD
+- _$s18SiriSuggestionsKit5ImageOSgMD
+- _$s18SiriSuggestionsKit8Resolver_pSgMD
+- _$s20SiriInformationTypes29INInformationUseCaseUtteranceCSgMD
+- _$s32SiriInformationSuggestionsPlugin0B10SuggestionO_SDySS0aC3Kit19ResolvableParameterCGtMD
+- _$s32SiriInformationSuggestionsPlugin0B10SuggestionO_Say0aC3Kit6SignalCGtMD
+- _$sSSSgMD
+- _$sSS_18SiriSuggestionsKit19ResolvableParameterCtMD
+- _$sSS_SStMD
+- _$sSay32SiriInformationSuggestionsPlugin0B10SuggestionOGMD
+- _$sSe_SEs8SendablepMD
+- _$ss18_DictionaryStorageCy32SiriInformationSuggestionsPlugin0D10SuggestionOSDySS0cE3Kit19ResolvableParameterCGGMD
+- _$ss18_DictionaryStorageCy32SiriInformationSuggestionsPlugin0D10SuggestionOSay0cE3Kit6SignalCGGMD
+- _$ss18_DictionaryStorageCyS2SGMD
+- _$ss18_DictionaryStorageCySS18SiriSuggestionsKit19ResolvableParameterCGMD
+- _$ss18_DictionaryStorageCySS32SiriInformationSuggestionsPlugin0D10SuggestionO_SDySS0cE3Kit19ResolvableParameterCGtGMD
+- _$ss18_DictionaryStorageCySSSDySS32SiriInformationSuggestionsPlugin0D10SuggestionO_SDySS0cE3Kit19ResolvableParameterCGtGGMD
+- _$ss23_ContiguousArrayStorageCy10Foundation6LocaleVGMD
+- _$ss23_ContiguousArrayStorageCy11SiriKitFlow17TemplatingSectionVGMD
+- _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit10DeviceTypeOGMD
+- _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit15DeliveryVehicleOGMD
+- _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit15OwnerDefinition_pGMD
+- _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit19CandidateSuggestion_pGMD
+- _$ss23_ContiguousArrayStorageCy18SiriSuggestionsKit19VersionedInvocationVGMD
+- _$ss23_ContiguousArrayStorageCy32SiriInformationSuggestionsPlugin0E10SuggestionO_SDySS0dF3Kit19ResolvableParameterCGtGMD
+- _$ss23_ContiguousArrayStorageCy32SiriInformationSuggestionsPlugin0E10SuggestionO_Say0dF3Kit6SignalCGtGMD
+- _$ss23_ContiguousArrayStorageCySSGMD
+- _$ss23_ContiguousArrayStorageCySS_18SiriSuggestionsKit19ResolvableParameterCtGMD
+- _$ss23_ContiguousArrayStorageCySS_SStGMD
+- _$ss23_ContiguousArrayStorageCys5UInt8VGMD
+- _$ss23_ContiguousArrayStorageCyyXlGMD
+- _$ss23_ContiguousArrayStorageCyypGMD
+- _$ss5Error_pMD
+- _$sypSgMD
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+
+```

@@ -1,0 +1,273 @@
+## HSTouchHIDService
+
+> `/System/Library/HIDPlugins/ServicePlugins/HSTouchHIDService.plugin/Contents/MacOS/HSTouchHIDService`
+
+```diff
+
+-9400.24.0.0.0
+-  __TEXT.__text: 0xc6958
++9410.2.0.0.0
++  __TEXT.__text: 0xc6984
+   __TEXT.__auth_stubs: 0x16f0
+   __TEXT.__objc_stubs: 0x5f40
+   __TEXT.__init_offsets: 0x11f0
+   __TEXT.__objc_methlist: 0x4808
+   __TEXT.__const: 0x3e4e
+   __TEXT.__gcc_except_tab: 0xcf30
+-  __TEXT.__cstring: 0xada4
++  __TEXT.__cstring: 0xada3
+   __TEXT.__oslogstring: 0x3267
+   __TEXT.__objc_methname: 0x6aeb
+   __TEXT.__objc_classname: 0xb5c
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 306B2C53-25E3-3DA1-B215-9031C6A41B0E
++  UUID: C58BD04B-9C8C-320F-833A-E4C62756902C
+   Functions: 4622
+   Symbols:   29696
+   CStrings:  0
+Symbols:
++ /AppleInternal/Library/BuildRoots/4~CAjmugByclEuaUOT8XEmGH1NkC0-XCJNHi13_nQ/Library/Caches/com.apple.xbs/Sources/HIDSensingPipeline/HIDSensingPipeline/
++ /AppleInternal/Library/BuildRoots/4~CAjmugByclEuaUOT8XEmGH1NkC0-XCJNHi13_nQ/Library/Caches/com.apple.xbs/Sources/HIDSensingPipeline/HIDSensingUtil/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSMachPortListener.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSObserverStage.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSPUtil.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSPlaybackStage.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSPreferenceStage.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSRecordingPlaybackStage+Remote.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSRecordingPlaybackStage.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSRecordingStage.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSRemoteObject+Additions.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSRemoteObject.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSServerStage.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSServiceDirectory.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSSocketListener.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSStage+Util.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSStage.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSStageProxy.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingUtil.a(HSCoder.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingUtil.a(HSSocket.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.Internal.sdk/usr/local/lib/libHIDSensingUtil.a(HSTime.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(Contact.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTBackboardBridge.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTCREventGenerator.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTCircularBuffer.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTContactStabilizer.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTCoreAnalytics.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTEvent.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTFrame+Python.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTFrame.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTFrameParser.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTHIDEventGenerator.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTHIDEventStatistics.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTHIDEvents.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTPencilVirtualService.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTPipeline_vers.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTRecordingManager.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTSensingAlgs.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTServerStage.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTTipOffsetFilter.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(Types.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTActionEvent_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTChordCyclingTrackpad_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTChordCycling_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTChordGestureSet_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTChordIntegrating_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTChordTable_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTFingerEllipseTip_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTFingerToPathMap_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTForceBehavior_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTForceConfig.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTForceFilter_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTForceManagement_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTForceThresholding_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTGestureConfig_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTHIDEventAppend.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTHandMotion_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTHandStatistics_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTPListGestureConfig_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTParameterFactory_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTParserPath_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTPathStates_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTRestZoneIntegrator_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTSlideGesture_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTSurfaceDimensions_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTTapDragManager_.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTTrackpadUberAlg.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(USBKey.o)
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTPipeline.build/DerivedSources/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/DerivedSources/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/ActuationManager.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/ActuationMultipliers.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/ActuationTone.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/ActuationWaveform.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/ActuatorLimits.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/CoreAccessoryManager.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/EmbeddedTrackpadFirmwareManager.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/EmbeddedTrackpadHIDEventProcessor.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/FirmwareUtil.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSMousePipelineCreation.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTFirmwareManager.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTPipelineCreation.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTSAPipelineCreation.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTouchHIDService.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTouchHIDService_vers.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTrackpadDefs.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTrackpadPipelineCreation.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MTGestureConfigGenerator.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MTPluginLogging.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MTPreferences.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MacOSTrackpadHIDEventProcessor.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MacTrackpadBridge.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MomentumCurve.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MouseBridge.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/PeppyHIDService.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/PointerBridge.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/PointerHIDEventProcessor.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/PointerSettings.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/TrackpadActuatorStage.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/TrackpadAlgStage.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/TrackpadBridge.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/TrackpadFirmwareManager.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/TrackpadHIDEventProcessor.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/TrackpadMomentumGeneratorStage.o
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/HIDSensingTouch/HSTPipeline/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/HIDSensingTouch/HSTouchHIDService/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/Alg/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/Alg/Parser/Force/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/Alg/Parser/Gestures/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/Alg/Parser/PathsNHands/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PostAlg/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PostAlg/EventProcessors/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PostAlg/TrackpadActuatorStage/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PreAlg/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PreAlg/Bridges/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PreAlg/Bridges/Managers/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PreAlg/FirmwareManagers/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/Plugin/
++ /AppleInternal/Library/BuildRoots/4~CAjougDFfMh2fX9OCR_rMQSHyRwr46ZbQCuzck8/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/Plugin/Parser/
+- /AppleInternal/Library/BuildRoots/4~B89jugBWBFOKfkPJ1fcka2bh166syrq3eEE9Vns/Library/Caches/com.apple.xbs/Sources/HIDSensingPipeline/HIDSensingPipeline/
+- /AppleInternal/Library/BuildRoots/4~B89jugBWBFOKfkPJ1fcka2bh166syrq3eEE9Vns/Library/Caches/com.apple.xbs/Sources/HIDSensingPipeline/HIDSensingUtil/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSMachPortListener.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSObserverStage.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSPUtil.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSPlaybackStage.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSPreferenceStage.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSRecordingPlaybackStage+Remote.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSRecordingPlaybackStage.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSRecordingStage.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSRemoteObject+Additions.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSRemoteObject.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSServerStage.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSServiceDirectory.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSSocketListener.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSStage+Util.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSStage.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingPipeline.a(HSStageProxy.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingUtil.a(HSCoder.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingUtil.a(HSSocket.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.Internal.sdk/usr/local/lib/libHIDSensingUtil.a(HSTime.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(Contact.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTBackboardBridge.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTCREventGenerator.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTCircularBuffer.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTContactStabilizer.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTCoreAnalytics.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTEvent.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTFrame+Python.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTFrame.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTFrameParser.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTHIDEventGenerator.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTHIDEventStatistics.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTHIDEvents.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTPencilVirtualService.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTPipeline_vers.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTRecordingManager.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTSensingAlgs.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTServerStage.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(HSTTipOffsetFilter.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libHSTPipeline.a(Types.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTActionEvent_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTChordCyclingTrackpad_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTChordCycling_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTChordGestureSet_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTChordIntegrating_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTChordTable_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTFingerEllipseTip_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTFingerToPathMap_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTForceBehavior_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTForceConfig.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTForceFilter_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTForceManagement_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTForceThresholding_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTGestureConfig_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTHIDEventAppend.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTHandMotion_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTHandStatistics_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTPListGestureConfig_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTParameterFactory_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTParserPath_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTPathStates_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTRestZoneIntegrator_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTSlideGesture_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTSurfaceDimensions_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTTapDragManager_.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(MTTrackpadUberAlg.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/Symbols/BuiltProducts/libTrackpadHostAlg.a(USBKey.o)
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTPipeline.build/DerivedSources/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/DerivedSources/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/ActuationManager.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/ActuationMultipliers.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/ActuationTone.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/ActuationWaveform.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/ActuatorLimits.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/CoreAccessoryManager.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/EmbeddedTrackpadFirmwareManager.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/EmbeddedTrackpadHIDEventProcessor.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/FirmwareUtil.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSMousePipelineCreation.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTFirmwareManager.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTPipelineCreation.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTSAPipelineCreation.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTouchHIDService.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTouchHIDService_vers.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTrackpadDefs.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/HSTrackpadPipelineCreation.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MTGestureConfigGenerator.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MTPluginLogging.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MTPreferences.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MacOSTrackpadHIDEventProcessor.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MacTrackpadBridge.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MomentumCurve.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/MouseBridge.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/PeppyHIDService.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/PointerBridge.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/PointerHIDEventProcessor.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/PointerSettings.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/TrackpadActuatorStage.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/TrackpadAlgStage.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/TrackpadBridge.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/TrackpadFirmwareManager.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/TrackpadHIDEventProcessor.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Binaries/Multitouch_executables/install/TempContent/Objects/MultitouchSoftware.build/HSTouchHIDService.build/Objects-normal/arm64e/TrackpadMomentumGeneratorStage.o
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/HIDSensingTouch/HSTPipeline/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/HIDSensingTouch/HSTouchHIDService/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/Alg/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/Alg/Parser/Force/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/Alg/Parser/Gestures/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/Alg/Parser/PathsNHands/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PostAlg/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PostAlg/EventProcessors/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PostAlg/TrackpadActuatorStage/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PreAlg/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PreAlg/Bridges/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PreAlg/Bridges/Managers/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/MT2TPHIDService/HSTrackpad/PreAlg/FirmwareManagers/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/Plugin/
+- /AppleInternal/Library/BuildRoots/4~B89mugA3ELyE16AefrncFBC2jFBk4GpQ94w_hxw/Library/Caches/com.apple.xbs/Sources/Multitouch_executables/Plugin/Parser/
+
+```

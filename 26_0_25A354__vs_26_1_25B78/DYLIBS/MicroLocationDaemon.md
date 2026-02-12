@@ -1,0 +1,192 @@
+## MicroLocationDaemon
+
+> `/System/Library/PrivateFrameworks/MicroLocationDaemon.framework/Versions/A/MicroLocationDaemon`
+
+```diff
+
+-28.0.15.0.0
+-  __TEXT.__text: 0x236d4c
++31.0.2.0.0
++  __TEXT.__text: 0x237abc
+   __TEXT.__auth_stubs: 0x2470
+-  __TEXT.__objc_methlist: 0x5ee8
+-  __TEXT.__const: 0xc036
+-  __TEXT.__gcc_except_tab: 0x280c0
+-  __TEXT.__cstring: 0x125dc
+-  __TEXT.__oslogstring: 0x298d9
++  __TEXT.__objc_methlist: 0x5f38
++  __TEXT.__const: 0xc1a6
++  __TEXT.__gcc_except_tab: 0x280ac
++  __TEXT.__cstring: 0x125cc
++  __TEXT.__oslogstring: 0x29aa9
+   __TEXT.__constg_swiftt: 0xdc8
+   __TEXT.__swift5_typeref: 0xc7c
+   __TEXT.__swift5_builtin: 0xc8
+
+   __TEXT.__swift5_capture: 0x230
+   __TEXT.__swift_as_entry: 0x2c
+   __TEXT.__swift_as_ret: 0x20
+-  __TEXT.__unwind_info: 0xc750
++  __TEXT.__unwind_info: 0xc7a0
+   __TEXT.__eh_frame: 0xd58
+   __TEXT.__objc_classname: 0xf2c
+-  __TEXT.__objc_methname: 0xe5e7
+-  __TEXT.__objc_methtype: 0xdac5
+-  __TEXT.__objc_stubs: 0xb820
+-  __DATA_CONST.__got: 0x848
++  __TEXT.__objc_methname: 0xe64d
++  __TEXT.__objc_methtype: 0xdb55
++  __TEXT.__objc_stubs: 0xb880
++  __DATA_CONST.__got: 0x840
+   __DATA_CONST.__const: 0x940
+   __DATA_CONST.__objc_classlist: 0x540
+   __DATA_CONST.__objc_catlist: 0x38
+   __DATA_CONST.__objc_protolist: 0x100
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x3560
++  __DATA_CONST.__objc_selrefs: 0x3578
+   __DATA_CONST.__objc_protorefs: 0x48
+-  __DATA_CONST.__objc_superrefs: 0x1d8
++  __DATA_CONST.__objc_superrefs: 0x1e0
+   __DATA_CONST.__objc_arraydata: 0xba0
+   __AUTH_CONST.__auth_got: 0x1250
+   __AUTH_CONST.__auth_ptr: 0x380
+-  __AUTH_CONST.__const: 0xd0c8
+-  __AUTH_CONST.__cfstring: 0x4fe0
+-  __AUTH_CONST.__objc_const: 0xbb00
+-  __AUTH_CONST.__objc_intobj: 0x17e8
+-  __AUTH_CONST.__objc_doubleobj: 0x8a0
++  __AUTH_CONST.__const: 0xd0e8
++  __AUTH_CONST.__cfstring: 0x4f80
++  __AUTH_CONST.__objc_const: 0xbb48
++  __AUTH_CONST.__objc_intobj: 0x1800
++  __AUTH_CONST.__objc_doubleobj: 0x8b0
+   __AUTH_CONST.__objc_dictobj: 0x8c0
+   __AUTH_CONST.__objc_arrayobj: 0x60
+   __AUTH.__objc_data: 0xf18
+   __AUTH.__data: 0x638
+-  __DATA.__objc_ivar: 0x3f0
+-  __DATA.__data: 0xd38
++  __DATA.__objc_ivar: 0x3f8
++  __DATA.__data: 0xd78
+   __DATA.__common: 0x60
+   __DATA.__bss: 0xe30
+   __DATA_DIRTY.__objc_data: 0x2cf8
+-  __DATA_DIRTY.__data: 0x5f8
+-  __DATA_DIRTY.__bss: 0xd18
++  __DATA_DIRTY.__data: 0x5b8
++  __DATA_DIRTY.__bss: 0xd28
+   __DATA_DIRTY.__common: 0x2a0
+   - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+   - /System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 611DE7BC-3ABA-348D-8C32-8C69A956092D
+-  Functions: 9522
+-  Symbols:   19283
++  UUID: 65C05060-855B-312A-B735-1CC09AFD33E7
++  Functions: 9537
++  Symbols:   19314
+   CStrings:  0
+ 
+Symbols:
++ +[ULOdometryStore bufferMaxSize]
++ -[ULOdometryStore .cxx_construct]
++ -[ULOdometryStore .cxx_destruct]
++ -[ULOdometryStore deleteRecordsOlderThan:orNewerThan:]
++ -[ULOdometryStore flushStoreBuffer]
++ -[ULOdometryStore flushStoreBuffer].cold.1
++ -[ULOdometryStore initWithDbStore:]
++ -[ULOdometryStore insertDataObjectsBuffered:atLoiUUID:]
++ OBJC_IVAR_$_ULOdometryStore._currentLoiUUID
++ OBJC_IVAR_$_ULOdometryStore._dataObjectBuffer
++ _ZN25CLMicroLocationLoiManager20handleLocationUpdateEP10CLLocation16ULLoiBridgeError.cold.1
++ _ZN25CLMicroLocationLoiManager20handleLocationUpdateEP10CLLocation16ULLoiBridgeError.cold.2
++ _ZN25CLMicroLocationLoiManager20handleLocationUpdateEP10CLLocation16ULLoiBridgeError.cold.3
++ _ZN25CLMicroLocationLoiManager23didRemoveGeofenceWithIdEP8NSString16ULLoiBridgeError.cold.1
++ _ZN25CLMicroLocationLoiManager23didRemoveGeofenceWithIdEP8NSString16ULLoiBridgeError.cold.2
++ _ZN25CLMicroLocationLoiManager23didRemoveGeofenceWithIdEP8NSString16ULLoiBridgeError.cold.3
++ _ZN25CLMicroLocationLoiManager23handleRelatedLoisForLoiEP7NSArray16ULLoiBridgeError.cold.1
++ _ZN25CLMicroLocationLoiManager23handleRelatedLoisForLoiEP7NSArray16ULLoiBridgeError.cold.2
++ _ZN25CLMicroLocationLoiManager28handleFetchedPlaceInferencesEP7NSArrayIP17_CLPlaceInferenceE16ULLoiBridgeError.cold.1
++ _ZN25CLMicroLocationLoiManager28handleFetchedPlaceInferencesEP7NSArrayIP17_CLPlaceInferenceE16ULLoiBridgeError.cold.2
++ _ZN25CLMicroLocationLoiManager28handleFetchedPlaceInferencesEP7NSArrayIP17_CLPlaceInferenceE16ULLoiBridgeError.cold.3
++ _ZN25CLMicroLocationLoiManager28handleFetchedPlaceInferencesEP7NSArrayIP17_CLPlaceInferenceE16ULLoiBridgeError.cold.4
++ _ZN25CLMicroLocationLoiManager36didCompleteSettingGeofenceAtLocationEP10CLLocationN5boost5uuids4uuidE16ULLoiBridgeError.cold.1
++ _ZN25CLMicroLocationLoiManager36didCompleteSettingGeofenceAtLocationEP10CLLocationN5boost5uuids4uuidE16ULLoiBridgeError.cold.2
++ _ZN25CLMicroLocationLoiManager41handleFetchedLocationOfInterestAtLocationEP18CLMicroLocationLoiP10CLLocation16ULLoiBridgeError.cold.1
++ __51-[CLMicroLocationLoiBridge fetchRelatedLoisForLoi:]_block_invoke_3.cold.2
++ __56-[ULPersistenceStore _getVersionNumberFromModelVersion:]_block_invoke.cold.1
++ __62-[CLMicroLocationLoiBridge fetchLocationOfInterestAtLocation:]_block_invoke_3.cold.1
++ __75-[CLMicroLocationLoiBridge fetchPlaceInferenceAtCurrentLocationWithPolicy:]_block_invoke_2.cold.3
++ __OBJC_$_INSTANCE_VARIABLES_ULOdometryStore
++ __ZN25CLMicroLocationLoiManager18handleGeofenceListEP7NSArrayIP23CLMicroLocationGeofenceE16ULLoiBridgeError
++ __ZN25CLMicroLocationLoiManager20handleLocationUpdateEP10CLLocation16ULLoiBridgeError
++ __ZN25CLMicroLocationLoiManager23didRemoveGeofenceWithIdEP8NSString16ULLoiBridgeError
++ __ZN25CLMicroLocationLoiManager23handleRelatedLoisForLoiEP7NSArray16ULLoiBridgeError
++ __ZN25CLMicroLocationLoiManager28handleFetchedPlaceInferencesEP7NSArrayIP17_CLPlaceInferenceE16ULLoiBridgeError
++ __ZN25CLMicroLocationLoiManager36didCompleteSettingGeofenceAtLocationEP10CLLocationN5boost5uuids4uuidE16ULLoiBridgeError
++ __ZN25CLMicroLocationLoiManager41handleFetchedLocationOfInterestAtLocationEP18CLMicroLocationLoiP10CLLocation16ULLoiBridgeError
++ __ZNKSt3__111__copy_implclB8ne200100IPK12ULOdometryDOS4_PS2_EENS_4pairIT_T1_EES7_T0_S8_
++ __ZNKSt3__120__move_backward_implINS_17_ClassicAlgPolicyEEclB8ne200100IP12ULOdometryDOS5_S5_EENS_4pairIT_T1_EES7_T0_S8_
++ __ZNSt3__114__split_bufferI12ULOdometryDORNS_9allocatorIS1_EEE28__construct_at_end_with_sizeINS_11__wrap_iterIPKS1_EEEEvT_m
++ __ZNSt3__16vectorI12ULOdometryDONS_9allocatorIS1_EEE12__move_rangeEPS1_S5_S5_
++ __ZNSt3__16vectorI12ULOdometryDONS_9allocatorIS1_EEE18__insert_with_sizeB8ne200100INS_11__wrap_iterIPKS1_EES9_EENS6_IPS1_EES9_T_T0_l
++ __ZNSt3__16vectorI12ULOdometryDONS_9allocatorIS1_EEE26__swap_out_circular_bufferERNS_14__split_bufferIS1_RS3_EEPS1_
++ __ZThn8_N25CLMicroLocationLoiManager18handleGeofenceListEP7NSArrayIP23CLMicroLocationGeofenceE16ULLoiBridgeError
++ __ZThn8_N25CLMicroLocationLoiManager20handleLocationUpdateEP10CLLocation16ULLoiBridgeError
++ __ZThn8_N25CLMicroLocationLoiManager23didRemoveGeofenceWithIdEP8NSString16ULLoiBridgeError
++ __ZThn8_N25CLMicroLocationLoiManager23handleRelatedLoisForLoiEP7NSArray16ULLoiBridgeError
++ __ZThn8_N25CLMicroLocationLoiManager28handleFetchedPlaceInferencesEP7NSArrayIP17_CLPlaceInferenceE16ULLoiBridgeError
++ __ZThn8_N25CLMicroLocationLoiManager36didCompleteSettingGeofenceAtLocationEP10CLLocationN5boost5uuids4uuidE16ULLoiBridgeError
++ __ZThn8_N25CLMicroLocationLoiManager41handleFetchedLocationOfInterestAtLocationEP18CLMicroLocationLoiP10CLLocation16ULLoiBridgeError
++ ___56-[ULPersistenceStore _getVersionNumberFromModelVersion:]_block_invoke
++ ___62-[CLMicroLocationLoiBridge fetchLocationOfInterestAtLocation:]_block_invoke_3
++ ___block_descriptor_72_ea8_32s40w_e5_v8?0l
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ __block_literal_global.74
++ _getVersionNumberFromModelVersion:.onceToken
++ _getVersionNumberFromModelVersion:.versionRegex
++ _objc_msgSend$bufferMaxSize
++ _objc_msgSend$flushStoreBuffer
++ _objc_msgSend$insertDataObjectsBuffered:atLoiUUID:
+- GCC_except_table343
+- _ZN25CLMicroLocationLoiManager20handleLocationUpdateEP10CLLocationP7NSError.cold.1
+- _ZN25CLMicroLocationLoiManager20handleLocationUpdateEP10CLLocationP7NSError.cold.2
+- _ZN25CLMicroLocationLoiManager20handleLocationUpdateEP10CLLocationP7NSError.cold.3
+- _ZN25CLMicroLocationLoiManager23didRemoveGeofenceWithIdEP8NSStringP7NSError.cold.1
+- _ZN25CLMicroLocationLoiManager23didRemoveGeofenceWithIdEP8NSStringP7NSError.cold.2
+- _ZN25CLMicroLocationLoiManager23didRemoveGeofenceWithIdEP8NSStringP7NSError.cold.3
+- _ZN25CLMicroLocationLoiManager23handleRelatedLoisForLoiEP7NSArrayP7NSError.cold.1
+- _ZN25CLMicroLocationLoiManager23handleRelatedLoisForLoiEP7NSArrayP7NSError.cold.2
+- _ZN25CLMicroLocationLoiManager28handleFetchedPlaceInferencesEP7NSArrayIP17_CLPlaceInferenceEP7NSError.cold.1
+- _ZN25CLMicroLocationLoiManager28handleFetchedPlaceInferencesEP7NSArrayIP17_CLPlaceInferenceEP7NSError.cold.2
+- _ZN25CLMicroLocationLoiManager28handleFetchedPlaceInferencesEP7NSArrayIP17_CLPlaceInferenceEP7NSError.cold.3
+- _ZN25CLMicroLocationLoiManager28handleFetchedPlaceInferencesEP7NSArrayIP17_CLPlaceInferenceEP7NSError.cold.4
+- _ZN25CLMicroLocationLoiManager36didCompleteSettingGeofenceAtLocationEP10CLLocationN5boost5uuids4uuidEP7NSError.cold.1
+- _ZN25CLMicroLocationLoiManager36didCompleteSettingGeofenceAtLocationEP10CLLocationN5boost5uuids4uuidEP7NSError.cold.2
+- _ZN25CLMicroLocationLoiManager41handleFetchedLocationOfInterestAtLocationEP18CLMicroLocationLoiP10CLLocationP7NSError.cold.1
+- __62-[CLMicroLocationLoiBridge fetchLocationOfInterestAtLocation:]_block_invoke.77
+- __ZN25CLMicroLocationLoiManager18handleGeofenceListEP7NSArrayIP23CLMicroLocationGeofenceEP7NSError
+- __ZN25CLMicroLocationLoiManager20handleLocationUpdateEP10CLLocationP7NSError
+- __ZN25CLMicroLocationLoiManager23didRemoveGeofenceWithIdEP8NSStringP7NSError
+- __ZN25CLMicroLocationLoiManager23handleRelatedLoisForLoiEP7NSArrayP7NSError
+- __ZN25CLMicroLocationLoiManager28handleFetchedPlaceInferencesEP7NSArrayIP17_CLPlaceInferenceEP7NSError
+- __ZN25CLMicroLocationLoiManager36didCompleteSettingGeofenceAtLocationEP10CLLocationN5boost5uuids4uuidEP7NSError
+- __ZN25CLMicroLocationLoiManager41handleFetchedLocationOfInterestAtLocationEP18CLMicroLocationLoiP10CLLocationP7NSError
+- __ZThn8_N25CLMicroLocationLoiManager18handleGeofenceListEP7NSArrayIP23CLMicroLocationGeofenceEP7NSError
+- __ZThn8_N25CLMicroLocationLoiManager20handleLocationUpdateEP10CLLocationP7NSError
+- __ZThn8_N25CLMicroLocationLoiManager23didRemoveGeofenceWithIdEP8NSStringP7NSError
+- __ZThn8_N25CLMicroLocationLoiManager23handleRelatedLoisForLoiEP7NSArrayP7NSError
+- __ZThn8_N25CLMicroLocationLoiManager28handleFetchedPlaceInferencesEP7NSArrayIP17_CLPlaceInferenceEP7NSError
+- __ZThn8_N25CLMicroLocationLoiManager36didCompleteSettingGeofenceAtLocationEP10CLLocationN5boost5uuids4uuidEP7NSError
+- __ZThn8_N25CLMicroLocationLoiManager41handleFetchedLocationOfInterestAtLocationEP18CLMicroLocationLoiP10CLLocationP7NSError
+- ___block_descriptor_72_ea8_32s40s48w_e5_v8?0l
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- _kCLErrorDomainPrivate
+
+```

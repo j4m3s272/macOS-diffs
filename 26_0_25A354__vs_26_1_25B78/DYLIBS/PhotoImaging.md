@@ -1,0 +1,1385 @@
+## PhotoImaging
+
+> `/System/Library/PrivateFrameworks/PhotoImaging.framework/Versions/A/PhotoImaging`
+
+```diff
+
+-801.43.240.0.0
+-  __TEXT.__text: 0x1c795c
+-  __TEXT.__auth_stubs: 0x1f60
++811.0.106.0.0
++  __TEXT.__text: 0x1c75cc
++  __TEXT.__auth_stubs: 0x1f50
+   __TEXT.__delay_helper: 0x158
+   __TEXT.__objc_methlist: 0x10cf8
+-  __TEXT.__const: 0x81cb
++  __TEXT.__const: 0x822b
+   __TEXT.__dlopen_cstrs: 0x23a
+   __TEXT.__swift5_typeref: 0xbb
+-  __TEXT.__cstring: 0x31aa4
++  __TEXT.__cstring: 0x31a97
+   __TEXT.__constg_swiftt: 0x50
+   __TEXT.__swift5_reflstr: 0x6d
+   __TEXT.__swift5_fieldmd: 0x74
+   __TEXT.__swift5_builtin: 0x14
+   __TEXT.__swift5_mpenum: 0x8
+-  __TEXT.__oslogstring: 0x57be
++  __TEXT.__oslogstring: 0x58d3
+   __TEXT.__swift5_proto: 0x8
+   __TEXT.__swift5_types: 0x8
+   __TEXT.__swift_as_entry: 0x14
+   __TEXT.__swift_as_ret: 0x14
+-  __TEXT.__gcc_except_tab: 0x4580
++  __TEXT.__gcc_except_tab: 0x4588
+   __TEXT.__unwind_info: 0x3ef8
+   __TEXT.__eh_frame: 0x2d0
+   __TEXT.__objc_classname: 0x2b04
+-  __TEXT.__objc_methname: 0x283e4
++  __TEXT.__objc_methname: 0x28380
+   __TEXT.__objc_methtype: 0x42cc
+-  __TEXT.__objc_stubs: 0x1e420
++  __TEXT.__objc_stubs: 0x1e4a0
+   __DATA_CONST.__got: 0x1d40
+   __DATA_CONST.__const: 0x1050
+   __DATA_CONST.__objc_classlist: 0xba0
+   __DATA_CONST.__objc_catlist: 0x38
+   __DATA_CONST.__objc_protolist: 0x168
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x93b8
++  __DATA_CONST.__objc_selrefs: 0x93d0
+   __DATA_CONST.__objc_protorefs: 0x8
+   __DATA_CONST.__objc_superrefs: 0x560
+   __DATA_CONST.__objc_arraydata: 0x7638
+-  __AUTH_CONST.__auth_got: 0xfc8
++  __AUTH_CONST.__auth_got: 0xfc0
+   __AUTH_CONST.__auth_ptr: 0xe0
+-  __AUTH_CONST.__const: 0x6568
+-  __AUTH_CONST.__cfstring: 0x14b80
++  __AUTH_CONST.__const: 0x6598
++  __AUTH_CONST.__cfstring: 0x14c00
+   __AUTH_CONST.__objc_const: 0x1f5c8
+   __AUTH_CONST.__objc_intobj: 0xa98
+   __AUTH_CONST.__objc_doubleobj: 0x950
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: DA262A0E-FA93-322D-BF3B-F5369A6799FA
+-  Functions: 6664
+-  Symbols:   17046
++  UUID: C8CDB8A3-45C4-31A8-A607-B8E5090F5DFE
++  Functions: 6666
++  Symbols:   17052
+   CStrings:  0
+ 
+Symbols:
++ +[PISegmentation _upgradeWallpaperAtURL:existingEditConfiguration:exportToURL:options:completion:]
++ +[PISegmentationLoader loadSpatialPhotoForSegmentationItem:asset:completion:]
++ -[PIParallaxCompoundLayerStackRequest _addChildRequest:]
++ -[PIParallaxLayerStackRequest headroomDisabled]
++ -[PIParallaxLayerStackRequest setHeadroomDisabled:]
++ GCC_except_table1515
++ GCC_except_table1603
++ GCC_except_table1722
++ GCC_except_table1734
++ GCC_except_table1740
++ GCC_except_table1750
++ GCC_except_table1757
++ GCC_except_table1767
++ GCC_except_table1846
++ GCC_except_table1886
++ GCC_except_table1913
++ GCC_except_table1920
++ GCC_except_table1940
++ GCC_except_table1945
++ GCC_except_table1961
++ GCC_except_table2154
++ GCC_except_table2442
++ GCC_except_table2450
++ GCC_except_table2482
++ GCC_except_table2486
++ GCC_except_table2488
++ GCC_except_table2491
++ GCC_except_table2493
++ GCC_except_table2495
++ GCC_except_table2502
++ GCC_except_table2507
++ GCC_except_table2516
++ GCC_except_table2579
++ GCC_except_table2644
++ GCC_except_table2741
++ GCC_except_table2783
++ GCC_except_table2791
++ GCC_except_table2842
++ GCC_except_table3013
++ GCC_except_table3049
++ GCC_except_table3058
++ GCC_except_table3082
++ GCC_except_table3107
++ GCC_except_table3285
++ GCC_except_table3545
++ GCC_except_table3569
++ GCC_except_table3573
++ GCC_except_table3692
++ GCC_except_table3701
++ GCC_except_table3709
++ GCC_except_table3711
++ GCC_except_table3739
++ GCC_except_table3761
++ GCC_except_table3939
++ GCC_except_table3946
++ GCC_except_table3950
++ GCC_except_table3961
++ GCC_except_table3968
++ GCC_except_table4083
++ GCC_except_table4175
++ GCC_except_table4235
++ GCC_except_table4238
++ GCC_except_table4250
++ GCC_except_table4257
++ GCC_except_table4264
++ GCC_except_table4272
++ GCC_except_table4492
++ GCC_except_table4504
++ GCC_except_table4510
++ GCC_except_table4564
++ GCC_except_table4569
++ GCC_except_table4580
++ GCC_except_table4582
++ GCC_except_table4637
++ GCC_except_table4639
++ GCC_except_table4643
++ GCC_except_table4647
++ GCC_except_table4650
++ GCC_except_table4653
++ GCC_except_table4657
++ GCC_except_table4704
++ GCC_except_table4732
++ GCC_except_table4806
++ GCC_except_table5062
++ GCC_except_table5375
++ GCC_except_table5383
++ GCC_except_table5396
++ GCC_except_table5412
++ GCC_except_table5467
++ GCC_except_table5602
++ GCC_except_table5687
++ GCC_except_table5740
++ GCC_except_table5742
++ GCC_except_table5836
++ GCC_except_table5842
++ GCC_except_table5849
++ GCC_except_table5851
++ GCC_except_table5863
++ GCC_except_table5865
++ GCC_except_table5918
++ GCC_except_table5924
++ GCC_except_table5937
++ GCC_except_table5973
++ GCC_except_table5976
++ GCC_except_table5979
++ GCC_except_table6015
++ GCC_except_table6125
++ GCC_except_table6136
++ GCC_except_table6148
++ GCC_except_table6179
++ GCC_except_table6336
++ GCC_except_table6372
++ GCC_except_table6381
++ GCC_except_table6383
++ GCC_except_table6385
++ GCC_except_table6388
++ GCC_except_table6392
++ GCC_except_table6395
++ GCC_except_table6406
++ GCC_except_table6419
++ GCC_except_table6428
++ GCC_except_table6433
++ GCC_except_table6441
++ GCC_except_table6452
++ GCC_except_table6455
++ GCC_except_table6457
++ GCC_except_table6461
++ GCC_except_table6464
++ GCC_except_table6476
++ ImageHarmonizationKitLibraryCore.frameworkLibrary.21147
++ MediaAnalysisLibrary.20274
++ MediaAnalysisLibraryCore.frameworkLibrary.20285
++ MediaAnalysisLibraryCore.frameworkLibrary.27479
++ NUAssertLogger.10169
++ NUAssertLogger.10556
++ NUAssertLogger.10695
++ NUAssertLogger.10778
++ NUAssertLogger.11196
++ NUAssertLogger.11570
++ NUAssertLogger.11615
++ NUAssertLogger.12050
++ NUAssertLogger.12223
++ NUAssertLogger.12557
++ NUAssertLogger.12658
++ NUAssertLogger.12795
++ NUAssertLogger.13073
++ NUAssertLogger.13875
++ NUAssertLogger.14108
++ NUAssertLogger.14263
++ NUAssertLogger.15024
++ NUAssertLogger.15431
++ NUAssertLogger.15765
++ NUAssertLogger.15993
++ NUAssertLogger.16325
++ NUAssertLogger.16587
++ NUAssertLogger.17701
++ NUAssertLogger.17971
++ NUAssertLogger.18211
++ NUAssertLogger.18657
++ NUAssertLogger.19013
++ NUAssertLogger.19758
++ NUAssertLogger.19903
++ NUAssertLogger.20023
++ NUAssertLogger.20300
++ NUAssertLogger.20467
++ NUAssertLogger.21135
++ NUAssertLogger.21314
++ NUAssertLogger.21914
++ NUAssertLogger.22036
++ NUAssertLogger.22228
++ NUAssertLogger.22714
++ NUAssertLogger.23856
++ NUAssertLogger.24272
++ NUAssertLogger.24513
++ NUAssertLogger.25011
++ NUAssertLogger.25174
++ NUAssertLogger.25869
++ NUAssertLogger.26255
++ NUAssertLogger.26629
++ NUAssertLogger.26787
++ NUAssertLogger.27347
++ NUAssertLogger.27626
++ NUAssertLogger.27869
++ NUAssertLogger.28428
++ NUAssertLogger.28824
++ NUAssertLogger.29038
++ NUAssertLogger.29232
++ NUAssertLogger.29369
++ NUAssertLogger.29600
++ NUAssertLogger.29679
++ NUAssertLogger.29880
++ NUAssertLogger.4441
++ NUAssertLogger.4766
++ NUAssertLogger.4909
++ NUAssertLogger.5354
++ NUAssertLogger.5650
++ NUAssertLogger.5889
++ NUAssertLogger.6086
++ NUAssertLogger.6297
++ NUAssertLogger.6590
++ NUAssertLogger.6870
++ NUAssertLogger.7014
++ NUAssertLogger.7116
++ NUAssertLogger.7311
++ NUAssertLogger.7499
++ NUAssertLogger.7867
++ NUAssertLogger.8260
++ NUAssertLogger.8495
++ NUAssertLogger.8874
++ NUAssertLogger.9536
++ NUAssertLogger.9650
++ NUAssertLogger.9996
++ NULogger.11247
++ NULogger.13858
++ NULogger.15867
++ NULogger.24521
++ NULogger.25991
++ NULogger.27986
++ NULogger.4498
++ NURenderLogger.23181
++ OBJC_IVAR_$_PIParallaxLayerStackRequest._headroomDisabled
++ PhotosIntelligenceLibraryCore.frameworkLibrary.20980
++ _OUTLINED_FUNCTION_35
++ _ZL14NUAssertLoggerv.18862
++ _ZL14NUAssertLoggerv.20674
++ _ZL14NUAssertLoggerv.26836
++ _ZL14NUAssertLoggerv.27740
++ _ZL14NUAssertLoggerv.28648
++ __104-[PIInpaintMaskContext updateSubjectMaskBufferIfNeededForComposition:digest:completionQueue:completion:]_block_invoke.77
++ __44-[PISegmentationLoader _segment:completion:]_block_invoke.173
++ __44-[PISegmentationLoader _segment:completion:]_block_invoke.176
++ __45-[PISegmentationLoader _loadItem:completion:]_block_invoke.77
++ __45-[PISegmentationLoader _loadItem:completion:]_block_invoke.78
++ __45-[PISegmentationLoader _loadItem:completion:]_block_invoke.79
++ __45-[PISegmentationLoader _loadItem:completion:]_block_invoke.80
++ __45-[PISegmentationLoader _loadItem:completion:]_block_invoke.81
++ __45-[PISegmentationLoader _loadItem:completion:]_block_invoke.88
++ __48-[PISegmentationLoader _loadRegions:completion:]_block_invoke.208
++ __48-[PISegmentationLoader _loadRegions:completion:]_block_invoke.212
++ __48-[PISegmentationLoader _loadRegions:completion:]_block_invoke.215
++ __50-[PISegmentationLoader _analyzeColors:completion:]_block_invoke.187
++ __50-[PISegmentationLoader _analyzeColors:completion:]_block_invoke.188
++ __50-[PISegmentationLoader _analyzeColors:completion:]_block_invoke.189
++ __50-[PISegmentationLoader _analyzeColors:completion:]_block_invoke.190
++ __50-[PISegmentationLoader _performLayout:completion:]_block_invoke.219
++ __59-[PISegmentationLoader loadSegmentationItemWithCompletion:]_block_invoke.67
++ __62-[PISegmentationLoader _loadAssetResource:options:completion:]_block_invoke.111
++ __65-[PISegmentationLoader _loadSpatialPhoto:layoutGroup:completion:]_block_invoke.158
++ __65-[PISegmentationLoader _loadSpatialPhoto:layoutGroup:completion:]_block_invoke.159
++ __65-[PISegmentationLoader _loadSpatialPhoto:layoutGroup:completion:]_block_invoke.160
++ __65-[PISegmentationLoader _loadSpatialPhoto:layoutGroup:completion:]_block_invoke.161
++ __67-[PISegmentationLoader _loadSettlingEffect:layoutGroup:completion:]_block_invoke.130
++ __67-[PISegmentationLoader _loadSettlingEffect:layoutGroup:completion:]_block_invoke.132
++ __67-[PISegmentationLoader _loadSettlingEffect:layoutGroup:completion:]_block_invoke.135
++ __67-[PISegmentationLoader _loadSettlingEffect:layoutGroup:completion:]_block_invoke.139
++ __67-[PISegmentationLoader _loadSettlingEffect:layoutGroup:completion:]_block_invoke.146
++ __69-[PISegmentationLoader _loadSegmentationData:layoutGroup:completion:]_block_invoke.116
++ __69-[PISegmentationLoader _loadSegmentationData:layoutGroup:completion:]_block_invoke.117
++ __69-[PISegmentationLoader _loadSegmentationData:layoutGroup:completion:]_block_invoke.119
++ __69-[PISegmentationLoader _loadSegmentationData:layoutGroup:completion:]_block_invoke.120
++ __69-[PISegmentationLoader _loadSegmentationData:layoutGroup:completion:]_block_invoke.121
++ __88+[PIObjectRemoval createMaskContextForComposition:requestID:completionQueue:completion:]_block_invoke.172
++ __98+[PISegmentation _upgradeWallpaperAtURL:existingEditConfiguration:exportToURL:options:completion:]_block_invoke.168
++ __Block_byref_object_copy_.11277
++ __Block_byref_object_copy_.11692
++ __Block_byref_object_copy_.12107
++ __Block_byref_object_copy_.12919
++ __Block_byref_object_copy_.13110
++ __Block_byref_object_copy_.13851
++ __Block_byref_object_copy_.15271
++ __Block_byref_object_copy_.15444
++ __Block_byref_object_copy_.16040
++ __Block_byref_object_copy_.18062
++ __Block_byref_object_copy_.19845
++ __Block_byref_object_copy_.20701
++ __Block_byref_object_copy_.24536
++ __Block_byref_object_copy_.26283
++ __Block_byref_object_copy_.26856
++ __Block_byref_object_copy_.27449
++ __Block_byref_object_copy_.5370
++ __Block_byref_object_copy_.6588
++ __Block_byref_object_copy_.7525
++ __Block_byref_object_copy_.8306
++ __Block_byref_object_copy_.9572
++ __Block_byref_object_dispose_.11278
++ __Block_byref_object_dispose_.11693
++ __Block_byref_object_dispose_.12108
++ __Block_byref_object_dispose_.12920
++ __Block_byref_object_dispose_.13111
++ __Block_byref_object_dispose_.13852
++ __Block_byref_object_dispose_.15272
++ __Block_byref_object_dispose_.15445
++ __Block_byref_object_dispose_.16041
++ __Block_byref_object_dispose_.18063
++ __Block_byref_object_dispose_.19846
++ __Block_byref_object_dispose_.20702
++ __Block_byref_object_dispose_.24537
++ __Block_byref_object_dispose_.26284
++ __Block_byref_object_dispose_.26857
++ __Block_byref_object_dispose_.27450
++ __Block_byref_object_dispose_.5371
++ __Block_byref_object_dispose_.6589
++ __Block_byref_object_dispose_.7526
++ __Block_byref_object_dispose_.8307
++ __Block_byref_object_dispose_.9573
++ __ImageHarmonizationKitLibraryCore_block_invoke.21148
++ __MediaAnalysisLibraryCore_block_invoke.20286
++ __MediaAnalysisLibraryCore_block_invoke.27480
++ __NUAssertLogger_block_invoke.10012
++ __NUAssertLogger_block_invoke.10225
++ __NUAssertLogger_block_invoke.10344
++ __NUAssertLogger_block_invoke.10724
++ __NUAssertLogger_block_invoke.10847
++ __NUAssertLogger_block_invoke.11227
++ __NUAssertLogger_block_invoke.11589
++ __NUAssertLogger_block_invoke.11684
++ __NUAssertLogger_block_invoke.12072
++ __NUAssertLogger_block_invoke.12289
++ __NUAssertLogger_block_invoke.12573
++ __NUAssertLogger_block_invoke.12733
++ __NUAssertLogger_block_invoke.12826
++ __NUAssertLogger_block_invoke.12959
++ __NUAssertLogger_block_invoke.13098
++ __NUAssertLogger_block_invoke.13883
++ __NUAssertLogger_block_invoke.14127
++ __NUAssertLogger_block_invoke.14279
++ __NUAssertLogger_block_invoke.15040
++ __NUAssertLogger_block_invoke.15407
++ __NUAssertLogger_block_invoke.15814
++ __NUAssertLogger_block_invoke.16031
++ __NUAssertLogger_block_invoke.16344
++ __NUAssertLogger_block_invoke.16730
++ __NUAssertLogger_block_invoke.17740
++ __NUAssertLogger_block_invoke.18009
++ __NUAssertLogger_block_invoke.18235
++ __NUAssertLogger_block_invoke.18688
++ __NUAssertLogger_block_invoke.19034
++ __NUAssertLogger_block_invoke.19783
++ __NUAssertLogger_block_invoke.19953
++ __NUAssertLogger_block_invoke.20051
++ __NUAssertLogger_block_invoke.20316
++ __NUAssertLogger_block_invoke.20505
++ __NUAssertLogger_block_invoke.21171
++ __NUAssertLogger_block_invoke.21334
++ __NUAssertLogger_block_invoke.21953
++ __NUAssertLogger_block_invoke.22035
++ __NUAssertLogger_block_invoke.22240
++ __NUAssertLogger_block_invoke.22738
++ __NUAssertLogger_block_invoke.23878
++ __NUAssertLogger_block_invoke.24288
++ __NUAssertLogger_block_invoke.24527
++ __NUAssertLogger_block_invoke.25028
++ __NUAssertLogger_block_invoke.25187
++ __NUAssertLogger_block_invoke.25954
++ __NUAssertLogger_block_invoke.26308
++ __NUAssertLogger_block_invoke.26650
++ __NUAssertLogger_block_invoke.26810
++ __NUAssertLogger_block_invoke.27174
++ __NUAssertLogger_block_invoke.27305
++ __NUAssertLogger_block_invoke.27652
++ __NUAssertLogger_block_invoke.28024
++ __NUAssertLogger_block_invoke.28444
++ __NUAssertLogger_block_invoke.28852
++ __NUAssertLogger_block_invoke.29055
++ __NUAssertLogger_block_invoke.29250
++ __NUAssertLogger_block_invoke.29389
++ __NUAssertLogger_block_invoke.29621
++ __NUAssertLogger_block_invoke.29712
++ __NUAssertLogger_block_invoke.29879
++ __NUAssertLogger_block_invoke.4475
++ __NUAssertLogger_block_invoke.4784
++ __NUAssertLogger_block_invoke.4925
++ __NUAssertLogger_block_invoke.5369
++ __NUAssertLogger_block_invoke.5678
++ __NUAssertLogger_block_invoke.5949
++ __NUAssertLogger_block_invoke.6219
++ __NUAssertLogger_block_invoke.6338
++ __NUAssertLogger_block_invoke.6604
++ __NUAssertLogger_block_invoke.6906
++ __NUAssertLogger_block_invoke.7037
++ __NUAssertLogger_block_invoke.7144
++ __NUAssertLogger_block_invoke.7384
++ __NUAssertLogger_block_invoke.7511
++ __NUAssertLogger_block_invoke.7886
++ __NUAssertLogger_block_invoke.8233
++ __NUAssertLogger_block_invoke.8510
++ __NUAssertLogger_block_invoke.8914
++ __NUAssertLogger_block_invoke.9558
++ __NUAssertLogger_block_invoke.9684
++ __NULogger_block_invoke.10555
++ __NULogger_block_invoke.11193
++ __NULogger_block_invoke.11958
++ __NULogger_block_invoke.12066
++ __NULogger_block_invoke.12394
++ __NULogger_block_invoke.12820
++ __NULogger_block_invoke.13090
++ __NULogger_block_invoke.13763
++ __NULogger_block_invoke.15071
++ __NULogger_block_invoke.15513
++ __NULogger_block_invoke.15876
++ __NULogger_block_invoke.16358
++ __NULogger_block_invoke.17905
++ __NULogger_block_invoke.19879
++ __NULogger_block_invoke.20487
++ __NULogger_block_invoke.21023
++ __NULogger_block_invoke.21275
++ __NULogger_block_invoke.21943
++ __NULogger_block_invoke.22732
++ __NULogger_block_invoke.23739
++ __NULogger_block_invoke.24512
++ __NULogger_block_invoke.25997
++ __NULogger_block_invoke.26369
++ __NULogger_block_invoke.27419
++ __NULogger_block_invoke.27992
++ __NULogger_block_invoke.29905
++ __NULogger_block_invoke.29998
++ __NULogger_block_invoke.4501
++ __NULogger_block_invoke.4942
++ __NULogger_block_invoke.5441
++ __NULogger_block_invoke.5929
++ __NULogger_block_invoke.6118
++ __NULogger_block_invoke.6628
++ __NULogger_block_invoke.7559
++ __NULogger_block_invoke.8259
++ __NULogger_block_invoke.8654
++ __NULogger_block_invoke.9520
++ __NULogger_block_invoke.9749
++ __NURenderLogger_block_invoke.19939
++ __NURenderLogger_block_invoke.23210
++ __PFAssertFailHandler
++ __PhotosIntelligenceLibraryCore_block_invoke.20981
++ ___77+[PISegmentationLoader loadSpatialPhotoForSegmentationItem:asset:completion:]_block_invoke
++ ___98+[PISegmentation _upgradeWallpaperAtURL:existingEditConfiguration:exportToURL:options:completion:]_block_invoke
++ ___ZL14NUAssertLoggerv_block_invoke.18893
++ ___ZL14NUAssertLoggerv_block_invoke.20700
++ ___ZL14NUAssertLoggerv_block_invoke.26887
++ ___ZL14NUAssertLoggerv_block_invoke.27756
++ ___ZL14NUAssertLoggerv_block_invoke.28690
++ ___ZL8NULoggerv_block_invoke.27783
++ ___block_descriptor_48_e8_32s40bs_e17_v16?0"NSError"8l
++ ___block_descriptor_64_e8_32s40s48s_e85_"PFPosterEditConfiguration"24?0"PFWallpaperCompoundLayerStack"8"PFPosterLayout"16l
++ ___lightMapImageFromData_block_invoke.20099
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ __block_literal_global.100.17876
++ __block_literal_global.10009
++ __block_literal_global.101.14124
++ __block_literal_global.10222
++ __block_literal_global.10329
++ __block_literal_global.10721
++ __block_literal_global.10844
++ __block_literal_global.110.24638
++ __block_literal_global.112.29864
++ __block_literal_global.11330
++ __block_literal_global.11393
++ __block_literal_global.11586
++ __block_literal_global.116.28354
++ __block_literal_global.11681
++ __block_literal_global.118.23173
++ __block_literal_global.11953
++ __block_literal_global.12103
++ __block_literal_global.12172
++ __block_literal_global.122.28349
++ __block_literal_global.12286
++ __block_literal_global.12570
++ __block_literal_global.12730
++ __block_literal_global.128.26647
++ __block_literal_global.12810
++ __block_literal_global.12900
++ __block_literal_global.13363
++ __block_literal_global.13686
++ __block_literal_global.13861
++ __block_literal_global.140.17450
++ __block_literal_global.14209
++ __block_literal_global.14276
++ __block_literal_global.143.15873
++ __block_literal_global.143.28335
++ __block_literal_global.14714
++ __block_literal_global.15.6924
++ __block_literal_global.15037
++ __block_literal_global.151.17453
++ __block_literal_global.151.20483
++ __block_literal_global.15393
++ __block_literal_global.15811
++ __block_literal_global.16.12106
++ __block_literal_global.16034
++ __block_literal_global.16341
++ __block_literal_global.166.28321
++ __block_literal_global.16727
++ __block_literal_global.17692
++ __block_literal_global.177.17455
++ __block_literal_global.17737
++ __block_literal_global.17913
++ __block_literal_global.18.27152
++ __block_literal_global.18006
++ __block_literal_global.182.24269
++ __block_literal_global.18232
++ __block_literal_global.18328
++ __block_literal_global.184.28288
++ __block_literal_global.18502
++ __block_literal_global.18533
++ __block_literal_global.186.20313
++ __block_literal_global.18685
++ __block_literal_global.188.26884
++ __block_literal_global.18914
++ __block_literal_global.190.28265
++ __block_literal_global.19027
++ __block_literal_global.19045
++ __block_literal_global.192
++ __block_literal_global.195.23050
++ __block_literal_global.19655
++ __block_literal_global.198.26305
++ __block_literal_global.19827
++ __block_literal_global.199.19780
++ __block_literal_global.19971
++ __block_literal_global.20048
++ __block_literal_global.201.19872
++ __block_literal_global.20132
++ __block_literal_global.20321
++ __block_literal_global.20502
++ __block_literal_global.20697
++ __block_literal_global.208.29247
++ __block_literal_global.20883
++ __block_literal_global.20978
++ __block_literal_global.21019
++ __block_literal_global.21168
++ __block_literal_global.21566
++ __block_literal_global.21950
++ __block_literal_global.22020
++ __block_literal_global.22241
++ __block_literal_global.22437
++ __block_literal_global.22507
++ __block_literal_global.23223
++ __block_literal_global.23348
++ __block_literal_global.240.28441
++ __block_literal_global.24052
++ __block_literal_global.24641
++ __block_literal_global.249.25986
++ __block_literal_global.25025
++ __block_literal_global.25184
++ __block_literal_global.25951
++ __block_literal_global.26362
++ __block_literal_global.26532
++ __block_literal_global.26695
++ __block_literal_global.26799
++ __block_literal_global.26832
++ __block_literal_global.271.4932
++ __block_literal_global.27158
++ __block_literal_global.27290
++ __block_literal_global.275.10551
++ __block_literal_global.27649
++ __block_literal_global.27753
++ __block_literal_global.28.18940
++ __block_literal_global.28021
++ __block_literal_global.28463
++ __block_literal_global.28687
++ __block_literal_global.28849
++ __block_literal_global.29036
++ __block_literal_global.292.16028
++ __block_literal_global.29386
++ __block_literal_global.294.16045
++ __block_literal_global.29627
++ __block_literal_global.29790
++ __block_literal_global.29836
++ __block_literal_global.29988
++ __block_literal_global.322
++ __block_literal_global.324.13095
++ __block_literal_global.324.27392
++ __block_literal_global.33.8816
++ __block_literal_global.38.27121
++ __block_literal_global.41.12901
++ __block_literal_global.41.20324
++ __block_literal_global.43.6888
++ __block_literal_global.43.8808
++ __block_literal_global.4649
++ __block_literal_global.4777
++ __block_literal_global.48.8802
++ __block_literal_global.4922
++ __block_literal_global.50.29052
++ __block_literal_global.516
++ __block_literal_global.5362
++ __block_literal_global.54.29618
++ __block_literal_global.56.23169
++ __block_literal_global.56.26466
++ __block_literal_global.56.28400
++ __block_literal_global.5603
++ __block_literal_global.58.23167
++ __block_literal_global.5946
++ __block_literal_global.6264
++ __block_literal_global.63.20126
++ __block_literal_global.63.21926
++ __block_literal_global.642
++ __block_literal_global.644
++ __block_literal_global.6488
++ __block_literal_global.6641
++ __block_literal_global.6933
++ __block_literal_global.6946
++ __block_literal_global.697.24510
++ __block_literal_global.699
++ __block_literal_global.7034
++ __block_literal_global.71.28389
++ __block_literal_global.7141
++ __block_literal_global.7381
++ __block_literal_global.7618
++ __block_literal_global.7747
++ __block_literal_global.7883
++ __block_literal_global.81.22426
++ __block_literal_global.8336
++ __block_literal_global.834
++ __block_literal_global.8438
++ __block_literal_global.8650
++ __block_literal_global.8821
++ __block_literal_global.889
++ __block_literal_global.891
++ __block_literal_global.8911
++ __block_literal_global.9.13681
++ __block_literal_global.9045
++ __block_literal_global.91.20904
++ __block_literal_global.91.22417
++ __block_literal_global.93.12061
++ __block_literal_global.93.29709
++ __block_literal_global.95.17441
++ __block_literal_global.95.26807
++ __block_literal_global.9514
++ __block_literal_global.9742
++ __getMediaAnalysisResultAttributesKeySymbolLoc_block_invoke.20328
++ __getMediaAnalysisResultsKeySymbolLoc_block_invoke.20318
++ __getVCPMediaAnalysisServiceClass_block_invoke.20273
++ __getVCPMediaAnalysisServiceClass_block_invoke.27472
++ _objc_msgSend$_addChildRequest:
++ _objc_msgSend$_upgradeWallpaperAtURL:existingEditConfiguration:exportToURL:options:completion:
++ _objc_msgSend$additionalTitleLabelHeight
++ _objc_msgSend$headroomDisabled
++ _objc_msgSend$landscapeAdditionalTitleLabelHeight
++ _objc_msgSend$setAdditionalTitleLabelHeight:
++ _objc_msgSend$setLandscapeAdditionalTitleLabelHeight:
++ audit_stringImageHarmonizationKit.21162
++ audit_stringMediaAnalysis.20292
++ audit_stringMediaAnalysis.27491
++ colorBalanceKernels.colorBalanceKernels.26724
++ colorBalanceKernels.onceToken.26723
++ getMediaAnalysisResultAttributesKeySymbolLoc.ptr.20327
++ getMediaAnalysisResultsKey.20298
++ getMediaAnalysisResultsKeySymbolLoc.ptr.20317
++ getVCPMediaAnalysisServiceClass.20271
++ getVCPMediaAnalysisServiceClass.softClass.20272
++ getVCPMediaAnalysisServiceClass.softClass.27471
++ initialize.onceToken.13369
++ initialize.onceToken.23247
++ initialize.onceToken.24887
++ initialize.onceToken.26432
++ roiCallback_block_invoke.26802
++ s_log.13172
++ s_log.24508
++ s_log.26273
++ s_signpost.13173
++ s_signpost.24509
++ s_signpost.26274
+- +[PIParallaxSegmentationItem readImageBufferFromURL:error:]
+- +[PIParallaxSegmentationItem writeImageBuffer:toURL:error:]
+- +[PISegmentation _upgradeWallpaperAtURL:exportToURL:options:completion:]
+- -[PISegmentationLoader allowCachedLayoutConfigurationMismatch]
+- -[PISegmentationLoader setAllowCachedLayoutConfigurationMismatch:]
+- GCC_except_table1517
+- GCC_except_table1605
+- GCC_except_table1724
+- GCC_except_table1736
+- GCC_except_table1742
+- GCC_except_table1752
+- GCC_except_table1759
+- GCC_except_table1769
+- GCC_except_table1848
+- GCC_except_table1888
+- GCC_except_table1915
+- GCC_except_table1922
+- GCC_except_table1942
+- GCC_except_table1947
+- GCC_except_table1963
+- GCC_except_table2156
+- GCC_except_table2443
+- GCC_except_table2451
+- GCC_except_table2483
+- GCC_except_table2487
+- GCC_except_table2490
+- GCC_except_table2492
+- GCC_except_table2494
+- GCC_except_table2496
+- GCC_except_table2503
+- GCC_except_table2508
+- GCC_except_table2517
+- GCC_except_table2580
+- GCC_except_table2646
+- GCC_except_table2742
+- GCC_except_table2784
+- GCC_except_table2792
+- GCC_except_table2843
+- GCC_except_table3014
+- GCC_except_table3050
+- GCC_except_table3059
+- GCC_except_table3083
+- GCC_except_table3108
+- GCC_except_table3286
+- GCC_except_table3546
+- GCC_except_table3570
+- GCC_except_table3574
+- GCC_except_table3693
+- GCC_except_table3702
+- GCC_except_table3710
+- GCC_except_table3712
+- GCC_except_table3740
+- GCC_except_table3762
+- GCC_except_table3940
+- GCC_except_table3947
+- GCC_except_table3951
+- GCC_except_table3962
+- GCC_except_table3969
+- GCC_except_table4084
+- GCC_except_table4176
+- GCC_except_table4236
+- GCC_except_table4239
+- GCC_except_table4252
+- GCC_except_table4260
+- GCC_except_table4265
+- GCC_except_table4273
+- GCC_except_table4493
+- GCC_except_table4505
+- GCC_except_table4511
+- GCC_except_table4565
+- GCC_except_table4571
+- GCC_except_table4581
+- GCC_except_table4583
+- GCC_except_table4638
+- GCC_except_table4642
+- GCC_except_table4644
+- GCC_except_table4648
+- GCC_except_table4651
+- GCC_except_table4656
+- GCC_except_table4658
+- GCC_except_table4705
+- GCC_except_table4733
+- GCC_except_table4807
+- GCC_except_table5061
+- GCC_except_table5376
+- GCC_except_table5384
+- GCC_except_table5397
+- GCC_except_table5413
+- GCC_except_table5468
+- GCC_except_table5601
+- GCC_except_table5686
+- GCC_except_table5739
+- GCC_except_table5741
+- GCC_except_table5835
+- GCC_except_table5839
+- GCC_except_table5846
+- GCC_except_table5850
+- GCC_except_table5853
+- GCC_except_table5864
+- GCC_except_table5917
+- GCC_except_table5923
+- GCC_except_table5934
+- GCC_except_table5970
+- GCC_except_table5975
+- GCC_except_table5978
+- GCC_except_table6014
+- GCC_except_table6124
+- GCC_except_table6135
+- GCC_except_table6142
+- GCC_except_table6178
+- GCC_except_table6335
+- GCC_except_table6371
+- GCC_except_table6380
+- GCC_except_table6382
+- GCC_except_table6384
+- GCC_except_table6387
+- GCC_except_table6391
+- GCC_except_table6394
+- GCC_except_table6405
+- GCC_except_table6418
+- GCC_except_table6426
+- GCC_except_table6431
+- GCC_except_table6440
+- GCC_except_table6450
+- GCC_except_table6454
+- GCC_except_table6456
+- GCC_except_table6460
+- GCC_except_table6462
+- GCC_except_table6475
+- ImageHarmonizationKitLibraryCore.frameworkLibrary.21144
+- MediaAnalysisLibrary.20271
+- MediaAnalysisLibraryCore.frameworkLibrary.20282
+- MediaAnalysisLibraryCore.frameworkLibrary.27464
+- NUAssertLogger.10012
+- NUAssertLogger.10185
+- NUAssertLogger.10572
+- NUAssertLogger.10711
+- NUAssertLogger.10794
+- NUAssertLogger.11212
+- NUAssertLogger.11586
+- NUAssertLogger.11631
+- NUAssertLogger.12066
+- NUAssertLogger.12244
+- NUAssertLogger.12578
+- NUAssertLogger.12679
+- NUAssertLogger.12816
+- NUAssertLogger.13098
+- NUAssertLogger.13871
+- NUAssertLogger.14106
+- NUAssertLogger.14260
+- NUAssertLogger.15023
+- NUAssertLogger.15430
+- NUAssertLogger.15764
+- NUAssertLogger.15991
+- NUAssertLogger.16323
+- NUAssertLogger.16585
+- NUAssertLogger.17699
+- NUAssertLogger.17969
+- NUAssertLogger.18209
+- NUAssertLogger.18655
+- NUAssertLogger.19011
+- NUAssertLogger.19756
+- NUAssertLogger.19899
+- NUAssertLogger.20019
+- NUAssertLogger.20297
+- NUAssertLogger.20464
+- NUAssertLogger.21132
+- NUAssertLogger.21311
+- NUAssertLogger.21898
+- NUAssertLogger.22020
+- NUAssertLogger.22212
+- NUAssertLogger.22698
+- NUAssertLogger.23843
+- NUAssertLogger.24260
+- NUAssertLogger.24500
+- NUAssertLogger.24998
+- NUAssertLogger.25161
+- NUAssertLogger.25855
+- NUAssertLogger.26241
+- NUAssertLogger.26615
+- NUAssertLogger.26773
+- NUAssertLogger.27333
+- NUAssertLogger.27611
+- NUAssertLogger.27853
+- NUAssertLogger.28410
+- NUAssertLogger.28806
+- NUAssertLogger.29019
+- NUAssertLogger.29213
+- NUAssertLogger.29350
+- NUAssertLogger.29581
+- NUAssertLogger.29660
+- NUAssertLogger.29861
+- NUAssertLogger.4439
+- NUAssertLogger.4770
+- NUAssertLogger.4913
+- NUAssertLogger.5368
+- NUAssertLogger.5664
+- NUAssertLogger.5903
+- NUAssertLogger.6100
+- NUAssertLogger.6311
+- NUAssertLogger.6604
+- NUAssertLogger.6884
+- NUAssertLogger.7028
+- NUAssertLogger.7130
+- NUAssertLogger.7325
+- NUAssertLogger.7513
+- NUAssertLogger.7881
+- NUAssertLogger.8272
+- NUAssertLogger.8507
+- NUAssertLogger.8886
+- NUAssertLogger.9551
+- NUAssertLogger.9666
+- NULogger.11263
+- NULogger.13854
+- NULogger.15866
+- NULogger.24508
+- NULogger.25977
+- NULogger.27970
+- NULogger.4496
+- NURenderLogger.23168
+- OBJC_IVAR_$_PISegmentationLoader._allowCachedLayoutConfigurationMismatch
+- PhotosIntelligenceLibraryCore.frameworkLibrary.20977
+- _PFFigCreateCVPixelBufferFromURL
+- _PFFigEncodeCVPixelBufferToURL
+- _ZL14NUAssertLoggerv.18860
+- _ZL14NUAssertLoggerv.20671
+- _ZL14NUAssertLoggerv.26822
+- _ZL14NUAssertLoggerv.27725
+- _ZL14NUAssertLoggerv.28630
+- __104-[PIInpaintMaskContext updateSubjectMaskBufferIfNeededForComposition:digest:completionQueue:completion:]_block_invoke.69
+- __44-[PISegmentationLoader _segment:completion:]_block_invoke.179
+- __44-[PISegmentationLoader _segment:completion:]_block_invoke.182
+- __45-[PISegmentationLoader _loadItem:completion:]_block_invoke.83
+- __45-[PISegmentationLoader _loadItem:completion:]_block_invoke.84
+- __45-[PISegmentationLoader _loadItem:completion:]_block_invoke.85
+- __45-[PISegmentationLoader _loadItem:completion:]_block_invoke.86
+- __45-[PISegmentationLoader _loadItem:completion:]_block_invoke.87
+- __45-[PISegmentationLoader _loadItem:completion:]_block_invoke.94
+- __48-[PISegmentationLoader _loadRegions:completion:]_block_invoke.214
+- __48-[PISegmentationLoader _loadRegions:completion:]_block_invoke.218
+- __48-[PISegmentationLoader _loadRegions:completion:]_block_invoke.221
+- __50-[PISegmentationLoader _analyzeColors:completion:]_block_invoke.193
+- __50-[PISegmentationLoader _analyzeColors:completion:]_block_invoke.194
+- __50-[PISegmentationLoader _analyzeColors:completion:]_block_invoke.195
+- __50-[PISegmentationLoader _analyzeColors:completion:]_block_invoke.196
+- __50-[PISegmentationLoader _performLayout:completion:]_block_invoke.225
+- __59-[PISegmentationLoader loadSegmentationItemWithCompletion:]_block_invoke.73
+- __62-[PISegmentationLoader _loadAssetResource:options:completion:]_block_invoke.117
+- __65-[PISegmentationLoader _loadSpatialPhoto:layoutGroup:completion:]_block_invoke.164
+- __65-[PISegmentationLoader _loadSpatialPhoto:layoutGroup:completion:]_block_invoke.165
+- __65-[PISegmentationLoader _loadSpatialPhoto:layoutGroup:completion:]_block_invoke.166
+- __65-[PISegmentationLoader _loadSpatialPhoto:layoutGroup:completion:]_block_invoke.167
+- __67-[PISegmentationLoader _loadSettlingEffect:layoutGroup:completion:]_block_invoke.136
+- __67-[PISegmentationLoader _loadSettlingEffect:layoutGroup:completion:]_block_invoke.138
+- __67-[PISegmentationLoader _loadSettlingEffect:layoutGroup:completion:]_block_invoke.141
+- __67-[PISegmentationLoader _loadSettlingEffect:layoutGroup:completion:]_block_invoke.145
+- __67-[PISegmentationLoader _loadSettlingEffect:layoutGroup:completion:]_block_invoke.152
+- __69-[PISegmentationLoader _loadSegmentationData:layoutGroup:completion:]_block_invoke.123
+- __69-[PISegmentationLoader _loadSegmentationData:layoutGroup:completion:]_block_invoke.127
+- __69-[PISegmentationLoader _loadSegmentationData:layoutGroup:completion:]_block_invoke.128
+- __69-[PISegmentationLoader _loadSegmentationData:layoutGroup:completion:]_block_invoke.131
+- __69-[PISegmentationLoader _loadSegmentationData:layoutGroup:completion:]_block_invoke.132
+- __72+[PISegmentation _upgradeWallpaperAtURL:exportToURL:options:completion:]_block_invoke.169
+- __Block_byref_object_copy_.11293
+- __Block_byref_object_copy_.11708
+- __Block_byref_object_copy_.12123
+- __Block_byref_object_copy_.12940
+- __Block_byref_object_copy_.13133
+- __Block_byref_object_copy_.13847
+- __Block_byref_object_copy_.15270
+- __Block_byref_object_copy_.15443
+- __Block_byref_object_copy_.16038
+- __Block_byref_object_copy_.18060
+- __Block_byref_object_copy_.19843
+- __Block_byref_object_copy_.20698
+- __Block_byref_object_copy_.24523
+- __Block_byref_object_copy_.26269
+- __Block_byref_object_copy_.26842
+- __Block_byref_object_copy_.27435
+- __Block_byref_object_copy_.5384
+- __Block_byref_object_copy_.6602
+- __Block_byref_object_copy_.7539
+- __Block_byref_object_copy_.8318
+- __Block_byref_object_copy_.9589
+- __Block_byref_object_dispose_.11294
+- __Block_byref_object_dispose_.11709
+- __Block_byref_object_dispose_.12124
+- __Block_byref_object_dispose_.12941
+- __Block_byref_object_dispose_.13134
+- __Block_byref_object_dispose_.13848
+- __Block_byref_object_dispose_.15271
+- __Block_byref_object_dispose_.15444
+- __Block_byref_object_dispose_.16039
+- __Block_byref_object_dispose_.18061
+- __Block_byref_object_dispose_.19844
+- __Block_byref_object_dispose_.20699
+- __Block_byref_object_dispose_.24524
+- __Block_byref_object_dispose_.26270
+- __Block_byref_object_dispose_.26843
+- __Block_byref_object_dispose_.27436
+- __Block_byref_object_dispose_.5385
+- __Block_byref_object_dispose_.6603
+- __Block_byref_object_dispose_.7540
+- __Block_byref_object_dispose_.8319
+- __Block_byref_object_dispose_.9590
+- __ImageHarmonizationKitLibraryCore_block_invoke.21145
+- __MediaAnalysisLibraryCore_block_invoke.20283
+- __MediaAnalysisLibraryCore_block_invoke.27465
+- __NUAssertLogger_block_invoke.10028
+- __NUAssertLogger_block_invoke.10241
+- __NUAssertLogger_block_invoke.10360
+- __NUAssertLogger_block_invoke.10740
+- __NUAssertLogger_block_invoke.10863
+- __NUAssertLogger_block_invoke.11243
+- __NUAssertLogger_block_invoke.11605
+- __NUAssertLogger_block_invoke.11700
+- __NUAssertLogger_block_invoke.12088
+- __NUAssertLogger_block_invoke.12310
+- __NUAssertLogger_block_invoke.12594
+- __NUAssertLogger_block_invoke.12754
+- __NUAssertLogger_block_invoke.12847
+- __NUAssertLogger_block_invoke.12980
+- __NUAssertLogger_block_invoke.13121
+- __NUAssertLogger_block_invoke.13881
+- __NUAssertLogger_block_invoke.14125
+- __NUAssertLogger_block_invoke.14276
+- __NUAssertLogger_block_invoke.15039
+- __NUAssertLogger_block_invoke.15406
+- __NUAssertLogger_block_invoke.15813
+- __NUAssertLogger_block_invoke.16029
+- __NUAssertLogger_block_invoke.16342
+- __NUAssertLogger_block_invoke.16728
+- __NUAssertLogger_block_invoke.17738
+- __NUAssertLogger_block_invoke.18007
+- __NUAssertLogger_block_invoke.18233
+- __NUAssertLogger_block_invoke.18686
+- __NUAssertLogger_block_invoke.19032
+- __NUAssertLogger_block_invoke.19781
+- __NUAssertLogger_block_invoke.19949
+- __NUAssertLogger_block_invoke.20047
+- __NUAssertLogger_block_invoke.20313
+- __NUAssertLogger_block_invoke.20502
+- __NUAssertLogger_block_invoke.21168
+- __NUAssertLogger_block_invoke.21331
+- __NUAssertLogger_block_invoke.21937
+- __NUAssertLogger_block_invoke.22019
+- __NUAssertLogger_block_invoke.22224
+- __NUAssertLogger_block_invoke.22722
+- __NUAssertLogger_block_invoke.23865
+- __NUAssertLogger_block_invoke.24276
+- __NUAssertLogger_block_invoke.24514
+- __NUAssertLogger_block_invoke.25015
+- __NUAssertLogger_block_invoke.25174
+- __NUAssertLogger_block_invoke.25940
+- __NUAssertLogger_block_invoke.26294
+- __NUAssertLogger_block_invoke.26636
+- __NUAssertLogger_block_invoke.26796
+- __NUAssertLogger_block_invoke.27160
+- __NUAssertLogger_block_invoke.27291
+- __NUAssertLogger_block_invoke.27637
+- __NUAssertLogger_block_invoke.28008
+- __NUAssertLogger_block_invoke.28426
+- __NUAssertLogger_block_invoke.28834
+- __NUAssertLogger_block_invoke.29036
+- __NUAssertLogger_block_invoke.29231
+- __NUAssertLogger_block_invoke.29370
+- __NUAssertLogger_block_invoke.29602
+- __NUAssertLogger_block_invoke.29693
+- __NUAssertLogger_block_invoke.29860
+- __NUAssertLogger_block_invoke.4473
+- __NUAssertLogger_block_invoke.4788
+- __NUAssertLogger_block_invoke.4929
+- __NUAssertLogger_block_invoke.5383
+- __NUAssertLogger_block_invoke.5692
+- __NUAssertLogger_block_invoke.5963
+- __NUAssertLogger_block_invoke.6233
+- __NUAssertLogger_block_invoke.6352
+- __NUAssertLogger_block_invoke.6618
+- __NUAssertLogger_block_invoke.6920
+- __NUAssertLogger_block_invoke.7051
+- __NUAssertLogger_block_invoke.7158
+- __NUAssertLogger_block_invoke.7398
+- __NUAssertLogger_block_invoke.7525
+- __NUAssertLogger_block_invoke.7900
+- __NUAssertLogger_block_invoke.8247
+- __NUAssertLogger_block_invoke.8522
+- __NUAssertLogger_block_invoke.8926
+- __NUAssertLogger_block_invoke.9575
+- __NUAssertLogger_block_invoke.9700
+- __NULogger_block_invoke.10571
+- __NULogger_block_invoke.11209
+- __NULogger_block_invoke.11974
+- __NULogger_block_invoke.12082
+- __NULogger_block_invoke.12415
+- __NULogger_block_invoke.12841
+- __NULogger_block_invoke.13115
+- __NULogger_block_invoke.13755
+- __NULogger_block_invoke.15070
+- __NULogger_block_invoke.15512
+- __NULogger_block_invoke.15875
+- __NULogger_block_invoke.16356
+- __NULogger_block_invoke.17903
+- __NULogger_block_invoke.19875
+- __NULogger_block_invoke.20484
+- __NULogger_block_invoke.21020
+- __NULogger_block_invoke.21272
+- __NULogger_block_invoke.21927
+- __NULogger_block_invoke.22716
+- __NULogger_block_invoke.23726
+- __NULogger_block_invoke.24499
+- __NULogger_block_invoke.25983
+- __NULogger_block_invoke.26355
+- __NULogger_block_invoke.27404
+- __NULogger_block_invoke.27976
+- __NULogger_block_invoke.29886
+- __NULogger_block_invoke.29979
+- __NULogger_block_invoke.4499
+- __NULogger_block_invoke.4946
+- __NULogger_block_invoke.5455
+- __NULogger_block_invoke.5943
+- __NULogger_block_invoke.6132
+- __NULogger_block_invoke.6642
+- __NULogger_block_invoke.7573
+- __NULogger_block_invoke.8271
+- __NULogger_block_invoke.8666
+- __NULogger_block_invoke.9535
+- __NULogger_block_invoke.9765
+- __NURenderLogger_block_invoke.19935
+- __NURenderLogger_block_invoke.23197
+- __PhotosIntelligenceLibraryCore_block_invoke.20978
+- ___72+[PISegmentation _upgradeWallpaperAtURL:exportToURL:options:completion:]_block_invoke
+- ___88+[PIObjectRemoval createMaskContextForComposition:requestID:completionQueue:completion:]_block_invoke_5
+- ___ZL14NUAssertLoggerv_block_invoke.18891
+- ___ZL14NUAssertLoggerv_block_invoke.20697
+- ___ZL14NUAssertLoggerv_block_invoke.26873
+- ___ZL14NUAssertLoggerv_block_invoke.27741
+- ___ZL14NUAssertLoggerv_block_invoke.28672
+- ___ZL8NULoggerv_block_invoke.27768
+- ___block_descriptor_56_e8_32s40s_e85_"PFPosterEditConfiguration"24?0"PFWallpaperCompoundLayerStack"8"PFPosterLayout"16l
+- ___lightMapImageFromData_block_invoke.20095
+- ___swift_instantiateConcreteTypeFromMangledName
+- __block_literal_global.100.17874
+- __block_literal_global.10025
+- __block_literal_global.101.14122
+- __block_literal_global.10238
+- __block_literal_global.10345
+- __block_literal_global.10737
+- __block_literal_global.10860
+- __block_literal_global.112.29845
+- __block_literal_global.11346
+- __block_literal_global.11409
+- __block_literal_global.116.24624
+- __block_literal_global.116.28336
+- __block_literal_global.11602
+- __block_literal_global.11697
+- __block_literal_global.118.23160
+- __block_literal_global.11969
+- __block_literal_global.12119
+- __block_literal_global.12188
+- __block_literal_global.122.28331
+- __block_literal_global.12307
+- __block_literal_global.12591
+- __block_literal_global.12751
+- __block_literal_global.128.26633
+- __block_literal_global.12831
+- __block_literal_global.12921
+- __block_literal_global.13365
+- __block_literal_global.13687
+- __block_literal_global.13857
+- __block_literal_global.140.17448
+- __block_literal_global.14206
+- __block_literal_global.14273
+- __block_literal_global.143.15872
+- __block_literal_global.143.28317
+- __block_literal_global.14712
+- __block_literal_global.15.6938
+- __block_literal_global.15036
+- __block_literal_global.151.17451
+- __block_literal_global.151.20480
+- __block_literal_global.15392
+- __block_literal_global.15810
+- __block_literal_global.16.12122
+- __block_literal_global.16032
+- __block_literal_global.16339
+- __block_literal_global.166.28303
+- __block_literal_global.16725
+- __block_literal_global.17690
+- __block_literal_global.177.17453
+- __block_literal_global.17735
+- __block_literal_global.17911
+- __block_literal_global.18.27138
+- __block_literal_global.18004
+- __block_literal_global.182.24257
+- __block_literal_global.18230
+- __block_literal_global.18326
+- __block_literal_global.184.28270
+- __block_literal_global.18500
+- __block_literal_global.18531
+- __block_literal_global.186.20310
+- __block_literal_global.18683
+- __block_literal_global.188.26870
+- __block_literal_global.189.9572
+- __block_literal_global.18912
+- __block_literal_global.19025
+- __block_literal_global.19043
+- __block_literal_global.191.9531
+- __block_literal_global.193.13218
+- __block_literal_global.195.23036
+- __block_literal_global.19653
+- __block_literal_global.198.26291
+- __block_literal_global.19825
+- __block_literal_global.199.19778
+- __block_literal_global.19967
+- __block_literal_global.20044
+- __block_literal_global.20128
+- __block_literal_global.20318
+- __block_literal_global.20499
+- __block_literal_global.20694
+- __block_literal_global.208.29228
+- __block_literal_global.20880
+- __block_literal_global.20975
+- __block_literal_global.21016
+- __block_literal_global.21165
+- __block_literal_global.21563
+- __block_literal_global.21934
+- __block_literal_global.22004
+- __block_literal_global.22225
+- __block_literal_global.22421
+- __block_literal_global.22491
+- __block_literal_global.23210
+- __block_literal_global.23335
+- __block_literal_global.240.28423
+- __block_literal_global.24039
+- __block_literal_global.24627
+- __block_literal_global.249.25972
+- __block_literal_global.25012
+- __block_literal_global.25171
+- __block_literal_global.25937
+- __block_literal_global.26348
+- __block_literal_global.26518
+- __block_literal_global.26681
+- __block_literal_global.26785
+- __block_literal_global.26818
+- __block_literal_global.271.4936
+- __block_literal_global.27144
+- __block_literal_global.27276
+- __block_literal_global.275.10567
+- __block_literal_global.27634
+- __block_literal_global.27738
+- __block_literal_global.28.18938
+- __block_literal_global.28005
+- __block_literal_global.28445
+- __block_literal_global.28669
+- __block_literal_global.28831
+- __block_literal_global.29017
+- __block_literal_global.292.16026
+- __block_literal_global.29367
+- __block_literal_global.294.16043
+- __block_literal_global.29608
+- __block_literal_global.29771
+- __block_literal_global.29817
+- __block_literal_global.29969
+- __block_literal_global.314
+- __block_literal_global.316.14719
+- __block_literal_global.324.27377
+- __block_literal_global.33.8828
+- __block_literal_global.38.27107
+- __block_literal_global.41.12922
+- __block_literal_global.41.20321
+- __block_literal_global.43.6902
+- __block_literal_global.43.8820
+- __block_literal_global.4652
+- __block_literal_global.4781
+- __block_literal_global.48.8814
+- __block_literal_global.4926
+- __block_literal_global.50.29033
+- __block_literal_global.518
+- __block_literal_global.5376
+- __block_literal_global.54.29599
+- __block_literal_global.56.23156
+- __block_literal_global.56.26452
+- __block_literal_global.56.28382
+- __block_literal_global.5617
+- __block_literal_global.58.23154
+- __block_literal_global.5960
+- __block_literal_global.6278
+- __block_literal_global.63.20122
+- __block_literal_global.63.21910
+- __block_literal_global.637
+- __block_literal_global.639
+- __block_literal_global.6502
+- __block_literal_global.6655
+- __block_literal_global.693
+- __block_literal_global.6947
+- __block_literal_global.695
+- __block_literal_global.6960
+- __block_literal_global.7048
+- __block_literal_global.71.28371
+- __block_literal_global.7155
+- __block_literal_global.7395
+- __block_literal_global.7632
+- __block_literal_global.7761
+- __block_literal_global.7897
+- __block_literal_global.81.22410
+- __block_literal_global.8348
+- __block_literal_global.839
+- __block_literal_global.8450
+- __block_literal_global.8662
+- __block_literal_global.8833
+- __block_literal_global.8923
+- __block_literal_global.894
+- __block_literal_global.896
+- __block_literal_global.9.13682
+- __block_literal_global.9057
+- __block_literal_global.91.20901
+- __block_literal_global.91.22401
+- __block_literal_global.93.12077
+- __block_literal_global.93.29690
+- __block_literal_global.95.17439
+- __block_literal_global.95.26793
+- __block_literal_global.9527
+- __block_literal_global.9758
+- __getMediaAnalysisResultAttributesKeySymbolLoc_block_invoke.20325
+- __getMediaAnalysisResultsKeySymbolLoc_block_invoke.20315
+- __getVCPMediaAnalysisServiceClass_block_invoke.20270
+- __getVCPMediaAnalysisServiceClass_block_invoke.27457
+- _objc_msgSend$_upgradeWallpaperAtURL:exportToURL:options:completion:
+- _objc_msgSend$allowCachedLayoutConfigurationMismatch
+- _objc_msgSend$effectiveMatteInspectionRectForClassification:havePetFaces:sourceAcceptableCropRectNormalized:sourceFaceAreaRectNormalized:sourcePreferredRectNormalized:originalMatteRectDenormalized:
+- audit_stringImageHarmonizationKit.21159
+- audit_stringMediaAnalysis.20289
+- audit_stringMediaAnalysis.27476
+- colorBalanceKernels.colorBalanceKernels.26710
+- colorBalanceKernels.onceToken.26709
+- getMediaAnalysisResultAttributesKeySymbolLoc.ptr.20324
+- getMediaAnalysisResultsKey.20295
+- getMediaAnalysisResultsKeySymbolLoc.ptr.20314
+- getVCPMediaAnalysisServiceClass.20268
+- getVCPMediaAnalysisServiceClass.softClass.20269
+- getVCPMediaAnalysisServiceClass.softClass.27456
+- initialize.onceToken.13371
+- initialize.onceToken.23234
+- initialize.onceToken.24868
+- initialize.onceToken.26418
+- roiCallback_block_invoke.26788
+- s_log.13186
+- s_log.24496
+- s_log.26259
+- s_signpost.13187
+- s_signpost.24497
+- s_signpost.26260
+
+```

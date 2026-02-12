@@ -1,0 +1,433 @@
+## CoreSpeechFoundation
+
+> `/System/Library/PrivateFrameworks/CoreSpeechFoundation.framework/Versions/A/CoreSpeechFoundation`
+
+```diff
+
+-3505.25.1.0.0
+-  __TEXT.__text: 0xc5680
++3510.3.1.0.0
++  __TEXT.__text: 0xc56d4
+   __TEXT.__auth_stubs: 0x1d00
+   __TEXT.__objc_methlist: 0xc428
+   __TEXT.__const: 0x868
+
+   __TEXT.__eh_frame: 0xe0
+   __TEXT.__objc_classname: 0x1c1c
+   __TEXT.__objc_methname: 0x201c8
+-  __TEXT.__objc_methtype: 0x4310
++  __TEXT.__objc_methtype: 0x4334
+   __TEXT.__objc_stubs: 0x10300
+   __DATA_CONST.__got: 0xbd8
+   __DATA_CONST.__const: 0xf10
+
+   __DATA_CONST.__objc_superrefs: 0x508
+   __DATA_CONST.__objc_arraydata: 0x1b0
+   __AUTH_CONST.__auth_got: 0xe98
+-  __AUTH_CONST.__auth_ptr: 0x60
++  __AUTH_CONST.__auth_ptr: 0x68
+   __AUTH_CONST.__const: 0x3610
+   __AUTH_CONST.__cfstring: 0x8c00
+   __AUTH_CONST.__objc_const: 0x13300
+
+   __AUTH.__objc_data: 0x18e8
+   __DATA.__objc_ivar: 0xcb0
+   __DATA.__data: 0x1360
+-  __DATA.__bss: 0x8e0
++  __DATA.__bss: 0x8d8
+   __DATA_DIRTY.__objc_data: 0x2d30
+   __DATA_DIRTY.__data: 0x2f8
+-  __DATA_DIRTY.__bss: 0x418
++  __DATA_DIRTY.__bss: 0x420
+   __DATA_DIRTY.__common: 0x68
+   - /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+   - /System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 1970010E-F208-3452-801A-AAAA81E81EB2
++  UUID: 182FB995-59B3-326C-A354-6BA975339D63
+   Functions: 4823
+-  Symbols:   11508
++  Symbols:   11509
+   CStrings:  0
+ 
+Symbols:
++ AudioConverterFillComplexBuffer_BlockInvoke.7155
++ __50-[CSUAFDownloadMonitor _startMonitoringWithQueue:]_block_invoke.293
++ __64-[CSUAFAssetManagerBase _mapVoiceTriggerAsset:asset:completion:]_block_invoke.344
++ __64-[CSUAFAssetManagerBase _mapVoiceTriggerAsset:asset:completion:]_block_invoke.345
++ __64-[CSUAFAssetManagerBase _mapVoiceTriggerAsset:asset:completion:]_block_invoke_2.346
++ __86-[CSUAFAssetManagerBase _retryMappingAssetToExclaveKit:assetName:assetSet:completion:]_block_invoke.339
++ __Block_byref_object_copy_.12291
++ __Block_byref_object_copy_.12698
++ __Block_byref_object_copy_.13011
++ __Block_byref_object_copy_.13264
++ __Block_byref_object_copy_.13759
++ __Block_byref_object_copy_.14302
++ __Block_byref_object_copy_.14431
++ __Block_byref_object_copy_.1518
++ __Block_byref_object_copy_.15250
++ __Block_byref_object_copy_.2378
++ __Block_byref_object_copy_.2789
++ __Block_byref_object_copy_.4776
++ __Block_byref_object_copy_.4972
++ __Block_byref_object_copy_.5742
++ __Block_byref_object_copy_.6141
++ __Block_byref_object_copy_.7607
++ __Block_byref_object_copy_.7849
++ __Block_byref_object_copy_.8273
++ __Block_byref_object_copy_.9061
++ __Block_byref_object_dispose_.12292
++ __Block_byref_object_dispose_.12699
++ __Block_byref_object_dispose_.13012
++ __Block_byref_object_dispose_.13265
++ __Block_byref_object_dispose_.13760
++ __Block_byref_object_dispose_.14303
++ __Block_byref_object_dispose_.14432
++ __Block_byref_object_dispose_.1519
++ __Block_byref_object_dispose_.15251
++ __Block_byref_object_dispose_.2379
++ __Block_byref_object_dispose_.2790
++ __Block_byref_object_dispose_.4777
++ __Block_byref_object_dispose_.4973
++ __Block_byref_object_dispose_.5743
++ __Block_byref_object_dispose_.6142
++ __Block_byref_object_dispose_.7608
++ __Block_byref_object_dispose_.7850
++ __Block_byref_object_dispose_.8274
++ __Block_byref_object_dispose_.9062
++ ___chkstk_darwin
++ __block_literal_global.10046
++ __block_literal_global.10923
++ __block_literal_global.11134
++ __block_literal_global.1114
++ __block_literal_global.11287
++ __block_literal_global.11417
++ __block_literal_global.11454
++ __block_literal_global.12337
++ __block_literal_global.1246
++ __block_literal_global.12823
++ __block_literal_global.13115
++ __block_literal_global.13358
++ __block_literal_global.13664
++ __block_literal_global.14047
++ __block_literal_global.14178
++ __block_literal_global.14326
++ __block_literal_global.14629
++ __block_literal_global.1465
++ __block_literal_global.14717
++ __block_literal_global.15037
++ __block_literal_global.15276
++ __block_literal_global.1537
++ __block_literal_global.1660
++ __block_literal_global.1691
++ __block_literal_global.1720
++ __block_literal_global.1766
++ __block_literal_global.1834
++ __block_literal_global.20.12809
++ __block_literal_global.2396
++ __block_literal_global.2483
++ __block_literal_global.2539
++ __block_literal_global.2731
++ __block_literal_global.2807
++ __block_literal_global.2920
++ __block_literal_global.2964
++ __block_literal_global.3001
++ __block_literal_global.4805
++ __block_literal_global.4940
++ __block_literal_global.4991
++ __block_literal_global.5509
++ __block_literal_global.5592
++ __block_literal_global.6350
++ __block_literal_global.6496
++ __block_literal_global.6563
++ __block_literal_global.6618
++ __block_literal_global.67.7350
++ __block_literal_global.6736
++ __block_literal_global.6754
++ __block_literal_global.6916
++ __block_literal_global.6981
++ __block_literal_global.7084
++ __block_literal_global.7120
++ __block_literal_global.7407
++ __block_literal_global.8060
++ __block_literal_global.8101
++ __block_literal_global.8157
++ __block_literal_global.8474
++ __block_literal_global.8587
++ __block_literal_global.8613
++ __block_literal_global.8764
++ __block_literal_global.8835
++ __block_literal_global.9094
++ __block_literal_global.9400
++ __block_literal_global.9526
++ __block_literal_global.9638
++ __block_literal_global.9950
++ sharedHandler.onceToken.12336
++ sharedHandler.sharedHandler.12338
++ sharedInstance._sharedInstance.10047
++ sharedInstance._sharedInstance.10924
++ sharedInstance._sharedInstance.1115
++ sharedInstance._sharedInstance.11455
++ sharedInstance._sharedInstance.14179
++ sharedInstance._sharedInstance.14630
++ sharedInstance._sharedInstance.14718
++ sharedInstance._sharedInstance.4941
++ sharedInstance._sharedInstance.5510
++ sharedInstance._sharedInstance.6351
++ sharedInstance._sharedInstance.7085
++ sharedInstance._sharedInstance.7408
++ sharedInstance.onceToken.10045
++ sharedInstance.onceToken.10922
++ sharedInstance.onceToken.1113
++ sharedInstance.onceToken.11133
++ sharedInstance.onceToken.11453
++ sharedInstance.onceToken.13114
++ sharedInstance.onceToken.14177
++ sharedInstance.onceToken.14628
++ sharedInstance.onceToken.1464
++ sharedInstance.onceToken.14716
++ sharedInstance.onceToken.15036
++ sharedInstance.onceToken.15275
++ sharedInstance.onceToken.1690
++ sharedInstance.onceToken.1765
++ sharedInstance.onceToken.1833
++ sharedInstance.onceToken.2482
++ sharedInstance.onceToken.2538
++ sharedInstance.onceToken.2806
++ sharedInstance.onceToken.4804
++ sharedInstance.onceToken.4939
++ sharedInstance.onceToken.4990
++ sharedInstance.onceToken.5508
++ sharedInstance.onceToken.6349
++ sharedInstance.onceToken.6495
++ sharedInstance.onceToken.6735
++ sharedInstance.onceToken.7083
++ sharedInstance.onceToken.7406
++ sharedInstance.onceToken.8100
++ sharedInstance.onceToken.8156
++ sharedInstance.onceToken.8473
++ sharedInstance.onceToken.8612
++ sharedInstance.onceToken.8834
++ sharedInstance.onceToken.9399
++ sharedInstance.onceToken.9525
++ sharedInstance.onceToken.9637
++ sharedInstance.sharedInstance.11135
++ sharedInstance.sharedInstance.13116
++ sharedInstance.sharedInstance.1466
++ sharedInstance.sharedInstance.15038
++ sharedInstance.sharedInstance.15277
++ sharedInstance.sharedInstance.2484
++ sharedInstance.sharedInstance.2540
++ sharedInstance.sharedInstance.2808
++ sharedInstance.sharedInstance.4992
++ sharedInstance.sharedInstance.6497
++ sharedInstance.sharedInstance.8102
++ sharedInstance.sharedInstance.8475
++ sharedInstance.sharedInstance.8614
++ sharedInstance.sharedInstance.8836
++ sharedInstance.sharedInstance.9527
++ sharedInstance.sharedInstance.9639
++ sharedInstance.sharedManager.6737
++ sharedInstance.sharedManager.8158
++ sharedLogger.onceToken.13663
++ sharedLogger.onceToken.2919
++ sharedLogger.onceToken.6562
++ sharedLogger.onceToken.6753
++ sharedLogger.shared.13665
++ sharedManager.onceToken.14325
++ sharedManager.sharedManager.14327
++ sharedMonitor.onceToken.5591
++ sharedMonitor.sharedMonitor.5593
++ sharedPreferences.onceToken.8586
+- AudioConverterFillComplexBuffer_BlockInvoke.7159
+- __50-[CSUAFDownloadMonitor _startMonitoringWithQueue:]_block_invoke.284
+- __64-[CSUAFAssetManagerBase _mapVoiceTriggerAsset:asset:completion:]_block_invoke.335
+- __64-[CSUAFAssetManagerBase _mapVoiceTriggerAsset:asset:completion:]_block_invoke.336
+- __64-[CSUAFAssetManagerBase _mapVoiceTriggerAsset:asset:completion:]_block_invoke_2.337
+- __86-[CSUAFAssetManagerBase _retryMappingAssetToExclaveKit:assetName:assetSet:completion:]_block_invoke.330
+- __Block_byref_object_copy_.12295
+- __Block_byref_object_copy_.12702
+- __Block_byref_object_copy_.13015
+- __Block_byref_object_copy_.13268
+- __Block_byref_object_copy_.13763
+- __Block_byref_object_copy_.14306
+- __Block_byref_object_copy_.14435
+- __Block_byref_object_copy_.1514
+- __Block_byref_object_copy_.15254
+- __Block_byref_object_copy_.2377
+- __Block_byref_object_copy_.2788
+- __Block_byref_object_copy_.4778
+- __Block_byref_object_copy_.4974
+- __Block_byref_object_copy_.5744
+- __Block_byref_object_copy_.6143
+- __Block_byref_object_copy_.7610
+- __Block_byref_object_copy_.7852
+- __Block_byref_object_copy_.8276
+- __Block_byref_object_copy_.9064
+- __Block_byref_object_dispose_.12296
+- __Block_byref_object_dispose_.12703
+- __Block_byref_object_dispose_.13016
+- __Block_byref_object_dispose_.13269
+- __Block_byref_object_dispose_.13764
+- __Block_byref_object_dispose_.14307
+- __Block_byref_object_dispose_.14436
+- __Block_byref_object_dispose_.1515
+- __Block_byref_object_dispose_.15255
+- __Block_byref_object_dispose_.2378
+- __Block_byref_object_dispose_.2789
+- __Block_byref_object_dispose_.4779
+- __Block_byref_object_dispose_.4975
+- __Block_byref_object_dispose_.5745
+- __Block_byref_object_dispose_.6144
+- __Block_byref_object_dispose_.7611
+- __Block_byref_object_dispose_.7853
+- __Block_byref_object_dispose_.8277
+- __Block_byref_object_dispose_.9065
+- __block_literal_global.10049
+- __block_literal_global.10925
+- __block_literal_global.1110
+- __block_literal_global.11136
+- __block_literal_global.11289
+- __block_literal_global.11419
+- __block_literal_global.11456
+- __block_literal_global.12341
+- __block_literal_global.1242
+- __block_literal_global.12827
+- __block_literal_global.13119
+- __block_literal_global.13362
+- __block_literal_global.13668
+- __block_literal_global.14051
+- __block_literal_global.14182
+- __block_literal_global.14330
+- __block_literal_global.1461
+- __block_literal_global.14633
+- __block_literal_global.14721
+- __block_literal_global.15041
+- __block_literal_global.15280
+- __block_literal_global.1533
+- __block_literal_global.1656
+- __block_literal_global.1687
+- __block_literal_global.1716
+- __block_literal_global.1762
+- __block_literal_global.1830
+- __block_literal_global.20.12813
+- __block_literal_global.2395
+- __block_literal_global.2482
+- __block_literal_global.2538
+- __block_literal_global.2730
+- __block_literal_global.2806
+- __block_literal_global.2919
+- __block_literal_global.2963
+- __block_literal_global.3000
+- __block_literal_global.4807
+- __block_literal_global.4942
+- __block_literal_global.4993
+- __block_literal_global.5511
+- __block_literal_global.5594
+- __block_literal_global.6352
+- __block_literal_global.6498
+- __block_literal_global.6565
+- __block_literal_global.6620
+- __block_literal_global.67.7354
+- __block_literal_global.6740
+- __block_literal_global.6758
+- __block_literal_global.6920
+- __block_literal_global.6985
+- __block_literal_global.7088
+- __block_literal_global.7124
+- __block_literal_global.7411
+- __block_literal_global.8063
+- __block_literal_global.8104
+- __block_literal_global.8160
+- __block_literal_global.8477
+- __block_literal_global.8590
+- __block_literal_global.8616
+- __block_literal_global.8767
+- __block_literal_global.8838
+- __block_literal_global.9097
+- __block_literal_global.9403
+- __block_literal_global.9529
+- __block_literal_global.9641
+- __block_literal_global.9953
+- sharedHandler.onceToken.12340
+- sharedHandler.sharedHandler.12342
+- sharedInstance._sharedInstance.10050
+- sharedInstance._sharedInstance.10926
+- sharedInstance._sharedInstance.1111
+- sharedInstance._sharedInstance.11457
+- sharedInstance._sharedInstance.14183
+- sharedInstance._sharedInstance.14634
+- sharedInstance._sharedInstance.14722
+- sharedInstance._sharedInstance.4943
+- sharedInstance._sharedInstance.5512
+- sharedInstance._sharedInstance.6353
+- sharedInstance._sharedInstance.7089
+- sharedInstance._sharedInstance.7412
+- sharedInstance.onceToken.10048
+- sharedInstance.onceToken.10924
+- sharedInstance.onceToken.1109
+- sharedInstance.onceToken.11135
+- sharedInstance.onceToken.11455
+- sharedInstance.onceToken.13118
+- sharedInstance.onceToken.14181
+- sharedInstance.onceToken.1460
+- sharedInstance.onceToken.14632
+- sharedInstance.onceToken.14720
+- sharedInstance.onceToken.15040
+- sharedInstance.onceToken.15279
+- sharedInstance.onceToken.1686
+- sharedInstance.onceToken.1761
+- sharedInstance.onceToken.1829
+- sharedInstance.onceToken.2481
+- sharedInstance.onceToken.2537
+- sharedInstance.onceToken.2805
+- sharedInstance.onceToken.4806
+- sharedInstance.onceToken.4941
+- sharedInstance.onceToken.4992
+- sharedInstance.onceToken.5510
+- sharedInstance.onceToken.6351
+- sharedInstance.onceToken.6497
+- sharedInstance.onceToken.6739
+- sharedInstance.onceToken.7087
+- sharedInstance.onceToken.7410
+- sharedInstance.onceToken.8103
+- sharedInstance.onceToken.8159
+- sharedInstance.onceToken.8476
+- sharedInstance.onceToken.8615
+- sharedInstance.onceToken.8837
+- sharedInstance.onceToken.9402
+- sharedInstance.onceToken.9528
+- sharedInstance.onceToken.9640
+- sharedInstance.sharedInstance.11137
+- sharedInstance.sharedInstance.13120
+- sharedInstance.sharedInstance.1462
+- sharedInstance.sharedInstance.15042
+- sharedInstance.sharedInstance.15281
+- sharedInstance.sharedInstance.2483
+- sharedInstance.sharedInstance.2539
+- sharedInstance.sharedInstance.2807
+- sharedInstance.sharedInstance.4994
+- sharedInstance.sharedInstance.6499
+- sharedInstance.sharedInstance.8105
+- sharedInstance.sharedInstance.8478
+- sharedInstance.sharedInstance.8617
+- sharedInstance.sharedInstance.8839
+- sharedInstance.sharedInstance.9530
+- sharedInstance.sharedInstance.9642
+- sharedInstance.sharedManager.6741
+- sharedInstance.sharedManager.8161
+- sharedLogger.onceToken.13667
+- sharedLogger.onceToken.2918
+- sharedLogger.onceToken.6564
+- sharedLogger.onceToken.6757
+- sharedLogger.shared.13669
+- sharedManager.onceToken.14329
+- sharedManager.sharedManager.14331
+- sharedMonitor.onceToken.5593
+- sharedMonitor.sharedMonitor.5595
+- sharedPreferences.onceToken.8589
+
+```

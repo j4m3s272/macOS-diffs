@@ -1,0 +1,41 @@
+## com.apple.driver.AppleAVD
+
+> `com.apple.driver.AppleAVD`
+
+```diff
+
+-906.0.0.0.0
++908.0.0.0.0
+   __TEXT.__os_log: 0x14d2f
+   __TEXT.__cstring: 0x5047
+-  __TEXT.__const: 0x9dc79
++  __TEXT.__const: 0x9dea9
+   __TEXT_EXEC.__text: 0x57480
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0x12dc
+
+   __DATA_CONST.__const: 0x3d00
+   __DATA_CONST.__kalloc_type: 0x2600
+   __DATA_CONST.__kalloc_var: 0xbe0
+-  UUID: 41AD9CE3-750C-3E0A-B4E4-6AFEE2CC7C0B
++  UUID: 06F33425-FC08-307F-BFED-B9A4E86BB21D
+   Functions: 1648
+   Symbols:   3939
+   CStrings:  0
+Symbols:
++ __ZZN18AppleAVDUserClient14allocateMemoryEP26_sAppleAVDAllocateMemoryInP27_sAppleAVDAllocateMemoryOutE21kalloc_type_view_3669
++ __ZZN18AppleAVDUserClient14allocateMemoryEP26_sAppleAVDAllocateMemoryInP27_sAppleAVDAllocateMemoryOutE21kalloc_type_view_3691
++ __ZZN18AppleAVDUserClient16deallocateMemoryEP28_sAppleAVDDeallocateMemoryInP29_sAppleAVDDeallocateMemoryOutE21kalloc_type_view_3758
++ __ZZN18AppleAVDUserClient30getBoundaryCompliantAllocationEP26_sAppleAVDAllocateMemoryInP27_sAppleAVDAllocateMemoryOutbE21kalloc_type_view_3806
++ __ZZN18AppleAVDUserClient30getBoundaryCompliantAllocationEP26_sAppleAVDAllocateMemoryInP27_sAppleAVDAllocateMemoryOutbE21kalloc_type_view_3817
++ __ZZN18AppleAVDUserClient30getBoundaryCompliantAllocationEP26_sAppleAVDAllocateMemoryInP27_sAppleAVDAllocateMemoryOutbE21kalloc_type_view_3854
++ __ZZN18AppleAVDUserClient32DeallocateUserClientKernelMemoryEvE21kalloc_type_view_4228
+- __ZZN18AppleAVDUserClient14allocateMemoryEP26_sAppleAVDAllocateMemoryInP27_sAppleAVDAllocateMemoryOutE21kalloc_type_view_3666
+- __ZZN18AppleAVDUserClient14allocateMemoryEP26_sAppleAVDAllocateMemoryInP27_sAppleAVDAllocateMemoryOutE21kalloc_type_view_3688
+- __ZZN18AppleAVDUserClient16deallocateMemoryEP28_sAppleAVDDeallocateMemoryInP29_sAppleAVDDeallocateMemoryOutE21kalloc_type_view_3755
+- __ZZN18AppleAVDUserClient30getBoundaryCompliantAllocationEP26_sAppleAVDAllocateMemoryInP27_sAppleAVDAllocateMemoryOutbE21kalloc_type_view_3803
+- __ZZN18AppleAVDUserClient30getBoundaryCompliantAllocationEP26_sAppleAVDAllocateMemoryInP27_sAppleAVDAllocateMemoryOutbE21kalloc_type_view_3814
+- __ZZN18AppleAVDUserClient30getBoundaryCompliantAllocationEP26_sAppleAVDAllocateMemoryInP27_sAppleAVDAllocateMemoryOutbE21kalloc_type_view_3851
+- __ZZN18AppleAVDUserClient32DeallocateUserClientKernelMemoryEvE21kalloc_type_view_4225
+
+```

@@ -1,0 +1,273 @@
+## com.apple.iokit.IO80211Family
+
+> `com.apple.iokit.IO80211Family`
+
+```diff
+
+-1525.88.0.0.0
+-  __TEXT.__os_log: 0x93b3
++1530.16.0.0.0
++  __TEXT.__os_log: 0x93eb
+   __TEXT.__const: 0x13108
+-  __TEXT.__cstring: 0x8fe04
+-  __TEXT_EXEC.__text: 0x26a85c
++  __TEXT.__cstring: 0x9065b
++  __TEXT_EXEC.__text: 0x26cf2c
+   __TEXT_EXEC.__auth_stubs: 0x0
+-  __DATA.__data: 0x56f0
++  __DATA.__data: 0x5748
+   __DATA.__common: 0x2408
+-  __DATA.__bss: 0x2808
+-  __DATA_CONST.__auth_got: 0x9f8
++  __DATA.__bss: 0x2810
++  __DATA_CONST.__auth_got: 0xa00
+   __DATA_CONST.__got: 0x150
+   __DATA_CONST.__auth_ptr: 0x20
+   __DATA_CONST.__mod_init_func: 0x538
+   __DATA_CONST.__mod_term_func: 0x538
+-  __DATA_CONST.__const: 0x38520
++  __DATA_CONST.__const: 0x38650
+   __DATA_CONST.__kalloc_type: 0x9c80
+   __DATA_CONST.__kalloc_var: 0x820
+-  UUID: 209DCF89-DEB7-3598-88DB-36BAD41AA2C4
+-  Functions: 12522
+-  Symbols:   19588
++  UUID: 39E7CD4B-A416-3BE7-92FA-A0EFBB0D8CED
++  Functions: 12555
++  Symbols:   19635
+   CStrings:  0
+ 
+Symbols:
++ .str.1282
++ .str.1283
++ .str.1284
++ .str.1865
++ .str.2132
++ .str.2137
++ .str.2263
++ .str.2265
++ .str.2272
++ .str.2316
++ .str.2317
++ .str.2363
++ .str.2364
++ .str.2365
++ .str.2366
++ .str.2371
++ .str.2372
++ .str.2373
++ .str.2374
++ .str.2490
++ .str.2582
++ .str.2597
++ .str.2598
++ .str.2599
++ .str.2627
++ .str.2628
++ .str.2629
++ .str.2630
++ .str.2631
++ .str.2632
++ .str.2687
++ .str.2688
++ .str.2689
++ .str.2690
++ .str.2691
++ .str.2692
++ .str.2693
++ .str.2694
++ .str.2695
++ .str.2696
++ .str.2697
++ .str.2698
++ .str.2699
++ .str.2700
++ .str.2701
++ .str.2891
++ .str.2895
++ __FUNCTION__._ZN21IO80211NANPeerManager25setNANRemoveMulticastPeerEP36apple80211_nan_remove_multicast_peer
++ __FUNCTION__._ZN22WCLDeviceConfiguration19setNbRangingSessionEbPKc
++ __FUNCTION__._ZN22WCLTrafficPatternAgent20setWifiCallingParamsEbPKc
++ __Z31apple80211getNB_RANGING_SESSIONP23IO80211SkywalkInterfaceP29apple80211_nb_ranging_session
++ __Z31apple80211setNB_RANGING_SESSIONP23IO80211SkywalkInterfaceP29apple80211_nb_ranging_session
++ __Z33apple80211getREAL_TIME_3PARTY_APPP23IO80211SkywalkInterfaceP31apple80211_real_time_3party_app
++ __Z33apple80211setREAL_TIME_3PARTY_APPP23IO80211SkywalkInterfaceP31apple80211_real_time_3party_app
++ __Z38apple80211getNAN_REMOVE_MULTICAST_PEERP23IO80211SkywalkInterfaceP36apple80211_nan_remove_multicast_peer
++ __Z38apple80211setNAN_REMOVE_MULTICAST_PEERP23IO80211SkywalkInterfaceP36apple80211_nan_remove_multicast_peer
++ __ZL21setNB_RANGING_SESSIONP17IO80211ControllerP23IO80211SkywalkInterfaceP20IO80211APIUserClientP13apple80211req
++ __ZL23setREAL_TIME_3PARTY_APPP17IO80211ControllerP23IO80211SkywalkInterfaceP20IO80211APIUserClientP13apple80211req
++ __ZL28setNAN_REMOVE_MULTICAST_PEERP17IO80211ControllerP23IO80211SkywalkInterfaceP20IO80211APIUserClientP13apple80211req
++ __ZN11CCLogStream14logEmergencyIfEyPKcz
++ __ZN11IO80211Peer38getPeerDataInActivityExceededThresholdEv
++ __ZN13WCLNetManager11steerToBandE5Bands
++ __ZN13WCLNetManager18removeBandChannelsEP18apple80211_reassocj
++ __ZN14IO80211NANPeer10setNewPeerEb
++ __ZN14WCL11axManager20setRealTime3PartyAppER20bulletinBoardMessage
++ __ZN14WCLRoamManager14nbRangingTimerEP18IO80211TimerSource
++ __ZN14WCLRoamManager19setNbRangingSessionEbPKc
++ __ZN14WCLRoamManager20setRealTime3PartyAppER20bulletinBoardMessage
++ __ZN14WCLRoamManager21setNB_RANGING_SESSIONER20bulletinBoardMessage
++ __ZN14WCLRoamManager26nbRangingSessionEvaluationEPKcb
++ __ZN18IO80211RoamProfile19setNbRangingSessionEb
++ __ZN19IO80211GASDefragFsm11coreCaptureEPv
++ __ZN21IO80211NANPeerManager25setNANRemoveMulticastPeerEP36apple80211_nan_remove_multicast_peer
++ __ZN22IO80211AWDLPeerManager23limitedSdbUseCaseToEnumEv
++ __ZN22IO80211AWDLPeerManager27limitedSdbChannelInfoToEnumEP18apple80211_channel
++ __ZN22IO80211AWDLPeerManager29limitedSdbUseCaseEnumToStringE22limitedSdbUseCaseEnums
++ __ZN22IO80211AWDLPeerManager38limitedSdbSubmitMetricstoCoreAnalyticsEv
++ __ZN22IO80211AWDLPeerManager39limitedSdbEnableSdbForRtgPeerExceptionsEP15IO80211AWDLPeer
++ __ZN22IO80211AWDLPeerManager40limitedSdbConvertChannelInfoEnumToStringE26limitedSdbChannelInfoEnums
++ __ZN22WCLDeviceConfiguration19getNbRangingSessionEv
++ __ZN22WCLDeviceConfiguration19setNbRangingSessionEbPKc
++ __ZN22WCLTrafficPatternAgent20setWifiCallingParamsEbPKc
++ __ZN25IO80211P2PDFSProxyManager14getDFSPChannelEv
++ __ZN25IO80211P2PSteeringManager49isSteeringSkippedDueToInsufficientPeersOrChannelsEv
++ __ZNK22WCLDeviceConfiguration16isAvoid2gMldLinkEv
++ __ZZN11IO80211Peer15clearCacheStateEvE21kalloc_type_view_1449
++ __ZZN11IO80211Peer15clearCacheStateEvE21kalloc_type_view_1454
++ __ZZN11IO80211Peer15clearCacheStateEvE21kalloc_type_view_1459
++ __ZZN11IO80211Peer20freeTxLatencyStorageEvE21kalloc_type_view_2679
++ __ZZN11IO80211Peer21allocTxLatencyStorageEvE21kalloc_type_view_2667
++ __ZZN11IO80211Peer21setStateForCachedPeerEvE21kalloc_type_view_1484
++ __ZZN11IO80211Peer21setStateForCachedPeerEvE21kalloc_type_view_1491
++ __ZZN11IO80211Peer21setStateForCachedPeerEvE21kalloc_type_view_1498
++ __ZZN11IO80211Peer4freeEvE20kalloc_type_view_705
++ __ZZN11IO80211Peer4freeEvE20kalloc_type_view_710
++ __ZZN11IO80211Peer4freeEvE20kalloc_type_view_715
++ __ZZN11IO80211Peer4freeEvE20kalloc_type_view_726
++ __ZZN11IO80211Peer4initEvE20kalloc_type_view_604
++ __ZZN14IO80211NANPeer13freeResourcesEvE20kalloc_type_view_181
++ __ZZN14IO80211NANPeer23lowlatencyGetStatisticsEP11IO80211PeerE21kalloc_type_view_1779
++ __ZZN14IO80211NANPeer23lowlatencyGetStatisticsEP11IO80211PeerE21kalloc_type_view_1797
++ __ZZN14IO80211NANPeer25initWithAddressAndManagerEPKhP18IO80211PeerManagerE20kalloc_type_view_152
++ __ZZN14WCL11axManager15freeActionFrameEPvE20kalloc_type_view_616
++ __ZZN14WCL11axManager15initWithOptionsEP13WCLControllerP16WCLBulletinBoardE20kalloc_type_view_152
++ __ZZN14WCL11axManager22send11axAsrActionFrameEhhPhjE20kalloc_type_view_856
++ __ZZN14WCL11axManager4freeEvE20kalloc_type_view_114
++ __ZZN14WCLRoamManager15initWithOptionsEP13WCLControllerP16WCLBulletinBoardE20kalloc_type_view_186
++ __ZZN14WCLRoamManager4freeEvE20kalloc_type_view_147
++ __ZZN18IO80211RoamProfile15initWithOptionsER25IO80211RoamProfileOptionsE20kalloc_type_view_136
++ __ZZN18IO80211RoamProfile4freeEvE20kalloc_type_view_121
++ __ZZN18IO80211ScanManager8scanDoneEbE11_os_log_fmt_1
++ __ZZN18IO80211ScanManager8scanDoneEbE21kalloc_type_view_1659
++ __ZZN18IO80211ScanManager8scanDoneEbE21kalloc_type_view_1682
++ __ZZN19IO80211GASDefragFsm11coreCaptureEPvE9triggerCc
++ __ZZN19IO80211GASDefragFsm15initWithOptionsER26IO80211GASDefragFsmOptionsE20kalloc_type_view_101
++ __ZZN19IO80211GASDefragFsm4freeEvE19kalloc_type_view_83
++ __ZZN21IO80211NANAttributeTx15initWithManagerEP21IO80211NANPeerManagerE21kalloc_type_view_1313
++ __ZZN21IO80211NANAttributeTx4freeEvE21kalloc_type_view_1327
++ __ZZN22IO80211AWDLPeerManager10growAFRingEvE22kalloc_type_view_19034
++ __ZZN22IO80211AWDLPeerManager10growAFRingEvE22kalloc_type_view_19046
++ __ZZN22IO80211AWDLPeerManager12shrinkAFRingEvE22kalloc_type_view_19070
++ __ZZN22IO80211AWDLPeerManager12shrinkAFRingEvE22kalloc_type_view_19082
++ __ZZN22IO80211AWDLPeerManager13freeResourcesEvE21kalloc_type_view_2610
++ __ZZN22IO80211AWDLPeerManager17initWithInterfaceEP23IO80211VirtualInterfaceP10ether_addrE21kalloc_type_view_2090
++ __ZZN22IO80211AWDLPeerManager17initWithInterfaceEP23IO80211VirtualInterfaceP10ether_addrE21kalloc_type_view_2565
++ __ZZN22IO80211AWDLPeerManager22initAWDLStateTrackInfoEvE22kalloc_type_view_24465
++ __ZZN22IO80211AWDLPeerManager28freeAwdlPacketDescriptorPoolEvE22kalloc_type_view_39609
++ __ZZN22IO80211AWDLPeerManager28initAwdlPacketDescriptorPoolEjE22kalloc_type_view_39593
++ __ZZN22IO80211AWDLPeerManager33realTimeStatsGetSkywalkStatisticsEvE22kalloc_type_view_30025
++ __ZZN22IO80211AWDLPeerManager33realTimeStatsGetSkywalkStatisticsEvE22kalloc_type_view_30055
++ __ZZN22IO80211AWDLPeerManager4freeEvE21kalloc_type_view_2656
++ __ZZN22IO80211AWDLPeerManager4freeEvE21kalloc_type_view_2667
++ __ZZN25IO80211NANDataPathManager17deleteNanInfoListEPP13ndp_info_nodeE21kalloc_type_view_4369
++ __ZZN25IO80211NANDataPathManager19addEntryNanInfoListEPP13ndp_info_nodePhtjjE21kalloc_type_view_4318
++ ____ZN13WCLNetManager11steerToBandE5Bands_block_invoke
++ __block_descriptor_tmp.72
++ __block_literal_global.74
+- .str.1871
+- .str.2138
+- .str.2143
+- .str.2232
+- .str.2243
+- .str.2245
+- .str.2298
+- .str.2299
+- .str.2345
+- .str.2346
+- .str.2347
+- .str.2348
+- .str.2353
+- .str.2354
+- .str.2355
+- .str.2356
+- .str.2474
+- .str.2568
+- .str.2569
+- .str.2584
+- .str.2585
+- .str.2612
+- .str.2613
+- .str.2614
+- .str.2615
+- .str.2616
+- .str.2617
+- .str.2618
+- .str.2634
+- .str.2635
+- .str.2636
+- .str.2637
+- .str.2638
+- .str.2639
+- .str.2640
+- .str.2641
+- .str.2642
+- .str.2643
+- .str.2644
+- .str.2645
+- .str.2646
+- .str.2647
+- .str.2871
+- .str.2875
+- __FUNCTION__._ZN22WCLTrafficPatternAgent28setFacetimeWifiCallingParamsE33apple80211_wifiFaceTimeCallStatus
+- __ZN13WCLNetManager16remove6GChannelsEP18apple80211_reassoc
+- __ZN22WCLTrafficPatternAgent28setFacetimeWifiCallingParamsE33apple80211_wifiFaceTimeCallStatus
+- __ZZN11IO80211Peer15clearCacheStateEvE21kalloc_type_view_1446
+- __ZZN11IO80211Peer15clearCacheStateEvE21kalloc_type_view_1451
+- __ZZN11IO80211Peer15clearCacheStateEvE21kalloc_type_view_1456
+- __ZZN11IO80211Peer20freeTxLatencyStorageEvE21kalloc_type_view_2657
+- __ZZN11IO80211Peer21allocTxLatencyStorageEvE21kalloc_type_view_2645
+- __ZZN11IO80211Peer21setStateForCachedPeerEvE21kalloc_type_view_1481
+- __ZZN11IO80211Peer21setStateForCachedPeerEvE21kalloc_type_view_1488
+- __ZZN11IO80211Peer21setStateForCachedPeerEvE21kalloc_type_view_1495
+- __ZZN11IO80211Peer4freeEvE20kalloc_type_view_702
+- __ZZN11IO80211Peer4freeEvE20kalloc_type_view_707
+- __ZZN11IO80211Peer4freeEvE20kalloc_type_view_712
+- __ZZN11IO80211Peer4freeEvE20kalloc_type_view_723
+- __ZZN11IO80211Peer4initEvE20kalloc_type_view_601
+- __ZZN14IO80211NANPeer13freeResourcesEvE20kalloc_type_view_180
+- __ZZN14IO80211NANPeer23lowlatencyGetStatisticsEP11IO80211PeerE21kalloc_type_view_1777
+- __ZZN14IO80211NANPeer23lowlatencyGetStatisticsEP11IO80211PeerE21kalloc_type_view_1795
+- __ZZN14IO80211NANPeer25initWithAddressAndManagerEPKhP18IO80211PeerManagerE20kalloc_type_view_151
+- __ZZN14WCL11axManager15freeActionFrameEPvE20kalloc_type_view_596
+- __ZZN14WCL11axManager15initWithOptionsEP13WCLControllerP16WCLBulletinBoardE20kalloc_type_view_151
+- __ZZN14WCL11axManager22send11axAsrActionFrameEhhPhjE20kalloc_type_view_830
+- __ZZN14WCL11axManager4freeEvE20kalloc_type_view_113
+- __ZZN14WCLRoamManager15initWithOptionsEP13WCLControllerP16WCLBulletinBoardE20kalloc_type_view_178
+- __ZZN14WCLRoamManager4freeEvE20kalloc_type_view_145
+- __ZZN18IO80211RoamProfile15initWithOptionsER25IO80211RoamProfileOptionsE20kalloc_type_view_135
+- __ZZN18IO80211RoamProfile4freeEvE20kalloc_type_view_120
+- __ZZN18IO80211ScanManager8scanDoneEbE21kalloc_type_view_1648
+- __ZZN18IO80211ScanManager8scanDoneEbE21kalloc_type_view_1671
+- __ZZN19IO80211GASDefragFsm15initWithOptionsER26IO80211GASDefragFsmOptionsE19kalloc_type_view_98
+- __ZZN19IO80211GASDefragFsm4freeEvE19kalloc_type_view_81
+- __ZZN21IO80211NANAttributeTx15initWithManagerEP21IO80211NANPeerManagerE21kalloc_type_view_1298
+- __ZZN21IO80211NANAttributeTx4freeEvE21kalloc_type_view_1312
+- __ZZN22IO80211AWDLPeerManager10growAFRingEvE22kalloc_type_view_19018
+- __ZZN22IO80211AWDLPeerManager10growAFRingEvE22kalloc_type_view_19030
+- __ZZN22IO80211AWDLPeerManager12shrinkAFRingEvE22kalloc_type_view_19054
+- __ZZN22IO80211AWDLPeerManager12shrinkAFRingEvE22kalloc_type_view_19066
+- __ZZN22IO80211AWDLPeerManager13freeResourcesEvE21kalloc_type_view_2651
+- __ZZN22IO80211AWDLPeerManager17initWithInterfaceEP23IO80211VirtualInterfaceP10ether_addrE21kalloc_type_view_2124
+- __ZZN22IO80211AWDLPeerManager17initWithInterfaceEP23IO80211VirtualInterfaceP10ether_addrE21kalloc_type_view_2606
+- __ZZN22IO80211AWDLPeerManager22initAWDLStateTrackInfoEvE22kalloc_type_view_24449
+- __ZZN22IO80211AWDLPeerManager28freeAwdlPacketDescriptorPoolEvE22kalloc_type_view_39334
+- __ZZN22IO80211AWDLPeerManager28initAwdlPacketDescriptorPoolEjE22kalloc_type_view_39318
+- __ZZN22IO80211AWDLPeerManager33realTimeStatsGetSkywalkStatisticsEvE22kalloc_type_view_30015
+- __ZZN22IO80211AWDLPeerManager33realTimeStatsGetSkywalkStatisticsEvE22kalloc_type_view_30045
+- __ZZN22IO80211AWDLPeerManager4freeEvE21kalloc_type_view_2697
+- __ZZN22IO80211AWDLPeerManager4freeEvE21kalloc_type_view_2708
+- __ZZN25IO80211NANDataPathManager17deleteNanInfoListEPP13ndp_info_nodeE21kalloc_type_view_4355
+- __ZZN25IO80211NANDataPathManager19addEntryNanInfoListEPP13ndp_info_nodePhtjjE21kalloc_type_view_4304
+
+```

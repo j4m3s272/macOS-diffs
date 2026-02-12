@@ -1,0 +1,522 @@
+## Vision
+
+> `/System/Library/Frameworks/Vision.framework/Versions/A/Vision`
+
+```diff
+
+-9.0.53.0.0
+-  __TEXT.__text: 0x4f8d4c
++9.3.1.0.0
++  __TEXT.__text: 0x4f8f70
+   __TEXT.__auth_stubs: 0x4c70
+   __TEXT.__objc_methlist: 0x18ff8
+-  __TEXT.__const: 0x61420
++  __TEXT.__const: 0x61410
+   __TEXT.__dlopen_cstrs: 0x474
+   __TEXT.__cstring: 0x2d6f7
+   __TEXT.__swift5_typeref: 0xda7a
+
+   __TEXT.__swift_as_ret: 0x8f0
+   __TEXT.__swift5_capture: 0xc10
+   __TEXT.__oslogstring: 0x251
+-  __TEXT.__gcc_except_tab: 0x375e8
+-  __TEXT.__unwind_info: 0x1be98
++  __TEXT.__gcc_except_tab: 0x37614
++  __TEXT.__unwind_info: 0x1bea8
+   __TEXT.__eh_frame: 0xfd24
+   __TEXT.__objc_classname: 0x5854
+-  __TEXT.__objc_methname: 0x2f974
+-  __TEXT.__objc_methtype: 0xe9ec
++  __TEXT.__objc_methname: 0x2f986
++  __TEXT.__objc_methtype: 0xeb90
+   __TEXT.__objc_stubs: 0x1ae80
+   __DATA_CONST.__got: 0x1b70
+   __DATA_CONST.__const: 0x3d90
+
+   __AUTH_CONST.__auth_ptr: 0x15a8
+   __AUTH_CONST.__const: 0x2b3f8
+   __AUTH_CONST.__cfstring: 0x19680
+-  __AUTH_CONST.__objc_const: 0x31050
++  __AUTH_CONST.__objc_const: 0x31070
+   __AUTH_CONST.__objc_intobj: 0x1080
+   __AUTH_CONST.__objc_arrayobj: 0x2e8
+   __AUTH_CONST.__objc_floatobj: 0x2f0
+
+   __AUTH_CONST.__objc_dictobj: 0x28
+   __AUTH.__objc_data: 0x61b0
+   __AUTH.__data: 0xcef8
+-  __DATA.__objc_ivar: 0x1778
++  __DATA.__objc_ivar: 0x177c
+   __DATA.__data: 0xa3a0
+   __DATA.__bss: 0x908a0
+   __DATA.__common: 0x24c
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 8F3FB7C6-2575-3B28-8B0B-381F46D21334
++  UUID: 6052A608-E82E-3381-93D3-E15CAD128D63
+   Functions: 29296
+-  Symbols:   34553
++  Symbols:   34555
+   CStrings:  0
+ 
+Symbols:
++ GCC_except_table4041
++ OBJC_IVAR_$_VNWarningRecorder._warningsLock
++ VideoProcessingLibraryCore.frameworkLibrary.25372
++ _ZL14createFullPathRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_.13812
++ _ZL15_newFaceIDModeliPU15__autoreleasingP7NSError.25181
++ _ZL15getRelativePathRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_.13826
++ _ZL22VideoProcessingLibraryv.17945
++ _ZL22VideoProcessingLibraryv.24339
++ _ZL22VideoProcessingLibraryv.37482
++ _ZL27audit_stringVideoProcessing.17952
++ _ZL27audit_stringVideoProcessing.24345
++ _ZL27audit_stringVideoProcessing.32630
++ _ZL27audit_stringVideoProcessing.37487
++ _ZL29_sequenceKeyComponentForArrayP7NSArray.24978
++ _ZL31_getObjectFromOptionsDictionaryPU15__autoreleasingP11objc_objectP12NSDictionaryPU19objcproto9NSCopying11objc_objectbP10objc_classPU15__autoreleasingP7NSError.22468
++ _ZL33audit_stringAltruisticBodyPoseKit.28630
++ _ZN6vision3modL21constellationTypeSizeE.27634
++ _ZZL26VideoProcessingLibraryCorePPcE16frameworkLibrary.0.17949
++ _ZZL26VideoProcessingLibraryCorePPcE16frameworkLibrary.0.24342
++ _ZZL26VideoProcessingLibraryCorePPcE16frameworkLibrary.0.32624
++ _ZZL26VideoProcessingLibraryCorePPcE16frameworkLibrary.0.37484
++ _ZZL32AltruisticBodyPoseKitLibraryCorePPcE16frameworkLibrary.0.28624
++ _ZZL41getVCPRequestForceCPUPropertyKeySymbolLocvE3ptr.0.37480
++ _ZZL41getVCPRequestRevisionPropertyKeySymbolLocvE3ptr.0.24349
++ _ZZL43getVCPRequestFrameWidthPropertyKeySymbolLocvE3ptr.0.37493
++ _ZZL44getVCPRequestFrameHeightPropertyKeySymbolLocvE3ptr.0.37490
++ _ZZL54_serialNumberToPersonUniqueIdentifierDictionaryClassesvE7classes.35551
++ _ZZL54_serialNumberToPersonUniqueIdentifierDictionaryClassesvE9onceToken.35550
++ __Block_byref_object_copy_.12093
++ __Block_byref_object_copy_.13180
++ __Block_byref_object_copy_.13394
++ __Block_byref_object_copy_.13946
++ __Block_byref_object_copy_.14487
++ __Block_byref_object_copy_.15836
++ __Block_byref_object_copy_.17939
++ __Block_byref_object_copy_.20754
++ __Block_byref_object_copy_.21874
++ __Block_byref_object_copy_.22278
++ __Block_byref_object_copy_.23843
++ __Block_byref_object_copy_.24058
++ __Block_byref_object_copy_.24542
++ __Block_byref_object_copy_.25205
++ __Block_byref_object_copy_.26271
++ __Block_byref_object_copy_.26294
++ __Block_byref_object_copy_.26822
++ __Block_byref_object_copy_.27987
++ __Block_byref_object_copy_.29785
++ __Block_byref_object_copy_.30952
++ __Block_byref_object_copy_.32008
++ __Block_byref_object_copy_.32066
++ __Block_byref_object_copy_.35136
++ __Block_byref_object_copy_.35576
++ __Block_byref_object_copy_.35848
++ __Block_byref_object_copy_.36035
++ __Block_byref_object_copy_.39.26008
++ __Block_byref_object_copy_.49.30950
++ __Block_byref_object_copy_.49.32069
++ __Block_byref_object_dispose_.12094
++ __Block_byref_object_dispose_.13181
++ __Block_byref_object_dispose_.13395
++ __Block_byref_object_dispose_.13947
++ __Block_byref_object_dispose_.14488
++ __Block_byref_object_dispose_.15837
++ __Block_byref_object_dispose_.17940
++ __Block_byref_object_dispose_.20755
++ __Block_byref_object_dispose_.21875
++ __Block_byref_object_dispose_.22279
++ __Block_byref_object_dispose_.23844
++ __Block_byref_object_dispose_.24059
++ __Block_byref_object_dispose_.24543
++ __Block_byref_object_dispose_.25206
++ __Block_byref_object_dispose_.26272
++ __Block_byref_object_dispose_.26295
++ __Block_byref_object_dispose_.26823
++ __Block_byref_object_dispose_.27988
++ __Block_byref_object_dispose_.29786
++ __Block_byref_object_dispose_.30953
++ __Block_byref_object_dispose_.32009
++ __Block_byref_object_dispose_.32067
++ __Block_byref_object_dispose_.35137
++ __Block_byref_object_dispose_.35577
++ __Block_byref_object_dispose_.35849
++ __Block_byref_object_dispose_.36036
++ __Block_byref_object_dispose_.40.26009
++ __Block_byref_object_dispose_.50.30951
++ __Block_byref_object_dispose_.50.32070
++ __VideoProcessingLibraryCore_block_invoke.25373
++ ___ZL15_newFaceIDModeliPU15__autoreleasingP7NSError_block_invoke.25197
++ ___ZL26VideoProcessingLibraryCorePPc_block_invoke.17950
++ ___ZL26VideoProcessingLibraryCorePPc_block_invoke.24343
++ ___ZL26VideoProcessingLibraryCorePPc_block_invoke.32625
++ ___ZL26VideoProcessingLibraryCorePPc_block_invoke.37485
++ ___ZL32AltruisticBodyPoseKitLibraryCorePPc_block_invoke.28625
++ ___ZL41getVCPRequestForceCPUPropertyKeySymbolLocv_block_invoke.37481
++ ___ZL41getVCPRequestRevisionPropertyKeySymbolLocv_block_invoke.24350
++ ___ZL43getVCPRequestFrameWidthPropertyKeySymbolLocv_block_invoke.37494
++ ___ZL44getVCPRequestFrameHeightPropertyKeySymbolLocv_block_invoke.37491
++ ___ZL54_serialNumberToPersonUniqueIdentifierDictionaryClassesv_block_invoke.35570
++ __assign_helper_atomic_property_.33857
++ __block_descriptor_tmp.1.20216
++ __block_descriptor_tmp.20214
++ __block_descriptor_tmp.33765
++ __block_literal_global.118.24130
++ __block_literal_global.118.38418
++ __block_literal_global.11856
++ __block_literal_global.11980
++ __block_literal_global.12082
++ __block_literal_global.12448
++ __block_literal_global.12720
++ __block_literal_global.128.38430
++ __block_literal_global.12913
++ __block_literal_global.13108
++ __block_literal_global.13381
++ __block_literal_global.137.34773
++ __block_literal_global.13715
++ __block_literal_global.13988
++ __block_literal_global.140.34313
++ __block_literal_global.14643
++ __block_literal_global.14994
++ __block_literal_global.15469
++ __block_literal_global.15648
++ __block_literal_global.16426
++ __block_literal_global.17141
++ __block_literal_global.17860
++ __block_literal_global.18338
++ __block_literal_global.185.12730
++ __block_literal_global.18747
++ __block_literal_global.18784
++ __block_literal_global.18945
++ __block_literal_global.19036
++ __block_literal_global.19069
++ __block_literal_global.19376
++ __block_literal_global.19601
++ __block_literal_global.19733
++ __block_literal_global.19827
++ __block_literal_global.20151
++ __block_literal_global.20357
++ __block_literal_global.20523
++ __block_literal_global.20785
++ __block_literal_global.21560
++ __block_literal_global.22158
++ __block_literal_global.23530
++ __block_literal_global.23845
++ __block_literal_global.23930
++ __block_literal_global.240.34368
++ __block_literal_global.24073
++ __block_literal_global.24379
++ __block_literal_global.24500
++ __block_literal_global.24540
++ __block_literal_global.24820
++ __block_literal_global.25212
++ __block_literal_global.25570
++ __block_literal_global.25792
++ __block_literal_global.26229
++ __block_literal_global.26360
++ __block_literal_global.26509
++ __block_literal_global.26974
++ __block_literal_global.27318
++ __block_literal_global.27416
++ __block_literal_global.27888
++ __block_literal_global.28096
++ __block_literal_global.28622
++ __block_literal_global.29.30232
++ __block_literal_global.29.38625
++ __block_literal_global.29430
++ __block_literal_global.29580
++ __block_literal_global.29801
++ __block_literal_global.30.26361
++ __block_literal_global.30.36425
++ __block_literal_global.30100
++ __block_literal_global.30234
++ __block_literal_global.30430
++ __block_literal_global.30553
++ __block_literal_global.30957
++ __block_literal_global.31051
++ __block_literal_global.31094
++ __block_literal_global.31195
++ __block_literal_global.31869
++ __block_literal_global.31982
++ __block_literal_global.32768
++ __block_literal_global.32848
++ __block_literal_global.33.37225
++ __block_literal_global.335.12764
++ __block_literal_global.33527
++ __block_literal_global.33750
++ __block_literal_global.34.30091
++ __block_literal_global.34285
++ __block_literal_global.34747
++ __block_literal_global.34894
++ __block_literal_global.34909
++ __block_literal_global.34985
++ __block_literal_global.35.36429
++ __block_literal_global.35431
++ __block_literal_global.35581
++ __block_literal_global.36067
++ __block_literal_global.36216
++ __block_literal_global.36312
++ __block_literal_global.36423
++ __block_literal_global.37.13703
++ __block_literal_global.37.20552
++ __block_literal_global.37137
++ __block_literal_global.37224
++ __block_literal_global.37862
++ __block_literal_global.38362
++ __block_literal_global.38627
++ __block_literal_global.38749
++ __block_literal_global.39.28092
++ __block_literal_global.39.31090
++ __block_literal_global.42.20555
++ __block_literal_global.43.36435
++ __block_literal_global.51.13985
++ __block_literal_global.51.29548
++ __block_literal_global.51.37131
++ __block_literal_global.55.13701
++ __block_literal_global.59.30252
++ __block_literal_global.61.13699
++ __block_literal_global.65.13697
++ __block_literal_global.68.15706
++ __block_literal_global.74.24803
++ __copy_helper_atomic_property_.33859
++ audit_stringVideoProcessing.25376
++ availableGroupKeys.groupKeys.23931
++ availableGroupKeys.onceToken.23929
++ pointKeyGroupLabelsMapping.onceToken.23927
++ revisionAvailability.ourRevisionAvailability.22771
++ revisionAvailability.ourRevisionAvailability.24582
++ revisionAvailability.ourRevisionAvailability.32315
++ revisionAvailability.ourRevisionAvailability.38019
++ revisionAvailability.ourRevisionAvailability.38636
+- VideoProcessingLibraryCore.frameworkLibrary.25370
+- _ZL14createFullPathRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_.13810
+- _ZL15_newFaceIDModeliPU15__autoreleasingP7NSError.25179
+- _ZL15getRelativePathRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_.13824
+- _ZL22VideoProcessingLibraryv.17943
+- _ZL22VideoProcessingLibraryv.24337
+- _ZL22VideoProcessingLibraryv.37480
+- _ZL27audit_stringVideoProcessing.17950
+- _ZL27audit_stringVideoProcessing.24343
+- _ZL27audit_stringVideoProcessing.32628
+- _ZL27audit_stringVideoProcessing.37485
+- _ZL29_sequenceKeyComponentForArrayP7NSArray.24976
+- _ZL31_getObjectFromOptionsDictionaryPU15__autoreleasingP11objc_objectP12NSDictionaryPU19objcproto9NSCopying11objc_objectbP10objc_classPU15__autoreleasingP7NSError.22466
+- _ZL33audit_stringAltruisticBodyPoseKit.28628
+- _ZN6vision3modL21constellationTypeSizeE.27632
+- _ZZL26VideoProcessingLibraryCorePPcE16frameworkLibrary.0.17947
+- _ZZL26VideoProcessingLibraryCorePPcE16frameworkLibrary.0.24340
+- _ZZL26VideoProcessingLibraryCorePPcE16frameworkLibrary.0.32622
+- _ZZL26VideoProcessingLibraryCorePPcE16frameworkLibrary.0.37482
+- _ZZL32AltruisticBodyPoseKitLibraryCorePPcE16frameworkLibrary.0.28622
+- _ZZL41getVCPRequestForceCPUPropertyKeySymbolLocvE3ptr.0.37478
+- _ZZL41getVCPRequestRevisionPropertyKeySymbolLocvE3ptr.0.24347
+- _ZZL43getVCPRequestFrameWidthPropertyKeySymbolLocvE3ptr.0.37491
+- _ZZL44getVCPRequestFrameHeightPropertyKeySymbolLocvE3ptr.0.37488
+- _ZZL54_serialNumberToPersonUniqueIdentifierDictionaryClassesvE7classes.35549
+- _ZZL54_serialNumberToPersonUniqueIdentifierDictionaryClassesvE9onceToken.35548
+- __Block_byref_object_copy_.12091
+- __Block_byref_object_copy_.13178
+- __Block_byref_object_copy_.13392
+- __Block_byref_object_copy_.13944
+- __Block_byref_object_copy_.14485
+- __Block_byref_object_copy_.15834
+- __Block_byref_object_copy_.17937
+- __Block_byref_object_copy_.20752
+- __Block_byref_object_copy_.21872
+- __Block_byref_object_copy_.22276
+- __Block_byref_object_copy_.23841
+- __Block_byref_object_copy_.24056
+- __Block_byref_object_copy_.24540
+- __Block_byref_object_copy_.25203
+- __Block_byref_object_copy_.26269
+- __Block_byref_object_copy_.26292
+- __Block_byref_object_copy_.26820
+- __Block_byref_object_copy_.27985
+- __Block_byref_object_copy_.29783
+- __Block_byref_object_copy_.30950
+- __Block_byref_object_copy_.32006
+- __Block_byref_object_copy_.32064
+- __Block_byref_object_copy_.35134
+- __Block_byref_object_copy_.35574
+- __Block_byref_object_copy_.35846
+- __Block_byref_object_copy_.36033
+- __Block_byref_object_copy_.39.26006
+- __Block_byref_object_copy_.49.30948
+- __Block_byref_object_copy_.49.32067
+- __Block_byref_object_dispose_.12092
+- __Block_byref_object_dispose_.13179
+- __Block_byref_object_dispose_.13393
+- __Block_byref_object_dispose_.13945
+- __Block_byref_object_dispose_.14486
+- __Block_byref_object_dispose_.15835
+- __Block_byref_object_dispose_.17938
+- __Block_byref_object_dispose_.20753
+- __Block_byref_object_dispose_.21873
+- __Block_byref_object_dispose_.22277
+- __Block_byref_object_dispose_.23842
+- __Block_byref_object_dispose_.24057
+- __Block_byref_object_dispose_.24541
+- __Block_byref_object_dispose_.25204
+- __Block_byref_object_dispose_.26270
+- __Block_byref_object_dispose_.26293
+- __Block_byref_object_dispose_.26821
+- __Block_byref_object_dispose_.27986
+- __Block_byref_object_dispose_.29784
+- __Block_byref_object_dispose_.30951
+- __Block_byref_object_dispose_.32007
+- __Block_byref_object_dispose_.32065
+- __Block_byref_object_dispose_.35135
+- __Block_byref_object_dispose_.35575
+- __Block_byref_object_dispose_.35847
+- __Block_byref_object_dispose_.36034
+- __Block_byref_object_dispose_.40.26007
+- __Block_byref_object_dispose_.50.30949
+- __Block_byref_object_dispose_.50.32068
+- __VideoProcessingLibraryCore_block_invoke.25371
+- ___ZL15_newFaceIDModeliPU15__autoreleasingP7NSError_block_invoke.25195
+- ___ZL26VideoProcessingLibraryCorePPc_block_invoke.17948
+- ___ZL26VideoProcessingLibraryCorePPc_block_invoke.24341
+- ___ZL26VideoProcessingLibraryCorePPc_block_invoke.32623
+- ___ZL26VideoProcessingLibraryCorePPc_block_invoke.37483
+- ___ZL32AltruisticBodyPoseKitLibraryCorePPc_block_invoke.28623
+- ___ZL41getVCPRequestForceCPUPropertyKeySymbolLocv_block_invoke.37479
+- ___ZL41getVCPRequestRevisionPropertyKeySymbolLocv_block_invoke.24348
+- ___ZL43getVCPRequestFrameWidthPropertyKeySymbolLocv_block_invoke.37492
+- ___ZL44getVCPRequestFrameHeightPropertyKeySymbolLocv_block_invoke.37489
+- ___ZL54_serialNumberToPersonUniqueIdentifierDictionaryClassesv_block_invoke.35568
+- __assign_helper_atomic_property_.33855
+- __block_descriptor_tmp.1.20214
+- __block_descriptor_tmp.20212
+- __block_descriptor_tmp.33763
+- __block_literal_global.118.24128
+- __block_literal_global.118.38416
+- __block_literal_global.11854
+- __block_literal_global.11978
+- __block_literal_global.12080
+- __block_literal_global.12446
+- __block_literal_global.12718
+- __block_literal_global.128.38428
+- __block_literal_global.12911
+- __block_literal_global.13106
+- __block_literal_global.13379
+- __block_literal_global.137.34771
+- __block_literal_global.13713
+- __block_literal_global.13986
+- __block_literal_global.140.34311
+- __block_literal_global.14641
+- __block_literal_global.14992
+- __block_literal_global.15467
+- __block_literal_global.15646
+- __block_literal_global.16424
+- __block_literal_global.17139
+- __block_literal_global.17858
+- __block_literal_global.18336
+- __block_literal_global.185.12728
+- __block_literal_global.18745
+- __block_literal_global.18782
+- __block_literal_global.18943
+- __block_literal_global.19034
+- __block_literal_global.19067
+- __block_literal_global.19374
+- __block_literal_global.19599
+- __block_literal_global.19731
+- __block_literal_global.19825
+- __block_literal_global.20149
+- __block_literal_global.20355
+- __block_literal_global.20521
+- __block_literal_global.20783
+- __block_literal_global.21558
+- __block_literal_global.22156
+- __block_literal_global.23528
+- __block_literal_global.23843
+- __block_literal_global.23928
+- __block_literal_global.240.34366
+- __block_literal_global.24071
+- __block_literal_global.24377
+- __block_literal_global.24498
+- __block_literal_global.24538
+- __block_literal_global.24818
+- __block_literal_global.25210
+- __block_literal_global.25568
+- __block_literal_global.25790
+- __block_literal_global.26227
+- __block_literal_global.26358
+- __block_literal_global.26507
+- __block_literal_global.26972
+- __block_literal_global.27316
+- __block_literal_global.27414
+- __block_literal_global.27886
+- __block_literal_global.28094
+- __block_literal_global.28620
+- __block_literal_global.29.30230
+- __block_literal_global.29.38623
+- __block_literal_global.29428
+- __block_literal_global.29578
+- __block_literal_global.29799
+- __block_literal_global.30.26359
+- __block_literal_global.30.36423
+- __block_literal_global.30098
+- __block_literal_global.30232
+- __block_literal_global.30428
+- __block_literal_global.30551
+- __block_literal_global.30955
+- __block_literal_global.31049
+- __block_literal_global.31092
+- __block_literal_global.31193
+- __block_literal_global.31867
+- __block_literal_global.31980
+- __block_literal_global.32766
+- __block_literal_global.32846
+- __block_literal_global.33.37223
+- __block_literal_global.335.12762
+- __block_literal_global.33525
+- __block_literal_global.33748
+- __block_literal_global.34.30089
+- __block_literal_global.34283
+- __block_literal_global.34745
+- __block_literal_global.34892
+- __block_literal_global.34907
+- __block_literal_global.34983
+- __block_literal_global.35.36427
+- __block_literal_global.35429
+- __block_literal_global.35579
+- __block_literal_global.36065
+- __block_literal_global.36214
+- __block_literal_global.36310
+- __block_literal_global.36421
+- __block_literal_global.37.13701
+- __block_literal_global.37.20550
+- __block_literal_global.37135
+- __block_literal_global.37222
+- __block_literal_global.37860
+- __block_literal_global.38360
+- __block_literal_global.38625
+- __block_literal_global.38747
+- __block_literal_global.39.28090
+- __block_literal_global.39.31088
+- __block_literal_global.42.20553
+- __block_literal_global.43.36433
+- __block_literal_global.51.13983
+- __block_literal_global.51.29546
+- __block_literal_global.51.37129
+- __block_literal_global.55.13699
+- __block_literal_global.59.30250
+- __block_literal_global.61.13697
+- __block_literal_global.65.13695
+- __block_literal_global.68.15704
+- __block_literal_global.74.24801
+- __copy_helper_atomic_property_.33857
+- audit_stringVideoProcessing.25374
+- availableGroupKeys.groupKeys.23929
+- availableGroupKeys.onceToken.23927
+- pointKeyGroupLabelsMapping.onceToken.23925
+- revisionAvailability.ourRevisionAvailability.22769
+- revisionAvailability.ourRevisionAvailability.24580
+- revisionAvailability.ourRevisionAvailability.32313
+- revisionAvailability.ourRevisionAvailability.38017
+- revisionAvailability.ourRevisionAvailability.38634
+
+```

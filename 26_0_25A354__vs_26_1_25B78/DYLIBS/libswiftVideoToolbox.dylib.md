@@ -1,0 +1,131 @@
+## libswiftVideoToolbox.dylib
+
+> `/usr/lib/swift/libswiftVideoToolbox.dylib`
+
+```diff
+
+-3255.79.5.9.0
+-  __TEXT.__text: 0xeb68
++3285.11.5.5.0
++  __TEXT.__text: 0xed48
+   __TEXT.__auth_stubs: 0x840
+   __TEXT.__objc_methlist: 0x7c4
+-  __TEXT.__const: 0xe12
++  __TEXT.__const: 0xf38
+   __TEXT.__constg_swiftt: 0x494
+   __TEXT.__swift5_typeref: 0x494
+   __TEXT.__swift5_builtin: 0x64
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 8F6F79F4-BE6E-3058-9BB0-40FF315AE684
++  UUID: E4B045C5-09A6-3C92-AB51-C0F75D287077
+   Functions: 425
+-  Symbols:   1204
++  Symbols:   1236
+   CStrings:  0
+ 
+Symbols:
++ _$sSDySSypGMR
++ _$sSDySSypGMd
++ _$sSS_yptMR
++ _$sSS_yptMd
++ _$sSaySDySSypGGMR
++ _$sSaySDySSypGGMd
++ _$sSaySo11CFStringRefaGMR
++ _$sSaySo11CFStringRefaGMd
++ _$sSaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOGMR
++ _$sSaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOGMd
++ _$sScCy12VideoToolbox25VTMotionEstimationSessionC6MotionVs5Error_pGMR
++ _$sScCy12VideoToolbox25VTMotionEstimationSessionC6MotionVs5Error_pGMd
++ _$sScCySo11CVBufferRefas5Error_pGMR
++ _$sScCySo11CVBufferRefas5Error_pGMd
++ _$sScS12ContinuationV11YieldResultOySaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOG__GMR
++ _$sScS12ContinuationV11YieldResultOySaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOG__GMd
++ _$sScS12ContinuationV15BufferingPolicyOySaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOG__GMR
++ _$sScS12ContinuationV15BufferingPolicyOySaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOG__GMd
++ _$sScS12ContinuationVySaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOG_GMR
++ _$sScS12ContinuationVySaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOG_GMd
++ _$sScSySaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOGGMR
++ _$sScSySaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOGGMd
++ _$sScs12ContinuationV11YieldResultOySo21VTFrameProcessorFrameC12VideoToolboxE08ReadOnlyF0Vs5Error_p__GMR
++ _$sScs12ContinuationV11YieldResultOySo21VTFrameProcessorFrameC12VideoToolboxE08ReadOnlyF0Vs5Error_p__GMd
++ _$sScs12ContinuationV15BufferingPolicyOySo21VTFrameProcessorFrameC12VideoToolboxE08ReadOnlyF0Vs5Error_p__GMR
++ _$sScs12ContinuationV15BufferingPolicyOySo21VTFrameProcessorFrameC12VideoToolboxE08ReadOnlyF0Vs5Error_p__GMd
++ _$sScs12ContinuationVySo21VTFrameProcessorFrameC12VideoToolboxE08ReadOnlyD0Vs5Error_p_GMR
++ _$sScs12ContinuationVySo21VTFrameProcessorFrameC12VideoToolboxE08ReadOnlyD0Vs5Error_p_GMd
++ _$sScsySo21VTFrameProcessorFrameC12VideoToolboxE08ReadOnlyC0Vs5Error_pGMR
++ _$sScsySo21VTFrameProcessorFrameC12VideoToolboxE08ReadOnlyC0Vs5Error_pGMd
++ _$sSo11CFStringRefa_yptMR
++ _$sSo11CFStringRefa_yptMd
++ _$sSo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterO_AEtMR
++ _$sSo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterO_AEtMd
++ _$sSo9MTLDevice_pMR
++ _$sSo9MTLDevice_pMd
++ _$ss18_DictionaryStorageCySSypGMR
++ _$ss18_DictionaryStorageCySSypGMd
++ _$ss18_DictionaryStorageCySo11CFStringRefaypGMR
++ _$ss18_DictionaryStorageCySo11CFStringRefaypGMd
++ _$ss18_DictionaryStorageCySo24VTExtensionPropertiesKeyaypGMR
++ _$ss18_DictionaryStorageCySo24VTExtensionPropertiesKeyaypGMd
++ _$ss23_ContiguousArrayStorageCy9CoreMedia14CMTaggedBufferVGMR
++ _$ss23_ContiguousArrayStorageCy9CoreMedia14CMTaggedBufferVGMd
++ _$ss23_ContiguousArrayStorageCySS_yptGMR
++ _$ss23_ContiguousArrayStorageCySS_yptGMd
++ _$ss23_ContiguousArrayStorageCySfGMR
++ _$ss23_ContiguousArrayStorageCySfGMd
++ _$ss23_ContiguousArrayStorageCySiGMR
++ _$ss23_ContiguousArrayStorageCySiGMd
++ _$ss23_ContiguousArrayStorageCySo11CFStringRefa_yptGMR
++ _$ss23_ContiguousArrayStorageCySo11CFStringRefa_yptGMd
++ _$ss23_ContiguousArrayStorageCySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterO04ListI0V7ElementVGMR
++ _$ss23_ContiguousArrayStorageCySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterO04ListI0V7ElementVGMd
++ _$ss23_ContiguousArrayStorageCySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOGMR
++ _$ss23_ContiguousArrayStorageCySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOGMd
++ _$ss23_ContiguousArrayStorageCys6UInt32VGMR
++ _$ss23_ContiguousArrayStorageCys6UInt32VGMd
++ _$ss23_ContiguousArrayStorageCyytGMR
++ _$ss23_ContiguousArrayStorageCyytGMd
++ _$ss8Sendable_pMR
++ _$ss8Sendable_pMd
++ _$sypSgMR
++ _$sypSgMd
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
+- _$sSDySSypGMD
+- _$sSS_yptMD
+- _$sSaySDySSypGGMD
+- _$sSaySo11CFStringRefaGMD
+- _$sSaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOGMD
+- _$sScCy12VideoToolbox25VTMotionEstimationSessionC6MotionVs5Error_pGMD
+- _$sScCySo11CVBufferRefas5Error_pGMD
+- _$sScS12ContinuationV11YieldResultOySaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOG__GMD
+- _$sScS12ContinuationV15BufferingPolicyOySaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOG__GMD
+- _$sScS12ContinuationVySaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOG_GMD
+- _$sScSySaySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOGGMD
+- _$sScs12ContinuationV11YieldResultOySo21VTFrameProcessorFrameC12VideoToolboxE08ReadOnlyF0Vs5Error_p__GMD
+- _$sScs12ContinuationV15BufferingPolicyOySo21VTFrameProcessorFrameC12VideoToolboxE08ReadOnlyF0Vs5Error_p__GMD
+- _$sScs12ContinuationVySo21VTFrameProcessorFrameC12VideoToolboxE08ReadOnlyD0Vs5Error_p_GMD
+- _$sScsySo21VTFrameProcessorFrameC12VideoToolboxE08ReadOnlyC0Vs5Error_pGMD
+- _$sSo11CFStringRefa_yptMD
+- _$sSo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterO_AEtMD
+- _$sSo9MTLDevice_pMD
+- _$ss18_DictionaryStorageCySSypGMD
+- _$ss18_DictionaryStorageCySo11CFStringRefaypGMD
+- _$ss18_DictionaryStorageCySo24VTExtensionPropertiesKeyaypGMD
+- _$ss23_ContiguousArrayStorageCy9CoreMedia14CMTaggedBufferVGMD
+- _$ss23_ContiguousArrayStorageCySS_yptGMD
+- _$ss23_ContiguousArrayStorageCySfGMD
+- _$ss23_ContiguousArrayStorageCySiGMD
+- _$ss23_ContiguousArrayStorageCySo11CFStringRefa_yptGMD
+- _$ss23_ContiguousArrayStorageCySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterO04ListI0V7ElementVGMD
+- _$ss23_ContiguousArrayStorageCySo25VTRAWProcessingSessionRefa12VideoToolboxE9ParameterOGMD
+- _$ss23_ContiguousArrayStorageCys6UInt32VGMD
+- _$ss23_ContiguousArrayStorageCyytGMD
+- _$ss8Sendable_pMD
+- _$sypSgMD
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+
+```

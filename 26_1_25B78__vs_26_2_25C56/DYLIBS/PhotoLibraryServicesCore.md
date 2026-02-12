@@ -1,0 +1,422 @@
+## PhotoLibraryServicesCore
+
+> `/System/Library/PrivateFrameworks/PhotoLibraryServicesCore.framework/Versions/A/PhotoLibraryServicesCore`
+
+```diff
+
+-811.0.106.0.0
+-  __TEXT.__text: 0xd3750
++821.0.120.0.0
++  __TEXT.__text: 0xd379c
+   __TEXT.__auth_stubs: 0x1a10
+   __TEXT.__objc_methlist: 0x7fbc
+   __TEXT.__const: 0x2324
+
+   __TEXT.__gcc_except_tab: 0x7378
+   __TEXT.__oslogstring: 0xa414
+   __TEXT.__ustring: 0x4
+-  __TEXT.__unwind_info: 0x2f60
++  __TEXT.__unwind_info: 0x2f68
+   __TEXT.__objc_classname: 0x10df
+   __TEXT.__objc_methname: 0x160bc
+   __TEXT.__objc_methtype: 0x4adf
+
+   __DATA_CONST.__objc_selrefs: 0x4d88
+   __DATA_CONST.__objc_protorefs: 0xc0
+   __DATA_CONST.__objc_superrefs: 0x258
+-  __DATA_CONST.__objc_arraydata: 0x420
++  __DATA_CONST.__objc_arraydata: 0x438
+   __AUTH_CONST.__auth_got: 0xd18
+   __AUTH_CONST.__auth_ptr: 0x8
+   __AUTH_CONST.__const: 0x4f40
+
+   __AUTH_CONST.__objc_const: 0xaa10
+   __AUTH_CONST.__objc_intobj: 0x948
+   __AUTH_CONST.__objc_dictobj: 0x50
+-  __AUTH_CONST.__objc_arrayobj: 0x258
++  __AUTH_CONST.__objc_arrayobj: 0x270
+   __AUTH.__objc_data: 0x280
+   __DATA.__objc_ivar: 0x674
+   __DATA.__data: 0x1080
+
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libperfcheck.dylib
+   - /usr/lib/libsqlite3.dylib
+-  UUID: 637994A4-D362-33E4-A016-742309BB5A83
+-  Functions: 3836
+-  Symbols:   9790
++  UUID: EF62E28B-7524-3A0B-99F9-A77879155E1E
++  Functions: 3837
++  Symbols:   9791
+   CStrings:  0
+ 
+Symbols:
++ GCC_except_table2115
++ GCC_except_table2165
++ GCC_except_table2171
++ GCC_except_table2173
++ GCC_except_table2176
++ GCC_except_table2311
++ GCC_except_table2386
++ GCC_except_table2426
++ GCC_except_table2458
++ GCC_except_table2463
++ GCC_except_table2466
++ GCC_except_table2469
++ GCC_except_table2474
++ GCC_except_table2477
++ GCC_except_table2480
++ GCC_except_table2483
++ GCC_except_table2486
++ GCC_except_table2489
++ GCC_except_table2492
++ GCC_except_table2495
++ GCC_except_table2519
++ GCC_except_table2557
++ GCC_except_table2560
++ GCC_except_table2565
++ GCC_except_table2568
++ GCC_except_table2571
++ GCC_except_table2574
++ GCC_except_table2578
++ GCC_except_table2582
++ GCC_except_table2586
++ GCC_except_table2589
++ GCC_except_table2591
++ GCC_except_table2595
++ GCC_except_table2599
++ GCC_except_table2603
++ GCC_except_table2607
++ GCC_except_table2611
++ GCC_except_table2615
++ GCC_except_table2619
++ GCC_except_table2623
++ GCC_except_table2627
++ GCC_except_table2630
++ GCC_except_table2634
++ GCC_except_table2638
++ GCC_except_table2642
++ GCC_except_table2646
++ GCC_except_table2650
++ GCC_except_table2654
++ GCC_except_table2658
++ GCC_except_table2662
++ GCC_except_table2666
++ GCC_except_table2669
++ GCC_except_table2671
++ GCC_except_table2674
++ GCC_except_table2677
++ GCC_except_table2679
++ GCC_except_table2682
++ GCC_except_table2684
++ GCC_except_table2687
++ GCC_except_table2689
++ GCC_except_table2692
++ GCC_except_table2695
++ GCC_except_table2698
++ GCC_except_table2701
++ GCC_except_table2704
++ GCC_except_table2707
++ GCC_except_table2710
++ GCC_except_table2713
++ GCC_except_table2716
++ GCC_except_table2719
++ GCC_except_table2722
++ GCC_except_table2725
++ GCC_except_table2728
++ GCC_except_table2730
++ GCC_except_table2847
++ GCC_except_table2850
++ GCC_except_table2906
++ GCC_except_table2960
++ GCC_except_table2972
++ GCC_except_table2974
++ GCC_except_table2978
++ GCC_except_table2980
++ GCC_except_table2998
++ GCC_except_table3007
++ GCC_except_table3011
++ GCC_except_table3159
++ GCC_except_table3161
++ GCC_except_table3163
++ GCC_except_table3167
++ GCC_except_table3172
++ GCC_except_table3175
++ GCC_except_table3178
++ GCC_except_table3181
++ GCC_except_table3184
++ GCC_except_table3265
++ GCC_except_table3435
++ GCC_except_table3445
++ GCC_except_table3450
++ GCC_except_table3454
++ GCC_except_table3461
++ GCC_except_table3514
++ GCC_except_table3517
++ GCC_except_table3524
++ GCC_except_table3530
++ GCC_except_table3534
++ GCC_except_table3538
++ GCC_except_table3542
++ GCC_except_table3546
++ GCC_except_table3565
++ GCC_except_table3570
++ GCC_except_table3579
++ GCC_except_table3592
++ GCC_except_table3610
++ GCC_except_table3618
++ GCC_except_table3620
++ GCC_except_table3625
++ GCC_except_table3629
++ GCC_except_table3635
++ GCC_except_table3640
++ GCC_except_table3643
++ GCC_except_table3646
++ GCC_except_table3650
++ GCC_except_table3653
++ GCC_except_table3659
++ GCC_except_table3664
++ GCC_except_table3667
++ GCC_except_table3671
++ GCC_except_table3674
++ GCC_except_table3677
++ GCC_except_table3680
++ GCC_except_table3683
++ GCC_except_table3687
++ GCC_except_table3691
++ GCC_except_table3704
++ GCC_except_table3707
++ GCC_except_table3750
++ GCC_except_table3769
++ GCC_except_table3771
++ GCC_except_table3773
++ GCC_except_table3776
++ GCC_except_table3778
++ GCC_except_table3787
++ GCC_except_table3800
++ GCC_except_table3805
++ GCC_except_table3812
++ GCC_except_table3817
++ PL_gKTXFileIdentifier.11696
++ _PLIsChinaDeviceWithBaseband
++ __Block_byref_object_copy_.11218
++ __Block_byref_object_copy_.11764
++ __Block_byref_object_copy_.11923
++ __Block_byref_object_copy_.11979
++ __Block_byref_object_copy_.12026
++ __Block_byref_object_copy_.12079
++ __Block_byref_object_copy_.12311
++ __Block_byref_object_copy_.13004
++ __Block_byref_object_copy_.13056
++ __Block_byref_object_copy_.9201
++ __Block_byref_object_dispose_.11219
++ __Block_byref_object_dispose_.11765
++ __Block_byref_object_dispose_.11924
++ __Block_byref_object_dispose_.11980
++ __Block_byref_object_dispose_.12027
++ __Block_byref_object_dispose_.12080
++ __Block_byref_object_dispose_.12312
++ __Block_byref_object_dispose_.13005
++ __Block_byref_object_dispose_.13057
++ __Block_byref_object_dispose_.9202
++ __block_literal_global.11224
++ __block_literal_global.11462
++ __block_literal_global.11562
++ __block_literal_global.11676
++ __block_literal_global.12081
++ __block_literal_global.12290
++ __block_literal_global.12678
++ __block_literal_global.31.9172
++ __block_literal_global.33.9164
++ __block_literal_global.618
++ __block_literal_global.65.12676
++ __block_literal_global.8814
++ __block_literal_global.9126
++ __block_literal_global.9203
++ __block_literal_global.9837
++ sharedInstance.onceToken.9125
+- GCC_except_table2114
+- GCC_except_table2164
+- GCC_except_table2169
+- GCC_except_table2172
+- GCC_except_table2175
+- GCC_except_table2310
+- GCC_except_table2385
+- GCC_except_table2425
+- GCC_except_table2457
+- GCC_except_table2462
+- GCC_except_table2465
+- GCC_except_table2468
+- GCC_except_table2473
+- GCC_except_table2476
+- GCC_except_table2479
+- GCC_except_table2482
+- GCC_except_table2485
+- GCC_except_table2488
+- GCC_except_table2491
+- GCC_except_table2494
+- GCC_except_table2518
+- GCC_except_table2556
+- GCC_except_table2559
+- GCC_except_table2564
+- GCC_except_table2567
+- GCC_except_table2570
+- GCC_except_table2573
+- GCC_except_table2577
+- GCC_except_table2581
+- GCC_except_table2585
+- GCC_except_table2588
+- GCC_except_table2590
+- GCC_except_table2594
+- GCC_except_table2598
+- GCC_except_table2602
+- GCC_except_table2606
+- GCC_except_table2610
+- GCC_except_table2614
+- GCC_except_table2618
+- GCC_except_table2622
+- GCC_except_table2626
+- GCC_except_table2629
+- GCC_except_table2633
+- GCC_except_table2637
+- GCC_except_table2641
+- GCC_except_table2645
+- GCC_except_table2649
+- GCC_except_table2653
+- GCC_except_table2657
+- GCC_except_table2661
+- GCC_except_table2665
+- GCC_except_table2668
+- GCC_except_table2670
+- GCC_except_table2673
+- GCC_except_table2675
+- GCC_except_table2678
+- GCC_except_table2681
+- GCC_except_table2683
+- GCC_except_table2686
+- GCC_except_table2688
+- GCC_except_table2691
+- GCC_except_table2694
+- GCC_except_table2697
+- GCC_except_table2700
+- GCC_except_table2703
+- GCC_except_table2706
+- GCC_except_table2709
+- GCC_except_table2712
+- GCC_except_table2715
+- GCC_except_table2718
+- GCC_except_table2721
+- GCC_except_table2724
+- GCC_except_table2727
+- GCC_except_table2729
+- GCC_except_table2846
+- GCC_except_table2849
+- GCC_except_table2905
+- GCC_except_table2959
+- GCC_except_table2971
+- GCC_except_table2973
+- GCC_except_table2977
+- GCC_except_table2979
+- GCC_except_table2997
+- GCC_except_table3006
+- GCC_except_table3010
+- GCC_except_table3158
+- GCC_except_table3160
+- GCC_except_table3162
+- GCC_except_table3166
+- GCC_except_table3171
+- GCC_except_table3174
+- GCC_except_table3177
+- GCC_except_table3180
+- GCC_except_table3183
+- GCC_except_table3264
+- GCC_except_table3434
+- GCC_except_table3444
+- GCC_except_table3449
+- GCC_except_table3453
+- GCC_except_table3460
+- GCC_except_table3513
+- GCC_except_table3516
+- GCC_except_table3523
+- GCC_except_table3529
+- GCC_except_table3533
+- GCC_except_table3537
+- GCC_except_table3541
+- GCC_except_table3545
+- GCC_except_table3564
+- GCC_except_table3569
+- GCC_except_table3578
+- GCC_except_table3591
+- GCC_except_table3609
+- GCC_except_table3617
+- GCC_except_table3619
+- GCC_except_table3624
+- GCC_except_table3628
+- GCC_except_table3634
+- GCC_except_table3639
+- GCC_except_table3642
+- GCC_except_table3645
+- GCC_except_table3649
+- GCC_except_table3652
+- GCC_except_table3658
+- GCC_except_table3663
+- GCC_except_table3666
+- GCC_except_table3670
+- GCC_except_table3673
+- GCC_except_table3676
+- GCC_except_table3679
+- GCC_except_table3682
+- GCC_except_table3686
+- GCC_except_table3690
+- GCC_except_table3703
+- GCC_except_table3706
+- GCC_except_table3749
+- GCC_except_table3766
+- GCC_except_table3770
+- GCC_except_table3772
+- GCC_except_table3774
+- GCC_except_table3777
+- GCC_except_table3786
+- GCC_except_table3799
+- GCC_except_table3804
+- GCC_except_table3811
+- GCC_except_table3816
+- PL_gKTXFileIdentifier.11697
+- __Block_byref_object_copy_.11219
+- __Block_byref_object_copy_.11765
+- __Block_byref_object_copy_.11924
+- __Block_byref_object_copy_.11980
+- __Block_byref_object_copy_.12027
+- __Block_byref_object_copy_.12080
+- __Block_byref_object_copy_.12312
+- __Block_byref_object_copy_.13005
+- __Block_byref_object_copy_.13057
+- __Block_byref_object_copy_.9198
+- __Block_byref_object_dispose_.11220
+- __Block_byref_object_dispose_.11766
+- __Block_byref_object_dispose_.11925
+- __Block_byref_object_dispose_.11981
+- __Block_byref_object_dispose_.12028
+- __Block_byref_object_dispose_.12081
+- __Block_byref_object_dispose_.12313
+- __Block_byref_object_dispose_.13006
+- __Block_byref_object_dispose_.13058
+- __Block_byref_object_dispose_.9199
+- __block_literal_global.11225
+- __block_literal_global.11463
+- __block_literal_global.11563
+- __block_literal_global.11677
+- __block_literal_global.12082
+- __block_literal_global.12291
+- __block_literal_global.12679
+- __block_literal_global.31.9169
+- __block_literal_global.33.9161
+- __block_literal_global.615
+- __block_literal_global.65.12677
+- __block_literal_global.8811
+- __block_literal_global.9123
+- __block_literal_global.9200
+- __block_literal_global.9834
+- sharedInstance.onceToken.9122
+
+```

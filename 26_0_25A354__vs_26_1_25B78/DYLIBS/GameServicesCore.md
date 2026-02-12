@@ -1,0 +1,402 @@
+## GameServicesCore
+
+> `/System/Library/PrivateFrameworks/GameServicesCore.framework/Versions/A/GameServicesCore`
+
+```diff
+
+-820.0.79.1.3
+-  __TEXT.__text: 0x1f8c90
+-  __TEXT.__auth_stubs: 0x5010
+-  __TEXT.__const: 0x17840
+-  __TEXT.__swift5_typeref: 0x8078
+-  __TEXT.__swift_as_entry: 0xc48
+-  __TEXT.__swift_as_ret: 0xf94
+-  __TEXT.__cstring: 0x3daf
+-  __TEXT.__oslogstring: 0x1c27
+-  __TEXT.__swift5_capture: 0x23c
+-  __TEXT.__constg_swiftt: 0x374c
+-  __TEXT.__swift5_reflstr: 0x26e6
+-  __TEXT.__swift5_fieldmd: 0x3a0c
+-  __TEXT.__swift5_protos: 0x5c
+-  __TEXT.__swift5_proto: 0xed8
+-  __TEXT.__swift5_types: 0x3c4
+-  __TEXT.__swift5_assocty: 0xa78
+-  __TEXT.__swift5_acfuncs: 0xb18
++820.1.14.0.0
++  __TEXT.__text: 0x239888
++  __TEXT.__auth_stubs: 0x5640
++  __TEXT.__const: 0x1c070
++  __TEXT.__swift5_typeref: 0x8dcc
++  __TEXT.__swift_as_entry: 0xda0
++  __TEXT.__swift_as_ret: 0x1134
++  __TEXT.__cstring: 0x40ff
++  __TEXT.__oslogstring: 0x1e87
++  __TEXT.__swift5_capture: 0x410
++  __TEXT.__constg_swiftt: 0x4014
++  __TEXT.__swift5_reflstr: 0x2c16
++  __TEXT.__swift5_fieldmd: 0x40f4
++  __TEXT.__swift5_protos: 0x90
++  __TEXT.__swift5_proto: 0x1038
++  __TEXT.__swift5_types: 0x448
++  __TEXT.__swift5_assocty: 0xbd0
++  __TEXT.__swift5_acfuncs: 0xbcc
+   __TEXT.__swift5_builtin: 0x8c
+   __TEXT.__swift5_mpenum: 0x10
+-  __TEXT.__unwind_info: 0x9c70
+-  __TEXT.__eh_frame: 0x1cd38
+-  __TEXT.__objc_methname: 0x3a9
+-  __DATA_CONST.__got: 0x12f0
+-  __DATA_CONST.__const: 0x1e0
+-  __DATA_CONST.__objc_classlist: 0x128
++  __TEXT.__unwind_info: 0xb228
++  __TEXT.__eh_frame: 0x20370
++  __TEXT.__objc_methname: 0x59d
++  __DATA_CONST.__got: 0x1440
++  __DATA_CONST.__const: 0x1f0
++  __DATA_CONST.__objc_classlist: 0x148
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x170
+-  __AUTH_CONST.__auth_got: 0x2808
+-  __AUTH_CONST.__auth_ptr: 0x14b0
+-  __AUTH_CONST.__const: 0x7bd8
+-  __AUTH_CONST.__objc_const: 0x2d40
+-  __AUTH.__objc_data: 0x690
+-  __AUTH.__data: 0x2540
+-  __DATA.__data: 0x3b90
+-  __DATA.__common: 0xe0
+-  __DATA.__bss: 0x1c008
++  __DATA_CONST.__objc_selrefs: 0x240
++  __AUTH_CONST.__auth_got: 0x2b20
++  __AUTH_CONST.__auth_ptr: 0x1728
++  __AUTH_CONST.__const: 0x8d58
++  __AUTH_CONST.__objc_const: 0x30f0
++  __AUTH.__objc_data: 0x6e0
++  __AUTH.__data: 0x29e8
++  __DATA.__data: 0x4240
++  __DATA.__common: 0xf0
++  __DATA.__bss: 0x1ec48
+   __DATA_DIRTY.__objc_data: 0x1e0
+-  __DATA_DIRTY.__data: 0x1298
+-  __DATA_DIRTY.__bss: 0x18c0
++  __DATA_DIRTY.__data: 0x1218
++  __DATA_DIRTY.__bss: 0x18e0
+   __DATA_DIRTY.__common: 0xc8
++  - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+   - /System/Library/Frameworks/Contacts.framework/Versions/A/Contacts
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+   - /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+   - /System/Library/Frameworks/SwiftData.framework/Versions/A/SwiftData
++  - /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Versions/A/AppStoreDaemon
+   - /System/Library/PrivateFrameworks/AppleMediaServices.framework/Versions/A/AppleMediaServices
+   - /System/Library/PrivateFrameworks/GameCenterServerClient.framework/Versions/A/GameCenterServerClient
+   - /System/Library/PrivateFrameworks/GameServices.framework/Versions/A/GameServices
+   - /System/Library/PrivateFrameworks/HTTPTypesInternal.framework/Versions/A/HTTPTypesInternal
+   - /System/Library/PrivateFrameworks/OpenAPIRuntimeInternal.framework/Versions/A/OpenAPIRuntimeInternal
++  - /System/Library/PrivateFrameworks/SystemAdministration.framework/Versions/A/SystemAdministration
+   - /System/Library/PrivateFrameworks/iCalendar.framework/Versions/A/iCalendar
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: A1B320FB-0634-3DB0-98EC-B39BA0746783
+-  Functions: 12249
+-  Symbols:   7197
++  UUID: 4DB89A24-60DD-33C5-A615-F52B13316704
++  Functions: 13744
++  Symbols:   7961
+   CStrings:  0
+ 
+Symbols:
++ _ACAccountTypeIdentifierAppleAccount
++ _ACMonitoredAccountStoreDidChangeNotification
++ _AMSAccountMediaTypeAppStore
++ _CFPreferencesGetAppBooleanValue
++ _CFPreferencesGetAppIntegerValue
++ _OBJC_CLASS_$_ACAccount
++ _OBJC_CLASS_$_ACAccountStore
++ _OBJC_CLASS_$_ACMonitoredAccountStore
++ _OBJC_CLASS_$_ADMUser
++ _OBJC_CLASS_$_AMSDevice
++ _OBJC_CLASS_$_ASDPurchaseHistory
++ _OBJC_CLASS_$_ASDPurchaseHistoryApp
++ _OBJC_CLASS_$_ASDPurchaseHistoryQuery
++ _OUTLINED_FUNCTION_613
++ _OUTLINED_FUNCTION_614
++ _OUTLINED_FUNCTION_615
++ _OUTLINED_FUNCTION_616
++ _OUTLINED_FUNCTION_617
++ _OUTLINED_FUNCTION_618
++ __Block_copy
++ __Block_release
++ __DATA__TtC16GameServicesCore18GameLibraryService
++ __DATA__TtC16GameServicesCore19RestrictionsFetcher
++ __DATA__TtC16GameServicesCore26AppPurchaseHistoryProvider
++ __DATA__TtC16GameServicesCore30GameRestrictionsPolicyProvider
++ __IVARS__TtC16GameServicesCore18GameLibraryService
++ __IVARS__TtC16GameServicesCore26AppPurchaseHistoryProvider
++ __IVARS__TtC16GameServicesCore30GameRestrictionsPolicyProvider
++ __METACLASS_DATA__TtC16GameServicesCore18GameLibraryService
++ __METACLASS_DATA__TtC16GameServicesCore19RestrictionsFetcher
++ __METACLASS_DATA__TtC16GameServicesCore26AppPurchaseHistoryProvider
++ __METACLASS_DATA__TtC16GameServicesCore30GameRestrictionsPolicyProvider
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ ___swift_memcpy8_8
++ __os_signpost_emit_with_name_impl
++ _associated conformance 16GameServicesCore015PurchaseHistoryA0V10CodingKeys024_6CF0FD63E4F3DE8D9F1FEB5J7F7D2F56LLOSHAASQ
++ _associated conformance 16GameServicesCore015PurchaseHistoryA0V10CodingKeys024_6CF0FD63E4F3DE8D9F1FEB5J7F7D2F56LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 16GameServicesCore015PurchaseHistoryA0V10CodingKeys024_6CF0FD63E4F3DE8D9F1FEB5J7F7D2F56LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 16GameServicesCore0A12RestrictionsV8DefaultsOSHAASQ
++ _associated conformance 16GameServicesCore0A14LibraryServiceC0aB0011DistributedadE8ProtocolAA0F00F5Actor
++ _associated conformance 16GameServicesCore0A14LibraryServiceC0aB0011DistributedadE8ProtocolAaD0adeG0
++ _associated conformance 16GameServicesCore0A14LibraryServiceC11Distributed0F5ActorAA0G6SystemAdEP_AD0fgH0
++ _associated conformance 16GameServicesCore0A14LibraryServiceC11Distributed0F5ActorAASH
++ _associated conformance 16GameServicesCore0A14LibraryServiceC11Distributed0F5ActorAAs12Identifiable
++ _associated conformance 16GameServicesCore0A14LibraryServiceCSHAASQ
++ _associated conformance 16GameServicesCore0A14LibraryServiceCs12IdentifiableAA2IDsADP_SH
++ _associated conformance 16GameServicesCore0A26RestrictionsPolicyProviderC0dF5ErrorOSHAASQ
++ _associated conformance 16GameServicesCore0A31LibraryDataFetchingRequirementsVs10SetAlgebraAASQ
++ _associated conformance 16GameServicesCore0A31LibraryDataFetchingRequirementsVs10SetAlgebraAAs25ExpressibleByArrayLiteral
++ _associated conformance 16GameServicesCore0A31LibraryDataFetchingRequirementsVs9OptionSetAASY
++ _associated conformance 16GameServicesCore0A31LibraryDataFetchingRequirementsVs9OptionSetAAs0I7Algebra
++ _associated conformance 16GameServicesCore14AnySortableKeyO10CodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOSHAASQ
++ _associated conformance 16GameServicesCore14AnySortableKeyO10CodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOs0gF0AAs23CustomStringConvertible
++ _associated conformance 16GameServicesCore14AnySortableKeyO10CodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOs0gF0AAs28CustomDebugStringConvertible
++ _associated conformance 16GameServicesCore14AnySortableKeyO14DateCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOSHAASQ
++ _associated conformance 16GameServicesCore14AnySortableKeyO14DateCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOs0hF0AAs23CustomStringConvertible
++ _associated conformance 16GameServicesCore14AnySortableKeyO14DateCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOs0hF0AAs28CustomDebugStringConvertible
++ _associated conformance 16GameServicesCore14AnySortableKeyO14NoneCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOs0hF0AAs23CustomStringConvertible
++ _associated conformance 16GameServicesCore14AnySortableKeyO14NoneCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOs0hF0AAs28CustomDebugStringConvertible
++ _associated conformance 16GameServicesCore14AnySortableKeyO16StringCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOSHAASQ
++ _associated conformance 16GameServicesCore14AnySortableKeyO16StringCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOs0hF0AAs011CustomDebugG11Convertible
++ _associated conformance 16GameServicesCore14AnySortableKeyO16StringCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOs0hF0AAs06CustomG11Convertible
++ _associated conformance 16GameServicesCore14AnySortableKeyOSLAASQ
++ _associated conformance 16GameServicesCore14AppMetadataTTLOSHAASQ
++ _associated conformance 16GameServicesCore15ApplicationTypeOSHAASQ
++ _associated conformance 16GameServicesCore19MetadataEligibilityVs10SetAlgebraAASQ
++ _associated conformance 16GameServicesCore19MetadataEligibilityVs10SetAlgebraAAs25ExpressibleByArrayLiteral
++ _associated conformance 16GameServicesCore19MetadataEligibilityVs9OptionSetAASY
++ _associated conformance 16GameServicesCore19MetadataEligibilityVs9OptionSetAAs0G7Algebra
++ _associated conformance 16GameServicesCore19PurchaseHistoryDataV10CodingKeys024_6CF0FD63E4F3DE8D9F1FEB5K7F7D2F56LLOSHAASQ
++ _associated conformance 16GameServicesCore19PurchaseHistoryDataV10CodingKeys024_6CF0FD63E4F3DE8D9F1FEB5K7F7D2F56LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 16GameServicesCore19PurchaseHistoryDataV10CodingKeys024_6CF0FD63E4F3DE8D9F1FEB5K7F7D2F56LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 16GameServicesCore22AppMetadataEnvironmentOSHAASQ
++ _associated conformance 16GameServicesCore23AnySortableKeyValuePairV10CodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOyx_GSHAASQ
++ _associated conformance 16GameServicesCore23AnySortableKeyValuePairV10CodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOyx_Gs0iF0AAs23CustomStringConvertible
++ _associated conformance 16GameServicesCore23AnySortableKeyValuePairV10CodingKeys33_AE6147B80275941583AC3505E7DB44E8LLOyx_Gs0iF0AAs28CustomDebugStringConvertible
++ _associated conformance 16GameServicesCore26AppPurchaseHistoryProviderC0defG5ErrorOSHAASQ
++ _swift_asyncLet_begin
++ _swift_asyncLet_finish
++ _swift_asyncLet_get_throwing
++ _swift_checkMetadataState
++ _swift_cvw_initEnumMetadataMultiPayloadWithLayoutString
++ _swift_cvw_multiPayloadEnumGeneric_destructiveInjectEnumTag
++ _swift_cvw_multiPayloadEnumGeneric_getEnumTag
++ _swift_dynamicCastClass
++ _swift_getExistentialTypeMetadata
++ _swift_unknownObjectRetain_n
++ _symbolic $s16GameServicesCore0A15SummaryProtocolP
++ _symbolic $s16GameServicesCore0A16InternalProtocolP
++ _symbolic $s16GameServicesCore0A17PolicyAppProtocolP
++ _symbolic $s16GameServicesCore0A20ListMetadataProtocolP
++ _symbolic $s16GameServicesCore0A25SubLibraryServiceProtocolP
++ _symbolic $s16GameServicesCore0A28ListMetadataProviderProtocolP
++ _symbolic $s16GameServicesCore0A28RestrictionsProviderProtocolP
++ _symbolic $s16GameServicesCore17ScopedIDsProtocolP
++ _symbolic $s16GameServicesCore19AppMetadataProtocolP
++ _symbolic $s16GameServicesCore20FriendServiceSupportP
++ _symbolic $s16GameServicesCore21ProfileServiceSupportP
++ _symbolic $s16GameServicesCore23InstallMetadataProtocolP
++ _symbolic $s16GameServicesCore31PurchaseHistoryProviderProtocolP
++ _symbolic $ss10SetAlgebraP
++ _symbolic $ss25ExpressibleByArrayLiteralP
++ _symbolic $ss9OptionSetP
++ _symbolic SDySSSiG
++ _symbolic SDySS_____G 16GameServicesCore015PurchaseHistoryA0V
++ _symbolic SDySS_____GSg 10Foundation4DateV
++ _symbolic SDySS_____GSg______pIegHozo_ 10Foundation4DateV s5ErrorP
++ _symbolic SDySS______pG 16GameServicesCore0A16InternalProtocolP
++ _symbolic SDySS______pG 16GameServicesCore0A17PolicyAppProtocolP
++ _symbolic SDySS______pG 16GameServicesCore19AppMetadataProtocolP
++ _symbolic SDySS______pGSg 16GameServicesCore0A15SummaryProtocolP
++ _symbolic SDySS______pGSg 16GameServicesCore0A16InternalProtocolP
++ _symbolic SDySS______pG______pIegHozo_ 16GameServicesCore0A16InternalProtocolP s5ErrorP
++ _symbolic SDySS______pG______pIegHozo_ 16GameServicesCore19AppMetadataProtocolP s5ErrorP
++ _symbolic SDySS_____y______pGG 12GameServices3RefV AA0A0P
++ _symbolic SS3key______5valuet 16GameServicesCore0A15LibraryMetadataV
++ _symbolic SS3key_______p5valuet 16GameServicesCore0A17PolicyAppProtocolP
++ _symbolic SS3key_______p5valuet 16GameServicesCore19AppMetadataProtocolP
++ _symbolic SS3key______y______pG5valuet 12GameServices3RefV AA0A0P
++ _symbolic SS3key______y______pG5valuetSg 12GameServices3RefV AA0A0P
++ _symbolic SS5value_t
++ _symbolic SS______y______pGt 12GameServices3RefV AA0A0P
++ _symbolic SS______y______pGtSg 12GameServices3RefV AA0A0P
++ _symbolic SaySo21ASDPurchaseHistoryAppCG
++ _symbolic SaySo9ACAccountCGSg
++ _symbolic Say_____G 12GameServices0A11DescriptionV12CapabilitiesV
++ _symbolic Say_____G 12GameServices0A11DescriptionV19CompatiblePlatformsV
++ _symbolic Say_____G 12GameServices0A5GenreV
++ _symbolic Say_____G 16GameServicesCore0A10IdentifierV
++ _symbolic Say_____G 16GameServicesCore0A31LibraryDataFetchingRequirementsV
++ _symbolic Say_____SgG 12GameServices0A11DescriptionV
++ _symbolic Say_____y_____GG 16GameServicesCore23AnySortableKeyValuePairV 0aB00A7HistoryV
++ _symbolic Say_____y______pGG_____Say_____SgG______pIetMHgTgozo_ 12GameServices3RefV AA0A0P 0aB4Core0A14LibraryServiceC AA0A11DescriptionV s5ErrorP
++ _symbolic Say_____y_____y______pGGG 16GameServicesCore23AnySortableKeyValuePairV 0aB03RefV AD0A0P
++ _symbolic Sb8inserted______17memberAfterInsertt 12GameServices0A11DescriptionV12CapabilitiesV
++ _symbolic ScCySaySo21ASDPurchaseHistoryAppCG______pG s5ErrorP
++ _symbolic ScCySaySo9ACAccountCGSg______pG s5ErrorP
++ _symbolic ScTy__________GSg 16GameServicesCore0A12RestrictionsV s5NeverO
++ _symbolic So18ASDPurchaseHistoryC
++ _symbolic So31NSDistributedNotificationCenterC
++ _symbolic _____ 16GameServicesCore015PurchaseHistoryA0V
++ _symbolic _____ 16GameServicesCore015PurchaseHistoryA0V10CodingKeys024_6CF0FD63E4F3DE8D9F1FEB5J7F7D2F56LLO
++ _symbolic _____ 16GameServicesCore0A10IdentifierV
++ _symbolic _____ 16GameServicesCore0A12RestrictionsV
++ _symbolic _____ 16GameServicesCore0A12RestrictionsV8DefaultsO
++ _symbolic _____ 16GameServicesCore0A14LibraryServiceC
++ _symbolic _____ 16GameServicesCore0A14PolicyProviderV
++ _symbolic _____ 16GameServicesCore0A14PolicyProviderV4DataV
++ _symbolic _____ 16GameServicesCore0A15LibraryMetadataV
++ _symbolic _____ 16GameServicesCore0A19ListMetadataRequestV
++ _symbolic _____ 16GameServicesCore0A20ListMetadataProviderV
++ _symbolic _____ 16GameServicesCore0A20ListMetadataProviderV0A10CenterData33_52E53FDD248DC3CFEE02A413DB14190FLLV
++ _symbolic _____ 16GameServicesCore0A23LibraryAggregateServiceV
++ _symbolic _____ 16GameServicesCore0A26RestrictionsPolicyProviderC
++ _symbolic _____ 16GameServicesCore0A26RestrictionsPolicyProviderC0dF5ErrorO
++ _symbolic _____ 16GameServicesCore0A31LibraryDataFetchingRequirementsV
++ _symbolic _____ 16GameServicesCore12QueryableIDsV
++ _symbolic _____ 16GameServicesCore14AnySortableKeyO
++ _symbolic _____ 16GameServicesCore14AnySortableKeyO10CodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____ 16GameServicesCore14AnySortableKeyO14DateCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____ 16GameServicesCore14AnySortableKeyO14NoneCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____ 16GameServicesCore14AnySortableKeyO16StringCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____ 16GameServicesCore14AppMetadataTTLO
++ _symbolic _____ 16GameServicesCore15ApplicationTypeO
++ _symbolic _____ 16GameServicesCore19MetadataEligibilityV
++ _symbolic _____ 16GameServicesCore19PurchaseHistoryDataV
++ _symbolic _____ 16GameServicesCore19PurchaseHistoryDataV10CodingKeys024_6CF0FD63E4F3DE8D9F1FEB5K7F7D2F56LLO
++ _symbolic _____ 16GameServicesCore19RestrictionsFetcherC
++ _symbolic _____ 16GameServicesCore22AppMetadataEnvironmentO
++ _symbolic _____ 16GameServicesCore23AnySortableKeyValuePairV
++ _symbolic _____ 16GameServicesCore23AnySortableKeyValuePairV10CodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____ 16GameServicesCore24InternalPlayerIDProviderV
++ _symbolic _____ 16GameServicesCore26AppPurchaseHistoryProviderC
++ _symbolic _____ 16GameServicesCore26AppPurchaseHistoryProviderC0defG5ErrorO
++ _symbolic _____3key_yp5valuet 16GameServicesCore29DefaultChallengeStoreRegistryC0eF3Key33_2D441778A4A5881EFABEBF590F5A6194LLV
++ _symbolic _____5value_t 10Foundation4DateV
++ _symbolic _____IeAgHr_ 16GameServicesCore0A12RestrictionsV
++ _symbolic _____Sg 12GameServices0A11DescriptionV
++ _symbolic _____Sg 12GameServices0A7HistoryV04PlayC0V
++ _symbolic _____Sg 12GameServices7ProfileV13SubscriptionsV
++ _symbolic _____Sg 16GameServicesCore015PurchaseHistoryA0V
++ _symbolic _____Sg 16GameServicesCore0A12RestrictionsV
++ _symbolic _____Sg 16GameServicesCore0A15LibraryMetadataV
++ _symbolic _____SgSg 12GameServices0A18ActivityDefinitionV
++ _symbolic _____Sg_____SgSuSg_____Sg_____y______pG__________yAHy______pGG______pIetMHnTnTyTnTnTgrzo_ 12GameServices0A7FiltersV AA0A14SortDescriptorV AA6CursorV AA3RefV AA6PlayerP 0aB4Core0A14LibraryServiceC AA4PageV AA0A0P s5ErrorP
++ _symbolic _____Sg_____SgSuSg_____Sg_____y______pG__________y_____G______pIetMHnTnTyTnTnTgrzo_ 12GameServices0A7FiltersV AA0A14SortDescriptorV AA6CursorV AA3RefV AA6PlayerP 0aB4Core0A14LibraryServiceC AA4PageV AA0A7HistoryV s5ErrorP
++ _symbolic ______AAt 16GameServicesCore14AnySortableKeyO
++ _symbolic __________Say_____G______pIetMHnTgozo_ 12GameServices04ListA12GenreRequestV 0aB4Core0A14LibraryServiceC AA0aD0V s5ErrorP
++ _symbolic __________Say_____SgG______pIetMHnTgozo_ 12GameServices20DescribeGamesRequestV 0aB4Core0A14LibraryServiceC AA0A11DescriptionV s5ErrorP
++ _symbolic ________________pIetMHgrzo_ 16GameServicesCore0A14LibraryServiceC AA19PurchaseHistoryDataV s5ErrorP
++ _symbolic _______________y_____G______pIetMHnTgrzo_ 12GameServices16ListGamesRequestV 0aB4Core0A14LibraryServiceC AA4PageV AA0A7HistoryV s5ErrorP
++ _symbolic _______________y_____y______pGG______pIetMHnTgrzo_ 12GameServices16ListGamesRequestV 0aB4Core0A14LibraryServiceC AA4PageV AA3RefV AA0A0P s5ErrorP
++ _symbolic ___________pIegHozo_ 16GameServicesCore0A20ListMetadataProviderV0A10CenterData33_52E53FDD248DC3CFEE02A413DB14190FLLV s5ErrorP
++ _symbolic ______p 12GameServices0A22LibraryServiceProtocolP
++ _symbolic ______p 16GameServicesCore0A15SummaryProtocolP
++ _symbolic ______p 16GameServicesCore0A16InternalProtocolP
++ _symbolic ______p 16GameServicesCore0A20ListMetadataProtocolP
++ _symbolic ______p 16GameServicesCore0A28ListMetadataProviderProtocolP
++ _symbolic ______p 16GameServicesCore0A28RestrictionsProviderProtocolP
++ _symbolic ______p 16GameServicesCore19AppMetadataProtocolP
++ _symbolic ______p 16GameServicesCore20FriendServiceSupportP
++ _symbolic ______p 16GameServicesCore21ProfileServiceSupportP
++ _symbolic ______p 16GameServicesCore23InstallMetadataProtocolP
++ _symbolic ______p 16GameServicesCore31PurchaseHistoryProviderProtocolP
++ _symbolic ______pSg 16GameServicesCore0A15SummaryProtocolP
++ _symbolic ______pSg 16GameServicesCore0A16InternalProtocolP
++ _symbolic ______pSg 16GameServicesCore0A20ListMetadataProtocolP
++ _symbolic ______pSg 16GameServicesCore17ScopedIDsProtocolP
++ _symbolic ______pSg 16GameServicesCore19AppMetadataProtocolP
++ _symbolic ______pSg 16GameServicesCore23InstallMetadataProtocolP
++ _symbolic _____ySS_____G s17_NativeDictionaryV 16GameServicesCore015PurchaseHistoryC0V
++ _symbolic _____ySS_____G s17_NativeDictionaryV 16GameServicesCore0C15LibraryMetadataV
++ _symbolic _____ySS______pG s17_NativeDictionaryV 16GameServicesCore0C15SummaryProtocolP
++ _symbolic _____ySS______pG s17_NativeDictionaryV 16GameServicesCore0C16InternalProtocolP
++ _symbolic _____ySS______pG s17_NativeDictionaryV 16GameServicesCore19AppMetadataProtocolP
++ _symbolic _____ySS______pG s18_DictionaryStorageC 16GameServicesCore0C16InternalProtocolP
++ _symbolic _____ySS______pG s18_DictionaryStorageC 16GameServicesCore0C20ListMetadataProtocolP
++ _symbolic _____ySS______pG s18_DictionaryStorageC 16GameServicesCore19AppMetadataProtocolP
++ _symbolic _____ySS_____y______pGG s17_NativeDictionaryV 12GameServices3RefV AC0C0P
++ _symbolic _____ySS_____y______pGG s18_DictionaryStorageC 12GameServices3RefV AC0C0P
++ _symbolic _____y_____G 11Distributed18RemoteCallArgumentV 12GameServices04ListE12GenreRequestV
++ _symbolic _____y_____G 11Distributed18RemoteCallArgumentV 12GameServices16ListGamesRequestV
++ _symbolic _____y_____G 11Distributed18RemoteCallArgumentV 12GameServices20DescribeGamesRequestV
++ _symbolic _____y_____G 12GameServices4PageV AA0A7HistoryV
++ _symbolic _____y_____G 16GameServicesCore23AnySortableKeyValuePairV 0aB00A7HistoryV
++ _symbolic _____y_____G s11_SetStorageC 12GameServices0C5GenreV
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16GameServicesCore015PurchaseHistoryD0V10CodingKeys024_6CF0FD63E4F3DE8D9F1FEB5M7F7D2F56LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16GameServicesCore14AnySortableKeyO10CodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16GameServicesCore14AnySortableKeyO14DateCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16GameServicesCore14AnySortableKeyO14NoneCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16GameServicesCore14AnySortableKeyO16StringCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16GameServicesCore19PurchaseHistoryDataV10CodingKeys024_6CF0FD63E4F3DE8D9F1FEB5N7F7D2F56LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16GameServicesCore015PurchaseHistoryD0V10CodingKeys024_6CF0FD63E4F3DE8D9F1FEB5M7F7D2F56LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16GameServicesCore14AnySortableKeyO10CodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16GameServicesCore14AnySortableKeyO14DateCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16GameServicesCore14AnySortableKeyO14NoneCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16GameServicesCore14AnySortableKeyO16StringCodingKeys33_AE6147B80275941583AC3505E7DB44E8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16GameServicesCore19PurchaseHistoryDataV10CodingKeys024_6CF0FD63E4F3DE8D9F1FEB5N7F7D2F56LLO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 10Foundation4DateV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 12GameServices0D5GenreV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 12GameServices0D7HistoryV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 16GameServicesCore0D10IdentifierV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 16GameServicesCore0D15LibraryMetadataV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 16GameServicesCore0D31LibraryDataFetchingRequirementsV
++ _symbolic _____y_____SgG s23_ContiguousArrayStorageC 10Foundation4DateV
++ _symbolic _____y_____SgG s23_ContiguousArrayStorageC 12GameServices0D11DescriptionV
++ _symbolic _____y______pG s23_ContiguousArrayStorageC 16GameServicesCore0D20ListMetadataProtocolP
++ _symbolic _____y______pG s23_ContiguousArrayStorageC 16GameServicesCore19AppMetadataProtocolP
++ _symbolic _____y_____y_____GG 10Foundation14SortDescriptorV 16GameServicesCore23AnySortableKeyValuePairV 0dE00D7HistoryV
++ _symbolic _____y_____y_____GG s23_ContiguousArrayStorageC 16GameServicesCore23AnySortableKeyValuePairV 0dE00D7HistoryV
++ _symbolic _____y_____y______pGG 16GameServicesCore23AnySortableKeyValuePairV 0aB03RefV AD0A0P
++ _symbolic _____y_____y_____y______pGGG 10Foundation14SortDescriptorV 16GameServicesCore23AnySortableKeyValuePairV 0dE03RefV AG0D0P
++ _symbolic _____y_____y_____y______pGGG s23_ContiguousArrayStorageC 16GameServicesCore23AnySortableKeyValuePairV 0dE03RefV AF0D0P
++ _symbolic _____y_____ypG s18_DictionaryStorageC 16GameServicesCore29DefaultChallengeStoreRegistryC0gH3Key33_2D441778A4A5881EFABEBF590F5A6194LLV
++ _symbolic yycSg
++ _type_layout_string 16GameServicesCore0A10IdentifierV
++ _type_layout_string 16GameServicesCore0A12RestrictionsV
++ _type_layout_string 16GameServicesCore0A14PolicyProviderV
++ _type_layout_string 16GameServicesCore0A14PolicyProviderV4DataV
++ _type_layout_string 16GameServicesCore0A20ListMetadataProviderV
++ _type_layout_string 16GameServicesCore0A20ListMetadataProviderV0A10CenterData33_52E53FDD248DC3CFEE02A413DB14190FLLV
++ _type_layout_string 16GameServicesCore0A23LibraryAggregateServiceV
++ _type_layout_string 16GameServicesCore0A31LibraryDataFetchingRequirementsV
++ _type_layout_string 16GameServicesCore12QueryableIDsV
++ _type_layout_string 16GameServicesCore19MetadataEligibilityV
++ _type_layout_string 16GameServicesCore19PurchaseHistoryDataV
++ block_copy_helper.2
++ block_copy_helper.5
++ block_descriptor.4
++ block_descriptor.7
++ block_destroy_helper.3
++ block_destroy_helper.6
++ get_witness_table SHRzlSSSHHPyHC.339
++ get_witness_table SHRzlSbSHHPyHC.366
++ get_witness_table SlRzlSaySSGSlHPyHC.342
++ objectdestroy.21Tm
++ objectdestroy.5Tm
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- _get_enum_tag_for_layout_string 16GameServicesCore04FakeB12DataProviderVSg
+- _symbolic _____ 16GameServicesCore04FakeA15KitDataProviderV
+- _symbolic _____Sg 16GameServicesCore04FakeB12DataProviderV
+- _type_layout_string 16GameServicesCore04FakeA15KitDataProviderV
+- get_witness_table SHRzlSSSHHPyHC.338
+- get_witness_table SHRzlSbSHHPyHC.365
+- get_witness_table SlRzlSaySSGSlHPyHC.341
+
+```

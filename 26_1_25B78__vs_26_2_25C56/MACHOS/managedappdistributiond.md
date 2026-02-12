@@ -1,0 +1,87 @@
+## managedappdistributiond
+
+> `/System/Library/Frameworks/ManagedAppDistribution.framework/Support/managedappdistributiond`
+
+```diff
+
+-3.1.14.1.1
+-  __TEXT.__text: 0x3f82cc
+-  __TEXT.__auth_stubs: 0x54d0
++3.2.13.0.0
++  __TEXT.__text: 0x3f9518
++  __TEXT.__auth_stubs: 0x5500
+   __TEXT.__objc_stubs: 0x19c0
+-  __TEXT.__objc_methlist: 0x1e9c
+-  __TEXT.__const: 0x23190
++  __TEXT.__objc_methlist: 0x1eb4
++  __TEXT.__const: 0x231c0
+   __TEXT.__swift5_entry: 0x8
+-  __TEXT.__cstring: 0x8be5
+-  __TEXT.__oslogstring: 0x9a12
++  __TEXT.__cstring: 0x8c15
++  __TEXT.__oslogstring: 0x9ab2
+   __TEXT.__swift5_typeref: 0x5256
+-  __TEXT.__objc_methname: 0x5b9e
++  __TEXT.__objc_methname: 0x5b8e
+   __TEXT.__objc_classname: 0x3d2
+   __TEXT.__objc_methtype: 0x141f
+   __TEXT.__gcc_except_tab: 0x310
+   __TEXT.__dlopen_cstrs: 0x66
+-  __TEXT.__constg_swiftt: 0x6488
++  __TEXT.__constg_swiftt: 0x6480
+   __TEXT.__swift5_proto: 0x15a4
+   __TEXT.__swift5_types: 0x81c
+   __TEXT.__swift_as_entry: 0x980
+-  __TEXT.__swift_as_ret: 0xf1c
++  __TEXT.__swift_as_ret: 0xf30
+   __TEXT.__swift5_protos: 0xa4
+-  __TEXT.__info_plist: 0x5be
+-  __TEXT.__unwind_info: 0xe300
+-  __TEXT.__eh_frame: 0x2c640
+-  __DATA_CONST.__auth_got: 0x2a78
+-  __DATA_CONST.__got: 0x1880
+-  __DATA_CONST.__auth_ptr: 0x1608
++  __TEXT.__info_plist: 0x5b9
++  __TEXT.__unwind_info: 0xe2a0
++  __TEXT.__eh_frame: 0x2c360
++  __DATA_CONST.__auth_got: 0x2a90
++  __DATA_CONST.__got: 0x1888
++  __DATA_CONST.__auth_ptr: 0x1610
+   __DATA_CONST.__const: 0x1d518
+   __DATA_CONST.__cfstring: 0xae0
+   __DATA_CONST.__objc_classlist: 0x2f0
+
+   __DATA_CONST.__objc_protorefs: 0xa8
+   __DATA_CONST.__objc_superrefs: 0x78
+   __DATA_CONST.__objc_intobj: 0x18
+-  __DATA.__objc_const: 0x6a88
+-  __DATA.__objc_selrefs: 0x1a80
++  __DATA.__objc_const: 0x6a60
++  __DATA.__objc_selrefs: 0x1a78
+   __DATA.__objc_ivar: 0xcc
+-  __DATA.__objc_data: 0x1fa0
+-  __DATA.__data: 0xcdd8
++  __DATA.__objc_data: 0x2058
++  __DATA.__data: 0xcd80
+   __DATA.__bss: 0x29958
+   __DATA.__common: 0xc78
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+
+   - /usr/lib/swift/libswift_DarwinFoundation3.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 198879D3-7F31-338F-97EA-06C6AE2E9555
+-  Functions: 13098
+-  Symbols:   2548
++  UUID: C5DB19D2-B459-3A5A-8912-C2A88237FDA3
++  Functions: 13072
++  Symbols:   2552
+   CStrings:  0
+ 
+Symbols:
++ _$s10Foundation3URLV12relativePathSSvg
++ _$s22ManagedAppDistribution17DDMPurchaseMethodOSQAAMc
++ _$s6System8FilePathV13lastComponentAC0E0VSgvg
++ _$sSo13NSFileManagerC10FoundationE10enumerator2at26includingPropertiesForKeys7options12errorHandlerSo21NSDirectoryEnumeratorCSgAC3URLV_SaySo16NSURLResourceKeyaGSgSo0M18EnumerationOptionsVSbAM_s5Error_ptcSgtF
+
+```

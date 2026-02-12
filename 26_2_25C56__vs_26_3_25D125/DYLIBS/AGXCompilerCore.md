@@ -1,0 +1,83 @@
+## AGXCompilerCore
+
+> `/System/Library/PrivateFrameworks/AGXCompilerCore.framework/Versions/A/AGXCompilerCore`
+
+```diff
+
+-342.3.0.0.0
+-  __TEXT.__text: 0x227b94
++345.20.4.0.0
++  __TEXT.__text: 0x227ce8
+   __TEXT.__auth_stubs: 0x26c0
+   __TEXT.__const: 0x39d30
+   __TEXT.__oslogstring: 0x417
+-  __TEXT.__cstring: 0x1aa25
++  __TEXT.__cstring: 0x1aa44
+   __TEXT.__objc_methname: 0xb
+   __TEXT.__objc_stubs: 0x20
+   __DATA_CONST.__got: 0x150
+
+   __AUTH.__data: 0x50
+   __AUTH.__thread_vars: 0x30
+   __AUTH.__thread_bss: 0x30
+-  __DATA.__bss: 0x3de0
++  __DATA.__bss: 0x3dd0
+   __DATA_DIRTY.__data: 0x80
+   __DATA_DIRTY.__bss: 0x1278
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 9296C0A2-E132-380F-82EE-DC03977B37A3
++  UUID: 0CB42E48-0CE1-36D5-B965-9C898AC42F77
+   Functions: 7021
+-  Symbols:   11539
++  Symbols:   11537
+   CStrings:  0
+ 
+Symbols:
++ _ZL14isStringMDNodePN4llvm8MetadataEPKc.3295
++ _ZL14isStringMDNodePN4llvm8MetadataEPKc.3477
++ _ZL15_agcFieldStringINSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEES6_RKS6_RKT_.4109
++ _ZL15_agcFieldStringIPKcENSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERKS8_RKT_.4027
++ _ZL15_agcFieldStringIPKcENSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERKS8_RKT_.4121
++ _ZL15_agcFieldStringIbENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEERKS6_RKT_.4129
++ _ZL15_agcFieldStringIhENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEERKS6_RKT_.4127
++ _ZL15_agcFieldStringIjENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEERKS6_RKT_.4105
++ _ZL15_agcFieldStringItENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEERKS6_RKT_.4128
++ _ZL15_agcFieldStringIyENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEERKS6_RKT_.4145
++ _ZL16_agcIndentedLineNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEj.3972
++ _ZL16_agcIndentedLineNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEj.4029
++ _ZL16_agcIndentedLineNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEj.4083
++ _ZL16_agcIndentedLineNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEj.4108
++ _ZL16pixel_data_types.3121
++ _ZL18_agcFieldStringHexRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEy.4125
++ _ZL19_agcGroupWithHeaderNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjSt16initializer_listIS5_E.4107
++ _ZL25_AGCFPRoundingModeStrings.2910
++ _ZL33_agcPRIDAllocationStrategyStrings.4130
++ _ZN4llvm12function_refIFNS_8OptionalINSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEEENS_9StringRefEEE11callback_fnINS_3$_0EEES9_lSA_.4049
+- _ZL14isStringMDNodePN4llvm8MetadataEPKc.3294
+- _ZL14isStringMDNodePN4llvm8MetadataEPKc.3476
+- _ZL15_agcFieldStringINSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEES6_RKS6_RKT_.4108
+- _ZL15_agcFieldStringIPKcENSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERKS8_RKT_.4026
+- _ZL15_agcFieldStringIPKcENSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERKS8_RKT_.4120
+- _ZL15_agcFieldStringIbENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEERKS6_RKT_.4128
+- _ZL15_agcFieldStringIhENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEERKS6_RKT_.4126
+- _ZL15_agcFieldStringIjENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEERKS6_RKT_.4104
+- _ZL15_agcFieldStringItENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEERKS6_RKT_.4127
+- _ZL15_agcFieldStringIyENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEERKS6_RKT_.4133
+- _ZL16_agcIndentedLineNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEj.3971
+- _ZL16_agcIndentedLineNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEj.4028
+- _ZL16_agcIndentedLineNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEj.4082
+- _ZL16_agcIndentedLineNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEj.4107
+- _ZL16pixel_data_types.3120
+- _ZL18_agcFieldStringHexRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEy.4124
+- _ZL19_agcGroupWithHeaderNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjSt16initializer_listIS5_E.4106
+- _ZL25_AGCFPRoundingModeStrings.2909
+- _ZL33_agcPRIDAllocationStrategyStrings.4129
+- _ZN4llvm12function_refIFNS_8OptionalINSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEEENS_9StringRefEEE11callback_fnINS_3$_0EEES9_lSA_.4048
+- __ZGVZN36AGCLLVMDriverBVHBuilderComputeShader6createER10AGCLLVMCtxRN4llvm11LLVMContextEPK19_AGCBVHBuilderStateE17riaBvhGenOverride
+- __ZZN36AGCLLVMDriverBVHBuilderComputeShader6createER10AGCLLVMCtxRN4llvm11LLVMContextEPK19_AGCBVHBuilderStateE17riaBvhGenOverride
+
+```

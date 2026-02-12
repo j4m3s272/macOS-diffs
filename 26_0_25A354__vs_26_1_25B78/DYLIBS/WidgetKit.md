@@ -1,0 +1,141 @@
+## WidgetKit
+
+> `/System/iOSSupport/System/Library/Frameworks/WidgetKit.framework/Versions/A/WidgetKit`
+
+```diff
+
+-664.0.0.0.0
+-  __TEXT.__text: 0x3d23b8
+-  __TEXT.__auth_stubs: 0x5430
++664.1.24.0.0
++  __TEXT.__text: 0x3e1ba0
++  __TEXT.__auth_stubs: 0x5480
+   __TEXT.__objc_methlist: 0xd50
+-  __TEXT.__const: 0x233c4
+-  __TEXT.__cstring: 0x9b6f
+-  __TEXT.__swift5_typeref: 0xc0e4
+-  __TEXT.__swift5_reflstr: 0x4e71
+-  __TEXT.__swift5_assocty: 0x1ce0
+-  __TEXT.__constg_swiftt: 0xc870
+-  __TEXT.__swift5_fieldmd: 0x6c8c
++  __TEXT.__const: 0x25808
++  __TEXT.__cstring: 0x9c9f
++  __TEXT.__swift5_typeref: 0xc17c
++  __TEXT.__swift5_reflstr: 0x4ee1
++  __TEXT.__swift5_assocty: 0x1cf8
++  __TEXT.__constg_swiftt: 0xc978
++  __TEXT.__swift5_fieldmd: 0x6cec
+   __TEXT.__swift5_builtin: 0x334
+-  __TEXT.__swift5_proto: 0x1354
+-  __TEXT.__swift5_types: 0xce0
+-  __TEXT.__swift5_capture: 0x96d4
++  __TEXT.__swift5_proto: 0x1364
++  __TEXT.__swift5_types: 0xcf4
++  __TEXT.__swift5_capture: 0x972c
+   __TEXT.__oslogstring: 0x3043
+   __TEXT.__swift5_mpenum: 0x88
+   __TEXT.__swift_as_entry: 0x380
+   __TEXT.__swift_as_ret: 0x3fc
+   __TEXT.__swift5_protos: 0xf4
+-  __TEXT.__unwind_info: 0x5ff8
+-  __TEXT.__eh_frame: 0x750c
++  __TEXT.__unwind_info: 0x6058
++  __TEXT.__eh_frame: 0x7544
+   __TEXT.__objc_classname: 0x12e
+-  __TEXT.__objc_methname: 0x1ebc
++  __TEXT.__objc_methname: 0x1f54
+   __TEXT.__objc_methtype: 0x295
+   __TEXT.__objc_stubs: 0x60
+-  __DATA_CONST.__got: 0x1778
++  __DATA_CONST.__got: 0x1798
+   __DATA_CONST.__const: 0x7b0
+-  __DATA_CONST.__objc_classlist: 0x308
++  __DATA_CONST.__objc_classlist: 0x318
+   __DATA_CONST.__objc_catlist: 0x10
+   __DATA_CONST.__objc_protolist: 0xd8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x9e0
++  __DATA_CONST.__objc_selrefs: 0xa20
+   __DATA_CONST.__objc_protorefs: 0x80
+-  __AUTH_CONST.__auth_got: 0x2a20
+-  __AUTH_CONST.__auth_ptr: 0x1e50
+-  __AUTH_CONST.__const: 0x221d0
++  __AUTH_CONST.__auth_got: 0x2a48
++  __AUTH_CONST.__auth_ptr: 0x1e68
++  __AUTH_CONST.__const: 0x22320
+   __AUTH_CONST.__cfstring: 0xa0
+-  __AUTH_CONST.__objc_const: 0x5e00
++  __AUTH_CONST.__objc_const: 0x5f68
+   __AUTH.__objc_data: 0x8d8
+-  __AUTH.__data: 0x35c8
+-  __DATA.__data: 0x5880
+-  __DATA.__common: 0x5c1
+-  __DATA.__bss: 0xc450
++  __AUTH.__data: 0x3738
++  __DATA.__data: 0x62e0
++  __DATA.__bss: 0xbc60
++  __DATA.__common: 0x5b1
+   __DATA_DIRTY.__objc_data: 0xc80
+-  __DATA_DIRTY.__data: 0x8f98
++  __DATA_DIRTY.__data: 0x84e8
+   __DATA_DIRTY.__common: 0x780
+-  __DATA_DIRTY.__bss: 0x19880
++  __DATA_DIRTY.__bss: 0x1a280
+   - /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 4A1B9472-E632-3A5F-9B59-4A729CA79D3D
+-  Functions: 17631
+-  Symbols:   4420
++  UUID: 9A406316-875A-36BC-AF6B-92D761E8311B
++  Functions: 17697
++  Symbols:   4444
+   CStrings:  0
+ 
+Symbols:
++ _OBJC_CLASS_$_BSColor
++ _OBJC_CLASS_$_CHSDynamicColor
++ _OBJC_CLASS_$_CHSMutableDynamicColor
++ __DATA__TtC9WidgetKit15InfoPlistReader
++ __DATA__TtC9WidgetKit41CornerOpenClockComplicationFontDefinition
++ __IVARS__TtC9WidgetKit15InfoPlistReader
++ __METACLASS_DATA__TtC9WidgetKit15InfoPlistReader
++ __METACLASS_DATA__TtC9WidgetKit41CornerOpenClockComplicationFontDefinition
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ ___swift_memcpy104_8
++ _associated conformance 9WidgetKit25HideViewInCarPlayModifierV7SwiftUI011_ArchivabledH0AASE
++ _associated conformance 9WidgetKit25HideViewInCarPlayModifierV7SwiftUI011_ArchivabledH0AASe
++ _associated conformance 9WidgetKit25HideViewInCarPlayModifierV7SwiftUI011_ArchivabledH0AaD0dH0
++ _associated conformance 9WidgetKit25HideViewInCarPlayModifierV7SwiftUI0dH0AA4BodyAdEP_AD0D0
++ _getWKSystemVersionSDK_LuckB
++ _symbolic So15CHSDynamicColorCSg
++ _symbolic _____ 9WidgetKit15InfoPlistReaderC
++ _symbolic _____ 9WidgetKit25HideViewInCarPlayModifierV
++ _symbolic _____ 9WidgetKit41CornerOpenClockComplicationFontDefinitionC
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 9WidgetKit04Hidec9InCarPlayD0V
++ _symbolic _____y_____y_____G_____G 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 9WidgetKit04Hidee9InCarPlayF0V AA14_OpacityEffectV
++ _symbolic _____yx_____G 7SwiftUI15ModifiedContentV 9WidgetKit25HideViewInCarPlayModifierV
++ _symbolic _____yx_____yx_____GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V 9WidgetKit24_ClockHandRotationEffectV
++ _type_layout_string 9WidgetKit25HideViewInCarPlayModifierV
++ get_witness_table 7SwiftUI15ModifiedContentVyAA014_ViewModifier_D0Vy9WidgetKit04Hidee9InCarPlayF0VGAA14_OpacityEffectVGAA0E0HPAiaMHPyHC_AkA0eF0HPyHCHC.1
++ get_witness_table 7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAA014_ViewModifier_D0Vy9WidgetKit24_ClockHandRotationEffectVGAA07_HiddenG0VGACyAA012SubscriptionF0Vy7Combine9PublishedV9PublisherVy10Foundation4DateV_GAA0F0PAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQOyA_AAEA0_A1_A2__Qrqd___SbyyctSQRd__lFQOyA_AAEA0_A1_A2__Qrqd___SbyyctSQRd__lFQOyA_AAEA0_A1_A2__Qrqd___SbyyctSQRd__lFQOyA_AAEA0_A1_A2__Qrqd___SbyyctSQRd__lFQOyAEyAEyAEyAEyAEyAA06_UnaryF7AdaptorVyAKGAA08_OpacityM0VGAA01_lM0VGAA022_EnvironmentKeyWritingG0VyAA15LayoutDirectionOGGAA017_AppearanceActionG0VGA19_G_SbQo__SbQo__So23CHSWidgetTintParametersCSgQo__s6UInt32VQo__AV0T10ComponentsVSgQo_GA34_GGAaZHPAnaZHPAkaZHPyHC_AmA0fG0HPyHCHC_A36_AaZHPA35_AaZHPyHC_qd0__AaZHD3_A34_HOHCHC.440
++ get_witness_table 7SwiftUI19_ConditionalContentVyAA16SubscriptionViewVy7Combine9PublishedV9PublisherVy10Foundation4DateV_GAA0F0PAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQOyApAEAqrS_Qrqd___SbyyctSQRd__lFQOyApAEAqrS_Qrqd___SbyyctSQRd__lFQOyApAEAqrS_Qrqd___SbyyctSQRd__lFQOyApAEAqrS_Qrqd___SbyyctSQRd__lFQOyAA08ModifiedD0VyAUyAUyAUyAUyAA06_UnaryF7AdaptorVyAA01_f9Modifier_D0Vy9WidgetKit24_ClockHandRotationEffectVGGAA08_OpacityY0VGAA01_xY0VGAA022_EnvironmentKeyWritingS0VyAA15LayoutDirectionOGGAA017_AppearanceActionS0VGA16_G_SbQo__SbQo__So23CHSWidgetTintParametersCSgQo__s6UInt32VQo__AK0K10ComponentsVSgQo_GA31_GAaOHPA32_AaOHPyHC_qd0__AaOHD3_A31_HOHC.441
++ get_witness_table 7SwiftUI4ViewRz7Combine9PublisherRd__s5NeverO7FailureRtd__r__lAA19_ConditionalContentVyAA012SubscriptionC0Vyqd__xGxGAaBHPAmaBHPyHC_xAaBHD1_HC.443
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx9WidgetKit04HideC17InCarPlayModifierVGAaBHPxAaBHD1__AgA0cL0HPyHCHC.2
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA30_EnvironmentKeyWritingModifierVyAA14FontDefinition_pXpGGAaBHPxAaBHD1__AhA0cI0HPyHCHC.152
++ get_witness_table 7SwiftUI4ViewRzlAA19_ConditionalContentVyxAA08ModifiedE0Vyx9WidgetKit24_ClockHandRotationEffectVGGAaBHPxAaBHD1__AjaBHPxAaBHD1__AiA0C8ModifierHPyHCHCHC.442
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- _symbolic _____yx_____G 7SwiftUI15ModifiedContentV 9WidgetKit24_ClockHandRotationEffectV
+- get_witness_table 7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAA014_ViewModifier_D0Vy9WidgetKit24_ClockHandRotationEffectVGAA07_HiddenG0VGACyAA012SubscriptionF0Vy7Combine9PublishedV9PublisherVy10Foundation4DateV_GAA0F0PAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQOyA_AAEA0_A1_A2__Qrqd___SbyyctSQRd__lFQOyA_AAEA0_A1_A2__Qrqd___SbyyctSQRd__lFQOyA_AAEA0_A1_A2__Qrqd___SbyyctSQRd__lFQOyA_AAEA0_A1_A2__Qrqd___SbyyctSQRd__lFQOyAEyAEyAEyAEyAEyAA06_UnaryF7AdaptorVyAKGAA08_OpacityM0VGAA01_lM0VGAA022_EnvironmentKeyWritingG0VyAA15LayoutDirectionOGGAA017_AppearanceActionG0VGA19_G_SbQo__SbQo__So23CHSWidgetTintParametersCSgQo__s6UInt32VQo__AV0T10ComponentsVSgQo_GA34_GGAaZHPAnaZHPAkaZHPyHC_AmA0fG0HPyHCHC_A36_AaZHPA35_AaZHPyHC_qd0__AaZHD3_A34_HOHCHC.438
+- get_witness_table 7SwiftUI19_ConditionalContentVyAA16SubscriptionViewVy7Combine9PublishedV9PublisherVy10Foundation4DateV_GAA0F0PAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQOyApAEAqrS_Qrqd___SbyyctSQRd__lFQOyApAEAqrS_Qrqd___SbyyctSQRd__lFQOyApAEAqrS_Qrqd___SbyyctSQRd__lFQOyApAEAqrS_Qrqd___SbyyctSQRd__lFQOyAA08ModifiedD0VyAUyAUyAUyAUyAA06_UnaryF7AdaptorVyAA01_f9Modifier_D0Vy9WidgetKit24_ClockHandRotationEffectVGGAA08_OpacityY0VGAA01_xY0VGAA022_EnvironmentKeyWritingS0VyAA15LayoutDirectionOGGAA017_AppearanceActionS0VGA16_G_SbQo__SbQo__So23CHSWidgetTintParametersCSgQo__s6UInt32VQo__AK0K10ComponentsVSgQo_GA31_GAaOHPA32_AaOHPyHC_qd0__AaOHD3_A31_HOHC.439
+- get_witness_table 7SwiftUI4ViewRz7Combine9PublisherRd__s5NeverO7FailureRtd__r__lAA19_ConditionalContentVyAA012SubscriptionC0Vyqd__xGxGAaBHPAmaBHPyHC_xAaBHD1_HC.441
+- get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx9WidgetKit24_ClockHandRotationEffectVGAaBHPxAaBHD1__AgA0C8ModifierHPyHCHC.440
+- get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA30_EnvironmentKeyWritingModifierVyAA14FontDefinition_pXpGGAaBHPxAaBHD1__AhA0cI0HPyHCHC.142
+
+```

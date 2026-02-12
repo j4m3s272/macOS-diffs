@@ -1,0 +1,706 @@
+## TextInputCore
+
+> `/System/Library/PrivateFrameworks/TextInputCore.framework/Versions/A/TextInputCore`
+
+```diff
+
+-3532.3.1.0.0
+-  __TEXT.__text: 0x20cc94
++3532.3.2.3.0
++  __TEXT.__text: 0x20d3a8
+   __TEXT.__auth_stubs: 0x30e0
+   __TEXT.__init_offsets: 0xbc
+   __TEXT.__objc_methlist: 0xfc98
+   __TEXT.__const: 0x2cc8
+-  __TEXT.__cstring: 0x12433
++  __TEXT.__cstring: 0x1241e
+   __TEXT.__dlopen_cstrs: 0x9d
+   __TEXT.__oslogstring: 0x36ca
+   __TEXT.__ustring: 0x3ae
+   __TEXT.__unwind_info: 0x5f38
+   __TEXT.__objc_classname: 0x20fb
+-  __TEXT.__objc_methname: 0x2ce85
++  __TEXT.__objc_methname: 0x2ce74
+   __TEXT.__objc_methtype: 0x635f
+-  __TEXT.__objc_stubs: 0x1ed80
++  __TEXT.__objc_stubs: 0x1ed60
+   __DATA_CONST.__got: 0x13e0
+   __DATA_CONST.__const: 0x1a08
+   __DATA_CONST.__objc_classlist: 0x7f8
+   __DATA_CONST.__objc_catlist: 0x60
+   __DATA_CONST.__objc_protolist: 0x180
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x92a8
++  __DATA_CONST.__objc_selrefs: 0x92a0
+   __DATA_CONST.__objc_superrefs: 0x6c8
+   __DATA_CONST.__objc_arraydata: 0xb38
+   __AUTH_CONST.__auth_got: 0x1878
+   __AUTH_CONST.__auth_ptr: 0x8
+   __AUTH_CONST.__const: 0xb8e8
+-  __AUTH_CONST.__cfstring: 0xeac0
++  __AUTH_CONST.__cfstring: 0xeaa0
+   __AUTH_CONST.__objc_const: 0x18fd0
+   __AUTH_CONST.__objc_intobj: 0x5e8
+   __AUTH_CONST.__objc_arrayobj: 0x2b8
+
+   __AUTH.__thread_vars: 0x30
+   __AUTH.__thread_bss: 0x20
+   __DATA.__objc_ivar: 0x1188
+-  __DATA.__data: 0x20d0
+-  __DATA.__bss: 0x1788
++  __DATA.__data: 0x2170
++  __DATA.__bss: 0x1790
+   __DATA.__common: 0x408
+   __DATA_DIRTY.__objc_data: 0x2f30
+-  __DATA_DIRTY.__data: 0x178
+-  __DATA_DIRTY.__bss: 0xa20
++  __DATA_DIRTY.__data: 0xd8
++  __DATA_DIRTY.__bss: 0xa18
+   __DATA_DIRTY.__common: 0x8
+   - /System/Library/Frameworks/Contacts.framework/Versions/A/Contacts
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /usr/lib/libmecabra.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libsqlite3.dylib
+-  UUID: 81DE7389-E619-36DB-8585-916CC012A98F
+-  Functions: 9950
+-  Symbols:   20587
++  UUID: 1D3BE95F-B491-3CF2-858E-99B6F3A9A39E
++  Functions: 9952
++  Symbols:   20589
+   CStrings:  0
+ 
+Symbols:
++ _ZL13kTITokenIDUNK.11163
++ _ZL13kTITokenIDUNK.11311
++ _ZL13kTITokenIDUNK.11456
++ _ZL13kTITokenIDUNK.11549
++ _ZL13kTITokenIDUNK.19604
++ _ZL13kTITokenIDUNK.22643
++ _ZL17__testingInstance.14712
++ _ZN2KBL26k_invalid_likelihood_valueE.10206
++ _ZN2KBL26k_invalid_likelihood_valueE.10235
++ _ZN2KBL26k_invalid_likelihood_valueE.10944
++ _ZN2KBL26k_invalid_likelihood_valueE.11140
++ _ZN2KBL26k_invalid_likelihood_valueE.11200
++ _ZN2KBL26k_invalid_likelihood_valueE.11567
++ _ZN2KBL26k_invalid_likelihood_valueE.11793
++ _ZN2KBL26k_invalid_likelihood_valueE.12013
++ _ZN2KBL26k_invalid_likelihood_valueE.12571
++ _ZN2KBL26k_invalid_likelihood_valueE.14614
++ _ZN2KBL26k_invalid_likelihood_valueE.14941
++ _ZN2KBL26k_invalid_likelihood_valueE.15037
++ _ZN2KBL26k_invalid_likelihood_valueE.15042
++ _ZN2KBL26k_invalid_likelihood_valueE.16670
++ _ZN2KBL26k_invalid_likelihood_valueE.16913
++ _ZN2KBL26k_invalid_likelihood_valueE.17226
++ _ZN2KBL26k_invalid_likelihood_valueE.17299
++ _ZN2KBL26k_invalid_likelihood_valueE.17364
++ _ZN2KBL26k_invalid_likelihood_valueE.17373
++ _ZN2KBL26k_invalid_likelihood_valueE.18069
++ _ZN2KBL26k_invalid_likelihood_valueE.19605
++ _ZN2KBL26k_invalid_likelihood_valueE.19637
++ _ZN2KBL26k_invalid_likelihood_valueE.2489
++ _ZN2KBL26k_invalid_likelihood_valueE.2928
++ _ZN2KBL26k_invalid_likelihood_valueE.3281
++ _ZN2KBL26k_invalid_likelihood_valueE.3318
++ _ZN2KBL26k_invalid_likelihood_valueE.3533
++ _ZN2KBL26k_invalid_likelihood_valueE.3636
++ _ZN2KBL26k_invalid_likelihood_valueE.4132
++ _ZN2KBL26k_invalid_likelihood_valueE.4228
++ _ZN2KBL26k_invalid_likelihood_valueE.4526
++ _ZN2KBL26k_invalid_likelihood_valueE.4650
++ _ZN2KBL26k_invalid_likelihood_valueE.4654
++ _ZN2KBL26k_invalid_likelihood_valueE.4735
++ _ZN2KBL26k_invalid_likelihood_valueE.4972
++ _ZN2KBL26k_invalid_likelihood_valueE.5074
++ _ZN2KBL26k_invalid_likelihood_valueE.5826
++ _ZN2KBL26k_invalid_likelihood_valueE.7014
++ _ZN2KBL26k_invalid_likelihood_valueE.9295
++ _ZN2KBL26k_invalid_likelihood_valueE.9372
++ _ZN2KBL26k_invalid_likelihood_valueE.9960
++ __63-[TIKeyboardInputManager_mul handleCandidateAutocapitalization]_block_invoke.40
++ __65-[TIKeyboardInputManager_mul updateLanguageModelForKeyboardState]_block_invoke.113
++ __89-[TIKeyboardInputManager_mul updateAutocorrectionListGivenOutdatedInput:andUpdatedInput:]_block_invoke.23
++ __Block_byref_object_copy_.10035
++ __Block_byref_object_copy_.104
++ __Block_byref_object_copy_.10696
++ __Block_byref_object_copy_.11151
++ __Block_byref_object_copy_.11552
++ __Block_byref_object_copy_.12008
++ __Block_byref_object_copy_.12043
++ __Block_byref_object_copy_.12849
++ __Block_byref_object_copy_.14501
++ __Block_byref_object_copy_.14892
++ __Block_byref_object_copy_.16231
++ __Block_byref_object_copy_.16341
++ __Block_byref_object_copy_.16534
++ __Block_byref_object_copy_.17018
++ __Block_byref_object_copy_.18358
++ __Block_byref_object_copy_.18419
++ __Block_byref_object_copy_.18504
++ __Block_byref_object_copy_.19121
++ __Block_byref_object_copy_.19591
++ __Block_byref_object_copy_.19628
++ __Block_byref_object_copy_.20068
++ __Block_byref_object_copy_.20608
++ __Block_byref_object_copy_.21757
++ __Block_byref_object_copy_.21888
++ __Block_byref_object_copy_.22055
++ __Block_byref_object_copy_.22115
++ __Block_byref_object_copy_.22369
++ __Block_byref_object_copy_.22626
++ __Block_byref_object_copy_.2419
++ __Block_byref_object_copy_.2508
++ __Block_byref_object_copy_.2862
++ __Block_byref_object_copy_.3825
++ __Block_byref_object_copy_.4950
++ __Block_byref_object_copy_.5400
++ __Block_byref_object_copy_.5929
++ __Block_byref_object_copy_.6099
++ __Block_byref_object_copy_.6582
++ __Block_byref_object_copy_.6972
++ __Block_byref_object_copy_.7120
++ __Block_byref_object_copy_.7566
++ __Block_byref_object_copy_.7863
++ __Block_byref_object_copy_.8014
++ __Block_byref_object_copy_.8931
++ __Block_byref_object_copy_.92
++ __Block_byref_object_copy_.9239
++ __Block_byref_object_copy_.94
++ __Block_byref_object_copy_.9555
++ __Block_byref_object_copy_.9941
++ __Block_byref_object_dispose_.10036
++ __Block_byref_object_dispose_.105
++ __Block_byref_object_dispose_.10697
++ __Block_byref_object_dispose_.11152
++ __Block_byref_object_dispose_.11553
++ __Block_byref_object_dispose_.12009
++ __Block_byref_object_dispose_.12044
++ __Block_byref_object_dispose_.12850
++ __Block_byref_object_dispose_.14502
++ __Block_byref_object_dispose_.14893
++ __Block_byref_object_dispose_.16232
++ __Block_byref_object_dispose_.16342
++ __Block_byref_object_dispose_.16535
++ __Block_byref_object_dispose_.17019
++ __Block_byref_object_dispose_.18359
++ __Block_byref_object_dispose_.18420
++ __Block_byref_object_dispose_.18505
++ __Block_byref_object_dispose_.19122
++ __Block_byref_object_dispose_.19592
++ __Block_byref_object_dispose_.19629
++ __Block_byref_object_dispose_.20069
++ __Block_byref_object_dispose_.20609
++ __Block_byref_object_dispose_.21758
++ __Block_byref_object_dispose_.21889
++ __Block_byref_object_dispose_.22056
++ __Block_byref_object_dispose_.22116
++ __Block_byref_object_dispose_.22370
++ __Block_byref_object_dispose_.22627
++ __Block_byref_object_dispose_.2420
++ __Block_byref_object_dispose_.2509
++ __Block_byref_object_dispose_.2863
++ __Block_byref_object_dispose_.3826
++ __Block_byref_object_dispose_.4951
++ __Block_byref_object_dispose_.5401
++ __Block_byref_object_dispose_.5930
++ __Block_byref_object_dispose_.6100
++ __Block_byref_object_dispose_.6583
++ __Block_byref_object_dispose_.6973
++ __Block_byref_object_dispose_.7121
++ __Block_byref_object_dispose_.7567
++ __Block_byref_object_dispose_.7864
++ __Block_byref_object_dispose_.8015
++ __Block_byref_object_dispose_.8932
++ __Block_byref_object_dispose_.9240
++ __Block_byref_object_dispose_.93
++ __Block_byref_object_dispose_.95
++ __Block_byref_object_dispose_.9556
++ __Block_byref_object_dispose_.9942
++ __ZNSt3__112__hash_tableINS_17__hash_value_typeIN2KB6StringES3_EENS_22__unordered_map_hasherIS3_S4_NS_4hashIS3_EENS_8equal_toIS3_EELb1EEENS_21__unordered_map_equalIS3_S4_S9_S7_Lb1EEENS_9allocatorIS4_EEE19__node_insert_multiEPNS_11__hash_nodeIS4_PvEE
++ __ZNSt3__112__hash_tableINS_17__hash_value_typeIN2KB6StringES3_EENS_22__unordered_map_hasherIS3_S4_NS_4hashIS3_EENS_8equal_toIS3_EELb1EEENS_21__unordered_map_equalIS3_S4_S9_S7_Lb1EEENS_9allocatorIS4_EEE8__rehashILb1EEEvm
++ __ZNSt3__113unordered_mapIN2KB6StringES2_NS_4hashIS2_EENS_8equal_toIS2_EENS_9allocatorINS_4pairIKS2_S2_EEEEEC2ERKSC_
++ __block_descriptor_tmp.10.16714
++ __block_descriptor_tmp.10.18368
++ __block_descriptor_tmp.11.11203
++ __block_descriptor_tmp.11.11551
++ __block_descriptor_tmp.11.18372
++ __block_descriptor_tmp.11133
++ __block_descriptor_tmp.11153
++ __block_descriptor_tmp.11457
++ __block_descriptor_tmp.11480
++ __block_descriptor_tmp.12372
++ __block_descriptor_tmp.13.11477
++ __block_descriptor_tmp.13.16709
++ __block_descriptor_tmp.13008
++ __block_descriptor_tmp.14.16686
++ __block_descriptor_tmp.14503
++ __block_descriptor_tmp.14533
++ __block_descriptor_tmp.15159
++ __block_descriptor_tmp.16257
++ __block_descriptor_tmp.16343
++ __block_descriptor_tmp.16694
++ __block_descriptor_tmp.17290
++ __block_descriptor_tmp.18364
++ __block_descriptor_tmp.18384
++ __block_descriptor_tmp.19630
++ __block_descriptor_tmp.2.14509
++ __block_descriptor_tmp.2.14545
++ __block_descriptor_tmp.2.16233
++ __block_descriptor_tmp.2.16698
++ __block_descriptor_tmp.2.17291
++ __block_descriptor_tmp.2.18360
++ __block_descriptor_tmp.20.11470
++ __block_descriptor_tmp.20.11558
++ __block_descriptor_tmp.20.16684
++ __block_descriptor_tmp.20070
++ __block_descriptor_tmp.22407
++ __block_descriptor_tmp.22628
++ __block_descriptor_tmp.23.16689
++ __block_descriptor_tmp.28.11468
++ __block_descriptor_tmp.3.11557
++ __block_descriptor_tmp.3.9943
++ __block_descriptor_tmp.3291
++ __block_descriptor_tmp.4.11479
++ __block_descriptor_tmp.4726
++ __block_descriptor_tmp.4952
++ __block_descriptor_tmp.5.16236
++ __block_descriptor_tmp.5.16703
++ __block_descriptor_tmp.5.17306
++ __block_descriptor_tmp.5.4725
++ __block_descriptor_tmp.5057
++ __block_descriptor_tmp.5817
++ __block_descriptor_tmp.6.11189
++ __block_descriptor_tmp.6.3297
++ __block_descriptor_tmp.6.5818
++ __block_descriptor_tmp.7.4698
++ __block_descriptor_tmp.7.9933
++ __block_descriptor_tmp.7559
++ __block_descriptor_tmp.8.11545
++ __block_descriptor_tmp.8.16706
++ __block_descriptor_tmp.9.14507
++ __block_descriptor_tmp.9285
++ __block_descriptor_tmp.9939
++ __block_literal_global.10846
++ __block_literal_global.11162
++ __block_literal_global.11448
++ __block_literal_global.11453
++ __block_literal_global.12109
++ __block_literal_global.12370
++ __block_literal_global.12564
++ __block_literal_global.12944
++ __block_literal_global.13.15607
++ __block_literal_global.13006
++ __block_literal_global.13971
++ __block_literal_global.14172
++ __block_literal_global.14543
++ __block_literal_global.14622
++ __block_literal_global.14709
++ __block_literal_global.15285
++ __block_literal_global.15444
++ __block_literal_global.15622
++ __block_literal_global.158.5947
++ __block_literal_global.16234
++ __block_literal_global.16279
++ __block_literal_global.16297
++ __block_literal_global.16619
++ __block_literal_global.16692
++ __block_literal_global.16859
++ __block_literal_global.17509
++ __block_literal_global.17589
++ __block_literal_global.17902
++ __block_literal_global.18.13958
++ __block_literal_global.18.15602
++ __block_literal_global.18010
++ __block_literal_global.18382
++ __block_literal_global.18412
++ __block_literal_global.19136
++ __block_literal_global.19440
++ __block_literal_global.20022
++ __block_literal_global.20188
++ __block_literal_global.20542
++ __block_literal_global.218.12902
++ __block_literal_global.21918
++ __block_literal_global.22141
++ __block_literal_global.22192
++ __block_literal_global.22249
++ __block_literal_global.22359
++ __block_literal_global.22405
++ __block_literal_global.24.11471
++ __block_literal_global.2453
++ __block_literal_global.2560
++ __block_literal_global.3.15617
++ __block_literal_global.3.7007
++ __block_literal_global.31.15247
++ __block_literal_global.323.4236
++ __block_literal_global.3273
++ __block_literal_global.3371
++ __block_literal_global.3391
++ __block_literal_global.3615
++ __block_literal_global.3697
++ __block_literal_global.3713
++ __block_literal_global.3854
++ __block_literal_global.3969
++ __block_literal_global.4244
++ __block_literal_global.46.22263
++ __block_literal_global.4644
++ __block_literal_global.48.22266
++ __block_literal_global.5055
++ __block_literal_global.5648
++ __block_literal_global.5777
++ __block_literal_global.5946
++ __block_literal_global.61.22283
++ __block_literal_global.6239
++ __block_literal_global.6714
++ __block_literal_global.7010
++ __block_literal_global.7220
++ __block_literal_global.7360
++ __block_literal_global.7976
++ __block_literal_global.8.15612
++ __block_literal_global.82.15439
++ __block_literal_global.82.22304
++ __block_literal_global.8471
++ __block_literal_global.85.22309
++ __block_literal_global.86.18064
++ __block_literal_global.88.22314
++ __block_literal_global.9243
++ __block_literal_global.9615
++ __testingInstance.20192
++ __testingInstance.22138
++ __testingInstance.3376
++ __testingInstance.6241
++ __testingInstance.6758
++ __testingInstance.7223
++ sharedInstance.onceToken.11447
++ sharedInstance.onceToken.12943
++ sharedInstance.onceToken.4842
++ sharedInstance.onceToken.8470
++ singletonInstance.onceToken.13970
++ singletonInstance.onceToken.17901
++ singletonInstance.onceToken.20187
++ singletonInstance.onceToken.22140
++ singletonInstance.onceToken.6238
++ singletonInstance.onceToken.7219
++ singletonInstance.singleton.17903
++ singletonInstance.singletonInstance.13972
++ singletonInstance.singletonInstance.20189
++ singletonInstance.singletonInstance.22142
++ singletonInstance.singletonInstance.7221
+- _ZL13kTITokenIDUNK.11174
+- _ZL13kTITokenIDUNK.11322
+- _ZL13kTITokenIDUNK.11467
+- _ZL13kTITokenIDUNK.11560
+- _ZL13kTITokenIDUNK.19610
+- _ZL13kTITokenIDUNK.22649
+- _ZL17__testingInstance.14727
+- _ZN2KBL26k_invalid_likelihood_valueE.10217
+- _ZN2KBL26k_invalid_likelihood_valueE.10246
+- _ZN2KBL26k_invalid_likelihood_valueE.10955
+- _ZN2KBL26k_invalid_likelihood_valueE.11151
+- _ZN2KBL26k_invalid_likelihood_valueE.11211
+- _ZN2KBL26k_invalid_likelihood_valueE.11578
+- _ZN2KBL26k_invalid_likelihood_valueE.11805
+- _ZN2KBL26k_invalid_likelihood_valueE.12025
+- _ZN2KBL26k_invalid_likelihood_valueE.12583
+- _ZN2KBL26k_invalid_likelihood_valueE.14629
+- _ZN2KBL26k_invalid_likelihood_valueE.14956
+- _ZN2KBL26k_invalid_likelihood_valueE.15052
+- _ZN2KBL26k_invalid_likelihood_valueE.15057
+- _ZN2KBL26k_invalid_likelihood_valueE.16681
+- _ZN2KBL26k_invalid_likelihood_valueE.16924
+- _ZN2KBL26k_invalid_likelihood_valueE.17237
+- _ZN2KBL26k_invalid_likelihood_valueE.17310
+- _ZN2KBL26k_invalid_likelihood_valueE.17375
+- _ZN2KBL26k_invalid_likelihood_valueE.17384
+- _ZN2KBL26k_invalid_likelihood_valueE.18080
+- _ZN2KBL26k_invalid_likelihood_valueE.19611
+- _ZN2KBL26k_invalid_likelihood_valueE.19643
+- _ZN2KBL26k_invalid_likelihood_valueE.2494
+- _ZN2KBL26k_invalid_likelihood_valueE.2937
+- _ZN2KBL26k_invalid_likelihood_valueE.3290
+- _ZN2KBL26k_invalid_likelihood_valueE.3327
+- _ZN2KBL26k_invalid_likelihood_valueE.3542
+- _ZN2KBL26k_invalid_likelihood_valueE.3642
+- _ZN2KBL26k_invalid_likelihood_valueE.4138
+- _ZN2KBL26k_invalid_likelihood_valueE.4234
+- _ZN2KBL26k_invalid_likelihood_valueE.4532
+- _ZN2KBL26k_invalid_likelihood_valueE.4656
+- _ZN2KBL26k_invalid_likelihood_valueE.4660
+- _ZN2KBL26k_invalid_likelihood_valueE.4741
+- _ZN2KBL26k_invalid_likelihood_valueE.4978
+- _ZN2KBL26k_invalid_likelihood_valueE.5080
+- _ZN2KBL26k_invalid_likelihood_valueE.5832
+- _ZN2KBL26k_invalid_likelihood_valueE.7021
+- _ZN2KBL26k_invalid_likelihood_valueE.9305
+- _ZN2KBL26k_invalid_likelihood_valueE.9382
+- _ZN2KBL26k_invalid_likelihood_valueE.9971
+- __63-[TIKeyboardInputManager_mul handleCandidateAutocapitalization]_block_invoke.43
+- __65-[TIKeyboardInputManager_mul updateLanguageModelForKeyboardState]_block_invoke.116
+- __89-[TIKeyboardInputManager_mul updateAutocorrectionListGivenOutdatedInput:andUpdatedInput:]_block_invoke.29
+- __Block_byref_object_copy_.10046
+- __Block_byref_object_copy_.107
+- __Block_byref_object_copy_.10706
+- __Block_byref_object_copy_.11162
+- __Block_byref_object_copy_.11563
+- __Block_byref_object_copy_.12020
+- __Block_byref_object_copy_.12055
+- __Block_byref_object_copy_.12864
+- __Block_byref_object_copy_.14516
+- __Block_byref_object_copy_.14907
+- __Block_byref_object_copy_.16243
+- __Block_byref_object_copy_.16353
+- __Block_byref_object_copy_.16546
+- __Block_byref_object_copy_.17029
+- __Block_byref_object_copy_.18368
+- __Block_byref_object_copy_.18429
+- __Block_byref_object_copy_.18514
+- __Block_byref_object_copy_.19129
+- __Block_byref_object_copy_.19597
+- __Block_byref_object_copy_.19634
+- __Block_byref_object_copy_.20074
+- __Block_byref_object_copy_.20614
+- __Block_byref_object_copy_.21763
+- __Block_byref_object_copy_.21894
+- __Block_byref_object_copy_.22061
+- __Block_byref_object_copy_.22121
+- __Block_byref_object_copy_.22375
+- __Block_byref_object_copy_.22632
+- __Block_byref_object_copy_.2420
+- __Block_byref_object_copy_.2513
+- __Block_byref_object_copy_.2868
+- __Block_byref_object_copy_.3830
+- __Block_byref_object_copy_.4956
+- __Block_byref_object_copy_.5406
+- __Block_byref_object_copy_.5935
+- __Block_byref_object_copy_.6105
+- __Block_byref_object_copy_.6591
+- __Block_byref_object_copy_.6979
+- __Block_byref_object_copy_.7132
+- __Block_byref_object_copy_.7577
+- __Block_byref_object_copy_.7874
+- __Block_byref_object_copy_.8026
+- __Block_byref_object_copy_.8942
+- __Block_byref_object_copy_.9249
+- __Block_byref_object_copy_.95
+- __Block_byref_object_copy_.9566
+- __Block_byref_object_copy_.97
+- __Block_byref_object_copy_.9952
+- __Block_byref_object_dispose_.10047
+- __Block_byref_object_dispose_.10707
+- __Block_byref_object_dispose_.108
+- __Block_byref_object_dispose_.11163
+- __Block_byref_object_dispose_.11564
+- __Block_byref_object_dispose_.12021
+- __Block_byref_object_dispose_.12056
+- __Block_byref_object_dispose_.12865
+- __Block_byref_object_dispose_.14517
+- __Block_byref_object_dispose_.14908
+- __Block_byref_object_dispose_.16244
+- __Block_byref_object_dispose_.16354
+- __Block_byref_object_dispose_.16547
+- __Block_byref_object_dispose_.17030
+- __Block_byref_object_dispose_.18369
+- __Block_byref_object_dispose_.18430
+- __Block_byref_object_dispose_.18515
+- __Block_byref_object_dispose_.19130
+- __Block_byref_object_dispose_.19598
+- __Block_byref_object_dispose_.19635
+- __Block_byref_object_dispose_.20075
+- __Block_byref_object_dispose_.20615
+- __Block_byref_object_dispose_.21764
+- __Block_byref_object_dispose_.21895
+- __Block_byref_object_dispose_.22062
+- __Block_byref_object_dispose_.22122
+- __Block_byref_object_dispose_.22376
+- __Block_byref_object_dispose_.22633
+- __Block_byref_object_dispose_.2421
+- __Block_byref_object_dispose_.2514
+- __Block_byref_object_dispose_.2869
+- __Block_byref_object_dispose_.3831
+- __Block_byref_object_dispose_.4957
+- __Block_byref_object_dispose_.5407
+- __Block_byref_object_dispose_.5936
+- __Block_byref_object_dispose_.6106
+- __Block_byref_object_dispose_.6592
+- __Block_byref_object_dispose_.6980
+- __Block_byref_object_dispose_.7133
+- __Block_byref_object_dispose_.7578
+- __Block_byref_object_dispose_.7875
+- __Block_byref_object_dispose_.8027
+- __Block_byref_object_dispose_.8943
+- __Block_byref_object_dispose_.9250
+- __Block_byref_object_dispose_.9567
+- __Block_byref_object_dispose_.96
+- __Block_byref_object_dispose_.98
+- __Block_byref_object_dispose_.9953
+- __block_descriptor_tmp.10.16725
+- __block_descriptor_tmp.10.18378
+- __block_descriptor_tmp.11.11214
+- __block_descriptor_tmp.11.11562
+- __block_descriptor_tmp.11.18382
+- __block_descriptor_tmp.11144
+- __block_descriptor_tmp.11164
+- __block_descriptor_tmp.11468
+- __block_descriptor_tmp.11491
+- __block_descriptor_tmp.12385
+- __block_descriptor_tmp.13.11488
+- __block_descriptor_tmp.13.16720
+- __block_descriptor_tmp.13023
+- __block_descriptor_tmp.14.16697
+- __block_descriptor_tmp.14518
+- __block_descriptor_tmp.14548
+- __block_descriptor_tmp.15174
+- __block_descriptor_tmp.16269
+- __block_descriptor_tmp.16355
+- __block_descriptor_tmp.16705
+- __block_descriptor_tmp.17301
+- __block_descriptor_tmp.18374
+- __block_descriptor_tmp.18394
+- __block_descriptor_tmp.19636
+- __block_descriptor_tmp.2.14524
+- __block_descriptor_tmp.2.14560
+- __block_descriptor_tmp.2.16245
+- __block_descriptor_tmp.2.16709
+- __block_descriptor_tmp.2.17302
+- __block_descriptor_tmp.2.18370
+- __block_descriptor_tmp.20.11481
+- __block_descriptor_tmp.20.11569
+- __block_descriptor_tmp.20.16695
+- __block_descriptor_tmp.20076
+- __block_descriptor_tmp.22413
+- __block_descriptor_tmp.22634
+- __block_descriptor_tmp.23.16700
+- __block_descriptor_tmp.28.11479
+- __block_descriptor_tmp.3.11568
+- __block_descriptor_tmp.3.9954
+- __block_descriptor_tmp.3300
+- __block_descriptor_tmp.4.11490
+- __block_descriptor_tmp.4732
+- __block_descriptor_tmp.4958
+- __block_descriptor_tmp.5.16248
+- __block_descriptor_tmp.5.16714
+- __block_descriptor_tmp.5.17317
+- __block_descriptor_tmp.5.4731
+- __block_descriptor_tmp.5063
+- __block_descriptor_tmp.5823
+- __block_descriptor_tmp.6.11200
+- __block_descriptor_tmp.6.3306
+- __block_descriptor_tmp.6.5824
+- __block_descriptor_tmp.7.4704
+- __block_descriptor_tmp.7.9944
+- __block_descriptor_tmp.7570
+- __block_descriptor_tmp.8.11556
+- __block_descriptor_tmp.8.16717
+- __block_descriptor_tmp.9.14522
+- __block_descriptor_tmp.9295
+- __block_descriptor_tmp.9950
+- __block_literal_global.10856
+- __block_literal_global.11173
+- __block_literal_global.11459
+- __block_literal_global.11464
+- __block_literal_global.12121
+- __block_literal_global.12383
+- __block_literal_global.12576
+- __block_literal_global.12959
+- __block_literal_global.13.15619
+- __block_literal_global.13021
+- __block_literal_global.13986
+- __block_literal_global.14187
+- __block_literal_global.14558
+- __block_literal_global.14637
+- __block_literal_global.14724
+- __block_literal_global.15300
+- __block_literal_global.15456
+- __block_literal_global.15634
+- __block_literal_global.158.5953
+- __block_literal_global.16246
+- __block_literal_global.16291
+- __block_literal_global.16309
+- __block_literal_global.16630
+- __block_literal_global.16703
+- __block_literal_global.16870
+- __block_literal_global.17520
+- __block_literal_global.17600
+- __block_literal_global.17913
+- __block_literal_global.18.13973
+- __block_literal_global.18.15614
+- __block_literal_global.18021
+- __block_literal_global.18392
+- __block_literal_global.18422
+- __block_literal_global.19144
+- __block_literal_global.19446
+- __block_literal_global.20028
+- __block_literal_global.20194
+- __block_literal_global.20548
+- __block_literal_global.218.12917
+- __block_literal_global.21924
+- __block_literal_global.22147
+- __block_literal_global.22198
+- __block_literal_global.22255
+- __block_literal_global.22365
+- __block_literal_global.22411
+- __block_literal_global.24.11482
+- __block_literal_global.2454
+- __block_literal_global.2565
+- __block_literal_global.3.15629
+- __block_literal_global.3.7014
+- __block_literal_global.31.15262
+- __block_literal_global.323.4242
+- __block_literal_global.3282
+- __block_literal_global.3380
+- __block_literal_global.3400
+- __block_literal_global.3621
+- __block_literal_global.3702
+- __block_literal_global.3718
+- __block_literal_global.3860
+- __block_literal_global.3975
+- __block_literal_global.4250
+- __block_literal_global.46.22269
+- __block_literal_global.4650
+- __block_literal_global.48.22272
+- __block_literal_global.5061
+- __block_literal_global.5654
+- __block_literal_global.5783
+- __block_literal_global.5952
+- __block_literal_global.61.22289
+- __block_literal_global.6247
+- __block_literal_global.6723
+- __block_literal_global.7017
+- __block_literal_global.7231
+- __block_literal_global.7371
+- __block_literal_global.7988
+- __block_literal_global.8.15624
+- __block_literal_global.82.22310
+- __block_literal_global.8482
+- __block_literal_global.85.22315
+- __block_literal_global.85.6975
+- __block_literal_global.86.18075
+- __block_literal_global.88.22320
+- __block_literal_global.9253
+- __block_literal_global.9626
+- __testingInstance.20198
+- __testingInstance.22144
+- __testingInstance.3385
+- __testingInstance.6249
+- __testingInstance.6763
+- __testingInstance.7234
+- _objc_msgSend$inputManagerHint
+- sharedInstance.onceToken.11458
+- sharedInstance.onceToken.12958
+- sharedInstance.onceToken.4848
+- sharedInstance.onceToken.8481
+- singletonInstance.onceToken.13985
+- singletonInstance.onceToken.17912
+- singletonInstance.onceToken.20193
+- singletonInstance.onceToken.22146
+- singletonInstance.onceToken.6246
+- singletonInstance.onceToken.7230
+- singletonInstance.singleton.17914
+- singletonInstance.singletonInstance.13987
+- singletonInstance.singletonInstance.20195
+- singletonInstance.singletonInstance.22148
+- singletonInstance.singletonInstance.7232
+
+```

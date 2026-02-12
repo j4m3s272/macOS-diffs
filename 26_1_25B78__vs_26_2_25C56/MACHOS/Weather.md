@@ -1,0 +1,267 @@
+## Weather
+
+> `/System/Applications/Weather.app/Contents/MacOS/Weather`
+
+```diff
+
+-982.0.0.0.0
+-  __TEXT.__text: 0xa1438c
+-  __TEXT.__auth_stubs: 0x13e60
++1011.0.0.0.0
++  __TEXT.__text: 0xa2abfc
++  __TEXT.__auth_stubs: 0x140a0
+   __TEXT.__objc_stubs: 0x180
+-  __TEXT.__objc_methlist: 0x22c8
+-  __TEXT.__const: 0x7b174
+-  __TEXT.__oslogstring: 0xae67
++  __TEXT.__objc_methlist: 0x2190
++  __TEXT.__const: 0x7c2a4
++  __TEXT.__oslogstring: 0xaf87
+   __TEXT.__objc_classname: 0x1f2
+-  __TEXT.__objc_methname: 0x5381
++  __TEXT.__objc_methname: 0x565d
+   __TEXT.__objc_methtype: 0x1c36
+-  __TEXT.__cstring: 0x32abb
+-  __TEXT.__constg_swiftt: 0x22530
+-  __TEXT.__swift5_typeref: 0x91658
+-  __TEXT.__swift5_builtin: 0x3ac
+-  __TEXT.__swift5_reflstr: 0x1dc56
+-  __TEXT.__swift5_fieldmd: 0x214b8
+-  __TEXT.__swift5_assocty: 0x4980
+-  __TEXT.__swift5_proto: 0x5748
+-  __TEXT.__swift5_types: 0x2504
+-  __TEXT.__swift5_capture: 0x81fc
+-  __TEXT.__swift5_protos: 0x564
+-  __TEXT.__swift_as_entry: 0x27c
+-  __TEXT.__swift_as_ret: 0x250
++  __TEXT.__cstring: 0x32d3b
++  __TEXT.__constg_swiftt: 0x22948
++  __TEXT.__swift5_typeref: 0x92488
++  __TEXT.__swift5_builtin: 0x3d4
++  __TEXT.__swift5_reflstr: 0x1de56
++  __TEXT.__swift5_fieldmd: 0x21910
++  __TEXT.__swift5_assocty: 0x4ad8
++  __TEXT.__swift5_proto: 0x57e0
++  __TEXT.__swift5_types: 0x2548
++  __TEXT.__swift5_capture: 0x8494
++  __TEXT.__swift5_protos: 0x56c
++  __TEXT.__swift_as_entry: 0x290
++  __TEXT.__swift_as_ret: 0x264
+   __TEXT.__swift5_types2: 0x4
+-  __TEXT.__swift5_mpenum: 0x148
++  __TEXT.__swift5_mpenum: 0x150
+   __TEXT.__swift5_entry: 0x8
+-  __TEXT.__unwind_info: 0x1cd58
+-  __TEXT.__eh_frame: 0x1a470
+-  __DATA_CONST.__auth_got: 0x9f38
+-  __DATA_CONST.__got: 0x5470
+-  __DATA_CONST.__auth_ptr: 0x75d0
+-  __DATA_CONST.__const: 0x39b10
+-  __DATA_CONST.__objc_classlist: 0xfb0
++  __TEXT.__unwind_info: 0x1d4f8
++  __TEXT.__eh_frame: 0x1aa88
++  __DATA_CONST.__auth_got: 0xa058
++  __DATA_CONST.__got: 0x5488
++  __DATA_CONST.__auth_ptr: 0x7658
++  __DATA_CONST.__const: 0x3a300
++  __DATA_CONST.__objc_classlist: 0xfa8
+   __DATA_CONST.__objc_catlist: 0x28
+   __DATA_CONST.__objc_protolist: 0x1d0
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_protorefs: 0x120
+-  __DATA.__objc_const: 0x1d1a0
+-  __DATA.__objc_selrefs: 0x1930
+-  __DATA.__objc_data: 0x4fe8
+-  __DATA.__data: 0x4d718
++  __DATA.__objc_const: 0x1cf30
++  __DATA.__objc_selrefs: 0x1a20
++  __DATA.__objc_data: 0x4e40
++  __DATA.__data: 0x4e070
+   __DATA.__objc_stublist: 0x8
+-  __DATA.__bss: 0x9fb28
+-  __DATA.__common: 0x22b0
++  __DATA.__bss: 0xa0d58
++  __DATA.__common: 0x22e8
+   - /System/Library/Frameworks/Accessibility.framework/Versions/A/Accessibility
+   - /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+
+   - /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+   - /System/Library/Frameworks/CoreHaptics.framework/Versions/A/CoreHaptics
+   - /System/Library/Frameworks/CoreLocation.framework/Versions/A/CoreLocation
++  - /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+   - /System/Library/Frameworks/CryptoKit.framework/Versions/A/CryptoKit
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+   - /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+
+   - /System/iOSSupport/System/Library/Frameworks/WidgetKit.framework/Versions/A/WidgetKit
+   - /System/iOSSupport/System/Library/Frameworks/_AppIntents_SwiftUI.framework/Versions/A/_AppIntents_SwiftUI
+   - /System/iOSSupport/System/Library/Frameworks/_AppIntents_UIKit.framework/Versions/A/_AppIntents_UIKit
++  - /System/iOSSupport/System/Library/PrivateFrameworks/CoreSuggestionsUI.framework/Versions/A/CoreSuggestionsUI
+   - /System/iOSSupport/System/Library/PrivateFrameworks/NewsFeed.framework/Versions/A/NewsFeed
+   - /System/iOSSupport/System/Library/PrivateFrameworks/NewsKit.framework/Versions/A/NewsKit
+   - /System/iOSSupport/System/Library/PrivateFrameworks/OnBoardingKit.framework/Versions/A/OnBoardingKit
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: FBCB286F-81A8-392F-AF63-9E28E6F2D86C
+-  Functions: 48301
+-  Symbols:   8953
++  UUID: 0CB08B39-49C5-3D5F-A1D3-DCFB7AB39BBE
++  Functions: 48671
++  Symbols:   8992
+   CStrings:  0
+ 
+Symbols:
++ _$s10Foundation4DateV1soiyA2C_SdtFZ
++ _$s10Foundation6LocaleV8LanguageV11WeatherCoreE41prefersBottomAlignedTemperatureScaleLabelSbvg
++ _$s10WeatherKit05CloudB12FetchOptionsV15maximumDistance23locationsUpdateIntervalACSd_SdtcfC
++ _$s10WeatherKit05CloudB12FetchOptionsVMa
++ _$s10WeatherKit05CloudB12FetchOptionsVMn
++ _$s10WeatherKit0A5QueryV12availabilityACyAA0A12AvailabilityVGvgZ
++ _$s10WeatherKit0A5QueryV21historicalComparisonsACyAA010HistoricalE0VSgGvgZ
++ _$s10WeatherKit0A5QueryV5dailyACyAA8ForecastVyAA03DayA0VGGvgZ
++ _$s10WeatherKit0A5QueryV6alertsACySayAA0A5AlertVGSgGvgZ
++ _$s10WeatherKit0A5QueryV6hourlyACyAA8ForecastVyAA04HourA0VGGvgZ
++ _$s10WeatherKit0A5QueryV6minuteACyAA8ForecastVyAA06MinuteA0VGSgGvgZ
++ _$s10WeatherKit0A5QueryV7currentACyAA07CurrentA0VGvgZ
++ _$s10WeatherKit0A7ServiceC011updateCloudB9LocationsSiyYaKF
++ _$s10WeatherKit0A7ServiceC011updateCloudB9LocationsSiyYaKFTu
++ _$s10WeatherKit0A7ServiceC014fetchFromCloudB03for9including7options24requestOptionsForCachings6ResultOyxxQp_ts5Error_pGSo10CLLocationC_AA0A5QueryVyxGxQpAA0fb5FetchK0VAA0acrK0VSgtYaKRvzlF
++ _$s10WeatherKit0A7ServiceC014fetchFromCloudB03for9including7options24requestOptionsForCachings6ResultOyxxQp_ts5Error_pGSo10CLLocationC_AA0A5QueryVyxGxQpAA0fb5FetchK0VAA0acrK0VSgtYaKRvzlFTu
++ _$s10WeatherKit0A7ServiceC020shouldFetchFromCloudB10AfterErrorySbs0I0_pF
++ _$s10WeatherKit0A7ServiceC05fetchA03for9including___________7options10completionySo10CLLocationC_AA0A5QueryVyxGALyq_GALyq0_GALyq1_GALyq2_GALyq3_GALyq4_GALyq5_GALyq6_GALyq7_GALyq8_GALyq9_GAA0aC12FetchOptionsVys6ResultOyx_q_q0_q1_q2_q3_q4_q5_q6_q7_q8_q9_ts5Error_pGctr10_lF
++ _$s10WeatherKit0A7ServiceC06cachedA03for9including__________7optionss6ResultOyx_q_q0_q1_q2_q3_q4_q5_q6_q7_q8_ts5Error_pGSgSo10CLLocationC_AA0A5QueryVyxGAPyq_GAPyq0_GAPyq1_GAPyq2_GAPyq3_GAPyq4_GAPyq5_GAPyq6_GAPyq7_GAPyq8_GAA0aC12FetchOptionsVtr9_lF
++ _$s10WeatherKit0A7ServiceC18purgeDataFromCacheyyF
++ _$s10WeatherKit0A7ServiceC25purgeExpiredDataFromCacheyyF
++ _$s10WeatherKit0A9DataModelV10dataNoticeAA0cF0VSgvg
++ _$s10WeatherKit0A9DataModelV4with10dataNoticeAcA0cG0VSg_tF
++ _$s10WeatherKit10DataNoticeV10symbolNameSSSgvg
++ _$s10WeatherKit10DataNoticeV12learnMoreUrlSSSgvg
++ _$s10WeatherKit10DataNoticeV2eeoiySbAC_ACtFZ
++ _$s10WeatherKit10DataNoticeV5titleSSvg
++ _$s10WeatherKit10DataNoticeV8noticeId5title8subtitle10symbolName12learnMoreUrlACSS_S2SSgA2ItcfC
++ _$s10WeatherKit10DataNoticeV8noticeIdSSvg
++ _$s10WeatherKit10DataNoticeV8subtitleSSSgvg
++ _$s10WeatherKit10DataNoticeVMa
++ _$s10WeatherKit10DataNoticeVMn
++ _$s10WeatherKit10DataNoticeVSEAAMc
++ _$s10WeatherKit10DataNoticeVSHAAMc
++ _$s10WeatherKit10DataNoticeVSeAAMc
++ _$s10WeatherKit26ProductRequirementsFactoryC19AppRequiredProductsV10dataNoticeAA0A5QueryVyAA04DataJ0VSgGvg
++ _$s10WeatherKit26ProductRequirementsFactoryC22AppGeoRequiredProductsV10dataNoticeAA0A5QueryVyAA04DataK0VSgGvg
++ _$s11TeaSettings0B0C11WeatherCoreE8FeaturesV25useOutageMitigationBannerAA7SettingCySbGvgZ
++ _$s11TeaSettings0B0C11WeatherMapsE0D0V11showBannersAA7SettingCySbGvgZ
++ _$s11TeaSettings0B0C13WeatherDaemonE0D0V05cacheC28DataWhenFetchingFromCloudKitAA7SettingCySbGvgZ
++ _$s11TeaSettings0B0C13WeatherDaemonE0D0V32fetchFromCloudKitWhenServerFailsAA7SettingCySbGvgZ
++ _$s11TeaSettings0B0C13WeatherDaemonE0D0V45useSandboxEnvironmentWhenFetchingFromCloudKitAA7SettingCySbGvgZ
++ _$s11WeatherCore16AppConfigurationV016cloudKitFallbackD0AA05CloudfgD0Vvg
++ _$s11WeatherCore16AppConfigurationV13lastRefreshed28appConfigRefreshTimeInterval016cloudKitFallbackD024locationDecimalPrecision016reverseGeocodingijK00rS25DynamicCacheQueryDistance07weathertuvW00xtuvjK00G11StoreReview9endpoints8features7geocode15historicalFacts09locationsD04maps26namedNetworkConfigurations7network4news13notifications18predictedLocations7privacy13widgetPrivacy19providerAttribution06reportA016temperatureScale04unitD00X4Data0X11DataService0X4Menu6widget15languageConfigs16fallbackLanguage12treatmentIDs13segmentSetIDsAC10Foundation4DateVSg_SdSgAA05CloudmnD0VSgSiSgA14_A14_A14_A14_AA0cyzD0VSgSayAA08EndpointD0VGSgAA08FeaturesD0VSgAA07GeocodeD0VSgAA015HistoricalFactsD0VSgAA09LocationsD0VSgAA04MapsD0VSgSayAA012NamedNetworkD0VGSgAA07NetworkD0VSgAA04NewsD0VSgAA013NotificationsD0VSgAA018PredictedLocationsD0VSgAA07PrivacyD0VSgAA013WidgetPrivacyD0VSgAA019ProviderAttributionD0VSgAA06ReportaD0VSgAA016TemperatureScaleD0VSgAA04UnitD0VSgAA0a4DataD0VSgAA0a11DataServiceD0VSgAA0a4MenuD0VSgAA06WidgetD0VSgSayAA08LanguageD0VGSgSSSgSays5Int64VGSgSays5Int32VGSgtcfC
++ _$s11WeatherCore17KeyValueStoreTypeMp
++ _$s11WeatherCore17KeyValueStoreTypeP3set_3foryqd___SStlFTj
++ _$s11WeatherCore17KeyValueStoreTypeP6commityyFTj
++ _$s11WeatherCore29CloudKitFallbackConfigurationV05clouddE7EnabledSbvg
++ _$s11WeatherCore29CloudKitFallbackConfigurationV15maximumDistanceSdvg
++ _$s11WeatherCore29CloudKitFallbackConfigurationV23locationsUpdateIntervalSdvg
++ _$s11WeatherCore29CloudKitFallbackConfigurationVMa
++ _$s11WeatherCore29CloudKitFallbackConfigurationVMn
++ _$s12CoreGraphics7CGFloatV10FoundationE19_bridgeToObjectiveCSo8NSNumberCyF
++ _$s12CoreGraphics7CGFloatV10FoundationE26_forceBridgeFromObjectiveC_6resultySo8NSNumberC_ACSgztFZ
++ _$s12CoreGraphics7CGFloatV10FoundationE34_conditionallyBridgeFromObjectiveC_6resultSbSo8NSNumberC_ACSgztFZ
++ _$s12CoreGraphics7CGFloatV10FoundationE36_unconditionallyBridgeFromObjectiveCyACSo8NSNumberCSgFZ
++ _$s13WeatherDaemon07GeocodeA11ServiceTypeP36shouldFetchFromGeoServicesAfterErrorySbs0L0_pFTq
++ _$s17WeatherAppSupport18DetailChartExtremaV11medianValueSdSgvg
++ _$s17WeatherAppSupport18DetailChartExtremaV8minValue03maxH006medianH00g6SecondH00ikH00g5ThirdH00ilH0ACSdSg_A6KtcfC
++ _$s5UIKit15UIMutableTraitsPySbqd__mcAA17UITraitDefinitionRd__Sb5ValueRtd__luisTj
++ _$s5UIKit21UICornerConfigurationV7capsule13maximumRadiusACSdSg_tFZ
++ _$s5UIKit21UICornerConfigurationVMa
++ _$s7SwiftUI13_TrimmedShapeVMn
++ _$s7SwiftUI17ButtonBorderShapeV6circleACvgZ
++ _$s7SwiftUI17ButtonBorderShapeVMa
++ _$s7SwiftUI17ButtonBorderShapeVMn
++ _$s7SwiftUI17EnvironmentValuesV18_buttonBorderShapeAA06ButtonfG0Vvg
++ _$s7SwiftUI17EnvironmentValuesV18_buttonBorderShapeAA06ButtonfG0VvpMV
++ _$s7SwiftUI17EnvironmentValuesV18_buttonBorderShapeAA06ButtonfG0Vvs
++ _$s7SwiftUI20ToolbarItemPlacementV13topBarLeadingACvgZ
++ _$s7SwiftUI4FontV9TextStyleO8headlineyA2EmFWC
++ _$s7SwiftUI4ViewPAAE10background9alignment7contentQrAA9AlignmentV_qd__yXEtAaBRd__lF
++ _$s7SwiftUI8MaterialV4thinACvgZ
++ _$s8Dispatch0A3QoSV0B6SClassO13userInitiatedyA2EmFWC
++ _$sSD8_VariantV9removeAll15keepingCapacityySb_tF
++ _$sSD8_VariantVMn
++ _$sSd9hashValueSivg
++ _$sSdSEsWP
++ _$sSdSesWP
++ _$sSo14NSUserDefaultsC11WeatherCore17KeyValueStoreTypeACWP
++ _$sSo14NSUserDefaultsC11WeatherCoreE3get3forxSgSS_tlF
++ _$sSo16UIViewControllerC5TeaUIE016topPresentedViewB0ABvg
++ _$sSo17UITraitCollectionC5UIKitEySbxmcAC0A10DefinitionRzSb5ValueRtzluig
++ _$sSo6UIFontC5TeaUIE13preferredFont3for6weightABSo0A9TextStylea_So0A6WeightatFZ
++ _$sSo6UIViewC5UIKitE19cornerConfigurationAC08UICornerD0Vvs
++ _CGRectGetMaxX
++ _CGRectGetMaxY
++ _OBJC_CLASS_$_LSApplicationWorkspace
++ _OBJC_CLASS_$_NSLayoutConstraint
++ _OBJC_CLASS_$_SGBannerView
++ _OBJC_CLASS_$_SGSuggestionAction
++ _OBJC_CLASS_$_UIGlassEffect
++ _OBJC_CLASS_$_UIVisualEffectView
++ _UIFontTextStyleCaption1
+- _$s10Foundation6LocaleV15NumberingSystemV10identifierSSvg
+- _$s10Foundation6LocaleV15NumberingSystemVMa
+- _$s10Foundation6LocaleV15numberingSystemAC09NumberingD0Vvg
+- _$s10Foundation6LocaleV8LanguageV11WeatherCoreE8isArabicSbvg
+- _$s10WeatherKit0A7ServiceC05fetchA03for9including_________7options10completionySo10CLLocationC_AA0A5QueryVyxGALyq_GALyq0_GALyq1_GALyq2_GALyq3_GALyq4_GALyq5_GALyq6_GALyq7_GAA0aC12FetchOptionsVys6ResultOyx_q_q0_q1_q2_q3_q4_q5_q6_q7_ts5Error_pGctr8_lF
+- _$s10WeatherKit0A7ServiceC06cachedA03for9including_________7optionss6ResultOyx_q_q0_q1_q2_q3_q4_q5_q6_q7_ts5Error_pGSgSo10CLLocationC_AA0A5QueryVyxGAPyq_GAPyq0_GAPyq1_GAPyq2_GAPyq3_GAPyq4_GAPyq5_GAPyq6_GAPyq7_GAA0aC12FetchOptionsVtr8_lF
+- _$s10WeatherKit0A7ServiceC13cleanupCachesyyF
+- _$s11TeaSettings0B0C11WeatherMapsE0D0V18improvedLoadingBarAA7SettingCySbGvgZ
+- _$s11TeaSettings11FeatureFlagC_5label9isEnabled03setG0AcA7SettingCyxG_SSSbxcxSbctcAA8SettableRzlufc
+- _$s11WeatherCore16AppConfigurationV13lastRefreshed28appConfigRefreshTimeInterval24locationDecimalPrecision016reverseGeocodingijK00oP25DynamicCacheQueryDistance07weatherqrsT00uqrsjK00G11StoreReview9endpoints8features7geocode15historicalFacts09locationsD04maps26namedNetworkConfigurations7network4news13notifications18predictedLocations7privacy13widgetPrivacy19providerAttribution06reportA016temperatureScale04unitD00U4Data0U11DataService0U4Menu6widget15languageConfigs16fallbackLanguage12treatmentIDs13segmentSetIDsAC10Foundation4DateVSg_SdSgSiSgA13_A13_A13_A13_AA0cvwD0VSgSayAA08EndpointD0VGSgAA08FeaturesD0VSgAA07GeocodeD0VSgAA015HistoricalFactsD0VSgAA09LocationsD0VSgAA04MapsD0VSgSayAA012NamedNetworkD0VGSgAA07NetworkD0VSgAA04NewsD0VSgAA013NotificationsD0VSgAA018PredictedLocationsD0VSgAA07PrivacyD0VSgAA013WidgetPrivacyD0VSgAA019ProviderAttributionD0VSgAA06ReportaD0VSgAA016TemperatureScaleD0VSgAA04UnitD0VSgAA0a4DataD0VSgAA0a11DataServiceD0VSgAA0a4MenuD0VSgAA06WidgetD0VSgSayAA08LanguageD0VGSgSSSgSays5Int64VGSgSays5Int32VGSgtcfC
+- _$s17WeatherAppSupport18DetailChartExtremaV8minValue03maxH00g6SecondH00ijH00g5ThirdH00ikH0ACSdSg_A5JtcfC
+- _$s5TeaUI14ToolbarManagerC13commandCenter8templateAcA07CommandF4Type_p_AA0C8TemplateVtcfC
+- _$s5TeaUI14ToolbarManagerCAA0cD4TypeAAWP
+- _$s5TeaUI14ToolbarManagerCMa
+- _$s5TeaUI15ToolbarTemplateV5items10centerItemACSayAA0cdG0OG_AA0cG0CSgtcfC
+- _$s5TeaUI15ToolbarTemplateVMa
+- _$s5TeaUI15ToolbarTemplateVMn
+- _$s5TeaUI17ButtonToolbarItemC10identifierACSS_tcfc
+- _$s5TeaUI17ButtonToolbarItemCAA09StyleabledE4TypeAAMc
+- _$s5TeaUI17ButtonToolbarItemCMa
+- _$s5TeaUI17CommandCenterTypeMp
+- _$s5TeaUI17SearchToolbarItemC10identifierACSS_tcfc
+- _$s5TeaUI17SearchToolbarItemCAA0dE4TypeAAMc
+- _$s5TeaUI17SearchToolbarItemCMa
+- _$s5TeaUI18ToolbarManagerTypeMp
+- _$s5TeaUI19ToolbarTemplateItemO06StaticE0O10identifieryAESo09NSToolbarE10IdentifieracAEmFWC
+- _$s5TeaUI19ToolbarTemplateItemO06StaticE0OMa
+- _$s5TeaUI19ToolbarTemplateItemO4item10identifierA2C06StaticE0O_SStcfC
+- _$s5TeaUI19ToolbarTemplateItemO4item5style7toolTip10visibilityACx_5StyleQzSSSgAA0cE10VisibilityOtcAA09StyleablecE4TypeRzlufC
+- _$s5TeaUI19ToolbarTemplateItemO4item7toolTip10visibilityACx_SSSgAA0cE10VisibilityOtcAA0cE4TypeRzlufC
+- _$s5TeaUI19ToolbarTemplateItemOMa
+- _$s5TeaUI19ToolbarTemplateItemOMn
+- _$s5TeaUI21ToolbarItemVisibilityO10contextualyA2CmFWC
+- _$s5TeaUI21ToolbarItemVisibilityOMa
+- _$s5TeaUI22ButtonToolbarItemStyleO6systemyACSo05UIBarc6SystemE0VcACmFWC
+- _$s5TeaUI22ButtonToolbarItemStyleOMa
+- _$s5TeaUI25SearchToolbarItemDelegateMp
+- _$s5TeaUI25SearchToolbarItemDelegateP06searchdE12DidConfigure4itemySo08NSSearchdE0C_tFTq
+- _$s7SwiftUI11ControlSizeO5largeyA2CmFWC
+- _$s7SwiftUI11ControlSizeOMa
+- _$s7SwiftUI11ControlSizeOMn
+- _$s7SwiftUI17EnvironmentValuesV11controlSizeAA07ControlF0Ovg
+- _$s7SwiftUI17EnvironmentValuesV11controlSizeAA07ControlF0OvpMV
+- _$s7SwiftUI17EnvironmentValuesV11controlSizeAA07ControlF0Ovs
+- _$s7SwiftUI20ToolbarItemPlacementV10navigationACvgZ
+- _$s7SwiftUI45_AccessibilityIgnoresInvertColorsViewModifierVAA0gH0AAMc
+- _$s7SwiftUI45_AccessibilityIgnoresInvertColorsViewModifierVMn
+- _$s7SwiftUI45_AccessibilityIgnoresInvertColorsViewModifierVN
+- _$s7SwiftUI4ViewPAAE17systemColorSchemeQryF
+- _$s7SwiftUI4ViewPAAE17systemColorSchemeQryFQOMQ
+- _$s7SwiftUI4ViewPAAE32accessibilityIgnoresInvertColorsyQrSbF
+- _NSToolbarFlexibleSpaceItemIdentifier
+- _NSToolbarToggleSidebarItemIdentifier
+- _OBJC_CLASS_$_NSUUID
+- _OBJC_CLASS_$__UIImageSymbolConfiguration
+
+```

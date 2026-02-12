@@ -1,0 +1,378 @@
+## NewsToday
+
+> `/System/Library/PrivateFrameworks/NewsToday.framework/Versions/A/NewsToday`
+
+```diff
+
+-5739.0.3.0.0
+-  __TEXT.__text: 0x4545c
+-  __TEXT.__auth_stubs: 0x900
+-  __TEXT.__objc_methlist: 0x59e4
+-  __TEXT.__const: 0x2d2
++5762.0.0.0.0
++  __TEXT.__text: 0x506fc
++  __TEXT.__auth_stubs: 0xc40
++  __TEXT.__objc_methlist: 0x60a4
++  __TEXT.__const: 0xd08
+   __TEXT.__oslogstring: 0x1550
+-  __TEXT.__cstring: 0x8865
++  __TEXT.__cstring: 0x9075
+   __TEXT.__ustring: 0x16
+-  __TEXT.__gcc_except_tab: 0xb10
+-  __TEXT.__constg_swiftt: 0x6c
+-  __TEXT.__swift5_typeref: 0x17f
+-  __TEXT.__swift5_reflstr: 0x1d
+-  __TEXT.__swift5_fieldmd: 0x38
++  __TEXT.__gcc_except_tab: 0xb18
++  __TEXT.__constg_swiftt: 0x240
++  __TEXT.__swift5_typeref: 0x3a1
++  __TEXT.__swift5_reflstr: 0x7ad
++  __TEXT.__swift5_fieldmd: 0x950
+   __TEXT.__swift5_capture: 0x7c
+-  __TEXT.__swift5_proto: 0xc
+-  __TEXT.__swift5_types: 0x8
++  __TEXT.__swift5_proto: 0xb4
++  __TEXT.__swift5_types: 0x38
+   __TEXT.__swift_as_entry: 0x1c
+   __TEXT.__swift_as_ret: 0x20
+-  __TEXT.__unwind_info: 0xc28
+-  __TEXT.__eh_frame: 0x400
+-  __TEXT.__objc_classname: 0xa9e
+-  __TEXT.__objc_methname: 0x108ae
+-  __TEXT.__objc_methtype: 0x1cf8
+-  __TEXT.__objc_stubs: 0x8bc0
+-  __DATA_CONST.__got: 0x940
+-  __DATA_CONST.__const: 0x408
+-  __DATA_CONST.__objc_classlist: 0x1d8
++  __TEXT.__unwind_info: 0xec8
++  __TEXT.__eh_frame: 0x8e0
++  __TEXT.__objc_classname: 0xac1
++  __TEXT.__objc_methname: 0x1167a
++  __TEXT.__objc_methtype: 0x1e69
++  __TEXT.__objc_stubs: 0x8c20
++  __DATA_CONST.__got: 0x9c8
++  __DATA_CONST.__const: 0x480
++  __DATA_CONST.__objc_classlist: 0x1e8
+   __DATA_CONST.__objc_catlist: 0x78
+-  __DATA_CONST.__objc_protolist: 0x1a8
++  __DATA_CONST.__objc_protolist: 0x1d8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x36b0
+-  __DATA_CONST.__objc_protorefs: 0x60
++  __DATA_CONST.__objc_selrefs: 0x3ac0
++  __DATA_CONST.__objc_protorefs: 0x80
+   __DATA_CONST.__objc_superrefs: 0x1b0
+   __DATA_CONST.__objc_arraydata: 0x1a0
+-  __AUTH_CONST.__auth_got: 0x490
+-  __AUTH_CONST.__auth_ptr: 0x80
+-  __AUTH_CONST.__const: 0x1d90
++  __AUTH_CONST.__auth_got: 0x630
++  __AUTH_CONST.__auth_ptr: 0x130
++  __AUTH_CONST.__const: 0x23d0
+   __AUTH_CONST.__cfstring: 0x1d40
+-  __AUTH_CONST.__objc_const: 0xc6e8
++  __AUTH_CONST.__objc_const: 0xd4c0
+   __AUTH_CONST.__objc_intobj: 0x120
+   __AUTH_CONST.__objc_dictobj: 0x1b8
+   __AUTH_CONST.__objc_arrayobj: 0x30
+   __AUTH_CONST.__objc_doubleobj: 0x20
+-  __AUTH.__objc_data: 0x2f0
+-  __AUTH.__data: 0x30
+-  __DATA.__objc_ivar: 0x574
+-  __DATA.__data: 0x1090
+-  __DATA.__bss: 0x1b0
++  __AUTH.__objc_data: 0x4b8
++  __AUTH.__data: 0x198
++  __DATA.__objc_ivar: 0x57c
++  __DATA.__data: 0x13f0
++  __DATA.__bss: 0x16a0
+   __DATA_DIRTY.__objc_data: 0xff0
+   __DATA_DIRTY.__bss: 0x78
+   - /System/Library/Frameworks/CloudKit.framework/Versions/A/CloudKit
+
+   - /usr/lib/swift/libswiftCompression.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+-  - /usr/lib/swift/libswiftCoreImage.dylib
+   - /usr/lib/swift/libswiftCoreLocation.dylib
+   - /usr/lib/swift/libswiftDispatch.dylib
+   - /usr/lib/swift/libswiftIOKit.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 322CC167-DF9F-34AD-9E66-4A039FEFDC63
+-  Functions: 1745
+-  Symbols:   4589
++  UUID: 2B03522C-4761-3C28-95DA-6B1FAFF75F01
++  Functions: 1973
++  Symbols:   4737
+   CStrings:  0
+ 
+Symbols:
++ -[NTHeadline(Placeholder) hasThumbnail]
++ -[NTHeadline(Placeholder) hasVideoStillImage]
++ -[NTHeadline(Placeholder) isCoread]
++ -[NTHeadline(Placeholder) isSponsored]
++ -[NTHeadline(Placeholder) lastModifiedDate]
++ -[NTHeadline(Placeholder) surfacedByChannelID]
++ -[NTItemAggregationResult debugInspectionsBySectionDescriptor]
++ -[NTItemAggregationResult initWithAggregatedItemsBySectionDescriptor:unusedSectionDescriptors:debugInspectionsBySectionDescriptor:]
++ -[NTItemAggregationResult initWithAggregatedItemsBySectionDescriptor:unusedSectionDescriptors:debugInspectionsBySectionDescriptor:].cold.1
++ -[NTItemAggregationResult initWithAggregatedItemsBySectionDescriptor:unusedSectionDescriptors:debugInspectionsBySectionDescriptor:].cold.2
++ -[NTItemAggregationResult setDebugInspectionsBySectionDescriptor:]
++ -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:debugInspection:completion:]
++ -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:debugInspection:completion:].cold.1
++ -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:debugInspection:completion:].cold.2
++ -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:debugInspection:completion:].cold.3
++ -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:debugInspection:completion:].cold.4
++ -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:debugInspection:completion:].cold.5
++ -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:debugInspection:completion:].cold.6
++ -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:]
++ -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:].cold.1
++ -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:].cold.10
++ -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:].cold.11
++ -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:].cold.2
++ -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:].cold.3
++ -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:].cold.4
++ -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:].cold.5
++ -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:].cold.6
++ -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:].cold.7
++ -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:].cold.8
++ -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:].cold.9
++ -[NTTodayResults debugInspection]
++ -[NTTodayResults initWithSourceIdentifier:sections:promotionCriterion:expirationDate:headlineScale:assetsHoldToken:recordsHoldToken:banner:debugInspection:]
++ -[NTTodayResults initWithSourceIdentifier:sections:promotionCriterion:expirationDate:headlineScale:assetsHoldToken:recordsHoldToken:banner:debugInspection:].cold.1
++ -[NTTodayResults initWithSourceIdentifier:sections:promotionCriterion:expirationDate:headlineScale:assetsHoldToken:recordsHoldToken:banner:debugInspection:].cold.2
++ -[NTTodayResults initWithSourceIdentifier:sections:promotionCriterion:expirationDate:headlineScale:assetsHoldToken:recordsHoldToken:banner:debugInspection:].cold.3
++ GCC_except_table48
++ GCC_except_table76
++ GCC_except_table77
++ OBJC_IVAR_$_NTItemAggregationResult._debugInspectionsBySectionDescriptor
++ OBJC_IVAR_$_NTTodayResults._debugInspection
++ _FCIsWidgetDebugInspectionEnabled
++ _FCStringFromArticleContentType
++ _FCWidgetBundlePaidFeedDisabledSharedPreferenceKey
++ _FCWidgetForYouVisibilitySharedPreferenceKey
++ _OBJC_CLASS_$_NTWidgetDebugInspection
++ _OBJC_CLASS_$_NTWidgetDebugInspectionSection
++ _OBJC_METACLASS_$_NTWidgetDebugInspection
++ _OBJC_METACLASS_$_NTWidgetDebugInspectionSection
++ __114-[NTNewsTodayResultsExplicitAllocationAggregator aggregateSections:itemsBySectionDescriptor:budgetInfo:todayData:]_block_invoke.132
++ __114-[NTNewsTodayResultsExplicitAllocationAggregator aggregateSections:itemsBySectionDescriptor:budgetInfo:todayData:]_block_invoke_2.136
++ __153-[NTNewsTodayResultOperation _fetchTodayResultsWithFetchHelper:aggregator:budgetInfo:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]_block_invoke.109
++ __153-[NTNewsTodayResultOperation _fetchTodayResultsWithFetchHelper:aggregator:budgetInfo:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]_block_invoke.113
++ __153-[NTNewsTodayResultOperation _fetchTodayResultsWithFetchHelper:aggregator:budgetInfo:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]_block_invoke.99
++ __153-[NTNewsTodayResultOperation _fetchTodayResultsWithFetchHelper:aggregator:budgetInfo:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]_block_invoke_2.107
++ __153-[NTNewsTodayResultOperation _fetchTodayResultsWithFetchHelper:aggregator:budgetInfo:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]_block_invoke_2.117
++ __210-[NTNewsTodayResultOperation _assembleQueueDescriptorsWithConfig:allowOnlyWatchEligibleSections:respectsWidgetVisibleSectionsLimit:personalizationTreatment:aggregateStore:appConfiguration:todayData:completion:]_block_invoke.89
++ __259-[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:]_block_invoke.155
++ __DATA_NTWidgetDebugInspection
++ __DATA_NTWidgetDebugInspectionSection
++ __INSTANCE_METHODS_NTWidgetDebugInspection
++ __INSTANCE_METHODS_NTWidgetDebugInspectionSection
++ __IVARS_NTWidgetDebugInspection
++ __IVARS_NTWidgetDebugInspectionSection
++ __METACLASS_DATA_NTWidgetDebugInspection
++ __METACLASS_DATA_NTWidgetDebugInspectionSection
++ __OBJC_$_PROP_LIST_FCHeadlineProviding
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_FCClassifiable
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_FCHeadlineProviding
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_FCHeadlineProviding
++ __OBJC_$_PROTOCOL_METHOD_TYPES_FCClassifiable
++ __OBJC_$_PROTOCOL_METHOD_TYPES_FCHeadlineProviding
++ __OBJC_$_PROTOCOL_REFS_FCClassifiable
++ __OBJC_$_PROTOCOL_REFS_FCHeadlineProviding
++ __OBJC_LABEL_PROTOCOL_$_FCClassifiable
++ __OBJC_LABEL_PROTOCOL_$_FCHeadlineProviding
++ __OBJC_PROTOCOL_$_FCClassifiable
++ __OBJC_PROTOCOL_$_FCHeadlineProviding
++ ___153-[NTNewsTodayResultOperation _fetchTodayResultsWithFetchHelper:aggregator:budgetInfo:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]_block_invoke_3
++ ___200-[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:debugInspection:completion:]_block_invoke
++ ___200-[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:debugInspection:completion:]_block_invoke_2
++ ___210-[NTNewsTodayResultOperation _assembleQueueDescriptorsWithConfig:allowOnlyWatchEligibleSections:respectsWidgetVisibleSectionsLimit:personalizationTreatment:aggregateStore:appConfiguration:todayData:completion:]_block_invoke_3
++ ___210-[NTNewsTodayResultOperation _assembleQueueDescriptorsWithConfig:allowOnlyWatchEligibleSections:respectsWidgetVisibleSectionsLimit:personalizationTreatment:aggregateStore:appConfiguration:todayData:completion:]_block_invoke_4
++ ___259-[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:]_block_invoke
++ ___259-[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:]_block_invoke_2
++ ___block_descriptor_128_e8_32s40s48s56s64s72s80s88s96s104s112s120r_e45_v32?0?<Q?"<NTSectionDescriptor>">8Q16^B24l
++ ___block_descriptor_144_e8_32s40s48s56s64s72s80s88s96s104s112bs120r_e38_v32?0"<NTSectionDescriptor>"8Q16^B24l
++ ___block_descriptor_32_e32_B16?0"NTPBTodaySectionConfig"8l
++ ___block_descriptor_32_e36_16?0"<NTFeedTransformationItem>"8l
++ ___block_descriptor_32_e39_B32?0"NTPBTodaySectionConfig"8Q16^B24l
++ ___block_descriptor_32_e40_16?0"NSObject<FCReadingHistoryItem>"8l
++ ___block_descriptor_88_e8_32s40s48s56s64s72s80bs_e77_v48?0"NSDictionary"8"NSDictionary"16"NSObject"24"NSObject"32"NSError"40l
++ ___copy_helper_block_e8_32s40s48s56s64s72s80s88s96s104s112b120r
++ ___copy_helper_block_e8_32s40s48s56s64s72s80s88s96s104s112s120r
++ ___destroy_helper_block_e8_32s40s48s56s64s72s80s88s96s104s112s120r
++ ___swift_destroy_boxed_opaque_existential_1
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ ___swift_memcpy1_1
++ ___swift_memcpy408_8
++ ___swift_memcpy40_8
++ ___swift_memcpy56_8
++ ___swift_project_boxed_opaque_existential_1
++ __block_literal_global.106
++ __block_literal_global.116
++ __block_literal_global.127
++ __block_literal_global.129
++ __block_literal_global.135
++ __block_literal_global.138
++ __block_literal_global.154
++ __block_literal_global.158
++ __block_literal_global.160
++ __block_literal_global.83
++ __block_literal_global.86
++ __block_literal_global.95
++ __swiftEmptyArrayStorage
++ __swift_stdlib_malloc_size
++ _associated conformance 9NewsToday21WidgetDebugInspectionC10CodingKeys33_D5621E7B66D75FB4AC510C092336F0C7LLOSHAASQ
++ _associated conformance 9NewsToday21WidgetDebugInspectionC10CodingKeys33_D5621E7B66D75FB4AC510C092336F0C7LLOs0F3KeyAAs06CustomD17StringConvertible
++ _associated conformance 9NewsToday21WidgetDebugInspectionC10CodingKeys33_D5621E7B66D75FB4AC510C092336F0C7LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 9NewsToday25WidgetDebugInspectionItem33_D5621E7B66D75FB4AC510C092336F0C7LLV10CodingKeysOSHAASQ
++ _associated conformance 9NewsToday25WidgetDebugInspectionItem33_D5621E7B66D75FB4AC510C092336F0C7LLV10CodingKeysOs0P3KeyAAs06CustomD17StringConvertible
++ _associated conformance 9NewsToday25WidgetDebugInspectionItem33_D5621E7B66D75FB4AC510C092336F0C7LLV10CodingKeysOs0P3KeyAAs23CustomStringConvertible
++ _associated conformance 9NewsToday28WidgetDebugInspectionSectionC10CodingKeys33_D5621E7B66D75FB4AC510C092336F0C7LLOSHAASQ
++ _associated conformance 9NewsToday28WidgetDebugInspectionSectionC10CodingKeys33_D5621E7B66D75FB4AC510C092336F0C7LLOs0G3KeyAAs06CustomD17StringConvertible
++ _associated conformance 9NewsToday28WidgetDebugInspectionSectionC10CodingKeys33_D5621E7B66D75FB4AC510C092336F0C7LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV10CodingKeysOSHAASQ
++ _associated conformance 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV10CodingKeysOs0Q3KeyAAs06CustomD17StringConvertible
++ _associated conformance 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV10CodingKeysOs0Q3KeyAAs23CustomStringConvertible
++ _associated conformance 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV12CoefficientsV10CodingKeysOSHAASQ
++ _associated conformance 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV12CoefficientsV10CodingKeysOs0R3KeyAAs06CustomD17StringConvertible
++ _associated conformance 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV12CoefficientsV10CodingKeysOs0R3KeyAAs23CustomStringConvertible
++ _associated conformance 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV6CohortV10CodingKeysOSHAASQ
++ _associated conformance 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV6CohortV10CodingKeysOs0R3KeyAAs06CustomD17StringConvertible
++ _associated conformance 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV6CohortV10CodingKeysOs0R3KeyAAs23CustomStringConvertible
++ _flat unique So24FCFeedTransformationItem_p
++ _malloc_size
++ _memcpy
++ _objc_msgSend$_finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:debugInspection:completion:
++ _objc_msgSend$_itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:debugInspection:
++ _objc_msgSend$debugInspectionsBySectionDescriptor
++ _objc_msgSend$initWithAggregatedItemsBySectionDescriptor:unusedSectionDescriptors:debugInspectionsBySectionDescriptor:
++ _objc_msgSend$initWithArticleIDs:name:sortedCandidates:
++ _objc_msgSend$initWithSections:mutedTagIDs:previouslyReadArticleIDs:previouslySeenArticleIDs:rankedSubscribedTagIDs:
++ _objc_msgSend$initWithSourceIdentifier:sections:promotionCriterion:expirationDate:headlineScale:assetsHoldToken:recordsHoldToken:banner:debugInspection:
++ _swift_arrayInitWithCopy
++ _swift_arrayInitWithTakeBackToFront
++ _swift_arrayInitWithTakeFrontToBack
++ _swift_cvw_assignWithCopy
++ _swift_cvw_assignWithTake
++ _swift_cvw_destroy
++ _swift_cvw_initStructMetadataWithLayoutString
++ _swift_cvw_initWithCopy
++ _swift_cvw_initWithTake
++ _swift_cvw_initializeBufferWithCopyOfBuffer
++ _swift_deallocPartialClassInstance
++ _swift_deletedMethodError
++ _swift_dynamicCastObjCClass
++ _swift_dynamicCastObjCProtocolConditional
++ _swift_getEnumTagSinglePayloadGeneric
++ _swift_getSingletonMetadata
++ _swift_getTypeByMangledNameInContextInMetadataState2
++ _swift_storeEnumTagSinglePayloadGeneric
++ _symbolic SS
++ _symbolic SSSg
++ _symbolic SaySSG
++ _symbolic Say_____G 9NewsToday25WidgetDebugInspectionItem33_D5621E7B66D75FB4AC510C092336F0C7LLV
++ _symbolic Say_____G 9NewsToday28WidgetDebugInspectionSectionC
++ _symbolic SbSg
++ _symbolic Sd
++ _symbolic SdSg
++ _symbolic _____ 9NewsToday21WidgetDebugInspectionC
++ _symbolic _____ 9NewsToday21WidgetDebugInspectionC10CodingKeys33_D5621E7B66D75FB4AC510C092336F0C7LLO
++ _symbolic _____ 9NewsToday25WidgetDebugInspectionItem33_D5621E7B66D75FB4AC510C092336F0C7LLV
++ _symbolic _____ 9NewsToday25WidgetDebugInspectionItem33_D5621E7B66D75FB4AC510C092336F0C7LLV10CodingKeysO
++ _symbolic _____ 9NewsToday28WidgetDebugInspectionSectionC
++ _symbolic _____ 9NewsToday28WidgetDebugInspectionSectionC10CodingKeys33_D5621E7B66D75FB4AC510C092336F0C7LLO
++ _symbolic _____ 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV
++ _symbolic _____ 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV10CodingKeysO
++ _symbolic _____ 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV12CoefficientsV
++ _symbolic _____ 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV12CoefficientsV10CodingKeysO
++ _symbolic _____ 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV6CohortV
++ _symbolic _____ 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV6CohortV10CodingKeysO
++ _symbolic _____ s6UInt64V
++ _symbolic _____Sg 10Foundation4DateV
++ _symbolic _____Sg 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV
++ _symbolic _____Sg 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV12CoefficientsV
++ _symbolic _____Sg 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV6CohortV
++ _symbolic _____Sg s5Int64V
++ _symbolic _____Sg s6UInt64V
++ _symbolic ______p So24FCFeedTransformationItemP
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9NewsToday21WidgetDebugInspectionC10CodingKeys33_D5621E7B66D75FB4AC510C092336F0C7LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9NewsToday25WidgetDebugInspectionItem33_D5621E7B66D75FB4AC510C092336F0C7LLV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9NewsToday28WidgetDebugInspectionSectionC10CodingKeys33_D5621E7B66D75FB4AC510C092336F0C7LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV12CoefficientsV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV6CohortV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9NewsToday21WidgetDebugInspectionC10CodingKeys33_D5621E7B66D75FB4AC510C092336F0C7LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9NewsToday25WidgetDebugInspectionItem33_D5621E7B66D75FB4AC510C092336F0C7LLV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9NewsToday28WidgetDebugInspectionSectionC10CodingKeys33_D5621E7B66D75FB4AC510C092336F0C7LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV12CoefficientsV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV6CohortV10CodingKeysO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 9NewsToday25WidgetDebugInspectionItem33_D5621E7B66D75FB4AC510C092336F0C7LLV
++ _type_layout_string 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV
++ _type_layout_string 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV12CoefficientsV
++ _type_layout_string 9NewsToday33WidgetDebugInspectionScoreProfile33_D5621E7B66D75FB4AC510C092336F0C7LLV6CohortV
+- -[NTItemAggregationResult initWithAggregatedItemsBySectionDescriptor:unusedSectionDescriptors:]
+- -[NTItemAggregationResult initWithAggregatedItemsBySectionDescriptor:unusedSectionDescriptors:].cold.1
+- -[NTItemAggregationResult initWithAggregatedItemsBySectionDescriptor:unusedSectionDescriptors:].cold.2
+- -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]
+- -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:].cold.1
+- -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:].cold.2
+- -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:].cold.3
+- -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:].cold.4
+- -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:].cold.5
+- -[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:].cold.6
+- -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:]
+- -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:].cold.1
+- -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:].cold.10
+- -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:].cold.11
+- -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:].cold.2
+- -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:].cold.3
+- -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:].cold.4
+- -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:].cold.5
+- -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:].cold.6
+- -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:].cold.7
+- -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:].cold.8
+- -[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:].cold.9
+- -[NTTodayResults initWithSourceIdentifier:sections:promotionCriterion:expirationDate:headlineScale:assetsHoldToken:recordsHoldToken:banner:]
+- -[NTTodayResults initWithSourceIdentifier:sections:promotionCriterion:expirationDate:headlineScale:assetsHoldToken:recordsHoldToken:banner:].cold.1
+- -[NTTodayResults initWithSourceIdentifier:sections:promotionCriterion:expirationDate:headlineScale:assetsHoldToken:recordsHoldToken:banner:].cold.2
+- -[NTTodayResults initWithSourceIdentifier:sections:promotionCriterion:expirationDate:headlineScale:assetsHoldToken:recordsHoldToken:banner:].cold.3
+- GCC_except_table42
+- GCC_except_table72
+- GCC_except_table73
+- __114-[NTNewsTodayResultsExplicitAllocationAggregator aggregateSections:itemsBySectionDescriptor:budgetInfo:todayData:]_block_invoke.127
+- __114-[NTNewsTodayResultsExplicitAllocationAggregator aggregateSections:itemsBySectionDescriptor:budgetInfo:todayData:]_block_invoke_2.131
+- __153-[NTNewsTodayResultOperation _fetchTodayResultsWithFetchHelper:aggregator:budgetInfo:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]_block_invoke.107
+- __153-[NTNewsTodayResultOperation _fetchTodayResultsWithFetchHelper:aggregator:budgetInfo:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]_block_invoke.93
+- __153-[NTNewsTodayResultOperation _fetchTodayResultsWithFetchHelper:aggregator:budgetInfo:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]_block_invoke.97
+- __153-[NTNewsTodayResultOperation _fetchTodayResultsWithFetchHelper:aggregator:budgetInfo:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]_block_invoke_2.101
+- __210-[NTNewsTodayResultOperation _assembleQueueDescriptorsWithConfig:allowOnlyWatchEligibleSections:respectsWidgetVisibleSectionsLimit:personalizationTreatment:aggregateStore:appConfiguration:todayData:completion:]_block_invoke.83
+- ___184-[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]_block_invoke
+- ___184-[NTNewsTodayResultOperation _finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:]_block_invoke_2
+- ___243-[NTNewsTodayResultsExplicitAllocationAggregator _itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:]_block_invoke
+- ___block_descriptor_120_e8_32s40s48s56s64s72s80s88s96s104s112r_e45_v32?0?<Q?"<NTSectionDescriptor>">8Q16^B24l
+- ___block_descriptor_136_e8_32s40s48s56s64s72s80s88s96s104bs112r_e38_v32?0"<NTSectionDescriptor>"8Q16^B24l
+- ___block_descriptor_80_e8_32s40s48s56s64s72bs_e77_v48?0"NSDictionary"8"NSDictionary"16"NSObject"24"NSObject"32"NSError"40l
+- ___copy_helper_block_e8_32s40s48s56s64s72s80s88s96s104b112r
+- ___copy_helper_block_e8_32s40s48s56s64s72s80s88s96s104s112r
+- ___destroy_helper_block_e8_32s40s48s56s64s72s80s88s96s104s112r
+- ___swift_instantiateConcreteTypeFromMangledName
+- __block_literal_global.100
+- __block_literal_global.109
+- __block_literal_global.130
+- __block_literal_global.133
+- __block_literal_global.149
+- __block_literal_global.89
+- __swift_FORCE_LOAD_$_swiftCoreImage
+- __swift_FORCE_LOAD_$_swiftCoreImage_$_NewsToday
+- _objc_msgSend$_finalizeTodayResultsWithSectionDescriptors:catchUpOperationResultsBySectionDescriptor:appConfiguration:feedPersonalizer:todayData:todayBanner:completion:
+- _objc_msgSend$_itemsForSection:items:todayData:budgetInfo:previouslyChosenItems:priorClusterIDsInOtherSections:sectionItemsLimit:otherArticleIDs:remainingSlots:slotsUsed:noMoreItemsToGive:noRoomForMoreItems:
+- _objc_msgSend$initWithAggregatedItemsBySectionDescriptor:unusedSectionDescriptors:
+- _objc_msgSend$initWithSourceIdentifier:sections:promotionCriterion:expirationDate:headlineScale:assetsHoldToken:recordsHoldToken:banner:
+
+```

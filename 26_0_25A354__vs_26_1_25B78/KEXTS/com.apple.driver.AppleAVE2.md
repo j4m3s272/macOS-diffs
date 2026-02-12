@@ -1,0 +1,99 @@
+## com.apple.driver.AppleAVE2
+
+> `com.apple.driver.AppleAVE2`
+
+```diff
+
+-904.76.7.0.0
+-  __TEXT.__const: 0x420f0
+-  __TEXT.__cstring: 0x3fb1d
+-  __TEXT.__os_log: 0x519f2
+-  __TEXT_EXEC.__text: 0x19e510
++905.5.3.0.0
++  __TEXT.__const: 0x42680
++  __TEXT.__cstring: 0x3fcb0
++  __TEXT.__os_log: 0x51c95
++  __TEXT_EXEC.__text: 0x19effc
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0x2b8
+   __DATA.__common: 0x130
+-  __DATA.__bss: 0x3e8
++  __DATA.__bss: 0x3f0
+   __DATA_CONST.__auth_got: 0x3c8
+   __DATA_CONST.__got: 0xc0
+   __DATA_CONST.__auth_ptr: 0x8
+   __DATA_CONST.__mod_init_func: 0x38
+   __DATA_CONST.__mod_term_func: 0x38
+-  __DATA_CONST.__const: 0x9670
++  __DATA_CONST.__const: 0x99a0
+   __DATA_CONST.__kalloc_type: 0x4900
+   __DATA_CONST.__kalloc_var: 0x2030
+-  UUID: 7A8876A3-B487-3EE7-9AA2-FE2DFDC1212D
+-  Functions: 2774
+-  Symbols:   10714
++  UUID: D1426DC5-BB75-360B-BC35-8DDB86A83219
++  Functions: 2768
++  Symbols:   10730
+   CStrings:  0
+ 
+Symbols:
++ __Z28AVE_Enc_DecideThroughputModeii12_E_AVE_DevID14_E_AVE_DevType17_E_AVE_ClientType14_E_AVE_EncType12_E_ChromaFmtiiixii
++ __Z30AVE_Enc_DecidePFThroughputModeii12_E_AVE_DevID14_E_AVE_DevType17_E_AVE_ClientType14_E_AVE_EncType12_E_ChromaFmtiixi
++ __ZL44gsc_saAVE_AXI2AF_RegParity_Default_Aion_8152
++ __ZL44gsc_saAVE_AXI2AF_RegParity_Default_Ares_8160
++ __ZL51gsc_saAVE_AXI2AF_RegParity_Default_Ersa_6050_SVE0_D
++ __ZL51gsc_saAVE_AXI2AF_RegParity_Default_Ersa_6050_SVE0_S
++ __ZL51gsc_saAVE_AXI2AF_RegParity_Default_Ersa_6050_SVE1_D
++ __ZL51gsc_saAVE_AXI2AF_RegParity_Default_Ersa_6050_SVE1_S
++ __ZL51gsc_saAVE_AXI2AF_RegParity_Default_Ersa_6050_SVE2_D
++ __ZL51gsc_saAVE_AXI2AF_RegParity_Default_Ersa_6050_SVE3_D
++ __ZL53gsc_saAVE_AXI2AF_RegParity_Default_Ersa_6050_SVE0_CR1
++ __ZL53gsc_saAVE_AXI2AF_RegParity_Default_Ersa_6050_SVE0_CR2
++ __ZL53gsc_saAVE_AXI2AF_RegParity_Default_Ersa_6050_SVE1_CR1
++ __ZL53gsc_saAVE_AXI2AF_RegParity_Default_Ersa_6050_SVE1_CR2
++ __ZN10AVE_AXI2AF9SetParityEv
++ __ZZ19AVE_MCTF_SMap_ParsePKcP20_S_AVE_MCTF_SMap_SetE11_os_log_fmt
++ __ZZ24AVE_Cfg_RetrieveBootArgsP10_S_AVE_CfgE11_os_log_fmt_5
++ __ZZ28AVE_Enc_DecideThroughputModeii12_E_AVE_DevID14_E_AVE_DevType17_E_AVE_ClientType14_E_AVE_EncType12_E_ChromaFmtiiixiiE11_os_log_fmt
++ __ZZ30AVE_Enc_DecidePFThroughputModeii12_E_AVE_DevID14_E_AVE_DevType17_E_AVE_ClientType14_E_AVE_EncType12_E_ChromaFmtiixiE11_os_log_fmt
++ __ZZN10AVE_AXI2AF9SetParityEvE11_os_log_fmt
++ __ZZN10AVE_AXI2AF9SetParityEvE11_os_log_fmt_0
++ __ZZN10AVE_AXI2AF9SetParityEvE11_os_log_fmt_1
++ __ZZN7AVE_HwC7PowerOnEvE11_os_log_fmt_5
++ __ZZN7AVE_HwC7PowerOnEvE11_os_log_fmt_7
++ __ZZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_E19kalloc_type_view_46
++ __ZZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_E19kalloc_type_view_46_0
++ __ZZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_E19kalloc_type_view_53
++ __ZZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_E19kalloc_type_view_53_0
++ __ZZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_E19kalloc_type_view_65
++ __ZZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_E19kalloc_type_view_65_0
++ __ZZN8Analyzer6uninitEvE20kalloc_type_view_122
++ __ZZN8Analyzer6uninitEvE20kalloc_type_view_122_0
++ __ZZN8Analyzer9adaptiveBEPKfPKiPA4_S2_PA2_S2_S7_bbjibE11_os_log_fmt_0
++ __ZZN8Analyzer9adaptiveBEPKfPKiPA4_S2_PA2_S2_S7_bbjibE11_os_log_fmt_1
++ __ZZN9AVE_LAGOP11GOPDecisionEPKfPKiPA3_S2_PA2_S2_S7_S5_iP10FrameStatsPP16_S_AVE_FrameInfoP12AVE_KeyFrameE11_os_log_fmt_2
++ __ZZN9AVE_LAGOP8GetStatsEiiP20_S_AVE_RCFrameParamsE11_os_log_fmt_3
++ __ZZNK9AVE_LAGOP16CopyRCFrameStatsEiP10FrameStatsE11_os_log_fmt
+- _ZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_.cold.1
+- _ZN8Analyzer9adaptiveBEPKfPKiPA4_S2_PA2_S2_S7_bbjib.cold.1
+- _ZN8Analyzer9adaptiveBEPKfPKiPA4_S2_PA2_S2_S7_bbjib.cold.2
+- _ZN8Analyzer9adaptiveBEPKfPKiPA4_S2_PA2_S2_S7_bbjib.cold.3
+- _ZN8Analyzer9adaptiveBEPKfPKiPA4_S2_PA2_S2_S7_bbjib.cold.4
+- _ZN9AVE_LAGOP11GOPDecisionEPKfPKiPA3_S2_PA2_S2_S7_S5_iP10FrameStatsPP16_S_AVE_FrameInfoP12AVE_KeyFrame.cold.1
+- _ZN9AVE_LAGOP8GetStatsEiiP20_S_AVE_RCFrameParams.cold.1
+- _ZNK9AVE_LAGOP16CopyRCFrameStatsEiP10FrameStats.cold.1
+- __Z28AVE_Enc_DecideThroughputModeii14_E_AVE_DevTypeijiii
+- __Z30AVE_Enc_DecidePFThroughputModeii12_E_AVE_DevID17_E_AVE_ClientType14_E_AVE_EncType12_E_ChromaFmtxi
+- __ZZ28AVE_Enc_DecideThroughputModeii14_E_AVE_DevTypeijiiiE11_os_log_fmt
+- __ZZ30AVE_Enc_DecidePFThroughputModeii12_E_AVE_DevID17_E_AVE_ClientType14_E_AVE_EncType12_E_ChromaFmtxiE11_os_log_fmt
+- __ZZN7AVE_HwC7PowerOnEvE11_os_log_fmt_6
+- __ZZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_E19kalloc_type_view_41
+- __ZZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_E19kalloc_type_view_41_0
+- __ZZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_E19kalloc_type_view_48
+- __ZZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_E19kalloc_type_view_48_0
+- __ZZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_E19kalloc_type_view_60
+- __ZZN8Analyzer4initEjjiijjtjPFvPvmPhiES0_E19kalloc_type_view_60_0
+- __ZZN8Analyzer6uninitEvE20kalloc_type_view_107
+- __ZZN8Analyzer6uninitEvE20kalloc_type_view_107_0
+
+```

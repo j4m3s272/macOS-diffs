@@ -1,0 +1,276 @@
+## SwiftMLS
+
+> `/System/Library/PrivateFrameworks/SwiftMLS.framework/Versions/A/SwiftMLS`
+
+```diff
+
+-195.40.8.0.0
+-  __TEXT.__text: 0x20a4dc
++195.60.12.0.0
++  __TEXT.__text: 0x23ffac
+   __TEXT.__auth_stubs: 0x2c10
+   __TEXT.__objc_methlist: 0x80
+-  __TEXT.__const: 0x1ed58
+-  __TEXT.__cstring: 0x33c9
+-  __TEXT.__constg_swiftt: 0x40ec
+-  __TEXT.__swift5_typeref: 0x32a8
+-  __TEXT.__swift5_reflstr: 0x4c0d
+-  __TEXT.__swift5_fieldmd: 0x517c
++  __TEXT.__const: 0x218e8
++  __TEXT.__cstring: 0x385b
++  __TEXT.__constg_swiftt: 0x4478
++  __TEXT.__swift5_typeref: 0x357e
++  __TEXT.__swift5_reflstr: 0x4eb4
++  __TEXT.__swift5_fieldmd: 0x57f4
+   __TEXT.__swift5_builtin: 0x12c
+-  __TEXT.__swift5_assocty: 0xac0
+-  __TEXT.__swift5_proto: 0xc44
+-  __TEXT.__swift5_types: 0x5b8
+-  __TEXT.__swift5_capture: 0x3bc
++  __TEXT.__swift5_assocty: 0xaa8
++  __TEXT.__swift5_proto: 0xd14
++  __TEXT.__swift5_types: 0x648
++  __TEXT.__swift5_capture: 0x40c
+   __TEXT.__swift5_protos: 0x40
+-  __TEXT.__swift5_mpenum: 0x178
+-  __TEXT.__oslogstring: 0x4056
+-  __TEXT.__swift_as_entry: 0x4b8
+-  __TEXT.__swift_as_ret: 0x8d4
+-  __TEXT.__unwind_info: 0x80b0
+-  __TEXT.__eh_frame: 0x17804
+-  __TEXT.__objc_methname: 0x148
++  __TEXT.__swift5_mpenum: 0x168
++  __TEXT.__oslogstring: 0x4542
++  __TEXT.__swift_as_entry: 0x5ac
++  __TEXT.__swift_as_ret: 0xa98
++  __TEXT.__unwind_info: 0x8ec0
++  __TEXT.__eh_frame: 0x1a924
++  __TEXT.__objc_methname: 0x12f
+   __DATA_CONST.__got: 0x8f0
+   __DATA_CONST.__const: 0xe8
+-  __DATA_CONST.__objc_classlist: 0x90
++  __DATA_CONST.__objc_classlist: 0x88
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0xa8
++  __DATA_CONST.__objc_selrefs: 0xa0
+   __AUTH_CONST.__auth_got: 0x1608
+-  __AUTH_CONST.__auth_ptr: 0x10b8
+-  __AUTH_CONST.__const: 0xaf38
+-  __AUTH_CONST.__objc_const: 0x1130
++  __AUTH_CONST.__auth_ptr: 0x1148
++  __AUTH_CONST.__const: 0xc498
++  __AUTH_CONST.__objc_const: 0x10c0
+   __AUTH.__objc_data: 0x2d8
+-  __AUTH.__data: 0x42b0
+-  __DATA.__data: 0x2ca0
+-  __DATA.__bss: 0x18280
+-  __DATA.__common: 0x4f0
++  __AUTH.__data: 0x41c8
++  __DATA.__data: 0x2ef8
++  __DATA.__bss: 0x19d80
++  __DATA.__common: 0x508
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CryptoKit.framework/Versions/A/CryptoKit
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+-  UUID: 3928148C-930D-3E89-9E70-C009A3F511C1
+-  Functions: 8820
+-  Symbols:   1958
++  UUID: 1B4EA154-E652-3351-ACBE-0A07872BECFC
++  Functions: 9681
++  Symbols:   2084
+   CStrings:  0
+ 
+Symbols:
++ ___swift_deallocate_boxed_opaque_existential_0
++ ___swift_destroy_boxed_opaque_existential_0
++ ___swift_memcpy18_8
++ ___swift_memcpy192_8
++ ___swift_memcpy33_8
++ ___swift_memcpy35_8
++ ___swift_memcpy52_8
++ ___swift_memcpy90_8
++ _associated conformance 8SwiftMLS22GetGroupMetadataActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLOSHAASQ
++ _associated conformance 8SwiftMLS22GetGroupMetadataActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8SwiftMLS22GetGroupMetadataActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8SwiftMLS23ExternalSigningIdentityV10CodingKeys33_4ACF9760AA2CFA0230EB4D54D8F7195ALLOSHAASQ
++ _associated conformance 8SwiftMLS23ExternalSigningIdentityV10CodingKeys33_4ACF9760AA2CFA0230EB4D54D8F7195ALLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8SwiftMLS23ExternalSigningIdentityV10CodingKeys33_4ACF9760AA2CFA0230EB4D54D8F7195ALLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8SwiftMLS24SendWrappedMessageActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLOSHAASQ
++ _associated conformance 8SwiftMLS24SendWrappedMessageActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8SwiftMLS24SendWrappedMessageActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8SwiftMLS25ChangeGroupMetadataActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLOSHAASQ
++ _associated conformance 8SwiftMLS25ChangeGroupMetadataActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8SwiftMLS25ChangeGroupMetadataActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8SwiftMLS27SendGroupMetadataKeysActionV06CodingF033_4C472D82CE41C1A89EB64D2D53473FD9LLOSHAASQ
++ _associated conformance 8SwiftMLS27SendGroupMetadataKeysActionV06CodingF033_4C472D82CE41C1A89EB64D2D53473FD9LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 8SwiftMLS27SendGroupMetadataKeysActionV06CodingF033_4C472D82CE41C1A89EB64D2D53473FD9LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8SwiftMLS30EraseGroupStateForClientActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLOSHAASQ
++ _associated conformance 8SwiftMLS30EraseGroupStateForClientActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 8SwiftMLS30EraseGroupStateForClientActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8SwiftMLS30RequestGroupMetadataKeysActionV06CodingF033_4C472D82CE41C1A89EB64D2D53473FD9LLOSHAASQ
++ _associated conformance 8SwiftMLS30RequestGroupMetadataKeysActionV06CodingF033_4C472D82CE41C1A89EB64D2D53473FD9LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 8SwiftMLS30RequestGroupMetadataKeysActionV06CodingF033_4C472D82CE41C1A89EB64D2D53473FD9LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _get_enum_tag_for_layout_string 8SwiftMLS0B0O5GroupO12CommitOutputVSg
++ _get_enum_tag_for_layout_string 8SwiftMLS0B0O5GroupOADC15MessageAADInputVSg
++ _symbolic SDySS_____G 8SwiftMLS0B0O8IdentityO07SigningC0V
++ _symbolic SDySS_____G 8SwiftMLS23ExternalSigningIdentityV
++ _symbolic SS______t 8SwiftMLS0B0O8IdentityO07SigningC0V
++ _symbolic Say_____G 8SwiftMLS0B0O6ClientO10KeyPackageV
++ _symbolic Say_____G 8SwiftMLS0B0O8IdentityO07SigningC0V
++ _symbolic _____ 8SwiftMLS0B0O13ResentMessageV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC04SendC17MetadataKeysInputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC04SendC18MetadataKeysOutputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC06ChangeC13MetadataInputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC06ChangeC14MetadataOutputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC07DecryptC17MetadataKeysInputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC07DecryptC18MetadataKeysOutputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC07RequestC17MetadataKeysInputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC07RequestC18MetadataKeysOutputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC08ReceivedC11MetadataKeyV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC0C12MetadataKeysV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC0C8MetadataV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC11CommitInputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC15AddMembersInputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC15MessageAADInputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC16AddMembersOutputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC18RemoveMembersInputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC19RemoveMembersOutputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC21CommitOperationOutputV
++ _symbolic _____ 8SwiftMLS0B0O5GroupOADC34PerformDowngradeToUnencryptedInputV
++ _symbolic _____ 8SwiftMLS0B0O8RCSGroupC22AddMembersForUrisInputV
++ _symbolic _____ 8SwiftMLS0B0O8RCSGroupC23AddMembersForUrisOutputV
++ _symbolic _____ 8SwiftMLS0B0O9RCSClientC16HashContentInputV
++ _symbolic _____ 8SwiftMLS0B0O9RCSClientC17HashContentOutputV
++ _symbolic _____ 8SwiftMLS22GetGroupMetadataActionV
++ _symbolic _____ 8SwiftMLS22GetGroupMetadataActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____ 8SwiftMLS23ExternalSigningIdentityV
++ _symbolic _____ 8SwiftMLS23ExternalSigningIdentityV10CodingKeys33_4ACF9760AA2CFA0230EB4D54D8F7195ALLO
++ _symbolic _____ 8SwiftMLS24SendWrappedMessageActionV
++ _symbolic _____ 8SwiftMLS24SendWrappedMessageActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____ 8SwiftMLS25ChangeGroupMetadataActionV
++ _symbolic _____ 8SwiftMLS25ChangeGroupMetadataActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____ 8SwiftMLS27SendGroupMetadataKeysActionV
++ _symbolic _____ 8SwiftMLS27SendGroupMetadataKeysActionV06CodingF033_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____ 8SwiftMLS30EraseGroupStateForClientActionV
++ _symbolic _____ 8SwiftMLS30EraseGroupStateForClientActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____ 8SwiftMLS30RequestGroupMetadataKeysActionV
++ _symbolic _____ 8SwiftMLS30RequestGroupMetadataKeysActionV06CodingF033_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____6sender______27verfiableDerivedContentDataAC9messageIDt 8SwiftMLS0B0O9LeafIndexV 10Foundation4DataV
++ _symbolic _____Sg 8SwiftMLS0B0O5GroupO11StateUpdateV
++ _symbolic _____Sg 8SwiftMLS0B0O5GroupO12CommitOutputV
++ _symbolic _____Sg 8SwiftMLS0B0O5GroupO15ReceivedMessageO
++ _symbolic _____Sg 8SwiftMLS0B0O5GroupOADC0C12MetadataKeysV
++ _symbolic _____Sg 8SwiftMLS0B0O5GroupOADC15MessageAADInputV
++ _symbolic _____m 8SwiftMLS0B0O13ResentMessageV
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8SwiftMLS0D0O8IdentityO07SigningE0V
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8SwiftMLS23ExternalSigningIdentityV
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8SwiftMLS22GetGroupMetadataActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8SwiftMLS23ExternalSigningIdentityV10CodingKeys33_4ACF9760AA2CFA0230EB4D54D8F7195ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8SwiftMLS24SendWrappedMessageActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8SwiftMLS25ChangeGroupMetadataActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8SwiftMLS27SendGroupMetadataKeysActionV06CodingI033_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8SwiftMLS30EraseGroupStateForClientActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8SwiftMLS30RequestGroupMetadataKeysActionV06CodingI033_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8SwiftMLS22GetGroupMetadataActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8SwiftMLS23ExternalSigningIdentityV10CodingKeys33_4ACF9760AA2CFA0230EB4D54D8F7195ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8SwiftMLS24SendWrappedMessageActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8SwiftMLS25ChangeGroupMetadataActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8SwiftMLS27SendGroupMetadataKeysActionV06CodingI033_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8SwiftMLS30EraseGroupStateForClientActionV10CodingKeys33_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8SwiftMLS30RequestGroupMetadataKeysActionV06CodingI033_4C472D82CE41C1A89EB64D2D53473FD9LLO
++ _type_layout_string 8SwiftMLS0B0O13ResentMessageV
++ _type_layout_string 8SwiftMLS0B0O5GroupO21IncomingSignedMessageV
++ _type_layout_string 8SwiftMLS0B0O5GroupO7MessageV
++ _type_layout_string 8SwiftMLS0B0O5GroupOADC06ChangeC13MetadataInputV
++ _type_layout_string 8SwiftMLS0B0O5GroupOADC06ChangeC14MetadataOutputV
++ _type_layout_string 8SwiftMLS0B0O5GroupOADC07DecryptC17MetadataKeysInputV
++ _type_layout_string 8SwiftMLS0B0O5GroupOADC07RequestC18MetadataKeysOutputV
++ _type_layout_string 8SwiftMLS0B0O5GroupOADC0C8MetadataV
++ _type_layout_string 8SwiftMLS0B0O5GroupOADC15AddMembersInputV
++ _type_layout_string 8SwiftMLS0B0O5GroupOADC15MessageAADInputV
++ _type_layout_string 8SwiftMLS0B0O5GroupOADC15SelfUpdateInputV
++ _type_layout_string 8SwiftMLS0B0O5GroupOADC16AddMembersOutputV
++ _type_layout_string 8SwiftMLS0B0O5GroupOADC18RemoveMembersInputV
++ _type_layout_string 8SwiftMLS0B0O8RCSGroupC22AddMembersForUrisInputV
++ _type_layout_string 8SwiftMLS0B0O8RCSGroupC23AddMembersForUrisOutputV
++ _type_layout_string 8SwiftMLS0B0O9RCSClientC16HashContentInputV
++ _type_layout_string 8SwiftMLS12ResyncActionV
++ _type_layout_string 8SwiftMLS22GetGroupMetadataActionV
++ _type_layout_string 8SwiftMLS23ExternalSigningIdentityV
++ _type_layout_string 8SwiftMLS25ChangeGroupMetadataActionV
++ block_copy_helper.105
++ block_copy_helper.197
++ block_copy_helper.214
++ block_copy_helper.250
++ block_copy_helper.266
++ block_copy_helper.32
++ block_copy_helper.9
++ block_descriptor.107
++ block_descriptor.11
++ block_descriptor.199
++ block_descriptor.216
++ block_descriptor.252
++ block_descriptor.268
++ block_descriptor.34
++ block_destroy_helper.10
++ block_destroy_helper.106
++ block_destroy_helper.198
++ block_destroy_helper.215
++ block_destroy_helper.251
++ block_destroy_helper.267
++ block_destroy_helper.33
++ objectdestroy.186Tm
++ objectdestroy.191Tm
++ objectdestroy.209Tm
++ objectdestroy.229Tm
+- __DATA__TtCOO8SwiftMLS3MLS8Identity29PermissiveRCSIdentityProvider
+- __METACLASS_DATA__TtCOO8SwiftMLS3MLS8Identity29PermissiveRCSIdentityProvider
+- ___swift_memcpy50_8
+- ___swift_memcpy53_8
+- _symbolic _____ 8SwiftMLS0B0O29SingleRecipientEncryptionTypeV
+- _symbolic _____ 8SwiftMLS0B0O8IdentityO29PermissiveRCSIdentityProviderC
+- _symbolic _____6sender______27verfiableDerivedContentDatat 8SwiftMLS0B0O9LeafIndexV 10Foundation4DataV
+- _type_layout_string 10Foundation4DataV8identity_t
+- _type_layout_string 8SwiftMLS0B0O29SingleRecipientEncryptionTypeV
+- _type_layout_string 8SwiftMLS0B0O5GroupOADC20DecryptNameKeysInputV
+- _type_layout_string 8SwiftMLS0B0O5GroupOADC30ReplaceExpiredCredentialOutputV
+- _type_layout_string 8SwiftMLS0B0O8IdentityO07SigningC0VSg6sender_10Foundation4DataV4datat
+- _type_layout_string 8SwiftMLS23LoadRCSCredentialActionV
+- _type_layout_string SaySo17SecCertificateRefaG12certificates_t
+- block_copy_helper.165
+- block_copy_helper.175
+- block_copy_helper.191
+- block_copy_helper.203
+- block_copy_helper.221
+- block_copy_helper.223
+- block_copy_helper.228
+- block_copy_helper.238
+- block_copy_helper.91
+- block_descriptor.167
+- block_descriptor.177
+- block_descriptor.193
+- block_descriptor.205
+- block_descriptor.223
+- block_descriptor.225
+- block_descriptor.230
+- block_descriptor.240
+- block_descriptor.93
+- block_destroy_helper.166
+- block_destroy_helper.176
+- block_destroy_helper.192
+- block_destroy_helper.204
+- block_destroy_helper.222
+- block_destroy_helper.224
+- block_destroy_helper.229
+- block_destroy_helper.239
+- block_destroy_helper.92
+- objectdestroy.148Tm
+- objectdestroy.153Tm
+- objectdestroy.171Tm
+- objectdestroy.175Tm
+
+```

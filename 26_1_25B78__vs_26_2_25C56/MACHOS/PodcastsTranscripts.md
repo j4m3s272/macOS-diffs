@@ -1,0 +1,300 @@
+## PodcastsTranscripts
+
+> `/System/Applications/Podcasts.app/Contents/Frameworks/PodcastsTranscripts.framework/Versions/A/PodcastsTranscripts`
+
+```diff
+
+-4025.240.1.0.0
+-  __TEXT.__text: 0x7f2d0
+-  __TEXT.__auth_stubs: 0x3250
+-  __TEXT.__objc_methlist: 0x79c
+-  __TEXT.__const: 0x6a98
+-  __TEXT.__objc_classname: 0x5d
+-  __TEXT.__objc_methname: 0x2004
+-  __TEXT.__cstring: 0x23b2
+-  __TEXT.__swift5_typeref: 0x4f40
+-  __TEXT.__constg_swiftt: 0x1b08
++4025.340.2.0.0
++  __TEXT.__text: 0x935ac
++  __TEXT.__auth_stubs: 0x3570
++  __TEXT.__objc_methlist: 0x8e4
++  __TEXT.__const: 0x7108
++  __TEXT.__objc_classname: 0x97
++  __TEXT.__objc_methname: 0x266f
++  __TEXT.__cstring: 0x2882
++  __TEXT.__swift5_typeref: 0x55d0
++  __TEXT.__constg_swiftt: 0x1e28
+   __TEXT.__swift5_builtin: 0x140
+-  __TEXT.__swift5_reflstr: 0x1a6d
+-  __TEXT.__swift5_fieldmd: 0x1954
+-  __TEXT.__swift5_assocty: 0x4c8
+-  __TEXT.__swift5_proto: 0x28c
+-  __TEXT.__swift5_types: 0x198
+-  __TEXT.__swift5_protos: 0x44
+-  __TEXT.__swift5_capture: 0xac0
+-  __TEXT.__oslogstring: 0x7a1
+-  __TEXT.__swift_as_entry: 0x40
+-  __TEXT.__swift_as_ret: 0x48
++  __TEXT.__swift5_reflstr: 0x1b16
++  __TEXT.__swift5_fieldmd: 0x1afc
++  __TEXT.__swift5_assocty: 0x4f8
++  __TEXT.__swift5_proto: 0x2b8
++  __TEXT.__swift5_types: 0x1c0
++  __TEXT.__swift5_protos: 0x50
++  __TEXT.__swift5_capture: 0xbc0
++  __TEXT.__oslogstring: 0x8c1
++  __TEXT.__swift_as_entry: 0x4c
++  __TEXT.__swift_as_ret: 0x58
++  __TEXT.__objc_methtype: 0xb30
+   __TEXT.__swift5_mpenum: 0x34
+-  __TEXT.__objc_methtype: 0xa49
+-  __TEXT.__unwind_info: 0x1c30
+-  __TEXT.__eh_frame: 0x11d0
+-  __DATA_CONST.__auth_got: 0x1928
+-  __DATA_CONST.__got: 0xc60
+-  __DATA_CONST.__auth_ptr: 0xcf8
+-  __DATA_CONST.__const: 0x36d0
+-  __DATA_CONST.__objc_classlist: 0xf0
++  __TEXT.__unwind_info: 0x2080
++  __TEXT.__eh_frame: 0x1618
++  __DATA_CONST.__auth_got: 0x1ab8
++  __DATA_CONST.__got: 0xdb8
++  __DATA_CONST.__auth_ptr: 0xdf8
++  __DATA_CONST.__const: 0x3c90
++  __DATA_CONST.__objc_classlist: 0x118
+   __DATA_CONST.__objc_catlist: 0x8
+-  __DATA_CONST.__objc_protolist: 0x48
++  __DATA_CONST.__objc_protolist: 0x68
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_protorefs: 0x28
+-  __DATA.__objc_const: 0x2c38
+-  __DATA.__objc_selrefs: 0x9c8
+-  __DATA.__objc_data: 0xeb0
+-  __DATA.__data: 0x3ba0
+-  __DATA.__bss: 0x4cc8
+-  __DATA.__common: 0xc0
++  __DATA_CONST.__objc_protorefs: 0x38
++  __DATA.__objc_const: 0x31e8
++  __DATA.__objc_selrefs: 0xbb8
++  __DATA.__objc_data: 0x12d8
++  __DATA.__data: 0x4170
++  __DATA.__bss: 0x5068
++  __DATA.__common: 0xd0
+   - /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+   - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+
+   - /System/iOSSupport/System/Library/Frameworks/SwiftUI.framework/Versions/A/SwiftUI
+   - /System/iOSSupport/System/Library/Frameworks/UIKit.framework/Versions/A/UIKit
+   - /System/iOSSupport/System/Library/PrivateFrameworks/JetEngine.framework/Versions/A/JetEngine
++  - /System/iOSSupport/System/Library/PrivateFrameworks/JetUI.framework/Versions/A/JetUI
+   - /System/iOSSupport/System/Library/PrivateFrameworks/MediaCoreUI.framework/Versions/A/MediaCoreUI
+   - /System/iOSSupport/System/Library/PrivateFrameworks/PodcastsUI.framework/Versions/A/PodcastsUI
+   - /System/iOSSupport/usr/lib/swift/libswiftMapKit.dylib
+
+   - @rpath/PodcastsActions.framework/Versions/A/PodcastsActions
+   - @rpath/PodcastsPlayback.framework/Versions/A/PodcastsPlayback
+   - @rpath/ShelfKit.framework/Versions/A/ShelfKit
+-  UUID: 41D842DE-866B-3900-A986-C01C70C68FA5
+-  Functions: 2589
+-  Symbols:   1434
++  UUID: 980931CA-0FF6-3E5F-BA5D-ACF912DCCAEA
++  Functions: 2957
++  Symbols:   1612
+   CStrings:  0
+ 
+Symbols:
++ _NSForegroundColorAttributeName
++ _NSObliquenessAttributeName
++ _NSParagraphStyleAttributeName
++ _OBJC_CLASS_$_CABackdropLayer
++ _OBJC_CLASS_$_NSMutableParagraphStyle
++ _OBJC_CLASS_$_NSParagraphStyle
++ _OBJC_CLASS_$_NSTextAttachment
++ _OBJC_CLASS_$_NSTextAttachmentViewProvider
++ _OBJC_CLASS_$_NSTextParagraph
++ _OBJC_CLASS_$_UIDevice
++ _OBJC_CLASS_$_UIFontDescriptor
++ _OBJC_CLASS_$_UITextSelectionRect
++ _OBJC_CLASS_$__TtC19PodcastsTranscripts25TextAttachmentHostingView
++ _OBJC_CLASS_$__TtC19PodcastsTranscripts26TextAttachmentViewProvider
++ _OBJC_CLASS_$__TtC19PodcastsTranscripts26TranscriptTextKit2TextView
++ _OBJC_METACLASS_$_NSTextAttachment
++ _OBJC_METACLASS_$_NSTextAttachmentViewProvider
++ _OBJC_METACLASS_$__TtC19PodcastsTranscripts25TextAttachmentHostingView
++ _OBJC_METACLASS_$__TtC19PodcastsTranscripts26TextAttachmentViewProvider
++ _OBJC_METACLASS_$__TtC19PodcastsTranscripts26TranscriptTextKit2TextView
++ _OBJC_METACLASS_$__TtC19PodcastsTranscriptsP33_A444BD30B6F07B6696FBD161E143492918ViewTextAttachment
++ _OBJC_METACLASS_$__TtCC19PodcastsTranscripts22TranscriptSearchButtonP33_6923AA00AFC9B3274894ACA398486B6C17BackdropLayerView
++ _PROTOCOLS__TtC19PodcastsTranscripts26TranscriptTextKit2TextView.1
++ _UIFontTextStyleBody
++ _UIFontTextStyleCaption1
++ _UIFontTextStyleTitle2
++ _UIFontTextStyleTitle3
++ _UILayoutFittingCompressedSize
++ __CLASS_METHODS__TtCC19PodcastsTranscripts22TranscriptSearchButtonP33_6923AA00AFC9B3274894ACA398486B6C17BackdropLayerView
++ __CLASS_PROPERTIES__TtCC19PodcastsTranscripts22TranscriptSearchButtonP33_6923AA00AFC9B3274894ACA398486B6C17BackdropLayerView
++ __DATA__TtC19PodcastsTranscripts25TextAttachmentHostingView
++ __DATA__TtC19PodcastsTranscripts26TextAttachmentViewProvider
++ __DATA__TtC19PodcastsTranscripts26TranscriptTextKit2TextView
++ __DATA__TtC19PodcastsTranscriptsP33_A444BD30B6F07B6696FBD161E143492918ViewTextAttachment
++ __DATA__TtCC19PodcastsTranscripts22TranscriptSearchButtonP33_6923AA00AFC9B3274894ACA398486B6C17BackdropLayerView
++ __INSTANCE_METHODS__TtC19PodcastsTranscripts25TextAttachmentHostingView
++ __INSTANCE_METHODS__TtC19PodcastsTranscripts26TextAttachmentViewProvider
++ __INSTANCE_METHODS__TtC19PodcastsTranscripts26TranscriptTextKit2TextView
++ __INSTANCE_METHODS__TtC19PodcastsTranscriptsP33_A444BD30B6F07B6696FBD161E143492918ViewTextAttachment
++ __INSTANCE_METHODS__TtCC19PodcastsTranscripts22TranscriptSearchButtonP33_6923AA00AFC9B3274894ACA398486B6C17BackdropLayerView
++ __IVARS__TtC19PodcastsTranscripts22TranscriptSearchButton
++ __IVARS__TtC19PodcastsTranscripts26TranscriptTextKit2TextView
++ __IVARS__TtC19PodcastsTranscriptsP33_A444BD30B6F07B6696FBD161E143492918ViewTextAttachment
++ __METACLASS_DATA__TtC19PodcastsTranscripts25TextAttachmentHostingView
++ __METACLASS_DATA__TtC19PodcastsTranscripts26TextAttachmentViewProvider
++ __METACLASS_DATA__TtC19PodcastsTranscripts26TranscriptTextKit2TextView
++ __METACLASS_DATA__TtC19PodcastsTranscriptsP33_A444BD30B6F07B6696FBD161E143492918ViewTextAttachment
++ __METACLASS_DATA__TtCC19PodcastsTranscripts22TranscriptSearchButtonP33_6923AA00AFC9B3274894ACA398486B6C17BackdropLayerView
++ __OBJC_$_INSTANCE_METHODS__TtC19PodcastsTranscripts18TranscriptTextView(PodcastsTranscripts)
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSTextContentManagerDelegate
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSTextContentStorageDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_NSTextContentManagerDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_NSTextContentStorageDelegate
++ __OBJC_$_PROTOCOL_REFS_NSTextContentManagerDelegate
++ __OBJC_$_PROTOCOL_REFS_NSTextContentStorageDelegate
++ __OBJC_LABEL_PROTOCOL_$_NSTextContentManagerDelegate
++ __OBJC_LABEL_PROTOCOL_$_NSTextContentStorageDelegate
++ __OBJC_PROTOCOL_$_NSTextContentManagerDelegate
++ __OBJC_PROTOCOL_$_NSTextContentStorageDelegate
++ __PROPERTIES__TtC19PodcastsTranscriptsP33_A444BD30B6F07B6696FBD161E143492918ViewTextAttachment
++ __PROTOCOLS__TtC19PodcastsTranscripts26TranscriptTextKit2TextView
++ ___stack_chk_fail
++ ___stack_chk_guard
++ ___swift_allocate_boxed_opaque_existential_0
++ _associated conformance 19PodcastsTranscripts24ChapterArtworkAttachmentVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 19PodcastsTranscripts27StaticTranscriptContentTypeO07ChaptereF0OSHAASQ
++ _associated conformance 19PodcastsTranscripts27StaticTranscriptContentTypeOSHAASQ
++ _associated conformance 19PodcastsTranscripts32ChapterArtworkTextAttachmentViewV7SwiftUI0G0AA4BodyAdEP_AdE
++ _objc_retain_x1
++ _swift_dynamicCastObjCClassUnconditional
++ _swift_getObjCClassFromMetadata
++ _swift_isEscapingClosureAtFileLocation
++ _swift_isaMask
++ _swift_stdlib_isStackAllocationSafe
++ _swift_willThrowTypedImpl
++ _symbolic $s19PodcastsTranscripts18TextAttachmentViewP
++ _symbolic $s19PodcastsTranscripts28TranscriptTextViewAttachmentP
++ _symbolic $s19PodcastsTranscripts37TranscriptAttributedTextRepresentableP
++ _symbolic Ig_
++ _symbolic SDySSSo6UIViewCG
++ _symbolic SDySS______pG 19PodcastsTranscripts28TranscriptTextViewAttachmentP
++ _symbolic SDy_____ypG_____Spy_____GIggyy_ So21NSAttributedStringKeya So8_NSRangeV 10ObjectiveC8ObjCBoolV
++ _symbolic SNySdG
++ _symbolic SNySdGSg
++ _symbolic SS______t 19PodcastsTranscripts26TextAttachmentViewProviderC0E4Data33_A444BD30B6F07B6696FBD161E1434929LLV
++ _symbolic Say_____G 19PodcastsTranscripts018TranscriptTextKit2D4ViewC5Block33_DA9C21BD09A31A53A6EA0543E7F5C947LLV
++ _symbolic Say_____G 19PodcastsTranscripts27StaticTranscriptContentTypeO
++ _symbolic Say______pG 19PodcastsTranscripts28TranscriptTextViewAttachmentP
++ _symbolic Si6offset______7elementt 18PodcastsFoundation15TranscriptModelV9ParagraphV
++ _symbolic So16NSTextAttachmentC
++ _symbolic So18NSAttributedStringC
++ _symbolic So25NSMutableAttributedStringC
++ _symbolic So28NSTextAttachmentViewProviderC
++ _symbolic _____ 18PodcastsFoundation15TranscriptModelV9ParagraphV
++ _symbolic _____ 18PodcastsFoundation7ChapterV
++ _symbolic _____ 18PodcastsFoundation7ChapterV7ArtworkO
++ _symbolic _____ 19PodcastsTranscripts018TranscriptTextKit2D4ViewC
++ _symbolic _____ 19PodcastsTranscripts018TranscriptTextKit2D4ViewC5Block33_DA9C21BD09A31A53A6EA0543E7F5C947LLV
++ _symbolic _____ 19PodcastsTranscripts18ParagraphViewModelV
++ _symbolic _____ 19PodcastsTranscripts18ViewTextAttachment33_A444BD30B6F07B6696FBD161E1434929LLC
++ _symbolic _____ 19PodcastsTranscripts22TranscriptSearchButtonC17BackdropLayerView33_6923AA00AFC9B3274894ACA398486B6CLLC
++ _symbolic _____ 19PodcastsTranscripts24ChapterArtworkAttachmentV
++ _symbolic _____ 19PodcastsTranscripts25TextAttachmentHostingViewC
++ _symbolic _____ 19PodcastsTranscripts26TextAttachmentViewProviderC
++ _symbolic _____ 19PodcastsTranscripts26TextAttachmentViewProviderC0E4Data33_A444BD30B6F07B6696FBD161E1434929LLV
++ _symbolic _____ 19PodcastsTranscripts27StaticTranscriptContentTypeO
++ _symbolic _____ 19PodcastsTranscripts27StaticTranscriptContentTypeO07ChaptereF0O
++ _symbolic _____ 19PodcastsTranscripts32ChapterArtworkTextAttachmentViewV
++ _symbolic _____Sg 18PodcastsFoundation12ArtworkModelV
++ _symbolic _____Sg 18PodcastsFoundation17ChapterCollectionV6SourceO
++ _symbolic _____Sg 18PodcastsFoundation7ChapterV7ArtworkO
++ _symbolic _____Sg 18PodcastsFoundation8CropCodeO
++ _symbolic _____Sg 19PodcastsTranscripts15FooterViewModelV
++ _symbolic _____Sg 19PodcastsTranscripts26TextAttachmentViewProviderC0E4Data33_A444BD30B6F07B6696FBD161E1434929LLV
++ _symbolic _____Sg 19PodcastsTranscripts27StaticTranscriptContentTypeO
++ _symbolic _____Sg So8_NSRangeV
++ _symbolic _____Sg______Sgt 18PodcastsFoundation14MetadataSourceO AA17ChapterCollectionV0D0O
++ _symbolic _____Sgz_Xx So8_NSRangeV
++ _symbolic ______p 19PodcastsTranscripts18TextAttachmentViewP
++ _symbolic ______p 19PodcastsTranscripts28TranscriptTextViewAttachmentP
++ _symbolic ______p 19PodcastsTranscripts37TranscriptAttributedTextRepresentableP
++ _symbolic ______pSg 19PodcastsTranscripts28TranscriptTextViewAttachmentP
++ _symbolic ______pSg 19PodcastsTranscripts37TranscriptAttributedTextRepresentableP
++ _symbolic _____yAAyAAy__________G_____y_____GGAEy_____GG 7SwiftUI15ModifiedContentV 8ShelfKit7ArtworkV AA18_AspectRatioLayoutV AA11_ClipEffectV AA9RectangleV AA07RoundedM0V
++ _symbolic _____yAAyAAy__________G_____y_____GGAEy_____GG 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA11_ClipEffectV AA9RectangleV AA07RoundedK0V
++ _symbolic _____yAAyAAy__________G_____y_____GGAEy_____GGSg 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA11_ClipEffectV AA9RectangleV AA07RoundedK0V
++ _symbolic _____yAAy__________G_____y_____GG 7SwiftUI15ModifiedContentV 8ShelfKit7ArtworkV AA18_AspectRatioLayoutV AA11_ClipEffectV AA9RectangleV
++ _symbolic _____yAAy__________G_____y_____GG 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA11_ClipEffectV AA9RectangleV
++ _symbolic _____yAAy_____yAByABy__________G_____y_____GGAFy_____GGSgAByAByABy_____ADGAHGAKGG_____G 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA5ImageV AA18_AspectRatioLayoutV AA11_ClipEffectV AA9RectangleV AA07RoundedL0V 8ShelfKit7ArtworkV AA9EmptyViewV
++ _symbolic _____ySSG s11_SetStorageC
++ _symbolic _____ySSSo6UIViewCG s18_DictionaryStorageC
++ _symbolic _____ySS_____G s18_DictionaryStorageC 19PodcastsTranscripts26TextAttachmentViewProviderC0G4Data33_A444BD30B6F07B6696FBD161E1434929LLV
++ _symbolic _____ySS______pG s18_DictionaryStorageC 19PodcastsTranscripts28TranscriptTextViewAttachmentP
++ _symbolic _____ySo10UITextViewCShySSGG s18_DictionaryStorageC
++ _symbolic _____y_____G 7SwiftUI11_ClipEffectV AA16RoundedRectangleV
++ _symbolic _____y_____G 7SwiftUI11_ClipEffectV AA9RectangleV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 12CoreGraphics7CGFloatV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 19PodcastsTranscripts018TranscriptTextKit2G4ViewC5Block33_DA9C21BD09A31A53A6EA0543E7F5C947LLV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 19PodcastsTranscripts18ParagraphViewModelV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 8ShelfKit7ArtworkV AA18_AspectRatioLayoutV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV
++ _symbolic _____y__________y_____GG 7SwiftUI15ModifiedContentV 19PodcastsTranscripts32ChapterArtworkTextAttachmentViewV AA30_EnvironmentKeyWritingModifierV 9JetEngine15BaseObjectGraphC
++ _symbolic _____y__________y_____GG 7SwiftUI15ModifiedContentV 8ShelfKit20AnyReferenceLinkViewV AA30_EnvironmentKeyWritingModifierV 9JetEngine15BaseObjectGraphC
++ _symbolic _____y______pG s23_ContiguousArrayStorageC 19PodcastsTranscripts28TranscriptTextViewAttachmentP
++ _symbolic _____y______pG s23_ContiguousArrayStorageC 19PodcastsTranscripts37TranscriptAttributedTextRepresentableP
++ _symbolic _____y_____yAByABy__________G_____y_____GGAFy_____GGSgAByAByABy_____ADGAHGAKGG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA5ImageV AA18_AspectRatioLayoutV AA11_ClipEffectV AA9RectangleV AA07RoundedL0V 8ShelfKit7ArtworkV
++ _symbolic _____y_____yAByABy__________G_____y_____GGAFy_____GGSgAByAByABy_____ADGAHGAKG_G 7SwiftUI19_ConditionalContentV7StorageO AA08ModifiedD0V AA5ImageV AA18_AspectRatioLayoutV AA11_ClipEffectV AA9RectangleV AA07RoundedM0V 8ShelfKit7ArtworkV
++ _symbolic _____y_____y__________y_____GGG 7SwiftUI14_UIHostingViewC AA15ModifiedContentV 19PodcastsTranscripts028ChapterArtworkTextAttachmentD0V AA30_EnvironmentKeyWritingModifierV 9JetEngine15BaseObjectGraphC
++ _symbolic _____y_____y__________y_____GGG 7SwiftUI14_UIHostingViewC AA15ModifiedContentV 8ShelfKit016AnyReferenceLinkD0V AA30_EnvironmentKeyWritingModifierV 9JetEngine15BaseObjectGraphC
++ _symbolic _____y_____y__________y_____GGG 7SwiftUI14_UIHostingViewC AA15ModifiedContentV AA03AnyD0V AA30_EnvironmentKeyWritingModifierV 9JetEngine15BaseObjectGraphC
++ _symbolic _____y_____y______pSg_GG 7Combine14AsyncPublisherV AA9PublishedV0C0V 18PodcastsFoundation15ScoutingAlignerP
++ _symbolic _____y_____y______pSg_G_G 7Combine14AsyncPublisherV8IteratorV AA9PublishedV0C0V 18PodcastsFoundation15ScoutingAlignerP
++ _symbolic _____y_____y_____yACyACy__________G_____y_____GGAGy_____GGSgACyACyACy_____AEGAIGALGG______G 7SwiftUI19_ConditionalContentV7StorageO AC AA08ModifiedD0V AA5ImageV AA18_AspectRatioLayoutV AA11_ClipEffectV AA9RectangleV AA07RoundedM0V 8ShelfKit7ArtworkV AA9EmptyViewV
++ _symbolic ypSgIegn_
++ _symbolic ypSg_____Spy_____GIgnyy_ So8_NSRangeV 10ObjectiveC8ObjCBoolV
++ _symbolic ypSgytIegnr_
++ _symbolic yypSgcSg
++ _type_layout_string 19PodcastsTranscripts018TranscriptTextKit2D4ViewC5Block33_DA9C21BD09A31A53A6EA0543E7F5C947LLV
++ _type_layout_string 19PodcastsTranscripts26TextAttachmentViewProviderC0E4Data33_A444BD30B6F07B6696FBD161E1434929LLV
++ _type_layout_string So21NSAttributedStringKeya
++ block_copy_helper.11
++ block_copy_helper.140
++ block_copy_helper.20
++ block_copy_helper.94
++ block_descriptor.13
++ block_descriptor.142
++ block_descriptor.22
++ block_descriptor.96
++ block_destroy_helper.12
++ block_destroy_helper.141
++ block_destroy_helper.21
++ block_destroy_helper.95
++ get_witness_table 7SwiftUI19_ConditionalContentVyACyAA08ModifiedD0VyAEyAEyAA5ImageVAA18_AspectRatioLayoutVGAA11_ClipEffectVyAA9RectangleVGGALyAA07RoundedL0VGGSgAEyAEyAEy8ShelfKit7ArtworkVAIGAOGASGGAA9EmptyViewVGAA0R0HPA0_AAA4_HPAuAA4_HpAtAA4_HPApAA4_HPAjAA4_HPAgAA4_HPyHC_AiA0R8ModifierHPyHCHC_AoAA5_HPyHCHC_AsAA5_HPyHCHC_HC_A_AAA4_HPAzAA4_HPAyAA4_HPAxAA4_HPyHC_AiAA5_HPyHCHC_AoAA5_HPyHCHC_AsAA5_HPyHCHCHC_A2_AAA4_HPyHCHC.2
++ get_witness_table 7SwiftUI19_ConditionalContentVyACyACy19PodcastsTranscripts04TextD4ViewVAD04LinkdH0VGACyAD06SilentdH0VAD07SpeakerdH0VGGAD012ChapterTitleH0VGAA0H0HPAoaSHPAiaSHPAfaSHPyHC_AhaSHPyHCHC_AnaSHPAkaSHPyHC_AmaSHPyHCHCHC_AqaSHPyHCHC.194
++ objectdestroy.75Tm
+- __INSTANCE_METHODS__TtC19PodcastsTranscripts18TranscriptTextView
+- ___swift_project_boxed_opaque_existential_0
+- _associated conformance 19PodcastsTranscripts30TranscriptSelectionContentTypeO07ChaptereF0OSHAASQ
+- _symbolic So11UIResponderCSgXw
+- _symbolic _____ 19PodcastsTranscripts30TranscriptSelectionContentTypeO
+- _symbolic _____ 19PodcastsTranscripts30TranscriptSelectionContentTypeO07ChaptereF0O
+- _symbolic _____SgXwz_Xx 19PodcastsTranscripts28ScoutingAlignmentCoordinatorC
+- _symbolic _____ySsG 17_StringProcessing5RegexV
+- _type_layout_string So24UIFontDescriptorTraitKeya
+- block_copy_helper.142
+- block_copy_helper.96
+- block_descriptor.144
+- block_descriptor.98
+- block_destroy_helper.143
+- block_destroy_helper.97
+- get_witness_table 7SwiftUI19_ConditionalContentVyACyACy19PodcastsTranscripts04TextD4ViewVAD04LinkdH0VGACyAD06SilentdH0VAD07SpeakerdH0VGGAD012ChapterTitleH0VGAA0H0HPAoaSHPAiaSHPAfaSHPyHC_AhaSHPyHCHC_AnaSHPAkaSHPyHC_AmaSHPyHCHCHC_AqaSHPyHCHC.196
+- objectdestroy.77Tm
+
+```

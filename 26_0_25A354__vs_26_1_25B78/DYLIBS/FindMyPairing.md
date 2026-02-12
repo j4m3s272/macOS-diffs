@@ -1,0 +1,296 @@
+## FindMyPairing
+
+> `/System/Library/PrivateFrameworks/FindMyPairing.framework/Versions/A/FindMyPairing`
+
+```diff
+
+-84.20.6.9.17
+-  __TEXT.__text: 0x64ef4
++84.21.7.14.6
++  __TEXT.__text: 0x65c0c
+   __TEXT.__auth_stubs: 0xb00
+   __TEXT.__cstring: 0xb21
+-  __TEXT.__const: 0x2276
++  __TEXT.__const: 0x2596
+   __TEXT.__swift5_typeref: 0xf2d
+   __TEXT.__constg_swiftt: 0x1230
+   __TEXT.__swift5_reflstr: 0xdb9
+
+   __TEXT.__swift5_mpenum: 0x8
+   __TEXT.__oslogstring: 0x1e8b
+   __TEXT.__swift5_assocty: 0x68
+-  __TEXT.__unwind_info: 0x2110
+-  __TEXT.__eh_frame: 0x6eb8
++  __TEXT.__unwind_info: 0x2120
++  __TEXT.__eh_frame: 0x6f80
+   __DATA_CONST.__got: 0x158
+   __DATA_CONST.__const: 0x80
+   __DATA_CONST.__objc_classlist: 0x10
+
+   __AUTH_CONST.__const: 0x17c0
+   __AUTH_CONST.__objc_const: 0x250
+   __AUTH.__data: 0x6a0
+-  __DATA.__data: 0x4a8
++  __DATA.__data: 0x4b8
+   __DATA.__bss: 0x1e80
+   __DATA.__common: 0x90
+-  __DATA_DIRTY.__data: 0x1a8
++  __DATA_DIRTY.__data: 0x198
+   __DATA_DIRTY.__bss: 0x100
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+   - /System/Library/PrivateFrameworks/FindMyBase.framework/Versions/A/FindMyBase
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+-  UUID: D3E567F5-54B0-3526-A0C9-299EEE196F8C
++  UUID: C6584D12-9AE7-309C-9135-014C76019761
+   Functions: 1763
+-  Symbols:   3862
++  Symbols:   3941
+   CStrings:  0
+ 
+Symbols:
++ _$s10FindMyBase11TransactionC_0aB7Pairing0E13ExecutorStateOtMR
++ _$s10FindMyBase11TransactionC_0aB7Pairing0E13ExecutorStateOtMd
++ _$s10FindMyBase11TransactionC_0aB7Pairing0E13ExecutorStateOtSgMR
++ _$s10FindMyBase11TransactionC_0aB7Pairing0E13ExecutorStateOtSgMd
++ _$s10FindMyBase11TransactionC_0aB7Pairing0E16CoordinatorStateOtMR
++ _$s10FindMyBase11TransactionC_0aB7Pairing0E16CoordinatorStateOtMd
++ _$s10FindMyBase11TransactionC_0aB7Pairing14AnalyticsEventOtMR
++ _$s10FindMyBase11TransactionC_0aB7Pairing14AnalyticsEventOtMd
++ _$s10FindMyBase11TransactionC_0aB7Pairing16UserSessionStateOtMR
++ _$s10FindMyBase11TransactionC_0aB7Pairing16UserSessionStateOtMd
++ _$s10FindMyBase11TransactionC_0aB7Pairing16UserSessionStateOtSgMR
++ _$s10FindMyBase11TransactionC_0aB7Pairing16UserSessionStateOtSgMd
++ _$s10FindMyBase13WorkItemQueueC14WarningOptionsVSgMR
++ _$s10FindMyBase13WorkItemQueueC14WarningOptionsVSgMd
++ _$s10Foundation4DataVSgMR
++ _$s10Foundation4DataVSgMd
++ _$s10Foundation4UUIDV10identifier_13FindMyPairing0F13LatencyReportV07pairinggH0tMR
++ _$s10Foundation4UUIDV10identifier_13FindMyPairing0F13LatencyReportV07pairinggH0tMd
++ _$s10Foundation4UUIDV16beaconIdentifier_AC10identifiertMR
++ _$s10Foundation4UUIDV16beaconIdentifier_AC10identifiertMd
++ _$s10Foundation4UUIDVSgMR
++ _$s10Foundation4UUIDVSgMd
++ _$s10Foundation4UUIDV_13FindMyPairing0E17ConfigurationType_ptMR
++ _$s10Foundation4UUIDV_13FindMyPairing0E17ConfigurationType_ptMd
++ _$s13FindMyPairing09AccessoryC8InfoType_pMR
++ _$s13FindMyPairing09AccessoryC8InfoType_pMd
++ _$s13FindMyPairing0C10UIInfoType_pSgMR
++ _$s13FindMyPairing0C10UIInfoType_pSgMd
++ _$s13FindMyPairing0C11Coordinator_p_AA0C13ConfigurationOtMR
++ _$s13FindMyPairing0C11Coordinator_p_AA0C13ConfigurationOtMd
++ _$s13FindMyPairing0C13ExecutorStateO08InitiateC0O_AEtMR
++ _$s13FindMyPairing0C13ExecutorStateO08InitiateC0O_AEtMd
++ _$s13FindMyPairing0C13ExecutorStateO14RecordCreationO_AEtMR
++ _$s13FindMyPairing0C13ExecutorStateO14RecordCreationO_AEtMd
++ _$s13FindMyPairing0C13ExecutorStateO_ACtMR
++ _$s13FindMyPairing0C13ExecutorStateO_ACtMd
++ _$s13FindMyPairing0C15EligibilityInfo_pMR
++ _$s13FindMyPairing0C15EligibilityInfo_pMd
++ _$s13FindMyPairing0C17ConfigurationType_pMR
++ _$s13FindMyPairing0C17ConfigurationType_pMd
++ _$s13FindMyPairing0C17ConfigurationType_pSgMR
++ _$s13FindMyPairing0C17ConfigurationType_pSgMd
++ _$s13FindMyPairing0C7ContextOSgMR
++ _$s13FindMyPairing0C7ContextOSgMd
++ _$s13FindMyPairing0C8Executor_pMR
++ _$s13FindMyPairing0C8Executor_pMd
++ _$s13FindMyPairing0C8Location_pSgMR
++ _$s13FindMyPairing0C8Location_pSgMd
++ _$s13FindMyPairing12MetadataType_pMR
++ _$s13FindMyPairing12MetadataType_pMd
++ _$s13FindMyPairing12MetadataType_pSgMR
++ _$s13FindMyPairing12MetadataType_pSgMd
++ _$s13FindMyPairing13AccessoryType_pMR
++ _$s13FindMyPairing13AccessoryType_pMd
++ _$s13FindMyPairing13AccessoryType_p_0aB4Base10MACAddressV11mainAddress10Foundation4DataVSg12pairingTokenSb11forceRepairtMR
++ _$s13FindMyPairing13AccessoryType_p_0aB4Base10MACAddressV11mainAddress10Foundation4DataVSg12pairingTokenSb11forceRepairtMd
++ _$s13FindMyPairing13AccessoryType_p_0aB4Base10MACAddressV11mainAddresstMR
++ _$s13FindMyPairing13AccessoryType_p_0aB4Base10MACAddressV11mainAddresstMd
++ _$s13FindMyPairing14PeripheralType_pMR
++ _$s13FindMyPairing14PeripheralType_pMd
++ _$s13FindMyPairing14PeripheralType_pSgMR
++ _$s13FindMyPairing14PeripheralType_pSgMd
++ _$s13FindMyPairing16AccessoryDetailsVSg7details_10Foundation4UUIDV10identifiertMR
++ _$s13FindMyPairing16AccessoryDetailsVSg7details_10Foundation4UUIDV10identifiertMd
++ _$s13FindMyPairing16AccessoryDetailsVSgMR
++ _$s13FindMyPairing16AccessoryDetailsVSgMd
++ _$s13FindMyPairing19PeripheralTransport_pMR
++ _$s13FindMyPairing19PeripheralTransport_pMd
++ _$s13FindMyPairing21AccessoryDependenciesVSgMR
++ _$s13FindMyPairing21AccessoryDependenciesVSgMd
++ _$s13FindMyPairing22DependenciesIdentifierO3key_AA09AccessoryD0V5valuetMR
++ _$s13FindMyPairing22DependenciesIdentifierO3key_AA09AccessoryD0V5valuetMd
++ _$s13FindMyPairing22DependenciesIdentifierO3key_AA09AccessoryD0V5valuetSgMR
++ _$s13FindMyPairing22DependenciesIdentifierO3key_AA09AccessoryD0V5valuetSgMd
++ _$s13FindMyPairing22DependenciesIdentifierOSgMR
++ _$s13FindMyPairing22DependenciesIdentifierOSgMd
++ _$s13FindMyPairing22DependenciesIdentifierO_AA09AccessoryD0VtMR
++ _$s13FindMyPairing22DependenciesIdentifierO_AA09AccessoryD0VtMd
++ _$s13FindMyPairing22DependenciesIdentifierO_ACtMR
++ _$s13FindMyPairing22DependenciesIdentifierO_ACtMd
++ _$s13FindMyPairing9Accessory_pMR
++ _$s13FindMyPairing9Accessory_pMd
++ _$s13FindMyPairing9Accessory_pSgMR
++ _$s13FindMyPairing9Accessory_pSgMd
++ _$sSDy13FindMyPairing22DependenciesIdentifierOAA09AccessoryD0VGSgMR
++ _$sSDy13FindMyPairing22DependenciesIdentifierOAA09AccessoryD0VGSgMd
++ _$sSay13FindMyPairing0C16CoordinatorStateOSgGMR
++ _$sSay13FindMyPairing0C16CoordinatorStateOSgGMd
++ _$sSay13FindMyPairing0C8Executor_pGMR
++ _$sSay13FindMyPairing0C8Executor_pGMd
++ _$sSay13FindMyPairing0C9OperationOGMR
++ _$sSay13FindMyPairing0C9OperationOGMd
++ _$sScCyyts5Error_pGMR
++ _$sScCyyts5Error_pGMd
++ _$sScCyyts5NeverOGMR
++ _$sScCyyts5NeverOGMd
++ _$sScPSgMR
++ _$sScPSgMd
++ _$sScS8IteratorVy10FindMyBase11TransactionC_0bC7Pairing0F13ExecutorStateOt_GMR
++ _$sScS8IteratorVy10FindMyBase11TransactionC_0bC7Pairing0F13ExecutorStateOt_GMd
++ _$sScS8IteratorVy10FindMyBase11TransactionC_0bC7Pairing0F16CoordinatorStateOt_GMR
++ _$sScS8IteratorVy10FindMyBase11TransactionC_0bC7Pairing0F16CoordinatorStateOt_GMd
++ _$sScS8IteratorVy10FindMyBase11TransactionC_0bC7Pairing0F7UIStateOt_GMR
++ _$sScS8IteratorVy10FindMyBase11TransactionC_0bC7Pairing0F7UIStateOt_GMd
++ _$sScS8IteratorVy10FindMyBase11TransactionC_0bC7Pairing16UserSessionStateOt_GMR
++ _$sScS8IteratorVy10FindMyBase11TransactionC_0bC7Pairing16UserSessionStateOt_GMd
++ _$sScSy10FindMyBase11TransactionC_0aB7Pairing0E13ExecutorStateOtGMR
++ _$sScSy10FindMyBase11TransactionC_0aB7Pairing0E13ExecutorStateOtGMd
++ _$sScSy10FindMyBase11TransactionC_0aB7Pairing0E16CoordinatorStateOtGMR
++ _$sScSy10FindMyBase11TransactionC_0aB7Pairing0E16CoordinatorStateOtGMd
++ _$sScSy10FindMyBase11TransactionC_0aB7Pairing0E7UIStateOtGMR
++ _$sScSy10FindMyBase11TransactionC_0aB7Pairing0E7UIStateOtGMd
++ _$sScSy10FindMyBase11TransactionC_0aB7Pairing14AnalyticsEventOtGMR
++ _$sScSy10FindMyBase11TransactionC_0aB7Pairing14AnalyticsEventOtGMd
++ _$sScSy10FindMyBase11TransactionC_0aB7Pairing16UserSessionStateOtGMR
++ _$sScSy10FindMyBase11TransactionC_0aB7Pairing16UserSessionStateOtGMd
++ _$sSo8NSObjectCSgMR
++ _$sSo8NSObjectCSgMd
++ _$ss11_SetStorageCy10Foundation4UUIDVGMR
++ _$ss11_SetStorageCy10Foundation4UUIDVGMd
++ _$ss18_DictionaryStorageCy13FindMyPairing22DependenciesIdentifierOAC09AccessoryF0VGMR
++ _$ss18_DictionaryStorageCy13FindMyPairing22DependenciesIdentifierOAC09AccessoryF0VGMd
++ _$ss23_ContiguousArrayStorageCy10Foundation4UUIDVGMR
++ _$ss23_ContiguousArrayStorageCy10Foundation4UUIDVGMd
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing0F13ExecutorStateOGMR
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing0F13ExecutorStateOGMd
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing0F16CoordinatorStateOGMR
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing0F16CoordinatorStateOGMd
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing0F16CoordinatorStateOSgGMR
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing0F16CoordinatorStateOSgGMd
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing0F7UIStateOGMR
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing0F7UIStateOGMd
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing16AccessoryDetailsVGMR
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing16AccessoryDetailsVGMd
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing16UserSessionStateOGMR
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing16UserSessionStateOGMd
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing17StateManagerErrorOGMR
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing17StateManagerErrorOGMd
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing9Accessory_pGMR
++ _$ss23_ContiguousArrayStorageCy13FindMyPairing9Accessory_pGMd
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMR
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMd
++ _$ss5Error_p5error_10Foundation4UUIDVSg10identifiertMR
++ _$ss5Error_p5error_10Foundation4UUIDVSg10identifiertMd
++ _$ss5Error_pMR
++ _$ss5Error_pMd
++ _$ss5Error_pSgMR
++ _$ss5Error_pSgMd
++ _$ss6ResultOy13FindMyPairing0dA0_ps5Error_pGMR
++ _$ss6ResultOy13FindMyPairing0dA0_ps5Error_pGMd
++ _$ss6ResultOy13FindMyPairing0dA0_ps5Error_pGSgMR
++ _$ss6ResultOy13FindMyPairing0dA0_ps5Error_pGSgMd
++ _$ss6ResultOy13FindMyPairing9Accessory_ps5Error_pGMR
++ _$ss6ResultOy13FindMyPairing9Accessory_ps5Error_pGMd
++ _$ss8DurationVSgMR
++ _$ss8DurationVSgMd
++ _$sytSgMR
++ _$sytSgMd
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
+- _$s10FindMyBase11TransactionC_0aB7Pairing0E13ExecutorStateOtMD
+- _$s10FindMyBase11TransactionC_0aB7Pairing0E13ExecutorStateOtSgMD
+- _$s10FindMyBase11TransactionC_0aB7Pairing0E16CoordinatorStateOtMD
+- _$s10FindMyBase11TransactionC_0aB7Pairing14AnalyticsEventOtMD
+- _$s10FindMyBase11TransactionC_0aB7Pairing16UserSessionStateOtMD
+- _$s10FindMyBase11TransactionC_0aB7Pairing16UserSessionStateOtSgMD
+- _$s10FindMyBase13WorkItemQueueC14WarningOptionsVSgMD
+- _$s10Foundation4DataVSgMD
+- _$s10Foundation4UUIDV10identifier_13FindMyPairing0F13LatencyReportV07pairinggH0tMD
+- _$s10Foundation4UUIDV16beaconIdentifier_AC10identifiertMD
+- _$s10Foundation4UUIDVSgMD
+- _$s10Foundation4UUIDV_13FindMyPairing0E17ConfigurationType_ptMD
+- _$s13FindMyPairing09AccessoryC8InfoType_pMD
+- _$s13FindMyPairing0C10UIInfoType_pSgMD
+- _$s13FindMyPairing0C11Coordinator_p_AA0C13ConfigurationOtMD
+- _$s13FindMyPairing0C13ExecutorStateO08InitiateC0O_AEtMD
+- _$s13FindMyPairing0C13ExecutorStateO14RecordCreationO_AEtMD
+- _$s13FindMyPairing0C13ExecutorStateO_ACtMD
+- _$s13FindMyPairing0C15EligibilityInfo_pMD
+- _$s13FindMyPairing0C17ConfigurationType_pMD
+- _$s13FindMyPairing0C17ConfigurationType_pSgMD
+- _$s13FindMyPairing0C7ContextOSgMD
+- _$s13FindMyPairing0C8Executor_pMD
+- _$s13FindMyPairing0C8Location_pSgMD
+- _$s13FindMyPairing12MetadataType_pMD
+- _$s13FindMyPairing12MetadataType_pSgMD
+- _$s13FindMyPairing13AccessoryType_pMD
+- _$s13FindMyPairing13AccessoryType_p_0aB4Base10MACAddressV11mainAddress10Foundation4DataVSg12pairingTokenSb11forceRepairtMD
+- _$s13FindMyPairing13AccessoryType_p_0aB4Base10MACAddressV11mainAddresstMD
+- _$s13FindMyPairing14PeripheralType_pMD
+- _$s13FindMyPairing14PeripheralType_pSgMD
+- _$s13FindMyPairing16AccessoryDetailsVSg7details_10Foundation4UUIDV10identifiertMD
+- _$s13FindMyPairing16AccessoryDetailsVSgMD
+- _$s13FindMyPairing19PeripheralTransport_pMD
+- _$s13FindMyPairing21AccessoryDependenciesVSgMD
+- _$s13FindMyPairing22DependenciesIdentifierO3key_AA09AccessoryD0V5valuetMD
+- _$s13FindMyPairing22DependenciesIdentifierO3key_AA09AccessoryD0V5valuetSgMD
+- _$s13FindMyPairing22DependenciesIdentifierOSgMD
+- _$s13FindMyPairing22DependenciesIdentifierO_AA09AccessoryD0VtMD
+- _$s13FindMyPairing22DependenciesIdentifierO_ACtMD
+- _$s13FindMyPairing9Accessory_pMD
+- _$s13FindMyPairing9Accessory_pSgMD
+- _$sSDy13FindMyPairing22DependenciesIdentifierOAA09AccessoryD0VGSgMD
+- _$sSay13FindMyPairing0C16CoordinatorStateOSgGMD
+- _$sSay13FindMyPairing0C8Executor_pGMD
+- _$sSay13FindMyPairing0C9OperationOGMD
+- _$sScCyyts5Error_pGMD
+- _$sScCyyts5NeverOGMD
+- _$sScPSgMD
+- _$sScS8IteratorVy10FindMyBase11TransactionC_0bC7Pairing0F13ExecutorStateOt_GMD
+- _$sScS8IteratorVy10FindMyBase11TransactionC_0bC7Pairing0F16CoordinatorStateOt_GMD
+- _$sScS8IteratorVy10FindMyBase11TransactionC_0bC7Pairing0F7UIStateOt_GMD
+- _$sScS8IteratorVy10FindMyBase11TransactionC_0bC7Pairing16UserSessionStateOt_GMD
+- _$sScSy10FindMyBase11TransactionC_0aB7Pairing0E13ExecutorStateOtGMD
+- _$sScSy10FindMyBase11TransactionC_0aB7Pairing0E16CoordinatorStateOtGMD
+- _$sScSy10FindMyBase11TransactionC_0aB7Pairing0E7UIStateOtGMD
+- _$sScSy10FindMyBase11TransactionC_0aB7Pairing14AnalyticsEventOtGMD
+- _$sScSy10FindMyBase11TransactionC_0aB7Pairing16UserSessionStateOtGMD
+- _$sSo8NSObjectCSgMD
+- _$ss11_SetStorageCy10Foundation4UUIDVGMD
+- _$ss18_DictionaryStorageCy13FindMyPairing22DependenciesIdentifierOAC09AccessoryF0VGMD
+- _$ss23_ContiguousArrayStorageCy10Foundation4UUIDVGMD
+- _$ss23_ContiguousArrayStorageCy13FindMyPairing0F13ExecutorStateOGMD
+- _$ss23_ContiguousArrayStorageCy13FindMyPairing0F16CoordinatorStateOGMD
+- _$ss23_ContiguousArrayStorageCy13FindMyPairing0F16CoordinatorStateOSgGMD
+- _$ss23_ContiguousArrayStorageCy13FindMyPairing0F7UIStateOGMD
+- _$ss23_ContiguousArrayStorageCy13FindMyPairing16AccessoryDetailsVGMD
+- _$ss23_ContiguousArrayStorageCy13FindMyPairing16UserSessionStateOGMD
+- _$ss23_ContiguousArrayStorageCy13FindMyPairing17StateManagerErrorOGMD
+- _$ss23_ContiguousArrayStorageCy13FindMyPairing9Accessory_pGMD
+- _$ss23_ContiguousArrayStorageCys5UInt8VGMD
+- _$ss5Error_p5error_10Foundation4UUIDVSg10identifiertMD
+- _$ss5Error_pMD
+- _$ss5Error_pSgMD
+- _$ss6ResultOy13FindMyPairing0dA0_ps5Error_pGMD
+- _$ss6ResultOy13FindMyPairing0dA0_ps5Error_pGSgMD
+- _$ss6ResultOy13FindMyPairing9Accessory_ps5Error_pGMD
+- _$ss8DurationVSgMD
+- _$sytSgMD
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+
+```

@@ -1,0 +1,828 @@
+## IsolatedCoreAudioClient
+
+> `/System/Library/PrivateFrameworks/IsolatedCoreAudioClient.framework/Versions/A/IsolatedCoreAudioClient`
+
+```diff
+
+-7.32.300.0.0
+-  __TEXT.__text: 0x280bc
+-  __TEXT.__auth_stubs: 0xa30
+-  __TEXT.__objc_methlist: 0x884
+-  __TEXT.__const: 0x308e
+-  __TEXT.__gcc_except_tab: 0x2388
+-  __TEXT.__cstring: 0xa32
+-  __TEXT.__oslogstring: 0x2eb8
+-  __TEXT.__unwind_info: 0x1330
+-  __TEXT.__objc_classname: 0x213
+-  __TEXT.__objc_methname: 0x10f6
+-  __TEXT.__objc_methtype: 0xbfb
+-  __TEXT.__objc_stubs: 0xce0
+-  __DATA_CONST.__got: 0x140
+-  __DATA_CONST.__const: 0xe0
++7.32.404.0.0
++  __TEXT.__text: 0x27c18
++  __TEXT.__auth_stubs: 0xa00
++  __TEXT.__objc_methlist: 0x7ec
++  __TEXT.__const: 0x2c6d
++  __TEXT.__gcc_except_tab: 0x2318
++  __TEXT.__cstring: 0xc52
++  __TEXT.__oslogstring: 0x3027
++  __TEXT.__unwind_info: 0x11e8
++  __TEXT.__objc_classname: 0x1d0
++  __TEXT.__objc_methname: 0x1107
++  __TEXT.__objc_methtype: 0xa32
++  __TEXT.__objc_stubs: 0xe80
++  __DATA_CONST.__got: 0x150
++  __DATA_CONST.__const: 0xf8
+   __DATA_CONST.__objc_classlist: 0x48
+   __DATA_CONST.__objc_catlist: 0x8
+-  __DATA_CONST.__objc_protolist: 0x48
++  __DATA_CONST.__objc_protolist: 0x38
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x490
+-  __DATA_CONST.__objc_protorefs: 0x28
++  __DATA_CONST.__objc_selrefs: 0x4e0
++  __DATA_CONST.__objc_protorefs: 0x18
+   __DATA_CONST.__objc_superrefs: 0x48
+-  __AUTH_CONST.__auth_got: 0x528
++  __AUTH_CONST.__auth_got: 0x510
+   __AUTH_CONST.__auth_ptr: 0x8
+-  __AUTH_CONST.__const: 0x31c0
+-  __AUTH_CONST.__cfstring: 0x1c0
+-  __AUTH_CONST.__objc_const: 0xda8
+-  __DATA.__objc_ivar: 0x64
+-  __DATA.__data: 0x360
+-  __DATA.__bss: 0x258
+-  __DATA_DIRTY.__objc_data: 0x2d0
++  __AUTH_CONST.__const: 0x2c98
++  __AUTH_CONST.__cfstring: 0x280
++  __AUTH_CONST.__objc_const: 0xcb8
++  __AUTH_CONST.__objc_intobj: 0x18
++  __AUTH.__objc_data: 0x50
++  __DATA.__objc_ivar: 0x54
++  __DATA.__data: 0x2a0
++  __DATA.__bss: 0x2d8
++  __DATA_DIRTY.__objc_data: 0x280
+   __DATA_DIRTY.__bss: 0x10
+   - /System/Library/Frameworks/CoreAudio.framework/Versions/A/CoreAudio
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+   - /System/Library/PrivateFrameworks/CoreAudioOrchestration.framework/Versions/A/CoreAudioOrchestration
++  - /System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking
+   - /System/Library/PrivateFrameworks/Tightbeam.framework/Versions/A/Tightbeam
+   - /System/Library/PrivateFrameworks/caulk.framework/Versions/A/caulk
+   - /usr/lib/libMobileGestalt.dylib
+
+   - /usr/lib/libbsm.0.dylib
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 2AF953D3-2A29-3C7C-8405-5854CD210EF6
+-  Functions: 1131
+-  Symbols:   2425
++  UUID: 2B900769-F1BB-3E59-BF43-67524C1256A8
++  Functions: 1037
++  Symbols:   2278
+   CStrings:  0
+ 
+Symbols:
++ +[TraceManager tailspinDumpOptions]
++ -[TraceManager clearDirectory]
++ -[TraceManager dumpTailspin:]
++ -[TraceManager dumpTailspinAsync:]
++ -[TraceManager init]
++ -[TraceManager setDefaultConfig]
++ -[TraceManager setTestConfig]
++ GCC_except_table1003
++ GCC_except_table1025
++ GCC_except_table1026
++ GCC_except_table1030
++ GCC_except_table1036
++ GCC_except_table1046
++ GCC_except_table1048
++ GCC_except_table1051
++ GCC_except_table1052
++ GCC_except_table208
++ GCC_except_table211
++ GCC_except_table213
++ GCC_except_table214
++ GCC_except_table215
++ GCC_except_table216
++ GCC_except_table218
++ GCC_except_table221
++ GCC_except_table244
++ GCC_except_table247
++ GCC_except_table254
++ GCC_except_table266
++ GCC_except_table270
++ GCC_except_table273
++ GCC_except_table275
++ GCC_except_table277
++ GCC_except_table290
++ GCC_except_table299
++ GCC_except_table300
++ GCC_except_table301
++ GCC_except_table302
++ GCC_except_table303
++ GCC_except_table326
++ GCC_except_table328
++ GCC_except_table330
++ GCC_except_table331
++ GCC_except_table335
++ GCC_except_table337
++ GCC_except_table348
++ GCC_except_table351
++ GCC_except_table352
++ GCC_except_table369
++ GCC_except_table371
++ GCC_except_table373
++ GCC_except_table375
++ GCC_except_table378
++ GCC_except_table385
++ GCC_except_table388
++ GCC_except_table389
++ GCC_except_table399
++ GCC_except_table401
++ GCC_except_table410
++ GCC_except_table414
++ GCC_except_table417
++ GCC_except_table423
++ GCC_except_table424
++ GCC_except_table426
++ GCC_except_table427
++ GCC_except_table436
++ GCC_except_table462
++ GCC_except_table464
++ GCC_except_table466
++ GCC_except_table475
++ GCC_except_table484
++ GCC_except_table499
++ GCC_except_table505
++ GCC_except_table508
++ GCC_except_table510
++ GCC_except_table515
++ GCC_except_table522
++ GCC_except_table524
++ GCC_except_table525
++ GCC_except_table526
++ GCC_except_table527
++ GCC_except_table528
++ GCC_except_table529
++ GCC_except_table550
++ GCC_except_table555
++ GCC_except_table576
++ GCC_except_table577
++ GCC_except_table589
++ GCC_except_table591
++ GCC_except_table592
++ GCC_except_table593
++ GCC_except_table595
++ GCC_except_table599
++ GCC_except_table603
++ GCC_except_table606
++ GCC_except_table613
++ GCC_except_table619
++ GCC_except_table650
++ GCC_except_table656
++ GCC_except_table658
++ GCC_except_table662
++ GCC_except_table664
++ GCC_except_table690
++ GCC_except_table704
++ GCC_except_table705
++ GCC_except_table706
++ GCC_except_table708
++ GCC_except_table709
++ GCC_except_table711
++ GCC_except_table725
++ GCC_except_table773
++ GCC_except_table777
++ GCC_except_table798
++ GCC_except_table799
++ GCC_except_table808
++ GCC_except_table809
++ GCC_except_table821
++ GCC_except_table832
++ GCC_except_table912
++ GCC_except_table913
++ GCC_except_table922
++ GCC_except_table924
++ GCC_except_table931
++ GCC_except_table932
++ GCC_except_table937
++ GCC_except_table938
++ GCC_except_table945
++ GCC_except_table960
++ GCC_except_table961
++ GCC_except_table962
++ GCC_except_table964
++ GCC_except_table965
++ GCC_except_table967
++ GCC_except_table971
++ GCC_except_table972
++ GCC_except_table973
++ GCC_except_table975
++ GCC_except_table976
++ GCC_except_table978
++ GCC_except_table979
++ GCC_except_table985
++ GCC_except_table989
++ GCC_except_table991
++ _NSFilePosixPermissions
++ _NSTemporaryDirectory
++ _OBJC_CLASS_$_NSConstantIntegerNumber
++ _OBJC_CLASS_$_NSDate
++ _OBJC_CLASS_$_NSDateFormatter
++ _OBJC_CLASS_$_NSDictionary
++ _OBJC_CLASS_$_NSFileManager
++ _OBJC_CLASS_$_NSString
++ _OBJC_CLASS_$_TraceManager
++ _OBJC_METACLASS_$_TraceManager
++ _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.105
++ _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.1153
++ _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.154
++ _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.254
++ _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.39
++ _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.509
++ _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.603
++ _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.689
++ _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.781
++ _ZGVZL27sIsolatedCoreAudioServerLogvE4sLog.137
++ _ZGVZL27sIsolatedCoreAudioServerLogvE4sLog.236
++ _ZGVZL27sIsolatedCoreAudioServerLogvE4sLog.289
++ _ZGVZL27sIsolatedCoreAudioServerLogvE4sLog.333
++ _ZGVZL27sIsolatedCoreAudioServerLogvE4sLog.648
++ _ZGVZL27sIsolatedCoreAudioServerLogvE4sLog.958
++ _ZGVZL27sIsolatedCoreAudioSiphonLogvE4sLog.408
++ _ZGVZL27sIsolatedCoreAudioSiphonLogvE4sLog.464
++ _ZGVZL27sIsolatedCoreAudioSiphonLogvE4sLog.478
++ _ZGVZL27sIsolatedCoreAudioSiphonLogvE4sLog.741
++ _ZL27sIsolatedCoreAudioClientLogv.1150
++ _ZL27sIsolatedCoreAudioClientLogv.149
++ _ZL27sIsolatedCoreAudioClientLogv.251
++ _ZL27sIsolatedCoreAudioClientLogv.506
++ _ZL27sIsolatedCoreAudioClientLogv.597
++ _ZL27sIsolatedCoreAudioClientLogv.686
++ _ZL27sIsolatedCoreAudioClientLogv.775
++ _ZL27sIsolatedCoreAudioClientLogv.98
++ _ZL27sIsolatedCoreAudioServerLogv.130
++ _ZL27sIsolatedCoreAudioServerLogv.287
++ _ZL27sIsolatedCoreAudioServerLogv.328
++ _ZL27sIsolatedCoreAudioServerLogv.955
++ _ZL27sIsolatedCoreAudioSiphonLogv.405
++ _ZL27sIsolatedCoreAudioSiphonLogv.461
++ _ZL27sIsolatedCoreAudioSiphonLogv.475
++ _ZL27sIsolatedCoreAudioSiphonLogv.738
++ _ZZL22libtailspinLibraryCorePPcE16frameworkLibrary.0
++ _ZZL27sIsolatedCoreAudioClientLogvE4sLog.108
++ _ZZL27sIsolatedCoreAudioClientLogvE4sLog.1154
++ _ZZL27sIsolatedCoreAudioClientLogvE4sLog.157
++ _ZZL27sIsolatedCoreAudioClientLogvE4sLog.255
++ _ZZL27sIsolatedCoreAudioClientLogvE4sLog.42
++ _ZZL27sIsolatedCoreAudioClientLogvE4sLog.512
++ _ZZL27sIsolatedCoreAudioClientLogvE4sLog.606
++ _ZZL27sIsolatedCoreAudioClientLogvE4sLog.692
++ _ZZL27sIsolatedCoreAudioClientLogvE4sLog.783
++ _ZZL27sIsolatedCoreAudioServerLogvE4sLog.138
++ _ZZL27sIsolatedCoreAudioServerLogvE4sLog.239
++ _ZZL27sIsolatedCoreAudioServerLogvE4sLog.290
++ _ZZL27sIsolatedCoreAudioServerLogvE4sLog.336
++ _ZZL27sIsolatedCoreAudioServerLogvE4sLog.651
++ _ZZL27sIsolatedCoreAudioServerLogvE4sLog.961
++ _ZZL27sIsolatedCoreAudioSiphonLogvE4sLog.409
++ _ZZL27sIsolatedCoreAudioSiphonLogvE4sLog.467
++ _ZZL27sIsolatedCoreAudioSiphonLogvE4sLog.481
++ _ZZL27sIsolatedCoreAudioSiphonLogvE4sLog.744
++ _ZZL32gettailspin_config_freeSymbolLocvE3ptr.0
++ _ZZL32gettailspin_enabled_setSymbolLocvE3ptr.0
++ _ZZL36gettailspin_buffer_size_setSymbolLocvE3ptr.0
++ _ZZL38getTSPDumpOptions_SymbolicateSymbolLocvE3ptr.0
++ _ZZL38gettailspin_config_apply_syncSymbolLocvE3ptr.0
++ _ZZL39getTSPDumpOptions_ReasonStringSymbolLocvE3ptr.0
++ _ZZL40getTSPDumpOptions_CollectOsLogsSymbolLocvE3ptr.0
++ _ZZL40getTSPDumpOptions_CollectTrialsSymbolLocvE3ptr.0
++ _ZZL45getTSPDumpOptions_CollectOsSignpostsSymbolLocvE3ptr.0
++ _ZZL45gettailspin_dump_output_with_optionsSymbolLocvE3ptr.0
++ _ZZL45gettailspin_full_sampling_period_setSymbolLocvE3ptr.0
++ _ZZL45gettailspin_kdbg_filter_subclass_setSymbolLocvE3ptr.0
++ _ZZL47getTSPDumpOptions_CollectAriadnePlistsSymbolLocvE3ptr.0
++ _ZZL47gettailspin_oncore_sampling_period_setSymbolLocvE3ptr.0
++ _ZZL50gettailspin_dump_output_with_options_syncSymbolLocvE3ptr.0
++ _ZZL53gettailspin_config_create_with_current_stateSymbolLocvE3ptr.0
++ _ZZL54gettailspin_config_create_with_default_configSymbolLocvE3ptr.0
++ __OBJC_$_CLASS_METHODS_TraceManager
++ __OBJC_$_INSTANCE_METHODS_TraceManager
++ __OBJC_CLASS_RO_$_TraceManager
++ __OBJC_METACLASS_RO_$_TraceManager
++ __ZL18libtailspinLibraryv
++ __ZL22libtailspinLibraryCorePPc
++ __ZL25soft_tailspin_config_freeP15tailspin_config
++ __ZL31soft_tailspin_config_apply_syncP15tailspin_config
++ __ZN16ICACFeatureFlags25allow_ferryerror_spindumpEv
++ __ZNSt3__110unique_ptrI19TraceManagerWrapperNS_14default_deleteIS1_EEE5resetB8ne200100EPS1_
++ __ZNSt3__110unique_ptrI21SingleUseTraceManagerNS_14default_deleteIS1_EEE5resetB8ne200100EPS1_
++ __ZNSt3__117__call_once_proxyB8ne200100INS_5tupleIJOZN16ICACFeatureFlags25allow_ferryerror_spindumpEvE3$_0EEEEEvPv
++ __ZZN16ICACFeatureFlags25allow_ferryerror_spindumpEvE27s_allow_ferryerror_spindump
++ __ZZN16ICACFeatureFlags25allow_ferryerror_spindumpEvE4once
++ ___34-[TraceManager dumpTailspinAsync:]_block_invoke
++ ____ZL22libtailspinLibraryCorePPc_block_invoke
++ ____ZL32gettailspin_config_freeSymbolLocv_block_invoke
++ ____ZL32gettailspin_enabled_setSymbolLocv_block_invoke
++ ____ZL36gettailspin_buffer_size_setSymbolLocv_block_invoke
++ ____ZL38getTSPDumpOptions_SymbolicateSymbolLocv_block_invoke
++ ____ZL38gettailspin_config_apply_syncSymbolLocv_block_invoke
++ ____ZL39getTSPDumpOptions_ReasonStringSymbolLocv_block_invoke
++ ____ZL40getTSPDumpOptions_CollectOsLogsSymbolLocv_block_invoke
++ ____ZL40getTSPDumpOptions_CollectTrialsSymbolLocv_block_invoke
++ ____ZL45getTSPDumpOptions_CollectOsSignpostsSymbolLocv_block_invoke
++ ____ZL45gettailspin_dump_output_with_optionsSymbolLocv_block_invoke
++ ____ZL45gettailspin_full_sampling_period_setSymbolLocv_block_invoke
++ ____ZL45gettailspin_kdbg_filter_subclass_setSymbolLocv_block_invoke
++ ____ZL47getTSPDumpOptions_CollectAriadnePlistsSymbolLocv_block_invoke
++ ____ZL47gettailspin_oncore_sampling_period_setSymbolLocv_block_invoke
++ ____ZL50gettailspin_dump_output_with_options_syncSymbolLocv_block_invoke
++ ____ZL53gettailspin_config_create_with_current_stateSymbolLocv_block_invoke
++ ____ZL54gettailspin_config_create_with_default_configSymbolLocv_block_invoke
++ ___block_descriptor_44_ea8_32s_e8_v12?0B8l
++ ___block_descriptor_48_ea8_32r_e5_v8?0l
++ ___copy_helper_block_ea8_32s
++ ___destroy_helper_block_ea8_32s
++ ___kCFBooleanTrue
++ __block_descriptor_tmp.468
++ __block_literal_global.245
++ __block_literal_global.421
++ __block_literal_global.484
++ __destroy_helper_block_ea8_32.493
++ __os_feature_enabled_simple_impl
++ __sl_dlopen
++ _abort_report_np
++ _close
++ _dlerror
++ _dlsym
++ _free
++ _kdebug_trace
++ _objc_enumerationMutation
++ _objc_msgSend$UTF8String
++ _objc_msgSend$contentsOfDirectoryAtPath:error:
++ _objc_msgSend$countByEnumeratingWithState:objects:count:
++ _objc_msgSend$createDirectoryAtPath:withIntermediateDirectories:attributes:error:
++ _objc_msgSend$date
++ _objc_msgSend$defaultManager
++ _objc_msgSend$dictionaryWithObjects:forKeys:count:
++ _objc_msgSend$dumpTailspinAsync:
++ _objc_msgSend$initWithCString:
++ _objc_msgSend$removeItemAtPath:error:
++ _objc_msgSend$setDateFormat:
++ _objc_msgSend$setDefaultConfig
++ _objc_msgSend$setObject:forKeyedSubscript:
++ _objc_msgSend$stringByAppendingPathComponent:
++ _objc_msgSend$stringByReplacingOccurrencesOfString:withString:
++ _objc_msgSend$stringFromDate:
++ _objc_msgSend$stringWithFormat:
++ _objc_msgSend$tailspinDumpOptions
++ _objc_retainAutorelease
++ _open
+- -[MADClientInterface .cxx_construct]
+- -[MADClientInterface .cxx_destruct]
+- -[MADClientInterface createClientReaper]
+- -[MADClientInterface disableMicrophoneActivityDetection:]
+- -[MADClientInterface enableMicrophoneActivityDetection:]
+- -[MADClientInterface initForTest:]
+- -[MADClientInterface init]
+- -[MADClientInterface listenForMicrophoneActivity:reply:]
+- -[MADClientInterface mMADMultiplexer]
+- -[MADClientInterface mReverseConnections]
+- -[MADClientInterface setMMADMultiplexer:]
+- -[MADClientInterface setMReverseConnections:]
+- -[MADClientInterface setupReverseConnection:]
+- -[MADClientInterface stopListeningForMicrophoneActivity:]
+- GCC_except_table1039
+- GCC_except_table1054
+- GCC_except_table1055
+- GCC_except_table1056
+- GCC_except_table1058
+- GCC_except_table1059
+- GCC_except_table1061
+- GCC_except_table1065
+- GCC_except_table1066
+- GCC_except_table1067
+- GCC_except_table1069
+- GCC_except_table1070
+- GCC_except_table1072
+- GCC_except_table1073
+- GCC_except_table1079
+- GCC_except_table1083
+- GCC_except_table1085
+- GCC_except_table1121
+- GCC_except_table1122
+- GCC_except_table1126
+- GCC_except_table1132
+- GCC_except_table1142
+- GCC_except_table1144
+- GCC_except_table1147
+- GCC_except_table1148
+- GCC_except_table195
+- GCC_except_table196
+- GCC_except_table197
+- GCC_except_table198
+- GCC_except_table199
+- GCC_except_table200
+- GCC_except_table220
+- GCC_except_table223
+- GCC_except_table224
+- GCC_except_table225
+- GCC_except_table226
+- GCC_except_table227
+- GCC_except_table230
+- GCC_except_table240
+- GCC_except_table261
+- GCC_except_table272
+- GCC_except_table276
+- GCC_except_table279
+- GCC_except_table283
+- GCC_except_table287
+- GCC_except_table296
+- GCC_except_table305
+- GCC_except_table306
+- GCC_except_table307
+- GCC_except_table309
+- GCC_except_table320
+- GCC_except_table332
+- GCC_except_table336
+- GCC_except_table338
+- GCC_except_table339
+- GCC_except_table342
+- GCC_except_table343
+- GCC_except_table345
+- GCC_except_table356
+- GCC_except_table359
+- GCC_except_table368
+- GCC_except_table377
+- GCC_except_table379
+- GCC_except_table381
+- GCC_except_table383
+- GCC_except_table386
+- GCC_except_table393
+- GCC_except_table396
+- GCC_except_table397
+- GCC_except_table407
+- GCC_except_table409
+- GCC_except_table418
+- GCC_except_table430
+- GCC_except_table431
+- GCC_except_table432
+- GCC_except_table433
+- GCC_except_table434
+- GCC_except_table435
+- GCC_except_table444
+- GCC_except_table470
+- GCC_except_table472
+- GCC_except_table474
+- GCC_except_table483
+- GCC_except_table492
+- GCC_except_table507
+- GCC_except_table516
+- GCC_except_table518
+- GCC_except_table521
+- GCC_except_table523
+- GCC_except_table532
+- GCC_except_table534
+- GCC_except_table535
+- GCC_except_table536
+- GCC_except_table537
+- GCC_except_table538
+- GCC_except_table541
+- GCC_except_table558
+- GCC_except_table563
+- GCC_except_table584
+- GCC_except_table585
+- GCC_except_table597
+- GCC_except_table598
+- GCC_except_table601
+- GCC_except_table602
+- GCC_except_table621
+- GCC_except_table665
+- GCC_except_table667
+- GCC_except_table668
+- GCC_except_table669
+- GCC_except_table670
+- GCC_except_table671
+- GCC_except_table675
+- GCC_except_table676
+- GCC_except_table678
+- GCC_except_table681
+- GCC_except_table684
+- GCC_except_table691
+- GCC_except_table696
+- GCC_except_table697
+- GCC_except_table728
+- GCC_except_table734
+- GCC_except_table736
+- GCC_except_table740
+- GCC_except_table742
+- GCC_except_table768
+- GCC_except_table782
+- GCC_except_table783
+- GCC_except_table784
+- GCC_except_table786
+- GCC_except_table803
+- GCC_except_table851
+- GCC_except_table855
+- GCC_except_table865
+- GCC_except_table872
+- GCC_except_table874
+- GCC_except_table884
+- GCC_except_table885
+- GCC_except_table886
+- GCC_except_table887
+- GCC_except_table890
+- GCC_except_table900
+- GCC_except_table901
+- GCC_except_table902
+- GCC_except_table911
+- GCC_except_table925
+- GCC_except_table926
+- GCC_except_table936
+- GCC_except_table948
+- GCC_except_table959
+- OBJC_IVAR_$_MADClientInterface._mMADMultiplexer
+- OBJC_IVAR_$_MADClientInterface._mReverseConnections
+- OBJC_IVAR_$_MADClientInterface.mClient
+- OBJC_IVAR_$_MADClientInterface.mMTDCallbackReply
+- _AudioHardwareCreateAggregateDevice
+- _AudioHardwareDestroyAggregateDevice
+- _AudioObjectAddPropertyListener
+- _AudioObjectGetPropertyDataSize
+- _AudioObjectHasProperty
+- _AudioObjectRemovePropertyListener
+- _AudioObjectSetPropertyData
+- _CFArrayCreate
+- _CFDictionaryCreate
+- _CFNumberCreate
+- _CFRelease
+- _CFRetain
+- _CFStringCreateWithBytes
+- _CFStringGetCStringPtr
+- _CreateMicrophoneActivityPortal
+- _OBJC_CLASS_$_MADClientInterface
+- _OBJC_METACLASS_$_MADClientInterface
+- _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.1129
+- _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.151
+- _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.252
+- _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.33
+- _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.601
+- _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.757
+- _ZGVZL27sIsolatedCoreAudioClientLogvE4sLog.99
+- _ZGVZL27sIsolatedCoreAudioServerLogvE4sLog.133
+- _ZGVZL27sIsolatedCoreAudioServerLogvE4sLog.234
+- _ZGVZL27sIsolatedCoreAudioServerLogvE4sLog.287
+- _ZGVZL27sIsolatedCoreAudioServerLogvE4sLog.331
+- _ZGVZL27sIsolatedCoreAudioServerLogvE4sLog.646
+- _ZGVZL27sIsolatedCoreAudioServerLogvE4sLog.972
+- _ZGVZL27sIsolatedCoreAudioSiphonLogvE4sLog.417
+- _ZGVZL27sIsolatedCoreAudioSiphonLogvE4sLog.472
+- _ZGVZL27sIsolatedCoreAudioSiphonLogvE4sLog.486
+- _ZGVZL27sIsolatedCoreAudioSiphonLogvE4sLog.809
+- _ZGVZL32sIsolatedCoreAudioMicActivityLogvE4sLog.516
+- _ZGVZL32sIsolatedCoreAudioMicActivityLogvE4sLog.700
+- _ZL27sIsolatedCoreAudioClientLogv.1126
+- _ZL27sIsolatedCoreAudioClientLogv.146
+- _ZL27sIsolatedCoreAudioClientLogv.249
+- _ZL27sIsolatedCoreAudioClientLogv.595
+- _ZL27sIsolatedCoreAudioClientLogv.754
+- _ZL27sIsolatedCoreAudioClientLogv.92
+- _ZL27sIsolatedCoreAudioServerLogv.126
+- _ZL27sIsolatedCoreAudioServerLogv.285
+- _ZL27sIsolatedCoreAudioServerLogv.326
+- _ZL27sIsolatedCoreAudioServerLogv.969
+- _ZL27sIsolatedCoreAudioSiphonLogv.414
+- _ZL27sIsolatedCoreAudioSiphonLogv.469
+- _ZL27sIsolatedCoreAudioSiphonLogv.483
+- _ZL27sIsolatedCoreAudioSiphonLogv.806
+- _ZZ30CreateMicrophoneActivityPortalE6portal.0
+- _ZZL27sIsolatedCoreAudioClientLogvE4sLog.102
+- _ZZL27sIsolatedCoreAudioClientLogvE4sLog.1130
+- _ZZL27sIsolatedCoreAudioClientLogvE4sLog.154
+- _ZZL27sIsolatedCoreAudioClientLogvE4sLog.253
+- _ZZL27sIsolatedCoreAudioClientLogvE4sLog.36
+- _ZZL27sIsolatedCoreAudioClientLogvE4sLog.604
+- _ZZL27sIsolatedCoreAudioClientLogvE4sLog.760
+- _ZZL27sIsolatedCoreAudioServerLogvE4sLog.135
+- _ZZL27sIsolatedCoreAudioServerLogvE4sLog.237
+- _ZZL27sIsolatedCoreAudioServerLogvE4sLog.288
+- _ZZL27sIsolatedCoreAudioServerLogvE4sLog.334
+- _ZZL27sIsolatedCoreAudioServerLogvE4sLog.649
+- _ZZL27sIsolatedCoreAudioServerLogvE4sLog.975
+- _ZZL27sIsolatedCoreAudioSiphonLogvE4sLog.418
+- _ZZL27sIsolatedCoreAudioSiphonLogvE4sLog.475
+- _ZZL27sIsolatedCoreAudioSiphonLogvE4sLog.489
+- _ZZL27sIsolatedCoreAudioSiphonLogvE4sLog.812
+- _ZZL32sIsolatedCoreAudioMicActivityLogvE4sLog.519
+- _ZZL32sIsolatedCoreAudioMicActivityLogvE4sLog.701
+- __45-[MADClientInterface setupReverseConnection:]_block_invoke.16
+- __45-[MADClientInterface setupReverseConnection:]_block_invoke.19
+- __OBJC_$_INSTANCE_METHODS_MADClientInterface
+- __OBJC_$_INSTANCE_VARIABLES_MADClientInterface
+- __OBJC_$_PROP_LIST_MADClientInterface
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_MicActivityClientProtocol
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_MicActivityReverseClientProtocol
+- __OBJC_$_PROTOCOL_METHOD_TYPES_MicActivityClientProtocol
+- __OBJC_$_PROTOCOL_METHOD_TYPES_MicActivityReverseClientProtocol
+- __OBJC_CLASS_PROTOCOLS_$_MADClientInterface
+- __OBJC_CLASS_RO_$_MADClientInterface
+- __OBJC_LABEL_PROTOCOL_$_MicActivityClientProtocol
+- __OBJC_LABEL_PROTOCOL_$_MicActivityReverseClientProtocol
+- __OBJC_METACLASS_RO_$_MADClientInterface
+- __OBJC_PROTOCOL_$_MicActivityClientProtocol
+- __OBJC_PROTOCOL_$_MicActivityReverseClientProtocol
+- __OBJC_PROTOCOL_REFERENCE_$_MicActivityClientProtocol
+- __OBJC_PROTOCOL_REFERENCE_$_MicActivityReverseClientProtocol
+- __ZGVZL32sIsolatedCoreAudioMicActivityLogvE4sLog
+- __ZL15micActivityFlag
+- __ZL32sIsolatedCoreAudioMicActivityLogv
+- __ZN10applesauce2CF11TypeRefPairD1Ev
+- __ZN10applesauce2CF13DictionaryRefD1Ev
+- __ZN10applesauce2CF7TypeRefC1EPKc
+- __ZN10applesauce2CF7TypeRefD1Ev
+- __ZN10applesauce2CF7details20make_CFDictionaryRefERKSt16initializer_listINS0_11TypeRefPairEE
+- __ZN10applesauce2CF8ArrayRefD2Ev
+- __ZN10applesauce2CF9NumberRefD2Ev
+- __ZN10applesauce2CF9ObjectRefIPK10__CFNumberED2Ev
+- __ZN10applesauce2CF9ObjectRefIPKvED2Ev
+- __ZN10applesauce2CF9StringRefD1Ev
+- __ZN11HALTestImpl10DisableMTDEj
+- __ZN11HALTestImpl12GetDeviceUIDEj
+- __ZN11HALTestImpl12IsMTDEnabledEj
+- __ZN11HALTestImpl13GetDeviceNameEj
+- __ZN11HALTestImpl14IsProcessMutedEj
+- __ZN11HALTestImpl15GetDefaultInputEv
+- __ZN11HALTestImpl17EnableProcessMuteEj
+- __ZN11HALTestImpl18DisableProcessMuteEj
+- __ZN11HALTestImpl21CreateAggregateDeviceEv
+- __ZN11HALTestImpl21IsMicActivityDetectedEj
+- __ZN11HALTestImpl22DestroyAggregateDeviceEj
+- __ZN11HALTestImpl24RegisterMTDStateListenerEjPKNSt3__18functionIFvbEEE
+- __ZN11HALTestImpl26UnregisterMTDStateListenerEj
+- __ZN11HALTestImpl9EnableMTDEj
+- __ZN11HALTestImplD0Ev
+- __ZN11HALTestImplD1Ev
+- __ZN18HALBoilerplateImpl10DisableMTDEj
+- __ZN18HALBoilerplateImpl11GetPropertyIN10applesauce2CF9StringRefEEEijRK26AudioObjectPropertyAddressRT_
+- __ZN18HALBoilerplateImpl11GetPropertyIjEEijRK26AudioObjectPropertyAddressRT_
+- __ZN18HALBoilerplateImpl11SetPropertyIjEEijRK26AudioObjectPropertyAddressRT_
+- __ZN18HALBoilerplateImpl12GetDeviceUIDEj
+- __ZN18HALBoilerplateImpl12IsMTDEnabledEj
+- __ZN18HALBoilerplateImpl13GetDeviceNameEj
+- __ZN18HALBoilerplateImpl14IsProcessMutedEj
+- __ZN18HALBoilerplateImpl15GetDefaultInputEv
+- __ZN18HALBoilerplateImpl16MTDStateListenerEjjPK26AudioObjectPropertyAddressPv
+- __ZN18HALBoilerplateImpl17EnableProcessMuteEj
+- __ZN18HALBoilerplateImpl17StringRefToStringEPK10__CFString
+- __ZN18HALBoilerplateImpl18DisableProcessMuteEj
+- __ZN18HALBoilerplateImpl19GetPropertyDataSizeEjRK26AudioObjectPropertyAddressRj
+- __ZN18HALBoilerplateImpl21CreateAggregateDeviceEv
+- __ZN18HALBoilerplateImpl21IsMicActivityDetectedEj
+- __ZN18HALBoilerplateImpl22DestroyAggregateDeviceEj
+- __ZN18HALBoilerplateImpl24RegisterMTDStateListenerEjPKNSt3__18functionIFvbEEE
+- __ZN18HALBoilerplateImpl26UnregisterMTDStateListenerEj
+- __ZN18HALBoilerplateImpl9EnableMTDEj
+- __ZN18HALBoilerplateImplD0Ev
+- __ZN18HALBoilerplateImplD1Ev
+- __ZN24MicrophoneActivityPortalD0Ev
+- __ZN24MicrophoneActivityPortalD1Ev
+- __ZNKOSt3__18expectedINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEiE5valueB8ne200100Ev
+- __ZNKOSt3__18expectedIjiE5valueB8ne200100Ev
+- __ZNKSt3__110__function6__funcIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_ENS_9allocatorIS3_EEFvbEE11target_typeEv
+- __ZNKSt3__110__function6__funcIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_ENS_9allocatorIS3_EEFvbEE6targetERKSt9type_info
+- __ZNKSt3__110__function6__funcIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_ENS_9allocatorIS3_EEFvbEE7__cloneEPNS0_6__baseIS6_EE
+- __ZNKSt3__110__function6__funcIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_ENS_9allocatorIS3_EEFvbEE7__cloneEv
+- __ZNKSt3__110__function6__funcIZ40-[MADClientInterface createClientReaper]E3$_0NS_9allocatorIS2_EEFviEE11target_typeEv
+- __ZNKSt3__110__function6__funcIZ40-[MADClientInterface createClientReaper]E3$_0NS_9allocatorIS2_EEFviEE6targetERKSt9type_info
+- __ZNKSt3__110__function6__funcIZ40-[MADClientInterface createClientReaper]E3$_0NS_9allocatorIS2_EEFviEE7__cloneEPNS0_6__baseIS5_EE
+- __ZNKSt3__110__function6__funcIZ40-[MADClientInterface createClientReaper]E3$_0NS_9allocatorIS2_EEFviEE7__cloneEv
+- __ZNKSt3__110__function6__funcIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1NS_9allocatorIS2_EEFvbEE11target_typeEv
+- __ZNKSt3__110__function6__funcIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1NS_9allocatorIS2_EEFvbEE6targetERKSt9type_info
+- __ZNKSt3__110__function6__funcIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1NS_9allocatorIS2_EEFvbEE7__cloneEPNS0_6__baseIS5_EE
+- __ZNKSt3__110__function6__funcIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1NS_9allocatorIS2_EEFvbEE7__cloneEv
+- __ZNKSt3__119bad_expected_accessIvE4whatEv
+- __ZNKSt3__18functionIFvbEEclEb
+- __ZNSt13runtime_errorC1EPKc
+- __ZNSt13runtime_errorD1Ev
+- __ZNSt3__110__function12__value_funcIFvbEED2B8ne200100Ev
+- __ZNSt3__110__function6__funcIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_ENS_9allocatorIS3_EEFvbEE18destroy_deallocateEv
+- __ZNSt3__110__function6__funcIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_ENS_9allocatorIS3_EEFvbEE7destroyEv
+- __ZNSt3__110__function6__funcIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_ENS_9allocatorIS3_EEFvbEED0Ev
+- __ZNSt3__110__function6__funcIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_ENS_9allocatorIS3_EEFvbEED1Ev
+- __ZNSt3__110__function6__funcIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_ENS_9allocatorIS3_EEFvbEEclEOb
+- __ZNSt3__110__function6__funcIZ40-[MADClientInterface createClientReaper]E3$_0NS_9allocatorIS2_EEFviEE18destroy_deallocateEv
+- __ZNSt3__110__function6__funcIZ40-[MADClientInterface createClientReaper]E3$_0NS_9allocatorIS2_EEFviEE7destroyEv
+- __ZNSt3__110__function6__funcIZ40-[MADClientInterface createClientReaper]E3$_0NS_9allocatorIS2_EEFviEED0Ev
+- __ZNSt3__110__function6__funcIZ40-[MADClientInterface createClientReaper]E3$_0NS_9allocatorIS2_EEFviEED1Ev
+- __ZNSt3__110__function6__funcIZ40-[MADClientInterface createClientReaper]E3$_0NS_9allocatorIS2_EEFviEEclEOi
+- __ZNSt3__110__function6__funcIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1NS_9allocatorIS2_EEFvbEE18destroy_deallocateEv
+- __ZNSt3__110__function6__funcIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1NS_9allocatorIS2_EEFvbEE7destroyEv
+- __ZNSt3__110__function6__funcIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1NS_9allocatorIS2_EEFvbEED0Ev
+- __ZNSt3__110__function6__funcIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1NS_9allocatorIS2_EEFvbEED1Ev
+- __ZNSt3__110__function6__funcIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1NS_9allocatorIS2_EEFvbEEclEOb
+- __ZNSt3__112__destroy_atB8ne200100IN10applesauce2CF13DictionaryRefELi0EEEvPT_
+- __ZNSt3__115allocate_sharedB8ne200100I14MADMultiplexerNS_9allocatorIS1_EEJbELi0EEENS_10shared_ptrIT_EERKT0_DpOT1_
+- __ZNSt3__115allocate_sharedB8ne200100I9MADClientNS_9allocatorIS1_EEJELi0EEENS_10shared_ptrIT_EERKT0_DpOT1_
+- __ZNSt3__117__call_once_proxyB8ne200100INS_5tupleIJOZ30CreateMicrophoneActivityPortalE3$_0EEEEEvPv
+- __ZNSt3__119bad_expected_accessIiED0Ev
+- __ZNSt3__119bad_expected_accessIiED1Ev
+- __ZNSt3__120__shared_ptr_emplaceI11HALTestImplNS_9allocatorIS1_EEE16__on_zero_sharedEv
+- __ZNSt3__120__shared_ptr_emplaceI11HALTestImplNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+- __ZNSt3__120__shared_ptr_emplaceI11HALTestImplNS_9allocatorIS1_EEED0Ev
+- __ZNSt3__120__shared_ptr_emplaceI11HALTestImplNS_9allocatorIS1_EEED1Ev
+- __ZNSt3__120__shared_ptr_emplaceI14MADMultiplexerNS_9allocatorIS1_EEE16__on_zero_sharedEv
+- __ZNSt3__120__shared_ptr_emplaceI14MADMultiplexerNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+- __ZNSt3__120__shared_ptr_emplaceI14MADMultiplexerNS_9allocatorIS1_EEED0Ev
+- __ZNSt3__120__shared_ptr_emplaceI14MADMultiplexerNS_9allocatorIS1_EEED1Ev
+- __ZNSt3__120__shared_ptr_emplaceI18HALBoilerplateImplNS_9allocatorIS1_EEE16__on_zero_sharedEv
+- __ZNSt3__120__shared_ptr_emplaceI18HALBoilerplateImplNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+- __ZNSt3__120__shared_ptr_emplaceI18HALBoilerplateImplNS_9allocatorIS1_EEED0Ev
+- __ZNSt3__120__shared_ptr_emplaceI18HALBoilerplateImplNS_9allocatorIS1_EEED1Ev
+- __ZNSt3__120__shared_ptr_emplaceI25MADClientProxyObjcWrapperNS_9allocatorIS1_EEE16__on_zero_sharedEv
+- __ZNSt3__120__shared_ptr_emplaceI25MADClientProxyObjcWrapperNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+- __ZNSt3__120__shared_ptr_emplaceI25MADClientProxyObjcWrapperNS_9allocatorIS1_EEED0Ev
+- __ZNSt3__120__shared_ptr_emplaceI25MADClientProxyObjcWrapperNS_9allocatorIS1_EEED1Ev
+- __ZNSt3__120__shared_ptr_emplaceI9MADClientNS_9allocatorIS1_EEE16__on_zero_sharedEv
+- __ZNSt3__120__shared_ptr_emplaceI9MADClientNS_9allocatorIS1_EEE21__on_zero_shared_weakEv
+- __ZNSt3__120__shared_ptr_emplaceI9MADClientNS_9allocatorIS1_EEED0Ev
+- __ZNSt3__120__shared_ptr_emplaceI9MADClientNS_9allocatorIS1_EEED1Ev
+- __ZNSt3__16vectorIN10applesauce2CF13DictionaryRefENS_9allocatorIS3_EEE16__destroy_vectorclB8ne200100Ev
+- __ZNSt3__16vectorIN10applesauce2CF13DictionaryRefENS_9allocatorIS3_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorIPKvNS_9allocatorIS2_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorIPKvNS_9allocatorIS2_EEE7reserveEm
+- __ZNSt3__19allocatorIPKvE17allocate_at_leastB8ne200100Em
+- __ZTI11HALTestImpl
+- __ZTI12HALInterface
+- __ZTI18HALBoilerplateImpl
+- __ZTI24MicrophoneActivityPortal
+- __ZTIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_E
+- __ZTINSt3__110__function6__baseIFvbEEE
+- __ZTINSt3__110__function6__funcIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_ENS_9allocatorIS3_EEFvbEEE
+- __ZTINSt3__110__function6__funcIZ40-[MADClientInterface createClientReaper]E3$_0NS_9allocatorIS2_EEFviEEE
+- __ZTINSt3__110__function6__funcIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1NS_9allocatorIS2_EEFvbEEE
+- __ZTINSt3__119bad_expected_accessIiEE
+- __ZTINSt3__119bad_expected_accessIvEE
+- __ZTINSt3__120__shared_ptr_emplaceI11HALTestImplNS_9allocatorIS1_EEEE
+- __ZTINSt3__120__shared_ptr_emplaceI14MADMultiplexerNS_9allocatorIS1_EEEE
+- __ZTINSt3__120__shared_ptr_emplaceI18HALBoilerplateImplNS_9allocatorIS1_EEEE
+- __ZTINSt3__120__shared_ptr_emplaceI25MADClientProxyObjcWrapperNS_9allocatorIS1_EEEE
+- __ZTINSt3__120__shared_ptr_emplaceI9MADClientNS_9allocatorIS1_EEEE
+- __ZTISt13runtime_error
+- __ZTIZ40-[MADClientInterface createClientReaper]E3$_0
+- __ZTIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1
+- __ZTS11HALTestImpl
+- __ZTS12HALInterface
+- __ZTS18HALBoilerplateImpl
+- __ZTS24MicrophoneActivityPortal
+- __ZTSN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_E
+- __ZTSNSt3__110__function6__baseIFvbEEE
+- __ZTSNSt3__110__function6__funcIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_ENS_9allocatorIS3_EEFvbEEE
+- __ZTSNSt3__110__function6__funcIZ40-[MADClientInterface createClientReaper]E3$_0NS_9allocatorIS2_EEFviEEE
+- __ZTSNSt3__110__function6__funcIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1NS_9allocatorIS2_EEFvbEEE
+- __ZTSNSt3__119bad_expected_accessIiEE
+- __ZTSNSt3__120__shared_ptr_emplaceI11HALTestImplNS_9allocatorIS1_EEEE
+- __ZTSNSt3__120__shared_ptr_emplaceI14MADMultiplexerNS_9allocatorIS1_EEEE
+- __ZTSNSt3__120__shared_ptr_emplaceI18HALBoilerplateImplNS_9allocatorIS1_EEEE
+- __ZTSNSt3__120__shared_ptr_emplaceI25MADClientProxyObjcWrapperNS_9allocatorIS1_EEEE
+- __ZTSNSt3__120__shared_ptr_emplaceI9MADClientNS_9allocatorIS1_EEEE
+- __ZTSZ40-[MADClientInterface createClientReaper]E3$_0
+- __ZTSZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1
+- __ZTV11HALTestImpl
+- __ZTV18HALBoilerplateImpl
+- __ZTV24MicrophoneActivityPortal
+- __ZTVNSt3__110__function6__funcIN14MADMultiplexer29mMTDStateMultiplexingCallbackMUlbE_ENS_9allocatorIS3_EEFvbEEE
+- __ZTVNSt3__110__function6__funcIZ40-[MADClientInterface createClientReaper]E3$_0NS_9allocatorIS2_EEFviEEE
+- __ZTVNSt3__110__function6__funcIZ56-[MADClientInterface listenForMicrophoneActivity:reply:]E3$_1NS_9allocatorIS2_EEFvbEEE
+- __ZTVNSt3__119bad_expected_accessIiEE
+- __ZTVNSt3__120__shared_ptr_emplaceI11HALTestImplNS_9allocatorIS1_EEEE
+- __ZTVNSt3__120__shared_ptr_emplaceI14MADMultiplexerNS_9allocatorIS1_EEEE
+- __ZTVNSt3__120__shared_ptr_emplaceI18HALBoilerplateImplNS_9allocatorIS1_EEEE
+- __ZTVNSt3__120__shared_ptr_emplaceI25MADClientProxyObjcWrapperNS_9allocatorIS1_EEEE
+- __ZTVNSt3__120__shared_ptr_emplaceI9MADClientNS_9allocatorIS1_EEEE
+- __ZZL32sIsolatedCoreAudioMicActivityLogvE4sLog
+- ___26-[MADClientInterface init]_block_invoke
+- ___45-[MADClientInterface setupReverseConnection:]_block_invoke
+- ___block_descriptor_33_ea8_32c39_ZTSKZ26-[MADClientInterface init]E3$_2_e8_v12?0i8l
+- ___copy_helper_block_ea8_32c39_ZTSKZ26-[MADClientInterface init]E3$_2
+- __block_descriptor_tmp.476
+- __block_literal_global.18
+- __block_literal_global.22
+- __block_literal_global.243
+- __block_literal_global.430
+- __block_literal_global.492
+- __block_literal_global.709
+- __destroy_helper_block_ea8_32.501
+- __destroy_helper_block_ea8_32.730
+- _kCFTypeArrayCallBacks
+- _kCFTypeDictionaryKeyCallBacks
+- _kCFTypeDictionaryValueCallBacks
+- _objc_msgSend$mMADMultiplexer
+- _objc_msgSend$mReverseConnections
+- _objc_msgSend$microphoneActivityStateChanged:reply:
+- _objc_msgSend$setMMADMultiplexer:
+- _objc_msgSend$setupReverseConnection:
+
+```

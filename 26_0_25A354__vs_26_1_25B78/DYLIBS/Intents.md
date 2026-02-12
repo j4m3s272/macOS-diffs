@@ -1,0 +1,641 @@
+## Intents
+
+> `/System/Library/Frameworks/Intents.framework/Versions/A/Intents`
+
+```diff
+
+-4015.0.4.401.0
+-  __TEXT.__text: 0x4c7124
++4015.1.13.0.0
++  __TEXT.__text: 0x4c7a84
+   __TEXT.__auth_stubs: 0xd30
+   __TEXT.__objc_methlist: 0x7aaa4
+   __TEXT.__const: 0x1e68
+   __TEXT.__dlopen_cstrs: 0xb0a
+-  __TEXT.__gcc_except_tab: 0x2104
++  __TEXT.__gcc_except_tab: 0x2178
+   __TEXT.__oslogstring: 0x53c6
+-  __TEXT.__cstring: 0x4bb2a
++  __TEXT.__cstring: 0x4bce7
+   __TEXT.__ustring: 0x512
+-  __TEXT.__unwind_info: 0xf4b0
++  __TEXT.__unwind_info: 0xf4d8
+   __TEXT.__objc_classname: 0x12514
+-  __TEXT.__objc_methname: 0x6ab7a
++  __TEXT.__objc_methname: 0x6ab39
+   __TEXT.__objc_methtype: 0xcb94
+-  __TEXT.__objc_stubs: 0x33500
++  __TEXT.__objc_stubs: 0x334c0
+   __DATA_CONST.__got: 0x28e0
+   __DATA_CONST.__const: 0x9ac8
+   __DATA_CONST.__objc_classlist: 0x29e0
+   __DATA_CONST.__objc_catlist: 0xf8
+   __DATA_CONST.__objc_protolist: 0x19b8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x154d0
++  __DATA_CONST.__objc_selrefs: 0x154c0
+   __DATA_CONST.__objc_protorefs: 0x90
+   __DATA_CONST.__objc_superrefs: 0x1438
+-  __DATA_CONST.__objc_arraydata: 0xcbc0
++  __DATA_CONST.__objc_arraydata: 0xd100
+   __AUTH_CONST.__auth_got: 0x6b0
+   __AUTH_CONST.__auth_ptr: 0x8
+   __AUTH_CONST.__const: 0x3e20
+-  __AUTH_CONST.__cfstring: 0x451c0
+-  __AUTH_CONST.__objc_const: 0xb70a8
++  __AUTH_CONST.__cfstring: 0x45460
++  __AUTH_CONST.__objc_const: 0xb70c8
+   __AUTH_CONST.__objc_intobj: 0x798
+   __AUTH_CONST.__objc_doubleobj: 0x20
+-  __AUTH_CONST.__objc_arrayobj: 0x5310
+-  __AUTH_CONST.__objc_dictobj: 0x3a20
++  __AUTH_CONST.__objc_arrayobj: 0x53b8
++  __AUTH_CONST.__objc_dictobj: 0x3b38
+   __AUTH.__objc_data: 0x15770
+-  __DATA.__objc_ivar: 0x3d20
++  __DATA.__objc_ivar: 0x3d24
+   __DATA.__data: 0x13538
+   __DATA.__bss: 0xc28
+   __DATA.__common: 0x8
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 7553A5B9-C6C5-3B4E-AD70-39D3BAF48DA3
+-  Functions: 31133
+-  Symbols:   59887
++  UUID: CA02D9E0-4419-33B9-BD27-5F808D4436EF
++  Functions: 31135
++  Symbols:   59890
+   CStrings:  0
+ 
+Symbols:
++ +[INIntentCodableDescription(__Name) __NameKey].37616
++ AssistantServicesLibraryCore.frameworkLibrary.54849
++ ContactsLibrary.19428
++ ContactsLibrary.33535
++ ContactsLibrary.45504
++ ContactsLibrary.60821
++ ContactsLibraryCore.frameworkLibrary.114369
++ ContactsLibraryCore.frameworkLibrary.19415
++ ContactsLibraryCore.frameworkLibrary.19442
++ ContactsLibraryCore.frameworkLibrary.33540
++ ContactsLibraryCore.frameworkLibrary.45507
++ ContactsLibraryCore.frameworkLibrary.60824
++ CoreGraphicsLibrary.139942
++ CoreGraphicsLibraryCore.frameworkLibrary.139947
++ CoreSpotlightLibrary.19407
++ CoreSpotlightLibraryCore.frameworkLibrary.19410
++ CoreSpotlightLibraryCore.frameworkLibrary.59647
++ CoreSpotlightLibraryCore.frameworkLibrary.79864
++ GCC_except_table10123
++ GCC_except_table10137
++ GCC_except_table10142
++ GCC_except_table10207
++ GCC_except_table10767
++ GCC_except_table10892
++ GCC_except_table10896
++ GCC_except_table11009
++ GCC_except_table11122
++ GCC_except_table11149
++ GCC_except_table11150
++ GCC_except_table11372
++ GCC_except_table11814
++ GCC_except_table12543
++ GCC_except_table12554
++ GCC_except_table12557
++ GCC_except_table12565
++ GCC_except_table12586
++ GCC_except_table13191
++ GCC_except_table13759
++ GCC_except_table13763
++ GCC_except_table14008
++ GCC_except_table14535
++ GCC_except_table15213
++ GCC_except_table15217
++ GCC_except_table16345
++ GCC_except_table16448
++ GCC_except_table16456
++ GCC_except_table16457
++ GCC_except_table16759
++ GCC_except_table18405
++ GCC_except_table19060
++ GCC_except_table19217
++ GCC_except_table19245
++ GCC_except_table20252
++ GCC_except_table20255
++ GCC_except_table20409
++ GCC_except_table21436
++ GCC_except_table21737
++ GCC_except_table22805
++ GCC_except_table22808
++ GCC_except_table22811
++ GCC_except_table23426
++ GCC_except_table23856
++ GCC_except_table24166
++ GCC_except_table25641
++ GCC_except_table25653
++ GCC_except_table27524
++ GCC_except_table27529
++ GCC_except_table27530
++ GCC_except_table29222
++ GCC_except_table29229
++ GCC_except_table29239
++ GCC_except_table29248
++ GCC_except_table30296
++ GCC_except_table30304
++ GCC_except_table30305
++ GCC_except_table30311
++ GCC_except_table30314
++ GCC_except_table30321
++ GCC_except_table30324
++ GCC_except_table30513
++ GCC_except_table4080
++ GCC_except_table4082
++ GCC_except_table4179
++ GCC_except_table4183
++ GCC_except_table4192
++ GCC_except_table4205
++ GCC_except_table4418
++ GCC_except_table5398
++ GCC_except_table5399
++ GCC_except_table5606
++ GCC_except_table5609
++ GCC_except_table5615
++ GCC_except_table5855
++ GCC_except_table5864
++ GCC_except_table6404
++ GCC_except_table6407
++ GCC_except_table6441
++ GCC_except_table6442
++ GCC_except_table6476
++ GCC_except_table7039
++ GCC_except_table7124
++ GCC_except_table7125
++ GCC_except_table7848
++ GCC_except_table8114
++ GCC_except_table8459
++ GCC_except_table8463
++ GCC_except_table9380
++ GCC_except_table9936
++ HealthKitLibraryCore.frameworkLibrary.95644
++ IntentsUILibraryCore.frameworkLibrary.83740
++ LinkServicesLibraryCore.frameworkLibrary.169234
++ OBJC_IVAR_$_INObject._lock
++ VoiceShortcutClientLibraryCore.frameworkLibrary.116276
++ VoiceShortcutClientLibraryCore.frameworkLibrary.126792
++ VoiceShortcutClientLibraryCore.frameworkLibrary.27946
++ __48-[INCodableDescription displayOrderedAttributes]_block_invoke.82
++ __62-[INIntentDeliverer _processIntent:intentResponse:completion:]_block_invoke.95
++ __62-[INIntentDeliverer _processIntent:intentResponse:completion:]_block_invoke_2.100
++ __AssistantServicesLibraryCore_block_invoke.54850
++ __Block_byref_object_copy_.100658
++ __Block_byref_object_copy_.107722
++ __Block_byref_object_copy_.20864
++ __Block_byref_object_copy_.26753
++ __Block_byref_object_copy_.29654
++ __Block_byref_object_copy_.37085
++ __Block_byref_object_copy_.49867
++ __Block_byref_object_copy_.54470
++ __Block_byref_object_copy_.65184
++ __Block_byref_object_copy_.68354
++ __Block_byref_object_copy_.69169
++ __Block_byref_object_copy_.72036
++ __Block_byref_object_copy_.75251
++ __Block_byref_object_copy_.90535
++ __Block_byref_object_dispose_.100659
++ __Block_byref_object_dispose_.107723
++ __Block_byref_object_dispose_.20865
++ __Block_byref_object_dispose_.26754
++ __Block_byref_object_dispose_.29655
++ __Block_byref_object_dispose_.37086
++ __Block_byref_object_dispose_.49868
++ __Block_byref_object_dispose_.54471
++ __Block_byref_object_dispose_.65185
++ __Block_byref_object_dispose_.68355
++ __Block_byref_object_dispose_.69170
++ __Block_byref_object_dispose_.72037
++ __Block_byref_object_dispose_.75252
++ __Block_byref_object_dispose_.90536
++ __ContactsLibraryCore_block_invoke.114370
++ __ContactsLibraryCore_block_invoke.19416
++ __ContactsLibraryCore_block_invoke.19443
++ __ContactsLibraryCore_block_invoke.33541
++ __ContactsLibraryCore_block_invoke.45508
++ __ContactsLibraryCore_block_invoke.60825
++ __CoreGraphicsLibraryCore_block_invoke.139948
++ __CoreSpotlightLibraryCore_block_invoke.19411
++ __CoreSpotlightLibraryCore_block_invoke.59648
++ __CoreSpotlightLibraryCore_block_invoke.79865
++ __HealthKitLibraryCore_block_invoke.95645
++ __IntentsUILibraryCore_block_invoke.83741
++ __LinkServicesLibraryCore_block_invoke.169235
++ __VoiceShortcutClientLibraryCore_block_invoke.116277
++ __VoiceShortcutClientLibraryCore_block_invoke.126793
++ __VoiceShortcutClientLibraryCore_block_invoke.27947
++ ___29-[INObject valueForProperty:]_block_invoke
++ ___33-[INObject setValue:forProperty:]_block_invoke
++ __block_literal_global.10.105694
++ __block_literal_global.100439
++ __block_literal_global.100566
++ __block_literal_global.104
++ __block_literal_global.105684
++ __block_literal_global.107956
++ __block_literal_global.108
++ __block_literal_global.108974
++ __block_literal_global.115012
++ __block_literal_global.12.161525
++ __block_literal_global.123075
++ __block_literal_global.126865
++ __block_literal_global.129273
++ __block_literal_global.13.105696
++ __block_literal_global.161513
++ __block_literal_global.17688
++ __block_literal_global.18390
++ __block_literal_global.200
++ __block_literal_global.20861
++ __block_literal_global.21.53949
++ __block_literal_global.22438
++ __block_literal_global.23254
++ __block_literal_global.254
++ __block_literal_global.26745
++ __block_literal_global.29063
++ __block_literal_global.31047
++ __block_literal_global.31217
++ __block_literal_global.31787
++ __block_literal_global.34352
++ __block_literal_global.37097
++ __block_literal_global.37488
++ __block_literal_global.40167
++ __block_literal_global.40665
++ __block_literal_global.42337
++ __block_literal_global.43261
++ __block_literal_global.43511
++ __block_literal_global.44417
++ __block_literal_global.47468
++ __block_literal_global.5.40666
++ __block_literal_global.5.94238
++ __block_literal_global.53373
++ __block_literal_global.53954
++ __block_literal_global.54478
++ __block_literal_global.59655
++ __block_literal_global.60682
++ __block_literal_global.62214
++ __block_literal_global.66650
++ __block_literal_global.68433
++ __block_literal_global.68550
++ __block_literal_global.69171
++ __block_literal_global.70.75166
++ __block_literal_global.70581
++ __block_literal_global.71345
++ __block_literal_global.72087
++ __block_literal_global.72149
++ __block_literal_global.75125
++ __block_literal_global.77450
++ __block_literal_global.82462
++ __block_literal_global.85
++ __block_literal_global.91.72088
++ __block_literal_global.91511
++ __block_literal_global.92372
++ __block_literal_global.93.77442
++ __block_literal_global.94262
++ __block_literal_global.98935
++ __getAFPreferencesClass_block_invoke.54848
++ __getCGColorCreateSRGBSymbolLoc_block_invoke.139994
++ __getCGColorGetComponentsSymbolLoc_block_invoke.139941
++ __getCNContactEmailAddressesKeySymbolLoc_block_invoke.33547
++ __getCNContactPhoneNumbersKeySymbolLoc_block_invoke.33550
++ __getCNLabeledValueClass_block_invoke.60842
++ __getCNPostalAddressClass_block_invoke.114368
++ __getCSSearchableIndexClass_block_invoke.59646
++ __getCSSearchableItemAttributeSetClass_block_invoke.79863
++ __getHKUnitClass_block_invoke.95643
++ audit_stringAssistantServices.54855
++ audit_stringContacts.114375
++ audit_stringContacts.19418
++ audit_stringContacts.19445
++ audit_stringContacts.33543
++ audit_stringContacts.45510
++ audit_stringContacts.60828
++ audit_stringCoreGraphics.139950
++ audit_stringCoreSpotlight.19412
++ audit_stringCoreSpotlight.59653
++ audit_stringCoreSpotlight.79870
++ audit_stringHealthKit.95650
++ audit_stringLinkServices.169240
++ audit_stringVoiceShortcutClient.116282
++ audit_stringVoiceShortcutClient.126798
++ audit_stringVoiceShortcutClient.27948
++ getAFPreferencesClass.softClass.54847
++ getCGColorCreateSRGBSymbolLoc.ptr.139993
++ getCGColorGetComponentsSymbolLoc.ptr.139940
++ getCNContactEmailAddressesKeySymbolLoc.ptr.33546
++ getCNContactPhoneNumbersKeySymbolLoc.ptr.33549
++ getCNLabeledValueClass.60806
++ getCNLabeledValueClass.softClass.60841
++ getCNPostalAddressClass.softClass.114367
++ getCSSearchableIndexClass.softClass.59645
++ getCSSearchableItemAttributeSetClass.softClass.79862
++ getHKUnitClass.95641
++ getHKUnitClass.softClass.95642
++ intentDescription.intentDescription.31788
++ intentDescription.intentDescription.39161
++ intentDescription.intentDescription.42690
++ intentDescription.intentDescription.64151
++ intentDescription.intentDescription.68551
++ intentDescription.onceToken.31786
++ intentDescription.onceToken.39160
++ intentDescription.onceToken.42689
++ intentDescription.onceToken.64150
++ intentDescription.onceToken.68549
++ serviceIdentifier.onceToken.83712
++ serviceIdentifier.sServiceIdentifier.83713
++ sharedCache.onceToken.82461
++ sharedManager.onceToken.126864
++ sharedManager.onceToken.59644
++ sharedManager.sharedManager.126866
++ sharedProvider.onceToken.161524
+- +[INIntentCodableDescription(__Name) __NameKey].37612
+- AssistantServicesLibraryCore.frameworkLibrary.54845
+- ContactsLibrary.19424
+- ContactsLibrary.33531
+- ContactsLibrary.45499
+- ContactsLibrary.60817
+- ContactsLibraryCore.frameworkLibrary.114317
+- ContactsLibraryCore.frameworkLibrary.19411
+- ContactsLibraryCore.frameworkLibrary.19438
+- ContactsLibraryCore.frameworkLibrary.33536
+- ContactsLibraryCore.frameworkLibrary.45502
+- ContactsLibraryCore.frameworkLibrary.60820
+- CoreGraphicsLibrary.139892
+- CoreGraphicsLibraryCore.frameworkLibrary.139897
+- CoreSpotlightLibrary.19403
+- CoreSpotlightLibraryCore.frameworkLibrary.19406
+- CoreSpotlightLibraryCore.frameworkLibrary.59643
+- CoreSpotlightLibraryCore.frameworkLibrary.79848
+- GCC_except_table10121
+- GCC_except_table10133
+- GCC_except_table10140
+- GCC_except_table10205
+- GCC_except_table10765
+- GCC_except_table10890
+- GCC_except_table10894
+- GCC_except_table11007
+- GCC_except_table11120
+- GCC_except_table11147
+- GCC_except_table11148
+- GCC_except_table11370
+- GCC_except_table11812
+- GCC_except_table12541
+- GCC_except_table12552
+- GCC_except_table12555
+- GCC_except_table12563
+- GCC_except_table12584
+- GCC_except_table13189
+- GCC_except_table13757
+- GCC_except_table13761
+- GCC_except_table14006
+- GCC_except_table14533
+- GCC_except_table15211
+- GCC_except_table15215
+- GCC_except_table16343
+- GCC_except_table16446
+- GCC_except_table16454
+- GCC_except_table16455
+- GCC_except_table16757
+- GCC_except_table18403
+- GCC_except_table19058
+- GCC_except_table19215
+- GCC_except_table19243
+- GCC_except_table20248
+- GCC_except_table20253
+- GCC_except_table20407
+- GCC_except_table21434
+- GCC_except_table21735
+- GCC_except_table22803
+- GCC_except_table22806
+- GCC_except_table22809
+- GCC_except_table23424
+- GCC_except_table23854
+- GCC_except_table24164
+- GCC_except_table25639
+- GCC_except_table25651
+- GCC_except_table27522
+- GCC_except_table27525
+- GCC_except_table27526
+- GCC_except_table29220
+- GCC_except_table29225
+- GCC_except_table29235
+- GCC_except_table29246
+- GCC_except_table30294
+- GCC_except_table30302
+- GCC_except_table30303
+- GCC_except_table30307
+- GCC_except_table30308
+- GCC_except_table30315
+- GCC_except_table30318
+- GCC_except_table30511
+- GCC_except_table4177
+- GCC_except_table4181
+- GCC_except_table4188
+- GCC_except_table4203
+- GCC_except_table4416
+- GCC_except_table5396
+- GCC_except_table5397
+- GCC_except_table5604
+- GCC_except_table5607
+- GCC_except_table5611
+- GCC_except_table5853
+- GCC_except_table5862
+- GCC_except_table6402
+- GCC_except_table6405
+- GCC_except_table6437
+- GCC_except_table6438
+- GCC_except_table6474
+- GCC_except_table7037
+- GCC_except_table7122
+- GCC_except_table7123
+- GCC_except_table7846
+- GCC_except_table8112
+- GCC_except_table8457
+- GCC_except_table8461
+- GCC_except_table9378
+- GCC_except_table9934
+- HealthKitLibraryCore.frameworkLibrary.95630
+- IntentsUILibraryCore.frameworkLibrary.83724
+- LinkServicesLibraryCore.frameworkLibrary.169183
+- VoiceShortcutClientLibraryCore.frameworkLibrary.116224
+- VoiceShortcutClientLibraryCore.frameworkLibrary.126741
+- VoiceShortcutClientLibraryCore.frameworkLibrary.27942
+- __48-[INCodableDescription displayOrderedAttributes]_block_invoke.81
+- __62-[INIntentDeliverer _processIntent:intentResponse:completion:]_block_invoke.94
+- __62-[INIntentDeliverer _processIntent:intentResponse:completion:]_block_invoke_2.99
+- __AssistantServicesLibraryCore_block_invoke.54846
+- __Block_byref_object_copy_.100644
+- __Block_byref_object_copy_.107707
+- __Block_byref_object_copy_.20861
+- __Block_byref_object_copy_.26750
+- __Block_byref_object_copy_.29650
+- __Block_byref_object_copy_.37081
+- __Block_byref_object_copy_.49863
+- __Block_byref_object_copy_.54466
+- __Block_byref_object_copy_.65180
+- __Block_byref_object_copy_.68350
+- __Block_byref_object_copy_.69165
+- __Block_byref_object_copy_.72032
+- __Block_byref_object_copy_.75237
+- __Block_byref_object_copy_.90514
+- __Block_byref_object_dispose_.100645
+- __Block_byref_object_dispose_.107708
+- __Block_byref_object_dispose_.20862
+- __Block_byref_object_dispose_.26751
+- __Block_byref_object_dispose_.29651
+- __Block_byref_object_dispose_.37082
+- __Block_byref_object_dispose_.49864
+- __Block_byref_object_dispose_.54467
+- __Block_byref_object_dispose_.65181
+- __Block_byref_object_dispose_.68351
+- __Block_byref_object_dispose_.69166
+- __Block_byref_object_dispose_.72033
+- __Block_byref_object_dispose_.75238
+- __Block_byref_object_dispose_.90515
+- __ContactsLibraryCore_block_invoke.114318
+- __ContactsLibraryCore_block_invoke.19412
+- __ContactsLibraryCore_block_invoke.19439
+- __ContactsLibraryCore_block_invoke.33537
+- __ContactsLibraryCore_block_invoke.45503
+- __ContactsLibraryCore_block_invoke.60821
+- __CoreGraphicsLibraryCore_block_invoke.139898
+- __CoreSpotlightLibraryCore_block_invoke.19407
+- __CoreSpotlightLibraryCore_block_invoke.59644
+- __CoreSpotlightLibraryCore_block_invoke.79849
+- __HealthKitLibraryCore_block_invoke.95631
+- __IntentsUILibraryCore_block_invoke.83725
+- __LinkServicesLibraryCore_block_invoke.169184
+- __VoiceShortcutClientLibraryCore_block_invoke.116225
+- __VoiceShortcutClientLibraryCore_block_invoke.126742
+- __VoiceShortcutClientLibraryCore_block_invoke.27943
+- __block_literal_global.10.105679
+- __block_literal_global.100426
+- __block_literal_global.100553
+- __block_literal_global.103
+- __block_literal_global.105
+- __block_literal_global.105669
+- __block_literal_global.107941
+- __block_literal_global.108959
+- __block_literal_global.114960
+- __block_literal_global.12.161473
+- __block_literal_global.123024
+- __block_literal_global.126814
+- __block_literal_global.129222
+- __block_literal_global.13.105681
+- __block_literal_global.161461
+- __block_literal_global.17687
+- __block_literal_global.18389
+- __block_literal_global.198
+- __block_literal_global.20858
+- __block_literal_global.21.53945
+- __block_literal_global.22435
+- __block_literal_global.23252
+- __block_literal_global.253
+- __block_literal_global.26742
+- __block_literal_global.29059
+- __block_literal_global.31043
+- __block_literal_global.31213
+- __block_literal_global.31783
+- __block_literal_global.34348
+- __block_literal_global.37093
+- __block_literal_global.37484
+- __block_literal_global.40163
+- __block_literal_global.40661
+- __block_literal_global.42333
+- __block_literal_global.43256
+- __block_literal_global.43506
+- __block_literal_global.44412
+- __block_literal_global.47463
+- __block_literal_global.5.40662
+- __block_literal_global.5.94223
+- __block_literal_global.53369
+- __block_literal_global.53950
+- __block_literal_global.54474
+- __block_literal_global.59651
+- __block_literal_global.60678
+- __block_literal_global.62210
+- __block_literal_global.66646
+- __block_literal_global.68429
+- __block_literal_global.68546
+- __block_literal_global.69167
+- __block_literal_global.70.75152
+- __block_literal_global.70577
+- __block_literal_global.71341
+- __block_literal_global.72083
+- __block_literal_global.72145
+- __block_literal_global.75111
+- __block_literal_global.77434
+- __block_literal_global.82446
+- __block_literal_global.84
+- __block_literal_global.91.72084
+- __block_literal_global.91494
+- __block_literal_global.92
+- __block_literal_global.92355
+- __block_literal_global.94247
+- __block_literal_global.98922
+- __getAFPreferencesClass_block_invoke.54844
+- __getCGColorCreateSRGBSymbolLoc_block_invoke.139944
+- __getCGColorGetComponentsSymbolLoc_block_invoke.139891
+- __getCNContactEmailAddressesKeySymbolLoc_block_invoke.33543
+- __getCNContactPhoneNumbersKeySymbolLoc_block_invoke.33546
+- __getCNLabeledValueClass_block_invoke.60838
+- __getCNPostalAddressClass_block_invoke.114316
+- __getCSSearchableIndexClass_block_invoke.59642
+- __getCSSearchableItemAttributeSetClass_block_invoke.79847
+- __getHKUnitClass_block_invoke.95629
+- _objc_msgSend$objectForInfoDictionaryKey:ofClass:
+- _objc_msgSend$pluginKitProxyForIdentifier:
+- audit_stringAssistantServices.54851
+- audit_stringContacts.114323
+- audit_stringContacts.19414
+- audit_stringContacts.19441
+- audit_stringContacts.33539
+- audit_stringContacts.45505
+- audit_stringContacts.60824
+- audit_stringCoreGraphics.139900
+- audit_stringCoreSpotlight.19408
+- audit_stringCoreSpotlight.59649
+- audit_stringCoreSpotlight.79854
+- audit_stringHealthKit.95636
+- audit_stringLinkServices.169189
+- audit_stringVoiceShortcutClient.116230
+- audit_stringVoiceShortcutClient.126747
+- audit_stringVoiceShortcutClient.27944
+- getAFPreferencesClass.softClass.54843
+- getCGColorCreateSRGBSymbolLoc.ptr.139943
+- getCGColorGetComponentsSymbolLoc.ptr.139890
+- getCNContactEmailAddressesKeySymbolLoc.ptr.33542
+- getCNContactPhoneNumbersKeySymbolLoc.ptr.33545
+- getCNLabeledValueClass.60802
+- getCNLabeledValueClass.softClass.60837
+- getCNPostalAddressClass.softClass.114315
+- getCSSearchableIndexClass.softClass.59641
+- getCSSearchableItemAttributeSetClass.softClass.79846
+- getHKUnitClass.95627
+- getHKUnitClass.softClass.95628
+- intentDescription.intentDescription.31784
+- intentDescription.intentDescription.39157
+- intentDescription.intentDescription.42686
+- intentDescription.intentDescription.64147
+- intentDescription.intentDescription.68547
+- intentDescription.onceToken.31782
+- intentDescription.onceToken.39156
+- intentDescription.onceToken.42685
+- intentDescription.onceToken.64146
+- intentDescription.onceToken.68545
+- serviceIdentifier.onceToken.83696
+- serviceIdentifier.sServiceIdentifier.83697
+- sharedCache.onceToken.82445
+- sharedManager.onceToken.126813
+- sharedManager.onceToken.59640
+- sharedManager.sharedManager.126815
+- sharedProvider.onceToken.161472
+
+```

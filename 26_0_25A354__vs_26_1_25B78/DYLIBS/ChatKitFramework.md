@@ -1,0 +1,401 @@
+## ChatKitFramework
+
+> `/System/iOSSupport/System/Library/AccessibilityBundles/ChatKitFramework.axbundle/Contents/MacOS/ChatKitFramework`
+
+```diff
+
+-3004.3.0.0.0
+-  __TEXT.__text: 0x2cf30
+-  __TEXT.__auth_stubs: 0x850
+-  __TEXT.__objc_methlist: 0x5218
+-  __TEXT.__cstring: 0x95f8
++3005.4.5.0.0
++  __TEXT.__text: 0x2bee8
++  __TEXT.__auth_stubs: 0x870
++  __TEXT.__objc_methlist: 0x5130
++  __TEXT.__cstring: 0x940c
+   __TEXT.__const: 0x40
+-  __TEXT.__gcc_except_tab: 0x798
++  __TEXT.__gcc_except_tab: 0x740
+   __TEXT.__oslogstring: 0x98
+-  __TEXT.__unwind_info: 0x1170
+-  __TEXT.__objc_classname: 0x4554
+-  __TEXT.__objc_methname: 0x510b
+-  __TEXT.__objc_methtype: 0x6a4
+-  __TEXT.__objc_stubs: 0x4360
+-  __DATA_CONST.__got: 0x408
+-  __DATA_CONST.__const: 0x9c0
+-  __DATA_CONST.__objc_classlist: 0xc70
++  __TEXT.__unwind_info: 0x10f8
++  __TEXT.__objc_classname: 0x44f0
++  __TEXT.__objc_methname: 0x4f82
++  __TEXT.__objc_methtype: 0x698
++  __TEXT.__objc_stubs: 0x4200
++  __DATA_CONST.__got: 0x400
++  __DATA_CONST.__const: 0x940
++  __DATA_CONST.__objc_classlist: 0xc60
+   __DATA_CONST.__objc_protolist: 0x18
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x17b8
+-  __DATA_CONST.__objc_superrefs: 0x458
+-  __AUTH_CONST.__auth_got: 0x438
+-  __AUTH_CONST.__const: 0x5e0
+-  __AUTH_CONST.__cfstring: 0xb420
+-  __AUTH_CONST.__objc_const: 0xe2e8
++  __DATA_CONST.__objc_selrefs: 0x1748
++  __DATA_CONST.__objc_superrefs: 0x438
++  __AUTH_CONST.__auth_got: 0x448
++  __AUTH_CONST.__const: 0x600
++  __AUTH_CONST.__cfstring: 0xb160
++  __AUTH_CONST.__objc_const: 0xe1c8
+   __AUTH_CONST.__objc_intobj: 0x108
+-  __AUTH.__objc_data: 0x1310
++  __AUTH.__objc_data: 0x1770
+   __DATA.__objc_ivar: 0x10
+   __DATA.__data: 0x120
+   __DATA.__common: 0x8
+-  __DATA.__bss: 0x36
+-  __DATA_DIRTY.__objc_data: 0x6950
++  __DATA.__bss: 0x35
++  __DATA_DIRTY.__objc_data: 0x6450
+   __DATA_DIRTY.__bss: 0x8
+   - /System/Library/Frameworks/Accessibility.framework/Versions/A/Accessibility
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+
+   - /usr/lib/libAccessibility.dylib
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 8EA5C94F-5491-30F6-9F3C-F933A6AA2265
+-  Functions: 1555
+-  Symbols:   4569
++  UUID: 07A046A2-FFC3-3A46-8EFF-E675ACB529CE
++  Functions: 1534
++  Symbols:   4524
+   CStrings:  0
+ 
+Symbols:
++ +[CKCloudSyncNavBarStatusViewAccessibility _accessibilityPerformValidations:]
++ +[CKCloudSyncNavBarStatusViewAccessibility(SafeCategory) safeCategoryBaseClass]
++ +[CKCloudSyncNavBarStatusViewAccessibility(SafeCategory) safeCategoryTargetClassName]
++ +[CKGlassCancelAudioRecordingButtonAccessibility _accessibilityPerformValidations:]
++ +[CKGlassCancelAudioRecordingButtonAccessibility(SafeCategory) safeCategoryBaseClass]
++ +[CKGlassCancelAudioRecordingButtonAccessibility(SafeCategory) safeCategoryTargetClassName]
++ +[CKGlassSendMenuButtonAccessibility _accessibilityPerformValidations:]
++ +[CKGlassSendMenuButtonAccessibility(SafeCategory) safeCategoryBaseClass]
++ +[CKGlassSendMenuButtonAccessibility(SafeCategory) safeCategoryTargetClassName]
++ +[CKSuggestedRepliesBalloonViewAccessibility _accessibilityPerformValidations:]
++ +[CKSuggestedRepliesBalloonViewAccessibility(SafeCategory) safeCategoryBaseClass]
++ +[CKSuggestedRepliesBalloonViewAccessibility(SafeCategory) safeCategoryTargetClassName]
++ +[CKSuggestedReplyBalloonViewAccessibility _accessibilityPerformValidations:]
++ +[CKSuggestedReplyBalloonViewAccessibility(SafeCategory) safeCategoryBaseClass]
++ +[CKSuggestedReplyBalloonViewAccessibility(SafeCategory) safeCategoryTargetClassName]
++ +[CKTranscriptLegibilityInternalButtonAccessibility _accessibilityPerformValidations:]
++ +[CKTranscriptLegibilityInternalButtonAccessibility(SafeCategory) safeCategoryBaseClass]
++ +[CKTranscriptLegibilityInternalButtonAccessibility(SafeCategory) safeCategoryTargetClassName]
++ +[RichLinkCardStackItemViewAccessibility _accessibilityPerformValidations:]
++ +[RichLinkCardStackItemViewAccessibility(SafeCategory) safeCategoryBaseClass]
++ +[RichLinkCardStackItemViewAccessibility(SafeCategory) safeCategoryTargetClassName]
++ -[CKCloudSyncNavBarStatusViewAccessibility _axIsProgressViewHidden]
++ -[CKCloudSyncNavBarStatusViewAccessibility _axProgressView]
++ -[CKCloudSyncNavBarStatusViewAccessibility accessibilityLabel]
++ -[CKCloudSyncNavBarStatusViewAccessibility accessibilityTraits]
++ -[CKCloudSyncNavBarStatusViewAccessibility accessibilityValue]
++ -[CKGlassCancelAudioRecordingButtonAccessibility accessibilityLabel]
++ -[CKGlassSendMenuButtonAccessibility isAccessibilityElement]
++ -[CKMessageEntryViewAccessibility audioMessageRecordingViewDidCancel:]
++ -[CKSuggestedRepliesBalloonViewAccessibility accessibilityLabel]
++ -[CKSuggestedReplyBalloonViewAccessibility accessibilityLabel]
++ -[CKSuggestedReplyBalloonViewAccessibility accessibilityTraits]
++ -[CKTranscriptLegibilityInternalButtonAccessibility accessibilityLabel]
++ -[RichLinkCardStackItemViewAccessibility accessibilityContainerType]
++ -[RichLinkCardStackItemViewAccessibility accessibilityTraits]
++ -[RichLinkCardStackItemViewAccessibility isAccessibilityElement]
++ _OBJC_CLASS_$_CKCloudSyncNavBarStatusViewAccessibility
++ _OBJC_CLASS_$_CKGlassCancelAudioRecordingButtonAccessibility
++ _OBJC_CLASS_$_CKGlassSendMenuButtonAccessibility
++ _OBJC_CLASS_$_CKSuggestedRepliesBalloonViewAccessibility
++ _OBJC_CLASS_$_CKSuggestedReplyBalloonViewAccessibility
++ _OBJC_CLASS_$_CKTranscriptLegibilityInternalButtonAccessibility
++ _OBJC_CLASS_$_RichLinkCardStackItemViewAccessibility
++ _OBJC_CLASS_$___CKCloudSyncNavBarStatusViewAccessibility_super
++ _OBJC_CLASS_$___CKGlassCancelAudioRecordingButtonAccessibility_super
++ _OBJC_CLASS_$___CKGlassSendMenuButtonAccessibility_super
++ _OBJC_CLASS_$___CKSuggestedRepliesBalloonViewAccessibility_super
++ _OBJC_CLASS_$___CKSuggestedReplyBalloonViewAccessibility_super
++ _OBJC_CLASS_$___CKTranscriptLegibilityInternalButtonAccessibility_super
++ _OBJC_CLASS_$___RichLinkCardStackItemViewAccessibility_super
++ _OBJC_METACLASS_$_CKCloudSyncNavBarStatusViewAccessibility
++ _OBJC_METACLASS_$_CKGlassCancelAudioRecordingButtonAccessibility
++ _OBJC_METACLASS_$_CKGlassSendMenuButtonAccessibility
++ _OBJC_METACLASS_$_CKSuggestedRepliesBalloonViewAccessibility
++ _OBJC_METACLASS_$_CKSuggestedReplyBalloonViewAccessibility
++ _OBJC_METACLASS_$_CKTranscriptLegibilityInternalButtonAccessibility
++ _OBJC_METACLASS_$_RichLinkCardStackItemViewAccessibility
++ _OBJC_METACLASS_$___CKCloudSyncNavBarStatusViewAccessibility_super
++ _OBJC_METACLASS_$___CKGlassCancelAudioRecordingButtonAccessibility_super
++ _OBJC_METACLASS_$___CKGlassSendMenuButtonAccessibility_super
++ _OBJC_METACLASS_$___CKSuggestedRepliesBalloonViewAccessibility_super
++ _OBJC_METACLASS_$___CKSuggestedReplyBalloonViewAccessibility_super
++ _OBJC_METACLASS_$___CKTranscriptLegibilityInternalButtonAccessibility_super
++ _OBJC_METACLASS_$___RichLinkCardStackItemViewAccessibility_super
++ _UIAXStringForAllChildren
++ __OBJC_$_CLASS_METHODS_CKCloudSyncNavBarStatusViewAccessibility(SafeCategory)
++ __OBJC_$_CLASS_METHODS_CKGlassCancelAudioRecordingButtonAccessibility(SafeCategory)
++ __OBJC_$_CLASS_METHODS_CKGlassSendMenuButtonAccessibility(SafeCategory)
++ __OBJC_$_CLASS_METHODS_CKSuggestedRepliesBalloonViewAccessibility(SafeCategory)
++ __OBJC_$_CLASS_METHODS_CKSuggestedReplyBalloonViewAccessibility(SafeCategory)
++ __OBJC_$_CLASS_METHODS_CKTranscriptLegibilityInternalButtonAccessibility(SafeCategory)
++ __OBJC_$_CLASS_METHODS_RichLinkCardStackItemViewAccessibility(SafeCategory)
++ __OBJC_$_INSTANCE_METHODS_CKCloudSyncNavBarStatusViewAccessibility
++ __OBJC_$_INSTANCE_METHODS_CKGlassCancelAudioRecordingButtonAccessibility
++ __OBJC_$_INSTANCE_METHODS_CKGlassSendMenuButtonAccessibility
++ __OBJC_$_INSTANCE_METHODS_CKSuggestedRepliesBalloonViewAccessibility
++ __OBJC_$_INSTANCE_METHODS_CKSuggestedReplyBalloonViewAccessibility
++ __OBJC_$_INSTANCE_METHODS_CKTranscriptLegibilityInternalButtonAccessibility
++ __OBJC_$_INSTANCE_METHODS_RichLinkCardStackItemViewAccessibility
++ __OBJC_CLASS_RO_$_CKCloudSyncNavBarStatusViewAccessibility
++ __OBJC_CLASS_RO_$_CKGlassCancelAudioRecordingButtonAccessibility
++ __OBJC_CLASS_RO_$_CKGlassSendMenuButtonAccessibility
++ __OBJC_CLASS_RO_$_CKSuggestedRepliesBalloonViewAccessibility
++ __OBJC_CLASS_RO_$_CKSuggestedReplyBalloonViewAccessibility
++ __OBJC_CLASS_RO_$_CKTranscriptLegibilityInternalButtonAccessibility
++ __OBJC_CLASS_RO_$_RichLinkCardStackItemViewAccessibility
++ __OBJC_CLASS_RO_$___CKCloudSyncNavBarStatusViewAccessibility_super
++ __OBJC_CLASS_RO_$___CKGlassCancelAudioRecordingButtonAccessibility_super
++ __OBJC_CLASS_RO_$___CKGlassSendMenuButtonAccessibility_super
++ __OBJC_CLASS_RO_$___CKSuggestedRepliesBalloonViewAccessibility_super
++ __OBJC_CLASS_RO_$___CKSuggestedReplyBalloonViewAccessibility_super
++ __OBJC_CLASS_RO_$___CKTranscriptLegibilityInternalButtonAccessibility_super
++ __OBJC_CLASS_RO_$___RichLinkCardStackItemViewAccessibility_super
++ __OBJC_METACLASS_RO_$_CKCloudSyncNavBarStatusViewAccessibility
++ __OBJC_METACLASS_RO_$_CKGlassCancelAudioRecordingButtonAccessibility
++ __OBJC_METACLASS_RO_$_CKGlassSendMenuButtonAccessibility
++ __OBJC_METACLASS_RO_$_CKSuggestedRepliesBalloonViewAccessibility
++ __OBJC_METACLASS_RO_$_CKSuggestedReplyBalloonViewAccessibility
++ __OBJC_METACLASS_RO_$_CKTranscriptLegibilityInternalButtonAccessibility
++ __OBJC_METACLASS_RO_$_RichLinkCardStackItemViewAccessibility
++ __OBJC_METACLASS_RO_$___CKCloudSyncNavBarStatusViewAccessibility_super
++ __OBJC_METACLASS_RO_$___CKGlassCancelAudioRecordingButtonAccessibility_super
++ __OBJC_METACLASS_RO_$___CKGlassSendMenuButtonAccessibility_super
++ __OBJC_METACLASS_RO_$___CKSuggestedRepliesBalloonViewAccessibility_super
++ __OBJC_METACLASS_RO_$___CKSuggestedReplyBalloonViewAccessibility_super
++ __OBJC_METACLASS_RO_$___CKTranscriptLegibilityInternalButtonAccessibility_super
++ __OBJC_METACLASS_RO_$___RichLinkCardStackItemViewAccessibility_super
++ ___64-[CKSuggestedRepliesBalloonViewAccessibility accessibilityLabel]_block_invoke
++ __block_literal_global.1032
++ __block_literal_global.1043
++ __block_literal_global.1045
++ __block_literal_global.1047
++ __block_literal_global.1070
++ __block_literal_global.1072
++ __block_literal_global.1098
++ __block_literal_global.1100
++ __block_literal_global.1105
++ __block_literal_global.1107
++ __block_literal_global.1115
++ __block_literal_global.1117
++ __block_literal_global.1122
++ __block_literal_global.1124
++ __block_literal_global.1132
++ __block_literal_global.1134
++ __block_literal_global.1139
++ __block_literal_global.1141
++ __block_literal_global.1153
++ __block_literal_global.1155
++ __block_literal_global.1160
++ __block_literal_global.1162
++ __block_literal_global.1168
++ __block_literal_global.1170
++ __block_literal_global.1181
++ __block_literal_global.1183
++ __block_literal_global.1290
++ _objc_msgSend$_axIsProgressViewHidden
++ _objc_msgSend$_axProgressView
++ _objc_msgSend$displayNameForChat:
++ _objc_msgSend$nickname
++ _objc_retain_x28
+- +[CKAvatarCollectionViewCellAccessibility _accessibilityPerformValidations:]
+- +[CKAvatarCollectionViewCellAccessibility(SafeCategory) safeCategoryBaseClass]
+- +[CKAvatarCollectionViewCellAccessibility(SafeCategory) safeCategoryTargetClassName]
+- +[CKAvatarContactNameCollectionReusableViewAccessibility _accessibilityPerformValidations:]
+- +[CKAvatarContactNameCollectionReusableViewAccessibility(SafeCategory) safeCategoryBaseClass]
+- +[CKAvatarContactNameCollectionReusableViewAccessibility(SafeCategory) safeCategoryTargetClassName]
+- +[CKAvatarPickerLayoutAccessibility _accessibilityPerformValidations:]
+- +[CKAvatarPickerLayoutAccessibility(SafeCategory) safeCategoryBaseClass]
+- +[CKAvatarPickerLayoutAccessibility(SafeCategory) safeCategoryTargetClassName]
+- +[CKAvatarPickerViewControllerAccessibility _accessibilityPerformValidations:]
+- +[CKAvatarPickerViewControllerAccessibility(SafeCategory) safeCategoryBaseClass]
+- +[CKAvatarPickerViewControllerAccessibility(SafeCategory) safeCategoryTargetClassName]
+- +[CKAvatarTitleCollectionReusableViewAccessibility _accessibilityPerformValidations:]
+- +[CKAvatarTitleCollectionReusableViewAccessibility(SafeCategory) safeCategoryBaseClass]
+- +[CKAvatarTitleCollectionReusableViewAccessibility(SafeCategory) safeCategoryTargetClassName]
+- +[CKExpandedAppViewControllerAccessibility _accessibilityPerformValidations:]
+- +[CKExpandedAppViewControllerAccessibility(SafeCategory) safeCategoryBaseClass]
+- +[CKExpandedAppViewControllerAccessibility(SafeCategory) safeCategoryTargetClassName]
+- +[CKFullScreenAppNavbarManagerAccessibility _accessibilityPerformValidations:]
+- +[CKFullScreenAppNavbarManagerAccessibility(SafeCategory) safeCategoryBaseClass]
+- +[CKFullScreenAppNavbarManagerAccessibility(SafeCategory) safeCategoryTargetClassName]
+- +[CKGroupCollectionViewCellAccessibility _accessibilityPerformValidations:]
+- +[CKGroupCollectionViewCellAccessibility(SafeCategory) safeCategoryBaseClass]
+- +[CKGroupCollectionViewCellAccessibility(SafeCategory) safeCategoryTargetClassName]
+- -[CKAvatarCollectionViewCellAccessibility _axCKEntity]
+- -[CKAvatarCollectionViewCellAccessibility _axLocalizedFormatStringForAcknowledgmentType:]
+- -[CKAvatarCollectionViewCellAccessibility _axSetCKEntity:]
+- -[CKAvatarCollectionViewCellAccessibility _setAXCKEntity:]
+- -[CKAvatarCollectionViewCellAccessibility accessibilityLabel]
+- -[CKAvatarCollectionViewCellAccessibility accessibilityTraits]
+- -[CKAvatarCollectionViewCellAccessibility configureWithEntity:]
+- -[CKAvatarCollectionViewCellAccessibility isAccessibilityElement]
+- -[CKAvatarContactNameCollectionReusableViewAccessibility _accessibilityLoadAccessibilityInformation]
+- -[CKAvatarContactNameCollectionReusableViewAccessibility initWithFrame:]
+- -[CKAvatarContactNameCollectionReusableViewAccessibility isAccessibilityElement]
+- -[CKAvatarPickerLayoutAccessibility prepareLayout]
+- -[CKAvatarPickerViewControllerAccessibility _accessibilityIsBusinessConversation]
+- -[CKAvatarPickerViewControllerAccessibility _accessibilityLoadAccessibilityInformation]
+- -[CKAvatarPickerViewControllerAccessibility _axConversationRecipientsCount]
+- -[CKAvatarPickerViewControllerAccessibility _axExecuteBlockOnAvatarCells:]
+- -[CKAvatarPickerViewControllerAccessibility _axExposeTitleViewIfNeeded]
+- -[CKAvatarPickerViewControllerAccessibility _axIsPancakeMode]
+- -[CKAvatarPickerViewControllerAccessibility _handleConversationRecipientsDidChange:]
+- -[CKAvatarPickerViewControllerAccessibility collectionView:cellForItemAtIndexPath:]
+- -[CKAvatarPickerViewControllerAccessibility setTitleView:]
+- -[CKAvatarTitleCollectionReusableViewAccessibility _accessibilityLoadAccessibilityInformation]
+- -[CKAvatarTitleCollectionReusableViewAccessibility accessibilityHint]
+- -[CKAvatarTitleCollectionReusableViewAccessibility accessibilityLabel]
+- -[CKAvatarTitleCollectionReusableViewAccessibility accessibilityTraits]
+- -[CKAvatarTitleCollectionReusableViewAccessibility isAccessibilityElement]
+- -[CKExpandedAppViewControllerAccessibility accessibilityPerformEscape]
+- -[CKFullScreenAppNavbarManagerAccessibility _updateDismissButton]
+- -[CKGroupCollectionViewCellAccessibility accessibilityPerformEscape]
+- _OBJC_CLASS_$_CKAvatarCollectionViewCellAccessibility
+- _OBJC_CLASS_$_CKAvatarContactNameCollectionReusableViewAccessibility
+- _OBJC_CLASS_$_CKAvatarPickerLayoutAccessibility
+- _OBJC_CLASS_$_CKAvatarPickerViewControllerAccessibility
+- _OBJC_CLASS_$_CKAvatarTitleCollectionReusableViewAccessibility
+- _OBJC_CLASS_$_CKExpandedAppViewControllerAccessibility
+- _OBJC_CLASS_$_CKFullScreenAppNavbarManagerAccessibility
+- _OBJC_CLASS_$_CKGroupCollectionViewCellAccessibility
+- _OBJC_CLASS_$___CKAvatarCollectionViewCellAccessibility_super
+- _OBJC_CLASS_$___CKAvatarContactNameCollectionReusableViewAccessibility_super
+- _OBJC_CLASS_$___CKAvatarPickerLayoutAccessibility_super
+- _OBJC_CLASS_$___CKAvatarPickerViewControllerAccessibility_super
+- _OBJC_CLASS_$___CKAvatarTitleCollectionReusableViewAccessibility_super
+- _OBJC_CLASS_$___CKExpandedAppViewControllerAccessibility_super
+- _OBJC_CLASS_$___CKFullScreenAppNavbarManagerAccessibility_super
+- _OBJC_CLASS_$___CKGroupCollectionViewCellAccessibility_super
+- _OBJC_METACLASS_$_CKAvatarCollectionViewCellAccessibility
+- _OBJC_METACLASS_$_CKAvatarContactNameCollectionReusableViewAccessibility
+- _OBJC_METACLASS_$_CKAvatarPickerLayoutAccessibility
+- _OBJC_METACLASS_$_CKAvatarPickerViewControllerAccessibility
+- _OBJC_METACLASS_$_CKAvatarTitleCollectionReusableViewAccessibility
+- _OBJC_METACLASS_$_CKExpandedAppViewControllerAccessibility
+- _OBJC_METACLASS_$_CKFullScreenAppNavbarManagerAccessibility
+- _OBJC_METACLASS_$_CKGroupCollectionViewCellAccessibility
+- _OBJC_METACLASS_$___CKAvatarCollectionViewCellAccessibility_super
+- _OBJC_METACLASS_$___CKAvatarContactNameCollectionReusableViewAccessibility_super
+- _OBJC_METACLASS_$___CKAvatarPickerLayoutAccessibility_super
+- _OBJC_METACLASS_$___CKAvatarPickerViewControllerAccessibility_super
+- _OBJC_METACLASS_$___CKAvatarTitleCollectionReusableViewAccessibility_super
+- _OBJC_METACLASS_$___CKExpandedAppViewControllerAccessibility_super
+- _OBJC_METACLASS_$___CKFullScreenAppNavbarManagerAccessibility_super
+- _OBJC_METACLASS_$___CKGroupCollectionViewCellAccessibility_super
+- __OBJC_$_CLASS_METHODS_CKAvatarCollectionViewCellAccessibility(SafeCategory)
+- __OBJC_$_CLASS_METHODS_CKAvatarContactNameCollectionReusableViewAccessibility(SafeCategory)
+- __OBJC_$_CLASS_METHODS_CKAvatarPickerLayoutAccessibility(SafeCategory)
+- __OBJC_$_CLASS_METHODS_CKAvatarPickerViewControllerAccessibility(SafeCategory)
+- __OBJC_$_CLASS_METHODS_CKAvatarTitleCollectionReusableViewAccessibility(SafeCategory)
+- __OBJC_$_CLASS_METHODS_CKExpandedAppViewControllerAccessibility(SafeCategory)
+- __OBJC_$_CLASS_METHODS_CKFullScreenAppNavbarManagerAccessibility(SafeCategory)
+- __OBJC_$_CLASS_METHODS_CKGroupCollectionViewCellAccessibility(SafeCategory)
+- __OBJC_$_INSTANCE_METHODS_CKAvatarCollectionViewCellAccessibility
+- __OBJC_$_INSTANCE_METHODS_CKAvatarContactNameCollectionReusableViewAccessibility
+- __OBJC_$_INSTANCE_METHODS_CKAvatarPickerLayoutAccessibility
+- __OBJC_$_INSTANCE_METHODS_CKAvatarPickerViewControllerAccessibility
+- __OBJC_$_INSTANCE_METHODS_CKAvatarTitleCollectionReusableViewAccessibility
+- __OBJC_$_INSTANCE_METHODS_CKExpandedAppViewControllerAccessibility
+- __OBJC_$_INSTANCE_METHODS_CKFullScreenAppNavbarManagerAccessibility
+- __OBJC_$_INSTANCE_METHODS_CKGroupCollectionViewCellAccessibility
+- __OBJC_CLASS_RO_$_CKAvatarCollectionViewCellAccessibility
+- __OBJC_CLASS_RO_$_CKAvatarContactNameCollectionReusableViewAccessibility
+- __OBJC_CLASS_RO_$_CKAvatarPickerLayoutAccessibility
+- __OBJC_CLASS_RO_$_CKAvatarPickerViewControllerAccessibility
+- __OBJC_CLASS_RO_$_CKAvatarTitleCollectionReusableViewAccessibility
+- __OBJC_CLASS_RO_$_CKExpandedAppViewControllerAccessibility
+- __OBJC_CLASS_RO_$_CKFullScreenAppNavbarManagerAccessibility
+- __OBJC_CLASS_RO_$_CKGroupCollectionViewCellAccessibility
+- __OBJC_CLASS_RO_$___CKAvatarCollectionViewCellAccessibility_super
+- __OBJC_CLASS_RO_$___CKAvatarContactNameCollectionReusableViewAccessibility_super
+- __OBJC_CLASS_RO_$___CKAvatarPickerLayoutAccessibility_super
+- __OBJC_CLASS_RO_$___CKAvatarPickerViewControllerAccessibility_super
+- __OBJC_CLASS_RO_$___CKAvatarTitleCollectionReusableViewAccessibility_super
+- __OBJC_CLASS_RO_$___CKExpandedAppViewControllerAccessibility_super
+- __OBJC_CLASS_RO_$___CKFullScreenAppNavbarManagerAccessibility_super
+- __OBJC_CLASS_RO_$___CKGroupCollectionViewCellAccessibility_super
+- __OBJC_METACLASS_RO_$_CKAvatarCollectionViewCellAccessibility
+- __OBJC_METACLASS_RO_$_CKAvatarContactNameCollectionReusableViewAccessibility
+- __OBJC_METACLASS_RO_$_CKAvatarPickerLayoutAccessibility
+- __OBJC_METACLASS_RO_$_CKAvatarPickerViewControllerAccessibility
+- __OBJC_METACLASS_RO_$_CKAvatarTitleCollectionReusableViewAccessibility
+- __OBJC_METACLASS_RO_$_CKExpandedAppViewControllerAccessibility
+- __OBJC_METACLASS_RO_$_CKFullScreenAppNavbarManagerAccessibility
+- __OBJC_METACLASS_RO_$_CKGroupCollectionViewCellAccessibility
+- __OBJC_METACLASS_RO_$___CKAvatarCollectionViewCellAccessibility_super
+- __OBJC_METACLASS_RO_$___CKAvatarContactNameCollectionReusableViewAccessibility_super
+- __OBJC_METACLASS_RO_$___CKAvatarPickerLayoutAccessibility_super
+- __OBJC_METACLASS_RO_$___CKAvatarPickerViewControllerAccessibility_super
+- __OBJC_METACLASS_RO_$___CKAvatarTitleCollectionReusableViewAccessibility_super
+- __OBJC_METACLASS_RO_$___CKExpandedAppViewControllerAccessibility_super
+- __OBJC_METACLASS_RO_$___CKFullScreenAppNavbarManagerAccessibility_super
+- __OBJC_METACLASS_RO_$___CKGroupCollectionViewCellAccessibility_super
+- ___70-[CKExpandedAppViewControllerAccessibility accessibilityPerformEscape]_block_invoke
+- ___71-[CKAvatarPickerViewControllerAccessibility _axExposeTitleViewIfNeeded]_block_invoke
+- ___87-[CKAvatarPickerViewControllerAccessibility _accessibilityLoadAccessibilityInformation]_block_invoke
+- ___87-[CKAvatarPickerViewControllerAccessibility _accessibilityLoadAccessibilityInformation]_block_invoke_2
+- ___87-[CKAvatarPickerViewControllerAccessibility _accessibilityLoadAccessibilityInformation]_block_invoke_3
+- ___CKAvatarCollectionViewCell___axCKEntity
+- ___block_descriptor_48_e8_32s40s_e29_v24?0"UICollectionView"816ls32l8s40l8
+- ___block_descriptor_48_e8_32s40w_e29_v24?0"UICollectionView"816ls32l8w40l8
+- __block_literal_global.1035
+- __block_literal_global.1046
+- __block_literal_global.1048
+- __block_literal_global.1053
+- __block_literal_global.1073
+- __block_literal_global.1075
+- __block_literal_global.1101
+- __block_literal_global.1103
+- __block_literal_global.1108
+- __block_literal_global.1110
+- __block_literal_global.1118
+- __block_literal_global.1120
+- __block_literal_global.1125
+- __block_literal_global.1127
+- __block_literal_global.1135
+- __block_literal_global.1137
+- __block_literal_global.1142
+- __block_literal_global.1144
+- __block_literal_global.1156
+- __block_literal_global.1158
+- __block_literal_global.1163
+- __block_literal_global.1165
+- __block_literal_global.1171
+- __block_literal_global.1173
+- __block_literal_global.1184
+- __block_literal_global.1186
+- __block_literal_global.1293
+- _objc_msgSend$_accessibilityIsBusinessConversation
+- _objc_msgSend$_axCKEntity
+- _objc_msgSend$_axConversationRecipientsCount
+- _objc_msgSend$_axExecuteBlockOnAvatarCells:
+- _objc_msgSend$_axExposeTitleViewIfNeeded
+- _objc_msgSend$_axIsPancakeMode
+- _objc_msgSend$_axSetCKEntity:
+- _objc_msgSend$_setAXCKEntity:
+- _objc_msgSend$_setIsAccessibilityElementBlock:
+- _objc_msgSend$abbreviatedDisplayName
+- _objc_msgSend$accessibilityCustomContent
+- _objc_msgSend$accessibilityPerformEscape
+- _objc_msgSend$collapse
+- _objc_msgSend$isAccessibilityUserDefinedElement
+- _objc_msgSend$setAccessibilityCustomContent:
+
+```

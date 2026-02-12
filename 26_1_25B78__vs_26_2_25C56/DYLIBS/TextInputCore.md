@@ -1,0 +1,804 @@
+## TextInputCore
+
+> `/System/Library/PrivateFrameworks/TextInputCore.framework/Versions/A/TextInputCore`
+
+```diff
+
+-3532.1.0.0.0
+-  __TEXT.__text: 0x20c50c
++3532.3.1.0.0
++  __TEXT.__text: 0x20cc94
+   __TEXT.__auth_stubs: 0x30e0
+   __TEXT.__init_offsets: 0xbc
+-  __TEXT.__objc_methlist: 0xfc40
++  __TEXT.__objc_methlist: 0xfc98
+   __TEXT.__const: 0x2cc8
+-  __TEXT.__cstring: 0x1235b
++  __TEXT.__cstring: 0x12433
+   __TEXT.__dlopen_cstrs: 0x9d
+   __TEXT.__oslogstring: 0x36ca
+   __TEXT.__ustring: 0x3ae
+-  __TEXT.__unwind_info: 0x5f20
+-  __TEXT.__objc_classname: 0x20ea
+-  __TEXT.__objc_methname: 0x2cd8c
+-  __TEXT.__objc_methtype: 0x62a8
+-  __TEXT.__objc_stubs: 0x1ec80
+-  __DATA_CONST.__got: 0x13d8
++  __TEXT.__unwind_info: 0x5f38
++  __TEXT.__objc_classname: 0x20fb
++  __TEXT.__objc_methname: 0x2ce85
++  __TEXT.__objc_methtype: 0x635f
++  __TEXT.__objc_stubs: 0x1ed80
++  __DATA_CONST.__got: 0x13e0
+   __DATA_CONST.__const: 0x1a08
+-  __DATA_CONST.__objc_classlist: 0x7f0
++  __DATA_CONST.__objc_classlist: 0x7f8
+   __DATA_CONST.__objc_catlist: 0x60
+   __DATA_CONST.__objc_protolist: 0x180
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x9260
+-  __DATA_CONST.__objc_superrefs: 0x6c0
++  __DATA_CONST.__objc_selrefs: 0x92a8
++  __DATA_CONST.__objc_superrefs: 0x6c8
+   __DATA_CONST.__objc_arraydata: 0xb38
+   __AUTH_CONST.__auth_got: 0x1878
+   __AUTH_CONST.__auth_ptr: 0x8
+-  __AUTH_CONST.__const: 0xb898
+-  __AUTH_CONST.__cfstring: 0xea20
+-  __AUTH_CONST.__objc_const: 0x18ee8
++  __AUTH_CONST.__const: 0xb8e8
++  __AUTH_CONST.__cfstring: 0xeac0
++  __AUTH_CONST.__objc_const: 0x18fd0
+   __AUTH_CONST.__objc_intobj: 0x5e8
+   __AUTH_CONST.__objc_arrayobj: 0x2b8
+   __AUTH_CONST.__objc_doubleobj: 0x10
+   __AUTH_CONST.__objc_dictobj: 0xa0
+-  __AUTH.__objc_data: 0x2030
++  __AUTH.__objc_data: 0x2080
+   __AUTH.__data: 0x18
+   __AUTH.__thread_vars: 0x30
+   __AUTH.__thread_bss: 0x20
+-  __DATA.__objc_ivar: 0x1180
+-  __DATA.__data: 0x2170
+-  __DATA.__bss: 0x1768
++  __DATA.__objc_ivar: 0x1188
++  __DATA.__data: 0x20d0
++  __DATA.__bss: 0x1788
+   __DATA.__common: 0x408
+   __DATA_DIRTY.__objc_data: 0x2f30
+-  __DATA_DIRTY.__data: 0xd8
++  __DATA_DIRTY.__data: 0x178
+   __DATA_DIRTY.__bss: 0xa20
+   __DATA_DIRTY.__common: 0x8
+   - /System/Library/Frameworks/Contacts.framework/Versions/A/Contacts
+
+   - /System/Library/PrivateFrameworks/Stickers.framework/Versions/A/Stickers
+   - /System/Library/PrivateFrameworks/TextInput.framework/Versions/A/TextInput
+   - /System/Library/PrivateFrameworks/Transliteration.framework/Versions/A/Transliteration
++  - /System/Library/PrivateFrameworks/Trial.framework/Versions/A/Trial
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libbsm.0.dylib
+   - /usr/lib/libc++.1.dylib
+
+   - /usr/lib/libmecabra.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libsqlite3.dylib
+-  UUID: 2537FD5B-FF6C-3624-A9B8-FC980C9EEC6C
+-  Functions: 9938
+-  Symbols:   20551
++  UUID: 81DE7389-E619-36DB-8585-916CC012A98F
++  Functions: 9950
++  Symbols:   20587
+   CStrings:  0
+ 
+Symbols:
++ +[TIAppAutofillManager isSuggestingStrongPasswordsAvailableForApplicationFromAuditToken:]
++ +[TITrialMonitor sharedInstance]
++ -[TITrialManager monitor]
++ -[TITrialMonitor .cxx_destruct]
++ -[TITrialMonitor init]
++ -[TITrialMonitor updateValueForFactor:]
++ -[TITrialMonitor updateValues]
++ OBJC_IVAR_$_TITrialManager._monitor
++ OBJC_IVAR_$_TITrialMonitor._trialClient
++ TITrialMonitorOSLogFacility.logFacility
++ TITrialMonitorOSLogFacility.onceToken
++ _OBJC_$_PROP_LIST_TITrialManager.139
++ _OBJC_CLASS_$_TITrialMonitor
++ _OBJC_CLASS_$_TRIClient
++ _OBJC_METACLASS_$_TITrialMonitor
++ _TITrialMonitorOSLogFacility
++ _ZL13kTITokenIDUNK.11174
++ _ZL13kTITokenIDUNK.11322
++ _ZL13kTITokenIDUNK.11467
++ _ZL13kTITokenIDUNK.11560
++ _ZL13kTITokenIDUNK.19610
++ _ZL13kTITokenIDUNK.22649
++ _ZL17__testingInstance.14727
++ _ZN2KBL26k_invalid_likelihood_valueE.10217
++ _ZN2KBL26k_invalid_likelihood_valueE.10246
++ _ZN2KBL26k_invalid_likelihood_valueE.10955
++ _ZN2KBL26k_invalid_likelihood_valueE.11151
++ _ZN2KBL26k_invalid_likelihood_valueE.11211
++ _ZN2KBL26k_invalid_likelihood_valueE.11578
++ _ZN2KBL26k_invalid_likelihood_valueE.11805
++ _ZN2KBL26k_invalid_likelihood_valueE.1198
++ _ZN2KBL26k_invalid_likelihood_valueE.12025
++ _ZN2KBL26k_invalid_likelihood_valueE.12583
++ _ZN2KBL26k_invalid_likelihood_valueE.14629
++ _ZN2KBL26k_invalid_likelihood_valueE.14956
++ _ZN2KBL26k_invalid_likelihood_valueE.15052
++ _ZN2KBL26k_invalid_likelihood_valueE.15057
++ _ZN2KBL26k_invalid_likelihood_valueE.1635
++ _ZN2KBL26k_invalid_likelihood_valueE.16681
++ _ZN2KBL26k_invalid_likelihood_valueE.16924
++ _ZN2KBL26k_invalid_likelihood_valueE.17237
++ _ZN2KBL26k_invalid_likelihood_valueE.17310
++ _ZN2KBL26k_invalid_likelihood_valueE.17375
++ _ZN2KBL26k_invalid_likelihood_valueE.17384
++ _ZN2KBL26k_invalid_likelihood_valueE.18080
++ _ZN2KBL26k_invalid_likelihood_valueE.19611
++ _ZN2KBL26k_invalid_likelihood_valueE.19643
++ _ZN2KBL26k_invalid_likelihood_valueE.2494
++ _ZN2KBL26k_invalid_likelihood_valueE.2937
++ _ZN2KBL26k_invalid_likelihood_valueE.3290
++ _ZN2KBL26k_invalid_likelihood_valueE.3327
++ _ZN2KBL26k_invalid_likelihood_valueE.3542
++ _ZN2KBL26k_invalid_likelihood_valueE.3642
++ _ZN2KBL26k_invalid_likelihood_valueE.4138
++ _ZN2KBL26k_invalid_likelihood_valueE.4234
++ _ZN2KBL26k_invalid_likelihood_valueE.4532
++ _ZN2KBL26k_invalid_likelihood_valueE.4656
++ _ZN2KBL26k_invalid_likelihood_valueE.4660
++ _ZN2KBL26k_invalid_likelihood_valueE.4741
++ _ZN2KBL26k_invalid_likelihood_valueE.4978
++ _ZN2KBL26k_invalid_likelihood_valueE.5080
++ _ZN2KBL26k_invalid_likelihood_valueE.5832
++ _ZN2KBL26k_invalid_likelihood_valueE.7021
++ _ZN2KBL26k_invalid_likelihood_valueE.800
++ _ZN2KBL26k_invalid_likelihood_valueE.9305
++ _ZN2KBL26k_invalid_likelihood_valueE.9382
++ _ZN2KBL26k_invalid_likelihood_valueE.9971
++ __63-[TIKeyboardInputManager_mul handleCandidateAutocapitalization]_block_invoke.43
++ __65-[TIKeyboardInputManager_mul updateLanguageModelForKeyboardState]_block_invoke.116
++ __89-[TIKeyboardInputManager_mul updateAutocorrectionListGivenOutdatedInput:andUpdatedInput:]_block_invoke.29
++ __Block_byref_object_copy_.10046
++ __Block_byref_object_copy_.107
++ __Block_byref_object_copy_.10706
++ __Block_byref_object_copy_.11162
++ __Block_byref_object_copy_.11563
++ __Block_byref_object_copy_.12020
++ __Block_byref_object_copy_.12055
++ __Block_byref_object_copy_.12864
++ __Block_byref_object_copy_.1449
++ __Block_byref_object_copy_.14516
++ __Block_byref_object_copy_.14907
++ __Block_byref_object_copy_.1612
++ __Block_byref_object_copy_.16243
++ __Block_byref_object_copy_.16353
++ __Block_byref_object_copy_.16546
++ __Block_byref_object_copy_.17029
++ __Block_byref_object_copy_.1801
++ __Block_byref_object_copy_.18368
++ __Block_byref_object_copy_.18429
++ __Block_byref_object_copy_.18514
++ __Block_byref_object_copy_.19129
++ __Block_byref_object_copy_.19597
++ __Block_byref_object_copy_.19634
++ __Block_byref_object_copy_.20074
++ __Block_byref_object_copy_.20614
++ __Block_byref_object_copy_.2152
++ __Block_byref_object_copy_.21763
++ __Block_byref_object_copy_.21894
++ __Block_byref_object_copy_.22061
++ __Block_byref_object_copy_.22121
++ __Block_byref_object_copy_.22375
++ __Block_byref_object_copy_.22632
++ __Block_byref_object_copy_.2420
++ __Block_byref_object_copy_.2513
++ __Block_byref_object_copy_.2868
++ __Block_byref_object_copy_.3830
++ __Block_byref_object_copy_.444
++ __Block_byref_object_copy_.4956
++ __Block_byref_object_copy_.5406
++ __Block_byref_object_copy_.5935
++ __Block_byref_object_copy_.6105
++ __Block_byref_object_copy_.6591
++ __Block_byref_object_copy_.6979
++ __Block_byref_object_copy_.7132
++ __Block_byref_object_copy_.7577
++ __Block_byref_object_copy_.7874
++ __Block_byref_object_copy_.798
++ __Block_byref_object_copy_.8026
++ __Block_byref_object_copy_.8942
++ __Block_byref_object_copy_.9249
++ __Block_byref_object_copy_.95
++ __Block_byref_object_copy_.9566
++ __Block_byref_object_copy_.97
++ __Block_byref_object_copy_.9952
++ __Block_byref_object_dispose_.10047
++ __Block_byref_object_dispose_.10707
++ __Block_byref_object_dispose_.108
++ __Block_byref_object_dispose_.11163
++ __Block_byref_object_dispose_.11564
++ __Block_byref_object_dispose_.12021
++ __Block_byref_object_dispose_.12056
++ __Block_byref_object_dispose_.12865
++ __Block_byref_object_dispose_.1450
++ __Block_byref_object_dispose_.14517
++ __Block_byref_object_dispose_.14908
++ __Block_byref_object_dispose_.1613
++ __Block_byref_object_dispose_.16244
++ __Block_byref_object_dispose_.16354
++ __Block_byref_object_dispose_.16547
++ __Block_byref_object_dispose_.17030
++ __Block_byref_object_dispose_.1802
++ __Block_byref_object_dispose_.18369
++ __Block_byref_object_dispose_.18430
++ __Block_byref_object_dispose_.18515
++ __Block_byref_object_dispose_.19130
++ __Block_byref_object_dispose_.19598
++ __Block_byref_object_dispose_.19635
++ __Block_byref_object_dispose_.20075
++ __Block_byref_object_dispose_.20615
++ __Block_byref_object_dispose_.2153
++ __Block_byref_object_dispose_.21764
++ __Block_byref_object_dispose_.21895
++ __Block_byref_object_dispose_.22062
++ __Block_byref_object_dispose_.22122
++ __Block_byref_object_dispose_.22376
++ __Block_byref_object_dispose_.22633
++ __Block_byref_object_dispose_.2421
++ __Block_byref_object_dispose_.2514
++ __Block_byref_object_dispose_.2869
++ __Block_byref_object_dispose_.3831
++ __Block_byref_object_dispose_.445
++ __Block_byref_object_dispose_.4957
++ __Block_byref_object_dispose_.5407
++ __Block_byref_object_dispose_.5936
++ __Block_byref_object_dispose_.6106
++ __Block_byref_object_dispose_.6592
++ __Block_byref_object_dispose_.6980
++ __Block_byref_object_dispose_.7133
++ __Block_byref_object_dispose_.7578
++ __Block_byref_object_dispose_.7875
++ __Block_byref_object_dispose_.799
++ __Block_byref_object_dispose_.8027
++ __Block_byref_object_dispose_.8943
++ __Block_byref_object_dispose_.9250
++ __Block_byref_object_dispose_.9567
++ __Block_byref_object_dispose_.96
++ __Block_byref_object_dispose_.98
++ __Block_byref_object_dispose_.9953
++ __OBJC_$_CLASS_METHODS_TITrialMonitor
++ __OBJC_$_INSTANCE_METHODS_TITrialMonitor
++ __OBJC_$_INSTANCE_VARIABLES_TITrialMonitor
++ __OBJC_CLASS_RO_$_TITrialMonitor
++ __OBJC_METACLASS_RO_$_TITrialMonitor
++ ___22-[TITrialMonitor init]_block_invoke
++ ___32+[TITrialMonitor sharedInstance]_block_invoke
++ ___TITrialMonitorOSLogFacility_block_invoke
++ ___block_descriptor_104_a8_32s40s48s56r64w72c16_ZTSN2KB6StringE_e149_v44?0"TIAutocorrectionList"8{basic_string<char, std::char_traits<char>, std::allocator<char>>={?=(__rep={__short=[23c]b7b1}{__long=*Qb63b1})}}16B40l
++ ___block_descriptor_40_8_32w_e38_v16?0"<TRINamespaceUpdateProtocol>"8l
++ ___copy_helper_block_8_32w
++ ___destroy_helper_block_8_32w
++ __block_descriptor_tmp.10.16725
++ __block_descriptor_tmp.10.18378
++ __block_descriptor_tmp.11.11214
++ __block_descriptor_tmp.11.11562
++ __block_descriptor_tmp.11.18382
++ __block_descriptor_tmp.11144
++ __block_descriptor_tmp.11164
++ __block_descriptor_tmp.11468
++ __block_descriptor_tmp.11491
++ __block_descriptor_tmp.12385
++ __block_descriptor_tmp.13.11488
++ __block_descriptor_tmp.13.16720
++ __block_descriptor_tmp.13023
++ __block_descriptor_tmp.14.16697
++ __block_descriptor_tmp.14518
++ __block_descriptor_tmp.14548
++ __block_descriptor_tmp.15174
++ __block_descriptor_tmp.16269
++ __block_descriptor_tmp.16355
++ __block_descriptor_tmp.16705
++ __block_descriptor_tmp.17301
++ __block_descriptor_tmp.18374
++ __block_descriptor_tmp.18394
++ __block_descriptor_tmp.19636
++ __block_descriptor_tmp.2.14524
++ __block_descriptor_tmp.2.14560
++ __block_descriptor_tmp.2.16245
++ __block_descriptor_tmp.2.16709
++ __block_descriptor_tmp.2.17302
++ __block_descriptor_tmp.2.18370
++ __block_descriptor_tmp.20.11481
++ __block_descriptor_tmp.20.11569
++ __block_descriptor_tmp.20.16695
++ __block_descriptor_tmp.20076
++ __block_descriptor_tmp.22413
++ __block_descriptor_tmp.22634
++ __block_descriptor_tmp.23.16700
++ __block_descriptor_tmp.28.11479
++ __block_descriptor_tmp.3.11568
++ __block_descriptor_tmp.3.9954
++ __block_descriptor_tmp.3300
++ __block_descriptor_tmp.4.11490
++ __block_descriptor_tmp.4732
++ __block_descriptor_tmp.4958
++ __block_descriptor_tmp.5.16248
++ __block_descriptor_tmp.5.16714
++ __block_descriptor_tmp.5.17317
++ __block_descriptor_tmp.5.4731
++ __block_descriptor_tmp.5063
++ __block_descriptor_tmp.5823
++ __block_descriptor_tmp.6.11200
++ __block_descriptor_tmp.6.3306
++ __block_descriptor_tmp.6.5824
++ __block_descriptor_tmp.7.4704
++ __block_descriptor_tmp.7.9944
++ __block_descriptor_tmp.7570
++ __block_descriptor_tmp.8.11556
++ __block_descriptor_tmp.8.16717
++ __block_descriptor_tmp.9.14522
++ __block_descriptor_tmp.9295
++ __block_descriptor_tmp.9950
++ __block_literal_global.10856
++ __block_literal_global.11173
++ __block_literal_global.1136
++ __block_literal_global.11459
++ __block_literal_global.11464
++ __block_literal_global.12121
++ __block_literal_global.12383
++ __block_literal_global.12576
++ __block_literal_global.12959
++ __block_literal_global.13.15619
++ __block_literal_global.13021
++ __block_literal_global.132
++ __block_literal_global.13986
++ __block_literal_global.14187
++ __block_literal_global.14558
++ __block_literal_global.14637
++ __block_literal_global.14724
++ __block_literal_global.15300
++ __block_literal_global.15456
++ __block_literal_global.15634
++ __block_literal_global.158.5953
++ __block_literal_global.16246
++ __block_literal_global.16291
++ __block_literal_global.16309
++ __block_literal_global.1659
++ __block_literal_global.16630
++ __block_literal_global.16703
++ __block_literal_global.16870
++ __block_literal_global.17520
++ __block_literal_global.17600
++ __block_literal_global.17913
++ __block_literal_global.18.13973
++ __block_literal_global.18.15614
++ __block_literal_global.18021
++ __block_literal_global.18392
++ __block_literal_global.18422
++ __block_literal_global.19144
++ __block_literal_global.1935
++ __block_literal_global.19446
++ __block_literal_global.20028
++ __block_literal_global.20194
++ __block_literal_global.20548
++ __block_literal_global.2082
++ __block_literal_global.218.12917
++ __block_literal_global.21924
++ __block_literal_global.22147
++ __block_literal_global.22198
++ __block_literal_global.22255
++ __block_literal_global.22365
++ __block_literal_global.22411
++ __block_literal_global.2256
++ __block_literal_global.24.11482
++ __block_literal_global.2454
++ __block_literal_global.2565
++ __block_literal_global.3.15629
++ __block_literal_global.3.7014
++ __block_literal_global.31.15262
++ __block_literal_global.323.4242
++ __block_literal_global.3282
++ __block_literal_global.3380
++ __block_literal_global.3400
++ __block_literal_global.3621
++ __block_literal_global.3702
++ __block_literal_global.3718
++ __block_literal_global.3860
++ __block_literal_global.3975
++ __block_literal_global.4250
++ __block_literal_global.46.22269
++ __block_literal_global.4650
++ __block_literal_global.48.22272
++ __block_literal_global.5061
++ __block_literal_global.5654
++ __block_literal_global.5783
++ __block_literal_global.5952
++ __block_literal_global.61.22289
++ __block_literal_global.6247
++ __block_literal_global.6723
++ __block_literal_global.7017
++ __block_literal_global.704
++ __block_literal_global.7231
++ __block_literal_global.7371
++ __block_literal_global.7988
++ __block_literal_global.8.15624
++ __block_literal_global.82.22310
++ __block_literal_global.8482
++ __block_literal_global.85.22315
++ __block_literal_global.85.6975
++ __block_literal_global.86.18075
++ __block_literal_global.88.22320
++ __block_literal_global.9253
++ __block_literal_global.9626
++ __testingInstance.20198
++ __testingInstance.22144
++ __testingInstance.3385
++ __testingInstance.6249
++ __testingInstance.6763
++ __testingInstance.7234
++ _objc_msgSend$addUpdateHandlerForNamespaceName:usingBlock:
++ _objc_msgSend$booleanValue
++ _objc_msgSend$client
++ _objc_msgSend$inputManagerHint
++ _objc_msgSend$levelForFactor:withNamespaceName:
++ _objc_msgSend$refresh
++ _objc_msgSend$updateValueForFactor:
++ _objc_msgSend$updateValues
++ sharedInstance.onceToken.11458
++ sharedInstance.onceToken.12958
++ sharedInstance.onceToken.4848
++ sharedInstance.onceToken.8481
++ sharedInstance.result
++ singletonInstance.onceToken.13985
++ singletonInstance.onceToken.17912
++ singletonInstance.onceToken.20193
++ singletonInstance.onceToken.22146
++ singletonInstance.onceToken.6246
++ singletonInstance.onceToken.7230
++ singletonInstance.singleton.17914
++ singletonInstance.singletonInstance.13987
++ singletonInstance.singletonInstance.20195
++ singletonInstance.singletonInstance.22148
++ singletonInstance.singletonInstance.7232
+- +[TIAppAutofillManager isSuggestingStrongPasswordsAvailable]
+- _OBJC_$_PROP_LIST_TITrialManager.133
+- _ZL13kTITokenIDUNK.11135
+- _ZL13kTITokenIDUNK.11283
+- _ZL13kTITokenIDUNK.11428
+- _ZL13kTITokenIDUNK.11521
+- _ZL13kTITokenIDUNK.19572
+- _ZL13kTITokenIDUNK.22605
+- _ZL17__testingInstance.14685
+- _ZN2KBL26k_invalid_likelihood_valueE.10179
+- _ZN2KBL26k_invalid_likelihood_valueE.10208
+- _ZN2KBL26k_invalid_likelihood_valueE.10916
+- _ZN2KBL26k_invalid_likelihood_valueE.11112
+- _ZN2KBL26k_invalid_likelihood_valueE.11172
+- _ZN2KBL26k_invalid_likelihood_valueE.11539
+- _ZN2KBL26k_invalid_likelihood_valueE.11765
+- _ZN2KBL26k_invalid_likelihood_valueE.11985
+- _ZN2KBL26k_invalid_likelihood_valueE.1205
+- _ZN2KBL26k_invalid_likelihood_valueE.12543
+- _ZN2KBL26k_invalid_likelihood_valueE.14587
+- _ZN2KBL26k_invalid_likelihood_valueE.14914
+- _ZN2KBL26k_invalid_likelihood_valueE.15010
+- _ZN2KBL26k_invalid_likelihood_valueE.15015
+- _ZN2KBL26k_invalid_likelihood_valueE.1642
+- _ZN2KBL26k_invalid_likelihood_valueE.16643
+- _ZN2KBL26k_invalid_likelihood_valueE.16886
+- _ZN2KBL26k_invalid_likelihood_valueE.17199
+- _ZN2KBL26k_invalid_likelihood_valueE.17272
+- _ZN2KBL26k_invalid_likelihood_valueE.17337
+- _ZN2KBL26k_invalid_likelihood_valueE.17346
+- _ZN2KBL26k_invalid_likelihood_valueE.18042
+- _ZN2KBL26k_invalid_likelihood_valueE.19573
+- _ZN2KBL26k_invalid_likelihood_valueE.19605
+- _ZN2KBL26k_invalid_likelihood_valueE.2496
+- _ZN2KBL26k_invalid_likelihood_valueE.2935
+- _ZN2KBL26k_invalid_likelihood_valueE.3288
+- _ZN2KBL26k_invalid_likelihood_valueE.3325
+- _ZN2KBL26k_invalid_likelihood_valueE.3540
+- _ZN2KBL26k_invalid_likelihood_valueE.3643
+- _ZN2KBL26k_invalid_likelihood_valueE.4141
+- _ZN2KBL26k_invalid_likelihood_valueE.4237
+- _ZN2KBL26k_invalid_likelihood_valueE.4535
+- _ZN2KBL26k_invalid_likelihood_valueE.4659
+- _ZN2KBL26k_invalid_likelihood_valueE.4663
+- _ZN2KBL26k_invalid_likelihood_valueE.4744
+- _ZN2KBL26k_invalid_likelihood_valueE.4944
+- _ZN2KBL26k_invalid_likelihood_valueE.5046
+- _ZN2KBL26k_invalid_likelihood_valueE.5798
+- _ZN2KBL26k_invalid_likelihood_valueE.6986
+- _ZN2KBL26k_invalid_likelihood_valueE.809
+- _ZN2KBL26k_invalid_likelihood_valueE.9267
+- _ZN2KBL26k_invalid_likelihood_valueE.9344
+- _ZN2KBL26k_invalid_likelihood_valueE.9933
+- __63-[TIKeyboardInputManager_mul handleCandidateAutocapitalization]_block_invoke.40
+- __65-[TIKeyboardInputManager_mul updateLanguageModelForKeyboardState]_block_invoke.113
+- __89-[TIKeyboardInputManager_mul updateAutocorrectionListGivenOutdatedInput:andUpdatedInput:]_block_invoke.23
+- __Block_byref_object_copy_.10008
+- __Block_byref_object_copy_.104
+- __Block_byref_object_copy_.10668
+- __Block_byref_object_copy_.11123
+- __Block_byref_object_copy_.11524
+- __Block_byref_object_copy_.11980
+- __Block_byref_object_copy_.12015
+- __Block_byref_object_copy_.12822
+- __Block_byref_object_copy_.14474
+- __Block_byref_object_copy_.1456
+- __Block_byref_object_copy_.14865
+- __Block_byref_object_copy_.1620
+- __Block_byref_object_copy_.16205
+- __Block_byref_object_copy_.16314
+- __Block_byref_object_copy_.16507
+- __Block_byref_object_copy_.16991
+- __Block_byref_object_copy_.1807
+- __Block_byref_object_copy_.18331
+- __Block_byref_object_copy_.18392
+- __Block_byref_object_copy_.18477
+- __Block_byref_object_copy_.19094
+- __Block_byref_object_copy_.19559
+- __Block_byref_object_copy_.19596
+- __Block_byref_object_copy_.20036
+- __Block_byref_object_copy_.20576
+- __Block_byref_object_copy_.2158
+- __Block_byref_object_copy_.21724
+- __Block_byref_object_copy_.21855
+- __Block_byref_object_copy_.22022
+- __Block_byref_object_copy_.22082
+- __Block_byref_object_copy_.22331
+- __Block_byref_object_copy_.22588
+- __Block_byref_object_copy_.2426
+- __Block_byref_object_copy_.2515
+- __Block_byref_object_copy_.2869
+- __Block_byref_object_copy_.3833
+- __Block_byref_object_copy_.454
+- __Block_byref_object_copy_.4922
+- __Block_byref_object_copy_.5372
+- __Block_byref_object_copy_.5901
+- __Block_byref_object_copy_.6069
+- __Block_byref_object_copy_.6554
+- __Block_byref_object_copy_.6944
+- __Block_byref_object_copy_.7094
+- __Block_byref_object_copy_.7540
+- __Block_byref_object_copy_.7836
+- __Block_byref_object_copy_.7987
+- __Block_byref_object_copy_.807
+- __Block_byref_object_copy_.8904
+- __Block_byref_object_copy_.92
+- __Block_byref_object_copy_.9211
+- __Block_byref_object_copy_.94
+- __Block_byref_object_copy_.9527
+- __Block_byref_object_copy_.9914
+- __Block_byref_object_dispose_.10009
+- __Block_byref_object_dispose_.105
+- __Block_byref_object_dispose_.10669
+- __Block_byref_object_dispose_.11124
+- __Block_byref_object_dispose_.11525
+- __Block_byref_object_dispose_.11981
+- __Block_byref_object_dispose_.12016
+- __Block_byref_object_dispose_.12823
+- __Block_byref_object_dispose_.14475
+- __Block_byref_object_dispose_.1457
+- __Block_byref_object_dispose_.14866
+- __Block_byref_object_dispose_.16206
+- __Block_byref_object_dispose_.1621
+- __Block_byref_object_dispose_.16315
+- __Block_byref_object_dispose_.16508
+- __Block_byref_object_dispose_.16992
+- __Block_byref_object_dispose_.1808
+- __Block_byref_object_dispose_.18332
+- __Block_byref_object_dispose_.18393
+- __Block_byref_object_dispose_.18478
+- __Block_byref_object_dispose_.19095
+- __Block_byref_object_dispose_.19560
+- __Block_byref_object_dispose_.19597
+- __Block_byref_object_dispose_.20037
+- __Block_byref_object_dispose_.20577
+- __Block_byref_object_dispose_.2159
+- __Block_byref_object_dispose_.21725
+- __Block_byref_object_dispose_.21856
+- __Block_byref_object_dispose_.22023
+- __Block_byref_object_dispose_.22083
+- __Block_byref_object_dispose_.22332
+- __Block_byref_object_dispose_.22589
+- __Block_byref_object_dispose_.2427
+- __Block_byref_object_dispose_.2516
+- __Block_byref_object_dispose_.2870
+- __Block_byref_object_dispose_.3834
+- __Block_byref_object_dispose_.455
+- __Block_byref_object_dispose_.4923
+- __Block_byref_object_dispose_.5373
+- __Block_byref_object_dispose_.5902
+- __Block_byref_object_dispose_.6070
+- __Block_byref_object_dispose_.6555
+- __Block_byref_object_dispose_.6945
+- __Block_byref_object_dispose_.7095
+- __Block_byref_object_dispose_.7541
+- __Block_byref_object_dispose_.7837
+- __Block_byref_object_dispose_.7988
+- __Block_byref_object_dispose_.808
+- __Block_byref_object_dispose_.8905
+- __Block_byref_object_dispose_.9212
+- __Block_byref_object_dispose_.93
+- __Block_byref_object_dispose_.95
+- __Block_byref_object_dispose_.9528
+- __Block_byref_object_dispose_.9915
+- ___block_descriptor_104_a8_32s40s48s56r64w72c16_ZTSN2KB6StringE_e145_v44?0"TIAutocorrectionList"8{basic_string<char, std::char_traits<char>, std::allocator<char>>=(__rep={__short=[23c]b7b1}{__long=*Qb63b1})}16B40l
+- __block_descriptor_tmp.10.16687
+- __block_descriptor_tmp.10.18341
+- __block_descriptor_tmp.11.11175
+- __block_descriptor_tmp.11.11523
+- __block_descriptor_tmp.11.18345
+- __block_descriptor_tmp.11105
+- __block_descriptor_tmp.11125
+- __block_descriptor_tmp.11429
+- __block_descriptor_tmp.11452
+- __block_descriptor_tmp.12344
+- __block_descriptor_tmp.12981
+- __block_descriptor_tmp.13.11449
+- __block_descriptor_tmp.13.16682
+- __block_descriptor_tmp.14.16659
+- __block_descriptor_tmp.14476
+- __block_descriptor_tmp.14506
+- __block_descriptor_tmp.15132
+- __block_descriptor_tmp.16231
+- __block_descriptor_tmp.16316
+- __block_descriptor_tmp.16667
+- __block_descriptor_tmp.17263
+- __block_descriptor_tmp.18337
+- __block_descriptor_tmp.18357
+- __block_descriptor_tmp.19598
+- __block_descriptor_tmp.2.14482
+- __block_descriptor_tmp.2.14518
+- __block_descriptor_tmp.2.16207
+- __block_descriptor_tmp.2.16671
+- __block_descriptor_tmp.2.17264
+- __block_descriptor_tmp.2.18333
+- __block_descriptor_tmp.20.11442
+- __block_descriptor_tmp.20.11530
+- __block_descriptor_tmp.20.16657
+- __block_descriptor_tmp.20038
+- __block_descriptor_tmp.22369
+- __block_descriptor_tmp.22590
+- __block_descriptor_tmp.23.16662
+- __block_descriptor_tmp.28.11440
+- __block_descriptor_tmp.3.11529
+- __block_descriptor_tmp.3.9916
+- __block_descriptor_tmp.3298
+- __block_descriptor_tmp.4.11451
+- __block_descriptor_tmp.4735
+- __block_descriptor_tmp.4924
+- __block_descriptor_tmp.5.16210
+- __block_descriptor_tmp.5.16676
+- __block_descriptor_tmp.5.17279
+- __block_descriptor_tmp.5.4734
+- __block_descriptor_tmp.5029
+- __block_descriptor_tmp.5789
+- __block_descriptor_tmp.6.11161
+- __block_descriptor_tmp.6.3304
+- __block_descriptor_tmp.6.5790
+- __block_descriptor_tmp.7.4707
+- __block_descriptor_tmp.7.9906
+- __block_descriptor_tmp.7533
+- __block_descriptor_tmp.8.11517
+- __block_descriptor_tmp.8.16679
+- __block_descriptor_tmp.9.14480
+- __block_descriptor_tmp.9257
+- __block_descriptor_tmp.9912
+- __block_literal_global.10818
+- __block_literal_global.11134
+- __block_literal_global.11420
+- __block_literal_global.11425
+- __block_literal_global.1143
+- __block_literal_global.12081
+- __block_literal_global.12342
+- __block_literal_global.12536
+- __block_literal_global.12917
+- __block_literal_global.12979
+- __block_literal_global.13.15580
+- __block_literal_global.134
+- __block_literal_global.13944
+- __block_literal_global.14145
+- __block_literal_global.14516
+- __block_literal_global.14595
+- __block_literal_global.14682
+- __block_literal_global.15258
+- __block_literal_global.15417
+- __block_literal_global.15595
+- __block_literal_global.158.5919
+- __block_literal_global.16208
+- __block_literal_global.16253
+- __block_literal_global.16270
+- __block_literal_global.16592
+- __block_literal_global.1665
+- __block_literal_global.16665
+- __block_literal_global.16832
+- __block_literal_global.17482
+- __block_literal_global.17562
+- __block_literal_global.17875
+- __block_literal_global.17983
+- __block_literal_global.18.13931
+- __block_literal_global.18.15575
+- __block_literal_global.18355
+- __block_literal_global.18385
+- __block_literal_global.19109
+- __block_literal_global.19408
+- __block_literal_global.1941
+- __block_literal_global.19990
+- __block_literal_global.20156
+- __block_literal_global.20510
+- __block_literal_global.2088
+- __block_literal_global.218.12875
+- __block_literal_global.21885
+- __block_literal_global.22108
+- __block_literal_global.22159
+- __block_literal_global.22216
+- __block_literal_global.22321
+- __block_literal_global.22367
+- __block_literal_global.2262
+- __block_literal_global.24.11443
+- __block_literal_global.2460
+- __block_literal_global.2567
+- __block_literal_global.3.15590
+- __block_literal_global.3.6979
+- __block_literal_global.31.15220
+- __block_literal_global.323.4245
+- __block_literal_global.3280
+- __block_literal_global.3378
+- __block_literal_global.3398
+- __block_literal_global.3622
+- __block_literal_global.3704
+- __block_literal_global.3720
+- __block_literal_global.3862
+- __block_literal_global.3978
+- __block_literal_global.4253
+- __block_literal_global.46.22230
+- __block_literal_global.4653
+- __block_literal_global.48.22233
+- __block_literal_global.5027
+- __block_literal_global.5620
+- __block_literal_global.5749
+- __block_literal_global.5918
+- __block_literal_global.61.22250
+- __block_literal_global.6210
+- __block_literal_global.6686
+- __block_literal_global.6982
+- __block_literal_global.713
+- __block_literal_global.7194
+- __block_literal_global.7334
+- __block_literal_global.7949
+- __block_literal_global.8.15585
+- __block_literal_global.82.15412
+- __block_literal_global.82.22271
+- __block_literal_global.8444
+- __block_literal_global.85.22276
+- __block_literal_global.86.18037
+- __block_literal_global.9215
+- __block_literal_global.9587
+- __testingInstance.20160
+- __testingInstance.22105
+- __testingInstance.3383
+- __testingInstance.6212
+- __testingInstance.6730
+- __testingInstance.7197
+- sharedInstance.onceToken.11419
+- sharedInstance.onceToken.12916
+- sharedInstance.onceToken.8443
+- singletonInstance.onceToken.13943
+- singletonInstance.onceToken.17874
+- singletonInstance.onceToken.20155
+- singletonInstance.onceToken.22107
+- singletonInstance.onceToken.6209
+- singletonInstance.onceToken.7193
+- singletonInstance.singleton.17876
+- singletonInstance.singletonInstance.13945
+- singletonInstance.singletonInstance.20157
+- singletonInstance.singletonInstance.22109
+- singletonInstance.singletonInstance.7195
+
+```

@@ -1,0 +1,696 @@
+## PencilKit
+
+> `/System/iOSSupport/System/Library/Frameworks/PencilKit.framework/Versions/A/PencilKit`
+
+```diff
+
+-567.0.0.0.0
+-  __TEXT.__text: 0x2e8ca4
++577.0.0.0.0
++  __TEXT.__text: 0x2eb508
+   __TEXT.__auth_stubs: 0x3080
+-  __TEXT.__objc_methlist: 0x2bc14
+-  __TEXT.__const: 0x7058
++  __TEXT.__objc_methlist: 0x2bdd4
++  __TEXT.__const: 0x7458
+   __TEXT.__dlopen_cstrs: 0x351
+-  __TEXT.__cstring: 0xc3c7
+-  __TEXT.__constg_swiftt: 0xf80
+-  __TEXT.__swift5_typeref: 0x12d0
++  __TEXT.__cstring: 0xc3e1
++  __TEXT.__constg_swiftt: 0xf88
++  __TEXT.__swift5_typeref: 0x12f2
+   __TEXT.__swift5_builtin: 0xc8
+   __TEXT.__swift5_reflstr: 0xdf2
+   __TEXT.__swift5_fieldmd: 0x12f8
+   __TEXT.__swift5_assocty: 0x4b0
+   __TEXT.__swift5_proto: 0x308
+   __TEXT.__swift5_types: 0x148
+-  __TEXT.__swift5_capture: 0x59c
+-  __TEXT.__swift_as_entry: 0xc0
++  __TEXT.__swift5_capture: 0x5bc
++  __TEXT.__swift_as_entry: 0xc8
+   __TEXT.__swift_as_ret: 0x94
+-  __TEXT.__oslogstring: 0xb80d
++  __TEXT.__oslogstring: 0xb992
+   __TEXT.__swift5_protos: 0x8
+   __TEXT.__swift5_mpenum: 0x8
+-  __TEXT.__gcc_except_tab: 0x23918
++  __TEXT.__gcc_except_tab: 0x239d4
+   __TEXT.__ustring: 0x21a
+-  __TEXT.__unwind_info: 0xf7f8
+-  __TEXT.__eh_frame: 0x2758
+-  __TEXT.__objc_classname: 0x4a72
+-  __TEXT.__objc_methname: 0x77670
+-  __TEXT.__objc_methtype: 0x1a94e
+-  __TEXT.__objc_stubs: 0x48100
+-  __DATA_CONST.__got: 0x1d10
++  __TEXT.__unwind_info: 0xf8a8
++  __TEXT.__eh_frame: 0x2828
++  __TEXT.__objc_classname: 0x4a91
++  __TEXT.__objc_methname: 0x77b43
++  __TEXT.__objc_methtype: 0x1a9b6
++  __TEXT.__objc_stubs: 0x483e0
++  __DATA_CONST.__got: 0x1d20
+   __DATA_CONST.__const: 0x6340
+-  __DATA_CONST.__objc_classlist: 0xf40
++  __DATA_CONST.__objc_classlist: 0xf48
+   __DATA_CONST.__objc_catlist: 0x88
+   __DATA_CONST.__objc_protolist: 0x710
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x16a90
++  __DATA_CONST.__objc_selrefs: 0x16b80
+   __DATA_CONST.__objc_protorefs: 0xf0
+-  __DATA_CONST.__objc_superrefs: 0xbd8
++  __DATA_CONST.__objc_superrefs: 0xbe0
+   __DATA_CONST.__objc_arraydata: 0x818
+   __AUTH_CONST.__auth_got: 0x1858
+   __AUTH_CONST.__auth_ptr: 0x5f8
+-  __AUTH_CONST.__const: 0x68c8
+-  __AUTH_CONST.__cfstring: 0xd1e0
+-  __AUTH_CONST.__objc_const: 0x42ff8
++  __AUTH_CONST.__const: 0x6910
++  __AUTH_CONST.__cfstring: 0xd200
++  __AUTH_CONST.__objc_const: 0x431b0
+   __AUTH_CONST.__objc_intobj: 0x8a0
+   __AUTH_CONST.__objc_arrayobj: 0x600
+   __AUTH_CONST.__objc_doubleobj: 0xd0
+   __AUTH_CONST.__objc_dictobj: 0x3c0
+-  __AUTH.__objc_data: 0x8988
++  __AUTH.__objc_data: 0x89e0
+   __AUTH.__data: 0x768
+-  __DATA.__objc_ivar: 0x246c
+-  __DATA.__data: 0x5b00
++  __DATA.__objc_ivar: 0x2470
++  __DATA.__data: 0x5b28
+   __DATA.__bss: 0x5e58
+   __DATA.__common: 0xe0
+-  __DATA_DIRTY.__objc_ivar: 0x1044
++  __DATA_DIRTY.__objc_ivar: 0x1054
+   __DATA_DIRTY.__objc_data: 0x15e0
+   __DATA_DIRTY.__data: 0x8
+-  __DATA_DIRTY.__bss: 0x690
++  __DATA_DIRTY.__bss: 0x698
+   __DATA_DIRTY.__common: 0x20
+   - /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+   - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+
+   - /System/Library/PrivateFrameworks/Calculate.framework/Versions/A/Calculate
+   - /System/Library/PrivateFrameworks/CoreAnalytics.framework/Versions/A/CoreAnalytics
+   - /System/Library/PrivateFrameworks/CoreHandwriting.framework/Versions/A/CoreHandwriting
++  - /System/Library/PrivateFrameworks/InternationalSupport.framework/Versions/A/InternationalSupport
+   - /System/Library/PrivateFrameworks/OnBoardingKit.framework/Versions/A/OnBoardingKit
+   - /System/Library/PrivateFrameworks/ProtocolBuffer.framework/Versions/A/ProtocolBuffer
+   - /System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: A54A8880-22DD-377D-983B-D85B89A221D2
+-  Functions: 17804
+-  Symbols:   41781
++  UUID: AA4E1540-3B0E-31B1-B3D2-07F75B438C68
++  Functions: 17853
++  Symbols:   41975
+   CStrings:  0
+ 
+Symbols:
++ -[PKAutoRefineTask isInvalidatedGivenDrawing:autoRefineController:currentStrokes:inStrokesToReplace:lineDrawing:strokeGroups:outStrokeGroupsToReplace:outStrokesToPreserve:]
++ -[PKAutoRefineTask strokesAnimationCompletedWithSuccess:]
++ -[PKAutoRefineTask strokesAnimationStarted]
++ -[PKAutoRefineTaskCoordinator setUserInteractionDelay:]
++ -[PKAutoRefineTaskCoordinator userInteractionDelay]
++ -[PKDrawingPaletteView setInterItemToolsSpacingInCompactSize:shouldNotify:]
++ -[PKObserverGestureRecognizer .cxx_destruct]
++ -[PKObserverGestureRecognizer canBePreventedByGestureRecognizer:]
++ -[PKObserverGestureRecognizer canPreventGestureRecognizer:]
++ -[PKObserverGestureRecognizer eventHandler]
++ -[PKObserverGestureRecognizer initWithTarget:action:]
++ -[PKObserverGestureRecognizer setEventHandler:]
++ -[PKObserverGestureRecognizer shouldBeRequiredToFailByGestureRecognizer:]
++ -[PKObserverGestureRecognizer shouldRequireFailureOfGestureRecognizer:]
++ -[PKObserverGestureRecognizer touchesBegan:withEvent:]
++ -[PKObserverGestureRecognizer touchesCancelled:withEvent:]
++ -[PKObserverGestureRecognizer touchesEnded:withEvent:]
++ -[PKObserverGestureRecognizer touchesMoved:withEvent:]
++ -[PKPaletteColorPickerView selectedColorAlpha]
++ -[PKPaletteColorPickerView setSelectedColorAlpha:]
++ -[PKPaletteHostView avoidanceEdgeForPaletteVisualState:]
++ -[PKPaletteHostView menuAvoidanceAssertion]
++ -[PKPaletteHostView setMenuAvoidanceAssertion:]
++ -[PKPaletteToolPickerAndColorPickerView layoutSubviews]
++ -[PKPaletteView _wantsGlassBackground]
++ -[PKSelectionGlowRenderer _widthForStroke:withDrawingScale:]
++ -[PKStrokeGenerator _alwaysUseRollAngleForFountainPen]
++ -[PKTextEffectsWindowObserver dealloc]
++ -[PKTextEffectsWindowObserver observeValueForKeyPath:ofObject:change:context:]
++ -[PKTiledView _recentStrokesForAutoRefine]
++ -[PKTiledView _trimRecentStrokes]
++ -[PKTiledView _updateTimestampForLatestUserInteraction]
++ -[PKTiledView externalAutoRefineTaskCoordinator]
++ -[PKTiledView setExternalAutoRefineTaskCoordinator:]
++ -[PKToolPickerPaletteViewDelegateProxy paletteViewDidChangeInterItemToolsSpacingInCompactSize:]
++ -[UIView(PKAdditions) _pk_hide]
++ -[UIView(PKAdditions) _pk_show]
++ GCC_except_table234
++ GCC_except_table251
++ GCC_except_table252
++ GCC_except_table257
++ GCC_except_table265
++ GCC_except_table270
++ GCC_except_table271
++ GCC_except_table278
++ GCC_except_table286
++ GCC_except_table287
++ GCC_except_table293
++ GCC_except_table294
++ GCC_except_table295
++ GCC_except_table302
++ GCC_except_table306
++ GCC_except_table307
++ GCC_except_table312
++ GCC_except_table314
++ GCC_except_table319
++ GCC_except_table320
++ GCC_except_table321
++ GCC_except_table328
++ GCC_except_table332
++ GCC_except_table336
++ GCC_except_table337
++ GCC_except_table343
++ GCC_except_table344
++ GCC_except_table345
++ GCC_except_table351
++ GCC_except_table352
++ GCC_except_table353
++ GCC_except_table470
++ OBJC_IVAR_$_PKAutoRefineTaskCoordinator._userInteractionDelay
++ OBJC_IVAR_$_PKObserverGestureRecognizer._eventHandler
++ OBJC_IVAR_$_PKTiledView._timestampForLatestUserInteraction
++ _$s10Foundation4UUIDVSgMR
++ _$s10Foundation4UUIDVSgMd
++ _$s9PencilKit13PKRefineMorphV8GridMeshV_AEtMR
++ _$s9PencilKit13PKRefineMorphV8GridMeshV_AEtMd
++ _$s9PencilKit16DecodableDefaultVy12CoreGraphics7CGFloatVGMR
++ _$s9PencilKit16DecodableDefaultVy12CoreGraphics7CGFloatVGMd
++ _$s9PencilKit16DecodableDefaultVyAA11InkFunctionV4MathOGMR
++ _$s9PencilKit16DecodableDefaultVyAA11InkFunctionV4MathOGMd
++ _$s9PencilKit16DecodableDefaultVySbGMR
++ _$s9PencilKit16DecodableDefaultVySbGMd
++ _$s9PencilKit16DecodableDefaultVySiGMR
++ _$s9PencilKit16DecodableDefaultVySiGMd
++ _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFyyYacfU_
++ _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFyyYacfU_TA
++ _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFyyYacfU_TATQ0_
++ _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFyyYacfU_TATu
++ _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFyyYacfU_TY0_
++ _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFyyYacfU_TY1_
++ _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFyyYacfU_TY2_
++ _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFyyYacfU_TY3_
++ _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFyyYacfU_TY4_
++ _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFyyYacfU_TY5_
++ _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFyyYacfU_TY6_
++ _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFyyYacfU_Tu
++ _$s9PencilKit21RecognitionControllerC24removeAsRefinableStrokesyySayAA8PKStrokeVGYaF
++ _$s9PencilKit21RecognitionControllerC24removeAsRefinableStrokesyySayAA8PKStrokeVGYaFTY0_
++ _$s9PencilKit21RecognitionControllerC24removeAsRefinableStrokesyySayAA8PKStrokeVGYaFTY1_
++ _$s9PencilKit21RecognitionControllerC24removeAsRefinableStrokesyySayAA8PKStrokeVGYaFTY2_
++ _$s9PencilKit21RecognitionControllerC24removeAsRefinableStrokesyySayAA8PKStrokeVGYaFTu
++ _$s9PencilKit21RecognitionControllerC33setAutoRefineUserInteractionDelayyySdF
++ _$s9PencilKit21RecognitionControllerC33setAutoRefineUserInteractionDelayyySdFytSgyYaScMYccfU_
++ _$s9PencilKit21RecognitionControllerC33setAutoRefineUserInteractionDelayyySdFytSgyYaScMYccfU_TA
++ _$s9PencilKit21RecognitionControllerC33setAutoRefineUserInteractionDelayyySdFytSgyYaScMYccfU_TATQ0_
++ _$s9PencilKit21RecognitionControllerC33setAutoRefineUserInteractionDelayyySdFytSgyYaScMYccfU_TATu
++ _$s9PencilKit21RecognitionControllerC33setAutoRefineUserInteractionDelayyySdFytSgyYaScMYccfU_TY0_
++ _$s9PencilKit21RecognitionControllerC33setAutoRefineUserInteractionDelayyySdFytSgyYaScMYccfU_Tu
++ _$s9PencilKit22InkDescriptorParticlesVSgMR
++ _$s9PencilKit22InkDescriptorParticlesVSgMd
++ _$s9PencilKit33AutoRefineTaskCoordinatorDelegate33_C07EB3BA79DD666E822D6A98FF7ECB3BLLC04autodeF13RecentStrokesySayAA8PKStrokeVGSo06PKAutodeF0CFTo
++ _$s9PencilKit6PKTool_pMR
++ _$s9PencilKit6PKTool_pMd
++ _$s9PencilKit6logger33_B496D89CD5CC0657100C97019528FEABLL2os6LoggerVvp
++ _$s9PencilKit6logger33_B496D89CD5CC0657100C97019528FEABLL_WZ
++ _$s9PencilKit6logger33_B496D89CD5CC0657100C97019528FEABLL_Wz
++ _$sSDy9PencilKit11InkBehaviorV0C8PropertyOSayAA0C8FunctionVGGMR
++ _$sSDy9PencilKit11InkBehaviorV0C8PropertyOSayAA0C8FunctionVGGMd
++ _$sSNy12CoreGraphics7CGFloatVGMR
++ _$sSNy12CoreGraphics7CGFloatVGMd
++ _$sSNy12CoreGraphics7CGFloatVGSNyxGSesSeRzrlWlTm
++ _$sSay12CoreGraphics7CGFloatVGMR
++ _$sSay12CoreGraphics7CGFloatVGMd
++ _$sSay12CoreGraphics7CGFloatV_SitGMR
++ _$sSay12CoreGraphics7CGFloatV_SitGMd
++ _$sSay8Dispatch0A13WorkItemFlagsVGMR
++ _$sSay8Dispatch0A13WorkItemFlagsVGMd
++ _$sSay9PencilKit11InkFunctionV4MathOGMR
++ _$sSay9PencilKit11InkFunctionV4MathOGMd
++ _$sSay9PencilKit11InkFunctionV5InputOGMR
++ _$sSay9PencilKit11InkFunctionV5InputOGMd
++ _$sSay9PencilKit11InkFunctionVGMR
++ _$sSay9PencilKit11InkFunctionVGMd
++ _$sSay9PencilKit22InkDescriptorParticlesV16ParticleRotationOGMR
++ _$sSay9PencilKit22InkDescriptorParticlesV16ParticleRotationOGMd
++ _$sSay9PencilKit8PKStrokeVGMR
++ _$sSay9PencilKit8PKStrokeVGMd
++ _$sSay9PencilKit8PKStrokeVGSgMR
++ _$sSay9PencilKit8PKStrokeVGSgMd
++ _$sSaySo13PKInkFunctionCGMR
++ _$sSaySo13PKInkFunctionCGMd
++ _$sSaySo18CHStrokeIdentifier_pGMR
++ _$sSaySo18CHStrokeIdentifier_pGMd
++ _$sSaySo7CGPointVGMR
++ _$sSaySo7CGPointVGMd
++ _$sScCySSs5NeverOGMR
++ _$sScCySSs5NeverOGMd
++ _$sScCySay9PencilKit8PKStrokeVGSgs5NeverOGMR
++ _$sScCySay9PencilKit8PKStrokeVGSgs5NeverOGMd
++ _$sScCySay9PencilKit8PKStrokeVGs5NeverOGMR
++ _$sScCySay9PencilKit8PKStrokeVGs5NeverOGMd
++ _$sScCySbs5NeverOGMR
++ _$sScCySbs5NeverOGMd
++ _$sScCySo18PKIndexableContentCs5NeverOGMR
++ _$sScCySo18PKIndexableContentCs5NeverOGMd
++ _$sScCyyts5NeverOGMR
++ _$sScCyyts5NeverOGMd
++ _$sScPSgMR
++ _$sScPSgMd
++ _$sScS12ContinuationV11YieldResultOy9PencilKit27RecognitionSearchControllerC0gC0V__GMR
++ _$sScS12ContinuationV11YieldResultOy9PencilKit27RecognitionSearchControllerC0gC0V__GMd
++ _$sScS12ContinuationV15BufferingPolicyOy9PencilKit27RecognitionSearchControllerC0G6ResultV__GMR
++ _$sScS12ContinuationV15BufferingPolicyOy9PencilKit27RecognitionSearchControllerC0G6ResultV__GMd
++ _$sScS12ContinuationVy9PencilKit27RecognitionSearchControllerC0E6ResultV_GMR
++ _$sScS12ContinuationVy9PencilKit27RecognitionSearchControllerC0E6ResultV_GMd
++ _$sSccySo10CGImageRefaSg_ACts5NeverOGMR
++ _$sSccySo10CGImageRefaSg_ACts5NeverOGMd
++ _$sSccySo7UIImageCSgs5NeverOGMR
++ _$sSccySo7UIImageCSgs5NeverOGMd
++ _$sSccyyts5NeverOGMR
++ _$sSccyyts5NeverOGMd
++ _$sSnySiGMR
++ _$sSnySiGMd
++ _$sSo13CIImageOptiona_yptMR
++ _$sSo13CIImageOptiona_yptMd
++ _$sSo15CIContextOptiona_yptMR
++ _$sSo15CIContextOptiona_yptMd
++ _$sSo7CGPointVABXBMR
++ _$sSo7CGPointVABXBMd
++ _$sSo8NSObjectCSgMR
++ _$sSo8NSObjectCSgMd
++ _$ss11_SetStorageCy10Foundation4UUIDVGMR
++ _$ss11_SetStorageCy10Foundation4UUIDVGMd
++ _$ss16IndexingIteratorVy9PencilKit12PKStrokePathVGMR
++ _$ss16IndexingIteratorVy9PencilKit12PKStrokePathVGMd
++ _$ss18_DictionaryStorageCy12CoreGraphics7CGFloatVSo7UIImageCGMR
++ _$ss18_DictionaryStorageCy12CoreGraphics7CGFloatVSo7UIImageCGMd
++ _$ss18_DictionaryStorageCy9PencilKit11InkBehaviorV0E8PropertyOSayAC0E8FunctionVGGMR
++ _$ss18_DictionaryStorageCy9PencilKit11InkBehaviorV0E8PropertyOSayAC0E8FunctionVGGMd
++ _$ss18_DictionaryStorageCySi12CoreGraphics7CGFloatVGMR
++ _$ss18_DictionaryStorageCySi12CoreGraphics7CGFloatVGMd
++ _$ss18_DictionaryStorageCySo13CIImageOptionaypGMR
++ _$ss18_DictionaryStorageCySo13CIImageOptionaypGMd
++ _$ss18_DictionaryStorageCySo15CIContextOptionaypGMR
++ _$ss18_DictionaryStorageCySo15CIContextOptionaypGMd
++ _$ss18_DictionaryStorageCySo8NSNumberCSo7UIImageCGMR
++ _$ss18_DictionaryStorageCySo8NSNumberCSo7UIImageCGMd
++ _$ss22KeyedDecodingContainerVy9PencilKit11InkBehaviorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedDecodingContainerVy9PencilKit11InkBehaviorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedDecodingContainerVy9PencilKit11InkFunctionV10CodingKeysOGMR
++ _$ss22KeyedDecodingContainerVy9PencilKit11InkFunctionV10CodingKeysOGMd
++ _$ss22KeyedDecodingContainerVy9PencilKit12InkRenderingV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedDecodingContainerVy9PencilKit12InkRenderingV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedDecodingContainerVy9PencilKit12InkSmoothingV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedDecodingContainerVy9PencilKit12InkSmoothingV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedDecodingContainerVy9PencilKit13InkDescriptorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedDecodingContainerVy9PencilKit13InkDescriptorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedDecodingContainerVy9PencilKit13InkFeatheringV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedDecodingContainerVy9PencilKit13InkFeatheringV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedDecodingContainerVy9PencilKit13InkFeatheringV6EndCapV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedDecodingContainerVy9PencilKit13InkFeatheringV6EndCapV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedDecodingContainerVy9PencilKit22InkAnimationDescriptorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedDecodingContainerVy9PencilKit22InkAnimationDescriptorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedDecodingContainerVy9PencilKit22InkDescriptorParticlesV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedDecodingContainerVy9PencilKit22InkDescriptorParticlesV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedDecodingContainerVy9PencilKit7InkMaskV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedDecodingContainerVy9PencilKit7InkMaskV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedEncodingContainerVy9PencilKit11InkBehaviorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedEncodingContainerVy9PencilKit11InkBehaviorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedEncodingContainerVy9PencilKit11InkFunctionV10CodingKeysOGMR
++ _$ss22KeyedEncodingContainerVy9PencilKit11InkFunctionV10CodingKeysOGMd
++ _$ss22KeyedEncodingContainerVy9PencilKit12InkRenderingV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedEncodingContainerVy9PencilKit12InkRenderingV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedEncodingContainerVy9PencilKit12InkSmoothingV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedEncodingContainerVy9PencilKit12InkSmoothingV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedEncodingContainerVy9PencilKit13InkDescriptorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedEncodingContainerVy9PencilKit13InkDescriptorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedEncodingContainerVy9PencilKit13InkFeatheringV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedEncodingContainerVy9PencilKit13InkFeatheringV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedEncodingContainerVy9PencilKit13InkFeatheringV6EndCapV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedEncodingContainerVy9PencilKit13InkFeatheringV6EndCapV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedEncodingContainerVy9PencilKit22InkAnimationDescriptorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedEncodingContainerVy9PencilKit22InkAnimationDescriptorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedEncodingContainerVy9PencilKit22InkDescriptorParticlesV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedEncodingContainerVy9PencilKit22InkDescriptorParticlesV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss22KeyedEncodingContainerVy9PencilKit7InkMaskV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMR
++ _$ss22KeyedEncodingContainerVy9PencilKit7InkMaskV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMd
++ _$ss23_ContiguousArrayStorageCy10Foundation4UUIDVGMR
++ _$ss23_ContiguousArrayStorageCy10Foundation4UUIDVGMd
++ _$ss23_ContiguousArrayStorageCy12CoreGraphics7CGFloatVGMR
++ _$ss23_ContiguousArrayStorageCy12CoreGraphics7CGFloatVGMd
++ _$ss23_ContiguousArrayStorageCy12CoreGraphics7CGFloatV_SitGMR
++ _$ss23_ContiguousArrayStorageCy12CoreGraphics7CGFloatV_SitGMd
++ _$ss23_ContiguousArrayStorageCy9PencilKit13PKRefineMorphV5MatchV0H2ToVGMR
++ _$ss23_ContiguousArrayStorageCy9PencilKit13PKRefineMorphV5MatchV0H2ToVGMd
++ _$ss23_ContiguousArrayStorageCy9PencilKit13PKRefineMorphV5MatchVGMR
++ _$ss23_ContiguousArrayStorageCy9PencilKit13PKRefineMorphV5MatchVGMd
++ _$ss23_ContiguousArrayStorageCy9PencilKit13PKRefineMorphV7NStrokeVGMR
++ _$ss23_ContiguousArrayStorageCy9PencilKit13PKRefineMorphV7NStrokeVGMd
++ _$ss23_ContiguousArrayStorageCy9PencilKit13PKStrokePointVGMR
++ _$ss23_ContiguousArrayStorageCy9PencilKit13PKStrokePointVGMd
++ _$ss23_ContiguousArrayStorageCy9PencilKit27RecognitionSearchControllerC0G6ResultVGMR
++ _$ss23_ContiguousArrayStorageCy9PencilKit27RecognitionSearchControllerC0G6ResultVGMd
++ _$ss23_ContiguousArrayStorageCy9PencilKit28PKLongPressGestureRecognizerC0G13StartLocationVGMR
++ _$ss23_ContiguousArrayStorageCy9PencilKit28PKLongPressGestureRecognizerC0G13StartLocationVGMd
++ _$ss23_ContiguousArrayStorageCy9PencilKit6PKTool_pGMR
++ _$ss23_ContiguousArrayStorageCy9PencilKit6PKTool_pGMd
++ _$ss23_ContiguousArrayStorageCy9PencilKit8PKStrokeVGMR
++ _$ss23_ContiguousArrayStorageCy9PencilKit8PKStrokeVGMd
++ _$ss23_ContiguousArrayStorageCySNy12CoreGraphics7CGFloatVGGMR
++ _$ss23_ContiguousArrayStorageCySNy12CoreGraphics7CGFloatVGGMd
++ _$ss23_ContiguousArrayStorageCySay12CoreGraphics7CGFloatV_SitGGMR
++ _$ss23_ContiguousArrayStorageCySay12CoreGraphics7CGFloatV_SitGGMd
++ _$ss23_ContiguousArrayStorageCySiGMR
++ _$ss23_ContiguousArrayStorageCySiGMd
++ _$ss23_ContiguousArrayStorageCySnySiGGMR
++ _$ss23_ContiguousArrayStorageCySnySiGGMd
++ _$ss23_ContiguousArrayStorageCySo12RefineVertexaGMR
++ _$ss23_ContiguousArrayStorageCySo12RefineVertexaGMd
++ _$ss23_ContiguousArrayStorageCySo13CIImageOptiona_yptGMR
++ _$ss23_ContiguousArrayStorageCySo13CIImageOptiona_yptGMd
++ _$ss23_ContiguousArrayStorageCySo15CIContextOptiona_yptGMR
++ _$ss23_ContiguousArrayStorageCySo15CIContextOptiona_yptGMd
++ _$ss23_ContiguousArrayStorageCySo22RefineFragmentUniformsaGMR
++ _$ss23_ContiguousArrayStorageCySo22RefineFragmentUniformsaGMd
++ _$ss23_ContiguousArrayStorageCySo7CGPointVGMR
++ _$ss23_ContiguousArrayStorageCySo7CGPointVGMd
++ _$ss23_ContiguousArrayStorageCys6UInt16VGMR
++ _$ss23_ContiguousArrayStorageCys6UInt16VGMd
++ _$ss23_ContiguousArrayStorageCyySaySo18PKDataDetectorItemCGcGMR
++ _$ss23_ContiguousArrayStorageCyySaySo18PKDataDetectorItemCGcGMd
++ _$ss23_ContiguousArrayStorageCyySaySo18PKProofreadingItemCGcGMR
++ _$ss23_ContiguousArrayStorageCyySaySo18PKProofreadingItemCGcGMd
++ _$ss23_ContiguousArrayStorageCyyXlGMR
++ _$ss23_ContiguousArrayStorageCyyXlGMd
++ _$ss23_ContiguousArrayStorageCyypGMR
++ _$ss23_ContiguousArrayStorageCyypGMd
++ _$ss5Error_pMR
++ _$ss5Error_pMd
++ _$ss5SliceVy9PencilKit12PKStrokePathVGMR
++ _$ss5SliceVy9PencilKit12PKStrokePathVGMd
++ _$sypSgMR
++ _$sypSgMd
++ _$sytSgMR
++ _$sytSgMd
++ _$syycMR
++ _$syycMd
++ _MergedGlobals.43
++ _OBJC_CLASS_$_PKObserverGestureRecognizer
++ _OBJC_CLASS_$__UIContextMenuAvoidanceRect
++ _OBJC_CLASS_$__UIContextMenuAvoidanceSceneComponent
++ _OBJC_METACLASS_$_PKObserverGestureRecognizer
++ _PKPaletteCompactHardwareRatio
++ _PKPaletteCompactHeight
++ _PKPaletteCompactHostViewEdgeSpacing
++ _PKPaletteCompactMargin
++ _PKPaletteCompactSpacingBeforeToolsContainer
++ _PKPaletteToolPickerMagicPocketThickness
++ _PROTOCOLS__TtC9PencilKitP33_C07EB3BA79DD666E822D6A98FF7ECB3B33AutoRefineTaskCoordinatorDelegate.27
++ __111-[PKAutoRefineTaskCoordinator autoRefineTask:synthesizeRefinedDrawingForStrokes:transcription:completionBlock:]_block_invoke.12
++ __111-[PKAutoRefineTaskCoordinator autoRefineTask:synthesizeRefinedDrawingForStrokes:transcription:completionBlock:]_block_invoke.14
++ __111-[PKAutoRefineTaskCoordinator autoRefineTask:synthesizeRefinedDrawingForStrokes:transcription:completionBlock:]_block_invoke.8
++ __111-[PKAutoRefineTaskCoordinator autoRefineTask:synthesizeRefinedDrawingForStrokes:transcription:completionBlock:]_block_invoke_2.19
++ __51-[PKTiledView renderAttachment:intoCanvas:showing:]_block_invoke.455
++ __54-[PKTiledView _updateWantsExtendedDynamicRangeContent]_block_invoke.360
++ __65-[PKTiledView _copyFromCanvas:intoAttachment:hideCanvas:strokes:]_block_invoke.456
++ __65-[PKTiledView _copyFromCanvas:intoAttachment:hideCanvas:strokes:]_block_invoke.457
++ __88-[PKTiledView updateTilesForVisibleRectOffscreenOverrideAdditionalStrokes:withCallback:]_block_invoke.459
++ __89-[PKTiledView _setAdditionalStrokes:inDrawing:invalidateTiles:forceOffscreen:completion:]_block_invoke.475
++ __Block_byref_object_copy_.434
++ __Block_byref_object_copy_.437
++ __Block_byref_object_dispose_.435
++ __Block_byref_object_dispose_.438
++ __OBJC_$_INSTANCE_METHODS_PKObserverGestureRecognizer
++ __OBJC_$_INSTANCE_VARIABLES_PKObserverGestureRecognizer
++ __OBJC_$_PROP_LIST_PKObserverGestureRecognizer
++ __OBJC_CLASS_RO_$_PKObserverGestureRecognizer
++ __OBJC_METACLASS_RO_$_PKObserverGestureRecognizer
++ ___54-[PKStrokeGenerator _alwaysUseRollAngleForFountainPen]_block_invoke
++ ___block_descriptor_112_e8_32s40s48s56s64s72s80s88s96w_e61_v64?0"NSArray"8"NSArray"16"CHDrawing"24q32d40d48?<v?>56lw96l8s32l8s40l8s48l8s56l8s64l8s72l8s80l8s88l8
++ ___block_descriptor_168_e8_32s40s48s56s64s72s80s88s96s104s112s120bs128w_e5_v8?0lw128l8s120l8s32l8s40l8s48l8s56l8s64l8s72l8s80l8s88l8s96l8s104l8s112l8
++ ___block_descriptor_48_ea8_32w_e37_v32?0^v8d16r^{_UIUpdateTiming=QQQ}24lw32l8
++ ___block_descriptor_88_ea8_32r_e27_v24?0"PKStrokePoint"8^B16lr32l8
++ ___block_descriptor_96_e8_32s_e49_{CGRect={CGPoint=dd}{CGSize=dd}}16?0"PKStroke"8ls32l8
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ __block_literal_global.1453
++ __block_literal_global.1458
++ __block_literal_global.406
++ __block_literal_global.410
++ __block_literal_global.416
++ __block_literal_global.42
++ __block_literal_global.426
++ __block_literal_global.474
++ __block_literal_global.566
++ _objc_msgSend$_alwaysUseRollAngleForFountainPen
++ _objc_msgSend$_setInterItemToolsSpacingInCompactSize:
++ _objc_msgSend$_trimRecentStrokes
++ _objc_msgSend$_updateTimestampForLatestUserInteraction
++ _objc_msgSend$_wantsGlassBackground
++ _objc_msgSend$_widthForStroke:withDrawingScale:
++ _objc_msgSend$addAvoidanceRect:forKey:
++ _objc_msgSend$autoRefineTaskCoordinatorRecentStrokes:
++ _objc_msgSend$avoidanceEdgeForPaletteVisualState:
++ _objc_msgSend$displayCornerRadius
++ _objc_msgSend$eventHandler
++ _objc_msgSend$initWithEdge:frame:coordinateSpace:
++ _objc_msgSend$isInvalidatedGivenDrawing:autoRefineController:currentStrokes:inStrokesToReplace:lineDrawing:strokeGroups:outStrokeGroupsToReplace:outStrokesToPreserve:
++ _objc_msgSend$lassoToolEditingViewVisible
++ _objc_msgSend$maximumFramesPerSecond
++ _objc_msgSend$paletteViewDidChangeInterItemToolsSpacingInCompactSize:
++ _objc_msgSend$pk_setDefaultCapsuleConfiguration
++ _objc_msgSend$pk_setGlassBackground
++ _objc_msgSend$sceneComponentForView:
++ _objc_msgSend$scriptCodeFromLanguage:
++ _objc_msgSend$selectedColorAlpha
++ _objc_msgSend$setInterItemToolsSpacingInCompactSize:shouldNotify:
++ _objc_msgSend$setSelectedColorAlpha:
++ _objc_msgSend$showTipWithPresentationViewController:sourceItem:sourceRect:passthroughViews:permittedArrowDirections:tintColor:animated:
++ _objc_msgSend$strokesAnimationCompletedWithSuccess:
++ _objc_msgSend$strokesAnimationStarted
++ _objc_msgSend$textEffectsWindowDidChangeWindowBounds:
++ _objc_msgSend$userInteractionDelay
++ _symbolic So27PKAutoRefineTaskCoordinatorC
++ block_copy_helper.52
++ block_copy_helper.58
++ block_copy_helper.64
++ block_copy_helper.70
++ block_descriptor.54
++ block_descriptor.60
++ block_descriptor.66
++ block_descriptor.72
++ block_destroy_helper.53
++ block_destroy_helper.59
++ block_destroy_helper.65
++ block_destroy_helper.71
++ objectdestroy.47Tm
+- -[PKAutoRefineTask isInvalidatedGivenDrawing:autoRefineController:currentStroke:inStrokesToReplace:lineDrawing:strokeGroups:outStrokeGroupsToReplace:outStrokesToPreserve:]
+- -[PKAutoRefineTask logEventCompletionWithSuccess:]
+- -[PKAutoRefineTask logEventStrokesAnimationStarted]
+- -[PKSelectionGlowRenderer _widthForStroke:]
+- GCC_except_table241
+- GCC_except_table242
+- GCC_except_table254
+- GCC_except_table255
+- GCC_except_table268
+- GCC_except_table276
+- GCC_except_table277
+- GCC_except_table281
+- GCC_except_table289
+- GCC_except_table290
+- GCC_except_table296
+- GCC_except_table297
+- GCC_except_table308
+- GCC_except_table309
+- GCC_except_table317
+- GCC_except_table324
+- GCC_except_table325
+- GCC_except_table329
+- GCC_except_table334
+- GCC_except_table340
+- GCC_except_table341
+- GCC_except_table342
+- GCC_except_table347
+- GCC_except_table348
+- GCC_except_table349
+- GCC_except_table465
+- OBJC_IVAR_$_PKDrawingPaletteView._showsPlusButton
+- OBJC_IVAR_$_PKStrokeGenerator._alwaysUseRollAngleForFountainPen
+- _$s10Foundation4UUIDVSgMD
+- _$s9PencilKit13PKRefineMorphV8GridMeshV_AEtMD
+- _$s9PencilKit16DecodableDefaultVy12CoreGraphics7CGFloatVGMD
+- _$s9PencilKit16DecodableDefaultVyAA11InkFunctionV4MathOGMD
+- _$s9PencilKit16DecodableDefaultVySbGMD
+- _$s9PencilKit16DecodableDefaultVySiGMD
+- _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFytSgyYacfU_
+- _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFytSgyYacfU_TA
+- _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFytSgyYacfU_TATQ0_
+- _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFytSgyYacfU_TATu
+- _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFytSgyYacfU_TY0_
+- _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFytSgyYacfU_TY1_
+- _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFytSgyYacfU_TY2_
+- _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFytSgyYacfU_TY3_
+- _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFytSgyYacfU_TY4_
+- _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFytSgyYacfU_TY5_
+- _$s9PencilKit21RecognitionControllerC17setAutoRefineMode_2inyAC0fgH0O_So12PKCanvasViewCSgtYaFytSgyYacfU_Tu
+- _$s9PencilKit22InkDescriptorParticlesVSgMD
+- _$s9PencilKit6PKTool_pMD
+- _$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCSo13CIImageOptiona_ypTt0g5Tf4g_nTm
+- _$sSDy9PencilKit11InkBehaviorV0C8PropertyOSayAA0C8FunctionVGGMD
+- _$sSNy12CoreGraphics7CGFloatVGMD
+- _$sSay12CoreGraphics7CGFloatVGMD
+- _$sSay12CoreGraphics7CGFloatV_SitGMD
+- _$sSay8Dispatch0A13WorkItemFlagsVGMD
+- _$sSay9PencilKit11InkFunctionV4MathOGMD
+- _$sSay9PencilKit11InkFunctionV5InputOGMD
+- _$sSay9PencilKit11InkFunctionVGMD
+- _$sSay9PencilKit22InkDescriptorParticlesV16ParticleRotationOGMD
+- _$sSay9PencilKit8PKStrokeVGMD
+- _$sSay9PencilKit8PKStrokeVGSgMD
+- _$sSaySo13PKInkFunctionCGMD
+- _$sSaySo18CHStrokeIdentifier_pGMD
+- _$sSaySo7CGPointVGMD
+- _$sScCySSs5NeverOGMD
+- _$sScCySay9PencilKit8PKStrokeVGSgs5NeverOGMD
+- _$sScCySay9PencilKit8PKStrokeVGs5NeverOGMD
+- _$sScCySbs5NeverOGMD
+- _$sScCySo18PKIndexableContentCs5NeverOGMD
+- _$sScCyyts5NeverOGMD
+- _$sScPSgMD
+- _$sScS12ContinuationV11YieldResultOy9PencilKit27RecognitionSearchControllerC0gC0V__GMD
+- _$sScS12ContinuationV15BufferingPolicyOy9PencilKit27RecognitionSearchControllerC0G6ResultV__GMD
+- _$sScS12ContinuationVy9PencilKit27RecognitionSearchControllerC0E6ResultV_GMD
+- _$sSccySo10CGImageRefaSg_ACts5NeverOGMD
+- _$sSccySo7UIImageCSgs5NeverOGMD
+- _$sSccyyts5NeverOGMD
+- _$sSnySiGMD
+- _$sSo13CIImageOptiona_yptMD
+- _$sSo15CIContextOptiona_yptMD
+- _$sSo7CGPointVABXBMD
+- _$sSo8NSObjectCSgMD
+- _$ss11_SetStorageCy10Foundation4UUIDVGMD
+- _$ss16IndexingIteratorVy9PencilKit12PKStrokePathVGMD
+- _$ss18_DictionaryStorageCy12CoreGraphics7CGFloatVSo7UIImageCGMD
+- _$ss18_DictionaryStorageCy9PencilKit11InkBehaviorV0E8PropertyOSayAC0E8FunctionVGGMD
+- _$ss18_DictionaryStorageCySi12CoreGraphics7CGFloatVGMD
+- _$ss18_DictionaryStorageCySo13CIImageOptionaypGMD
+- _$ss18_DictionaryStorageCySo15CIContextOptionaypGMD
+- _$ss18_DictionaryStorageCySo8NSNumberCSo7UIImageCGMD
+- _$ss22KeyedDecodingContainerVy9PencilKit11InkBehaviorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedDecodingContainerVy9PencilKit11InkFunctionV10CodingKeysOGMD
+- _$ss22KeyedDecodingContainerVy9PencilKit12InkRenderingV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedDecodingContainerVy9PencilKit12InkSmoothingV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedDecodingContainerVy9PencilKit13InkDescriptorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedDecodingContainerVy9PencilKit13InkFeatheringV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedDecodingContainerVy9PencilKit13InkFeatheringV6EndCapV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedDecodingContainerVy9PencilKit22InkAnimationDescriptorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedDecodingContainerVy9PencilKit22InkDescriptorParticlesV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedDecodingContainerVy9PencilKit7InkMaskV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedEncodingContainerVy9PencilKit11InkBehaviorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedEncodingContainerVy9PencilKit11InkFunctionV10CodingKeysOGMD
+- _$ss22KeyedEncodingContainerVy9PencilKit12InkRenderingV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedEncodingContainerVy9PencilKit12InkSmoothingV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedEncodingContainerVy9PencilKit13InkDescriptorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedEncodingContainerVy9PencilKit13InkFeatheringV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedEncodingContainerVy9PencilKit13InkFeatheringV6EndCapV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedEncodingContainerVy9PencilKit22InkAnimationDescriptorV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedEncodingContainerVy9PencilKit22InkDescriptorParticlesV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss22KeyedEncodingContainerVy9PencilKit7InkMaskV10CodingKeys33_1629EF4F71A70372363BC5E8C6DB6C1CLLOGMD
+- _$ss23_ContiguousArrayStorageCy10Foundation4UUIDVGMD
+- _$ss23_ContiguousArrayStorageCy12CoreGraphics7CGFloatVGMD
+- _$ss23_ContiguousArrayStorageCy12CoreGraphics7CGFloatV_SitGMD
+- _$ss23_ContiguousArrayStorageCy9PencilKit13PKRefineMorphV5MatchV0H2ToVGMD
+- _$ss23_ContiguousArrayStorageCy9PencilKit13PKRefineMorphV5MatchVGMD
+- _$ss23_ContiguousArrayStorageCy9PencilKit13PKRefineMorphV7NStrokeVGMD
+- _$ss23_ContiguousArrayStorageCy9PencilKit13PKStrokePointVGMD
+- _$ss23_ContiguousArrayStorageCy9PencilKit27RecognitionSearchControllerC0G6ResultVGMD
+- _$ss23_ContiguousArrayStorageCy9PencilKit28PKLongPressGestureRecognizerC0G13StartLocationVGMD
+- _$ss23_ContiguousArrayStorageCy9PencilKit6PKTool_pGMD
+- _$ss23_ContiguousArrayStorageCy9PencilKit8PKStrokeVGMD
+- _$ss23_ContiguousArrayStorageCySNy12CoreGraphics7CGFloatVGGMD
+- _$ss23_ContiguousArrayStorageCySay12CoreGraphics7CGFloatV_SitGGMD
+- _$ss23_ContiguousArrayStorageCySiGMD
+- _$ss23_ContiguousArrayStorageCySnySiGGMD
+- _$ss23_ContiguousArrayStorageCySo12RefineVertexaGMD
+- _$ss23_ContiguousArrayStorageCySo13CIImageOptiona_yptGMD
+- _$ss23_ContiguousArrayStorageCySo15CIContextOptiona_yptGMD
+- _$ss23_ContiguousArrayStorageCySo22RefineFragmentUniformsaGMD
+- _$ss23_ContiguousArrayStorageCySo7CGPointVGMD
+- _$ss23_ContiguousArrayStorageCys6UInt16VGMD
+- _$ss23_ContiguousArrayStorageCyySaySo18PKDataDetectorItemCGcGMD
+- _$ss23_ContiguousArrayStorageCyySaySo18PKProofreadingItemCGcGMD
+- _$ss23_ContiguousArrayStorageCyyXlGMD
+- _$ss23_ContiguousArrayStorageCyypGMD
+- _$ss5Error_pMD
+- _$ss5SliceVy9PencilKit12PKStrokePathVGMD
+- _$sypSgMD
+- _$sytSgMD
+- _$syycMD
+- _MergedGlobals.45
+- _PROTOCOLS__TtC9PencilKitP33_C07EB3BA79DD666E822D6A98FF7ECB3B33AutoRefineTaskCoordinatorDelegate.23
+- __111-[PKAutoRefineTaskCoordinator autoRefineTask:synthesizeRefinedDrawingForStrokes:transcription:completionBlock:]_block_invoke.10
+- __111-[PKAutoRefineTaskCoordinator autoRefineTask:synthesizeRefinedDrawingForStrokes:transcription:completionBlock:]_block_invoke.6
+- __111-[PKAutoRefineTaskCoordinator autoRefineTask:synthesizeRefinedDrawingForStrokes:transcription:completionBlock:]_block_invoke_2.16
+- __51-[PKTiledView renderAttachment:intoCanvas:showing:]_block_invoke.577
+- __54-[PKTiledView _updateWantsExtendedDynamicRangeContent]_block_invoke.359
+- __65-[PKTiledView _copyFromCanvas:intoAttachment:hideCanvas:strokes:]_block_invoke.578
+- __65-[PKTiledView _copyFromCanvas:intoAttachment:hideCanvas:strokes:]_block_invoke.579
+- __88-[PKTiledView updateTilesForVisibleRectOffscreenOverrideAdditionalStrokes:withCallback:]_block_invoke.581
+- __89-[PKTiledView _setAdditionalStrokes:inDrawing:invalidateTiles:forceOffscreen:completion:]_block_invoke.597
+- __Block_byref_object_copy_.556
+- __Block_byref_object_copy_.559
+- __Block_byref_object_dispose_.557
+- __Block_byref_object_dispose_.560
+- ___block_descriptor_104_e8_32s40s48s56s64s72s80s88w_e61_v64?0"NSArray"8"NSArray"16"CHDrawing"24q32d40d48?<v?>56lw88l8s32l8s40l8s48l8s56l8s64l8s72l8s80l8
+- ___block_descriptor_160_e8_32s40s48s56s64s72s80s88s96s104s112bs120w_e5_v8?0lw120l8s112l8s32l8s40l8s48l8s56l8s64l8s72l8s80l8s88l8s96l8s104l8
+- ___block_descriptor_40_ea8_32r_e27_v24?0"PKStrokePoint"8^B16lr32l8
+- ___block_descriptor_40_ea8_32w_e37_v32?0^v8d16r^{_UIUpdateTiming=QQQ}24lw32l8
+- ___block_descriptor_88_e8_32s_e49_{CGRect={CGPoint=dd}{CGSize=dd}}16?0"PKStroke"8ls32l8
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- __block_literal_global.1510
+- __block_literal_global.1515
+- __block_literal_global.404
+- __block_literal_global.532
+- __block_literal_global.539
+- __block_literal_global.548
+- __block_literal_global.564
+- __block_literal_global.596
+- _objc_msgSend$_widthForStroke:
+- _objc_msgSend$isInvalidatedGivenDrawing:autoRefineController:currentStroke:inStrokesToReplace:lineDrawing:strokeGroups:outStrokeGroupsToReplace:outStrokesToPreserve:
+- _objc_msgSend$logEventCompletionWithSuccess:
+- _objc_msgSend$logEventStrokesAnimationStarted
+- _objc_msgSend$setGlassBackground
+- block_copy_helper.47
+- block_copy_helper.53
+- block_copy_helper.59
+- block_copy_helper.65
+- block_descriptor.49
+- block_descriptor.55
+- block_descriptor.61
+- block_descriptor.67
+- block_destroy_helper.48
+- block_destroy_helper.54
+- block_destroy_helper.60
+- block_destroy_helper.66
+- objectdestroy.42Tm
+
+```

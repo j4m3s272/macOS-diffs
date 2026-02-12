@@ -1,0 +1,309 @@
+## com.apple.iokit.IO80211Family
+
+> `com.apple.iokit.IO80211Family`
+
+```diff
+
+-1533.5.0.0.0
+-  __TEXT.__os_log: 0x93eb
+-  __TEXT.__const: 0x13118
+-  __TEXT.__cstring: 0x9093d
+-  __TEXT_EXEC.__text: 0x26d584
++1540.16.0.0.0
++  __TEXT.__os_log: 0x96d3
++  __TEXT.__const: 0x13128
++  __TEXT.__cstring: 0x90e7c
++  __TEXT_EXEC.__text: 0x26faf8
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0x5778
+   __DATA.__common: 0x1fe8
+   __DATA.__bss: 0x2810
+-  __DATA_CONST.__auth_got: 0xa00
++  __DATA_CONST.__auth_got: 0xa08
+   __DATA_CONST.__got: 0x150
+   __DATA_CONST.__auth_ptr: 0x20
+   __DATA_CONST.__mod_init_func: 0x538
+   __DATA_CONST.__mod_term_func: 0x538
+-  __DATA_CONST.__const: 0x38650
++  __DATA_CONST.__const: 0x38708
+   __DATA_CONST.__kalloc_type: 0x9c80
+   __DATA_CONST.__kalloc_var: 0x820
+-  UUID: 40FED087-E1A6-356C-8D8C-73DBA79E5B7A
+-  Functions: 12561
+-  Symbols:   19643
++  UUID: 6769B886-C58A-3D27-9146-4F278F43EEE6
++  Functions: 12577
++  Symbols:   19680
+   CStrings:  0
+ 
+Symbols:
++ .str.1285
++ .str.1357
++ .str.1389
++ .str.1393
++ .str.1394
++ .str.1407
++ .str.1408
++ .str.1416
++ .str.1422
++ .str.1432
++ .str.1527
++ .str.1528
++ .str.1529
++ .str.1530
++ .str.1531
++ .str.1532
++ .str.1604
++ .str.1615
++ .str.1616
++ .str.1617
++ .str.1620
++ .str.1637
++ .str.1640
++ .str.1641
++ .str.1642
++ .str.1643
++ .str.1644
++ .str.1645
++ .str.1646
++ .str.1670
++ .str.1671
++ .str.1672
++ .str.1673
++ .str.1674
++ .str.1675
++ .str.1676
++ .str.1677
++ .str.1688
++ .str.1689
++ .str.1712
++ .str.1713
++ .str.1714
++ .str.1715
++ .str.1716
++ .str.1717
++ .str.1728
++ .str.1729
++ .str.1730
++ .str.1732
++ .str.1733
++ .str.1734
++ .str.1741
++ .str.1875
++ .str.2142
++ .str.2147
++ .str.2262
++ .str.2273
++ .str.2275
++ .str.2282
++ .str.2326
++ .str.2327
++ .str.2375
++ .str.2376
++ .str.2381
++ .str.2382
++ .str.2383
++ .str.2384
++ .str.2500
++ .str.2592
++ .str.2593
++ .str.2607
++ .str.2608
++ .str.2609
++ .str.2637
++ .str.2638
++ .str.2639
++ .str.2640
++ .str.2641
++ .str.2642
++ .str.2643
++ .str.2702
++ .str.2703
++ .str.2704
++ .str.2705
++ .str.2706
++ .str.2707
++ .str.2708
++ .str.2709
++ .str.2710
++ .str.2711
++ .str.2901
++ .str.2905
++ __FUNCTION__._ZN21IO80211NANPeerManager21setNANForceChannelSeqEP32apple80211_nan_force_channel_seq
++ __FUNCTION__._ZN26IO80211BonjourOffloadAgent27getBonjourOffloadConfigDataERtRj
++ __Z34apple80211getNAN_FORCE_CHANNEL_SEQP23IO80211SkywalkInterfaceP32apple80211_nan_force_channel_seq
++ __Z34apple80211setNAN_FORCE_CHANNEL_SEQP23IO80211SkywalkInterfaceP32apple80211_nan_force_channel_seq
++ __ZL20validateBufferLengthPK17apple80211IOUCreqP25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_
++ __ZL21validateReqDataBoundsPK17apple80211IOUCreqP25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_
++ __ZL22validateBufferLengthV2PK19apple80211IOUCReqV2P25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_
++ __ZL23validateReqDataBoundsV2PK19apple80211IOUCReqV2P25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_
++ __ZL24setNAN_FORCE_CHANNEL_SEQP17IO80211ControllerP23IO80211SkywalkInterfaceP20IO80211APIUserClientP13apple80211req
++ __ZN16IO80211BSSBeacon12isWACNetworkEv
++ __ZN16WCLConfigManager22getEapDelayedAssocInfoEP20apple80211_ssid_dataP21apple80211_bssid_data
++ __ZN18IO80211NANDataPeer12getAvgRssi5GEv
++ __ZN18IO80211NANDataPeer13getAvgRssi24GEv
++ __ZN18IO80211NANDataPeer16clearNANMgmtPeerEv
++ __ZN18IO80211NANDataPeer22getBeaconReceivedCountEv
++ __ZN21IO80211InfraInterface26restoreMulticastStateTimerEP18IO80211TimerSource
++ __ZN21IO80211NANPeerManager21isScanNeedToBeBlockedEv
++ __ZN21IO80211NANPeerManager21setNANForceChannelSeqEP32apple80211_nan_force_channel_seq
++ __ZN21IO80211NANPeerManager34enableNonSdbOn5GhzAvailabilityOnlyEb
++ __ZN26IOSkywalkEthernetInterface21restoreMulticastStateEv
++ __ZZL20validateBufferLengthPK17apple80211IOUCreqP25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt
++ __ZZL20validateBufferLengthPK17apple80211IOUCreqP25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt_0
++ __ZZL20validateBufferLengthPK17apple80211IOUCreqP25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt_1
++ __ZZL20validateBufferLengthPK17apple80211IOUCreqP25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt_2
++ __ZZL21validateReqDataBoundsPK17apple80211IOUCreqP25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt
++ __ZZL21validateReqDataBoundsPK17apple80211IOUCreqP25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt_0
++ __ZZL21validateReqDataBoundsPK17apple80211IOUCreqP25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt_1
++ __ZZL22validateBufferLengthV2PK19apple80211IOUCReqV2P25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt
++ __ZZL22validateBufferLengthV2PK19apple80211IOUCReqV2P25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt_0
++ __ZZL22validateBufferLengthV2PK19apple80211IOUCReqV2P25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt_1
++ __ZZL22validateBufferLengthV2PK19apple80211IOUCReqV2P25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt_2
++ __ZZL23validateReqDataBoundsV2PK19apple80211IOUCReqV2P25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt
++ __ZZL23validateReqDataBoundsV2PK19apple80211IOUCReqV2P25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt_0
++ __ZZL23validateReqDataBoundsV2PK19apple80211IOUCReqV2P25IOExternalMethodArgumentsP26IO80211APIUserClient_IVarsPKcjS7_E11_os_log_fmt_1
++ __ZZN16IO80211BSSBeacon16initWithChanSpecEP11CCLogStreamP19CommonFaultReporterE21kalloc_type_view_1294
++ __ZZN16IO80211BSSBeacon16initWithChanSpecEP11CCLogStreamP19CommonFaultReporterE21kalloc_type_view_1338
++ __ZZN16IO80211BSSBeacon4freeEvE21kalloc_type_view_1354
++ __ZZN20IO80211APIUserClient12initWithTaskEP4taskPvjP12OSDictionaryE20kalloc_type_view_505
++ __ZZN20IO80211APIUserClient23_runDriverCommandHelperEP25IOExternalMethodArgumentsE11_os_log_fmt__10_
++ __ZZN20IO80211APIUserClient4freeEvE20kalloc_type_view_834
++ __ZZN21IO80211InfraInterface4freeEvE20kalloc_type_view_349
++ __ZZN21IO80211InfraInterface4initEvE20kalloc_type_view_321
++ __ZZN21IO80211NANPeerManager17initWithInterfaceEP23IO80211VirtualInterfaceP10ether_addrE20kalloc_type_view_168
++ __ZZN21IO80211NANPeerManager4freeEvE20kalloc_type_view_311
++ __ZZN22IO80211AWDLPeerManager10growAFRingEvE22kalloc_type_view_19035
++ __ZZN22IO80211AWDLPeerManager10growAFRingEvE22kalloc_type_view_19047
++ __ZZN22IO80211AWDLPeerManager12shrinkAFRingEvE22kalloc_type_view_19071
++ __ZZN22IO80211AWDLPeerManager12shrinkAFRingEvE22kalloc_type_view_19083
++ __ZZN22IO80211AWDLPeerManager22initAWDLStateTrackInfoEvE22kalloc_type_view_24466
++ __ZZN22IO80211AWDLPeerManager28freeAwdlPacketDescriptorPoolEvE22kalloc_type_view_39610
++ __ZZN22IO80211AWDLPeerManager28initAwdlPacketDescriptorPoolEjE22kalloc_type_view_39594
++ __ZZN22IO80211AWDLPeerManager33realTimeStatsGetSkywalkStatisticsEvE22kalloc_type_view_30026
++ __ZZN22IO80211AWDLPeerManager33realTimeStatsGetSkywalkStatisticsEvE22kalloc_type_view_30056
++ __ZZN25IO80211NANDataPathManager17deleteNanInfoListEPP13ndp_info_nodeE21kalloc_type_view_4377
++ __ZZN25IO80211NANDataPathManager19addEntryNanInfoListEPP13ndp_info_nodePhtjjE21kalloc_type_view_4326
++ __block_descriptor_tmp.43
++ __block_descriptor_tmp.54
++ __block_descriptor_tmp.63
+- .str.1346
+- .str.1378
+- .str.1382
+- .str.1383
+- .str.1396
+- .str.1397
+- .str.1405
+- .str.1410
+- .str.1411
+- .str.1516
+- .str.1517
+- .str.1518
+- .str.1519
+- .str.1520
+- .str.1521
+- .str.1584
+- .str.1594
+- .str.1596
+- .str.1607
+- .str.1610
+- .str.1611
+- .str.1612
+- .str.1613
+- .str.1614
+- .str.1625
+- .str.1626
+- .str.1627
+- .str.1630
+- .str.1655
+- .str.1656
+- .str.1657
+- .str.1658
+- .str.1659
+- .str.1660
+- .str.1661
+- .str.1662
+- .str.1663
+- .str.1664
+- .str.1690
+- .str.1691
+- .str.1692
+- .str.1693
+- .str.1694
+- .str.1695
+- .str.1696
+- .str.1697
+- .str.1698
+- .str.1699
+- .str.1722
+- .str.1723
+- .str.1724
+- .str.1865
+- .str.2132
+- .str.2137
+- .str.2252
+- .str.2263
+- .str.2265
+- .str.2272
+- .str.2316
+- .str.2317
+- .str.2363
+- .str.2364
+- .str.2365
+- .str.2366
+- .str.2371
+- .str.2372
+- .str.2490
+- .str.2582
+- .str.2583
+- .str.2597
+- .str.2598
+- .str.2599
+- .str.2627
+- .str.2628
+- .str.2629
+- .str.2630
+- .str.2631
+- .str.2632
+- .str.2633
+- .str.2648
+- .str.2649
+- .str.2650
+- .str.2651
+- .str.2652
+- .str.2653
+- .str.2654
+- .str.2655
+- .str.2656
+- .str.2657
+- .str.2891
+- .str.2895
+- __ZN21IO80211NANPeerManager34enableNonSdbOn5GhzAvailabilityOnlyEv
+- __ZZN16IO80211BSSBeacon16initWithChanSpecEP11CCLogStreamP19CommonFaultReporterE21kalloc_type_view_1278
+- __ZZN16IO80211BSSBeacon16initWithChanSpecEP11CCLogStreamP19CommonFaultReporterE21kalloc_type_view_1321
+- __ZZN16IO80211BSSBeacon4freeEvE21kalloc_type_view_1337
+- __ZZN20IO80211APIUserClient12initWithTaskEP4taskPvjP12OSDictionaryE20kalloc_type_view_158
+- __ZZN20IO80211APIUserClient23_runDriverCommandHelperEP25IOExternalMethodArgumentsE11_os_log_fmt__17_
+- __ZZN20IO80211APIUserClient23_runDriverCommandHelperEP25IOExternalMethodArgumentsE11_os_log_fmt__18_
+- __ZZN20IO80211APIUserClient28_runLargeBufferCommandHelperEP25IOExternalMethodArgumentsE11_os_log_fmt__22_
+- __ZZN20IO80211APIUserClient28_runLargeBufferCommandHelperEP25IOExternalMethodArgumentsE11_os_log_fmt__23_
+- __ZZN20IO80211APIUserClient4freeEvE20kalloc_type_view_487
+- __ZZN21IO80211InfraInterface4freeEvE20kalloc_type_view_333
+- __ZZN21IO80211InfraInterface4initEvE20kalloc_type_view_307
+- __ZZN21IO80211NANPeerManager17initWithInterfaceEP23IO80211VirtualInterfaceP10ether_addrE20kalloc_type_view_167
+- __ZZN21IO80211NANPeerManager4freeEvE20kalloc_type_view_310
+- __ZZN22IO80211AWDLPeerManager10growAFRingEvE22kalloc_type_view_19032
+- __ZZN22IO80211AWDLPeerManager10growAFRingEvE22kalloc_type_view_19044
+- __ZZN22IO80211AWDLPeerManager12shrinkAFRingEvE22kalloc_type_view_19068
+- __ZZN22IO80211AWDLPeerManager12shrinkAFRingEvE22kalloc_type_view_19080
+- __ZZN22IO80211AWDLPeerManager22initAWDLStateTrackInfoEvE22kalloc_type_view_24463
+- __ZZN22IO80211AWDLPeerManager28freeAwdlPacketDescriptorPoolEvE22kalloc_type_view_39613
+- __ZZN22IO80211AWDLPeerManager28initAwdlPacketDescriptorPoolEjE22kalloc_type_view_39597
+- __ZZN22IO80211AWDLPeerManager33realTimeStatsGetSkywalkStatisticsEvE22kalloc_type_view_30023
+- __ZZN22IO80211AWDLPeerManager33realTimeStatsGetSkywalkStatisticsEvE22kalloc_type_view_30053
+- __ZZN25IO80211NANDataPathManager17deleteNanInfoListEPP13ndp_info_nodeE21kalloc_type_view_4369
+- __ZZN25IO80211NANDataPathManager19addEntryNanInfoListEPP13ndp_info_nodePhtjjE21kalloc_type_view_4318
+- __block_descriptor_tmp.41
+- __block_descriptor_tmp.58
+
+```

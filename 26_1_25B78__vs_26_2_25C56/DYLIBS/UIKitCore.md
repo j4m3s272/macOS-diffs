@@ -1,0 +1,1480 @@
+## UIKitCore
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/UIKitCore.framework/Versions/A/UIKitCore`
+
+```diff
+
+-9126.1.12.1.404
+-  __TEXT.__text: 0x18c9d54
++9126.2.4.0.0
++  __TEXT.__text: 0x18d5028
+   __TEXT.__auth_stubs: 0xd8b0
+   __TEXT.__init_offsets: 0x4
+-  __TEXT.__objc_methlist: 0x191a98
+-  __TEXT.__const: 0x3f7f8
++  __TEXT.__objc_methlist: 0x192150
++  __TEXT.__const: 0x3f978
+   __TEXT.__dlopen_cstrs: 0x2167
+-  __TEXT.__cstring: 0xf5d5d
+-  __TEXT.__swift5_typeref: 0x13a12
+-  __TEXT.__swift5_capture: 0xd52c
+-  __TEXT.__swift5_reflstr: 0x131a7
++  __TEXT.__cstring: 0xf62cf
++  __TEXT.__swift5_typeref: 0x13b86
++  __TEXT.__swift5_capture: 0xd7e0
++  __TEXT.__swift5_reflstr: 0x13417
+   __TEXT.__swift5_assocty: 0x4100
+-  __TEXT.__swift5_fieldmd: 0x133c4
+-  __TEXT.__constg_swiftt: 0x18684
++  __TEXT.__swift5_fieldmd: 0x13564
++  __TEXT.__constg_swiftt: 0x18920
+   __TEXT.__swift5_builtin: 0x10a4
+   __TEXT.__swift5_protos: 0x1fc
+-  __TEXT.__swift5_proto: 0x1e88
+-  __TEXT.__swift5_types: 0x1738
+-  __TEXT.__oslogstring: 0x41f6d
++  __TEXT.__swift5_proto: 0x1e90
++  __TEXT.__swift5_types: 0x1748
++  __TEXT.__oslogstring: 0x42669
+   __TEXT.__swift_as_entry: 0x180
+   __TEXT.__swift_as_ret: 0x124
+   __TEXT.__swift5_mpenum: 0x21c
+   __TEXT.__swift5_types2: 0x4
+-  __TEXT.__gcc_except_tab: 0x226fc
++  __TEXT.__gcc_except_tab: 0x22738
+   __TEXT.__ustring: 0x2366
+-  __TEXT.__unwind_info: 0x637f0
++  __TEXT.__unwind_info: 0x639a0
+   __TEXT.__eh_frame: 0x7200
+-  __TEXT.__objc_classname: 0x2ffdc
+-  __TEXT.__objc_methname: 0x308eeb
+-  __TEXT.__objc_methtype: 0x72e9f
+-  __TEXT.__objc_stubs: 0x1dd180
++  __TEXT.__objc_classname: 0x30031
++  __TEXT.__objc_methname: 0x309f1c
++  __TEXT.__objc_methtype: 0x7308e
++  __TEXT.__objc_stubs: 0x1dd740
+   __DATA_CONST.__got: 0x7480
+-  __DATA_CONST.__const: 0x36398
+-  __DATA_CONST.__objc_classlist: 0xa1f8
++  __DATA_CONST.__const: 0x363d0
++  __DATA_CONST.__objc_classlist: 0xa230
+   __DATA_CONST.__objc_catlist: 0x348
+   __DATA_CONST.__objc_protolist: 0x2f90
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x92b00
++  __DATA_CONST.__objc_selrefs: 0x92df8
+   __DATA_CONST.__objc_protorefs: 0xbb8
+-  __DATA_CONST.__objc_superrefs: 0x6c98
+-  __DATA_CONST.__objc_arraydata: 0x3cf0
++  __DATA_CONST.__objc_superrefs: 0x6cb0
++  __DATA_CONST.__objc_arraydata: 0x3d00
+   __AUTH_CONST.__auth_got: 0x6c70
+-  __AUTH_CONST.__auth_ptr: 0x32d8
+-  __AUTH_CONST.__const: 0x5a748
+-  __AUTH_CONST.__cfstring: 0xa52a0
+-  __AUTH_CONST.__objc_const: 0x247e28
++  __AUTH_CONST.__auth_ptr: 0x3308
++  __AUTH_CONST.__const: 0x5ac18
++  __AUTH_CONST.__cfstring: 0xa53c0
++  __AUTH_CONST.__objc_const: 0x248b40
+   __AUTH_CONST.__objc_arrayobj: 0x2a00
+   __AUTH_CONST.__objc_doubleobj: 0xe60
+   __AUTH_CONST.__objc_intobj: 0x4770
+   __AUTH_CONST.__objc_dictobj: 0xa50
+   __AUTH_CONST.__objc_floatobj: 0x20
+-  __AUTH.__objc_data: 0x4c7d8
+-  __AUTH.__data: 0x8958
+-  __DATA.__objc_ivar: 0xf5bc
++  __AUTH.__objc_data: 0x4cd80
++  __AUTH.__data: 0x89a8
++  __DATA.__objc_ivar: 0xf630
+   __DATA.__uikit_ip: 0x6f0
+-  __DATA.__data: 0x2d2f0
++  __DATA.__data: 0x2d350
+   __DATA.__uikit_ipl: 0x18
+-  __DATA.__bss: 0x32328
+-  __DATA.__common: 0xe38
+-  __DATA_DIRTY.__objc_ivar: 0x9230
+-  __DATA_DIRTY.__objc_data: 0x294b0
++  __DATA.__bss: 0x32470
++  __DATA.__common: 0xe40
++  __DATA_DIRTY.__objc_ivar: 0x9238
++  __DATA_DIRTY.__objc_data: 0x294e0
+   __DATA_DIRTY.__uikit_ip: 0x10a0
+-  __DATA_DIRTY.__data: 0x6cc8
++  __DATA_DIRTY.__data: 0x6ce8
+   __DATA_DIRTY.__bss: 0x10ea8
+   __DATA_DIRTY.__common: 0x428
+   - /System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 1C5184E0-DFF7-3D92-8ACF-093F1203EEDF
+-  Functions: 168058
+-  Symbols:   284548
++  UUID: 14966A4F-B4D3-3262-B9C8-0483DE0F5D95
++  Functions: 168254
++  Symbols:   284832
+   CStrings:  0
+ 
+Symbols:
++ +[NSObject(UITextInputUtilities) _ui_normalizedTextRangesFromTextRanges:]
++ +[NSObject(UITextInputUtilities) _ui_textRanges:equalToTextRanges:]
++ +[UIInputViewController _autoFillContextForAutomaticStrongPasswords]
++ +[UIInputViewController prepareForNextKeyResponderFromCurrentWindowSceneResponder:]
++ +[UIView(UIViewAnimationWithBlocksPrivate) _modifyAnimationsBySuppressingVelocityForVFD:animations:]
++ +[_UIKeyboardCandidateGenerationContext candidateGenerationContextFromInputModeSwitch:]
++ +[_UIKeyboardInputModeSwitchContext inputModeSwitchContextFromInputMode:toInputMode:]
++ +[_UISignalAnalytics asyncSendCandidateBarSignal:payload:]
++ +[_UISignalAnalytics getIAChannelCandidateBar]
++ +[_UISignalAnalytics getIASignalCandidateBarReset]
++ +[_UIWeakGestureTarget gestureAction]
++ -[UIBarButtonItem _uniquifyNSToolbarItemIdentifierAgainstExisting:]
++ -[UIBarButtonItemGroup _isSpecialCasedAppKitItemIdentifier:]
++ -[UIBarButtonItemGroup _uniquifyNSToolbarItemIdentifierAgainstExisting:]
++ -[UICollectionView _scrollAnimationAdjustsForContentOffsetDelta]
++ -[UICollectionView _setTypeSelectInputMethod:]
++ -[UICollectionView _typeSelectInputMethod]
++ -[UIInputWindowController viewToIgnoreDockItemTouchAtPoint:fromView:]
++ -[UIKBRTIPartner _cleanUpInputSession]
++ -[UIKBRenderFactoryHWR_Floating backdropCornerRadius]
++ -[UIKBRenderFactoryHWR_Portrait backdropCornerRadius]
++ -[UIKBRenderFactoryiPadHWR_Portrait backdropCornerRadius]
++ -[UIKBRenderFactoryiPhone carPlaySymbolImageFontSize]
++ -[UIKeyboardAutocorrectionController candidateGenerationContext]
++ -[UIKeyboardAutocorrectionController performBlock:withCandidateGenerationContext:]
++ -[UIKeyboardAutocorrectionController setCandidateGenerationContext:]
++ -[UIKeyboardAutocorrectionController setNeedsAutocorrectionWithContext:]
++ -[UIKeyboardDockView shouldIgnoreTouchAtPoint:]
++ -[UIKeyboardImpl generateAutocorrectionWithGenerationContext:executionContext:]
++ -[UIKeyboardInputModeController deviceStateIsLocking]
++ -[UIKeyboardLayoutStar additionalPadding]
++ -[UIKeyboardLayoutStar ignoresShiftRendering]
++ -[UIKeyboardPreferencesController valueForPreferenceKey:forceUpdate:]
++ -[UISearchTextField _isSpecialCasedAppKitItemIdentifier:]
++ -[UISearchTextField _uniquifyNSToolbarItemIdentifierAgainstExisting:]
++ -[UISwipeActionDynamicPullView _setFrame:processSizeChange:]
++ -[UIViewAnimationState shouldSuppressVelocityForVFD]
++ -[_UIApplicationInfo effectiveUIRequiresFullScreenValue]
++ -[_UIApplicationInfoParser _initWithApplicationPlistDictionary:]
++ -[_UIApplicationInfoParser effectiveUIRequiresFullScreenValue]
++ -[_UIApplicationInfoParser uiRequiresFullScreenIgnoredStartingWithVersion]
++ -[_UIButtonBarStackView setDisableAnimationsForNextLayout]
++ -[_UICollectionViewTypeSelectController inputMethod]
++ -[_UICollectionViewTypeSelectController setInputMethod:]
++ -[_UIContentViewEditingController passthroughScrollInteractionDidRecognize:atLocation:]
++ -[_UIContextMenuContainerView passthroughScrollInteractionDidRecognize:atLocation:]
++ -[_UIDatePickerCompactTimeLabel passthroughScrollInteractionDidRecognize:atLocation:]
++ -[_UIDatePickerContainerViewController passthroughScrollInteractionDidRecognize:atLocation:]
++ -[_UIDatePickerView passthroughScrollInteractionDidRecognize:atLocation:]
++ -[_UIDoubleTapInteraction neverRecognizeSimultaneouslyWithOtherGestures]
++ -[_UIDoubleTapInteraction setNeverRecognizeSimultaneouslyWithOtherGestures:]
++ -[_UIEditMenuListView _effectivePaginationContainerSize]
++ -[_UIFieldEditorSystemInputHost _borderPaddingX]
++ -[_UIKeyboardCandidateGenerationContext .cxx_destruct]
++ -[_UIKeyboardCandidateGenerationContext inputModeSwitch]
++ -[_UIKeyboardCandidateGenerationContext setInputModeSwitch:]
++ -[_UIKeyboardInputModeSwitchContext .cxx_destruct]
++ -[_UIKeyboardInputModeSwitchContext nextInputMode]
++ -[_UIKeyboardInputModeSwitchContext previousInputMode]
++ -[_UIKeyboardInputModeSwitchContext setNextInputMode:]
++ -[_UIKeyboardInputModeSwitchContext setPreviousInputMode:]
++ -[_UIKeyboardStateManager currentCandidateRequestGenerationContext]
++ -[_UIKeyboardStateManager generateAutocorrectionWithGenerationContext:executionContext:]
++ -[_UIKeyboardStateManager generateAutocorrectionsWithGenerationContext:completionHandler:]
++ -[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:candidateGenerationContext:executionContext:]
++ -[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:candidateGenerationContext:executionContext:]
++ -[_UIKeyboardStateManager inputModeSwitchContext]
++ -[_UIKeyboardStateManager setCurrentCandidateRequestGenerationContext:]
++ -[_UIKeyboardStateManager setInputModeSwitchContext:]
++ -[_UINSToolbarItemGenerator _isSpecialCasedAppKitItemIdentifier:]
++ -[_UINSToolbarItemGenerator _uniquifyNSToolbarItemIdentifierAgainstExisting:]
++ -[_UINSToolbarLayoutExtractionContext .cxx_destruct]
++ -[_UINSToolbarLayoutExtractionContext centeredItems]
++ -[_UINSToolbarLayoutExtractionContext currentItems]
++ -[_UINSToolbarLayoutExtractionContext currentLayout]
++ -[_UINSToolbarLayoutExtractionContext defaultItems]
++ -[_UINSToolbarLayoutExtractionContext haveInspectorToggleGlobally]
++ -[_UINSToolbarLayoutExtractionContext haveSidebarToggleGlobally]
++ -[_UINSToolbarLayoutExtractionContext haveSupplementaryColumn]
++ -[_UINSToolbarLayoutExtractionContext initWithTabBarProvider:haveSupplementaryColumn:]
++ -[_UINSToolbarLayoutExtractionContext itemsToSourceMap]
++ -[_UINSToolbarLayoutExtractionContext knownUniqueToolbarItemIdentifiers]
++ -[_UINSToolbarLayoutExtractionContext leadingSeparatorIdentifier]
++ -[_UINSToolbarLayoutExtractionContext maxCustomizationIndex]
++ -[_UINSToolbarLayoutExtractionContext minCustomizationIndex]
++ -[_UINSToolbarLayoutExtractionContext movableItems]
++ -[_UINSToolbarLayoutExtractionContext moveOnlyItems]
++ -[_UINSToolbarLayoutExtractionContext prepareForExtractionFromLayout:withLeadingSeparatorIdentifier:trailingSeparatorIdentifier:]
++ -[_UINSToolbarLayoutExtractionContext setHaveInspectorToggleGlobally:]
++ -[_UINSToolbarLayoutExtractionContext setHaveSidebarToggleGlobally:]
++ -[_UINSToolbarLayoutExtractionContext setMaxCustomizationIndex:]
++ -[_UINSToolbarLayoutExtractionContext setMinCustomizationIndex:]
++ -[_UINSToolbarLayoutExtractionContext tabBarProvider]
++ -[_UINSToolbarLayoutExtractionContext trailingSeparatorIdentifier]
++ -[_UINavigationBarTitleRenameTextField passthroughScrollInteractionDidRecognize:atLocation:]
++ -[_UIRemoteKeyboards showingRemoteKeyboard]
++ -[_UISearchPresentationController passthroughScrollInteractionDidRecognize:atLocation:]
++ -[_UISearchTextFieldVisualStyle_iOS defaultLeftViewTintColor]
++ -[_UISearchTextFieldVisualStyle_iOS filledLeftViewTintColor]
++ -[_UITabContainerView passthroughScrollInteractionDidRecognize:atLocation:]
++ -[_UITouchDurationObservingGestureRecognizer _handleStateChange:]
++ -[_UITouchDurationObservingGestureRecognizer _weakTarget]
++ -[_UITypeSelectInteraction inputMethod]
++ -[_UITypeSelectInteraction setInputMethod:]
++ -[_UIWeakGestureTarget .cxx_destruct]
++ -[_UIWeakGestureTarget _gestureHandler:]
++ -[_UIWeakGestureTarget initWithTarget:action:]
++ .str.35
++ .str.678
++ GCC_except_table1041
++ GCC_except_table1044
++ GCC_except_table1052
++ GCC_except_table1085
++ GCC_except_table1105
++ GCC_except_table1172
++ GCC_except_table1299
++ GCC_except_table1339
++ GCC_except_table1343
++ GCC_except_table1391
++ GCC_except_table1509
++ GCC_except_table1516
++ GCC_except_table1518
++ GCC_except_table215
++ GCC_except_table230
++ GCC_except_table239
++ GCC_except_table270
++ GCC_except_table276
++ GCC_except_table301
++ GCC_except_table321
++ GCC_except_table327
++ GCC_except_table332
++ GCC_except_table338
++ GCC_except_table364
++ GCC_except_table379
++ GCC_except_table393
++ GCC_except_table399
++ GCC_except_table406
++ GCC_except_table407
++ GCC_except_table439
++ GCC_except_table440
++ GCC_except_table456
++ GCC_except_table460
++ GCC_except_table468
++ GCC_except_table516
++ GCC_except_table517
++ GCC_except_table520
++ GCC_except_table542
++ GCC_except_table548
++ GCC_except_table569
++ GCC_except_table577
++ GCC_except_table620
++ GCC_except_table626
++ GCC_except_table659
++ GCC_except_table694
++ GCC_except_table717
++ GCC_except_table776
++ GCC_except_table822
++ GCC_except_table829
++ GCC_except_table843
++ GCC_except_table859
++ GCC_except_table865
++ GCC_except_table911
++ GCC_except_table914
++ GCC_except_table920
++ GCC_except_table948
++ GCC_except_table965
++ OBJC_IVAR_$_UICandidateViewController._hasRequestedExtraLayoutPass
++ OBJC_IVAR_$_UIKBBlurredKeyView._backdropView
++ OBJC_IVAR_$_UIKBRTIPartner._autoFillIsModalUIPresented
++ OBJC_IVAR_$_UIKeyboardAutocorrectionController._candidateGenerationContext
++ OBJC_IVAR_$_UIViewAnimationState._shouldSuppressVelocityForVFD
++ OBJC_IVAR_$__UIApplicationInfoParser._effectiveUIRequiresFullScreenValue
++ OBJC_IVAR_$__UIApplicationInfoParser._uiRequiresFullScreenIgnoredStartingWithVersion
++ OBJC_IVAR_$__UIDoubleTapInteraction._neverRecognizeSimultaneouslyWithOtherGestures
++ OBJC_IVAR_$__UIKeyboardCandidateGenerationContext._inputModeSwitch
++ OBJC_IVAR_$__UIKeyboardInputModeSwitchContext._nextInputMode
++ OBJC_IVAR_$__UIKeyboardInputModeSwitchContext._previousInputMode
++ OBJC_IVAR_$__UIKeyboardStateManager._currentCandidateRequestGenerationContext
++ OBJC_IVAR_$__UIKeyboardStateManager._inputModeSwitchContext
++ OBJC_IVAR_$__UINSToolbarItemGenerator._isSpecialCasedAppKitItem
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._centeredItems
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._currentItems
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._currentLayout
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._defaultItems
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._haveInspectorToggleGlobally
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._haveSidebarToggleGlobally
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._haveSupplementaryColumn
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._itemsToSourceMap
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._knownUniqueToolbarItemIdentifiers
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._leadingSeparatorIdentifier
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._maxCustomizationIndex
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._minCustomizationIndex
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._movableItems
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._moveOnlyItems
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._tabBarProvider
++ OBJC_IVAR_$__UINSToolbarLayoutExtractionContext._trailingSeparatorIdentifier
++ OBJC_IVAR_$__UITypeSelectInteraction._inputMethod
++ OBJC_IVAR_$__UIWeakGestureTarget._action
++ OBJC_IVAR_$__UIWeakGestureTarget._target
++ _OBJC_CLASS_$__TtC5UIKit20_UINavigationBarSpec
++ _OBJC_CLASS_$__TtC5UIKit30_UINavigationBarSettingsDomain
++ _OBJC_CLASS_$__TtC5UIKit35_UINavigationBarTitleTransitionSpec
++ _OBJC_CLASS_$__UIKeyboardCandidateGenerationContext
++ _OBJC_CLASS_$__UIKeyboardInputModeSwitchContext
++ _OBJC_CLASS_$__UINSToolbarLayoutExtractionContext
++ _OBJC_CLASS_$__UIWeakGestureTarget
++ _OBJC_METACLASS_$__TtC5UIKit20_UINavigationBarSpec
++ _OBJC_METACLASS_$__TtC5UIKit30_UINavigationBarSettingsDomain
++ _OBJC_METACLASS_$__TtC5UIKit35_UINavigationBarTitleTransitionSpec
++ _OBJC_METACLASS_$__UIKeyboardCandidateGenerationContext
++ _OBJC_METACLASS_$__UIKeyboardInputModeSwitchContext
++ _OBJC_METACLASS_$__UINSToolbarLayoutExtractionContext
++ _OBJC_METACLASS_$__UIWeakGestureTarget
++ _UIKBAttributeNameIgnoreShiftRendering
++ _UIKeyboardDecoupledMultiscriptInputModes
++ _UIKeyboardMultiscriptEnabledForInputModes
++ __102-[UICollectionView _updateWithItems:tentativelyForReordering:propertyAnimator:collectionViewAnimator:]_block_invoke.928
++ __102-[UICollectionView _updateWithItems:tentativelyForReordering:propertyAnimator:collectionViewAnimator:]_block_invoke.934
++ __102-[UICollectionView _updateWithItems:tentativelyForReordering:propertyAnimator:collectionViewAnimator:]_block_invoke_2.931
++ __102-[UICollectionView _updateWithItems:tentativelyForReordering:propertyAnimator:collectionViewAnimator:]_block_invoke_2.935
++ __102-[UIKeyboardSceneDelegate _reloadInputViewsForKeyWindowSceneResponder:force:fromBecomeFirstResponder:]_block_invoke.533
++ __102-[UIKeyboardSceneDelegate _reloadInputViewsForKeyWindowSceneResponder:force:fromBecomeFirstResponder:]_block_invoke.539
++ __102-[UIKeyboardSceneDelegate _reloadInputViewsForKeyWindowSceneResponder:force:fromBecomeFirstResponder:]_block_invoke.546
++ __102-[UIKeyboardSceneDelegate _reloadInputViewsForKeyWindowSceneResponder:force:fromBecomeFirstResponder:]_block_invoke.548
++ __103-[_UIKeyboardStateManager acceptAutocorrectionWithCompletionHandler:requestedByRemoteInputDestination:]_block_invoke.1349
++ __140-[_UIKeyboardStateManager _setupDelegate:delegateSame:hardwareKeyboardStateChanged:endingInputSessionIdentifier:force:delayEndInputSession:]_block_invoke.511
++ __140-[_UIKeyboardStateManager _setupDelegate:delegateSame:hardwareKeyboardStateChanged:endingInputSessionIdentifier:force:delayEndInputSession:]_block_invoke.526
++ __140-[_UIKeyboardStateManager _setupDelegate:delegateSame:hardwareKeyboardStateChanged:endingInputSessionIdentifier:force:delayEndInputSession:]_block_invoke_2.529
++ __140-[_UIKeyboardStateManager _setupDelegate:delegateSame:hardwareKeyboardStateChanged:endingInputSessionIdentifier:force:delayEndInputSession:]_block_invoke_3.532
++ __37-[_UIRemoteKeyboards startConnection]_block_invoke.410
++ __37-[_UIRemoteKeyboards startConnection]_block_invoke.412
++ __43-[_UIRemoteKeyboards peekApplicationEvent:]_block_invoke.683
++ __44-[_UIRemoteKeyboards applicationDidSuspend:]_block_invoke.606
++ __45-[_UIRemoteKeyboards queue_failedConnection:]_block_invoke.397
++ __47-[_UIKeyboardStateManager acceptAutocorrection]_block_invoke.1362
++ __47-[_UIKeyboardStateManager acceptAutocorrection]_block_invoke.1373
++ __47-[_UIKeyboardStateManager acceptAutocorrection]_block_invoke_2.1374
++ __47-[_UIKeyboardStateManager acceptAutocorrection]_block_invoke_3.1377
++ __47-[_UIKeyboardStateManager acceptAutocorrection]_block_invoke_4.1380
++ __58-[_UIKeyboardStateManager performKeyboardOutput:userInfo:]_block_invoke.1023
++ __63-[UIView(Geometry) _applyAutoresizingMaskWithOldSuperviewSize:]_block_invoke.2724
++ __64-[_UIKeyboardStateManager handleKeyboardInput:executionContext:]_block_invoke.922
++ __70-[UIKeyboardSceneDelegate setKeyWindowSceneInputViews:animationStyle:]_block_invoke.587
++ __70-[UIKeyboardSceneDelegate setKeyWindowSceneInputViews:animationStyle:]_block_invoke.592
++ __71+[UIView(Animation) _completeAnimationWithUUID:duration:curve:reverse:]_block_invoke.3056
++ __79-[_UIKeyboardStateManager syncInputManagerToKeyboardStateWithExecutionContext:]_block_invoke.911
++ __94-[UICollectionView _updateOrderingOfViewsInDisappearingViewAnimations:onScreenViewAnimations:]_block_invoke.907
++ __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke.423
++ __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke.427
++ __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke.433
++ __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke_2.431
++ __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke_2.436
++ __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke_3.432
++ __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke_3.437
++ __98+[UIView(UIViewAnimationWithBlocks) performSystemAnimation:onViews:options:animations:completion:]_block_invoke.3212
++ __Block_byref_object_copy_.22
++ __Block_byref_object_dispose_.23
++ __CLASS_METHODS__TtC5UIKit20_UINavigationBarSpec
++ __CLASS_METHODS__TtC5UIKit30_UINavigationBarSettingsDomain
++ __CLASS_METHODS__TtC5UIKit35_UINavigationBarTitleTransitionSpec
++ __DATA__TtC5UIKit20_UINavigationBarSpec
++ __DATA__TtC5UIKit30_UINavigationBarSettingsDomain
++ __DATA__TtC5UIKit35_UINavigationBarTitleTransitionSpec
++ __INSTANCE_METHODS__TtC5UIKit20_UINavigationBarSpec
++ __INSTANCE_METHODS__TtC5UIKit35_UINavigationBarTitleTransitionSpec
++ __IVARS__TtC5UIKit20_UINavigationBarSpec
++ __IVARS__TtC5UIKit35_UINavigationBarTitleTransitionSpec
++ __METACLASS_DATA__TtC5UIKit20_UINavigationBarSpec
++ __METACLASS_DATA__TtC5UIKit30_UINavigationBarSettingsDomain
++ __METACLASS_DATA__TtC5UIKit35_UINavigationBarTitleTransitionSpec
++ __OBJC_$_CLASS_METHODS_UIView(CornerConfiguration|CornerProvider|UIKitCore|AppIntentsAnnotationsDebugDescription|_UIFlexInteraction|SwiftC2|ViewMasking|ConcentricLayout|ViewMaskingProvider|UIKitCore1|UIKitCore2|UIKitCore3|AlphaOverride|UIKitCore4|_UIViewMaterial|Glass|BackgroundSuppression|MonochromaticTreatment|Monochromatic|UIKitCore5|InProcessAlongsideAnimations|LayoutRegions|SwiftUIAnimation|DynamicLayoutGuides|UIObservationTracking|_UIUpdateContent|HybridPropertyAnimator|UIHoverStyle|UIShapeInternal|UIKitAccessibilityInterfaceBuilderSupport|UIAccessibilityInvertColors|UIAccessibilityInvertColorsInternal|UIInterfaceActionRepresentationView|_UIShapeConvenience|UIRenderingGroupFlags|UIContentSizeCategoryLimit|UIContentSizeCategoryLimit_Internal|_UIButtonBarItemLayout|UINavigationBarAdditions|_UIWTCProofreadDecorating|_UIWritingToolsResponderSupport|VisualDescriptionAdditions|CollectionTableAnimation|UIReferenceLibraryViewController_UIViewExtensions|_UIFlocker|_UIBarCustomizationChiclet|UIDragging|KeyboardSceneDelegate|UIKit_StandardEditActions|UIActivityItemsConfiguration_Private|_UIDirectionalManualLayout|inputResponderController|_UIViewBacking|_UIViewBackingMaterialThemesSupport|MaterialThemes|MultiLayer|_UIFallbackEnvironment|UIKB_UIViewExtras|UIAutocorrectInlinePrompt|_UISearchBarCompatibilityClippingViewSupport|ResponderDebug|_UIConstraintBasedLayoutEmbedding|_UIConstraintBasedLayoutMeasuring|UIHoverStyle_Internal|UITextInputView|UIMorphableInternal|_UIPortalView|_UIPickerReuse|_UITouchForceObservable|_UIHDRAnimations|SnapshottingSupportSystemIdentifier|SnapshottingSupport|UISystemStatusUISupport|StatusBarAdditions_Internal|AddStickerAnimation|NSLayoutSpacingItem|_UIMorphingView|UITextEffectsOrdering|UITextEffectsWindowAdditions|UITextField|UILargeContentViewer|UILargeContentViewerPrivate|UILargeContentViewerInternal|UICatalystMacIdiomUnsupported_Private|UICatalystMacIdiomUnsupported_Internal|XcodeDebuggerSupport|_UIDragEventSupport|ViewService|FluidTransitions|_UILayoutArrangementInternalAdditions|_UIOrderedLayoutArrangementInternalAdditions|_UILACanvasSupport|_UIOldConstraintBasedLayoutSupport|UIAutolayoutTAMIC_NO_EngineHosting|UIDisableLayoutFlushingCount|UIConstraintBasedLayout|AdditionalLayoutSupport|UIConstraintBasedLayout_EngineDelegate|_UIKitLayoutSpacing|_UIKitLayoutSpacing_Private|iOSMac|Geometry|HangTracer|InProcessAnimations_Internal|Hierarchy|Rendering|Animation|UIViewAnimationWithBlocks|UIViewAnimationWithBlocksPrivate|UIViewKeyframeAnimations|Deprecated|ScrollNotification|Internal|UIViewAnimation_ForSystemShellOnly|UIView_ForSpringBoardOnly|_UIPointerInteractionAssistant|Dragging|UIViewGestures|CALayerDelegate|UIDebugging|UIDebuggingInternal|SyntheticEvents|UIViewStyleAdditions|ClassicAdditions|UIAutoscrollAdditions|UIScrollAdditions|_UIAccessibilityButtonShapesSupport|ActivityContinuation|UIViewRTL|UIViewLayoutConstraintCreation|UIViewBoundingPathSupport|UIViewBoundingPathSupportInternal|UserInterfaceStyle|_UIDynamicUserInterfaceStyleSPI|DictationSPI|VisibilityNotification|VisibilityNotificationPropagation|_UIKitViewLandmarks|UIKitManual|AutoLayoutManual|ContentEffects|_UIPopoverPresentationControllerSourceItem_Internal|_UIViewLayoutFeedbackDebuggingSupport|iOSMacServicesSupport)
++ __OBJC_$_CLASS_METHODS__UIKeyboardCandidateGenerationContext
++ __OBJC_$_CLASS_METHODS__UIKeyboardInputModeSwitchContext
++ __OBJC_$_CLASS_METHODS__UIWeakGestureTarget
++ __OBJC_$_CLASS_PROP_LIST__UIWeakGestureTarget
++ __OBJC_$_INSTANCE_METHODS_UIView(CornerConfiguration|CornerProvider|UIKitCore|AppIntentsAnnotationsDebugDescription|_UIFlexInteraction|SwiftC2|ViewMasking|ConcentricLayout|ViewMaskingProvider|UIKitCore1|UIKitCore2|UIKitCore3|AlphaOverride|UIKitCore4|_UIViewMaterial|Glass|BackgroundSuppression|MonochromaticTreatment|Monochromatic|UIKitCore5|InProcessAlongsideAnimations|LayoutRegions|SwiftUIAnimation|DynamicLayoutGuides|UIObservationTracking|_UIUpdateContent|HybridPropertyAnimator|UIHoverStyle|UIShapeInternal|UIKitAccessibilityInterfaceBuilderSupport|UIAccessibilityInvertColors|UIAccessibilityInvertColorsInternal|UIInterfaceActionRepresentationView|_UIShapeConvenience|UIRenderingGroupFlags|UIContentSizeCategoryLimit|UIContentSizeCategoryLimit_Internal|_UIButtonBarItemLayout|UINavigationBarAdditions|_UIWTCProofreadDecorating|_UIWritingToolsResponderSupport|VisualDescriptionAdditions|CollectionTableAnimation|UIReferenceLibraryViewController_UIViewExtensions|_UIFlocker|_UIBarCustomizationChiclet|UIDragging|KeyboardSceneDelegate|UIKit_StandardEditActions|UIActivityItemsConfiguration_Private|_UIDirectionalManualLayout|inputResponderController|_UIViewBacking|_UIViewBackingMaterialThemesSupport|MaterialThemes|MultiLayer|_UIFallbackEnvironment|UIKB_UIViewExtras|UIAutocorrectInlinePrompt|_UISearchBarCompatibilityClippingViewSupport|ResponderDebug|_UIConstraintBasedLayoutEmbedding|_UIConstraintBasedLayoutMeasuring|UIHoverStyle_Internal|UITextInputView|UIMorphableInternal|_UIPortalView|_UIPickerReuse|_UITouchForceObservable|_UIHDRAnimations|SnapshottingSupportSystemIdentifier|SnapshottingSupport|UISystemStatusUISupport|StatusBarAdditions_Internal|AddStickerAnimation|NSLayoutSpacingItem|_UIMorphingView|UITextEffectsOrdering|UITextEffectsWindowAdditions|UITextField|UILargeContentViewer|UILargeContentViewerPrivate|UILargeContentViewerInternal|UICatalystMacIdiomUnsupported_Private|UICatalystMacIdiomUnsupported_Internal|XcodeDebuggerSupport|_UIDragEventSupport|ViewService|FluidTransitions|_UILayoutArrangementInternalAdditions|_UIOrderedLayoutArrangementInternalAdditions|_UILACanvasSupport|_UIOldConstraintBasedLayoutSupport|UIAutolayoutTAMIC_NO_EngineHosting|UIDisableLayoutFlushingCount|UIConstraintBasedLayout|AdditionalLayoutSupport|UIConstraintBasedLayout_EngineDelegate|_UIKitLayoutSpacing|_UIKitLayoutSpacing_Private|iOSMac|Geometry|HangTracer|InProcessAnimations_Internal|Hierarchy|Rendering|Animation|UIViewAnimationWithBlocks|UIViewAnimationWithBlocksPrivate|UIViewKeyframeAnimations|Deprecated|ScrollNotification|Internal|UIViewAnimation_ForSystemShellOnly|UIView_ForSpringBoardOnly|_UIPointerInteractionAssistant|Dragging|UIViewGestures|CALayerDelegate|UIDebugging|UIDebuggingInternal|SyntheticEvents|UIViewStyleAdditions|ClassicAdditions|UIAutoscrollAdditions|UIScrollAdditions|_UIAccessibilityButtonShapesSupport|ActivityContinuation|UIViewRTL|UIViewLayoutConstraintCreation|UIViewBoundingPathSupport|UIViewBoundingPathSupportInternal|UserInterfaceStyle|_UIDynamicUserInterfaceStyleSPI|DictationSPI|VisibilityNotification|VisibilityNotificationPropagation|_UIKitViewLandmarks|UIKitManual|AutoLayoutManual|ContentEffects|_UIPopoverPresentationControllerSourceItem_Internal|_UIViewLayoutFeedbackDebuggingSupport|iOSMacServicesSupport)
++ __OBJC_$_INSTANCE_METHODS__UIKeyboardCandidateGenerationContext
++ __OBJC_$_INSTANCE_METHODS__UIKeyboardInputModeSwitchContext
++ __OBJC_$_INSTANCE_METHODS__UINSToolbarLayoutExtractionContext
++ __OBJC_$_INSTANCE_METHODS__UIWeakGestureTarget
++ __OBJC_$_INSTANCE_VARIABLES__UIKeyboardCandidateGenerationContext
++ __OBJC_$_INSTANCE_VARIABLES__UIKeyboardInputModeSwitchContext
++ __OBJC_$_INSTANCE_VARIABLES__UINSToolbarLayoutExtractionContext
++ __OBJC_$_INSTANCE_VARIABLES__UIWeakGestureTarget
++ __OBJC_$_PROP_LIST__UIKeyboardCandidateGenerationContext
++ __OBJC_$_PROP_LIST__UIKeyboardInputModeSwitchContext
++ __OBJC_$_PROP_LIST__UINSToolbarLayoutExtractionContext
++ __OBJC_CLASS_PROTOCOLS_$_UIView(CornerConfiguration|CornerProvider|UIKitCore|AppIntentsAnnotationsDebugDescription|_UIFlexInteraction|SwiftC2|ViewMasking|ConcentricLayout|ViewMaskingProvider|UIKitCore1|UIKitCore2|UIKitCore3|AlphaOverride|UIKitCore4|_UIViewMaterial|Glass|BackgroundSuppression|MonochromaticTreatment|Monochromatic|UIKitCore5|InProcessAlongsideAnimations|LayoutRegions|SwiftUIAnimation|DynamicLayoutGuides|UIObservationTracking|_UIUpdateContent|HybridPropertyAnimator|UIHoverStyle|UIShapeInternal|UIKitAccessibilityInterfaceBuilderSupport|UIAccessibilityInvertColors|UIAccessibilityInvertColorsInternal|UIInterfaceActionRepresentationView|_UIShapeConvenience|UIRenderingGroupFlags|UIContentSizeCategoryLimit|UIContentSizeCategoryLimit_Internal|_UIButtonBarItemLayout|UINavigationBarAdditions|_UIWTCProofreadDecorating|_UIWritingToolsResponderSupport|VisualDescriptionAdditions|CollectionTableAnimation|UIReferenceLibraryViewController_UIViewExtensions|_UIFlocker|_UIBarCustomizationChiclet|UIDragging|KeyboardSceneDelegate|UIKit_StandardEditActions|UIActivityItemsConfiguration_Private|_UIDirectionalManualLayout|inputResponderController|_UIViewBacking|_UIViewBackingMaterialThemesSupport|MaterialThemes|MultiLayer|_UIFallbackEnvironment|UIKB_UIViewExtras|UIAutocorrectInlinePrompt|_UISearchBarCompatibilityClippingViewSupport|ResponderDebug|_UIConstraintBasedLayoutEmbedding|_UIConstraintBasedLayoutMeasuring|UIHoverStyle_Internal|UITextInputView|UIMorphableInternal|_UIPortalView|_UIPickerReuse|_UITouchForceObservable|_UIHDRAnimations|SnapshottingSupportSystemIdentifier|SnapshottingSupport|UISystemStatusUISupport|StatusBarAdditions_Internal|AddStickerAnimation|NSLayoutSpacingItem|_UIMorphingView|UITextEffectsOrdering|UITextEffectsWindowAdditions|UITextField|UILargeContentViewer|UILargeContentViewerPrivate|UILargeContentViewerInternal|UICatalystMacIdiomUnsupported_Private|UICatalystMacIdiomUnsupported_Internal|XcodeDebuggerSupport|_UIDragEventSupport|ViewService|FluidTransitions|_UILayoutArrangementInternalAdditions|_UIOrderedLayoutArrangementInternalAdditions|_UILACanvasSupport|_UIOldConstraintBasedLayoutSupport|UIAutolayoutTAMIC_NO_EngineHosting|UIDisableLayoutFlushingCount|UIConstraintBasedLayout|AdditionalLayoutSupport|UIConstraintBasedLayout_EngineDelegate|_UIKitLayoutSpacing|_UIKitLayoutSpacing_Private|iOSMac|Geometry|HangTracer|InProcessAnimations_Internal|Hierarchy|Rendering|Animation|UIViewAnimationWithBlocks|UIViewAnimationWithBlocksPrivate|UIViewKeyframeAnimations|Deprecated|ScrollNotification|Internal|UIViewAnimation_ForSystemShellOnly|UIView_ForSpringBoardOnly|_UIPointerInteractionAssistant|Dragging|UIViewGestures|CALayerDelegate|UIDebugging|UIDebuggingInternal|SyntheticEvents|UIViewStyleAdditions|ClassicAdditions|UIAutoscrollAdditions|UIScrollAdditions|_UIAccessibilityButtonShapesSupport|ActivityContinuation|UIViewRTL|UIViewLayoutConstraintCreation|UIViewBoundingPathSupport|UIViewBoundingPathSupportInternal|UserInterfaceStyle|_UIDynamicUserInterfaceStyleSPI|DictationSPI|VisibilityNotification|VisibilityNotificationPropagation|_UIKitViewLandmarks|UIKitManual|AutoLayoutManual|ContentEffects|_UIPopoverPresentationControllerSourceItem_Internal|_UIViewLayoutFeedbackDebuggingSupport|iOSMacServicesSupport)
++ __OBJC_CLASS_RO_$__UIKeyboardCandidateGenerationContext
++ __OBJC_CLASS_RO_$__UIKeyboardInputModeSwitchContext
++ __OBJC_CLASS_RO_$__UINSToolbarLayoutExtractionContext
++ __OBJC_CLASS_RO_$__UIWeakGestureTarget
++ __OBJC_METACLASS_RO_$__UIKeyboardCandidateGenerationContext
++ __OBJC_METACLASS_RO_$__UIKeyboardInputModeSwitchContext
++ __OBJC_METACLASS_RO_$__UINSToolbarLayoutExtractionContext
++ __OBJC_METACLASS_RO_$__UIWeakGestureTarget
++ __PROPERTIES__TtC5UIKit20_UINavigationBarSpec
++ __PROPERTIES__TtC5UIKit35_UINavigationBarTitleTransitionSpec
++ __UIApplicationPackedVersionFromString
++ __UITextFieldCapsuleCornerRadiusForBounds
++ __UIWindowSceneNewEffectiveGeometryKey
++ ___129-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:candidateGenerationContext:executionContext:]_block_invoke
++ ___129-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:candidateGenerationContext:executionContext:]_block_invoke_2
++ ___129-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:candidateGenerationContext:executionContext:]_block_invoke_3
++ ___129-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:candidateGenerationContext:executionContext:]_block_invoke_4
++ ___129-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:candidateGenerationContext:executionContext:]_block_invoke_5
++ ___129-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:candidateGenerationContext:executionContext:]_block_invoke_6
++ ___129-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:candidateGenerationContext:executionContext:]_block_invoke_7
++ ___39-[_UIKeyboardStateManager textChanged:]_block_invoke_4
++ ___39-[_UIKeyboardStateManager textChanged:]_block_invoke_5
++ ___39-[_UIKeyboardStateManager textChanged:]_block_invoke_6
++ ___57-[_UIKeyboardStateManager generateCandidatesWithOptions:]_block_invoke_2
++ ___59-[UIView(UIViewBoundingPathSupport) _minimumSafeAreaInsets]_block_invoke
++ ___61-[UISwipeOccurrence prepareWithSwipeDirection:configuration:]_block_invoke
++ ___67-[UIBarButtonItem _uniquifyNSToolbarItemIdentifierAgainstExisting:]_block_invoke
++ ___69-[UIInputWindowController viewToIgnoreDockItemTouchAtPoint:fromView:]_block_invoke
++ ___72-[UIBarButtonItemGroup _uniquifyNSToolbarItemIdentifierAgainstExisting:]_block_invoke
++ ___72-[UIKeyboardAutocorrectionController setNeedsAutocorrectionWithContext:]_block_invoke
++ ___72-[UIKeyboardAutocorrectionController setNeedsAutocorrectionWithContext:]_block_invoke_2
++ ___72-[UIKeyboardAutocorrectionController setNeedsAutocorrectionWithContext:]_block_invoke_3
++ ___72-[UIKeyboardAutocorrectionController setNeedsAutocorrectionWithContext:]_block_invoke_4
++ ___80-[NSAttributedString(_UILabelContentAdditions) supportedMonochromaticTreatment:]_block_invoke_2
++ ___88-[_UIKeyboardStateManager generateAutocorrectionWithGenerationContext:executionContext:]_block_invoke
++ ___88-[_UIKeyboardStateManager generateAutocorrectionWithGenerationContext:executionContext:]_block_invoke_2
++ ___88-[_UIKeyboardStateManager generateAutocorrectionWithGenerationContext:executionContext:]_block_invoke_3
++ ___88-[_UIKeyboardStateManager generateAutocorrectionWithGenerationContext:executionContext:]_block_invoke_4
++ ____UIButtonBarButtonMakerForVisualProvider_block_invoke_2
++ ___block_descriptor_235_e8_32s40s48s56s64s72s80s88s96s104s112r120r128r136r144r152r160r168r176r184r192r200r208r216r224r_e13_"UIView"8?0ls32l8s40l8s48l8r112l8s56l8r120l8s64l8r128l8s72l8r136l8r144l8r152l8r160l8s80l8s88l8r168l8r176l8r184l8r192l8r200l8r208l8s96l8s104l8r216l8r224l8
++ ___block_descriptor_235_e8_32s40s48s56s64s72s80s88s96s104s112r120r128r136r144r152r160r168r176r184r192r200r208r216r224r_e5_v8?0ls32l8s40l8s48l8r112l8s56l8r120l8s64l8r128l8s72l8r136l8r144l8r152l8r160l8s80l8s88l8r168l8r176l8r184l8r192l8r200l8r208l8s96l8s104l8r216l8r224l8
++ ___block_descriptor_43_e8_32s_e8_v12?0B8ls32l8
++ ___block_descriptor_48_e8_32s40bs_e43_B24?0"UIBarButtonItemGroup"8"NSString"16ls32l8s40l8
++ ___block_descriptor_56_e8_32s40s48r_e33_v16?0"UIKeyboardSceneDelegate"8ls32l8s40l8r48l8
++ ___block_descriptor_56_e8_32s40s48s_e30_v16?0"TIAutocorrectionList"8ls32l8s40l8s48l8
++ ___block_descriptor_64_e8_32s40r_e51_v32?0"UIInputWindowControllerHostingItem"8Q16^B24ls32l8r40l8
++ ___block_descriptor_64_e8_32s40s48s_e23_v16?0"NSToolbarItem"8ls32l8s40l8s48l8
++ ___block_descriptor_72_e8_32s40s48s56s64r_e52_v16?0"<_UINavigationBarNSToolbarItemIdentifying>"8ls32l8s40l8s48l8s56l8r64l8
++ ___block_descriptor_88_e8_32s40s48s56s64s72r_e52_v16?0"<_UINavigationBarNSToolbarItemIdentifying>"8ls32l8s40l8s48l8s56l8s64l8r72l8
++ ___block_descriptor_96_e8_32s40s48s56s64s72s80r_e30_B16?0"UIBarButtonItemGroup"8ls32l8s40l8s48l8s56l8s64l8s72l8r80l8
++ ___getIAChannelCandidateBarSymbolLoc_block_invoke
++ ___getIAChannelPencilSymbolLoc_block_invoke
++ ___getIAChannelSafariSymbolLoc_block_invoke
++ ___getIASignalCandidateBarResetSymbolLoc_block_invoke
++ __block_literal_global.1000
++ __block_literal_global.1004
++ __block_literal_global.1008
++ __block_literal_global.1009
++ __block_literal_global.1038
++ __block_literal_global.1042
++ __block_literal_global.1048
++ __block_literal_global.1052
++ __block_literal_global.1054
++ __block_literal_global.1067
++ __block_literal_global.1068
++ __block_literal_global.1070
++ __block_literal_global.1071
++ __block_literal_global.1073
++ __block_literal_global.1081
++ __block_literal_global.1083
++ __block_literal_global.1087
++ __block_literal_global.1089
++ __block_literal_global.1091
++ __block_literal_global.1101
++ __block_literal_global.1106
++ __block_literal_global.1111
++ __block_literal_global.1116
++ __block_literal_global.1121
++ __block_literal_global.1125
++ __block_literal_global.1138
++ __block_literal_global.1140
++ __block_literal_global.1159
++ __block_literal_global.1194
++ __block_literal_global.1196
++ __block_literal_global.1198
++ __block_literal_global.1200
++ __block_literal_global.1221
++ __block_literal_global.1223
++ __block_literal_global.1225
++ __block_literal_global.1227
++ __block_literal_global.1232
++ __block_literal_global.125
++ __block_literal_global.1255
++ __block_literal_global.1257
++ __block_literal_global.1267
++ __block_literal_global.127
++ __block_literal_global.1273
++ __block_literal_global.1275
++ __block_literal_global.1277
++ __block_literal_global.1281
++ __block_literal_global.1283
++ __block_literal_global.1297
++ __block_literal_global.1299
++ __block_literal_global.1309
++ __block_literal_global.1311
++ __block_literal_global.1325
++ __block_literal_global.1334
++ __block_literal_global.1338
++ __block_literal_global.1340
++ __block_literal_global.1368
++ __block_literal_global.1399
++ __block_literal_global.1408
++ __block_literal_global.1410
++ __block_literal_global.1416
++ __block_literal_global.1442
++ __block_literal_global.1446
++ __block_literal_global.1450
++ __block_literal_global.1452
++ __block_literal_global.1477
++ __block_literal_global.1539
++ __block_literal_global.1562
++ __block_literal_global.1568
++ __block_literal_global.1596
++ __block_literal_global.166
++ __block_literal_global.1669
++ __block_literal_global.1673
++ __block_literal_global.1675
++ __block_literal_global.1677
++ __block_literal_global.1679
++ __block_literal_global.1681
++ __block_literal_global.1683
++ __block_literal_global.1687
++ __block_literal_global.1698
++ __block_literal_global.1700
++ __block_literal_global.1704
++ __block_literal_global.1706
++ __block_literal_global.1724
++ __block_literal_global.1726
++ __block_literal_global.1736
++ __block_literal_global.1738
++ __block_literal_global.1740
++ __block_literal_global.1742
++ __block_literal_global.1753
++ __block_literal_global.1755
++ __block_literal_global.1757
++ __block_literal_global.1759
++ __block_literal_global.1761
++ __block_literal_global.1797
++ __block_literal_global.1799
++ __block_literal_global.1801
++ __block_literal_global.1803
++ __block_literal_global.1809
++ __block_literal_global.1811
++ __block_literal_global.1813
++ __block_literal_global.1815
++ __block_literal_global.1821
++ __block_literal_global.1825
++ __block_literal_global.1827
++ __block_literal_global.1832
++ __block_literal_global.1838
++ __block_literal_global.1840
++ __block_literal_global.1842
++ __block_literal_global.1844
++ __block_literal_global.1846
++ __block_literal_global.1848
++ __block_literal_global.1972
++ __block_literal_global.2017
++ __block_literal_global.2076
++ __block_literal_global.2098
++ __block_literal_global.2100
++ __block_literal_global.2111
++ __block_literal_global.2147
++ __block_literal_global.2362
++ __block_literal_global.2374
++ __block_literal_global.2395
++ __block_literal_global.2444
++ __block_literal_global.2448
++ __block_literal_global.265
++ __block_literal_global.2730
++ __block_literal_global.2732
++ __block_literal_global.2734
++ __block_literal_global.2812
++ __block_literal_global.288
++ __block_literal_global.3063
++ __block_literal_global.3067
++ __block_literal_global.3336
++ __block_literal_global.3344
++ __block_literal_global.3346
++ __block_literal_global.3649
++ __block_literal_global.3690
++ __block_literal_global.3691
++ __block_literal_global.3710
++ __block_literal_global.376
++ __block_literal_global.384
++ __block_literal_global.3864
++ __block_literal_global.3876
++ __block_literal_global.4066
++ __block_literal_global.4152
++ __block_literal_global.4163
++ __block_literal_global.4212
++ __block_literal_global.435
++ __block_literal_global.437
++ __block_literal_global.4381
++ __block_literal_global.4393
++ __block_literal_global.4417
++ __block_literal_global.4419
++ __block_literal_global.4424
++ __block_literal_global.4429
++ __block_literal_global.4450
++ __block_literal_global.4461
++ __block_literal_global.4480
++ __block_literal_global.452
++ __block_literal_global.482
++ __block_literal_global.511
++ __block_literal_global.513
++ __block_literal_global.515
++ __block_literal_global.531
++ __block_literal_global.536
++ __block_literal_global.542
++ __block_literal_global.544
++ __block_literal_global.548
++ __block_literal_global.550
++ __block_literal_global.559
++ __block_literal_global.561
++ __block_literal_global.569
++ __block_literal_global.579
++ __block_literal_global.597
++ __block_literal_global.611
++ __block_literal_global.623
++ __block_literal_global.636
++ __block_literal_global.641
++ __block_literal_global.650
++ __block_literal_global.668
++ __block_literal_global.679
++ __block_literal_global.681
++ __block_literal_global.685
++ __block_literal_global.687
++ __block_literal_global.692
++ __block_literal_global.696
++ __block_literal_global.698
++ __block_literal_global.711
++ __block_literal_global.739
++ __block_literal_global.749
++ __block_literal_global.752
++ __block_literal_global.764
++ __block_literal_global.817
++ __block_literal_global.834
++ __block_literal_global.836
++ __block_literal_global.848
++ __block_literal_global.851
++ __block_literal_global.858
++ __block_literal_global.869
++ __block_literal_global.871
++ __block_literal_global.873
++ __block_literal_global.879
++ __block_literal_global.881
++ __block_literal_global.887
++ __block_literal_global.891
++ __block_literal_global.893
++ __block_literal_global.894
++ __block_literal_global.910
++ __block_literal_global.913
++ __block_literal_global.916
++ __block_literal_global.919
++ __block_literal_global.956
++ __block_literal_global.976
++ __block_literal_global.978
++ __block_literal_global.995
++ __block_literal_global.998
++ _associated conformance 5UIKit15_BackgroundData33_FE53B1CE385CEEC5B789D2CA9BD7C0EBLLV17SuppressionReasonOSHAASQ
++ _autolayoutSpacingAtEdge:forAttribute:nextToNeighbor:edge:attribute:multiplier:.__s_category.1143
++ _autolayoutSpacingAtEdge:forAttribute:nextToNeighbor:edge:attribute:multiplier:.__s_category.1146
++ _objc_msgSend$_borderPaddingX
++ _objc_msgSend$_cleanUpInputSession
++ _objc_msgSend$_effectivePaginationContainerSize
++ _objc_msgSend$_initWithApplicationPlistDictionary:
++ _objc_msgSend$_installGlass:
++ _objc_msgSend$_scrollAnimationAdjustsForContentOffsetDelta
++ _objc_msgSend$_setFrame:processSizeChange:
++ _objc_msgSend$_setTypeSelectInputMethod:
++ _objc_msgSend$_subviewWantsAutolayout
++ _objc_msgSend$_ui_normalizedTextRangesFromTextRanges:
++ _objc_msgSend$_ui_textRanges:equalToTextRanges:
++ _objc_msgSend$_uniquifyNSToolbarItemIdentifierAgainstExisting:
++ _objc_msgSend$additionalPadding
++ _objc_msgSend$asyncSendCandidateBarSignal:payload:
++ _objc_msgSend$backdropCornerRadius
++ _objc_msgSend$candidateGenerationContext
++ _objc_msgSend$candidateGenerationContextFromInputModeSwitch:
++ _objc_msgSend$carPlaySymbolImageFontSize
++ _objc_msgSend$currentItems
++ _objc_msgSend$defaultItems
++ _objc_msgSend$deviceStateIsLocking
++ _objc_msgSend$effectiveUIRequiresFullScreenValue
++ _objc_msgSend$generateAutocorrectionWithGenerationContext:executionContext:
++ _objc_msgSend$generateAutocorrectionsWithGenerationContext:completionHandler:
++ _objc_msgSend$gestureAction
++ _objc_msgSend$getIAChannelCandidateBar
++ _objc_msgSend$getIASignalCandidateBarReset
++ _objc_msgSend$haveInspectorToggleGlobally
++ _objc_msgSend$haveSidebarToggleGlobally
++ _objc_msgSend$haveSupplementaryColumn
++ _objc_msgSend$ignoresShiftRendering
++ _objc_msgSend$initWithTabBarProvider:haveSupplementaryColumn:
++ _objc_msgSend$inputManagerDidGenerateAutocorrections:candidateGenerationContext:executionContext:
++ _objc_msgSend$inputManagerDidGenerateAutocorrections:forPredictiveInput:candidateGenerationContext:executionContext:
++ _objc_msgSend$inputMethod
++ _objc_msgSend$inputModeSwitchContext
++ _objc_msgSend$inputModeSwitchContextFromInputMode:toInputMode:
++ _objc_msgSend$itemsToSourceMap
++ _objc_msgSend$keyByKeyName:
++ _objc_msgSend$knownUniqueToolbarItemIdentifiers
++ _objc_msgSend$leadingSeparatorIdentifier
++ _objc_msgSend$movableItems
++ _objc_msgSend$moveOnlyItems
++ _objc_msgSend$neverRecognizeSimultaneouslyWithOtherGestures
++ _objc_msgSend$performBlock:withCandidateGenerationContext:
++ _objc_msgSend$prepareForExtractionFromLayout:withLeadingSeparatorIdentifier:trailingSeparatorIdentifier:
++ _objc_msgSend$prepareForNextKeyResponderFromCurrentWindowSceneResponder:
++ _objc_msgSend$setCurrentCandidateRequestGenerationContext:
++ _objc_msgSend$setDisableAnimationsForNextLayout
++ _objc_msgSend$setHaveInspectorToggleGlobally:
++ _objc_msgSend$setHaveSidebarToggleGlobally:
++ _objc_msgSend$setInputMethod:
++ _objc_msgSend$setInputModeSwitch:
++ _objc_msgSend$setInputModeSwitchContext:
++ _objc_msgSend$setNeedsAutocorrectionWithContext:
++ _objc_msgSend$setNeverRecognizeSimultaneouslyWithOtherGestures:
++ _objc_msgSend$setNextInputMode:
++ _objc_msgSend$setPreviousInputMode:
++ _objc_msgSend$setScrollPocketCollectorInteraction:
++ _objc_msgSend$shouldIgnoreTouchAtPoint:
++ _objc_msgSend$showingRemoteKeyboard
++ _objc_msgSend$trailingSeparatorIdentifier
++ _objc_msgSend$valueForPreferenceKey:forceUpdate:
++ _objc_msgSend$viewToIgnoreDockItemTouchAtPoint:fromView:
++ _symbolic Say_____ycG 12CoreGraphics7CGFloatV
++ _symbolic So17_UITabBarItemDataCSg
++ _symbolic So35_UIScrollPocketContainerInteractionC
++ _symbolic _____ 5UIKit15_BackgroundData33_FE53B1CE385CEEC5B789D2CA9BD7C0EBLLV17SuppressionReasonO
++ _symbolic _____ 5UIKit20_UINavigationBarSpecC
++ _symbolic _____ 5UIKit23_UILiquidMorphAnimationC14MorphableGroupV
++ _symbolic _____ 5UIKit30_UINavigationBarSettingsDomainC
++ _symbolic _____ 5UIKit35_UINavigationBarTitleTransitionSpecC
++ _symbolic _____AA_____Iegnnd_ 5UIKit16UIAnimatableRectV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit16UIAnimatableSizeV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit17UIAnimatableColorV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit17UIAnimatableFloatV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit17UIAnimatablePointV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit18UIAnimatableVectorV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit21UIAnimatableTransformV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit22UIAnimatableColorArrayV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit23UIAnimatableColorMatrixV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit23UIAnimatableCornerRadiiV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit23UIAnimatableScaledFloatV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit25UIAnimatableMeshTransformV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit26UIAnimatableNormalizedRectV 12CoreGraphics7CGFloatV
++ _symbolic _____AA_____Iegnnd_ 5UIKit27UIAnimatableNormalizedPointV 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit16UIAnimatableRectV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit16UIAnimatableSizeV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit17UIAnimatableColorV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit17UIAnimatableFloatV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit17UIAnimatablePointV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit18UIAnimatableVectorV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit21UIAnimatableTransformV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit22UIAnimatableColorArrayV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit23UIAnimatableColorMatrixV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit23UIAnimatableCornerRadiiV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit23UIAnimatableScaledFloatV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit25UIAnimatableMeshTransformV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit26UIAnimatableNormalizedRectV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____AA__________Iegnngd_ 5UIKit27UIAnimatableNormalizedPointV AA25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic _____Iegd_ 12CoreGraphics7CGFloatV
++ _symbolic _____Sg 5UIKit15_BackgroundData33_FE53B1CE385CEEC5B789D2CA9BD7C0EBLLV17SuppressionReasonO
++ _symbolic _____SgXw 5UIKit30_UIMorphAnimationContainerViewC
++ _symbolic _____SgXwz_Xx 5UIKit30_UIMorphAnimationContainerViewC
++ _symbolic __________Ieggd_ 5UIKit25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic __________cSg 12CoreGraphics7CGFloatV 5UIKit25InProcessAnimationManagerC
++ _symbolic _____y_____ycG s23_ContiguousArrayStorageC 12CoreGraphics7CGFloatV
++ _symbolic _____z_Xx So16CAFrameRateRangeV
++ _symbolic xx_____Iegnnd_ 12CoreGraphics7CGFloatV
++ _symbolic xx__________Iegnngd_ 5UIKit25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _symbolic xx__________Iegnngd_Sg 5UIKit25InProcessAnimationManagerC 12CoreGraphics7CGFloatV
++ _uniquifyNSToolbarItemIdentifierAgainstExisting:.once
++ block_copy_helper.136
++ block_copy_helper.194
++ block_copy_helper.195
++ block_copy_helper.201
++ block_copy_helper.208
++ block_copy_helper.211
++ block_copy_helper.219
++ block_copy_helper.220
++ block_copy_helper.228
++ block_copy_helper.229
++ block_copy_helper.231
++ block_copy_helper.234
++ block_copy_helper.237
++ block_copy_helper.238
++ block_copy_helper.241
++ block_copy_helper.243
++ block_copy_helper.247
++ block_copy_helper.250
++ block_copy_helper.258
++ block_copy_helper.284
++ block_copy_helper.300
++ block_copy_helper.306
++ block_copy_helper.309
++ block_copy_helper.322
++ block_copy_helper.327
++ block_copy_helper.336
++ block_copy_helper.388
++ block_copy_helper.404
++ block_copy_helper.409
++ block_copy_helper.438
++ block_copy_helper.443
++ block_copy_helper.453
++ block_copy_helper.478
++ block_copy_helper.488
++ block_copy_helper.498
++ block_copy_helper.515
++ block_copy_helper.522
++ block_copy_helper.96
++ block_descriptor.138
++ block_descriptor.196
++ block_descriptor.197
++ block_descriptor.203
++ block_descriptor.210
++ block_descriptor.213
++ block_descriptor.221
++ block_descriptor.222
++ block_descriptor.230
++ block_descriptor.231
++ block_descriptor.233
++ block_descriptor.236
++ block_descriptor.239
++ block_descriptor.240
++ block_descriptor.243
++ block_descriptor.245
++ block_descriptor.249
++ block_descriptor.252
++ block_descriptor.260
++ block_descriptor.286
++ block_descriptor.302
++ block_descriptor.308
++ block_descriptor.311
++ block_descriptor.324
++ block_descriptor.329
++ block_descriptor.338
++ block_descriptor.390
++ block_descriptor.406
++ block_descriptor.411
++ block_descriptor.440
++ block_descriptor.445
++ block_descriptor.455
++ block_descriptor.480
++ block_descriptor.490
++ block_descriptor.500
++ block_descriptor.517
++ block_descriptor.524
++ block_descriptor.98
++ block_destroy_helper.137
++ block_destroy_helper.195
++ block_destroy_helper.196
++ block_destroy_helper.202
++ block_destroy_helper.209
++ block_destroy_helper.212
++ block_destroy_helper.220
++ block_destroy_helper.221
++ block_destroy_helper.229
++ block_destroy_helper.230
++ block_destroy_helper.232
++ block_destroy_helper.235
++ block_destroy_helper.238
++ block_destroy_helper.239
++ block_destroy_helper.242
++ block_destroy_helper.244
++ block_destroy_helper.248
++ block_destroy_helper.251
++ block_destroy_helper.259
++ block_destroy_helper.285
++ block_destroy_helper.301
++ block_destroy_helper.307
++ block_destroy_helper.310
++ block_destroy_helper.323
++ block_destroy_helper.328
++ block_destroy_helper.337
++ block_destroy_helper.389
++ block_destroy_helper.405
++ block_destroy_helper.410
++ block_destroy_helper.439
++ block_destroy_helper.444
++ block_destroy_helper.454
++ block_destroy_helper.479
++ block_destroy_helper.489
++ block_destroy_helper.499
++ block_destroy_helper.516
++ block_destroy_helper.523
++ block_destroy_helper.97
++ getIAChannelCandidateBarSymbolLoc.ptr
++ getIAChannelPencilSymbolLoc.ptr
++ getIAChannelSafariSymbolLoc.ptr
++ getIASignalCandidateBarResetSymbolLoc.ptr
++ get_witness_table RlzCls15LazyMapSequenceV8IteratorVys0a6FilterC0VyABySD6ValuesVySO5UIKit18WeakReferenceTable33_1C2F3DC4D5EC520AE8BBA3AF80D8421DLLV0hI0Vyx_G_GxSgGGx_GStHPyHC.311
++ get_witness_table SHRzlSD4KeysV8IteratorVyxSi__GStHPyHC.312
++ inputManagerDidGenerateAutocorrections:forPredictiveInput:candidateGenerationContext:executionContext:.__s_category
++ objectdestroy.115Tm
++ objectdestroy.117Tm
++ objectdestroy.131Tm
++ objectdestroy.145Tm
++ objectdestroy.166Tm
++ objectdestroy.207Tm
++ objectdestroy.216Tm
++ objectdestroy.222Tm
++ objectdestroy.232Tm
++ objectdestroy.310Tm
++ objectdestroy.31Tm
+- -[UICollectionView _setTypeSelectShouldAvoidBecomingFirstResponder:]
+- -[UICollectionView _typeSelectShouldAvoidBecomingFirstResponder]
+- -[UIKeyboardImpl generateAutocorrectionWithExecutionContext:]
+- -[UIKeyboardImpl isCallingTextChangedDuringInputModeSwitch]
+- -[UIKeyboardImpl setIsCallingTextChangedDuringInputModeSwitch:]
+- -[UIView(AdditionalLayoutSupport) _systemLayoutSizeFittingSize:withHorizontalFittingPriority:verticalFittingPriority:hasIntentionallyCollapsedHeight:shouldExtendCacheUse:]
+- -[UIView(_UIViewFittingSizeCachingForNavigationBarLayout) _allowsFittingSizeCachingWithNilLayoutEngine]
+- -[_UIApplicationInfoParser _initWithApplicationPlistData:]
+- -[_UIButtonBarButton _allowsFittingSizeCachingWithNilLayoutEngine]
+- -[_UIButtonBarButton _intrinsicContentSizeInvalidatedForChildView:]
+- -[_UIButtonBarButton _invalidateSystemLayoutSizeFittingSize]
+- -[_UIButtonBarButtonVisualProvider allowsFittingSizeCachingWithNilLayoutEngine]
+- -[_UIButtonBarButtonVisualProviderIOS allowsFittingSizeCachingWithNilLayoutEngine]
+- -[_UICollectionViewTypeSelectController setShouldAvoidBecomingFirstResponder:]
+- -[_UICollectionViewTypeSelectController shouldAvoidBecomingFirstResponder]
+- -[_UIContentViewEditingController passthroughScrollInteractionDidRecognize:]
+- -[_UIContextMenuContainerView passthroughScrollInteractionDidRecognize:]
+- -[_UIDatePickerCompactTimeLabel passthroughScrollInteractionDidRecognize:]
+- -[_UIDatePickerContainerViewController passthroughScrollInteractionDidRecognize:]
+- -[_UIDatePickerView passthroughScrollInteractionDidRecognize:]
+- -[_UIKeyboardStateManager generateAutocorrectionWithExecutionContext:]
+- -[_UIKeyboardStateManager generateAutocorrectionsWithCompletionHandler:]
+- -[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:executionContext:]
+- -[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:executionContext:]
+- -[_UIKeyboardStateManager isCallingTextChangedDuringInputModeSwitch]
+- -[_UIKeyboardStateManager setIsCallingTextChangedDuringInputModeSwitch:]
+- -[_UINavigationBarTitleRenameTextField passthroughScrollInteractionDidRecognize:]
+- -[_UISearchPresentationController passthroughScrollInteractionDidRecognize:]
+- -[_UITabContainerView passthroughScrollInteractionDidRecognize:]
+- -[_UITypeSelectInteraction setShouldAvoidBecomingFirstResponder:]
+- -[_UITypeSelectInteraction shouldAvoidBecomingFirstResponder]
+- .str.33
+- .str.675
+- GCC_except_table1040
+- GCC_except_table1043
+- GCC_except_table1051
+- GCC_except_table1081
+- GCC_except_table1095
+- GCC_except_table1167
+- GCC_except_table1294
+- GCC_except_table1338
+- GCC_except_table1342
+- GCC_except_table1386
+- GCC_except_table1508
+- GCC_except_table1515
+- GCC_except_table1517
+- GCC_except_table232
+- GCC_except_table256
+- GCC_except_table298
+- GCC_except_table308
+- GCC_except_table312
+- GCC_except_table323
+- GCC_except_table324
+- GCC_except_table329
+- GCC_except_table337
+- GCC_except_table361
+- GCC_except_table363
+- GCC_except_table376
+- GCC_except_table391
+- GCC_except_table398
+- GCC_except_table436
+- GCC_except_table437
+- GCC_except_table444
+- GCC_except_table459
+- GCC_except_table467
+- GCC_except_table512
+- GCC_except_table513
+- GCC_except_table525
+- GCC_except_table540
+- GCC_except_table547
+- GCC_except_table565
+- GCC_except_table618
+- GCC_except_table624
+- GCC_except_table657
+- GCC_except_table693
+- GCC_except_table713
+- GCC_except_table775
+- GCC_except_table795
+- GCC_except_table825
+- GCC_except_table839
+- GCC_except_table854
+- GCC_except_table861
+- GCC_except_table910
+- GCC_except_table913
+- GCC_except_table919
+- GCC_except_table947
+- GCC_except_table964
+- OBJC_IVAR_$__UIButtonBarStackView._buttonBar
+- OBJC_IVAR_$__UIKeyboardStateManager._isCallingTextChangedDuringInputModeSwitch
+- OBJC_IVAR_$__UIKeyboardStateManager._isSettingExtensionInputMode
+- OBJC_IVAR_$__UITypeSelectInteraction._shouldAvoidBecomingFirstResponder
+- UIKeyboardAutocorrectionRequiredForInputMode.__dict
+- __102-[UICollectionView _updateWithItems:tentativelyForReordering:propertyAnimator:collectionViewAnimator:]_block_invoke.932
+- __102-[UICollectionView _updateWithItems:tentativelyForReordering:propertyAnimator:collectionViewAnimator:]_block_invoke.936
+- __102-[UICollectionView _updateWithItems:tentativelyForReordering:propertyAnimator:collectionViewAnimator:]_block_invoke_2.933
+- __102-[UICollectionView _updateWithItems:tentativelyForReordering:propertyAnimator:collectionViewAnimator:]_block_invoke_2.937
+- __102-[UIKeyboardSceneDelegate _reloadInputViewsForKeyWindowSceneResponder:force:fromBecomeFirstResponder:]_block_invoke.532
+- __102-[UIKeyboardSceneDelegate _reloadInputViewsForKeyWindowSceneResponder:force:fromBecomeFirstResponder:]_block_invoke.538
+- __102-[UIKeyboardSceneDelegate _reloadInputViewsForKeyWindowSceneResponder:force:fromBecomeFirstResponder:]_block_invoke.545
+- __102-[UIKeyboardSceneDelegate _reloadInputViewsForKeyWindowSceneResponder:force:fromBecomeFirstResponder:]_block_invoke.547
+- __103-[_UIKeyboardStateManager acceptAutocorrectionWithCompletionHandler:requestedByRemoteInputDestination:]_block_invoke.1342
+- __140-[_UIKeyboardStateManager _setupDelegate:delegateSame:hardwareKeyboardStateChanged:endingInputSessionIdentifier:force:delayEndInputSession:]_block_invoke.510
+- __140-[_UIKeyboardStateManager _setupDelegate:delegateSame:hardwareKeyboardStateChanged:endingInputSessionIdentifier:force:delayEndInputSession:]_block_invoke.525
+- __140-[_UIKeyboardStateManager _setupDelegate:delegateSame:hardwareKeyboardStateChanged:endingInputSessionIdentifier:force:delayEndInputSession:]_block_invoke_2.528
+- __140-[_UIKeyboardStateManager _setupDelegate:delegateSame:hardwareKeyboardStateChanged:endingInputSessionIdentifier:force:delayEndInputSession:]_block_invoke_3.531
+- __37-[_UIRemoteKeyboards startConnection]_block_invoke.411
+- __37-[_UIRemoteKeyboards startConnection]_block_invoke.413
+- __43-[_UIRemoteKeyboards peekApplicationEvent:]_block_invoke.684
+- __44-[_UIRemoteKeyboards applicationDidSuspend:]_block_invoke.607
+- __45-[_UIRemoteKeyboards queue_failedConnection:]_block_invoke.398
+- __47-[_UIKeyboardStateManager acceptAutocorrection]_block_invoke.1355
+- __47-[_UIKeyboardStateManager acceptAutocorrection]_block_invoke.1366
+- __47-[_UIKeyboardStateManager acceptAutocorrection]_block_invoke_2.1367
+- __47-[_UIKeyboardStateManager acceptAutocorrection]_block_invoke_3.1370
+- __47-[_UIKeyboardStateManager acceptAutocorrection]_block_invoke_4.1373
+- __58-[_UIKeyboardStateManager performKeyboardOutput:userInfo:]_block_invoke.1016
+- __63-[UIView(Geometry) _applyAutoresizingMaskWithOldSuperviewSize:]_block_invoke.2721
+- __64-[_UIKeyboardStateManager handleKeyboardInput:executionContext:]_block_invoke.915
+- __70-[UIKeyboardSceneDelegate setKeyWindowSceneInputViews:animationStyle:]_block_invoke.586
+- __70-[UIKeyboardSceneDelegate setKeyWindowSceneInputViews:animationStyle:]_block_invoke.591
+- __71+[UIView(Animation) _completeAnimationWithUUID:duration:curve:reverse:]_block_invoke.3053
+- __79-[_UIKeyboardStateManager syncInputManagerToKeyboardStateWithExecutionContext:]_block_invoke.904
+- __94-[UICollectionView _updateOrderingOfViewsInDisappearingViewAnimations:onScreenViewAnimations:]_block_invoke.909
+- __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke.424
+- __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke.428
+- __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke.434
+- __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke_2.432
+- __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke_2.437
+- __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke_3.433
+- __94-[_UIRemoteKeyboards didHandleKeyboardChange:shouldConsiderSnapshottingKeyboard:isLocalEvent:]_block_invoke_3.438
+- __98+[UIView(UIViewAnimationWithBlocks) performSystemAnimation:onViews:options:animations:completion:]_block_invoke.3209
+- __Block_byref_object_copy_.24
+- __Block_byref_object_dispose_.25
+- __OBJC_$_CLASS_METHODS_UIView(CornerConfiguration|CornerProvider|UIKitCore|AppIntentsAnnotationsDebugDescription|_UIFlexInteraction|SwiftC2|ViewMasking|ConcentricLayout|ViewMaskingProvider|UIKitCore1|UIKitCore2|UIKitCore3|AlphaOverride|UIKitCore4|_UIViewMaterial|Glass|BackgroundSuppression|MonochromaticTreatment|Monochromatic|UIKitCore5|InProcessAlongsideAnimations|LayoutRegions|SwiftUIAnimation|DynamicLayoutGuides|UIObservationTracking|_UIUpdateContent|HybridPropertyAnimator|UIHoverStyle|UIShapeInternal|UIKitAccessibilityInterfaceBuilderSupport|UIAccessibilityInvertColors|UIAccessibilityInvertColorsInternal|UIInterfaceActionRepresentationView|_UIShapeConvenience|UIRenderingGroupFlags|UIContentSizeCategoryLimit|UIContentSizeCategoryLimit_Internal|_UIViewFittingSizeCachingForNavigationBarLayout|_UIButtonBarItemLayout|UINavigationBarAdditions|_UIWTCProofreadDecorating|_UIWritingToolsResponderSupport|VisualDescriptionAdditions|CollectionTableAnimation|UIReferenceLibraryViewController_UIViewExtensions|_UIFlocker|_UIBarCustomizationChiclet|UIDragging|KeyboardSceneDelegate|UIKit_StandardEditActions|UIActivityItemsConfiguration_Private|_UIDirectionalManualLayout|inputResponderController|_UIViewBacking|_UIViewBackingMaterialThemesSupport|MaterialThemes|MultiLayer|_UIFallbackEnvironment|UIKB_UIViewExtras|UIAutocorrectInlinePrompt|_UISearchBarCompatibilityClippingViewSupport|ResponderDebug|_UIConstraintBasedLayoutEmbedding|_UIConstraintBasedLayoutMeasuring|UIHoverStyle_Internal|UITextInputView|UIMorphableInternal|_UIPortalView|_UIPickerReuse|_UITouchForceObservable|_UIHDRAnimations|SnapshottingSupportSystemIdentifier|SnapshottingSupport|UISystemStatusUISupport|StatusBarAdditions_Internal|AddStickerAnimation|NSLayoutSpacingItem|_UIMorphingView|UITextEffectsOrdering|UITextEffectsWindowAdditions|UITextField|UILargeContentViewer|UILargeContentViewerPrivate|UILargeContentViewerInternal|UICatalystMacIdiomUnsupported_Private|UICatalystMacIdiomUnsupported_Internal|XcodeDebuggerSupport|_UIDragEventSupport|ViewService|FluidTransitions|_UILayoutArrangementInternalAdditions|_UIOrderedLayoutArrangementInternalAdditions|_UILACanvasSupport|_UIOldConstraintBasedLayoutSupport|UIAutolayoutTAMIC_NO_EngineHosting|UIDisableLayoutFlushingCount|UIConstraintBasedLayout|AdditionalLayoutSupport|UIConstraintBasedLayout_EngineDelegate|_UIKitLayoutSpacing|_UIKitLayoutSpacing_Private|iOSMac|Geometry|HangTracer|InProcessAnimations_Internal|Hierarchy|Rendering|Animation|UIViewAnimationWithBlocks|UIViewAnimationWithBlocksPrivate|UIViewKeyframeAnimations|Deprecated|ScrollNotification|Internal|UIViewAnimation_ForSystemShellOnly|UIView_ForSpringBoardOnly|_UIPointerInteractionAssistant|Dragging|UIViewGestures|CALayerDelegate|UIDebugging|UIDebuggingInternal|SyntheticEvents|UIViewStyleAdditions|ClassicAdditions|UIAutoscrollAdditions|UIScrollAdditions|_UIAccessibilityButtonShapesSupport|ActivityContinuation|UIViewRTL|UIViewLayoutConstraintCreation|UIViewBoundingPathSupport|UIViewBoundingPathSupportInternal|UserInterfaceStyle|_UIDynamicUserInterfaceStyleSPI|DictationSPI|VisibilityNotification|VisibilityNotificationPropagation|_UIKitViewLandmarks|UIKitManual|AutoLayoutManual|ContentEffects|_UIPopoverPresentationControllerSourceItem_Internal|_UIViewLayoutFeedbackDebuggingSupport|iOSMacServicesSupport)
+- __OBJC_$_INSTANCE_METHODS_UIView(CornerConfiguration|CornerProvider|UIKitCore|AppIntentsAnnotationsDebugDescription|_UIFlexInteraction|SwiftC2|ViewMasking|ConcentricLayout|ViewMaskingProvider|UIKitCore1|UIKitCore2|UIKitCore3|AlphaOverride|UIKitCore4|_UIViewMaterial|Glass|BackgroundSuppression|MonochromaticTreatment|Monochromatic|UIKitCore5|InProcessAlongsideAnimations|LayoutRegions|SwiftUIAnimation|DynamicLayoutGuides|UIObservationTracking|_UIUpdateContent|HybridPropertyAnimator|UIHoverStyle|UIShapeInternal|UIKitAccessibilityInterfaceBuilderSupport|UIAccessibilityInvertColors|UIAccessibilityInvertColorsInternal|UIInterfaceActionRepresentationView|_UIShapeConvenience|UIRenderingGroupFlags|UIContentSizeCategoryLimit|UIContentSizeCategoryLimit_Internal|_UIViewFittingSizeCachingForNavigationBarLayout|_UIButtonBarItemLayout|UINavigationBarAdditions|_UIWTCProofreadDecorating|_UIWritingToolsResponderSupport|VisualDescriptionAdditions|CollectionTableAnimation|UIReferenceLibraryViewController_UIViewExtensions|_UIFlocker|_UIBarCustomizationChiclet|UIDragging|KeyboardSceneDelegate|UIKit_StandardEditActions|UIActivityItemsConfiguration_Private|_UIDirectionalManualLayout|inputResponderController|_UIViewBacking|_UIViewBackingMaterialThemesSupport|MaterialThemes|MultiLayer|_UIFallbackEnvironment|UIKB_UIViewExtras|UIAutocorrectInlinePrompt|_UISearchBarCompatibilityClippingViewSupport|ResponderDebug|_UIConstraintBasedLayoutEmbedding|_UIConstraintBasedLayoutMeasuring|UIHoverStyle_Internal|UITextInputView|UIMorphableInternal|_UIPortalView|_UIPickerReuse|_UITouchForceObservable|_UIHDRAnimations|SnapshottingSupportSystemIdentifier|SnapshottingSupport|UISystemStatusUISupport|StatusBarAdditions_Internal|AddStickerAnimation|NSLayoutSpacingItem|_UIMorphingView|UITextEffectsOrdering|UITextEffectsWindowAdditions|UITextField|UILargeContentViewer|UILargeContentViewerPrivate|UILargeContentViewerInternal|UICatalystMacIdiomUnsupported_Private|UICatalystMacIdiomUnsupported_Internal|XcodeDebuggerSupport|_UIDragEventSupport|ViewService|FluidTransitions|_UILayoutArrangementInternalAdditions|_UIOrderedLayoutArrangementInternalAdditions|_UILACanvasSupport|_UIOldConstraintBasedLayoutSupport|UIAutolayoutTAMIC_NO_EngineHosting|UIDisableLayoutFlushingCount|UIConstraintBasedLayout|AdditionalLayoutSupport|UIConstraintBasedLayout_EngineDelegate|_UIKitLayoutSpacing|_UIKitLayoutSpacing_Private|iOSMac|Geometry|HangTracer|InProcessAnimations_Internal|Hierarchy|Rendering|Animation|UIViewAnimationWithBlocks|UIViewAnimationWithBlocksPrivate|UIViewKeyframeAnimations|Deprecated|ScrollNotification|Internal|UIViewAnimation_ForSystemShellOnly|UIView_ForSpringBoardOnly|_UIPointerInteractionAssistant|Dragging|UIViewGestures|CALayerDelegate|UIDebugging|UIDebuggingInternal|SyntheticEvents|UIViewStyleAdditions|ClassicAdditions|UIAutoscrollAdditions|UIScrollAdditions|_UIAccessibilityButtonShapesSupport|ActivityContinuation|UIViewRTL|UIViewLayoutConstraintCreation|UIViewBoundingPathSupport|UIViewBoundingPathSupportInternal|UserInterfaceStyle|_UIDynamicUserInterfaceStyleSPI|DictationSPI|VisibilityNotification|VisibilityNotificationPropagation|_UIKitViewLandmarks|UIKitManual|AutoLayoutManual|ContentEffects|_UIPopoverPresentationControllerSourceItem_Internal|_UIViewLayoutFeedbackDebuggingSupport|iOSMacServicesSupport)
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT__UIContextCustomBinding
+- __OBJC_CLASS_PROTOCOLS_$_UIView(CornerConfiguration|CornerProvider|UIKitCore|AppIntentsAnnotationsDebugDescription|_UIFlexInteraction|SwiftC2|ViewMasking|ConcentricLayout|ViewMaskingProvider|UIKitCore1|UIKitCore2|UIKitCore3|AlphaOverride|UIKitCore4|_UIViewMaterial|Glass|BackgroundSuppression|MonochromaticTreatment|Monochromatic|UIKitCore5|InProcessAlongsideAnimations|LayoutRegions|SwiftUIAnimation|DynamicLayoutGuides|UIObservationTracking|_UIUpdateContent|HybridPropertyAnimator|UIHoverStyle|UIShapeInternal|UIKitAccessibilityInterfaceBuilderSupport|UIAccessibilityInvertColors|UIAccessibilityInvertColorsInternal|UIInterfaceActionRepresentationView|_UIShapeConvenience|UIRenderingGroupFlags|UIContentSizeCategoryLimit|UIContentSizeCategoryLimit_Internal|_UIViewFittingSizeCachingForNavigationBarLayout|_UIButtonBarItemLayout|UINavigationBarAdditions|_UIWTCProofreadDecorating|_UIWritingToolsResponderSupport|VisualDescriptionAdditions|CollectionTableAnimation|UIReferenceLibraryViewController_UIViewExtensions|_UIFlocker|_UIBarCustomizationChiclet|UIDragging|KeyboardSceneDelegate|UIKit_StandardEditActions|UIActivityItemsConfiguration_Private|_UIDirectionalManualLayout|inputResponderController|_UIViewBacking|_UIViewBackingMaterialThemesSupport|MaterialThemes|MultiLayer|_UIFallbackEnvironment|UIKB_UIViewExtras|UIAutocorrectInlinePrompt|_UISearchBarCompatibilityClippingViewSupport|ResponderDebug|_UIConstraintBasedLayoutEmbedding|_UIConstraintBasedLayoutMeasuring|UIHoverStyle_Internal|UITextInputView|UIMorphableInternal|_UIPortalView|_UIPickerReuse|_UITouchForceObservable|_UIHDRAnimations|SnapshottingSupportSystemIdentifier|SnapshottingSupport|UISystemStatusUISupport|StatusBarAdditions_Internal|AddStickerAnimation|NSLayoutSpacingItem|_UIMorphingView|UITextEffectsOrdering|UITextEffectsWindowAdditions|UITextField|UILargeContentViewer|UILargeContentViewerPrivate|UILargeContentViewerInternal|UICatalystMacIdiomUnsupported_Private|UICatalystMacIdiomUnsupported_Internal|XcodeDebuggerSupport|_UIDragEventSupport|ViewService|FluidTransitions|_UILayoutArrangementInternalAdditions|_UIOrderedLayoutArrangementInternalAdditions|_UILACanvasSupport|_UIOldConstraintBasedLayoutSupport|UIAutolayoutTAMIC_NO_EngineHosting|UIDisableLayoutFlushingCount|UIConstraintBasedLayout|AdditionalLayoutSupport|UIConstraintBasedLayout_EngineDelegate|_UIKitLayoutSpacing|_UIKitLayoutSpacing_Private|iOSMac|Geometry|HangTracer|InProcessAnimations_Internal|Hierarchy|Rendering|Animation|UIViewAnimationWithBlocks|UIViewAnimationWithBlocksPrivate|UIViewKeyframeAnimations|Deprecated|ScrollNotification|Internal|UIViewAnimation_ForSystemShellOnly|UIView_ForSpringBoardOnly|_UIPointerInteractionAssistant|Dragging|UIViewGestures|CALayerDelegate|UIDebugging|UIDebuggingInternal|SyntheticEvents|UIViewStyleAdditions|ClassicAdditions|UIAutoscrollAdditions|UIScrollAdditions|_UIAccessibilityButtonShapesSupport|ActivityContinuation|UIViewRTL|UIViewLayoutConstraintCreation|UIViewBoundingPathSupport|UIViewBoundingPathSupportInternal|UserInterfaceStyle|_UIDynamicUserInterfaceStyleSPI|DictationSPI|VisibilityNotification|VisibilityNotificationPropagation|_UIKitViewLandmarks|UIKitManual|AutoLayoutManual|ContentEffects|_UIPopoverPresentationControllerSourceItem_Internal|_UIViewLayoutFeedbackDebuggingSupport|iOSMacServicesSupport)
+- ___102-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:executionContext:]_block_invoke
+- ___102-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:executionContext:]_block_invoke_2
+- ___102-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:executionContext:]_block_invoke_3
+- ___102-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:executionContext:]_block_invoke_4
+- ___102-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:executionContext:]_block_invoke_5
+- ___102-[_UIKeyboardStateManager inputManagerDidGenerateAutocorrections:forPredictiveInput:executionContext:]_block_invoke_6
+- ___30-[UIView(Rendering) setAlpha:]_block_invoke
+- ___60-[UIKeyboardAutocorrectionController setNeedsAutocorrection]_block_invoke
+- ___60-[UIKeyboardAutocorrectionController setNeedsAutocorrection]_block_invoke_2
+- ___60-[UIKeyboardAutocorrectionController setNeedsAutocorrection]_block_invoke_3
+- ___60-[UIKeyboardAutocorrectionController setNeedsAutocorrection]_block_invoke_4
+- ___70-[_UIKeyboardStateManager generateAutocorrectionWithExecutionContext:]_block_invoke
+- ___70-[_UIKeyboardStateManager generateAutocorrectionWithExecutionContext:]_block_invoke_2
+- ___70-[_UIKeyboardStateManager generateAutocorrectionWithExecutionContext:]_block_invoke_3
+- ___70-[_UIKeyboardStateManager generateAutocorrectionWithExecutionContext:]_block_invoke_4
+- ____UIScreenIsCapturedValueOverride_block_invoke
+- ___block_descriptor_236_e8_32s40s48s56s64s72s80s88s96s104s112r120r128r136r144r152r160r168r176r184r192r200r208r216r224r_e13_"UIView"8?0ls32l8s40l8s48l8r112l8s56l8r120l8s64l8r128l8s72l8r136l8r144l8r152l8r160l8s80l8s88l8r168l8r176l8r184l8r192l8r200l8r208l8s96l8s104l8r216l8r224l8
+- ___block_descriptor_236_e8_32s40s48s56s64s72s80s88s96s104s112r120r128r136r144r152r160r168r176r184r192r200r208r216r224r_e5_v8?0ls32l8s40l8s48l8r112l8s56l8r120l8s64l8r128l8s72l8r136l8r144l8r152l8r160l8s80l8s88l8r168l8r176l8r184l8r192l8r200l8r208l8s96l8s104l8r216l8r224l8
+- ___block_descriptor_48_e8_32s40s_e23_v16?0"NSToolbarItem"8ls32l8s40l8
+- ___block_descriptor_48_e8_32s40s_e30_v16?0"TIAutocorrectionList"8ls32l8s40l8
+- ___block_descriptor_56_e8_32bs_e43_B24?0"UIBarButtonItemGroup"8"NSString"16ls32l8
+- ___block_descriptor_57_e8_32s40s48r_e33_v16?0"UIKeyboardSceneDelegate"8ls32l8s40l8r48l8
+- ___block_descriptor_57_e8_32s40s_e56_v16?0"<UIViewControllerTransitionCoordinatorContext>"8ls32l8s40l8
+- ___block_descriptor_64_e8_32s40s48s56r_e52_v16?0"<_UINavigationBarNSToolbarItemIdentifying>"8ls32l8s40l8s48l8r56l8
+- ___block_descriptor_80_e8_32s40s48s56s64r_e52_v16?0"<_UINavigationBarNSToolbarItemIdentifying>"8ls32l8s40l8s48l8s56l8r64l8
+- ___block_descriptor_88_e8_32s40s48s56s64s72r_e30_B16?0"UIBarButtonItemGroup"8ls32l8s40l8s48l8s56l8s64l8r72l8
+- __block_literal_global.1003
+- __block_literal_global.1033
+- __block_literal_global.1041
+- __block_literal_global.1045
+- __block_literal_global.1047
+- __block_literal_global.1059
+- __block_literal_global.1061
+- __block_literal_global.1064
+- __block_literal_global.1069
+- __block_literal_global.1072
+- __block_literal_global.1074
+- __block_literal_global.1076
+- __block_literal_global.1079
+- __block_literal_global.1082
+- __block_literal_global.1084
+- __block_literal_global.1088
+- __block_literal_global.1099
+- __block_literal_global.1104
+- __block_literal_global.1110
+- __block_literal_global.1115
+- __block_literal_global.1118
+- __block_literal_global.1120
+- __block_literal_global.1124
+- __block_literal_global.1131
+- __block_literal_global.1133
+- __block_literal_global.1152
+- __block_literal_global.1182
+- __block_literal_global.1187
+- __block_literal_global.1191
+- __block_literal_global.1207
+- __block_literal_global.1209
+- __block_literal_global.1218
+- __block_literal_global.1220
+- __block_literal_global.1222
+- __block_literal_global.1236
+- __block_literal_global.1242
+- __block_literal_global.1248
+- __block_literal_global.1250
+- __block_literal_global.1260
+- __block_literal_global.1262
+- __block_literal_global.1266
+- __block_literal_global.1268
+- __block_literal_global.1270
+- __block_literal_global.1272
+- __block_literal_global.1276
+- __block_literal_global.1278
+- __block_literal_global.1280
+- __block_literal_global.1290
+- __block_literal_global.1304
+- __block_literal_global.1306
+- __block_literal_global.1308
+- __block_literal_global.1318
+- __block_literal_global.1331
+- __block_literal_global.1350
+- __block_literal_global.1354
+- __block_literal_global.1365
+- __block_literal_global.1369
+- __block_literal_global.1375
+- __block_literal_global.1392
+- __block_literal_global.1405
+- __block_literal_global.1407
+- __block_literal_global.1411
+- __block_literal_global.1430
+- __block_literal_global.1432
+- __block_literal_global.1435
+- __block_literal_global.1441
+- __block_literal_global.1443
+- __block_literal_global.1445
+- __block_literal_global.1449
+- __block_literal_global.1453
+- __block_literal_global.1455
+- __block_literal_global.1459
+- __block_literal_global.1484
+- __block_literal_global.1536
+- __block_literal_global.1554
+- __block_literal_global.1556
+- __block_literal_global.1565
+- __block_literal_global.1586
+- __block_literal_global.1660
+- __block_literal_global.1664
+- __block_literal_global.1666
+- __block_literal_global.1668
+- __block_literal_global.1670
+- __block_literal_global.1672
+- __block_literal_global.1674
+- __block_literal_global.1680
+- __block_literal_global.1691
+- __block_literal_global.1695
+- __block_literal_global.1697
+- __block_literal_global.1715
+- __block_literal_global.1717
+- __block_literal_global.1727
+- __block_literal_global.1729
+- __block_literal_global.1731
+- __block_literal_global.1733
+- __block_literal_global.1735
+- __block_literal_global.1737
+- __block_literal_global.1739
+- __block_literal_global.1741
+- __block_literal_global.1752
+- __block_literal_global.1788
+- __block_literal_global.1790
+- __block_literal_global.1792
+- __block_literal_global.1794
+- __block_literal_global.1800
+- __block_literal_global.1802
+- __block_literal_global.1804
+- __block_literal_global.1806
+- __block_literal_global.1817
+- __block_literal_global.1818
+- __block_literal_global.1822
+- __block_literal_global.1824
+- __block_literal_global.1826
+- __block_literal_global.1837
+- __block_literal_global.1839
+- __block_literal_global.1964
+- __block_literal_global.2013
+- __block_literal_global.2075
+- __block_literal_global.2097
+- __block_literal_global.2099
+- __block_literal_global.2110
+- __block_literal_global.2142
+- __block_literal_global.2348
+- __block_literal_global.2371
+- __block_literal_global.2383
+- __block_literal_global.2404
+- __block_literal_global.2447
+- __block_literal_global.2451
+- __block_literal_global.260
+- __block_literal_global.2724
+- __block_literal_global.2729
+- __block_literal_global.2731
+- __block_literal_global.2809
+- __block_literal_global.3060
+- __block_literal_global.3064
+- __block_literal_global.3332
+- __block_literal_global.3340
+- __block_literal_global.3342
+- __block_literal_global.3645
+- __block_literal_global.3660
+- __block_literal_global.3687
+- __block_literal_global.3700
+- __block_literal_global.3702
+- __block_literal_global.374
+- __block_literal_global.3860
+- __block_literal_global.3872
+- __block_literal_global.4062
+- __block_literal_global.4148
+- __block_literal_global.4159
+- __block_literal_global.4372
+- __block_literal_global.4384
+- __block_literal_global.4408
+- __block_literal_global.4410
+- __block_literal_global.4415
+- __block_literal_global.4420
+- __block_literal_global.4441
+- __block_literal_global.4443
+- __block_literal_global.4471
+- __block_literal_global.481
+- __block_literal_global.489
+- __block_literal_global.527
+- __block_literal_global.535
+- __block_literal_global.543
+- __block_literal_global.545
+- __block_literal_global.560
+- __block_literal_global.562
+- __block_literal_global.578
+- __block_literal_global.589
+- __block_literal_global.593
+- __block_literal_global.598
+- __block_literal_global.624
+- __block_literal_global.634
+- __block_literal_global.647
+- __block_literal_global.666
+- __block_literal_global.678
+- __block_literal_global.682
+- __block_literal_global.688
+- __block_literal_global.693
+- __block_literal_global.695
+- __block_literal_global.697
+- __block_literal_global.700
+- __block_literal_global.732
+- __block_literal_global.745
+- __block_literal_global.746
+- __block_literal_global.766
+- __block_literal_global.812
+- __block_literal_global.827
+- __block_literal_global.829
+- __block_literal_global.841
+- __block_literal_global.855
+- __block_literal_global.860
+- __block_literal_global.862
+- __block_literal_global.864
+- __block_literal_global.872
+- __block_literal_global.876
+- __block_literal_global.878
+- __block_literal_global.880
+- __block_literal_global.884
+- __block_literal_global.886
+- __block_literal_global.889
+- __block_literal_global.896
+- __block_literal_global.901
+- __block_literal_global.903
+- __block_literal_global.905
+- __block_literal_global.912
+- __block_literal_global.975
+- __block_literal_global.997
+- __block_literal_global.999
+- _autolayoutSpacingAtEdge:forAttribute:nextToNeighbor:edge:attribute:multiplier:.__s_category.1147
+- _autolayoutSpacingAtEdge:forAttribute:nextToNeighbor:edge:attribute:multiplier:.__s_category.1150
+- _objc_msgSend$_allowsFittingSizeCachingWithNilLayoutEngine
+- _objc_msgSend$_initWithApplicationPlistData:
+- _objc_msgSend$_installGlass
+- _objc_msgSend$_invalidateSystemLayoutSizeFittingSize
+- _objc_msgSend$_setTypeSelectShouldAvoidBecomingFirstResponder:
+- _objc_msgSend$_systemLayoutSizeFittingSize:withHorizontalFittingPriority:verticalFittingPriority:hasIntentionallyCollapsedHeight:shouldExtendCacheUse:
+- _objc_msgSend$allowsFittingSizeCachingWithNilLayoutEngine
+- _objc_msgSend$expelBindable
+- _objc_msgSend$generateAutocorrectionWithExecutionContext:
+- _objc_msgSend$generateAutocorrectionsWithCompletionHandler:
+- _objc_msgSend$inputManagerDidGenerateAutocorrections:executionContext:
+- _objc_msgSend$inputManagerDidGenerateAutocorrections:forPredictiveInput:executionContext:
+- _objc_msgSend$isCallingTextChangedDuringInputModeSwitch
+- _objc_msgSend$passthroughScrollInteractionDidRecognize:
+- _objc_msgSend$setIsCallingTextChangedDuringInputModeSwitch:
+- _objc_msgSend$setShouldAvoidBecomingFirstResponder:
+- _objc_msgSend$shouldAvoidBecomingFirstResponder
+- _objc_msgSend$showSensitiveUI
+- _symbolic So17_UITabBarItemDataC
+- _symbolic _____AAIegnn_ 5UIKit16UIAnimatableRectV
+- _symbolic _____AAIegnn_ 5UIKit16UIAnimatableSizeV
+- _symbolic _____AAIegnn_ 5UIKit17UIAnimatableColorV
+- _symbolic _____AAIegnn_ 5UIKit17UIAnimatableFloatV
+- _symbolic _____AAIegnn_ 5UIKit17UIAnimatablePointV
+- _symbolic _____AAIegnn_ 5UIKit18UIAnimatableVectorV
+- _symbolic _____AAIegnn_ 5UIKit21UIAnimatableTransformV
+- _symbolic _____AAIegnn_ 5UIKit22UIAnimatableColorArrayV
+- _symbolic _____AAIegnn_ 5UIKit23UIAnimatableColorMatrixV
+- _symbolic _____AAIegnn_ 5UIKit23UIAnimatableCornerRadiiV
+- _symbolic _____AAIegnn_ 5UIKit23UIAnimatableScaledFloatV
+- _symbolic _____AAIegnn_ 5UIKit25UIAnimatableMeshTransformV
+- _symbolic _____AAIegnn_ 5UIKit26UIAnimatableNormalizedRectV
+- _symbolic _____AAIegnn_ 5UIKit27UIAnimatableNormalizedPointV
+- _symbolic _____AA_____Iegnng_ 5UIKit16UIAnimatableRectV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit16UIAnimatableSizeV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit17UIAnimatableColorV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit17UIAnimatableFloatV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit17UIAnimatablePointV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit18UIAnimatableVectorV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit21UIAnimatableTransformV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit22UIAnimatableColorArrayV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit23UIAnimatableColorMatrixV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit23UIAnimatableCornerRadiiV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit23UIAnimatableScaledFloatV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit25UIAnimatableMeshTransformV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit26UIAnimatableNormalizedRectV AA25InProcessAnimationManagerC
+- _symbolic _____AA_____Iegnng_ 5UIKit27UIAnimatableNormalizedPointV AA25InProcessAnimationManagerC
+- _symbolic xxIegnn_
+- _symbolic xx_____Iegnng_ 5UIKit25InProcessAnimationManagerC
+- _symbolic xx_____Iegnng_Sg 5UIKit25InProcessAnimationManagerC
+- _symbolic y_____cSg 5UIKit25InProcessAnimationManagerC
+- block_copy_helper.141
+- block_copy_helper.163
+- block_copy_helper.175
+- block_copy_helper.181
+- block_copy_helper.206
+- block_copy_helper.230
+- block_copy_helper.236
+- block_copy_helper.240
+- block_copy_helper.248
+- block_copy_helper.256
+- block_copy_helper.259
+- block_copy_helper.267
+- block_copy_helper.273
+- block_copy_helper.276
+- block_copy_helper.277
+- block_copy_helper.288
+- block_copy_helper.293
+- block_copy_helper.298
+- block_copy_helper.326
+- block_copy_helper.328
+- block_copy_helper.332
+- block_copy_helper.333
+- block_copy_helper.344
+- block_copy_helper.349
+- block_copy_helper.360
+- block_copy_helper.362
+- block_copy_helper.376
+- block_copy_helper.392
+- block_copy_helper.407
+- block_copy_helper.414
+- block_copy_helper.441
+- block_copy_helper.454
+- block_copy_helper.461
+- block_copy_helper.476
+- block_copy_helper.486
+- block_copy_helper.496
+- block_copy_helper.514
+- block_copy_helper.521
+- block_copy_helper.524
+- block_descriptor.143
+- block_descriptor.165
+- block_descriptor.177
+- block_descriptor.183
+- block_descriptor.208
+- block_descriptor.232
+- block_descriptor.238
+- block_descriptor.242
+- block_descriptor.250
+- block_descriptor.258
+- block_descriptor.261
+- block_descriptor.269
+- block_descriptor.275
+- block_descriptor.278
+- block_descriptor.279
+- block_descriptor.290
+- block_descriptor.295
+- block_descriptor.300
+- block_descriptor.328
+- block_descriptor.330
+- block_descriptor.334
+- block_descriptor.335
+- block_descriptor.346
+- block_descriptor.351
+- block_descriptor.362
+- block_descriptor.364
+- block_descriptor.378
+- block_descriptor.394
+- block_descriptor.409
+- block_descriptor.416
+- block_descriptor.443
+- block_descriptor.456
+- block_descriptor.463
+- block_descriptor.478
+- block_descriptor.488
+- block_descriptor.498
+- block_descriptor.516
+- block_descriptor.523
+- block_descriptor.526
+- block_destroy_helper.142
+- block_destroy_helper.164
+- block_destroy_helper.176
+- block_destroy_helper.182
+- block_destroy_helper.207
+- block_destroy_helper.231
+- block_destroy_helper.237
+- block_destroy_helper.241
+- block_destroy_helper.249
+- block_destroy_helper.257
+- block_destroy_helper.260
+- block_destroy_helper.268
+- block_destroy_helper.274
+- block_destroy_helper.277
+- block_destroy_helper.278
+- block_destroy_helper.289
+- block_destroy_helper.294
+- block_destroy_helper.299
+- block_destroy_helper.327
+- block_destroy_helper.329
+- block_destroy_helper.333
+- block_destroy_helper.334
+- block_destroy_helper.345
+- block_destroy_helper.350
+- block_destroy_helper.361
+- block_destroy_helper.363
+- block_destroy_helper.377
+- block_destroy_helper.393
+- block_destroy_helper.408
+- block_destroy_helper.415
+- block_destroy_helper.442
+- block_destroy_helper.455
+- block_destroy_helper.462
+- block_destroy_helper.477
+- block_destroy_helper.487
+- block_destroy_helper.497
+- block_destroy_helper.515
+- block_destroy_helper.522
+- block_destroy_helper.525
+- get_witness_table RlzCls15LazyMapSequenceV8IteratorVys0a6FilterC0VyABySD6ValuesVySO5UIKit18WeakReferenceTable33_1C2F3DC4D5EC520AE8BBA3AF80D8421DLLV0hI0Vyx_G_GxSgGGx_GStHPyHC.308
+- get_witness_table SHRzlSD4KeysV8IteratorVyxSi__GStHPyHC.309
+- inputManagerDidGenerateAutocorrections:forPredictiveInput:executionContext:.__s_category
+- objectdestroy.133Tm
+- objectdestroy.157Tm
+- objectdestroy.163Tm
+- objectdestroy.204Tm
+- objectdestroy.210Tm
+- objectdestroy.220Tm
+- objectdestroy.298Tm
+- objectdestroy.36Tm
+
+```

@@ -1,0 +1,369 @@
+## ColorSync
+
+> `/System/Library/Frameworks/ColorSync.framework/Versions/A/ColorSync`
+
+```diff
+
+-3813.2.2.0.0
+-  __TEXT.__text: 0x7b4e8
++3813.3.3.0.0
++  __TEXT.__text: 0x7b2b8
+   __TEXT.__auth_stubs: 0xff0
+-  __TEXT.__const: 0x122d38
+-  __TEXT.__cstring: 0x8946
++  __TEXT.__const: 0x122d48
++  __TEXT.__cstring: 0x8939
+   __TEXT.__oslogstring: 0xb
+-  __TEXT.__gcc_except_tab: 0x10f8
++  __TEXT.__gcc_except_tab: 0x1140
+   __TEXT.__ustring: 0xd0
+-  __TEXT.__unwind_info: 0x1b00
++  __TEXT.__unwind_info: 0x1b20
+   __DATA_CONST.__got: 0x118
+-  __DATA_CONST.__const: 0x1db8
++  __DATA_CONST.__const: 0x1e00
+   __AUTH_CONST.__auth_got: 0x800
+   __AUTH_CONST.__auth_ptr: 0x10
+-  __AUTH_CONST.__const: 0x97a8
++  __AUTH_CONST.__const: 0x97c8
+   __AUTH_CONST.__cfstring: 0x5a20
+   __AUTH.__data: 0xf0
+-  __DATA.__data: 0xad0
+-  __DATA.__bss: 0x1018
++  __DATA.__data: 0xad8
++  __DATA.__bss: 0x1038
+   __DATA_DIRTY.__data: 0x40
+   __DATA_DIRTY.__bss: 0x5c8
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /System/Library/Frameworks/Security.framework/Versions/A/Security
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libc++.1.dylib
+-  UUID: A0EE06D1-F12A-39FB-893F-442BC964BCDF
+-  Functions: 2734
+-  Symbols:   4936
++  UUID: 46D2669A-6F71-3861-B4F9-08C5BF79F880
++  Functions: 2737
++  Symbols:   4947
+   CStrings:  0
+ 
+Symbols:
++ ColorSyncTransformCreate.cold.1
++ GCC_except_table1033
++ GCC_except_table1546
++ GCC_except_table1595
++ GCC_except_table1596
++ GCC_except_table1597
++ GCC_except_table1970
++ GCC_except_table2004
++ GCC_except_table2022
++ GCC_except_table2043
++ GCC_except_table2062
++ GCC_except_table2081
++ GCC_except_table2101
++ GCC_except_table2103
++ GCC_except_table2180
++ GCC_except_table2186
++ GCC_except_table2188
++ GCC_except_table2193
++ GCC_except_table2199
++ GCC_except_table483
++ GCC_except_table485
++ GCC_except_table557
++ GCC_except_table568
++ GCC_except_table570
++ GCC_except_table589
++ GCC_except_table591
++ GCC_except_table594
++ GCC_except_table613
++ GCC_except_table617
++ GCC_except_table637
++ GCC_except_table641
++ GCC_except_table671
++ GCC_except_table672
++ GCC_except_table716
++ GCC_except_table722
++ GCC_except_table744
++ GCC_except_table762
++ GCC_except_table766
++ GCC_except_table767
++ GCC_except_table771
++ GCC_except_table772
++ GCC_except_table783
++ GCC_except_table785
++ GCC_except_table787
++ GCC_except_table794
++ GCC_except_table795
++ GCC_except_table796
++ GCC_except_table802
++ GCC_except_table811
++ GCC_except_table813
++ GCC_except_table817
++ GCC_except_table833
++ GCC_except_table834
++ GCC_except_table835
++ GCC_except_table846
++ GCC_except_table847
++ GCC_except_table854
++ GCC_except_table868
++ GCC_except_table869
++ GCC_except_table899
++ GCC_except_table912
++ GCC_except_table926
++ GCC_except_table932
++ GCC_except_table936
++ GCC_except_table937
++ GCC_except_table938
++ GCC_except_table951
++ GCC_except_table974
++ _AppleCMMVerifyAdobeRGBGamma
++ _AppleCMMVerifyPhosphorTag
++ _DoVerifyAdobeRGBGamma
++ _DoVerifyPhosphorTag
++ _ZN11CMMCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf.cold.1
++ _ZN11CMMCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf.cold.2
++ _ZN11CMMCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf.cold.3
++ _ZN11CMMCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf.cold.4
++ _ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf.cold.1
++ _ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf.cold.2
++ _ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf.cold.3
++ _ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf.cold.4
++ _ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf.cold.5
++ _ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf.cold.6
++ _ZN15CMMParaCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf.cold.1
++ _ZN15CMMParaCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf.cold.2
++ _ZN15CMMParaCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf.cold.3
++ _ZN15CMMParaCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf.cold.4
++ _ZN15CMMParaCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf.cold.1
++ _ZN15CMMParaCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf.cold.2
++ _ZN15CMMParaCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf.cold.3
++ _ZN15CMMParaCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf.cold.4
++ __ZN11CMMCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf
++ __ZN11CMMCurveTag7MakeLutEP15CMMFloatLutInfoPi18CMMLutRangeMappingPK14__CFDictionary
++ __ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf
++ __ZN12CMMRGBCurves15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrjPP8CMMTablePK14__CFDictionaryf
++ __ZN12CMMRGBCurves7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgrjPK14__CFDictionaryf
++ __ZN12CMMSRGBCurve15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf
++ __ZN12CMMSRGBCurve7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf
++ __ZN13CMMPQCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf
++ __ZN13CMMPQCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf
++ __ZN14CMMHLGCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf
++ __ZN14CMMHLGCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf
++ __ZN14CMMLinearGamma15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf
++ __ZN14CMMLinearGamma7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf
++ __ZN15CMMITUBT709OETF15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf
++ __ZN15CMMITUBT709OETF7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf
++ __ZN15CMMParaCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf
++ __ZN15CMMParaCurveTag7MakeLutEP15CMMFloatLutInfoPi18CMMLutRangeMappingPK14__CFDictionaryd
++ __ZN15CMMParaCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf
++ __ZN16CMMITUBT1886Base7MakeLutE15CMMFloatLutInfoPiPK14__CFDictionary
++ __ZN16CMMITUBT1886EOTF7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgrjPK14__CFDictionary
++ __ZN17ConversionManager14AddInvGrayConvEP10CMMProfilebPK14__CFDictionary
++ __ZN17ConversionManager15AddGrayPCSToPCSEP10CMMProfilebPK14__CFDictionary
++ __ZN19CMMITUBT1886InvEOTF7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgrjPK14__CFDictionary
++ __ZN19CMMToneMappingGamma7MakeLutE15CMMFloatLutInfoPiPK14__CFDictionary
++ __ZN19CMMToneMappingGamma7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgrjPK14__CFDictionary
++ __ZN8CMMGamma15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablePK14__CFDictionaryf
++ __ZN8CMMGamma7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingPK14__CFDictionaryf
++ __ZN9CMMXYZTagC2E14icTagSignaturePK8__CFDataP6CMMTag
++ ___profile_is_AdobeRGB_block_invoke
++ __block_descriptor_tmp.1226
++ __block_descriptor_tmp.1238
++ __block_descriptor_tmp.1260
++ __block_descriptor_tmp.1268
++ __block_descriptor_tmp.1277
++ __block_descriptor_tmp.1281
++ __block_descriptor_tmp.1284
++ __block_descriptor_tmp.1288
++ __block_descriptor_tmp.1292
++ __block_descriptor_tmp.1296
++ __block_descriptor_tmp.1299
++ __block_descriptor_tmp.1302
++ __block_descriptor_tmp.1305
++ __block_descriptor_tmp.1308
++ __block_descriptor_tmp.264
++ __block_descriptor_tmp.267
++ __block_descriptor_tmp.270
++ __block_descriptor_tmp.274
++ __block_descriptor_tmp.451
++ __block_literal_global.1228
++ __block_literal_global.1240
++ __block_literal_global.1262
++ __block_literal_global.1270
++ __block_literal_global.1279
++ __block_literal_global.1283
++ __block_literal_global.1286
++ __block_literal_global.1290
++ __block_literal_global.1294
++ __block_literal_global.1298
++ __block_literal_global.1301
++ __block_literal_global.1304
++ __block_literal_global.1307
++ __block_literal_global.1310
++ __block_literal_global.266
++ __block_literal_global.269
++ __block_literal_global.272
++ __block_literal_global.276
++ __block_literal_global.453
++ _bool_from_dictionary_with_default
++ _gammaFromDisplayInfo
++ _gammasFromSpec
++ _kColorSyncPreservePureGamma
++ _tablesFromDisplayInfo
++ profile_is_AdobeRGB.adobeRGB
++ profile_is_AdobeRGB.adobeRGB_md5
++ profile_is_AdobeRGB.predicate
+- GCC_except_table1036
+- GCC_except_table1549
+- GCC_except_table1599
+- GCC_except_table1600
+- GCC_except_table1601
+- GCC_except_table1973
+- GCC_except_table2007
+- GCC_except_table2025
+- GCC_except_table2046
+- GCC_except_table2065
+- GCC_except_table2084
+- GCC_except_table2104
+- GCC_except_table2106
+- GCC_except_table2183
+- GCC_except_table2189
+- GCC_except_table2191
+- GCC_except_table2196
+- GCC_except_table2202
+- GCC_except_table555
+- GCC_except_table558
+- GCC_except_table569
+- GCC_except_table572
+- GCC_except_table593
+- GCC_except_table595
+- GCC_except_table598
+- GCC_except_table618
+- GCC_except_table622
+- GCC_except_table642
+- GCC_except_table646
+- GCC_except_table675
+- GCC_except_table676
+- GCC_except_table719
+- GCC_except_table725
+- GCC_except_table750
+- GCC_except_table765
+- GCC_except_table769
+- GCC_except_table773
+- GCC_except_table775
+- GCC_except_table777
+- GCC_except_table786
+- GCC_except_table788
+- GCC_except_table790
+- GCC_except_table797
+- GCC_except_table799
+- GCC_except_table801
+- GCC_except_table808
+- GCC_except_table814
+- GCC_except_table816
+- GCC_except_table823
+- GCC_except_table836
+- GCC_except_table838
+- GCC_except_table849
+- GCC_except_table850
+- GCC_except_table860
+- GCC_except_table871
+- GCC_except_table872
+- GCC_except_table902
+- GCC_except_table915
+- GCC_except_table929
+- GCC_except_table935
+- GCC_except_table940
+- GCC_except_table941
+- GCC_except_table942
+- GCC_except_table954
+- GCC_except_table977
+- _ColorSyncOptionsGetFlexTRCOptions
+- _ColorSyncProfileContainsFlexGTCWithCICPConversions
+- _ZN11CMMCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef.cold.1
+- _ZN11CMMCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef.cold.2
+- _ZN11CMMCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef.cold.3
+- _ZN11CMMCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef.cold.4
+- _ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf.cold.1
+- _ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf.cold.2
+- _ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf.cold.3
+- _ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf.cold.4
+- _ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf.cold.5
+- _ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf.cold.6
+- _ZN15CMMParaCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef.cold.1
+- _ZN15CMMParaCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef.cold.2
+- _ZN15CMMParaCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef.cold.3
+- _ZN15CMMParaCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef.cold.4
+- _ZN15CMMParaCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf.cold.1
+- _ZN15CMMParaCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf.cold.2
+- _ZN15CMMParaCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf.cold.3
+- _ZN15CMMParaCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf.cold.4
+- __Z15Compute_FlexTRCPfS_PK9__CFArrayPK14__CFDictionaryS5_m
+- __ZN11CMMCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef
+- __ZN11CMMCurveTag7MakeLutEP15CMMFloatLutInfoPi18CMMLutRangeMapping
+- __ZN11CMMCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf
+- __ZN12CMMRGBCurves15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrjPP8CMMTablef
+- __ZN12CMMRGBCurves7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgrjf
+- __ZN12CMMSRGBCurve15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef
+- __ZN12CMMSRGBCurve7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf
+- __ZN13CMMPQCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef
+- __ZN13CMMPQCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf
+- __ZN14CMMHLGCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef
+- __ZN14CMMHLGCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf
+- __ZN14CMMLinearGamma15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef
+- __ZN14CMMLinearGamma7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf
+- __ZN15CMMITUBT709OETF15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef
+- __ZN15CMMITUBT709OETF7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf
+- __ZN15CMMParaCurveTag15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef
+- __ZN15CMMParaCurveTag7MakeLutEP15CMMFloatLutInfoPi18CMMLutRangeMappingd
+- __ZN15CMMParaCurveTag7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf
+- __ZN16CMMITUBT1886Base7MakeLutE15CMMFloatLutInfoPi
+- __ZN16CMMITUBT1886EOTF7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgrj
+- __ZN17ConversionManager14AddInvGrayConvEP10CMMProfileb
+- __ZN17ConversionManager15AddGrayPCSToPCSEP10CMMProfileb
+- __ZN17ConversionManager29AddFlexTRCWithCICPConversionsEPK14__CFDictionary
+- __ZN19CMMITUBT1886InvEOTF7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgrj
+- __ZN19CMMToneMappingGamma7MakeLutE15CMMFloatLutInfoPi
+- __ZN19CMMToneMappingGamma7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgrj
+- __ZN8CMMGamma15MakeInvertedTRCEP15CMMFloatLutInfoR9CMMMemMgrPP8CMMTablef
+- __ZN8CMMGamma7MakeTRCEP15CMMFloatLutInfoR9CMMMemMgr18CMMLutRangeMappingf
+- __ZN8CMMTable19CreateFlexTRCLookupEPK9__CFArrayPK14__CFDictionaryS5_PS_mR9CMMMemMgr
+- __block_descriptor_tmp.1227
+- __block_descriptor_tmp.1239
+- __block_descriptor_tmp.1261
+- __block_descriptor_tmp.1269
+- __block_descriptor_tmp.1278
+- __block_descriptor_tmp.1282
+- __block_descriptor_tmp.1285
+- __block_descriptor_tmp.1289
+- __block_descriptor_tmp.1293
+- __block_descriptor_tmp.1297
+- __block_descriptor_tmp.1300
+- __block_descriptor_tmp.1303
+- __block_descriptor_tmp.1306
+- __block_descriptor_tmp.1309
+- __block_descriptor_tmp.265
+- __block_descriptor_tmp.268
+- __block_descriptor_tmp.271
+- __block_literal_global.1229
+- __block_literal_global.1241
+- __block_literal_global.1263
+- __block_literal_global.1271
+- __block_literal_global.1280
+- __block_literal_global.1284
+- __block_literal_global.1287
+- __block_literal_global.1291
+- __block_literal_global.1295
+- __block_literal_global.1299
+- __block_literal_global.1302
+- __block_literal_global.1305
+- __block_literal_global.1308
+- __block_literal_global.1311
+- __block_literal_global.267
+- __block_literal_global.270
+- __block_literal_global.273
+- _gammaFromEDID
+- _gammasFromDictionary
+- _tablesFromEDID
+
+```

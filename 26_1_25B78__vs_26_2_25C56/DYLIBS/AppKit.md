@@ -1,0 +1,697 @@
+## AppKit
+
+> `/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit`
+
+```diff
+
+-2685.20.119.0.0
+-  __TEXT.__text: 0x10fb170
+-  __TEXT.__auth_stubs: 0x12c80
+-  __TEXT.__objc_methlist: 0xda794
+-  __TEXT.__const: 0x2b520
++2685.30.107.0.0
++  __TEXT.__text: 0x10fc908
++  __TEXT.__auth_stubs: 0x12c90
++  __TEXT.__objc_methlist: 0xda84c
++  __TEXT.__const: 0x2b590
+   __TEXT.__dlopen_cstrs: 0x1296
+-  __TEXT.__cstring: 0xd2ba6
+-  __TEXT.__constg_swiftt: 0x108c8
+-  __TEXT.__swift5_typeref: 0xeef0
++  __TEXT.__cstring: 0xd2de9
++  __TEXT.__constg_swiftt: 0x1092c
++  __TEXT.__swift5_typeref: 0xef14
+   __TEXT.__swift5_builtin: 0xa14
+-  __TEXT.__swift5_reflstr: 0x9a4a
+-  __TEXT.__swift5_fieldmd: 0xadcc
+-  __TEXT.__swift5_assocty: 0x2870
+-  __TEXT.__swift5_proto: 0x189c
+-  __TEXT.__swift5_types: 0xdc0
+-  __TEXT.__swift5_capture: 0x36e0
++  __TEXT.__swift5_reflstr: 0x9aaa
++  __TEXT.__swift5_fieldmd: 0xae3c
++  __TEXT.__swift5_assocty: 0x2888
++  __TEXT.__swift5_proto: 0x18a8
++  __TEXT.__swift5_types: 0xdc4
++  __TEXT.__swift5_capture: 0x3718
+   __TEXT.__swift5_mpenum: 0x58
+-  __TEXT.__oslogstring: 0x1c530
++  __TEXT.__oslogstring: 0x1c7a9
+   __TEXT.__swift5_protos: 0x134
+   __TEXT.__swift_as_entry: 0x124
+   __TEXT.__swift_as_ret: 0xe4
+-  __TEXT.__gcc_except_tab: 0xb8ee4
++  __TEXT.__gcc_except_tab: 0xb9158
+   __TEXT.__swift5_types2: 0x4
+   __TEXT.__ustring: 0x1854
+   __TEXT.__dof_NSTrackin: 0x7e7
+   __TEXT.__dof_NSApplica: 0x809
+   __TEXT.__dof_NSAccessi: 0x1eb
+-  __TEXT.__unwind_info: 0x5b360
++  __TEXT.__unwind_info: 0x5b410
+   __TEXT.__eh_frame: 0x6ddc
+-  __TEXT.__objc_classname: 0x16fca
+-  __TEXT.__objc_methname: 0x167dc1
+-  __TEXT.__objc_methtype: 0x43cf2
+-  __TEXT.__objc_stubs: 0x107a00
+-  __DATA_CONST.__got: 0x5d70
+-  __DATA_CONST.__const: 0xaef8
++  __TEXT.__objc_classname: 0x16fcd
++  __TEXT.__objc_methname: 0x1680ca
++  __TEXT.__objc_methtype: 0x43d02
++  __TEXT.__objc_stubs: 0x107b60
++  __DATA_CONST.__got: 0x5d78
++  __DATA_CONST.__const: 0xaf18
+   __DATA_CONST.__objc_classlist: 0x5050
+   __DATA_CONST.__objc_nlclslist: 0x20
+   __DATA_CONST.__objc_catlist: 0x218
+   __DATA_CONST.__objc_protolist: 0x1308
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x51138
+-  __DATA_CONST.__objc_protorefs: 0x728
++  __DATA_CONST.__objc_selrefs: 0x511b8
++  __DATA_CONST.__objc_protorefs: 0x738
+   __DATA_CONST.__objc_superrefs: 0x3f98
+-  __DATA_CONST.__objc_arraydata: 0x4988
+-  __AUTH_CONST.__auth_got: 0x9658
+-  __AUTH_CONST.__auth_ptr: 0x2798
+-  __AUTH_CONST.__const: 0x41a58
+-  __AUTH_CONST.__cfstring: 0x9c580
+-  __AUTH_CONST.__objc_const: 0x10d810
++  __DATA_CONST.__objc_arraydata: 0x4a98
++  __AUTH_CONST.__auth_got: 0x9660
++  __AUTH_CONST.__auth_ptr: 0x27d8
++  __AUTH_CONST.__const: 0x41c10
++  __AUTH_CONST.__cfstring: 0x9c9e0
++  __AUTH_CONST.__objc_const: 0x10d990
+   __AUTH_CONST.__objc_intobj: 0x2d48
+-  __AUTH_CONST.__objc_dictobj: 0x7a8
++  __AUTH_CONST.__objc_dictobj: 0x7d0
+   __AUTH_CONST.__objc_doubleobj: 0x410
+   __AUTH_CONST.__objc_arrayobj: 0x1aa0
+   __AUTH_CONST.__objc_floatobj: 0x20
+-  __AUTH.__objc_data: 0x323c8
+-  __AUTH.__data: 0x7448
+-  __DATA.__objc_ivar: 0x7868
+-  __DATA.__data: 0x1aae0
+-  __DATA.__bss: 0x2e880
+-  __DATA.__common: 0x10a8
+-  __DATA_DIRTY.__objc_ivar: 0x4914
+-  __DATA_DIRTY.__objc_data: 0xb0d0
+-  __DATA_DIRTY.__data: 0x3520
++  __AUTH.__objc_data: 0x32490
++  __AUTH.__data: 0x74d8
++  __DATA.__objc_ivar: 0x788c
++  __DATA.__data: 0x1ab10
++  __DATA.__bss: 0x2ea80
++  __DATA.__common: 0x1088
++  __DATA_DIRTY.__objc_ivar: 0x4920
++  __DATA_DIRTY.__objc_data: 0xb0d8
++  __DATA_DIRTY.__data: 0x3570
+   __DATA_DIRTY.__crash_info: 0x148
+   __DATA_DIRTY.__common: 0x3a8
+-  __DATA_DIRTY.__bss: 0x7ec0
++  __DATA_DIRTY.__bss: 0x7ec8
+   - /System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate
+   - /System/Library/Frameworks/Accessibility.framework/Versions/A/Accessibility
+   - /System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 3C0949BB-E361-369A-80B7-17440EB09E98
+-  Functions: 97349
+-  Symbols:   174764
++  UUID: 4E909AEC-68BC-3FC9-A87A-DE928E1E36E1
++  Functions: 97386
++  Symbols:   174841
+   CStrings:  0
+ 
+Symbols:
++ +[NSButtonAppearanceBasedVisualProvider _textFieldShouldUseSingleLineModeForTitle:supportsWrapping:]
++ +[NSCoreUICatalogColor _getNamedColorInfoWithCatalogName:colorName:bundle:]
++ -[NSAppearance _canonicalSystemCatalogColorName:]
++ -[NSAutoFillHeuristicController _canRestrictDeliveredOneTimeCodeAutoFillToOnlyWhenCodesAreAvailable]
++ -[NSAutoFillHeuristicController _showOrHideAutoFillForCurrentTextInputContextIfAppropriate]
++ -[NSAutoFillHeuristicController safariPlatformSupport:hasDeliveredOneTimeCodesForAutoFillDidChange:]
++ -[NSAutoFillHeuristicController shouldReconnectOnInterruption:]
++ -[NSColorPanel _setUseOpacityConstraints:]
++ -[NSColorWell(NSColorWellAccessibility) accessibilityCustomActions]
++ -[NSControl _didRemoveCurrentEditor]
++ -[NSDatePickerCell(NSDatePickerCellAccessibility) accessibilityHelp]
++ -[NSDatePickerCell(NSTextFieldWithStepperDatePickerInternal) _fieldBackingCell]
++ -[NSGameControllerNavigationBinding activate]
++ -[NSGameControllerNavigationBinding isActive]
++ -[NSGameControllerNavigationBinding setActive:]
++ -[NSGameControllerNavigationDispatcher initWithSession:shouldRepeat:]
++ -[NSGameControllerNavigationDispatcher lastDispatch]
++ -[NSGameControllerNavigationDispatcher setLastDispatch:]
++ -[NSGameControllerNavigationSession isIdle]
++ -[NSScrollView scrollViewFrame]
++ -[NSSplitView _isOverlappedByOverlaidInspector]
++ -[NSSplitView _isOverlappedByOverlaidSidebar]
++ -[NSSplitView _wantsGeometryObservation]
++ -[NSSplitView geometryInWindowDidChange:]
++ -[NSStatusBarWindow windowDidResize:]
++ -[NSStatusItem _updateAdjustedSelectedContentFrame:]
++ -[NSStatusItem _windowStatusItemViewGeometryDidChange:]
++ -[NSSwitchAppearanceVisualProvider updateDrawingState:]
++ -[NSTableViewActionButton _idealLabelSize]
++ -[NSTableViewActionButton _setGroupLabelHeight:]
++ -[NSTextView _scrollPocketElementStyle]
++ -[NSToolbarFullScreenWindow(NSFocusEngine) navigateWithEvent:]
++ -[NSView(NSSafeAreas) safeAreaRect]
++ -[NSWidgetView setTintColor:]
++ -[NSWidgetView tintColor]
++ -[NSWindowSectionController _updatePendingRegistrationForObject:]
++ .str.1102
++ .str.725
++ GCC_except_table1631
++ GCC_except_table1635
++ GCC_except_table1643
++ OBJC_IVAR_$_NSAutoFillHeuristicController._hasDeliveredOneTimeCodesForAutoFill
++ OBJC_IVAR_$_NSGameControllerNavigationBinding._active
++ OBJC_IVAR_$_NSGameControllerNavigationDispatcher._lastDispatch
++ OBJC_IVAR_$_NSGameControllerNavigationDispatcher._shouldRepeat
++ OBJC_IVAR_$_NSStatusItem._selectedContentFrameOptions
++ OBJC_IVAR_$_NSStatusItem._unadjustedSelectedContentFrame
++ OBJC_IVAR_$_NSSwitchAppearanceVisualProvider._trackColor
++ OBJC_IVAR_$_NSTableViewActionButton._maxGroupLabelHeight
++ OBJC_IVAR_$_NSTableViewActionButtonsGroupView._maxLabelHeight
++ OBJC_IVAR_$_NSWidgetView._tintColor
++ OBJC_IVAR_$_NSWindowSectionController._pendingTrackingSeparatorRegistrationQueue
++ _NSAutoFillHeuristicsEnabledDefaultValueFunction
++ _NSMenuEnable161108984WorkaroundDefaultValueFunction
++ _NSMenuEnable163856825WorkaroundDefaultValueFunction
++ _NSSplitViewItemPocketEnabledDefaultValueFunction
++ _NSWindowEndEditingShouldInvalidateTextFieldDefaultValueFunction
++ _ResetNSAutoFillHeuristicsEnabled
++ _SLSGetMenuBarUseBlurredAppearance
++ _SetNSAutoFillHeuristicsEnabled
++ __106-[NSApplication(NSErrorPresentation) presentError:modalForWindow:delegate:didPresentSelector:contextInfo:]_block_invoke.2146
++ __111+[NSMenuItem(NSLocalizedKeyboardShortcuts) updateKeyboardAwareShortcutsForMenu:ofCurrentSource:withLanguageID:]_block_invoke.3162
++ __27-[NSWindow _doOrderWindow:]_block_invoke.750
++ __30-[NSMenuBarWindowManager init]_block_invoke.45
++ __34-[NSWindow _rebuildOrderingGroup:]_block_invoke.1303
++ __34-[NSWindow _rebuildOrderingGroup:]_block_invoke.1306
++ __35-[NSSplitView _cancelProactivePeek]_block_invoke.485
++ __35-[NSWidgetView _updateWidgetLayers]_block_invoke.35
++ __50-[NSSplitView _configureProactivePeekInteractions]_block_invoke.470
++ __50-[NSSplitView _configureProactivePeekInteractions]_block_invoke.474
++ __50-[NSSplitView _configureSpringLoadingInteractions]_block_invoke.533
++ __56-[NSSplitView _endInteractivePeekWithCompletionHandler:]_block_invoke.488
++ __60-[NSMenuBarPresentationInstance _forEachWindowDo:withBlock:]_block_invoke.154
++ __69-[NSAutoFillHeuristicController performTextOperations:resultHandler:]_block_invoke.43
++ __69-[NSAutoFillHeuristicController performTextOperations:resultHandler:]_block_invoke.47
++ __69-[NSAutoFillHeuristicController performTextOperations:resultHandler:]_block_invoke.55
++ __69-[NSAutoFillHeuristicController performTextOperations:resultHandler:]_block_invoke.59
++ __75-[NSWindow _titlebarEditingDidEndNormally:title:editingRange:grantHandler:]_block_invoke.1373
++ __75-[NSWindow _titlebarEditingDidEndNormally:title:editingRange:grantHandler:]_block_invoke.1374
++ __79-[NSApplication(NSAppssassination) _tryTransformingToBackgroundTypeForAutoQuit]_block_invoke.2181
++ __79-[NSApplication(NSAppssassination) _tryTransformingToBackgroundTypeForAutoQuit]_block_invoke.2187
++ __80+[NSApplication(NSDisplayCycleObservation) _installDisplayCycleCompletionBlock:]_block_invoke.2496
++ __83-[NSButtonAppearanceBasedVisualProvider updateImageViewWithAnimationMutationBlock:]_block_invoke.58
++ __86-[NSSplitView _beginProactivePeekForLogicalDividerIndex:locationInWindow:leadingEdge:]_block_invoke.482
++ __88-[NSDatePickerCell(NSTextFieldWithStepperDatePickerInternal) _makeSubfieldsWithHandler:]_block_invoke.368
++ __91-[NSAutoFillHeuristicController _showOrHideAutoFillForCurrentTextInputContextIfAppropriate]_block_invoke.109
++ __NSUltraFastLineBreakFinder
++ __OBJC_$_CLASS_METHODS_NSMatrix(NSMatrixAccessibility|Debugging|NSMatrixObsolete)
++ __OBJC_$_CLASS_METHODS_NSView(CoordinateSpace|AppKit|_NSViewMaterialBackdropContext|NSObservationTracking|AppKit1|NSScrollPocket_Private|NSWantsHardScrollPocket|NSScrollPocket_Internal|AppKit2|AppKit3|AppIntentsAnnotationsDebugDescription|AppKit4|AppKit5|AppKit6|NSSwiftImplementation|NSScrollAnimationHelperFinished|extension|NSOpenGLInternal|CacheDisplay_Internal|CacheDisplay|NSTrackingArea|NSTrackingArea_Internal|NSTrackingAreaRoot|NSFindIndicator|EnvironmentWrapper|NSViewDumpDisplayList|NSViewMightNeedToClipToBounds|_UIViewLayoutFeedbackDebuggingSupport|NSViewEnclosingMenuItem|NSCellHighlight|NSControlGestureTracking|NSSurface|NSPrivateSurfaceColorSpaceSupport|NSPressureConfiguration|NSViewShowKeyboardUI|NSViewDebugMetricsOverlay|NSViewDebugMetricsOverlay_ForIB|NSViewDebugWindowManager|NSViewDebugShowAllDrawing|NSViewDebugShowAllDrawing_ForIB|NSViewDebugDescriptions|NSOpenGLContextAssociation|NSExtendedDynamicRange|NSViewGlassContext|NSFocusEngine_Private|NSFocusEngine_Internal|NSResponderDebug|NSWritingToolsCoordinator|GeometryInWindowNotifications|AnimatedTextPhrases|__NSTextViewCompatibility|NSStandardWindowButtons|NSHeartBeat|NSPrivateIBSupport|NSPrivateClipPath|NSPrivateFocusRingSupport|NSPrivateJavaSupport|NSDefinition|NSViewControllerSupport|NSViewInsetVisibleRect|NSViewMinSizeMeasurement|NSViewPresentationState|NSViewContentStyle|NSViewTableSelectionState|NSViewTitlebarForcedDividers|NSTouchBarAccidentalTouchMitigation|NSPrivateLayerSupport|AppIntents|NSContentSizeCategory_ToBeAPI|CornerConfiguration|NSContentSizeCategory_Internal|NSViewAccessibility|Legacy|RecommendedDrawableSize|NSDrag|NSDragInternal|NSPrinting2|NSEventRouting|NSRevealInternal|NSViewRoot|NSLayerKitDebug|NSLayerKitGlue|NSPrinting1|NSPrintingInternal|NSPrintingDeprecatedLongAgo|NSFullScreenMode|NSUIActivityProvider|NSAutomaticInclusiveLayer|NSWantsHeaderView|NSCollectionViewReusable|NSTableViewDragSupport|NSFunctionRow|NSDisplayLinkInternal|NSDisplayLinkPrivate|NSDisplayLink|NSTextFinderConvenience|ViewVisitation|NSCandidateListTouchBarItem|NSPersistentUISupport|NSTouchBarItem|NSPopoverClosing|NSPopoverVisibleRect|NSIBViewIntegration|NSLetScrollersInteractBetterWithResizing|NSControlMetricsBehavior|NSPrivateCompactControlSizeMetrics|NSCompactControlSizeMetrics|NSConstraintBasedLayoutInternal|NSLayoutGuideSupport|NSLayoutMargins|NSSafeAreas|NSSafeAreasPrivate|NSCornerInsets|NSSafeAreasInternal|LayoutRegions|NSConstraintDebugging|NSAlignmentLayoutRect_ProposedAPI|NSDeclarativeConstraintCreation|NSAppearanceCustomizationInternal|GestureContainers|NSTitlebarOverhang|NSTitlebar|NSRemoveConstraintWithIdentifier|_NSBaselineOffsetLayout|_NSConstraintBasedLayoutEmbedding|_NSConstraintBasedLayoutMeasuring)
++ __OBJC_$_INSTANCE_METHODS_NSLevelIndicatorCell(NSLevelIndicatorCellAccessibility|Debugging|NSProKitOverrides)
++ __OBJC_$_INSTANCE_METHODS_NSMatrix(NSMatrixAccessibility|Debugging|NSMatrixObsolete)
++ __OBJC_$_INSTANCE_METHODS_NSView(CoordinateSpace|AppKit|_NSViewMaterialBackdropContext|NSObservationTracking|AppKit1|NSScrollPocket_Private|NSWantsHardScrollPocket|NSScrollPocket_Internal|AppKit2|AppKit3|AppIntentsAnnotationsDebugDescription|AppKit4|AppKit5|AppKit6|NSSwiftImplementation|NSScrollAnimationHelperFinished|extension|NSOpenGLInternal|CacheDisplay_Internal|CacheDisplay|NSTrackingArea|NSTrackingArea_Internal|NSTrackingAreaRoot|NSFindIndicator|EnvironmentWrapper|NSViewDumpDisplayList|NSViewMightNeedToClipToBounds|_UIViewLayoutFeedbackDebuggingSupport|NSViewEnclosingMenuItem|NSCellHighlight|NSControlGestureTracking|NSSurface|NSPrivateSurfaceColorSpaceSupport|NSPressureConfiguration|NSViewShowKeyboardUI|NSViewDebugMetricsOverlay|NSViewDebugMetricsOverlay_ForIB|NSViewDebugWindowManager|NSViewDebugShowAllDrawing|NSViewDebugShowAllDrawing_ForIB|NSViewDebugDescriptions|NSOpenGLContextAssociation|NSExtendedDynamicRange|NSViewGlassContext|NSFocusEngine_Private|NSFocusEngine_Internal|NSResponderDebug|NSWritingToolsCoordinator|GeometryInWindowNotifications|AnimatedTextPhrases|__NSTextViewCompatibility|NSStandardWindowButtons|NSHeartBeat|NSPrivateIBSupport|NSPrivateClipPath|NSPrivateFocusRingSupport|NSPrivateJavaSupport|NSDefinition|NSViewControllerSupport|NSViewInsetVisibleRect|NSViewMinSizeMeasurement|NSViewPresentationState|NSViewContentStyle|NSViewTableSelectionState|NSViewTitlebarForcedDividers|NSTouchBarAccidentalTouchMitigation|NSPrivateLayerSupport|AppIntents|NSContentSizeCategory_ToBeAPI|CornerConfiguration|NSContentSizeCategory_Internal|NSViewAccessibility|Legacy|RecommendedDrawableSize|NSDrag|NSDragInternal|NSPrinting2|NSEventRouting|NSRevealInternal|NSViewRoot|NSLayerKitDebug|NSLayerKitGlue|NSPrinting1|NSPrintingInternal|NSPrintingDeprecatedLongAgo|NSFullScreenMode|NSUIActivityProvider|NSAutomaticInclusiveLayer|NSWantsHeaderView|NSCollectionViewReusable|NSTableViewDragSupport|NSFunctionRow|NSDisplayLinkInternal|NSDisplayLinkPrivate|NSDisplayLink|NSTextFinderConvenience|ViewVisitation|NSCandidateListTouchBarItem|NSPersistentUISupport|NSTouchBarItem|NSPopoverClosing|NSPopoverVisibleRect|NSIBViewIntegration|NSLetScrollersInteractBetterWithResizing|NSControlMetricsBehavior|NSPrivateCompactControlSizeMetrics|NSCompactControlSizeMetrics|NSConstraintBasedLayoutInternal|NSLayoutGuideSupport|NSLayoutMargins|NSSafeAreas|NSSafeAreasPrivate|NSCornerInsets|NSSafeAreasInternal|LayoutRegions|NSConstraintDebugging|NSAlignmentLayoutRect_ProposedAPI|NSDeclarativeConstraintCreation|NSAppearanceCustomizationInternal|GestureContainers|NSTitlebarOverhang|NSTitlebar|NSRemoveConstraintWithIdentifier|_NSBaselineOffsetLayout|_NSConstraintBasedLayoutEmbedding|_NSConstraintBasedLayoutMeasuring)
++ __OBJC_CLASS_PROTOCOLS_$_NSView(CoordinateSpace|AppKit|_NSViewMaterialBackdropContext|NSObservationTracking|AppKit1|NSScrollPocket_Private|NSWantsHardScrollPocket|NSScrollPocket_Internal|AppKit2|AppKit3|AppIntentsAnnotationsDebugDescription|AppKit4|AppKit5|AppKit6|NSSwiftImplementation|NSScrollAnimationHelperFinished|extension|NSOpenGLInternal|CacheDisplay_Internal|CacheDisplay|NSTrackingArea|NSTrackingArea_Internal|NSTrackingAreaRoot|NSFindIndicator|EnvironmentWrapper|NSViewDumpDisplayList|NSViewMightNeedToClipToBounds|_UIViewLayoutFeedbackDebuggingSupport|NSViewEnclosingMenuItem|NSCellHighlight|NSControlGestureTracking|NSSurface|NSPrivateSurfaceColorSpaceSupport|NSPressureConfiguration|NSViewShowKeyboardUI|NSViewDebugMetricsOverlay|NSViewDebugMetricsOverlay_ForIB|NSViewDebugWindowManager|NSViewDebugShowAllDrawing|NSViewDebugShowAllDrawing_ForIB|NSViewDebugDescriptions|NSOpenGLContextAssociation|NSExtendedDynamicRange|NSViewGlassContext|NSFocusEngine_Private|NSFocusEngine_Internal|NSResponderDebug|NSWritingToolsCoordinator|GeometryInWindowNotifications|AnimatedTextPhrases|__NSTextViewCompatibility|NSStandardWindowButtons|NSHeartBeat|NSPrivateIBSupport|NSPrivateClipPath|NSPrivateFocusRingSupport|NSPrivateJavaSupport|NSDefinition|NSViewControllerSupport|NSViewInsetVisibleRect|NSViewMinSizeMeasurement|NSViewPresentationState|NSViewContentStyle|NSViewTableSelectionState|NSViewTitlebarForcedDividers|NSTouchBarAccidentalTouchMitigation|NSPrivateLayerSupport|AppIntents|NSContentSizeCategory_ToBeAPI|CornerConfiguration|NSContentSizeCategory_Internal|NSViewAccessibility|Legacy|RecommendedDrawableSize|NSDrag|NSDragInternal|NSPrinting2|NSEventRouting|NSRevealInternal|NSViewRoot|NSLayerKitDebug|NSLayerKitGlue|NSPrinting1|NSPrintingInternal|NSPrintingDeprecatedLongAgo|NSFullScreenMode|NSUIActivityProvider|NSAutomaticInclusiveLayer|NSWantsHeaderView|NSCollectionViewReusable|NSTableViewDragSupport|NSFunctionRow|NSDisplayLinkInternal|NSDisplayLinkPrivate|NSDisplayLink|NSTextFinderConvenience|ViewVisitation|NSCandidateListTouchBarItem|NSPersistentUISupport|NSTouchBarItem|NSPopoverClosing|NSPopoverVisibleRect|NSIBViewIntegration|NSLetScrollersInteractBetterWithResizing|NSControlMetricsBehavior|NSPrivateCompactControlSizeMetrics|NSCompactControlSizeMetrics|NSConstraintBasedLayoutInternal|NSLayoutGuideSupport|NSLayoutMargins|NSSafeAreas|NSSafeAreasPrivate|NSCornerInsets|NSSafeAreasInternal|LayoutRegions|NSConstraintDebugging|NSAlignmentLayoutRect_ProposedAPI|NSDeclarativeConstraintCreation|NSAppearanceCustomizationInternal|GestureContainers|NSTitlebarOverhang|NSTitlebar|NSRemoveConstraintWithIdentifier|_NSBaselineOffsetLayout|_NSConstraintBasedLayoutEmbedding|_NSConstraintBasedLayoutMeasuring)
++ __OBJC_PROTOCOL_REFERENCE_$_NSScrollViewSeparatorTrackingAdapter
++ __OBJC_PROTOCOL_REFERENCE_$_NSSplitViewItemSeparatorTrackingAdapter
++ ___100-[NSAutoFillHeuristicController _canRestrictDeliveredOneTimeCodeAutoFillToOnlyWhenCodesAreAvailable]_block_invoke
++ ___49-[NSAppearance _canonicalSystemCatalogColorName:]_block_invoke
++ ___67-[NSColorWell(NSColorWellAccessibility) accessibilityCustomActions]_block_invoke
++ ___91-[NSAutoFillHeuristicController _showOrHideAutoFillForCurrentTextInputContextIfAppropriate]_block_invoke
++ ___NSAddLoggingToNSProcessInfoForAutomaticTerminationIfNeeded_block_invoke.2623
++ ___NSWindowAddDockMessageHandlers_block_invoke.4393
++ ___NSWindowAddDockMessageHandlers_block_invoke_2.4394
++ ____NSPasteAndMatchRTL_block_invoke
++ ____NSPasteAndMatch_block_invoke
++ ____NSPasteAndRetain_block_invoke
++ ____NSPasteAsAttachment_block_invoke
++ ____NSPasteAsQuoteRTL_block_invoke
++ ____NSPasteAsQuote_block_invoke
++ ____NSRemoveStyle_block_invoke
++ ___checkForAccessoryViewsInScrollerAreas_block_invoke.1138
++ ___unnamed_98
++ __block_literal_global.1001
++ __block_literal_global.1003
++ __block_literal_global.1099
++ __block_literal_global.1125
++ __block_literal_global.1146
++ __block_literal_global.1154
++ __block_literal_global.1188
++ __block_literal_global.1284
++ __block_literal_global.1299
++ __block_literal_global.1309
++ __block_literal_global.1311
++ __block_literal_global.1315
++ __block_literal_global.1379
++ __block_literal_global.1396
++ __block_literal_global.1434
++ __block_literal_global.1486
++ __block_literal_global.1643
++ __block_literal_global.173
++ __block_literal_global.1736
++ __block_literal_global.1769
++ __block_literal_global.179
++ __block_literal_global.1798
++ __block_literal_global.187
++ __block_literal_global.199
++ __block_literal_global.2168
++ __block_literal_global.2183
++ __block_literal_global.2189
++ __block_literal_global.2221
++ __block_literal_global.238
++ __block_literal_global.2489
++ __block_literal_global.2616
++ __block_literal_global.2633
++ __block_literal_global.2712
++ __block_literal_global.302
++ __block_literal_global.317
++ __block_literal_global.3180
++ __block_literal_global.3205
++ __block_literal_global.3207
++ __block_literal_global.3217
++ __block_literal_global.326
++ __block_literal_global.3279
++ __block_literal_global.3297
++ __block_literal_global.3305
++ __block_literal_global.3320
++ __block_literal_global.3361
++ __block_literal_global.3388
++ __block_literal_global.3390
++ __block_literal_global.3392
++ __block_literal_global.3394
++ __block_literal_global.3396
++ __block_literal_global.3398
++ __block_literal_global.3400
++ __block_literal_global.3402
++ __block_literal_global.3404
++ __block_literal_global.3406
++ __block_literal_global.3429
++ __block_literal_global.3431
++ __block_literal_global.3626
++ __block_literal_global.3868
++ __block_literal_global.3879
++ __block_literal_global.389
++ __block_literal_global.3894
++ __block_literal_global.392
++ __block_literal_global.398
++ __block_literal_global.4033
++ __block_literal_global.4044
++ __block_literal_global.4162
++ __block_literal_global.4261
++ __block_literal_global.4266
++ __block_literal_global.4308
++ __block_literal_global.4331
++ __block_literal_global.4368
++ __block_literal_global.437
++ __block_literal_global.4371
++ __block_literal_global.4374
++ __block_literal_global.4377
++ __block_literal_global.4379
++ __block_literal_global.4381
++ __block_literal_global.4383
++ __block_literal_global.4387
++ __block_literal_global.4390
++ __block_literal_global.4396
++ __block_literal_global.442
++ __block_literal_global.482
++ __block_literal_global.659
++ __block_literal_global.692
++ __block_literal_global.730
++ __block_literal_global.745
++ __block_literal_global.758
++ __block_literal_global.760
++ __block_literal_global.764
++ __block_literal_global.812
++ __block_literal_global.818
++ __block_literal_global.827
++ __block_literal_global.835
++ __block_literal_global.846
++ __block_literal_global.853
++ __block_literal_global.862
++ __block_literal_global.869
++ __block_literal_global.871
++ __block_literal_global.877
++ __block_literal_global.882
++ __block_literal_global.887
++ __block_literal_global.892
++ __block_literal_global.902
++ __block_literal_global.907
++ __block_literal_global.917
++ __block_literal_global.932
++ __block_literal_global.937
++ __block_literal_global.952
++ __block_literal_global.957
++ __block_literal_global.963
++ __block_literal_global.971
++ __block_literal_global.984
++ __enumerateFormatSpecifiersInVisualOrder_block_invoke.690
++ __updateLayerWithBorderType_block_invoke.1171
++ __vettedBaselineOffset_block_invoke.1053
++ _kSLSCoordinatedMenuBarBlurredBackgroundChangeNotificationName
++ _objc_msgSend$_canRestrictDeliveredOneTimeCodeAutoFillToOnlyWhenCodesAreAvailable
++ _objc_msgSend$_canonicalSystemCatalogColorName:
++ _objc_msgSend$_didRemoveCurrentEditor
++ _objc_msgSend$_fieldBackingCell
++ _objc_msgSend$_getNamedColorInfoWithCatalogName:colorName:bundle:
++ _objc_msgSend$_idealLabelSize
++ _objc_msgSend$_isOverlappedByOverlaidInspector
++ _objc_msgSend$_isOverlappedByOverlaidSidebar
++ _objc_msgSend$_setGroupLabelHeight:
++ _objc_msgSend$_setUseOpacityConstraints:
++ _objc_msgSend$_textFieldShouldUseSingleLineModeForTitle:supportsWrapping:
++ _objc_msgSend$_updatePendingRegistrationForObject:
++ _objc_msgSend$_wantsGeometryObservation
++ _objc_msgSend$_windowStatusItemViewGeometryDidChange:
++ _objc_msgSend$collectionView:accessibilityLabelForSection:
++ _objc_msgSend$deliveredOneTimeCodeAvailabilityObserver
++ _objc_msgSend$initWithSession:shouldRepeat:
++ _objc_msgSend$isIdle
++ _objc_msgSend$lastDispatch
++ _objc_msgSend$setAccessibilityOverridesAlwaysTakePrecedence:
++ _objc_msgSend$setDeliveredOneTimeCodeAvailabilityObserver:
++ _objc_msgSend$setLastDispatch:
++ _objc_msgSend$updateDrawingState:
++ _sNSSupportsGameControllerRepeatEventsComputedValue
++ _sNSWindowEndEditingShouldInvalidateTextFieldComputedValue
++ _symbolic SaySo18NSLayoutConstraintCGSg
++ _symbolic _____ 6AppKit30NSSwitchAquaduckVisualProviderC5State33_5842491887E182DE47E10B08B33A53CFLLV
++ _symbolic _____ So19NSScrollPocketStateV
++ _symbolic _____yAAyAAy_____y_____yABy__________y__________GG_____G_____GAByACy_____AByABy__________y_____GGAEyAF_____GGGALGGAAyAByACyAiByAoUGGALG_____GGAAyAAyA1_ABy_____y______y_____GABy_____ALGGAHGGA9_GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V 6AppKit12ControlLabelV AA4TextV AA22_AnchorWritingModifierV So6CGRectV AF21ButtonTitlePreferenceV AA9EmptyViewV AA16_FlexFrameLayoutV AA6SpacerV AF0O5ImageV AA06_TraitlM0V AA0v8PriorityY3KeyV AF0oxQ0V AF016CheckboxAndRadioO0V AA09_VariadicS0O4TreeV AA01_V4RootV AF017BaselineAlignmentV033_E691E3DF581B17FD9690399EB5B576D7LLV AA5ColorV
++ _symbolic _____yAAy__________y_____y______y_____GACy__________GG_____y__________GGGAJG 7SwiftUI19_ConditionalContentV 6AppKit22CheckboxAndRadioButtonV AA08ModifiedD0V AA13_VariadicViewO4TreeV AA11_LayoutRootV AD017BaselineAlignmentO033_E691E3DF581B17FD9690399EB5B576D7LLV AA5ColorV AA010_FlexFrameO0V AA22_AnchorWritingModifierV So6CGRectV AD0J15TitlePreferenceV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC So26NSScrollPocketElementStyleV
++ _symbolic _____y_____yAByABy_____y_____yACy__________y__________GG_____G_____GACyADy_____ACyACy__________y_____GGAFyAG_____GGGAMGGAByACyADyAjCyApVGGAMG_____GGAByAByA2_ACy_____y______y_____GACy_____AMGGAIGGA10_GGG 7SwiftUI5GroupV AA19_ConditionalContentV AA08ModifiedE0V 6AppKit12ControlLabelV AA4TextV AA22_AnchorWritingModifierV So6CGRectV AH21ButtonTitlePreferenceV AA9EmptyViewV AA16_FlexFrameLayoutV AA6SpacerV AH0P5ImageV AA06_TraitmN0V AA0w8PriorityZ3KeyV AH0pyR0V AH016CheckboxAndRadioP0V AA09_VariadicT0O4TreeV AA01_W4RootV AH017BaselineAlignmentW033_E691E3DF581B17FD9690399EB5B576D7LLV AA5ColorV
++ _symbolic _____y_____yABy_____y_____GAEGABy_____yxGACyxGGG_____G 7SwiftUI15ModifiedContentV AA012_ConditionalD0V 13DesignLibrary6ButtonV AA9EmptyViewV AF5BadgeV AA14_PaddingLayoutV
++ _symbolic _____y_____yABy_____y_____yACy__________y__________GG_____G_____GACyADy_____ACyACy__________y_____GGAFyAG_____GGGAMGGAByACyADyAjCyApVGGAMG_____GGAByAByA2_ACy_____y______y_____GACy_____AMGGAIGGA10_G_G 7SwiftUI19_ConditionalContentV7StorageO AC AA08ModifiedD0V 6AppKit12ControlLabelV AA4TextV AA22_AnchorWritingModifierV So6CGRectV AH21ButtonTitlePreferenceV AA9EmptyViewV AA16_FlexFrameLayoutV AA6SpacerV AH0P5ImageV AA06_TraitmN0V AA0w8PriorityZ3KeyV AH0pyR0V AH016CheckboxAndRadioP0V AA09_VariadicT0O4TreeV AA01_W4RootV AH017BaselineAlignmentW033_E691E3DF581B17FD9690399EB5B576D7LLV AA5ColorV
++ _symbolic _____y_____y__________y_____y______y_____GADy__________GG_____y__________GGGAK_G 7SwiftUI19_ConditionalContentV7StorageO AC 6AppKit22CheckboxAndRadioButtonV AA08ModifiedD0V AA13_VariadicViewO4TreeV AA11_LayoutRootV AF017BaselineAlignmentP033_E691E3DF581B17FD9690399EB5B576D7LLV AA5ColorV AA010_FlexFrameP0V AA22_AnchorWritingModifierV So6CGRectV AF0K15TitlePreferenceV
++ _symbolic _____y_____y_____yAAy_____y_____y_____yAAy__________GGAGGG_____y_____GG_Qo_______Qo_AKy_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE34attributedTextFormattingDefinitionyQrqd__m10Foundation14AttributeScopeRd__lFQO AE13DesignLibraryE28verticalButtonSizingBehavioryQrAI08VerticalpqR0VFQO AA5GroupV AA012_ConditionalD0V 6AppKit0vwmnP0V AQ0pD0O AQ0vwP0V24OptionallyTintedModifierV AA022_EnvironmentKeyWritingZ0V AI0P11BorderShapeV AQ0a11UIAttributeL14WithAttachment33_248E23F55395EE7C869705B807C9F976LLV AA17EnvironmentValuesV
++ _symbolic _____y_____y_____yACyACyAAy_____yAAy__________y__________GG_____G_____GAAyADy_____AAyAAy__________y_____GGAFyAG_____GGGAMGGACyAAyADyAjAyApVGGAMG_____GGACyACyA2_AAy_____y______y_____GAAy_____AMGGAIGGA10_GGGAFyAG_____GG 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V 6AppKit12ControlLabelV AA4TextV AA22_AnchorWritingModifierV So6CGRectV AH21ButtonTitlePreferenceV AA9EmptyViewV AA16_FlexFrameLayoutV AA6SpacerV AH0P5ImageV AA06_TraitmN0V AA0w8PriorityZ3KeyV AH0pyR0V AH016CheckboxAndRadioP0V AA09_VariadicT0O4TreeV AA01_W4RootV AH017BaselineAlignmentW033_E691E3DF581B17FD9690399EB5B576D7LLV AA5ColorV AH0p11DrawingRectR0V
++ _symbolic _____y_____y_____y_____yABy_____yAAy_____yABy__________GGAGGG_____y_____GG_Qo_______Qo_AKy_____GGAQG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA4ViewPAAE34attributedTextFormattingDefinitionyQrqd__m10Foundation14AttributeScopeRd__lFQO AG13DesignLibraryE28verticalButtonSizingBehavioryQrAK08VerticalqrS0VFQO AA5GroupV 6AppKit0vwnoQ0V AQ0qD0O AQ0vwQ0V24OptionallyTintedModifierV AA022_EnvironmentKeyWritingZ0V AK0Q11BorderShapeV AQ0a11UIAttributeM14WithAttachment33_248E23F55395EE7C869705B807C9F976LLV AA17EnvironmentValuesV
++ _symbolic _____y_____y_____y_____yABy_____y_____y_____yABy__________GGAHGG_____y_____GG_Qo_______Qo_ALy_____GGAR_G 7SwiftUI19_ConditionalContentV7StorageO AA08ModifiedD0V AA4ViewPAAE34attributedTextFormattingDefinitionyQrqd__m10Foundation14AttributeScopeRd__lFQO AI13DesignLibraryE28verticalButtonSizingBehavioryQrAM08VerticalrsT0VFQO AA5GroupV AC 6AppKit0wxopR0V AS0rD0O AS0wxR0V24OptionallyTintedModifierV AA30_EnvironmentKeyWritingModifierV AM0R11BorderShapeV AS0a11UIAttributeN14WithAttachment33_248E23F55395EE7C869705B807C9F976LLV AA17EnvironmentValuesV
++ _symbolic _____y_____y_____y_____y_____yABy_____yAAy_____yABy__________GGAGGG_____y_____GG_Qo_______Qo_AKy_____GGAQG_Qo_ 7SwiftUI4ViewPAAE33enableSolariumInCompatibilityAppsQryFQO AA19_ConditionalContentV AA08ModifiedJ0V AcAE34attributedTextFormattingDefinitionyQrqd__m10Foundation14AttributeScopeRd__lFQO AC13DesignLibraryE28verticalButtonSizingBehavioryQrAL08VerticalvwX0VFQO AA5GroupV 6AppKit06AppKitstV0V AR0vJ0O AR06AppKitV0V24OptionallyTintedModifierV AA30_EnvironmentKeyWritingModifierV AL0V11BorderShapeV AR0a11UIAttributeR14WithAttachment33_248E23F55395EE7C869705B807C9F976LLV AA17EnvironmentValuesV
++ _symbolic _____y_____y_____y_____y_____y_____yAAy__________GGAGGG_____y_____GG_Qo_______Qo_ 7SwiftUI4ViewPAAE34attributedTextFormattingDefinitionyQrqd__m10Foundation14AttributeScopeRd__lFQO AC13DesignLibraryE28verticalButtonSizingBehavioryQrAG08VerticalnoP0VFQO AA15ModifiedContentV AA5GroupV AA012_ConditionalS0V 6AppKit0vwklN0V AQ0nS0O AQ0vwN0V24OptionallyTintedModifierV AA022_EnvironmentKeyWritingZ0V AG0N11BorderShapeV AQ0a11UIAttributeJ14WithAttachment33_248E23F55395EE7C869705B807C9F976LLV
++ _type_layout_string So19NSScrollPocketStateV
++ block_copy_helper.328
++ block_copy_helper.354
++ block_copy_helper.355
++ block_copy_helper.363
++ block_copy_helper.367
++ block_copy_helper.379
++ block_copy_helper.384
++ block_copy_helper.390
++ block_copy_helper.391
++ block_copy_helper.403
++ block_copy_helper.409
++ block_copy_helper.439
++ block_copy_helper.468
++ block_descriptor.330
++ block_descriptor.356
++ block_descriptor.357
++ block_descriptor.365
++ block_descriptor.369
++ block_descriptor.381
++ block_descriptor.386
++ block_descriptor.392
++ block_descriptor.393
++ block_descriptor.405
++ block_descriptor.411
++ block_descriptor.441
++ block_descriptor.470
++ block_destroy_helper.329
++ block_destroy_helper.355
++ block_destroy_helper.356
++ block_destroy_helper.364
++ block_destroy_helper.368
++ block_destroy_helper.380
++ block_destroy_helper.385
++ block_destroy_helper.391
++ block_destroy_helper.392
++ block_destroy_helper.404
++ block_destroy_helper.410
++ block_destroy_helper.440
++ block_destroy_helper.469
++ get_witness_table 13DesignLibrary6SwitchV7SwiftUI4ViewHPyHC.29
++ get_witness_table 7SwiftUI15ModifiedContentVyAA5GroupVyAA012_ConditionalD0VyAGyAGyACy6AppKit12ControlLabelVyACyAA4TextVAA22_AnchorWritingModifierVySo6CGRectVAH21ButtonTitlePreferenceVGGAA9EmptyViewVGAA16_FlexFrameLayoutVGACyAJyAA6SpacerVACyACyAH0P5ImageVAA06_TraitmN0VyAA0w8PriorityZ3KeyVGGANyApH0pyR0VGGGAYGGAGyACyAJyAtCyA2_A11_GGAYGAH016CheckboxAndRadioP0VGGAGyAGyA20_ACyAA09_VariadicT0O4TreeVy_AA01_W4RootVyAH017BaselineAlignmentW033_E691E3DF581B17FD9690399EB5B576D7LLVGACyAA5ColorVAYGGASGGA35_GGGANyApH0p11DrawingRectR0VGGAA0T0HPA41_AAA46_HPA40_AAA46_HPA22_AAA46_HPA15_AAA46_HPAzAA46_HPAwAA46_HPyHC_AyA0tN0HPyHCHC_A14_AAA46_HPA13_AAA46_HPyHC_AyAA47_HPyHCHCHC_A21_AAA46_HPA18_AAA46_HPA17_AAA46_HPyHC_AyAA47_HPyHCHC_A20_AAA46_HPyHCHCHC_A39_AAA46_HPA38_AAA46_HPA20_AAA46_HPyHC_A37_AAA46_HPA36_AAA46_HPA32_AA09_Variadict1_T4RootHPyHC_A35_AAA46_HPA34_AAA46_HPyHC_AyAA47_HPyHCHCHC_AsAA47_HPyHCHCHC_A35_AAA46_HPA34_AAA46_HPyHC_AyAA47_HPyHCHCHCHC_HC_A44_AAA47_HPyHCHC.89
++ get_witness_table 7SwiftUI19_ConditionalContentVyACy13DesignLibrary9ColorWellVAFGAFGAA4ViewHPAgaIHPAfaIHPyHC_AfaIHPyHCHC_AfaIHPyHCHC.61
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyAA012_ConditionalE0VyAFy13DesignLibrary6ButtonVyAA05EmptyC0VGALGAFyAG5BadgeVyxGAIyxGGGAA14_PaddingLayoutVGAaBHPAsaBHPAmaBHPAlaBHPyHC_AlaBHPyHCHC_AraBHPApaBHPyHC_AqaBHPyHCHCHC_AuA0C8ModifierHPyHCHC.99
++ get_witness_table qd__7SwiftUI4ViewHD2_AaBP13DesignLibraryE25buttonFallbackStyleEffect0fH016interactionState10isSelected4role14tintProminence25showsBorderOnlyOnRollover0L7EnabledQrAD06ButtonH0O_AD011InteractionK0OSbAD0W4RoleVSgAD0w4TintP0VS2btFQOy6AppKit11AppKitImageV_Qo_HO.91
++ get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE33enableSolariumInCompatibilityAppsQryFQOyAA19_ConditionalContentVyAA08ModifiedJ0VyAcAE34attributedTextFormattingDefinitionyQrqd__m10Foundation14AttributeScopeRd__lFQOyAC13DesignLibraryE28verticalButtonSizingBehavioryQrAL08VerticalvwX0VFQOyAHyAA5GroupVyAFy6AppKit06AppKitstV0VyAHyAR0vJ0OAR06AppKitV0V24OptionallyTintedModifierVGGA_GGAA30_EnvironmentKeyWritingModifierVyAL0V11BorderShapeVGG_Qo__AR0a11UIAttributeR14WithAttachment33_248E23F55395EE7C869705B807C9F976LLVQo_A4_yAA17EnvironmentValuesVGGA13_G_Qo_HO.93
+- -[NSBitmapImageRep _setEDRHeadroom:]
+- -[NSCell _isButtonTitleCell]
+- -[NSDynamicSystemColor _systemCatalogColorName]
+- -[NSFocusController isNavigating]
+- -[NSGameControllerNavigationBinding isRepeating]
+- -[NSGameControllerNavigationDispatcher initWithSession:]
+- -[NSScrollView computedScrollViewFrame]
+- -[NSSearchFieldCell _standardCancelButtonRectForBounds:]
+- -[NSStatusItem _adjustSelectedContentFrame:]
+- -[NSSwitchAppearanceVisualProvider currentDrawingState]
+- -[NSSwitchAppearanceVisualProvider setCurrentDrawingState:]
+- -[NSTextFieldCell _buttonTitleCellSupportsWrapping]
+- -[NSTextFieldCell _isButtonTitleCell]
+- -[NSTextFieldCell _setButtonTitleCell:]
+- -[NSTextFieldCell _setButtonTitleCellSupportsWrapping:]
+- -[NSView(NSSafeAreas) computedSafeAreaRect]
+- -[_NSSplitViewItemAccessoryViewWrapper _addBannerView]
+- -[_NSSplitViewItemAccessoryViewWrapper _removeBannerView]
+- -[_NSSplitViewItemAccessoryViewWrapper supportsSoftPocket]
+- .str.1097
+- .str.719
+- GCC_except_table1630
+- GCC_except_table1634
+- GCC_except_table1642
+- OBJC_IVAR_$_NSBitmapImageRep._edrHeadroom
+- OBJC_IVAR_$_NSWindowSectionController._pendingRegistrationQueue
+- _CGImageSetHeadroom
+- _NSAutoFillHeuristicControllerEnabledDefaultValueFunction
+- _NSShouldInitializeCornerRadiusDefaultValueFunction
+- _NSSplitViewControllerAllowsOverlaysDefaultValueFunction
+- _NSSwitchDrawingStatesEqual
+- _ResetNSAutoFillHeuristicControllerEnabled
+- _SetNSAutoFillHeuristicControllerEnabled
+- __106-[NSApplication(NSErrorPresentation) presentError:modalForWindow:delegate:didPresentSelector:contextInfo:]_block_invoke.2149
+- __111+[NSMenuItem(NSLocalizedKeyboardShortcuts) updateKeyboardAwareShortcutsForMenu:ofCurrentSource:withLanguageID:]_block_invoke.3073
+- __27-[NSWindow _doOrderWindow:]_block_invoke.744
+- __34-[NSWindow _rebuildOrderingGroup:]_block_invoke.1298
+- __34-[NSWindow _rebuildOrderingGroup:]_block_invoke.1301
+- __35-[NSSplitView _cancelProactivePeek]_block_invoke.483
+- __35-[NSWidgetView _updateWidgetLayers]_block_invoke.32
+- __50-[NSSplitView _configureProactivePeekInteractions]_block_invoke.468
+- __50-[NSSplitView _configureProactivePeekInteractions]_block_invoke.472
+- __50-[NSSplitView _configureSpringLoadingInteractions]_block_invoke.531
+- __56-[NSSplitView _endInteractivePeekWithCompletionHandler:]_block_invoke.486
+- __60-[NSMenuBarPresentationInstance _forEachWindowDo:withBlock:]_block_invoke.151
+- __69-[NSAutoFillHeuristicController performTextOperations:resultHandler:]_block_invoke.42
+- __69-[NSAutoFillHeuristicController performTextOperations:resultHandler:]_block_invoke.46
+- __69-[NSAutoFillHeuristicController performTextOperations:resultHandler:]_block_invoke.53
+- __69-[NSAutoFillHeuristicController performTextOperations:resultHandler:]_block_invoke.58
+- __75-[NSWindow _titlebarEditingDidEndNormally:title:editingRange:grantHandler:]_block_invoke.1368
+- __75-[NSWindow _titlebarEditingDidEndNormally:title:editingRange:grantHandler:]_block_invoke.1369
+- __79-[NSApplication(NSAppssassination) _tryTransformingToBackgroundTypeForAutoQuit]_block_invoke.2184
+- __79-[NSApplication(NSAppssassination) _tryTransformingToBackgroundTypeForAutoQuit]_block_invoke.2190
+- __80+[NSApplication(NSDisplayCycleObservation) _installDisplayCycleCompletionBlock:]_block_invoke.2499
+- __83-[NSButtonAppearanceBasedVisualProvider updateImageViewWithAnimationMutationBlock:]_block_invoke.57
+- __86-[NSSplitView _beginProactivePeekForLogicalDividerIndex:locationInWindow:leadingEdge:]_block_invoke.480
+- __88-[NSDatePickerCell(NSTextFieldWithStepperDatePickerInternal) _makeSubfieldsWithHandler:]_block_invoke.365
+- __90-[NSAutoFillHeuristicController showOrHideAutoFillForCurrentTextInputContextIfAppropriate]_block_invoke.109
+- __NSDrawButtonTextCell
+- __OBJC_$_CLASS_METHODS_NSMatrix(Debugging|NSMatrixObsolete|NSMatrixAccessibility)
+- __OBJC_$_CLASS_METHODS_NSView(CoordinateSpace|AppKit|_NSViewMaterialBackdropContext|NSObservationTracking|AppKit1|NSScrollPocket_Private|NSWantsHardScrollPocket|NSScrollPocket_Internal|AppKit2|AppKit3|AppIntentsAnnotationsDebugDescription|AppKit4|AppKit5|AppKit6|NSSwiftImplementation|NSScrollAnimationHelperFinished|extension|NSOpenGLInternal|CacheDisplay_Internal|CacheDisplay|NSTrackingArea|NSTrackingArea_Internal|NSTrackingAreaRoot|EnvironmentWrapper|NSFindIndicator|NSCellHighlight|NSControlGestureTracking|NSViewDumpDisplayList|NSViewMightNeedToClipToBounds|_UIViewLayoutFeedbackDebuggingSupport|NSViewEnclosingMenuItem|NSSurface|NSPrivateSurfaceColorSpaceSupport|NSPressureConfiguration|NSViewShowKeyboardUI|NSViewDebugMetricsOverlay|NSViewDebugMetricsOverlay_ForIB|NSViewDebugWindowManager|NSViewDebugShowAllDrawing|NSViewDebugShowAllDrawing_ForIB|NSViewDebugDescriptions|NSOpenGLContextAssociation|NSExtendedDynamicRange|NSViewGlassContext|NSFocusEngine_Private|NSFocusEngine_Internal|NSResponderDebug|NSWritingToolsCoordinator|GeometryInWindowNotifications|AnimatedTextPhrases|__NSTextViewCompatibility|NSStandardWindowButtons|NSHeartBeat|NSPrivateIBSupport|NSPrivateClipPath|NSPrivateFocusRingSupport|NSPrivateJavaSupport|NSDefinition|NSViewControllerSupport|NSViewInsetVisibleRect|NSViewMinSizeMeasurement|NSViewPresentationState|NSViewContentStyle|NSViewTableSelectionState|NSViewTitlebarForcedDividers|NSTouchBarAccidentalTouchMitigation|NSPrivateLayerSupport|AppIntents|NSContentSizeCategory_ToBeAPI|CornerConfiguration|NSContentSizeCategory_Internal|NSViewAccessibility|Legacy|RecommendedDrawableSize|NSDrag|NSDragInternal|NSPrinting2|NSEventRouting|NSRevealInternal|NSViewRoot|NSLayerKitDebug|NSLayerKitGlue|NSPrinting1|NSPrintingInternal|NSPrintingDeprecatedLongAgo|NSFullScreenMode|NSUIActivityProvider|NSAutomaticInclusiveLayer|NSWantsHeaderView|NSCollectionViewReusable|NSTableViewDragSupport|NSFunctionRow|NSDisplayLinkInternal|NSDisplayLinkPrivate|NSDisplayLink|NSTextFinderConvenience|ViewVisitation|NSCandidateListTouchBarItem|NSPersistentUISupport|NSTouchBarItem|NSPopoverClosing|NSPopoverVisibleRect|NSIBViewIntegration|NSLetScrollersInteractBetterWithResizing|NSControlMetricsBehavior|NSPrivateCompactControlSizeMetrics|NSCompactControlSizeMetrics|NSConstraintBasedLayoutInternal|NSLayoutGuideSupport|NSLayoutMargins|NSSafeAreas|NSSafeAreasPrivate|NSCornerInsets|NSSafeAreasInternal|LayoutRegions|NSConstraintDebugging|NSAlignmentLayoutRect_ProposedAPI|NSDeclarativeConstraintCreation|NSAppearanceCustomizationInternal|GestureContainers|NSTitlebarOverhang|NSTitlebar|NSRemoveConstraintWithIdentifier|_NSBaselineOffsetLayout|_NSConstraintBasedLayoutEmbedding|_NSConstraintBasedLayoutMeasuring)
+- __OBJC_$_INSTANCE_METHODS_NSLevelIndicatorCell(Debugging|NSProKitOverrides|NSLevelIndicatorCellAccessibility)
+- __OBJC_$_INSTANCE_METHODS_NSMatrix(Debugging|NSMatrixObsolete|NSMatrixAccessibility)
+- __OBJC_$_INSTANCE_METHODS_NSView(CoordinateSpace|AppKit|_NSViewMaterialBackdropContext|NSObservationTracking|AppKit1|NSScrollPocket_Private|NSWantsHardScrollPocket|NSScrollPocket_Internal|AppKit2|AppKit3|AppIntentsAnnotationsDebugDescription|AppKit4|AppKit5|AppKit6|NSSwiftImplementation|NSScrollAnimationHelperFinished|extension|NSOpenGLInternal|CacheDisplay_Internal|CacheDisplay|NSTrackingArea|NSTrackingArea_Internal|NSTrackingAreaRoot|EnvironmentWrapper|NSFindIndicator|NSCellHighlight|NSControlGestureTracking|NSViewDumpDisplayList|NSViewMightNeedToClipToBounds|_UIViewLayoutFeedbackDebuggingSupport|NSViewEnclosingMenuItem|NSSurface|NSPrivateSurfaceColorSpaceSupport|NSPressureConfiguration|NSViewShowKeyboardUI|NSViewDebugMetricsOverlay|NSViewDebugMetricsOverlay_ForIB|NSViewDebugWindowManager|NSViewDebugShowAllDrawing|NSViewDebugShowAllDrawing_ForIB|NSViewDebugDescriptions|NSOpenGLContextAssociation|NSExtendedDynamicRange|NSViewGlassContext|NSFocusEngine_Private|NSFocusEngine_Internal|NSResponderDebug|NSWritingToolsCoordinator|GeometryInWindowNotifications|AnimatedTextPhrases|__NSTextViewCompatibility|NSStandardWindowButtons|NSHeartBeat|NSPrivateIBSupport|NSPrivateClipPath|NSPrivateFocusRingSupport|NSPrivateJavaSupport|NSDefinition|NSViewControllerSupport|NSViewInsetVisibleRect|NSViewMinSizeMeasurement|NSViewPresentationState|NSViewContentStyle|NSViewTableSelectionState|NSViewTitlebarForcedDividers|NSTouchBarAccidentalTouchMitigation|NSPrivateLayerSupport|AppIntents|NSContentSizeCategory_ToBeAPI|CornerConfiguration|NSContentSizeCategory_Internal|NSViewAccessibility|Legacy|RecommendedDrawableSize|NSDrag|NSDragInternal|NSPrinting2|NSEventRouting|NSRevealInternal|NSViewRoot|NSLayerKitDebug|NSLayerKitGlue|NSPrinting1|NSPrintingInternal|NSPrintingDeprecatedLongAgo|NSFullScreenMode|NSUIActivityProvider|NSAutomaticInclusiveLayer|NSWantsHeaderView|NSCollectionViewReusable|NSTableViewDragSupport|NSFunctionRow|NSDisplayLinkInternal|NSDisplayLinkPrivate|NSDisplayLink|NSTextFinderConvenience|ViewVisitation|NSCandidateListTouchBarItem|NSPersistentUISupport|NSTouchBarItem|NSPopoverClosing|NSPopoverVisibleRect|NSIBViewIntegration|NSLetScrollersInteractBetterWithResizing|NSControlMetricsBehavior|NSPrivateCompactControlSizeMetrics|NSCompactControlSizeMetrics|NSConstraintBasedLayoutInternal|NSLayoutGuideSupport|NSLayoutMargins|NSSafeAreas|NSSafeAreasPrivate|NSCornerInsets|NSSafeAreasInternal|LayoutRegions|NSConstraintDebugging|NSAlignmentLayoutRect_ProposedAPI|NSDeclarativeConstraintCreation|NSAppearanceCustomizationInternal|GestureContainers|NSTitlebarOverhang|NSTitlebar|NSRemoveConstraintWithIdentifier|_NSBaselineOffsetLayout|_NSConstraintBasedLayoutEmbedding|_NSConstraintBasedLayoutMeasuring)
+- __OBJC_CLASS_PROTOCOLS_$_NSView(CoordinateSpace|AppKit|_NSViewMaterialBackdropContext|NSObservationTracking|AppKit1|NSScrollPocket_Private|NSWantsHardScrollPocket|NSScrollPocket_Internal|AppKit2|AppKit3|AppIntentsAnnotationsDebugDescription|AppKit4|AppKit5|AppKit6|NSSwiftImplementation|NSScrollAnimationHelperFinished|extension|NSOpenGLInternal|CacheDisplay_Internal|CacheDisplay|NSTrackingArea|NSTrackingArea_Internal|NSTrackingAreaRoot|EnvironmentWrapper|NSFindIndicator|NSCellHighlight|NSControlGestureTracking|NSViewDumpDisplayList|NSViewMightNeedToClipToBounds|_UIViewLayoutFeedbackDebuggingSupport|NSViewEnclosingMenuItem|NSSurface|NSPrivateSurfaceColorSpaceSupport|NSPressureConfiguration|NSViewShowKeyboardUI|NSViewDebugMetricsOverlay|NSViewDebugMetricsOverlay_ForIB|NSViewDebugWindowManager|NSViewDebugShowAllDrawing|NSViewDebugShowAllDrawing_ForIB|NSViewDebugDescriptions|NSOpenGLContextAssociation|NSExtendedDynamicRange|NSViewGlassContext|NSFocusEngine_Private|NSFocusEngine_Internal|NSResponderDebug|NSWritingToolsCoordinator|GeometryInWindowNotifications|AnimatedTextPhrases|__NSTextViewCompatibility|NSStandardWindowButtons|NSHeartBeat|NSPrivateIBSupport|NSPrivateClipPath|NSPrivateFocusRingSupport|NSPrivateJavaSupport|NSDefinition|NSViewControllerSupport|NSViewInsetVisibleRect|NSViewMinSizeMeasurement|NSViewPresentationState|NSViewContentStyle|NSViewTableSelectionState|NSViewTitlebarForcedDividers|NSTouchBarAccidentalTouchMitigation|NSPrivateLayerSupport|AppIntents|NSContentSizeCategory_ToBeAPI|CornerConfiguration|NSContentSizeCategory_Internal|NSViewAccessibility|Legacy|RecommendedDrawableSize|NSDrag|NSDragInternal|NSPrinting2|NSEventRouting|NSRevealInternal|NSViewRoot|NSLayerKitDebug|NSLayerKitGlue|NSPrinting1|NSPrintingInternal|NSPrintingDeprecatedLongAgo|NSFullScreenMode|NSUIActivityProvider|NSAutomaticInclusiveLayer|NSWantsHeaderView|NSCollectionViewReusable|NSTableViewDragSupport|NSFunctionRow|NSDisplayLinkInternal|NSDisplayLinkPrivate|NSDisplayLink|NSTextFinderConvenience|ViewVisitation|NSCandidateListTouchBarItem|NSPersistentUISupport|NSTouchBarItem|NSPopoverClosing|NSPopoverVisibleRect|NSIBViewIntegration|NSLetScrollersInteractBetterWithResizing|NSControlMetricsBehavior|NSPrivateCompactControlSizeMetrics|NSCompactControlSizeMetrics|NSConstraintBasedLayoutInternal|NSLayoutGuideSupport|NSLayoutMargins|NSSafeAreas|NSSafeAreasPrivate|NSCornerInsets|NSSafeAreasInternal|LayoutRegions|NSConstraintDebugging|NSAlignmentLayoutRect_ProposedAPI|NSDeclarativeConstraintCreation|NSAppearanceCustomizationInternal|GestureContainers|NSTitlebarOverhang|NSTitlebar|NSRemoveConstraintWithIdentifier|_NSBaselineOffsetLayout|_NSConstraintBasedLayoutEmbedding|_NSConstraintBasedLayoutMeasuring)
+- ___90-[NSAutoFillHeuristicController showOrHideAutoFillForCurrentTextInputContextIfAppropriate]_block_invoke
+- ___NSAddLoggingToNSProcessInfoForAutomaticTerminationIfNeeded_block_invoke.2629
+- ___NSWindowAddDockMessageHandlers_block_invoke.4379
+- ___NSWindowAddDockMessageHandlers_block_invoke_2.4380
+- ___checkForAccessoryViewsInScrollerAreas_block_invoke.1140
+- ___unnamed_96
+- __block_literal_global.1002
+- __block_literal_global.1004
+- __block_literal_global.1103
+- __block_literal_global.1128
+- __block_literal_global.1142
+- __block_literal_global.1150
+- __block_literal_global.1192
+- __block_literal_global.1279
+- __block_literal_global.1294
+- __block_literal_global.1304
+- __block_literal_global.1306
+- __block_literal_global.1310
+- __block_literal_global.1374
+- __block_literal_global.1400
+- __block_literal_global.1484
+- __block_literal_global.1642
+- __block_literal_global.1647
+- __block_literal_global.167
+- __block_literal_global.1680
+- __block_literal_global.1797
+- __block_literal_global.2171
+- __block_literal_global.2186
+- __block_literal_global.2192
+- __block_literal_global.2224
+- __block_literal_global.2492
+- __block_literal_global.2611
+- __block_literal_global.2619
+- __block_literal_global.2636
+- __block_literal_global.2715
+- __block_literal_global.281
+- __block_literal_global.290
+- __block_literal_global.308
+- __block_literal_global.3091
+- __block_literal_global.3116
+- __block_literal_global.3118
+- __block_literal_global.3128
+- __block_literal_global.3190
+- __block_literal_global.3208
+- __block_literal_global.3216
+- __block_literal_global.3225
+- __block_literal_global.3231
+- __block_literal_global.3272
+- __block_literal_global.3287
+- __block_literal_global.3289
+- __block_literal_global.3291
+- __block_literal_global.3316
+- __block_literal_global.3621
+- __block_literal_global.378
+- __block_literal_global.3863
+- __block_literal_global.3874
+- __block_literal_global.3889
+- __block_literal_global.393
+- __block_literal_global.4019
+- __block_literal_global.402
+- __block_literal_global.4030
+- __block_literal_global.4148
+- __block_literal_global.423
+- __block_literal_global.4247
+- __block_literal_global.4252
+- __block_literal_global.426
+- __block_literal_global.4294
+- __block_literal_global.4317
+- __block_literal_global.4354
+- __block_literal_global.4357
+- __block_literal_global.4360
+- __block_literal_global.4363
+- __block_literal_global.4365
+- __block_literal_global.4367
+- __block_literal_global.4369
+- __block_literal_global.4373
+- __block_literal_global.4376
+- __block_literal_global.4382
+- __block_literal_global.439
+- __block_literal_global.486
+- __block_literal_global.492
+- __block_literal_global.64
+- __block_literal_global.653
+- __block_literal_global.690
+- __block_literal_global.721
+- __block_literal_global.763
+- __block_literal_global.766
+- __block_literal_global.798
+- __block_literal_global.809
+- __block_literal_global.816
+- __block_literal_global.834
+- __block_literal_global.855
+- __block_literal_global.863
+- __block_literal_global.870
+- __block_literal_global.875
+- __block_literal_global.880
+- __block_literal_global.888
+- __block_literal_global.889
+- __block_literal_global.895
+- __block_literal_global.900
+- __block_literal_global.905
+- __block_literal_global.910
+- __block_literal_global.915
+- __block_literal_global.920
+- __block_literal_global.930
+- __block_literal_global.934
+- __block_literal_global.941
+- __enumerateFormatSpecifiersInVisualOrder_block_invoke.686
+- __updateLayerWithBorderType_block_invoke.1173
+- __vettedBaselineOffset_block_invoke.1054
+- _objc_msgSend$_addBannerView
+- _objc_msgSend$_allowsContentUnderLegacyScrollers
+- _objc_msgSend$_buttonTitleCellSupportsWrapping
+- _objc_msgSend$_isButtonTitleCell
+- _objc_msgSend$_removeBannerView
+- _objc_msgSend$_setButtonTitleCell:
+- _objc_msgSend$_setButtonTitleCellSupportsWrapping:
+- _objc_msgSend$_standardCancelButtonRectForBounds:
+- _objc_msgSend$_updateBannerViewForPocketStyle
+- _objc_msgSend$initWithSession:
+- _objc_msgSend$isRepeating
+- _objc_msgSend$supportsSoftPocket
+- _sNSSplitViewControllerAllowsOverlaysComputedValue
+- _swift_getOpaqueTypeMetadata2
+- _symbolic SaySo11CAAnimationCG
+- _symbolic _____ So20NSSwitchDrawingStatea
+- _symbolic _____yAAyAAy_____y_____yABy__________y__________GG_____G_____GAByACy_____AByABy__________y_____GGAEyAF_____GGGALGGAAyAByACyAiByAoUGGALG_____GGAAyAAyA1_ABy_____y______y_____GABy_____ALGGAHGGAByACyAdJGALGGG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V 6AppKit12ControlLabelV AA4TextV AA22_AnchorWritingModifierV So6CGRectV AF21ButtonTitlePreferenceV AA9EmptyViewV AA16_FlexFrameLayoutV AA6SpacerV AF0O5ImageV AA06_TraitlM0V AA0v8PriorityY3KeyV AF0oxQ0V AF016CheckboxAndRadioO0V AA09_VariadicS0O4TreeV AA01_V4RootV AF017BaselineAlignmentV033_E691E3DF581B17FD9690399EB5B576D7LLV AA5ColorV
+- _symbolic _____yAAy__________y_____y______y_____GACy__________GG_____y__________GGGACy_____y__________GAIGG 7SwiftUI19_ConditionalContentV 6AppKit22CheckboxAndRadioButtonV AA08ModifiedD0V AA13_VariadicViewO4TreeV AA11_LayoutRootV AD017BaselineAlignmentO033_E691E3DF581B17FD9690399EB5B576D7LLV AA5ColorV AA010_FlexFrameO0V AA22_AnchorWritingModifierV So6CGRectV AD0J15TitlePreferenceV AD12ControlLabelV AA4TextV AA05EmptyM0V
+- _symbolic _____y__________G 6AppKit12ControlLabelV 7SwiftUI4TextV AD9EmptyViewV
+- _symbolic _____y_____yAAy_____y_____y_____yAAy__________GGAGGG_____y_____GG_Qo_AKy_____GG 7SwiftUI15ModifiedContentV AA4ViewP13DesignLibraryE28verticalButtonSizingBehavioryQrAF08VerticalijK0VFQO AA5GroupV AA012_ConditionalD0V 6AppKit0opfgI0V AN0iD0O AN0opI0V24OptionallyTintedModifierV AA022_EnvironmentKeyWritingS0V AF0I11BorderShapeV AA0T6ValuesV
+- _symbolic _____y_____yAByABy_____y_____yACy__________y__________GG_____G_____GACyADy_____ACyACy__________y_____GGAFyAG_____GGGAMGGAByACyADyAjCyApVGGAMG_____GGAByAByA2_ACy_____y______y_____GACy_____AMGGAIGGACyADyAeKGAMGGGG 7SwiftUI5GroupV AA19_ConditionalContentV AA08ModifiedE0V 6AppKit12ControlLabelV AA4TextV AA22_AnchorWritingModifierV So6CGRectV AH21ButtonTitlePreferenceV AA9EmptyViewV AA16_FlexFrameLayoutV AA6SpacerV AH0P5ImageV AA06_TraitmN0V AA0w8PriorityZ3KeyV AH0pyR0V AH016CheckboxAndRadioP0V AA09_VariadicT0O4TreeV AA01_W4RootV AH017BaselineAlignmentW033_E691E3DF581B17FD9690399EB5B576D7LLV AA5ColorV
+- _symbolic _____y_____yABy_____y_____yACy__________y__________GG_____G_____GACyADy_____ACyACy__________y_____GGAFyAG_____GGGAMGGAByACyADyAjCyApVGGAMG_____GGAByAByA2_ACy_____y______y_____GACy_____AMGGAIGGACyADyAeKGAMGG_G 7SwiftUI19_ConditionalContentV7StorageO AC AA08ModifiedD0V 6AppKit12ControlLabelV AA4TextV AA22_AnchorWritingModifierV So6CGRectV AH21ButtonTitlePreferenceV AA9EmptyViewV AA16_FlexFrameLayoutV AA6SpacerV AH0P5ImageV AA06_TraitmN0V AA0w8PriorityZ3KeyV AH0pyR0V AH016CheckboxAndRadioP0V AA09_VariadicT0O4TreeV AA01_W4RootV AH017BaselineAlignmentW033_E691E3DF581B17FD9690399EB5B576D7LLV AA5ColorV
+- _symbolic _____y_____y__________G_____G 7SwiftUI15ModifiedContentV 6AppKit12ControlLabelV AA4TextV AA9EmptyViewV AA16_FlexFrameLayoutV
+- _symbolic _____y_____y__________y_____y______y_____GADy__________GG_____y__________GGGADy_____y__________GAJG_G 7SwiftUI19_ConditionalContentV7StorageO AC 6AppKit22CheckboxAndRadioButtonV AA08ModifiedD0V AA13_VariadicViewO4TreeV AA11_LayoutRootV AF017BaselineAlignmentP033_E691E3DF581B17FD9690399EB5B576D7LLV AA5ColorV AA010_FlexFrameP0V AA22_AnchorWritingModifierV So6CGRectV AF0K15TitlePreferenceV AF12ControlLabelV AA4TextV AA05EmptyN0V
+- _symbolic _____y_____y_____yABy_____yAAy_____yABy__________GGAGGG_____y_____GG_Qo_AKy_____GGAOG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA4ViewP13DesignLibraryE28verticalButtonSizingBehavioryQrAH08VerticaljkL0VFQO AA5GroupV 6AppKit0opghJ0V AN0jD0O AN0opJ0V24OptionallyTintedModifierV AA022_EnvironmentKeyWritingS0V AH0J11BorderShapeV AA0T6ValuesV
+- _symbolic _____y_____y_____yABy_____y_____GAEGABy_____yxGACyxGGG______Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE34attributedTextFormattingDefinitionyQrqd__m10Foundation14AttributeScopeRd__lFQO AA012_ConditionalD0V 13DesignLibrary6ButtonV AA05EmptyE0V AK5BadgeV 6AppKit0a11UIAttributeL14WithAttachment33_248E23F55395EE7C869705B807C9F976LLV AA14_PaddingLayoutV
+- _symbolic _____y_____y_____yABy_____y_____y_____yABy__________GGAHGG_____y_____GG_Qo_ALy_____GGAP_G 7SwiftUI19_ConditionalContentV7StorageO AA08ModifiedD0V AA4ViewP13DesignLibraryE28verticalButtonSizingBehavioryQrAJ08VerticalklM0VFQO AA5GroupV AC 6AppKit0pqhiK0V AP0kD0O AP0pqK0V24OptionallyTintedModifierV AA022_EnvironmentKeyWritingT0V AJ0K11BorderShapeV AA0U6ValuesV
+- _symbolic _____y_____y_____yACyACyAAy_____yAAy__________y__________GG_____G_____GAAyADy_____AAyAAy__________y_____GGAFyAG_____GGGAMGGACyAAyADyAjAyApVGGAMG_____GGACyACyA2_AAy_____y______y_____GAAy_____AMGGAIGGAAyADyAeKGAMGGGGAFyAG_____GG 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V 6AppKit12ControlLabelV AA4TextV AA22_AnchorWritingModifierV So6CGRectV AH21ButtonTitlePreferenceV AA9EmptyViewV AA16_FlexFrameLayoutV AA6SpacerV AH0P5ImageV AA06_TraitmN0V AA0w8PriorityZ3KeyV AH0pyR0V AH016CheckboxAndRadioP0V AA09_VariadicT0O4TreeV AA01_W4RootV AH017BaselineAlignmentW033_E691E3DF581B17FD9690399EB5B576D7LLV AA5ColorV AH0p11DrawingRectR0V
+- _symbolic _____y_____y_____y_____yABy_____yAAy_____yABy__________GGAGGG_____y_____GG_Qo_AKy_____GGAOG_Qo_ 7SwiftUI4ViewPAAE33enableSolariumInCompatibilityAppsQryFQO AA19_ConditionalContentV AA08ModifiedJ0V AC13DesignLibraryE28verticalButtonSizingBehavioryQrAI08VerticalopQ0VFQO AA5GroupV 6AppKit0tulmO0V AO0oJ0O AO0tuO0V24OptionallyTintedModifierV AA022_EnvironmentKeyWritingX0V AI0O11BorderShapeV AA0Y6ValuesV
+- block_copy_helper.337
+- block_copy_helper.342
+- block_copy_helper.348
+- block_copy_helper.349
+- block_copy_helper.358
+- block_copy_helper.361
+- block_copy_helper.373
+- block_copy_helper.374
+- block_copy_helper.380
+- block_copy_helper.385
+- block_copy_helper.387
+- block_copy_helper.428
+- block_copy_helper.457
+- block_descriptor.339
+- block_descriptor.344
+- block_descriptor.350
+- block_descriptor.351
+- block_descriptor.360
+- block_descriptor.363
+- block_descriptor.375
+- block_descriptor.376
+- block_descriptor.382
+- block_descriptor.387
+- block_descriptor.389
+- block_descriptor.430
+- block_descriptor.459
+- block_destroy_helper.338
+- block_destroy_helper.343
+- block_destroy_helper.349
+- block_destroy_helper.350
+- block_destroy_helper.359
+- block_destroy_helper.362
+- block_destroy_helper.374
+- block_destroy_helper.375
+- block_destroy_helper.381
+- block_destroy_helper.386
+- block_destroy_helper.388
+- block_destroy_helper.429
+- block_destroy_helper.458
+- get_witness_table 13DesignLibrary6SwitchV7SwiftUI4ViewHPyHC.19
+- get_witness_table 7SwiftUI15ModifiedContentVyAA5GroupVyAA012_ConditionalD0VyAGyAGyACy6AppKit12ControlLabelVyACyAA4TextVAA22_AnchorWritingModifierVySo6CGRectVAH21ButtonTitlePreferenceVGGAA9EmptyViewVGAA16_FlexFrameLayoutVGACyAJyAA6SpacerVACyACyAH0P5ImageVAA06_TraitmN0VyAA0w8PriorityZ3KeyVGGANyApH0pyR0VGGGAYGGAGyACyAJyAtCyA2_A11_GGAYGAH016CheckboxAndRadioP0VGGAGyAGyA20_ACyAA09_VariadicT0O4TreeVy_AA01_W4RootVyAH017BaselineAlignmentW033_E691E3DF581B17FD9690399EB5B576D7LLVGACyAA5ColorVAYGGASGGACyAJyAlVGAYGGGGANyApH0p11DrawingRectR0VGGAA0T0HPA43_AAA48_HPA42_AAA48_HPA22_AAA48_HPA15_AAA48_HPAzAA48_HPAwAA48_HPyHC_AyA0tN0HPyHCHC_A14_AAA48_HPA13_AAA48_HPyHC_AyAA49_HPyHCHCHC_A21_AAA48_HPA18_AAA48_HPA17_AAA48_HPyHC_AyAA49_HPyHCHC_A20_AAA48_HPyHCHCHC_A41_AAA48_HPA38_AAA48_HPA20_AAA48_HPyHC_A37_AAA48_HPA36_AAA48_HPA32_AA09_Variadict1_T4RootHPyHC_A35_AAA48_HPA34_AAA48_HPyHC_AyAA49_HPyHCHCHC_AsAA49_HPyHCHCHC_A40_AAA48_HPA39_AAA48_HPyHC_AyAA49_HPyHCHCHCHC_HC_A46_AAA49_HPyHCHC.88
+- get_witness_table 7SwiftUI19_ConditionalContentVyACy13DesignLibrary9ColorWellVAFGAFGAA4ViewHPAgaIHPAfaIHPyHC_AfaIHPyHCHC_AfaIHPyHCHC.60
+- get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyAaBPAAE34attributedTextFormattingDefinitionyQrqd__m10Foundation14AttributeScopeRd__lFQOyAA012_ConditionalE0VyAJy13DesignLibrary6ButtonVyAA05EmptyC0VGAPGAJyAK5BadgeVyxGAMyxGGG_6AppKit0a11UIAttributeL14WithAttachment33_248E23F55395EE7C869705B807C9F976LLVQo_AA14_PaddingLayoutVGAaBHPqd0__AaBHD3_A0_HO_A2_AA0C8ModifierHPyHCHC.99
+- get_witness_table qd__7SwiftUI4ViewHD2_AaBP13DesignLibraryE25buttonFallbackStyleEffect0fH016interactionState10isSelected4role14tintProminence25showsBorderOnlyOnRollover0L7EnabledQrAD06ButtonH0O_AD011InteractionK0OSbAD0W4RoleVSgAD0w4TintP0VS2btFQOy6AppKit11AppKitImageV_Qo_HO.90
+- get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE33enableSolariumInCompatibilityAppsQryFQOyAA19_ConditionalContentVyAA08ModifiedJ0VyAC13DesignLibraryE28verticalButtonSizingBehavioryQrAI08VerticalopQ0VFQOyAHyAA5GroupVyAFy6AppKit0tulmO0VyAHyAO0oJ0OAO0tuO0V24OptionallyTintedModifierVGGAXGGAA022_EnvironmentKeyWritingX0VyAI0O11BorderShapeVGG_Qo_A1_yAA0Y6ValuesVGGA6_G_Qo_HO.92
+
+```

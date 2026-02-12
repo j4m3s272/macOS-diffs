@@ -1,0 +1,192 @@
+## SwiftUI
+
+> `/System/iOSSupport/System/Library/Frameworks/SwiftUI.framework/Versions/A/SwiftUI`
+
+```diff
+
+-7.1.13.1.401
+-  __TEXT.__text: 0x13dad8c
+-  __TEXT.__auth_stubs: 0x1a220
++7.2.5.1.401
++  __TEXT.__text: 0x13dc994
++  __TEXT.__auth_stubs: 0x1a270
+   __TEXT.__objc_methlist: 0x7e5c
+   __TEXT.__cstring: 0x1ca58
+-  __TEXT.__const: 0xaec3c
++  __TEXT.__const: 0xaecbc
+   __TEXT.__gcc_except_tab: 0x88
+   __TEXT.__dlopen_cstrs: 0x14f
+-  __TEXT.__constg_swiftt: 0x749e0
+-  __TEXT.__swift5_typeref: 0x3d560
++  __TEXT.__constg_swiftt: 0x74b44
++  __TEXT.__swift5_typeref: 0x3d5c0
+   __TEXT.__swift5_builtin: 0xab4
+-  __TEXT.__swift5_reflstr: 0x25a45
+-  __TEXT.__swift5_fieldmd: 0x39280
+-  __TEXT.__swift5_assocty: 0x183d0
+-  __TEXT.__swift5_proto: 0x93c0
+-  __TEXT.__swift5_types: 0x5648
+-  __TEXT.__swift5_capture: 0xe3c4
++  __TEXT.__swift5_reflstr: 0x25a65
++  __TEXT.__swift5_fieldmd: 0x392c4
++  __TEXT.__swift5_assocty: 0x183e8
++  __TEXT.__swift5_proto: 0x93c4
++  __TEXT.__swift5_types: 0x5650
++  __TEXT.__swift5_capture: 0xe3c8
+   __TEXT.__swift5_protos: 0x630
+   __TEXT.__swift5_mpenum: 0x3dc
+   __TEXT.__oslogstring: 0x2a06
+-  __TEXT.__swift_as_entry: 0x1e8
++  __TEXT.__swift_as_entry: 0x1e4
+   __TEXT.__swift_as_ret: 0x160
+-  __TEXT.__unwind_info: 0x38c70
+-  __TEXT.__eh_frame: 0x16418
++  __TEXT.__unwind_info: 0x38ca0
++  __TEXT.__eh_frame: 0x16430
+   __TEXT.__objc_classname: 0xdbb
+-  __TEXT.__objc_methname: 0x13cc3
++  __TEXT.__objc_methname: 0x13cd9
+   __TEXT.__objc_methtype: 0x621f
+   __TEXT.__objc_stubs: 0xb00
+-  __DATA_CONST.__got: 0x6f48
++  __DATA_CONST.__got: 0x6f50
+   __DATA_CONST.__const: 0x1880
+   __DATA_CONST.__objc_classlist: 0x8e8
+   __DATA_CONST.__objc_catlist: 0xc8
+   __DATA_CONST.__objc_protolist: 0x690
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x5510
++  __DATA_CONST.__objc_selrefs: 0x5518
+   __DATA_CONST.__objc_protorefs: 0x350
+   __DATA_CONST.__objc_superrefs: 0x38
+-  __AUTH_CONST.__auth_got: 0xd120
+-  __AUTH_CONST.__auth_ptr: 0xa678
+-  __AUTH_CONST.__const: 0x85f48
++  __AUTH_CONST.__auth_got: 0xd148
++  __AUTH_CONST.__auth_ptr: 0xa680
++  __AUTH_CONST.__const: 0x85fd8
+   __AUTH_CONST.__cfstring: 0x120
+   __AUTH_CONST.__objc_const: 0x18b00
+   __AUTH.__objc_data: 0x81e0
+-  __AUTH.__data: 0x2f6a0
++  __AUTH.__data: 0x2f6c0
+   __DATA.__objc_ivar: 0x1c
+-  __DATA.__data: 0x400b0
++  __DATA.__data: 0x40150
+   __DATA.__objc_stublist: 0x70
+-  __DATA.__bss: 0xb16c0
++  __DATA.__bss: 0xb1740
+   __DATA.__common: 0xee0
+   __DATA_DIRTY.__objc_data: 0x4160
+   __DATA_DIRTY.__data: 0x23af0
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 052BD0D3-1EA1-3787-AA2D-D1B1881BBE9C
+-  Functions: 94045
+-  Symbols:   229176
++  UUID: 0962E480-A4F4-3131-9ECD-608F11188C6E
++  Functions: 94068
++  Symbols:   229240
+   CStrings:  0
+ 
+Symbols:
++ $s7SwiftUI22FocusableViewResponderC010focusProxyE033_B6A2D4E72E5722B5103497ADB7778B5FLLAA0dE0CSgvgAA0E13VisitorResultOAA0E4NodeCXEfU_TA.104
++ _$s10Foundation3URLV13DirectoryHintO02isC0yA2EmFWC
++ _$s10Foundation3URLV13DirectoryHintOMa
++ _$s10Foundation3URLV15cachesDirectoryACvgZ
++ _$s10Foundation3URLV9appending4path13directoryHintACx_AC09DirectoryF0OtSyRzlF
++ _$s16CoreTransferable0B0PAAE6export2to11contentType10Foundation3URLVAI_07UniformF11Identifiers6UTTypeVSgtYaKF
++ _$s16CoreTransferable0B0PAAE6export2to11contentType10Foundation3URLVAI_07UniformF11Identifiers6UTTypeVSgtYaKFTu
++ _$s7SwiftUI13ViewResponderC7opacitySdvgTj
++ _$s7SwiftUI15ModifiedContentVyAA22ResolvedNavigationLinkVAA0fG13StyleModifierVyAA07DefaultfgH0VGGACyxq_GAA4ViewA2aMRzAA0kI0R_rlWL
++ _$s7SwiftUI15ModifiedContentVyAA22ResolvedNavigationLinkVAA0fG13StyleModifierVyAA07DefaultfgH0VGGACyxq_GAA4ViewA2aMRzAA0kI0R_rlWl
++ _$s7SwiftUI15ModifiedContentVyAA22ResolvedNavigationLinkVAA0fG13StyleModifierVyAA07DefaultfgH0VGGML
++ _$s7SwiftUI15ModifiedContentVyAA22ResolvedNavigationLinkVAA0fG13StyleModifierVyAA07DefaultfgH0VGGMa
++ _$s7SwiftUI18DynamicViewContentPAAE14reorderable_v13forQrqd__m_tSHRd__s8SendableRd__lF
++ _$s7SwiftUI18DynamicViewContentPAAE14reorderable_v13forQrqd__m_tSHRd__s8SendableRd__lFMXX
++ _$s7SwiftUI18DynamicViewContentPAAE14reorderable_v13forQrqd__m_tSHRd__s8SendableRd__lFQOMQ
++ _$s7SwiftUI18UIKitBarButtonItemC13updatePlatter33_9FEFF64B5B735CA46CE24D63DF5C11D3LL10visibilityyAA10VisibilityOSg_tF
++ _$s7SwiftUI18UIKitBarButtonItemC13updatePlatter33_9FEFF64B5B735CA46CE24D63DF5C11D3LL10visibilityyAA10VisibilityOSg_tFSbyXEfu0_
++ _$s7SwiftUI22FocusableViewResponderC8isOpaqueSbvg
++ _$s7SwiftUI25DragReorderingDestinationO2atyACyxGx_tcAEmSHRzlFWC
++ _$s7SwiftUI25DragReorderingDestinationO5atEndyACyxGAEmSHRzlFWC
++ _$s7SwiftUI25DragReorderingDestinationOMF
++ _$s7SwiftUI25DragReorderingDestinationOMI
++ _$s7SwiftUI25DragReorderingDestinationOMP
++ _$s7SwiftUI25DragReorderingDestinationOMa
++ _$s7SwiftUI25DragReorderingDestinationOMi
++ _$s7SwiftUI25DragReorderingDestinationOMn
++ _$s7SwiftUI25DragReorderingDestinationOMr
++ _$s7SwiftUI25DragReorderingDestinationOWV
++ _$s7SwiftUI25DragReorderingDestinationOwCP
++ _$s7SwiftUI25DragReorderingDestinationOwca
++ _$s7SwiftUI25DragReorderingDestinationOwcp
++ _$s7SwiftUI25DragReorderingDestinationOwet
++ _$s7SwiftUI25DragReorderingDestinationOwst
++ _$s7SwiftUI25DragReorderingDestinationOwta
++ _$s7SwiftUI25DragReorderingDestinationOwtk
++ _$s7SwiftUI25DragReorderingDestinationOwug
++ _$s7SwiftUI25DragReorderingDestinationOwui
++ _$s7SwiftUI25DragReorderingDestinationOwup
++ _$s7SwiftUI25DragReorderingDestinationOwxx
++ _$s7SwiftUI26DefaultNavigationLinkStyleV8makeBody13configurationQrAA0deF13ConfigurationV_tFQOMQ
++ _$s7SwiftUI26DefaultNavigationLinkStyleVAA0deF0A2aDP8makeBody13configuration0H0QzAA0deF13ConfigurationV_tFTW
++ _$s7SwiftUI26DefaultNavigationLinkStyleVAA0deF0AA4BodyAaDP_AA4ViewPWT
++ _$s7SwiftUI26DefaultNavigationLinkStyleVAA0deF0AAMA
++ _$s7SwiftUI26DefaultNavigationLinkStyleVAA0deF0AAMc
++ _$s7SwiftUI26DefaultNavigationLinkStyleVAA0deF0AAMcMK
++ _$s7SwiftUI26DefaultNavigationLinkStyleVAA0deF0AAWP
++ _$s7SwiftUI26DefaultNavigationLinkStyleVAcA0deF0AAWL
++ _$s7SwiftUI26DefaultNavigationLinkStyleVAcA0deF0AAWl
++ _$s7SwiftUI26DefaultNavigationLinkStyleVMF
++ _$s7SwiftUI26DefaultNavigationLinkStyleVMa
++ _$s7SwiftUI26DefaultNavigationLinkStyleVMf
++ _$s7SwiftUI26DefaultNavigationLinkStyleVMn
++ _$s7SwiftUI26DefaultNavigationLinkStyleVN
++ _$s7SwiftUI27NavigationLinkStyleModifierVyAA07DefaultcdE0VGML
++ _$s7SwiftUI27NavigationLinkStyleModifierVyAA07DefaultcdE0VGMa
++ _$s7SwiftUI28UpdateFocusableViewResponder33_B6A2D4E72E5722B5103497ADB7778B5FLLV11didReinsert9attributeySo11AGAttributea_tFZyycfU_TA
++ _$s7SwiftUI28UpdateFocusableViewResponder33_B6A2D4E72E5722B5103497ADB7778B5FLLVAA18RemovableAttributeA2aEP10willRemove9attributeySo11AGAttributea_tFZTWTm
++ _$s7SwiftUI31UIKitFocusableViewResponderItem33_B6A2D4E72E5722B5103497ADB7778B5FLLC16canBecomeFocusedSbvg
++ _$s7SwiftUI4ViewPAAE23reorderableContainer_v1_7enabled10movedItemsQrqd__m_Sbyqd___AA25DragReorderingDestinationOyqd__GtctSHRd__lF
++ _$s7SwiftUI4ViewPAAE23reorderableContainer_v1_7enabled10movedItemsQrqd__m_Sbyqd___AA25DragReorderingDestinationOyqd__GtctSHRd__lFMXX
++ _$s7SwiftUI4ViewPAAE23reorderableContainer_v1_7enabled10movedItemsQrqd__m_Sbyqd___AA25DragReorderingDestinationOyqd__GtctSHRd__lFQOMQ
++ _$s7SwiftUI6VStackVyAA15ModifiedContentVyAA10_ShapeViewVyAA7CapsuleVAA5ColorVGAA21_TraitWritingModifierVyAA010TransitionJ3KeyVGGSgGWOcTm
++ _$s7SwiftUI6VStackVyAA15ModifiedContentVyAA10_ShapeViewVyAA7CapsuleVAA5ColorVGAA21_TraitWritingModifierVyAA010TransitionJ3KeyVGGSgGWOhTm
++ _$s7SwiftUI9SemanticsV4v7_2ACvgZ
++ _$s7SwiftUI9Transform33_725F422359ECCADDAF5CC82A425651EELLV11didReinsert9attributeySo11AGAttributea_tFZyADyxGzXEfU_TA
++ _$s7SwiftUI9Transform33_725F422359ECCADDAF5CC82A425651EELLV8modifier8nodeList20accessibilityEnabled13selfAttribute5scope5state9isRemoved11needsUpdateADyxG0O5Graph0O0VyAA20RelationshipModifierACLLVyxGG_APyAA017AccessibilityNodeK0VGAPySbGSo11AGAttributeaAA0yW5ScopeCAD5StateVyx_GSgS2btcfC
++ _associated conformance 7SwiftUI26DefaultNavigationLinkStyleVAA0deF0AA4BodyAaDP_AA4View
++ _symbolic 4Data_____Qyd0__ 7SwiftUI18DynamicViewContentP
++ _symbolic 4Data_____Qz 7SwiftUI18DynamicViewContentP
++ _symbolic _____ 7SwiftUI25DragReorderingDestinationO
++ _symbolic _____ 7SwiftUI26DefaultNavigationLinkStyleV
++ _symbolic _____y__________y_____GG 7SwiftUI15ModifiedContentV AA22ResolvedNavigationLinkV AA0fG13StyleModifierV AA07DefaultfgH0V
++ _symbolic x2id_t
++ get_witness_table 7SwiftUI15ModifiedContentVyAA22ResolvedNavigationLinkVAA0fG13StyleModifierVyAA07DefaultfgH0VGGAA4ViewHPAeaLHPyHC_AjA0kI0HPyHCHC.5
++ get_witness_table 7SwiftUI15ModifiedContentVyACyAA22ResolvedNavigationLinkVAA0fG13StyleModifierVyAA06ButtonfgH0VGGAA09Primitivejh9ContainerI0VyAA0fgjH0Vys5NeverOGGGAA4ViewHPAkaUHPAeaUHPyHC_AjA0nI0HPyHCHC_AsaVHPyHCHC.1
++ get_witness_table 7SwiftUI18DynamicViewContentRzSHRd__s8SendableRd__r__lxAaBHD1_.1
++ get_witness_table 7SwiftUI4ViewRzSHRd__s8SendableRd__r__lxAaBHD1_.2
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA18_FocusableModifierVGAaBHPxAaBHD1__AfA0cG0HPyHCHC.53
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA30_EnvironmentKeyWritingModifierVyAA11FocusEffectVGGAaBHPxAaBHD1__AiA0cI0HPyHCHC.54
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA32_EnvironmentKeyTransformModifierVySbGGAaBHPxAaBHD1__AgA0cI0HPyHCHC.55
+- $s7SwiftUI22FocusableViewResponderC010focusProxyE033_B6A2D4E72E5722B5103497ADB7778B5FLLAA0dE0CSgvgAA0E13VisitorResultOAA0E4NodeCXEfU_TA.105
+- _$s16CoreTransferable0B0PAAE16withExportedFile11contentType11fileHandlerqd__07UniformG11Identifiers6UTTypeVSg_qd__10Foundation3URLVYaKXEtYaKlF
+- _$s16CoreTransferable0B0PAAE16withExportedFile11contentType11fileHandlerqd__07UniformG11Identifiers6UTTypeVSg_qd__10Foundation3URLVYaKXEtYaKlFTu
+- _$s7SwiftUI15AnyTransferableVyACxSgc04CoreD00D0RzlufcSo13NSFileWrapperC_22UniformTypeIdentifiers6UTTypeVtAKSg_SayAKGtYaKcfU_04fileG0L_3for4itemAH_AKtAK_xtYaKAeFRzlF10Foundation3URLVASYaXEfU_
+- _$s7SwiftUI15AnyTransferableVyACxSgc04CoreD00D0RzlufcSo13NSFileWrapperC_22UniformTypeIdentifiers6UTTypeVtAKSg_SayAKGtYaKcfU_04fileG0L_3for4itemAH_AKtAK_xtYaKAeFRzlF10Foundation3URLVASYaXEfU_TY0_
+- _$s7SwiftUI15AnyTransferableVyACxSgc04CoreD00D0RzlufcSo13NSFileWrapperC_22UniformTypeIdentifiers6UTTypeVtAKSg_SayAKGtYaKcfU_04fileG0L_3for4itemAH_AKtAK_xtYaKAeFRzlF10Foundation3URLVASYaXEfU_Tu
+- _$s7SwiftUI18UIKitBarButtonItemC13updatePlatter33_9FEFF64B5B735CA46CE24D63DF5C11D3LLyyFSbyXEfu_
+- _$s7SwiftUI28ScrollIndicatorStyleObserverC14startObservingyyFyyYacfU_TY6_
+- _$s7SwiftUI6VStackVyAA15ModifiedContentVyAA10_ShapeViewVyAA7CapsuleVAA5ColorVGAA21_TraitWritingModifierVyAA010TransitionJ3KeyVGGSgGWOc
+- _$s7SwiftUI6VStackVyAA15ModifiedContentVyAA10_ShapeViewVyAA7CapsuleVAA5ColorVGAA21_TraitWritingModifierVyAA010TransitionJ3KeyVGGSgGWOh
+- _$s7SwiftUI9Transform33_725F422359ECCADDAF5CC82A425651EELLV6insertyyF
+- _$s7SwiftUI9Transform33_725F422359ECCADDAF5CC82A425651EELLV8modifier8nodeList20accessibilityEnabled13selfAttribute5scope5state9isRemovedADyxG0O5Graph0O0VyAA20RelationshipModifierACLLVyxGG_AOyAA017AccessibilityNodeK0VGAOySbGSo11AGAttributeaAA0wU5ScopeCAD5StateVyx_GSgSbtcfC
+- get_witness_table 7SwiftUI15ModifiedContentVyACyAA22ResolvedNavigationLinkVAA0fG13StyleModifierVyAA06ButtonfgH0VGGAA09Primitivejh9ContainerI0VyAA0fgjH0Vys5NeverOGGGAA4ViewHPAkaUHPAeaUHPyHC_AjA0nI0HPyHCHC_AsaVHPyHCHC.5
+- get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA18_FocusableModifierVGAaBHPxAaBHD1__AfA0cG0HPyHCHC.54
+- get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA30_EnvironmentKeyWritingModifierVyAA11FocusEffectVGGAaBHPxAaBHD1__AiA0cI0HPyHCHC.55
+- get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA32_EnvironmentKeyTransformModifierVySbGGAaBHPxAaBHD1__AgA0cI0HPyHCHC.56
+
+```

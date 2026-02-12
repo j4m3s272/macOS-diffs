@@ -1,0 +1,490 @@
+## companiond
+
+> `/usr/libexec/companiond`
+
+```diff
+
+-276.0.35.0.0
+-  __TEXT.__text: 0x24a04
+-  __TEXT.__auth_stubs: 0xf80
+-  __TEXT.__objc_stubs: 0x2a40
+-  __TEXT.__objc_methlist: 0x2398
+-  __TEXT.__const: 0x39a
++276.10.57.0.0
++  __TEXT.__text: 0x554f0
++  __TEXT.__auth_stubs: 0x1d30
++  __TEXT.__objc_stubs: 0x2a80
++  __TEXT.__objc_methlist: 0x23c0
++  __TEXT.__const: 0x1278
+   __TEXT.__gcc_except_tab: 0xdc0
+-  __TEXT.__objc_classname: 0x6c1
+-  __TEXT.__cstring: 0x1853
+-  __TEXT.__objc_methname: 0x3f87
+-  __TEXT.__oslogstring: 0x1a1d
+-  __TEXT.__objc_methtype: 0x100f
++  __TEXT.__objc_classname: 0x6cf
++  __TEXT.__cstring: 0x229e
++  __TEXT.__objc_methname: 0x40ab
++  __TEXT.__oslogstring: 0x2685
++  __TEXT.__objc_methtype: 0x1066
+   __TEXT.__ustring: 0x40
+-  __TEXT.__swift5_typeref: 0x21e
+-  __TEXT.__swift5_fieldmd: 0x174
+-  __TEXT.__constg_swiftt: 0x330
+-  __TEXT.__swift5_reflstr: 0x133
+-  __TEXT.__swift5_builtin: 0x14
+-  __TEXT.__swift5_capture: 0x124
+-  __TEXT.__swift5_proto: 0x14
+-  __TEXT.__swift5_types: 0x24
+-  __TEXT.__swift_as_entry: 0x28
+-  __TEXT.__swift_as_ret: 0x28
+-  __TEXT.__info_plist: 0x569
+-  __TEXT.__unwind_info: 0xc70
+-  __TEXT.__eh_frame: 0x4e8
+-  __DATA_CONST.__auth_got: 0x7d0
+-  __DATA_CONST.__got: 0x4c8
+-  __DATA_CONST.__auth_ptr: 0x140
+-  __DATA_CONST.__const: 0xe78
+-  __DATA_CONST.__cfstring: 0x1500
+-  __DATA_CONST.__objc_classlist: 0x1b0
++  __TEXT.__swift5_typeref: 0x82a
++  __TEXT.__swift5_fieldmd: 0x61c
++  __TEXT.__constg_swiftt: 0x6f0
++  __TEXT.__swift5_reflstr: 0x5e4
++  __TEXT.__swift5_builtin: 0x28
++  __TEXT.__swift5_capture: 0x57c
++  __TEXT.__swift5_proto: 0x80
++  __TEXT.__swift5_types: 0x60
++  __TEXT.__swift_as_entry: 0x134
++  __TEXT.__swift_as_ret: 0x13c
++  __TEXT.__swift5_protos: 0x4
++  __TEXT.__swift5_assocty: 0x78
++  __TEXT.__info_plist: 0x568
++  __TEXT.__unwind_info: 0x1950
++  __TEXT.__eh_frame: 0x3330
++  __DATA_CONST.__auth_got: 0xea8
++  __DATA_CONST.__got: 0x898
++  __DATA_CONST.__auth_ptr: 0x2e0
++  __DATA_CONST.__const: 0x1b00
++  __DATA_CONST.__cfstring: 0x1320
++  __DATA_CONST.__objc_classlist: 0x1f8
+   __DATA_CONST.__objc_catlist: 0x18
+-  __DATA_CONST.__objc_protolist: 0x78
++  __DATA_CONST.__objc_protolist: 0x90
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_protorefs: 0x8
++  __DATA_CONST.__objc_protorefs: 0x18
+   __DATA_CONST.__objc_superrefs: 0x150
+   __DATA_CONST.__objc_intobj: 0x18
+-  __DATA.__objc_const: 0x5460
+-  __DATA.__objc_selrefs: 0xf48
++  __DATA.__objc_const: 0x60f0
++  __DATA.__objc_selrefs: 0xfb8
+   __DATA.__objc_ivar: 0x32c
+-  __DATA.__objc_data: 0x1478
+-  __DATA.__data: 0x948
+-  __DATA.__bss: 0x2c8
+-  __DATA.__common: 0x10
++  __DATA.__objc_data: 0x1710
++  __DATA.__data: 0x1770
++  __DATA.__bss: 0x1060
++  __DATA.__common: 0xc8
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
++  - /System/Library/Frameworks/CoreBluetooth.framework/Versions/A/CoreBluetooth
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+   - /System/Library/PrivateFrameworks/IconServices.framework/Versions/A/IconServices
+   - /System/Library/PrivateFrameworks/LinkMetadata.framework/Versions/A/LinkMetadata
+   - /System/Library/PrivateFrameworks/LinkServices.framework/Versions/A/LinkServices
++  - /System/Library/PrivateFrameworks/Nexus.framework/Versions/A/Nexus
+   - /System/Library/PrivateFrameworks/Rapport.framework/Versions/A/Rapport
+   - /System/Library/PrivateFrameworks/SafariFoundation.framework/Versions/A/SafariFoundation
+   - /System/Library/PrivateFrameworks/SharedWebCredentials.framework/Versions/A/SharedWebCredentials
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: F5900999-47BE-3EC8-BC14-308EEB9EC415
+-  Functions: 1122
+-  Symbols:   460
++  UUID: C1670BF5-6AAC-388B-A25B-9680A24FC675
++  Functions: 1804
++  Symbols:   811
+   CStrings:  0
+ 
+Symbols:
++ _$s10Foundation10URLRequestVMa
++ _$s10Foundation10URLRequestVMn
++ _$s10Foundation10URLRequestVs23CustomStringConvertibleAAMc
++ _$s10Foundation11JSONDecoderCMn
++ _$s10Foundation11JSONEncoderC6encodeyAA4DataVxKSERzlFTj
++ _$s10Foundation11JSONEncoderCACycfc
++ _$s10Foundation11JSONEncoderCMa
++ _$s10Foundation11JSONEncoderCMn
++ _$s10Foundation22_convertNSErrorToErrorys0E0_pSo0C0CSgF
++ _$s10Foundation3URLVMa
++ _$s10Foundation3URLVMn
++ _$s10Foundation4DataVN
++ _$s10Foundation6LocaleV7currentACvgZ
++ _$s10Foundation6LocaleVMa
++ _$s14CoreUtilsSwift10CUXPCCoderV6decodeyxSo13OS_xpc_object_pKSeRzlF
++ _$s14CoreUtilsSwift10CUXPCCoderV6encode5error4intoys5Error_p_So13OS_xpc_object_ptKF
++ _$s14CoreUtilsSwift10CUXPCCoderV6encode7message4intoyx_So13OS_xpc_object_ptKSERzlF
++ _$s14CoreUtilsSwift10CUXPCCoderV6encode7messageSo13OS_xpc_object_px_tKSERzlF
++ _$s14CoreUtilsSwift10CUXPCCoderVACycfC
++ _$s14CoreUtilsSwift10CUXPCCoderVMa
++ _$s14CoreUtilsSwift10CUXPCCoderVMn
++ _$s14CoreUtilsSwift13CUXPCEndpointVMa
++ _$s14CoreUtilsSwift13CUXPCEndpointVMn
++ _$s14CoreUtilsSwift16CUEnvironmentKeyMp
++ _$s14CoreUtilsSwift16CUEnvironmentKeyP12defaultValue0G0QzvgZTq
++ _$s14CoreUtilsSwift17CUSendableWrapperV5valuexvg
++ _$s14CoreUtilsSwift17CUSendableWrapperVMn
++ _$s14CoreUtilsSwift17CUSendableWrapperVyACyxGxcfC
++ _$s14CoreUtilsSwift19CUEnvironmentValuesV15bluetoothMockIDSSSgvg
++ _$s14CoreUtilsSwift19CUEnvironmentValuesV17CompanionServicesE14cpsEntitlementSSvg
++ _$s14CoreUtilsSwift19CUEnvironmentValuesV17CompanionServicesE17cpsXPCServiceNameSSSgvg
++ _$s14CoreUtilsSwift19CUEnvironmentValuesV17CompanionServicesE18cpsBaseEnvironmentACvgZ
++ _$s14CoreUtilsSwift19CUEnvironmentValuesV17CompanionServicesE22cpsRemoteLLMServerTypeSSSgvg
++ _$s14CoreUtilsSwift19CUEnvironmentValuesV23xpcRegisterStreamEventsSbvg
++ _$s14CoreUtilsSwift19CUEnvironmentValuesVy5ValueQzxmcAA0D3KeyRzluig
++ _$s14CoreUtilsSwift19CUEnvironmentValuesVy5ValueQzxmcAA0D3KeyRzluis
++ _$s14CoreUtilsSwift19CUStringAppendFlagsV5commaACvgZ
++ _$s14CoreUtilsSwift19CUStringAppendFlagsV8standardACvgZ
++ _$s14CoreUtilsSwift19CUStringAppendFlagsVMa
++ _$s14CoreUtilsSwift21CUOSStateHandlerAsyncC5title13dispatchQueue6logger05stateE0ACSS_So03OS_H13_queue_serialC2os6LoggerVSSSgyYaYbYActcfc
++ _$s14CoreUtilsSwift21CUOSStateHandlerAsyncCMa
++ _$s14CoreUtilsSwift21CUOSStateHandlerAsyncCMn
++ _$s14CoreUtilsSwift7CUErrorCMa
++ _$s14CoreUtilsSwift7CUErrorCyACSo0D4CodeV_SSSgs5Error_pSgtcfc
++ _$s14CoreUtilsSwift7CUErrorCyACs5Error_pcfc
++ _$s17CompanionServices12CPSConstantsO24userNotificationBundleIDSSvgZ
++ _$s17CompanionServices12CPSConstantsO26userNotificationBundlePathSSvgZ
++ _$s17CompanionServices12CPSConstantsO31userNotificationCategoryGenericSSvgZ
++ _$s17CompanionServices14CPSXPCAckReplyVACycfC
++ _$s17CompanionServices14CPSXPCAckReplyVMa
++ _$s17CompanionServices14CPSXPCAckReplyVSEAAMc
++ _$s17CompanionServices14CPSXPCAckReplyVSeAAMc
++ _$s17CompanionServices15CPSXPCShowReplyVMa
++ _$s17CompanionServices15CPSXPCShowReplyVSEAAMc
++ _$s17CompanionServices15CPSXPCShowReplyVSeAAMc
++ _$s17CompanionServices15CPSXPCShowReplyVyACSScfC
++ _$s17CompanionServices17CPSResponderEventO10userDeniedyA2CmFWC
++ _$s17CompanionServices17CPSResponderEventO12userAcceptedyA2CmFWC
++ _$s17CompanionServices17CPSResponderEventOMa
++ _$s17CompanionServices17CPSResponderEventOMn
++ _$s17CompanionServices17CPSResponderEventOs23CustomStringConvertibleAAMc
++ _$s17CompanionServices18CPSLocalizationKeyO7resolveSSyF
++ _$s17CompanionServices18CPSLocalizationKeyOMa
++ _$s17CompanionServices18CPSLocalizationKeyOMn
++ _$s17CompanionServices19CPSRemoteLLMFeatureO14interlinkedLLMyA2CmFWC
++ _$s17CompanionServices19CPSRemoteLLMFeatureO17appleConnectTokenyA2CmFWC
++ _$s17CompanionServices19CPSRemoteLLMFeatureO18customURLExecutionyA2CmFWC
++ _$s17CompanionServices19CPSRemoteLLMFeatureO19foundationModelsLLMyA2CmFWC
++ _$s17CompanionServices19CPSRemoteLLMFeatureOMa
++ _$s17CompanionServices19CPSRemoteLLMFeatureOMn
++ _$s17CompanionServices19CPSRequesterSessionC5EventO10userDeniedyA2EmFWC
++ _$s17CompanionServices19CPSRequesterSessionC5EventO12userAcceptedyA2EmFWC
++ _$s17CompanionServices19CPSRequesterSessionC5EventO26deviceCommunicationStartedyA2EmFWC
++ _$s17CompanionServices19CPSRequesterSessionC5EventO5erroryAE14CoreUtilsSwift7CUErrorCcAEmFWC
++ _$s17CompanionServices19CPSRequesterSessionC5EventOMa
++ _$s17CompanionServices19CPSRequesterSessionC5EventOMn
++ _$s17CompanionServices19CPSRequesterSessionC5EventOs23CustomStringConvertibleAAMc
++ _$s17CompanionServices19CPSXPCClientRequestO10diagnosticyAcA0c10DiagnosticD0OcACmFWC
++ _$s17CompanionServices19CPSXPCClientRequestO11descriptionSSvg
++ _$s17CompanionServices19CPSXPCClientRequestO9requesteryAcA0c9RequesterD0OcACmFWC
++ _$s17CompanionServices19CPSXPCClientRequestOMa
++ _$s17CompanionServices19CPSXPCClientRequestOSeAAMc
++ _$s17CompanionServices19CPSXPCClientRequestOs23CustomStringConvertibleAAMc
++ _$s17CompanionServices19CPSXPCServerRequestO14requesterEventyACs6UInt64V_AA19CPSRequesterSessionC0F0OtcACmFWC
++ _$s17CompanionServices19CPSXPCServerRequestOMa
++ _$s17CompanionServices19CPSXPCServerRequestOSEAAMc
++ _$s17CompanionServices19CPSXPCServerRequestOs23CustomStringConvertibleAAMc
++ _$s17CompanionServices21CPSRemoteLLMConstantsO16rapportRequestIDSSvgZ
++ _$s17CompanionServices21CPSRemoteLLMConstantsO21rapportKeyMessageDataSSvgZ
++ _$s17CompanionServices22CPSRequesterEndHandlerV5Nexus09NXRequestE2ExAAMc
++ _$s17CompanionServices22CPSRequesterEndHandlerV7handlerAC5Nexus19NXNoResponseMessageVAA0cdJ0V_AE16NXMessageContextVtYaYbKc_tcfC
++ _$s17CompanionServices22CPSRequesterEndHandlerVMa
++ _$s17CompanionServices22CPSRequesterEndMessageV5Nexus09NXRequestE0AAMc
++ _$s17CompanionServices22CPSRequesterEndMessageV5error14CoreUtilsSwift7CUErrorCSgvg
++ _$s17CompanionServices22CPSRequesterEndMessageV5errorAC14CoreUtilsSwift7CUErrorCSg_tcfC
++ _$s17CompanionServices22CPSRequesterEndMessageVMa
++ _$s17CompanionServices23CPSRemoteLLMInfoRequestVMa
++ _$s17CompanionServices23CPSXPCRequesterStopInfoV9sessionIDs6UInt64Vvg
++ _$s17CompanionServices23CPSXPCRequesterStopInfoVMa
++ _$s17CompanionServices24CPSRemoteLLMInfoResponseV17supportedFeaturesACSayAA0C10LLMFeatureOG_tcfC
++ _$s17CompanionServices24CPSRemoteLLMInfoResponseVMa
++ _$s17CompanionServices24CPSRemoteLLMInfoResponseVSEAAMc
++ _$s17CompanionServices24CPSRequesterStartHandlerV5Nexus09NXRequestE2ExAAMc
++ _$s17CompanionServices24CPSRequesterStartHandlerV7handlerAC5Nexus19NXNoResponseMessageVAA0cdJ0V_AE16NXMessageContextVtYaYbKc_tcfC
++ _$s17CompanionServices24CPSRequesterStartHandlerVMa
++ _$s17CompanionServices24CPSRequesterStartMessageV13configurationAA0C20UseCaseConfigurationVvg
++ _$s17CompanionServices24CPSRequesterStartMessageV13configurationAcA0C20UseCaseConfigurationV_tcfC
++ _$s17CompanionServices24CPSRequesterStartMessageV5Nexus09NXRequestE0AAMc
++ _$s17CompanionServices24CPSRequesterStartMessageVMa
++ _$s17CompanionServices24CPSResponderEventHandlerV5Nexus09NXRequestE2ExAAMc
++ _$s17CompanionServices24CPSResponderEventHandlerV7handlerAC5Nexus19NXNoResponseMessageVAA0cdJ0V_AE16NXMessageContextVtYaYbKc_tcfC
++ _$s17CompanionServices24CPSResponderEventHandlerVMa
++ _$s17CompanionServices24CPSResponderEventMessageV5Nexus09NXRequestE0AAMc
++ _$s17CompanionServices24CPSResponderEventMessageV5eventAA0cD0Ovg
++ _$s17CompanionServices24CPSResponderEventMessageV5eventAcA0cD0O_tcfC
++ _$s17CompanionServices24CPSResponderEventMessageVMa
++ _$s17CompanionServices24CPSXPCRequesterStartInfoV13configurationAA32CPSRequesterUseCaseConfigurationVvg
++ _$s17CompanionServices24CPSXPCRequesterStartInfoV9sessionIDs6UInt64Vvg
++ _$s17CompanionServices24CPSXPCRequesterStartInfoVMa
++ _$s17CompanionServices24CPSXPCRequesterStartInfoVs23CustomStringConvertibleAAMc
++ _$s17CompanionServices26CPSRemoteLLMPerformRequestVMa
++ _$s17CompanionServices26CPSRemoteLLMRequestMessageO10executeURLyAcA0C20LLMExecuteURLRequestVcACmFWC
++ _$s17CompanionServices26CPSRemoteLLMRequestMessageO20getAppleConnectTokenyAcA0c8LLMApplehI7RequestVcACmFWC
++ _$s17CompanionServices26CPSRemoteLLMRequestMessageO4infoyAcA0C14LLMInfoRequestVcACmFWC
++ _$s17CompanionServices26CPSRemoteLLMRequestMessageO7performyAcA0C17LLMPerformRequestVcACmFWC
++ _$s17CompanionServices26CPSRemoteLLMRequestMessageOMa
++ _$s17CompanionServices26CPSRemoteLLMRequestMessageOSeAAMc
++ _$s17CompanionServices27CPSRemoteLLMPerformResponseV8responseACSS_tcfC
++ _$s17CompanionServices27CPSRemoteLLMPerformResponseVMa
++ _$s17CompanionServices27CPSRemoteLLMPerformResponseVSEAAMc
++ _$s17CompanionServices28CPSXPCClientRequesterRequestO4stopyAcA23CPSXPCRequesterStopInfoVcACmFWC
++ _$s17CompanionServices28CPSXPCClientRequesterRequestO5startyAcA24CPSXPCRequesterStartInfoVcACmFWC
++ _$s17CompanionServices28CPSXPCClientRequesterRequestOMa
++ _$s17CompanionServices29CPSRemoteLLMExecuteURLRequestV10urlRequest10Foundation0E0VSgvg
++ _$s17CompanionServices29CPSRemoteLLMExecuteURLRequestV3urlSSvg
++ _$s17CompanionServices29CPSRemoteLLMExecuteURLRequestVMa
++ _$s17CompanionServices29CPSXPCClientDiagnosticRequestO4showyA2CmFWC
++ _$s17CompanionServices29CPSXPCClientDiagnosticRequestOMa
++ _$s17CompanionServices30CPSRemoteLLMExecuteURLResponseV4data10statusCodeAC10Foundation4DataV_SitcfC
++ _$s17CompanionServices30CPSRemoteLLMExecuteURLResponseVMa
++ _$s17CompanionServices30CPSRemoteLLMExecuteURLResponseVSEAAMc
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationV03useE0AC0dE0Ovg
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationV0dE0OMa
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationV0dE0OSHAAMc
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationV0dE0OSQAAMc
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationV0dE0Os23CustomStringConvertibleAAMc
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationV20RequesterAlternativeO9qrCodeURLyAE10Foundation0K0V_SSSgSSAJtcAEmFWC
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationV20RequesterAlternativeOMa
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationV20RequesterAlternativeOMn
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationV20bannerBodyParametersSaySSGSgvg
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationV20requesterAlternativeAC09RequesterH0OSgvg
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationVMa
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationVMn
++ _$s17CompanionServices32CPSRequesterUseCaseConfigurationVs23CustomStringConvertibleAAMc
++ _$s17CompanionServices32CPSResponderUseCaseConfigurationV13bannerBodyKeyAA015CPSLocalizationI0OSgvg
++ _$s17CompanionServices32CPSResponderUseCaseConfigurationV14bannerTitleKeyAA015CPSLocalizationI0OSgvg
++ _$s17CompanionServices32CPSResponderUseCaseConfigurationV16bannerCategoryIDSSSgvg
++ _$s17CompanionServices32CPSResponderUseCaseConfigurationV19bannerOtherActionIDSSSgvg
++ _$s17CompanionServices32CPSResponderUseCaseConfigurationV20bannerIconSystemNameSSSgvg
++ _$s17CompanionServices32CPSResponderUseCaseConfigurationV21bannerDefaultActionIDSSSgvg
++ _$s17CompanionServices32CPSResponderUseCaseConfigurationV23bannerLocalizedFilenameSSSgvg
++ _$s17CompanionServices32CPSResponderUseCaseConfigurationV8useCasesSDyAA012CPSRequesterdeF0V0dE0OACGvgZ
++ _$s17CompanionServices32CPSResponderUseCaseConfigurationVMa
++ _$s17CompanionServices32CPSResponderUseCaseConfigurationVs23CustomStringConvertibleAAMc
++ _$s17CompanionServices36CPSRemoteLLMAppleConnectTokenRequestVMa
++ _$s17CompanionServices37CPSRemoteLLMAppleConnectTokenResponseV5tokenACSS_tcfC
++ _$s17CompanionServices37CPSRemoteLLMAppleConnectTokenResponseVMa
++ _$s17CompanionServices37CPSRemoteLLMAppleConnectTokenResponseVSEAAMc
++ _$s2IDs12IdentifiablePTl
++ _$s3XPC0A15_EVENT_KEY_NAMESPys4Int8VGvg
++ _$s3XPC0A16_TYPE_CONNECTIONs13OpaquePointerVvg
++ _$s3XPC0A16_TYPE_DICTIONARYs13OpaquePointerVvg
++ _$s3XPC0A25_ERROR_CONNECTION_INVALIDSo13OS_xpc_object_pvg
++ _$s5Nexus10NXEndpointO15bluetoothDeviceACSgSo8CBDeviceCSg_tcfC
++ _$s5Nexus10NXEndpointOMa
++ _$s5Nexus10NXEndpointOMn
++ _$s5Nexus10NXEndpointOs23CustomStringConvertibleAAMc
++ _$s5Nexus12NXConnectionC5EventO12disconnectedyAeA7NXErrorCSg_tcAEmFWC
++ _$s5Nexus12NXConnectionC5EventOMa
++ _$s5Nexus12NXConnectionC5EventOMn
++ _$s5Nexus12NXConnectionCMn
++ _$s5Nexus17NXRequestMetadataV7defaultACvgZ
++ _$s5Nexus17NXRequestMetadataVMa
++ _$s5Nexus19NXNoResponseMessageVACycfC
++ _$s5Nexus19NXNoResponseMessageVMa
++ _$s5Nexus9NXSessionC13ConfigurationV10serverModeSbvg
++ _$s5Nexus9NXSessionC13ConfigurationV10serverModeSbvpMV
++ _$s5Nexus9NXSessionC13ConfigurationV10serverModeSbvs
++ _$s5Nexus9NXSessionC13ConfigurationV12bluetoothPSMs6UInt16VSgvg
++ _$s5Nexus9NXSessionC13ConfigurationV12bluetoothPSMs6UInt16VSgvpMV
++ _$s5Nexus9NXSessionC13ConfigurationV12bluetoothPSMs6UInt16VSgvs
++ _$s5Nexus9NXSessionC13ConfigurationV14CoreUtilsSwift19CUKeyPathModifiableAAMc
++ _$s5Nexus9NXSessionC13ConfigurationV7defaultAEvgZ
++ _$s5Nexus9NXSessionC13ConfigurationVMa
++ _$s5Nexus9NXSessionC13ConfigurationVMn
++ _$s5Nexus9NXSessionC13configuration11environmentA2C13ConfigurationV_14CoreUtilsSwift19CUEnvironmentValuesVtcfC
++ _$s5Nexus9NXSessionC15setEventHandleryyyAC0D0OYaYbYAcF
++ _$s5Nexus9NXSessionC26RequestHandlerRegistrationCMn
++ _$s5Nexus9NXSessionC3add25bluetoothServerConnectionySo12CBConnectionC_tYaF
++ _$s5Nexus9NXSessionC3add25bluetoothServerConnectionySo12CBConnectionC_tYaFTu
++ _$s5Nexus9NXSessionC3add8endpoint6updateyAA10NXEndpointO_SbtYaF
++ _$s5Nexus9NXSessionC3add8endpoint6updateyAA10NXEndpointO_SbtYaFTu
++ _$s5Nexus9NXSessionC4send7request8metadata23ConcreteResponseMessageQzx_AA17NXRequestMetadataVtYaKAA0iH0RzlF
++ _$s5Nexus9NXSessionC4send7request8metadata23ConcreteResponseMessageQzx_AA17NXRequestMetadataVtYaKAA0iH0RzlFTu
++ _$s5Nexus9NXSessionC5EventO010connectionC0yAeA12NXConnectionC_AhDOtcAEmFWC
++ _$s5Nexus9NXSessionC5EventOMa
++ _$s5Nexus9NXSessionC5startyyYaF
++ _$s5Nexus9NXSessionC5startyyYaFTu
++ _$s5Nexus9NXSessionC6cancelyyYaF
++ _$s5Nexus9NXSessionC6cancelyyYaFTu
++ _$s5Nexus9NXSessionC8register14requestHandlerAC07RequestE12RegistrationCAA09NXRequestE2Ex_p_tKF
++ _$s5Nexus9NXSessionCMa
++ _$s5Nexus9NXSessionCMn
++ _$s5Nexus9NXSessionCScAAAMc
++ _$s5Value14CoreUtilsSwift16CUEnvironmentKeyPTl
++ _$sBbWV
++ _$sBi64_WV
++ _$sSD10FoundationE19_bridgeToObjectiveCSo12NSDictionaryCyF
++ _$sSD10FoundationE36_unconditionallyBridgeFromObjectiveCySDyxq_GSo12NSDictionaryCSgFZ
++ _$sSD14CoreUtilsSwiftE11cuRemoveAll15keepingCapacitySDyxq_GSb_tF
++ _$sSH13_rawHashValue4seedS2i_tFTj
++ _$sSOSHsWP
++ _$sSQ2eeoiySbx_xtFZTj
++ _$sSS10FoundationE17LocalizationValueVMa
++ _$sSS10FoundationE17LocalizationValueVyACSScfC
++ _$sSS10FoundationE9localized5table6bundle6locale7commentS2SAAE17LocalizationValueV_SSSgSo8NSBundleCSgAA6LocaleVs12StaticStringVSgtcfC
++ _$sSS14CoreUtilsSwiftE6appendyyAA19CUStringAppendFlagsVz_SStF
++ _$sSS4hash4intoys6HasherVz_tF
++ _$sSS5index_8offsetBy07limitedC0SS5IndexVSgAE_SiAEtF
++ _$sSS7cStringSSSPys4Int8VG_tcfC
++ _$sSSSHsWP
++ _$sSSSysMc
++ _$sSSs23CustomStringConvertiblesWP
++ _$sSa10FoundationE19_bridgeToObjectiveCSo7NSArrayCyF
++ _$sSa28_allocateBufferUninitialized15minimumCapacitys06_ArrayB0VyxGSi_tFZ
++ _$sSbN
++ _$sScC12continuation8functionScCyxq_GSccyxq_G_SStcfC
++ _$sScC6resume8throwingyq_n_tF
++ _$sScC6resume9returningyxn_tF
++ _$sScTss5NeverORs_rlE5valuexvg
++ _$sScTss5NeverORs_rlE5valuexvgTu
++ _$sScTss5NeverORszABRs_rlE11isCancelledSbvgZ
++ _$sSh8IteratorV6_cocoaAByx_Gs10__CocoaSetVAACn_tcfC
++ _$sSiN
++ _$sSis23CustomStringConvertiblesWP
++ _$sSo12NSURLSessionC10FoundationE4data3for8delegateAC4DataV_So13NSURLResponseCtAC10URLRequestV_So0A12TaskDelegate_pSgtYaKF
++ _$sSo12NSURLSessionC10FoundationE4data3for8delegateAC4DataV_So13NSURLResponseCtAC10URLRequestV_So0A12TaskDelegate_pSgtYaKFTu
++ _$sSo13OS_xpc_objectP14CoreUtilsSwiftE17nestedDescriptionSSvg
++ _$sSo13os_log_type_ta0A0E4infoABvgZ
++ _$sSo13os_log_type_ta0A0E5debugABvgZ
++ _$sSqMa
++ _$sSsN
++ _$sSss23CustomStringConvertiblesWP
++ _$sSy10FoundationE22caseInsensitiveCompareySo18NSComparisonResultVqd__SyRd__lF
++ _$sSy10FoundationE24localizedStandardCompareySo18NSComparisonResultVqd__SyRd__lF
++ _$ss10_HashTableV12previousHole6beforeAB6BucketVAF_tF
++ _$ss10_HashTableV8nextHole9atOrAfterAB6BucketVAF_tF
++ _$ss10__CocoaSetV12makeIteratorAB0D0CyF
++ _$ss10__CocoaSetV5countSivg
++ _$ss10__CocoaSetV6member3foryXlSgyXl_tF
++ _$ss10__CocoaSetV8IteratorC4nextyXlSgyF
++ _$ss10__CocoaSetV8containsySbyXlF
++ _$ss11AnyHashableV13_rawHashValue4seedS2i_tF
++ _$ss11AnyHashableV2eeoiySbAB_ABtFZ
++ _$ss11AnyHashableVMn
++ _$ss11AnyHashableVN
++ _$ss11AnyHashableVSHsWP
++ _$ss11AnyHashableVyABxcSHRzlufC
++ _$ss11_SetStorageC4copy8originalAByxGs05__RawaB0C_tFZ
++ _$ss11_SetStorageC6resize8original8capacity4moveAByxGs05__RawaB0C_SiSbtFZ
++ _$ss11_SetStorageC7convert_8capacityAByxGs07__CocoaA0V_SitFZ
++ _$ss11_SetStorageCMn
++ _$ss12IdentifiableMp
++ _$ss12IdentifiableP2IDAB_SHTn
++ _$ss12IdentifiableP2id2IDQzvgTq
++ _$ss12IdentifiablePsRlzCrlE2idSOvg
++ _$ss15_print_unlockedyyx_q_zts16TextOutputStreamR_r0_lF
++ _$ss17_assertionFailure__4file4line5flagss5NeverOs12StaticStringV_SSAHSus6UInt32VtF
++ _$ss18_DictionaryStorageC4copy8originalAByxq_Gs05__RawaB0C_tFZ
++ _$ss18_DictionaryStorageC6resize8original8capacity4moveAByxq_Gs05__RawaB0C_SiSbtFZ
++ _$ss18_DictionaryStorageCMn
++ _$ss22_minimumMergeRunLengthyS2iF
++ _$ss26DefaultStringInterpolationV14CoreUtilsSwiftE05PrintE12TimeDurationO8durationyA2EmFWC
++ _$ss26DefaultStringInterpolationV14CoreUtilsSwiftE05PrintE12TimeDurationOMa
++ _$ss26DefaultStringInterpolationV14CoreUtilsSwiftE06appendC0yyxSgs06CustomB11ConvertibleRzlF
++ _$ss26DefaultStringInterpolationV14CoreUtilsSwiftE06appendC0yyx_AbCE05PrintE12TimeDurationOtSzRzlF
++ _$ss26DefaultStringInterpolationVN
++ _$ss26DefaultStringInterpolationVs16TextOutputStreamsWP
++ _$ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
++ _$ss31withCheckedThrowingContinuation9isolation8function_xScA_pSgYi_SSyScCyxs5Error_pGXEtYaKlF
++ _$ss31withCheckedThrowingContinuation9isolation8function_xScA_pSgYi_SSyScCyxs5Error_pGXEtYaKlFTu
++ _$ss50ELEMENT_TYPE_OF_SET_VIOLATES_HASHABLE_REQUIREMENTSys5NeverOypXpF
++ _$ss53KEY_TYPE_OF_DICTIONARY_VIOLATES_HASHABLE_REQUIREMENTSys5NeverOypXpF
++ _$ss5ErrorWS
++ _$ss5Int32VMn
++ _$ss5Int32VN
++ _$ss5Int32Vs23CustomStringConvertiblesWP
++ _$ss6HasherV5_hash4seed_S2i_s6UInt64VtFZ
++ _$ss6UInt16VMn
++ _$ss6UInt64VMn
++ _$ss6UInt64VN
++ _$ss6UInt64VSzsMc
++ _$ss6UInt64Vs23CustomStringConvertiblesWP
++ _$syXlN
++ _$sypN
++ _$sytWV
++ _CBAssignedL2CAPPSMForCompanionServices
++ _CPSAuthenticationTypeDescription
++ _CUAddSuffixForCurrentDeviceClass
++ _CUNextIDDecimal64
++ _CUPrintDuration64
++ _OBJC_CLASS_$_CBConnection
++ _OBJC_CLASS_$_CBDiscovery
++ _OBJC_CLASS_$_NSHTTPURLResponse
++ _OBJC_CLASS_$_NSURLSession
++ _UpTicksToSeconds
++ __swiftEmptyDictionarySingleton
++ __swiftEmptySetSingleton
++ _bzero
++ _free
++ _mach_absolute_time
++ _swift_allocBox
++ _swift_arrayDestroy
++ _swift_continuation_await
++ _swift_continuation_init
++ _swift_cvw_assignWithCopy
++ _swift_cvw_assignWithTake
++ _swift_cvw_destroy
++ _swift_cvw_enumFn_getEnumTag
++ _swift_cvw_initWithCopy
++ _swift_cvw_initializeBufferWithCopyOfBuffer
++ _swift_deletedAsyncMethodErrorTu
++ _swift_dynamicCast
++ _swift_dynamicCastObjCClass
++ _swift_errorRetain
++ _swift_isEscapingClosureAtFileLocation
++ _swift_task_deinitOnExecutor
++ _swift_task_isCurrentExecutor
++ _swift_task_reportUnexpectedExecutor
++ _swift_unknownObjectRelease_n
++ _swift_unknownObjectRetain_n
++ _swift_unknownObjectWeakDestroy
++ _swift_unknownObjectWeakInit
++ _swift_unknownObjectWeakLoadStrong
++ _swift_weakAssign
++ _swift_weakDestroy
++ _swift_weakInit
++ _swift_weakLoadStrong
++ _xpc_connection_activate
++ _xpc_connection_cancel
++ _xpc_connection_create
++ _xpc_connection_create_mach_service
++ _xpc_connection_get_audit_token
++ _xpc_connection_get_pid
++ _xpc_connection_send_message
++ _xpc_connection_set_event_handler
++ _xpc_connection_set_target_queue
++ _xpc_copy_code_signing_identity_for_token
++ _xpc_copy_entitlement_for_token
++ _xpc_dictionary_expects_reply
++ _xpc_get_type
+- _$s14CoreUtilsSwift19CUEnvironmentValuesV13dispatchQueueSo03OS_F13_queue_serialCvpMV
+- _$s14CoreUtilsSwift19CUEnvironmentValuesV13dispatchQueueSo03OS_F13_queue_serialCvs
+- _$s14CoreUtilsSwift19CUEnvironmentValuesV7defaultACvgZ
+- _$s14CoreUtilsSwift19CUEnvironmentValuesVAA19CUKeyPathModifiableAAWP
+- _$sSo17OS_dispatch_queueC8DispatchE20AutoreleaseFrequencyO8workItemyA2EmFWC
+- _$sSo17OS_dispatch_queueC8DispatchE20AutoreleaseFrequencyOMa
+- _$sSo24OS_dispatch_queue_serialC8DispatchE10AttributesVMa
+- _$sSo24OS_dispatch_queue_serialC8DispatchE10AttributesVMn
+- _$sSo24OS_dispatch_queue_serialC8DispatchE10AttributesVs10SetAlgebraACMc
+- _$sSo24OS_dispatch_queue_serialC8DispatchE5label3qos10attributes20autoreleaseFrequency6targetABSS_AC0E3QoSVAbCE10AttributesVSo0a1_b1_C0CACE011AutoreleaseJ0OANSgtcfC
+
+```

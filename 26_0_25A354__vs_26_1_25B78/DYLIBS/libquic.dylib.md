@@ -1,0 +1,447 @@
+## libquic.dylib
+
+> `/usr/lib/libquic.dylib`
+
+```diff
+
+-5569.1.3.0.0
+-  __TEXT.__text: 0xd0184
+-  __TEXT.__auth_stubs: 0x19a0
++5569.41.1.0.0
++  __TEXT.__text: 0xd2940
++  __TEXT.__auth_stubs: 0x19b0
+   __TEXT.__objc_methlist: 0x244
+   __TEXT.__const: 0x38d
+-  __TEXT.__cstring: 0x8f10
+-  __TEXT.__oslogstring: 0x117b5
+-  __TEXT.__unwind_info: 0xd80
++  __TEXT.__cstring: 0x903f
++  __TEXT.__oslogstring: 0x11a59
++  __TEXT.__unwind_info: 0xdb8
+   __TEXT.__objc_classname: 0xa
+   __TEXT.__objc_methname: 0x7e6
+   __TEXT.__objc_methtype: 0xd09
+   __TEXT.__objc_stubs: 0x660
+   __DATA_CONST.__got: 0x88
+-  __DATA_CONST.__const: 0x1b20
++  __DATA_CONST.__const: 0x1b80
+   __DATA_CONST.__objc_classlist: 0x8
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x1e8
+   __DATA_CONST.__objc_superrefs: 0x8
+-  __AUTH_CONST.__auth_got: 0xcd8
++  __AUTH_CONST.__auth_got: 0xce0
+   __AUTH_CONST.__auth_ptr: 0x8
+-  __AUTH_CONST.__const: 0x2fe0
++  __AUTH_CONST.__const: 0x3060
+   __AUTH_CONST.__cfstring: 0x1480
+   __AUTH_CONST.__objc_const: 0xf8
+   __AUTH.__objc_data: 0x50
+   __AUTH.__data: 0x110
+   __DATA.__objc_ivar: 0xc
+-  __DATA.__data: 0x4c
++  __DATA.__data: 0x50
+   __DATA.__crash_info: 0x148
+   __DATA.__bss: 0x5e0
+-  __DATA_DIRTY.__data: 0x18
++  __DATA_DIRTY.__data: 0x10
+   __DATA_DIRTY.__bss: 0x669
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+   - /System/Library/Frameworks/Security.framework/Versions/A/Security
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 2FF3E782-A09B-3AAC-A558-B629A3EA9B56
+-  Functions: 1171
+-  Symbols:   2032
++  UUID: F281D44E-467B-347D-BC20-A1A4C197D34B
++  Functions: 1183
++  Symbols:   2052
+   CStrings:  0
+ 
+Symbols:
++ ____quic_signpost_is_enabled_block_invoke.2615
++ ____quic_signpost_is_enabled_block_invoke.3166
++ ____quic_signpost_is_enabled_block_invoke.3704
++ ____quic_signpost_is_enabled_block_invoke.3948
++ ____quic_signpost_is_enabled_block_invoke.4825
++ ____quic_signpost_is_enabled_block_invoke.702
++ ____quic_signpost_is_enabled_block_invoke.976
++ ___copy_helper_block_8_32r40r48r56r64r72r80r
++ ___destroy_helper_block_8_32r40r48r56r64r72r80r
++ ___os_log_helper_1_2_9_8_34_8_34_8_34_8_34_4_0_4_0_4_0_4_0_4_0
++ ___quic_conn_check_current_path_block_invoke
++ ___quic_conn_idle_state_block_invoke
++ ___quic_conn_is_idle_block_invoke
++ ___quic_conn_outbound_starting_block_invoke
++ ___quic_packet_parser_inner_block_invoke
++ __block_descriptor_tmp.1.3206
++ __block_descriptor_tmp.10.2130
++ __block_descriptor_tmp.11.2557
++ __block_descriptor_tmp.11.3426
++ __block_descriptor_tmp.11.3839
++ __block_descriptor_tmp.12.3563
++ __block_descriptor_tmp.12.4880
++ __block_descriptor_tmp.124
++ __block_descriptor_tmp.125
++ __block_descriptor_tmp.1255
++ __block_descriptor_tmp.126
++ __block_descriptor_tmp.13.2560
++ __block_descriptor_tmp.13.3077
++ __block_descriptor_tmp.131
++ __block_descriptor_tmp.136
++ __block_descriptor_tmp.14.2160
++ __block_descriptor_tmp.14.3600
++ __block_descriptor_tmp.141
++ __block_descriptor_tmp.142
++ __block_descriptor_tmp.147
++ __block_descriptor_tmp.148
++ __block_descriptor_tmp.15.2558
++ __block_descriptor_tmp.15.2934
++ __block_descriptor_tmp.15.4003
++ __block_descriptor_tmp.153
++ __block_descriptor_tmp.158
++ __block_descriptor_tmp.159.4282
++ __block_descriptor_tmp.16.4002
++ __block_descriptor_tmp.163.4291
++ __block_descriptor_tmp.164
++ __block_descriptor_tmp.165
++ __block_descriptor_tmp.1680
++ __block_descriptor_tmp.17.3254
++ __block_descriptor_tmp.17.348
++ __block_descriptor_tmp.17.3840
++ __block_descriptor_tmp.170
++ __block_descriptor_tmp.171
++ __block_descriptor_tmp.172
++ __block_descriptor_tmp.175
++ __block_descriptor_tmp.1758
++ __block_descriptor_tmp.183
++ __block_descriptor_tmp.186
++ __block_descriptor_tmp.187.4307
++ __block_descriptor_tmp.1883
++ __block_descriptor_tmp.190
++ __block_descriptor_tmp.193.4261
++ __block_descriptor_tmp.194
++ __block_descriptor_tmp.1985
++ __block_descriptor_tmp.20.4551
++ __block_descriptor_tmp.200
++ __block_descriptor_tmp.2124
++ __block_descriptor_tmp.22.3280
++ __block_descriptor_tmp.22.3999
++ __block_descriptor_tmp.2293
++ __block_descriptor_tmp.233
++ __block_descriptor_tmp.236
++ __block_descriptor_tmp.239
++ __block_descriptor_tmp.24.2623
++ __block_descriptor_tmp.241
++ __block_descriptor_tmp.2464
++ __block_descriptor_tmp.25.3272
++ __block_descriptor_tmp.252
++ __block_descriptor_tmp.253
++ __block_descriptor_tmp.2550
++ __block_descriptor_tmp.257
++ __block_descriptor_tmp.258
++ __block_descriptor_tmp.259
++ __block_descriptor_tmp.271
++ __block_descriptor_tmp.272
++ __block_descriptor_tmp.275
++ __block_descriptor_tmp.276
++ __block_descriptor_tmp.279
++ __block_descriptor_tmp.2790
++ __block_descriptor_tmp.28.2657
++ __block_descriptor_tmp.28.3996
++ __block_descriptor_tmp.28.401
++ __block_descriptor_tmp.280
++ __block_descriptor_tmp.29.3841
++ __block_descriptor_tmp.2924
++ __block_descriptor_tmp.297
++ __block_descriptor_tmp.3.3800
++ __block_descriptor_tmp.3.457
++ __block_descriptor_tmp.30.1761
++ __block_descriptor_tmp.30.2624
++ __block_descriptor_tmp.30.426
++ __block_descriptor_tmp.300
++ __block_descriptor_tmp.3181
++ __block_descriptor_tmp.33.2649
++ __block_descriptor_tmp.33.3993
++ __block_descriptor_tmp.33.427
++ __block_descriptor_tmp.3468
++ __block_descriptor_tmp.35.2625
++ __block_descriptor_tmp.36.2645
++ __block_descriptor_tmp.36.3702
++ __block_descriptor_tmp.38.3842
++ __block_descriptor_tmp.39.2626
++ __block_descriptor_tmp.4.1684
++ __block_descriptor_tmp.4.2984
++ __block_descriptor_tmp.4.3798
++ __block_descriptor_tmp.40.2634
++ __block_descriptor_tmp.4010
++ __block_descriptor_tmp.42.3843
++ __block_descriptor_tmp.4367
++ __block_descriptor_tmp.44.3868
++ __block_descriptor_tmp.4593
++ __block_descriptor_tmp.46.1245
++ __block_descriptor_tmp.46.3844
++ __block_descriptor_tmp.462
++ __block_descriptor_tmp.4658
++ __block_descriptor_tmp.47.2618
++ __block_descriptor_tmp.48.2614
++ __block_descriptor_tmp.48.3845
++ __block_descriptor_tmp.4823
++ __block_descriptor_tmp.5.2213
++ __block_descriptor_tmp.5.2548
++ __block_descriptor_tmp.5.3482
++ __block_descriptor_tmp.5.4037
++ __block_descriptor_tmp.50.3846
++ __block_descriptor_tmp.60.4749
++ __block_descriptor_tmp.62.3858
++ __block_descriptor_tmp.64.3847
++ __block_descriptor_tmp.700
++ __block_descriptor_tmp.77.3849
++ __block_descriptor_tmp.79.4052
++ __block_descriptor_tmp.8.3348
++ __block_descriptor_tmp.84.2713
++ __block_descriptor_tmp.87.4054
++ __block_descriptor_tmp.9.2627
++ __block_descriptor_tmp.9.303
++ __block_descriptor_tmp.9.3359
++ __block_descriptor_tmp.9.3557
++ __block_descriptor_tmp.9.4006
++ __block_descriptor_tmp.90.4053
++ __block_descriptor_tmp.974
++ __block_literal_global.1201
++ __block_literal_global.123
++ __block_literal_global.129
++ __block_literal_global.135
++ __block_literal_global.144
++ __block_literal_global.150
++ __block_literal_global.1678
++ __block_literal_global.1881
++ __block_literal_global.196
++ __block_literal_global.1983
++ __block_literal_global.2291
++ __block_literal_global.238
++ __block_literal_global.2462
++ __block_literal_global.2610
++ __block_literal_global.262
++ __block_literal_global.299
++ __block_literal_global.3161
++ __block_literal_global.3696
++ __block_literal_global.3797
++ __block_literal_global.455
++ __block_literal_global.4656
++ __block_literal_global.4810
++ __block_literal_global.633
++ __block_literal_global.7.4035
++ __block_literal_global.970
++ __quic_conn_copy_info_block_invoke.179
++ __quic_conn_link_advisory_block_invoke.169
++ __quic_conn_preferred_path_block_invoke.197
++ __quic_conn_send_frames_for_key_state_block_invoke.251
++ __quic_signpost_is_enabled._quic_signposts_enabled.2611
++ __quic_signpost_is_enabled._quic_signposts_enabled.3162
++ __quic_signpost_is_enabled._quic_signposts_enabled.3697
++ __quic_signpost_is_enabled._quic_signposts_enabled.3946
++ __quic_signpost_is_enabled._quic_signposts_enabled.4811
++ __quic_signpost_is_enabled._quic_signposts_enabled.634
++ __quic_signpost_is_enabled._quic_signposts_enabled.971
++ __quic_signpost_is_enabled._quic_signposts_once.2609
++ __quic_signpost_is_enabled._quic_signposts_once.3160
++ __quic_signpost_is_enabled._quic_signposts_once.3695
++ __quic_signpost_is_enabled._quic_signposts_once.3945
++ __quic_signpost_is_enabled._quic_signposts_once.4809
++ __quic_signpost_is_enabled._quic_signposts_once.632
++ __quic_signpost_is_enabled._quic_signposts_once.969
++ _nw_protocol_definition_set_idle_state_update
++ _nw_setting_pqtls_disable_non_h3_quic
++ _quic_conn_check_current_path
++ _quic_conn_idle_state
++ _quic_conn_outbound_starting
++ _quic_connectivity_max_probes
++ _quic_migration_begin_validation
++ _quic_path_delayed_validation
++ _quic_recovery_get_ack_eliciting_in_flight
+- ____quic_signpost_is_enabled_block_invoke.2596
+- ____quic_signpost_is_enabled_block_invoke.3147
+- ____quic_signpost_is_enabled_block_invoke.3685
+- ____quic_signpost_is_enabled_block_invoke.3928
+- ____quic_signpost_is_enabled_block_invoke.4798
+- ____quic_signpost_is_enabled_block_invoke.692
+- ____quic_signpost_is_enabled_block_invoke.966
+- ___copy_helper_block_8_32r40r48r56r64r
+- ___destroy_helper_block_8_32r40r48r56r64r
+- __block_descriptor_tmp.1.3187
+- __block_descriptor_tmp.10.2111
+- __block_descriptor_tmp.11.2538
+- __block_descriptor_tmp.11.3407
+- __block_descriptor_tmp.11.3818
+- __block_descriptor_tmp.12.3544
+- __block_descriptor_tmp.12.4853
+- __block_descriptor_tmp.122
+- __block_descriptor_tmp.123
+- __block_descriptor_tmp.1245
+- __block_descriptor_tmp.128
+- __block_descriptor_tmp.129
+- __block_descriptor_tmp.13.2541
+- __block_descriptor_tmp.13.3058
+- __block_descriptor_tmp.134
+- __block_descriptor_tmp.14.2141
+- __block_descriptor_tmp.14.3581
+- __block_descriptor_tmp.143
+- __block_descriptor_tmp.144
+- __block_descriptor_tmp.149
+- __block_descriptor_tmp.15.2539
+- __block_descriptor_tmp.15.2915
+- __block_descriptor_tmp.15.3982
+- __block_descriptor_tmp.151.4233
+- __block_descriptor_tmp.152
+- __block_descriptor_tmp.154
+- __block_descriptor_tmp.156
+- __block_descriptor_tmp.157
+- __block_descriptor_tmp.16.3981
+- __block_descriptor_tmp.162.4269
+- __block_descriptor_tmp.163.4272
+- __block_descriptor_tmp.1661
+- __block_descriptor_tmp.169.4277
+- __block_descriptor_tmp.17.3235
+- __block_descriptor_tmp.17.345
+- __block_descriptor_tmp.17.3819
+- __block_descriptor_tmp.1739
+- __block_descriptor_tmp.174
+- __block_descriptor_tmp.177.4280
+- __block_descriptor_tmp.181.4292
+- __block_descriptor_tmp.184.4241
+- __block_descriptor_tmp.185
+- __block_descriptor_tmp.1864
+- __block_descriptor_tmp.191
+- __block_descriptor_tmp.1966
+- __block_descriptor_tmp.20.4528
+- __block_descriptor_tmp.2105
+- __block_descriptor_tmp.22.3261
+- __block_descriptor_tmp.22.3978
+- __block_descriptor_tmp.223
+- __block_descriptor_tmp.226
+- __block_descriptor_tmp.2274
+- __block_descriptor_tmp.229
+- __block_descriptor_tmp.231
+- __block_descriptor_tmp.24.2604
+- __block_descriptor_tmp.242
+- __block_descriptor_tmp.243
+- __block_descriptor_tmp.2445
+- __block_descriptor_tmp.246
+- __block_descriptor_tmp.247
+- __block_descriptor_tmp.248
+- __block_descriptor_tmp.249
+- __block_descriptor_tmp.25.3253
+- __block_descriptor_tmp.250
+- __block_descriptor_tmp.2531
+- __block_descriptor_tmp.255
+- __block_descriptor_tmp.261
+- __block_descriptor_tmp.262
+- __block_descriptor_tmp.269
+- __block_descriptor_tmp.2771
+- __block_descriptor_tmp.28.2638
+- __block_descriptor_tmp.28.392
+- __block_descriptor_tmp.28.3975
+- __block_descriptor_tmp.287
+- __block_descriptor_tmp.29.3820
+- __block_descriptor_tmp.290
+- __block_descriptor_tmp.2905
+- __block_descriptor_tmp.3.3779
+- __block_descriptor_tmp.3.447
+- __block_descriptor_tmp.30.1742
+- __block_descriptor_tmp.30.2605
+- __block_descriptor_tmp.30.417
+- __block_descriptor_tmp.3162
+- __block_descriptor_tmp.33.2630
+- __block_descriptor_tmp.33.3972
+- __block_descriptor_tmp.33.418
+- __block_descriptor_tmp.3449
+- __block_descriptor_tmp.35.2606
+- __block_descriptor_tmp.36.2626
+- __block_descriptor_tmp.36.3683
+- __block_descriptor_tmp.38.3821
+- __block_descriptor_tmp.39.2607
+- __block_descriptor_tmp.3989
+- __block_descriptor_tmp.4.1665
+- __block_descriptor_tmp.4.2965
+- __block_descriptor_tmp.4.3777
+- __block_descriptor_tmp.40.2615
+- __block_descriptor_tmp.42.3822
+- __block_descriptor_tmp.4344
+- __block_descriptor_tmp.44.3847
+- __block_descriptor_tmp.452
+- __block_descriptor_tmp.46.1235
+- __block_descriptor_tmp.46.3823
+- __block_descriptor_tmp.4631
+- __block_descriptor_tmp.47.2599
+- __block_descriptor_tmp.4796
+- __block_descriptor_tmp.48.2595
+- __block_descriptor_tmp.48.3824
+- __block_descriptor_tmp.5.2194
+- __block_descriptor_tmp.5.2529
+- __block_descriptor_tmp.5.3463
+- __block_descriptor_tmp.5.4020
+- __block_descriptor_tmp.50.3825
+- __block_descriptor_tmp.60.4722
+- __block_descriptor_tmp.62.3837
+- __block_descriptor_tmp.64.3826
+- __block_descriptor_tmp.690
+- __block_descriptor_tmp.77.3828
+- __block_descriptor_tmp.79.4035
+- __block_descriptor_tmp.8.3329
+- __block_descriptor_tmp.84.2694
+- __block_descriptor_tmp.87.4037
+- __block_descriptor_tmp.9.2608
+- __block_descriptor_tmp.9.301
+- __block_descriptor_tmp.9.3340
+- __block_descriptor_tmp.9.3538
+- __block_descriptor_tmp.9.3985
+- __block_descriptor_tmp.90.4036
+- __block_descriptor_tmp.964
+- __block_literal_global.1191
+- __block_literal_global.125
+- __block_literal_global.131
+- __block_literal_global.140
+- __block_literal_global.146
+- __block_literal_global.1659
+- __block_literal_global.1862
+- __block_literal_global.187
+- __block_literal_global.1964
+- __block_literal_global.2272
+- __block_literal_global.228
+- __block_literal_global.2443
+- __block_literal_global.252
+- __block_literal_global.2591
+- __block_literal_global.289
+- __block_literal_global.3142
+- __block_literal_global.3677
+- __block_literal_global.3776
+- __block_literal_global.445
+- __block_literal_global.4629
+- __block_literal_global.4783
+- __block_literal_global.623
+- __block_literal_global.7.4018
+- __block_literal_global.960
+- __quic_conn_copy_info_block_invoke.170
+- __quic_conn_link_advisory_block_invoke.160
+- __quic_conn_preferred_path_block_invoke.188
+- __quic_conn_send_frames_for_key_state_block_invoke.241
+- __quic_signpost_is_enabled._quic_signposts_enabled.2592
+- __quic_signpost_is_enabled._quic_signposts_enabled.3143
+- __quic_signpost_is_enabled._quic_signposts_enabled.3678
+- __quic_signpost_is_enabled._quic_signposts_enabled.3926
+- __quic_signpost_is_enabled._quic_signposts_enabled.4784
+- __quic_signpost_is_enabled._quic_signposts_enabled.624
+- __quic_signpost_is_enabled._quic_signposts_enabled.961
+- __quic_signpost_is_enabled._quic_signposts_once.2590
+- __quic_signpost_is_enabled._quic_signposts_once.3141
+- __quic_signpost_is_enabled._quic_signposts_once.3676
+- __quic_signpost_is_enabled._quic_signposts_once.3925
+- __quic_signpost_is_enabled._quic_signposts_once.4782
+- __quic_signpost_is_enabled._quic_signposts_once.622
+- __quic_signpost_is_enabled._quic_signposts_once.959
+- _nw_setting_pqtls_enable_non_h3_quic
+
+```

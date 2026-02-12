@@ -1,0 +1,588 @@
+## iMessageLite
+
+> `/System/Library/Messages/PlugIns/iMessageLite.imservice/Contents/MacOS/iMessageLite`
+
+```diff
+
+-1448.100.1.1.84
+-  __TEXT.__text: 0x494ac
+-  __TEXT.__auth_stubs: 0x14c0
+-  __TEXT.__objc_stubs: 0x6c0
+-  __TEXT.__objc_methlist: 0x38c
+-  __TEXT.__const: 0x228e
+-  __TEXT.__gcc_except_tab: 0x160
+-  __TEXT.__cstring: 0x1537
+-  __TEXT.__oslogstring: 0x2244
++1450.200.89.1.21
++  __TEXT.__text: 0x4b8c4
++  __TEXT.__auth_stubs: 0x14d0
++  __TEXT.__objc_stubs: 0x7a0
++  __TEXT.__objc_methlist: 0x3a4
++  __TEXT.__const: 0x272e
++  __TEXT.__gcc_except_tab: 0x210
++  __TEXT.__cstring: 0x1607
++  __TEXT.__oslogstring: 0x2344
+   __TEXT.__objc_classname: 0x10c
+-  __TEXT.__objc_methname: 0x2071
+-  __TEXT.__objc_methtype: 0x3f3
++  __TEXT.__objc_methname: 0x21ff
++  __TEXT.__objc_methtype: 0x404
+   __TEXT.__dlopen_cstrs: 0x44
+-  __TEXT.__swift5_typeref: 0xb45
+-  __TEXT.__constg_swiftt: 0x6f8
++  __TEXT.__swift5_typeref: 0xb61
++  __TEXT.__constg_swiftt: 0x73c
+   __TEXT.__swift5_builtin: 0xdc
+   __TEXT.__swift5_mpenum: 0x28
+-  __TEXT.__swift5_reflstr: 0xb26
+-  __TEXT.__swift5_fieldmd: 0x948
+-  __TEXT.__swift5_proto: 0x124
+-  __TEXT.__swift5_types: 0xb4
+-  __TEXT.__swift5_capture: 0x37c
++  __TEXT.__swift5_reflstr: 0xbf6
++  __TEXT.__swift5_fieldmd: 0x9d4
++  __TEXT.__swift5_proto: 0x13c
++  __TEXT.__swift5_types: 0xbc
++  __TEXT.__swift5_capture: 0x38c
+   __TEXT.__swift_as_entry: 0xc0
+   __TEXT.__swift_as_ret: 0xd0
+   __TEXT.__swift5_assocty: 0x130
+   __TEXT.__swift5_protos: 0xc
+-  __TEXT.__unwind_info: 0x1128
+-  __TEXT.__eh_frame: 0x2b98
+-  __DATA_CONST.__auth_got: 0xa70
++  __TEXT.__unwind_info: 0x1198
++  __TEXT.__eh_frame: 0x2c98
++  __DATA_CONST.__auth_got: 0xa78
+   __DATA_CONST.__got: 0x5e8
+-  __DATA_CONST.__auth_ptr: 0x4d8
+-  __DATA_CONST.__const: 0x2310
++  __DATA_CONST.__auth_ptr: 0x4f0
++  __DATA_CONST.__const: 0x2528
+   __DATA_CONST.__cfstring: 0x80
+   __DATA_CONST.__objc_classlist: 0x18
+   __DATA_CONST.__objc_catlist: 0x20
+
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_protorefs: 0x20
+   __DATA.__objc_const: 0x7d0
+-  __DATA.__objc_selrefs: 0x958
++  __DATA.__objc_selrefs: 0x9a0
+   __DATA.__objc_data: 0xc0
+   __DATA.__data: 0xaa8
+-  __DATA.__bss: 0x1ee0
++  __DATA.__bss: 0x20e0
+   __DATA.__common: 0xc0
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: B237706F-B58A-3020-B65C-2F038D8CC914
+-  Functions: 1155
+-  Symbols:   9195
++  UUID: CC3426EA-2DCA-3933-9DE2-715B2AFAFDAB
++  Functions: 1190
++  Symbols:   9638
+   CStrings:  0
+ 
+Symbols:
++ +[IMMessageItem(LiteBlastDoor) _associatedMessageItemWithGUID:date:liteRelayTextMessage:]
++ +[IMMessageItem(LiteBlastDoor) _fallbackTextForIMAssociatedMessageItem:]
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/Symbols/BuiltProducts/libiMessageLiteCore.a(BitCollection+MessageContent.o)
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/Symbols/BuiltProducts/libiMessageLiteCore.a(BitCollection.o)
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/Symbols/BuiltProducts/libiMessageLiteCore.a(BitPackable.o)
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/Symbols/BuiltProducts/libiMessageLiteCore.a(Data+Lite.o)
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/DerivedSources/
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/BitCollection+ChatIdentifier.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IDSOffGridEncryptedMessage+Consolidation.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IDSOffGridMessageContext+Lite.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMDChat+Lite.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMDService+Lite.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMIDSOffGrid.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMMessageItem+Lite.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMMessageItem+LiteBlastDoor.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMMessageItem+LiteRelaySerialization.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMMessageItem+LiteSerialization.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMMessageItem+MessageSummaryInfo.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessage.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageAcknowledgement.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageContent.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageContext.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageEffect.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageHeader.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageReceiveError.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageSegmentStore.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageSegmentStoreMigrationPlan.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageSegmentStoreSchemaV1.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageSendError.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Blocking.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Chats.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Connectivity.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Continuity.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Donations.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Downgrade.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Fetch.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+FirstUnlock.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+IDSOffGridMessengerDelegate.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+LiteDeliveryReceipt.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Logging.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Messages.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Receiving.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+RelayReceiving.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+RelaySending.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Sending.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+ServiceForSending.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageType.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteOutgoingMessageContext.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteRelayMessage.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteRelayMessageContent.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteRelayMessageHeader.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteRelayMessageType.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteTopic.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/Logger+iMessageLite.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/NSAttributedString+MessageBody.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/String+LiteSerialization.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/TimeInterval+Downgrade.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/iMessageLite.swiftmodule
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/iMessageLite_vers.o
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLiteCore.build/Objects-normal/arm64e/iMessageLiteCore.swiftmodule
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Sources/MessagesCore/IMServices/Satellite/
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Sources/MessagesCore/IMServices/Satellite/Relay/
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Sources/MessagesCore/IMServices/Satellite/iMessageLiteCore/Extensions/
++ /AppleInternal/Library/BuildRoots/4~CAMSugDjSzUnXQ2KCPp8EOXIYZm6PIt4AU0yKc8/Library/Caches/com.apple.xbs/Sources/MessagesCore/IMServices/Satellite/iMessageLiteCore/Types/
++ BitCollection+ChatIdentifier.swift
++ GCC_except_table13
++ GCC_except_table15
++ GCC_except_table18
++ _$s10Foundation14SortDescriptorVy12iMessageLite0eD20SegmentStoreSchemaV1O0edF0CGMR
++ _$s10Foundation14SortDescriptorVy12iMessageLite0eD20SegmentStoreSchemaV1O0edF0CGMd
++ _$s10Foundation20PredicateExpressionsO10ComparisonVy_AC7KeyPathVy_AC8VariableVy_12iMessageLite0iH20SegmentStoreSchemaV1O0ihJ0CGAA4DateVGAC5ValueVy_AQGGMR
++ _$s10Foundation20PredicateExpressionsO10ComparisonVy_AC7KeyPathVy_AC8VariableVy_12iMessageLite0iH20SegmentStoreSchemaV1O0ihJ0CGAA4DateVGAC5ValueVy_AQGGMd
++ _$s10Foundation20PredicateExpressionsO11ConjunctionVy_AC5EqualVy_AC7KeyPathVy_AC8VariableVy_12iMessageLite0jI20SegmentStoreSchemaV1O0jiK0CGSSGAC5ValueVy_SSGGAGy_AIy_AQSiGATy_SiGGGMR
++ _$s10Foundation20PredicateExpressionsO11ConjunctionVy_AC5EqualVy_AC7KeyPathVy_AC8VariableVy_12iMessageLite0jI20SegmentStoreSchemaV1O0jiK0CGSSGAC5ValueVy_SSGGAGy_AIy_AQSiGATy_SiGGGMd
++ _$s10Foundation20PredicateExpressionsO5EqualVy_AC7KeyPathVy_AC8VariableVy_12iMessageLite0iH20SegmentStoreSchemaV1O0ihJ0CGSSGAC5ValueVy_SSGGMR
++ _$s10Foundation20PredicateExpressionsO5EqualVy_AC7KeyPathVy_AC8VariableVy_12iMessageLite0iH20SegmentStoreSchemaV1O0ihJ0CGSSGAC5ValueVy_SSGGMd
++ _$s10Foundation20PredicateExpressionsO5EqualVy_AC7KeyPathVy_AC8VariableVy_12iMessageLite0iH20SegmentStoreSchemaV1O0ihJ0CGSiGAC5ValueVy_SiGGMR
++ _$s10Foundation20PredicateExpressionsO5EqualVy_AC7KeyPathVy_AC8VariableVy_12iMessageLite0iH20SegmentStoreSchemaV1O0ihJ0CGSiGAC5ValueVy_SiGGMd
++ _$s10Foundation20PredicateExpressionsO5ValueVy_AA4DateVGMR
++ _$s10Foundation20PredicateExpressionsO5ValueVy_AA4DateVGMd
++ _$s10Foundation20PredicateExpressionsO5ValueVy_SSGAEy_xGAA08StandardB10ExpressionAASeRzSERzlWl
++ _$s10Foundation20PredicateExpressionsO5ValueVy_SSGMR
++ _$s10Foundation20PredicateExpressionsO5ValueVy_SSGMd
++ _$s10Foundation20PredicateExpressionsO5ValueVy_SiGAEy_xGAA08StandardB10ExpressionAASeRzSERzlWl
++ _$s10Foundation20PredicateExpressionsO5ValueVy_SiGMR
++ _$s10Foundation20PredicateExpressionsO5ValueVy_SiGMd
++ _$s10Foundation20PredicateExpressionsO7KeyPathVy_AC8VariableVy_12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0CGAA4DateVGMR
++ _$s10Foundation20PredicateExpressionsO7KeyPathVy_AC8VariableVy_12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0CGAA4DateVGMd
++ _$s10Foundation20PredicateExpressionsO7KeyPathVy_AC8VariableVy_12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0CGSSGMR
++ _$s10Foundation20PredicateExpressionsO7KeyPathVy_AC8VariableVy_12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0CGSSGMd
++ _$s10Foundation20PredicateExpressionsO7KeyPathVy_AC8VariableVy_12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0CGSiGMR
++ _$s10Foundation20PredicateExpressionsO7KeyPathVy_AC8VariableVy_12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0CGSiGMd
++ _$s10Foundation20PredicateExpressionsO8VariableVy_12iMessageLite0fE20SegmentStoreSchemaV1O0feG0CGMR
++ _$s10Foundation20PredicateExpressionsO8VariableVy_12iMessageLite0fE20SegmentStoreSchemaV1O0feG0CGMd
++ _$s10Foundation3URLVSgMR
++ _$s10Foundation3URLVSgMd
++ _$s10Foundation4DateVSgMR
++ _$s10Foundation4DateVSgMd
++ _$s10Foundation4UUIDVSgMR
++ _$s10Foundation4UUIDVSgMd
++ _$s10Foundation9PredicateVy12iMessageLite0dC20SegmentStoreSchemaV1O0dcE0C_QPGMR
++ _$s10Foundation9PredicateVy12iMessageLite0dC20SegmentStoreSchemaV1O0dcE0C_QPGMd
++ _$s10Foundation9PredicateVy12iMessageLite0dC20SegmentStoreSchemaV1O0dcE0C_QPGSgMR
++ _$s10Foundation9PredicateVy12iMessageLite0dC20SegmentStoreSchemaV1O0dcE0C_QPGSgMd
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV010associatedA4GUIDSSvg
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV010associatedA4GUIDSSvpMV
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV010associatedA4Type0fA4GUID5emoji14chatIdentifierAcA0bA15AcknowledgementO_S2SSgSStcfC
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV010associatedA4TypeAA0bA15AcknowledgementOvg
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV010associatedA4TypeAA0bA15AcknowledgementOvpMV
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV01iaB4Core11BitPackableAAMc
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV01iaB4Core11BitPackableAAWP
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV01iaB4Core11BitPackableAadEP6append2toyAD0G10CollectionVz_tKFTW
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV14chatIdentifierSSvg
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV14chatIdentifierSSvpMV
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV5emojiSSSgvg
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV5emojiSSSgvpMV
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentV6append2toy01iaB4Core13BitCollectionVz_tKF
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentVAA0bcaE0AAMc
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentVAA0bcaE0AAWP
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentVMF
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentVMa
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentVMf
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentVMn
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentVN
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentVWV
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentVwet
++ _$s12iMessageLite0b19RelayAcknowledgmentA7ContentVwst
++ _$s12iMessageLite0b5RelayA4TypeO06isCoreD0Sbvg
++ _$s12iMessageLite0b5RelayA4TypeO06isCoreD0SbvpMV
++ _$s12iMessageLite0b5RelayA6HeaderV11messageType14chatIdentifier26backwardsCompatibilityTextAcA0bcaF0O_SSSgAItcfC
++ _$s12iMessageLite0b5RelayA6HeaderV14chatIdentifierSSSgvg
++ _$s12iMessageLite0b5RelayA6HeaderV14chatIdentifierSSSgvpMV
++ _$s12iMessageLite0b5RelayA6HeaderV26backwardsCompatibilityTextSSSgvg
++ _$s12iMessageLite0b5RelayA6HeaderV26backwardsCompatibilityTextSSSgvpMV
++ _$s12iMessageLite0b5RelayA6HeaderVWV
++ _$s12iMessageLite0b5RelayA6HeaderVwet
++ _$s12iMessageLite0b5RelayA6HeaderVwst
++ _$s12iMessageLite0bA13EncodingErrorO10Foundation09LocalizedD0AAMc
++ _$s12iMessageLite0bA13EncodingErrorO10Foundation09LocalizedD0AAMcMK
++ _$s12iMessageLite0bA13EncodingErrorO10Foundation09LocalizedD0AAs0D0PWb
++ _$s12iMessageLite0bA13EncodingErrorO10Foundation09LocalizedD0AadEP10helpAnchorSSSgvgTW
++ _$s12iMessageLite0bA13EncodingErrorO10Foundation09LocalizedD0AadEP13failureReasonSSSgvgTW
++ _$s12iMessageLite0bA13EncodingErrorO10Foundation09LocalizedD0AadEP16errorDescriptionSSSgvgTW
++ _$s12iMessageLite0bA13EncodingErrorO10Foundation09LocalizedD0AadEP18recoverySuggestionSSSgvgTW
++ _$s12iMessageLite0bA13EncodingErrorO16errorDescriptionSSSgvg
++ _$s12iMessageLite0bA13EncodingErrorO16errorDescriptionSSSgvpMV
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorO21__derived_enum_equalsySbAF_AFtFZ
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorO4hash4intoys6HasherVz_tF
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorO9hashValueSivg
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorO9hashValueSivpMV
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOAFSQADWL
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOAFSQADWl
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOAFs0H0ADWL
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOAFs0H0ADWl
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOMF
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOMa
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOMf
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOMn
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorON
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOSHADMc
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOSHADMcMK
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOSHADSH13_rawHashValue4seedS2i_tFTW
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOSHADSH4hash4intoys6HasherVz_tFTW
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOSHADSH9hashValueSivgTW
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOSHADSQWb
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOSQADMc
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOSQADMcMK
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOSQADSQ2eeoiySbx_xtFZTW
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOWV
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOs0H0ADMc
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOs0H0ADMcMK
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOs0H0ADsAGP19_getEmbeddedNSErroryXlSgyFTW
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOs0H0ADsAGP5_codeSivgTW
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOs0H0ADsAGP7_domainSSvgTW
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOs0H0ADsAGP9_userInfoyXlSgvgTW
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOwet
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOwst
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOwug
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOwui
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOwup
++ _$s16iMessageLiteCore13BitCollectionV01iaB0E20appendChatIdentifieryySSKF
++ _$s16iMessageLiteCore13BitCollectionV01iaB0EMXE
++ _$s9SwiftData15FetchDescriptorVy12iMessageLite0fE20SegmentStoreSchemaV1O0feG0CGMR
++ _$s9SwiftData15FetchDescriptorVy12iMessageLite0fE20SegmentStoreSchemaV1O0feG0CGMd
++ _$s9SwiftData15PersistentModelPAAE013createBackingB0QryAaBRd__lFZQOy12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0C_AIQo_MR
++ _$s9SwiftData15PersistentModelPAAE013createBackingB0QryAaBRd__lFZQOy12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0C_AIQo_Md
++ _$sSDyS2SGMR
++ _$sSDyS2SGMd
++ _$sSIy16iMessageLiteCore13BitCollectionVGMR
++ _$sSIy16iMessageLiteCore13BitCollectionVGMd
++ _$sSSSgMR
++ _$sSSSgMd
++ _$sSSSgWOh
++ _$sSS_SStMR
++ _$sSS_SStMd
++ _$sSS_So33IMServiceReachabilityHandleResultCtMR
++ _$sSS_So33IMServiceReachabilityHandleResultCtMd
++ _$sSS_yptMR
++ _$sSS_yptMd
++ _$sSaySJGMR
++ _$sSaySJGMd
++ _$sSaySSGMR
++ _$sSaySSGMd
++ _$sSaySo7IMDChatCGMR
++ _$sSaySo7IMDChatCGMd
++ _$sSays5UInt8VGMR
++ _$sSays5UInt8VGMd
++ _$sScPSgMR
++ _$sScPSgMd
++ _$sScS12ContinuationV15BufferingPolicyOyyyYaYbc__GMR
++ _$sScS12ContinuationV15BufferingPolicyOyyyYaYbc__GMd
++ _$sSccySDySo6IDSURICSo29IDSOffGridDeliveryQueryResultCGs5Error_pGMR
++ _$sSccySDySo6IDSURICSo29IDSOffGridDeliveryQueryResultCGs5Error_pGMd
++ _$sSccySaySSGs5NeverOGMR
++ _$sSccySaySSGs5NeverOGMd
++ _$sSccySb_10Foundation4DataVSgts5NeverOGMR
++ _$sSccySb_10Foundation4DataVSgts5NeverOGMd
++ _$sSccySbs5Error_pGMR
++ _$sSccySbs5Error_pGMd
++ _$sSccySbs5NeverOGMR
++ _$sSccySbs5NeverOGMd
++ _$sSccyShySSGs5NeverOGMR
++ _$sSccyShySSGs5NeverOGMd
++ _$sSccyShySo6IDSURICGs5Error_pGMR
++ _$sSccyShySo6IDSURICGs5Error_pGMd
++ _$sSccySo14IDSOffGridModeV_So0abC13PublishStatusVts5Error_pGMR
++ _$sSccySo14IDSOffGridModeV_So0abC13PublishStatusVts5Error_pGMd
++ _$sSccySo17IDSOffGridMessageC_SSts5Error_pGMR
++ _$sSccySo17IDSOffGridMessageC_SSts5Error_pGMd
++ _$sSccySo26IDSOffGridEncryptedMessageC_SSts5Error_pGMR
++ _$sSccySo26IDSOffGridEncryptedMessageC_SSts5Error_pGMd
++ _$sSccySo30IDSOffGridServiceUpdateMessageC_SSts5Error_pGMR
++ _$sSccySo30IDSOffGridServiceUpdateMessageC_SSts5Error_pGMd
++ _$sSo13IMMessageItemC12iMessageLiteE03smsD11RelayHeader33_4A1D7A632388D858D3F0D64B6E070398LLAC0dfcG0Vvg
++ _$sSo13IMMessageItemC12iMessageLiteE03smsd5RelayC4Type33_4A1D7A632388D858D3F0D64B6E070398LLAC0dfcG0Ovg
++ _$sSo25LiteMessageServiceSessionC01ibA0E022encryptAndSendSMSRelayB4Item_14chatIdentifier0J5Style7commandSo09IMMessageI0CAI_SSSo06IMChatL0VSo12IDSCommandIDVtYaKF
++ _$sSo25LiteMessageServiceSessionC01ibA0E022encryptAndSendSMSRelayB4Item_14chatIdentifier0J5Style7commandSo09IMMessageI0CAI_SSSo06IMChatL0VSo12IDSCommandIDVtYaKFTY0_
++ _$sSo25LiteMessageServiceSessionC01ibA0E022encryptAndSendSMSRelayB4Item_14chatIdentifier0J5Style7commandSo09IMMessageI0CAI_SSSo06IMChatL0VSo12IDSCommandIDVtYaKFTu
++ _$sSo25LiteMessageServiceSessionC01ibA0E09sendRelayB033_4B2298B3AA0C6AF99CEFB0F94E835066LL_6toChat5style7commandySo13IMMessageItemC_SSSo11IMChatStyleVSo12IDSCommandIDVtFyyYaYbcfU_TQ1_
++ _$sSo25LiteMessageServiceSessionC01ibA0E09sendRelayB033_4B2298B3AA0C6AF99CEFB0F94E835066LL_6toChat5style7commandySo13IMMessageItemC_SSSo11IMChatStyleVSo12IDSCommandIDVtFyyYaYbcfU_TY0_
++ _$sSo25LiteMessageServiceSessionC01ibA0E09sendRelayB033_4B2298B3AA0C6AF99CEFB0F94E835066LL_6toChat5style7commandySo13IMMessageItemC_SSSo11IMChatStyleVSo12IDSCommandIDVtFyyYaYbcfU_TY3_
++ _$sSo25LiteMessageServiceSessionC01ibA0E13overwriteGUID33_4B2298B3AA0C6AF99CEFB0F94E835066LL3for7oldGuid03newQ00O4Chat5styleySo13IMMessageItemC_SSSgAMSSSo11IMChatStyleVtF
++ _$sSo8NSObjectCSgMR
++ _$sSo8NSObjectCSgMd
++ _$sSo8NSObjectCmMR
++ _$sSo8NSObjectCmMd
++ _$ss11AnyHashableV_yptMR
++ _$ss11AnyHashableV_yptMd
++ _$ss11_SetStorageCySSGMR
++ _$ss11_SetStorageCySSGMd
++ _$ss11_SetStorageCySo25LiteMessageServiceSessionC01idC0E17PendingSMSMessageVGMR
++ _$ss11_SetStorageCySo25LiteMessageServiceSessionC01idC0E17PendingSMSMessageVGMd
++ _$ss11_SetStorageCySo6IDSURICGMR
++ _$ss11_SetStorageCySo6IDSURICGMd
++ _$ss15CollectionOfOneVys5UInt8VGMR
++ _$ss15CollectionOfOneVys5UInt8VGMd
++ _$ss16IndexingIteratorVy16iMessageLiteCore13BitCollectionVGMR
++ _$ss16IndexingIteratorVy16iMessageLiteCore13BitCollectionVGMd
++ _$ss18_DictionaryStorageCyS2SGMR
++ _$ss18_DictionaryStorageCyS2SGMd
++ _$ss18_DictionaryStorageCySSSaySo6IDSURICGGMR
++ _$ss18_DictionaryStorageCySSSaySo6IDSURICGGMd
++ _$ss18_DictionaryStorageCySSSo33IMServiceReachabilityHandleResultCGMR
++ _$ss18_DictionaryStorageCySSSo33IMServiceReachabilityHandleResultCGMd
++ _$ss18_DictionaryStorageCySSypGMR
++ _$ss18_DictionaryStorageCySSypGMd
++ _$ss18_DictionaryStorageCys11AnyHashableVypGMR
++ _$ss18_DictionaryStorageCys11AnyHashableVypGMd
++ _$ss23_ContiguousArrayStorageCy10Foundation14SortDescriptorVy12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0CGGMR
++ _$ss23_ContiguousArrayStorageCy10Foundation14SortDescriptorVy12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0CGGMd
++ _$ss23_ContiguousArrayStorageCy9SwiftData15PersistentModel_pXpGMR
++ _$ss23_ContiguousArrayStorageCy9SwiftData15PersistentModel_pXpGMd
++ _$ss23_ContiguousArrayStorageCy9SwiftData15VersionedSchema_pXpGMR
++ _$ss23_ContiguousArrayStorageCy9SwiftData15VersionedSchema_pXpGMd
++ _$ss23_ContiguousArrayStorageCy9SwiftData18ModelConfigurationVGMR
++ _$ss23_ContiguousArrayStorageCy9SwiftData18ModelConfigurationVGMd
++ _$ss23_ContiguousArrayStorageCy9SwiftData6SchemaC16PropertyMetadataVGMR
++ _$ss23_ContiguousArrayStorageCy9SwiftData6SchemaC16PropertyMetadataVGMd
++ _$ss23_ContiguousArrayStorageCySJGMR
++ _$ss23_ContiguousArrayStorageCySJGMd
++ _$ss23_ContiguousArrayStorageCySSGMR
++ _$ss23_ContiguousArrayStorageCySSGMd
++ _$ss23_ContiguousArrayStorageCySS_SStGMR
++ _$ss23_ContiguousArrayStorageCySS_SStGMd
++ _$ss23_ContiguousArrayStorageCySS_So33IMServiceReachabilityHandleResultCtGMR
++ _$ss23_ContiguousArrayStorageCySS_So33IMServiceReachabilityHandleResultCtGMd
++ _$ss23_ContiguousArrayStorageCySS_yptGMR
++ _$ss23_ContiguousArrayStorageCySS_yptGMd
++ _$ss23_ContiguousArrayStorageCySbGMR
++ _$ss23_ContiguousArrayStorageCySbGMd
++ _$ss23_ContiguousArrayStorageCySnySiGGMR
++ _$ss23_ContiguousArrayStorageCySnySiGGMd
++ _$ss23_ContiguousArrayStorageCySo8NSObjectCmGMR
++ _$ss23_ContiguousArrayStorageCySo8NSObjectCmGMd
++ _$ss23_ContiguousArrayStorageCys11AnyHashableVGMR
++ _$ss23_ContiguousArrayStorageCys11AnyHashableVGMd
++ _$ss23_ContiguousArrayStorageCys11AnyHashableV_yptGMR
++ _$ss23_ContiguousArrayStorageCys11AnyHashableV_yptGMd
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMR
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMd
++ _$ss23_ContiguousArrayStorageCys7CVarArg_pGMR
++ _$ss23_ContiguousArrayStorageCys7CVarArg_pGMd
++ _$ss23_ContiguousArrayStorageCyyXlGMR
++ _$ss23_ContiguousArrayStorageCyyXlGMd
++ _$ss23_ContiguousArrayStorageCyyXlXpGMR
++ _$ss23_ContiguousArrayStorageCyyXlXpGMd
++ _$ss23_ContiguousArrayStorageCyypGMR
++ _$ss23_ContiguousArrayStorageCyypGMd
++ _$ss5Error_pMR
++ _$ss5Error_pMd
++ _$ss5SliceVy16iMessageLiteCore13BitCollectionVGMR
++ _$ss5SliceVy16iMessageLiteCore13BitCollectionVGMd
++ _$syXlXpMR
++ _$syXlXpMd
++ _$sypSgMR
++ _$sypSgMd
++ __72+[IMMessageItem(LiteBlastDoor) _fallbackTextForIMAssociatedMessageItem:]_block_invoke.48
++ __OBJC_$_INSTANCE_METHODS_LiteMessageServiceSession(iMessageLite|iMessageLite1|iMessageLite|iMessageLite|iMessageLite|iMessageLite|iMessageLite|iMessageLite)
++ __OBJC_CLASS_PROTOCOLS_$_LiteMessageServiceSession(iMessageLite|iMessageLite1|iMessageLite|iMessageLite|iMessageLite|iMessageLite|iMessageLite|iMessageLite)
++ ___72+[IMMessageItem(LiteBlastDoor) _fallbackTextForIMAssociatedMessageItem:]_block_invoke
++ ___89+[IMMessageItem(LiteBlastDoor) _associatedMessageItemWithGUID:date:liteRelayTextMessage:]_block_invoke
++ ___block_descriptor_40_e8_32s_e18_B16?0"NSString"8l
++ ___copy_helper_block_e8_32s
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ ___swift_memcpy80_8
++ _associated conformance 12iMessageLite0bA13EncodingErrorO10Foundation09LocalizedD0AAs0D0
++ _associated conformance 16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorOSHADSQ
++ _objc_msgSend$_associatedMessageItemWithGUID:date:liteRelayTextMessage:
++ _objc_msgSend$_fallbackTextForIMAssociatedMessageItem:
++ _objc_msgSend$backwardCompatibilityStringWithMessageSummaryInfo:isAdaptiveImageGlyphProvider:isCommSafetySensitiveProvider:
++ _objc_msgSend$commSafetySensitive
++ _objc_msgSend$isAdaptiveImageGlyph
++ _objc_msgSend$messageSummaryInfo
++ _objc_msgSend$transferForGUID:
++ _objc_retainBlock
++ _symbolic _____ 12iMessageLite0b19RelayAcknowledgmentA7ContentV
++ _symbolic _____ 16iMessageLiteCore13BitCollectionV01iaB0E0B18RelayEncodingErrorO
++ _type_layout_string 12iMessageLite0b19RelayAcknowledgmentA7ContentV
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/Symbols/BuiltProducts/libiMessageLiteCore.a(BitCollection+MessageContent.o)
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/Symbols/BuiltProducts/libiMessageLiteCore.a(BitCollection.o)
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/Symbols/BuiltProducts/libiMessageLiteCore.a(BitPackable.o)
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/Symbols/BuiltProducts/libiMessageLiteCore.a(Data+Lite.o)
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/DerivedSources/
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IDSOffGridEncryptedMessage+Consolidation.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IDSOffGridMessageContext+Lite.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMDChat+Lite.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMDService+Lite.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMIDSOffGrid.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMMessageItem+Lite.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMMessageItem+LiteBlastDoor.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMMessageItem+LiteRelaySerialization.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMMessageItem+LiteSerialization.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/IMMessageItem+MessageSummaryInfo.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessage.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageAcknowledgement.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageContent.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageContext.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageEffect.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageHeader.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageReceiveError.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageSegmentStore.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageSegmentStoreMigrationPlan.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageSegmentStoreSchemaV1.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageSendError.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Blocking.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Chats.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Connectivity.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Continuity.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Donations.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Downgrade.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Fetch.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+FirstUnlock.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+IDSOffGridMessengerDelegate.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+LiteDeliveryReceipt.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Logging.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Messages.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Receiving.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+RelayReceiving.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+RelaySending.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+Sending.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession+ServiceForSending.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageServiceSession.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteMessageType.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteOutgoingMessageContext.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteRelayMessage.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteRelayMessageContent.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteRelayMessageHeader.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteRelayMessageType.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/LiteTopic.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/Logger+iMessageLite.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/NSAttributedString+MessageBody.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/String+LiteSerialization.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/TimeInterval+Downgrade.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/iMessageLite.swiftmodule
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLite.build/Objects-normal/arm64e/iMessageLite_vers.o
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Binaries/MessagesCore/install/TempContent/Objects/iMessageLite.build/iMessageLiteCore.build/Objects-normal/arm64e/iMessageLiteCore.swiftmodule
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Sources/MessagesCore/IMServices/Satellite/
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Sources/MessagesCore/IMServices/Satellite/Relay/
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Sources/MessagesCore/IMServices/Satellite/iMessageLiteCore/Extensions/
+- /AppleInternal/Library/BuildRoots/4~B8csugCySHxEEAA3SyIaIVMpNSgBbzsgJkU8pEw/Library/Caches/com.apple.xbs/Sources/MessagesCore/IMServices/Satellite/iMessageLiteCore/Types/
+- GCC_except_table11
+- GCC_except_table8
+- _$s10Foundation14SortDescriptorVy12iMessageLite0eD20SegmentStoreSchemaV1O0edF0CGMD
+- _$s10Foundation20PredicateExpressionsO10ComparisonVy_AC7KeyPathVy_AC8VariableVy_12iMessageLite0iH20SegmentStoreSchemaV1O0ihJ0CGAA4DateVGAC5ValueVy_AQGGMD
+- _$s10Foundation20PredicateExpressionsO11ConjunctionVy_AC5EqualVy_AC7KeyPathVy_AC8VariableVy_12iMessageLite0jI20SegmentStoreSchemaV1O0jiK0CGSSGAC5ValueVy_SSGGAGy_AIy_AQSiGATy_SiGGGMD
+- _$s10Foundation20PredicateExpressionsO5EqualVy_AC7KeyPathVy_AC8VariableVy_12iMessageLite0iH20SegmentStoreSchemaV1O0ihJ0CGSSGAC5ValueVy_SSGGMD
+- _$s10Foundation20PredicateExpressionsO5EqualVy_AC7KeyPathVy_AC8VariableVy_12iMessageLite0iH20SegmentStoreSchemaV1O0ihJ0CGSiGAC5ValueVy_SiGGMD
+- _$s10Foundation20PredicateExpressionsO5ValueVy_AA4DateVGMD
+- _$s10Foundation20PredicateExpressionsO5ValueVy_SSGAEy_xGAA08StandardB10ExpressionAASeRzSERzlWlTm
+- _$s10Foundation20PredicateExpressionsO5ValueVy_SSGMD
+- _$s10Foundation20PredicateExpressionsO5ValueVy_SiGMD
+- _$s10Foundation20PredicateExpressionsO7KeyPathVy_AC8VariableVy_12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0CGAA4DateVGMD
+- _$s10Foundation20PredicateExpressionsO7KeyPathVy_AC8VariableVy_12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0CGSSGMD
+- _$s10Foundation20PredicateExpressionsO7KeyPathVy_AC8VariableVy_12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0CGSiGMD
+- _$s10Foundation20PredicateExpressionsO8VariableVy_12iMessageLite0fE20SegmentStoreSchemaV1O0feG0CGMD
+- _$s10Foundation3URLVSgMD
+- _$s10Foundation4DateVSgMD
+- _$s10Foundation4UUIDVSgMD
+- _$s10Foundation9PredicateVy12iMessageLite0dC20SegmentStoreSchemaV1O0dcE0C_QPGMD
+- _$s10Foundation9PredicateVy12iMessageLite0dC20SegmentStoreSchemaV1O0dcE0C_QPGSgMD
+- _$s12iMessageLite0B18RelayEncodingErrorOACs0E0AAWL
+- _$s12iMessageLite0B18RelayEncodingErrorOACs0E0AAWl
+- _$s12iMessageLite0b5RelayA6HeaderV11messageTypeAcA0bcaF0O_tcfC
+- _$s9SwiftData15FetchDescriptorVy12iMessageLite0fE20SegmentStoreSchemaV1O0feG0CGMD
+- _$s9SwiftData15PersistentModelPAAE013createBackingB0QryAaBRd__lFZQOy12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0C_AIQo_MD
+- _$sSDyS2SGMD
+- _$sSIy16iMessageLiteCore13BitCollectionVGMD
+- _$sSSSgMD
+- _$sSS_SStMD
+- _$sSS_So33IMServiceReachabilityHandleResultCtMD
+- _$sSS_yptMD
+- _$sSaySJGMD
+- _$sSaySSGMD
+- _$sSaySo7IMDChatCGMD
+- _$sSays5UInt8VGMD
+- _$sScPSgMD
+- _$sScS12ContinuationV15BufferingPolicyOyyyYaYbc__GMD
+- _$sSccySDySo6IDSURICSo29IDSOffGridDeliveryQueryResultCGs5Error_pGMD
+- _$sSccySaySSGs5NeverOGMD
+- _$sSccySb_10Foundation4DataVSgts5NeverOGMD
+- _$sSccySbs5Error_pGMD
+- _$sSccySbs5NeverOGMD
+- _$sSccyShySSGs5NeverOGMD
+- _$sSccyShySo6IDSURICGs5Error_pGMD
+- _$sSccySo14IDSOffGridModeV_So0abC13PublishStatusVts5Error_pGMD
+- _$sSccySo17IDSOffGridMessageC_SSts5Error_pGMD
+- _$sSccySo26IDSOffGridEncryptedMessageC_SSts5Error_pGMD
+- _$sSccySo30IDSOffGridServiceUpdateMessageC_SSts5Error_pGMD
+- _$sSo25LiteMessageServiceSessionC01ibA0E022encryptAndSendSMSRelayB4Item_14chatIdentifier0J5Style7commandySo09IMMessageI0C_SSSo06IMChatL0VSo12IDSCommandIDVtYaKF
+- _$sSo25LiteMessageServiceSessionC01ibA0E022encryptAndSendSMSRelayB4Item_14chatIdentifier0J5Style7commandySo09IMMessageI0C_SSSo06IMChatL0VSo12IDSCommandIDVtYaKFTY0_
+- _$sSo25LiteMessageServiceSessionC01ibA0E022encryptAndSendSMSRelayB4Item_14chatIdentifier0J5Style7commandySo09IMMessageI0C_SSSo06IMChatL0VSo12IDSCommandIDVtYaKFTu
+- _$sSo25LiteMessageServiceSessionC01ibA0E09sendRelayB033_4B2298B3AA0C6AF99CEFB0F94E835066LL_6toChat5style7commandySo13IMMessageItemC_SSSo11IMChatStyleVSo12IDSCommandIDVtFyyYaYbcfU_TQ0_
+- _$sSo25LiteMessageServiceSessionC01ibA0E09sendRelayB033_4B2298B3AA0C6AF99CEFB0F94E835066LL_6toChat5style7commandySo13IMMessageItemC_SSSo11IMChatStyleVSo12IDSCommandIDVtFyyYaYbcfU_TY1_
+- _$sSo8NSObjectCSgMD
+- _$sSo8NSObjectCmMD
+- _$ss11AnyHashableV_yptMD
+- _$ss11_SetStorageCySSGMD
+- _$ss11_SetStorageCySo25LiteMessageServiceSessionC01idC0E17PendingSMSMessageVGMD
+- _$ss11_SetStorageCySo6IDSURICGMD
+- _$ss15CollectionOfOneVys5UInt8VGMD
+- _$ss16IndexingIteratorVy16iMessageLiteCore13BitCollectionVGMD
+- _$ss18_DictionaryStorageCyS2SGMD
+- _$ss18_DictionaryStorageCySSSaySo6IDSURICGGMD
+- _$ss18_DictionaryStorageCySSSo33IMServiceReachabilityHandleResultCGMD
+- _$ss18_DictionaryStorageCySSypGMD
+- _$ss18_DictionaryStorageCys11AnyHashableVypGMD
+- _$ss23_ContiguousArrayStorageCy10Foundation14SortDescriptorVy12iMessageLite0hG20SegmentStoreSchemaV1O0hgI0CGGMD
+- _$ss23_ContiguousArrayStorageCy9SwiftData15PersistentModel_pXpGMD
+- _$ss23_ContiguousArrayStorageCy9SwiftData15VersionedSchema_pXpGMD
+- _$ss23_ContiguousArrayStorageCy9SwiftData18ModelConfigurationVGMD
+- _$ss23_ContiguousArrayStorageCy9SwiftData6SchemaC16PropertyMetadataVGMD
+- _$ss23_ContiguousArrayStorageCySJGMD
+- _$ss23_ContiguousArrayStorageCySSGMD
+- _$ss23_ContiguousArrayStorageCySS_SStGMD
+- _$ss23_ContiguousArrayStorageCySS_So33IMServiceReachabilityHandleResultCtGMD
+- _$ss23_ContiguousArrayStorageCySS_yptGMD
+- _$ss23_ContiguousArrayStorageCySbGMD
+- _$ss23_ContiguousArrayStorageCySnySiGGMD
+- _$ss23_ContiguousArrayStorageCySo8NSObjectCmGMD
+- _$ss23_ContiguousArrayStorageCys11AnyHashableVGMD
+- _$ss23_ContiguousArrayStorageCys11AnyHashableV_yptGMD
+- _$ss23_ContiguousArrayStorageCys5UInt8VGMD
+- _$ss23_ContiguousArrayStorageCys7CVarArg_pGMD
+- _$ss23_ContiguousArrayStorageCyyXlGMD
+- _$ss23_ContiguousArrayStorageCyyXlXpGMD
+- _$ss23_ContiguousArrayStorageCyypGMD
+- _$ss5Error_pMD
+- _$ss5SliceVy16iMessageLiteCore13BitCollectionVGMD
+- _$syXlXpMD
+- _$sypSgMD
+- __OBJC_$_INSTANCE_METHODS_LiteMessageServiceSession(iMessageLite|iMessageLite|iMessageLite1|iMessageLite|iMessageLite|iMessageLite1|iMessageLite|iMessageLite)
+- __OBJC_CLASS_PROTOCOLS_$_LiteMessageServiceSession(iMessageLite|iMessageLite|iMessageLite1|iMessageLite|iMessageLite|iMessageLite1|iMessageLite|iMessageLite)
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+
+```

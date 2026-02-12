@@ -1,0 +1,27 @@
+## ProactiveExperimentsInternals
+
+> `/System/Library/PrivateFrameworks/ProactiveExperimentsInternals.framework/Versions/A/ProactiveExperimentsInternals`
+
+```diff
+
+-1303.8.0.1.0
++1303.11.0.0.0
+   __TEXT.__text: 0x232c
+   __TEXT.__auth_stubs: 0x260
+   __TEXT.__objc_methlist: 0x234
+-  __TEXT.__const: 0x98
++  __TEXT.__const: 0x90
+   __TEXT.__dlopen_cstrs: 0x60
+   __TEXT.__gcc_except_tab: 0x94
+   __TEXT.__cstring: 0x20e
+
+   - /System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 7A9F5105-F1DF-35ED-9601-3F512EF42139
++  UUID: 891B3D38-24AE-32EE-A58C-A2AC50C6BE07
+   Functions: 39
+   Symbols:   229
+   CStrings:  0
+
+```

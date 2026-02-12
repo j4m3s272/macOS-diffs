@@ -1,0 +1,654 @@
+## LocalAuthenticationCore
+
+> `/System/Library/PrivateFrameworks/LocalAuthenticationCore.framework/Versions/A/LocalAuthenticationCore`
+
+```diff
+
+-2005.0.61.0.0
+-  __TEXT.__text: 0xf407c
+-  __TEXT.__auth_stubs: 0x21c0
+-  __TEXT.__objc_methlist: 0x79a0
+-  __TEXT.__const: 0x4eb1
+-  __TEXT.__gcc_except_tab: 0xc8c
+-  __TEXT.__oslogstring: 0x58f9
+-  __TEXT.__cstring: 0xbc7f
++2005.40.35.0.0
++  __TEXT.__text: 0xf8470
++  __TEXT.__auth_stubs: 0x2220
++  __TEXT.__objc_methlist: 0x7ba0
++  __TEXT.__const: 0x5291
++  __TEXT.__gcc_except_tab: 0xcec
++  __TEXT.__oslogstring: 0x5ce9
++  __TEXT.__cstring: 0xbfaf
+   __TEXT.__dlopen_cstrs: 0x24f
+-  __TEXT.__swift5_typeref: 0x1c92
++  __TEXT.__swift5_typeref: 0x1cbc
+   __TEXT.__swift5_capture: 0xaf0
+   __TEXT.__constg_swiftt: 0x1978
+   __TEXT.__swift5_reflstr: 0x91c
+-  __TEXT.__swift5_fieldmd: 0xe40
++  __TEXT.__swift5_fieldmd: 0xe4c
+   __TEXT.__swift5_builtin: 0x12c
+   __TEXT.__swift5_assocty: 0x2d0
+   __TEXT.__swift5_proto: 0x22c
+
+   __TEXT.__swift_as_entry: 0xac
+   __TEXT.__swift_as_ret: 0xa0
+   __TEXT.__swift5_mpenum: 0x1c
+-  __TEXT.__unwind_info: 0x3c18
+-  __TEXT.__eh_frame: 0x4028
+-  __TEXT.__objc_classname: 0x158b
+-  __TEXT.__objc_methname: 0xbf9c
+-  __TEXT.__objc_methtype: 0x3b61
+-  __TEXT.__objc_stubs: 0x7060
+-  __DATA_CONST.__got: 0x960
+-  __DATA_CONST.__const: 0xec0
+-  __DATA_CONST.__objc_classlist: 0x6b8
+-  __DATA_CONST.__objc_protolist: 0x448
++  __TEXT.__unwind_info: 0x3ce0
++  __TEXT.__eh_frame: 0x4168
++  __TEXT.__objc_classname: 0x160a
++  __TEXT.__objc_methname: 0xc2b1
++  __TEXT.__objc_methtype: 0x3c83
++  __TEXT.__objc_stubs: 0x7160
++  __DATA_CONST.__got: 0x978
++  __DATA_CONST.__const: 0xf28
++  __DATA_CONST.__objc_classlist: 0x6c8
++  __DATA_CONST.__objc_protolist: 0x478
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x3018
+-  __DATA_CONST.__objc_protorefs: 0x208
++  __DATA_CONST.__objc_selrefs: 0x30b8
++  __DATA_CONST.__objc_protorefs: 0x210
+   __DATA_CONST.__objc_superrefs: 0x2f8
+-  __AUTH_CONST.__auth_got: 0x10f0
+-  __AUTH_CONST.__auth_ptr: 0x590
+-  __AUTH_CONST.__const: 0x56f0
+-  __AUTH_CONST.__cfstring: 0x5640
+-  __AUTH_CONST.__objc_const: 0x291c0
++  __AUTH_CONST.__auth_got: 0x1120
++  __AUTH_CONST.__auth_ptr: 0x598
++  __AUTH_CONST.__const: 0x58e0
++  __AUTH_CONST.__cfstring: 0x56e0
++  __AUTH_CONST.__objc_const: 0x2a198
+   __AUTH_CONST.__objc_intobj: 0x78
+-  __AUTH.__objc_data: 0xda8
+-  __AUTH.__data: 0x1a0
+-  __DATA.__objc_ivar: 0x500
+-  __DATA.__data: 0x33e2
+-  __DATA.__bss: 0x4020
+-  __DATA_DIRTY.__objc_data: 0x4278
+-  __DATA_DIRTY.__data: 0x19c8
+-  __DATA_DIRTY.__bss: 0x398
++  __AUTH.__objc_data: 0xe68
++  __AUTH.__data: 0x1c8
++  __DATA.__objc_ivar: 0x50c
++  __DATA.__data: 0x3642
++  __DATA.__bss: 0x4050
++  __DATA_DIRTY.__objc_data: 0x4280
++  __DATA_DIRTY.__data: 0x1918
++  __DATA_DIRTY.__bss: 0x3b8
+   __DATA_DIRTY.__common: 0x60
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+-  UUID: 5FCF065E-0364-34DD-B3F0-FADFA5789E18
+-  Functions: 5695
+-  Symbols:   14252
++  UUID: 16BF49FA-6D90-36E0-802B-418729ECF87E
++  Functions: 5764
++  Symbols:   14552
+   CStrings:  0
+ 
+Symbols:
++ +[LACCredentialSignpostEvent sharedInstance]
++ +[LACCredentialSignpostEvent sharedInstance].cold.1
++ +[LACSysUtility sharedInstance]
++ +[LACSysUtility sharedInstance].cold.1
++ -[LACACMHelper ageForDataWithType:error:]
++ -[LACACMHelper performNumberContextBlock:error:]
++ -[LACAuditToken .cxx_destruct]
++ -[LACAuditToken belongsToPlatformBinary:]
++ -[LACAuditToken belongsToPlatformBinary:].cold.1
++ -[LACAuditToken signingID:]
++ -[LACAuditToken signingID:].cold.1
++ -[LACCredentialSignpostEvent extractableCredentialFailedReadAttemptWithAge:signingID:]
++ -[LACCredentialSignpostEvent extractableCredentialFailedWriteAttemptWithSigningID:]
++ -[LACCredentialSignpostEvent extractableCredentialReadAttemptWithAge:accessAllowed:]
++ -[LACCredentialSignpostEvent extractableCredentialWriteAttemptWithAccessAllowed:]
++ -[LACDeviceLifecycleManager rebootDeviceWithReason:forced:completion:]
++ -[LACPreboardLauncher initWithLifecycleManager:]
++ -[LACSysUtility _getCodeSigningConfig]
++ -[LACSysUtility _getCodeSigningConfig].cold.1
++ -[LACSysUtility _getCodeSigningMonitorType]
++ -[LACSysUtility _getCodeSigningMonitorType].cold.1
++ -[LACSysUtility _hasCodeSigningMonitorOfType:]
++ -[LACSysUtility hasCodeSigningMonitor]
++ -[LACSysUtility hasPPL]
++ -[LACSysUtility hasTXM]
++ -[LACSysUtility txmSecurityBootMode]
++ -[LACXPCClient isFirstPartyClient]
++ -[LACXPCClient signingID]
++ GCC_except_table101
++ GCC_except_table27
++ GCC_except_table57
++ GCC_except_table64
++ GCC_except_table81
++ GCC_except_table83
++ GCC_except_table85
++ GCC_except_table87
++ GCC_except_table89
++ GCC_except_table91
++ GCC_except_table98
++ LACLogCredentials.__logObj
++ LACLogCredentials.cold.1
++ LACLogCredentials.onceToken
++ OBJC_IVAR_$_LACAuditToken._belongsToPlatformBinary
++ OBJC_IVAR_$_LACAuditToken._signingID
++ OBJC_IVAR_$_LACPreboardLauncher._lifecycleManager
++ _$s10Foundation3URLVSgMR
++ _$s10Foundation3URLVSgMd
++ _$s10Foundation4UUIDV3key_23LocalAuthenticationCore012LACCompanionE14PendingRequest33_7C23A2E67F893FA563A4E1A97AE88CD3LLC5valuetMR
++ _$s10Foundation4UUIDV3key_23LocalAuthenticationCore012LACCompanionE14PendingRequest33_7C23A2E67F893FA563A4E1A97AE88CD3LLC5valuetMd
++ _$s10Foundation4UUIDV3key_23LocalAuthenticationCore012LACCompanionE14PendingRequest33_7C23A2E67F893FA563A4E1A97AE88CD3LLC5valuetSgMR
++ _$s10Foundation4UUIDV3key_23LocalAuthenticationCore012LACCompanionE14PendingRequest33_7C23A2E67F893FA563A4E1A97AE88CD3LLC5valuetSgMd
++ _$s10Foundation4UUIDVSgMR
++ _$s10Foundation4UUIDVSgMd
++ _$s10Foundation4UUIDVSgWOcTm
++ _$s10Foundation4UUIDVSg_ADtMR
++ _$s10Foundation4UUIDVSg_ADtMd
++ _$s10Foundation4UUIDV_23LocalAuthenticationCore012LACCompanionD14PendingRequest33_7C23A2E67F893FA563A4E1A97AE88CD3LLCtMR
++ _$s10Foundation4UUIDV_23LocalAuthenticationCore012LACCompanionD14PendingRequest33_7C23A2E67F893FA563A4E1A97AE88CD3LLCtMd
++ _$s10Foundation4UUIDV_23LocalAuthenticationCore012LACCompanionD24ControllerPendingRequestCtMR
++ _$s10Foundation4UUIDV_23LocalAuthenticationCore012LACCompanionD24ControllerPendingRequestCtMd
++ _$s10Foundation4UUIDV_SStMR
++ _$s10Foundation4UUIDV_SStMd
++ _$s10Foundation4UUIDV_So8NSNumberCtMR
++ _$s10Foundation4UUIDV_So8NSNumberCtMd
++ _$s23LocalAuthenticationCore012LACCompanionB16SessionProviding_pSgMR
++ _$s23LocalAuthenticationCore012LACCompanionB16SessionProviding_pSgMd
++ _$s23LocalAuthenticationCore18LACPreboardStorageC06secureE010sysUtilityACSo09LACSecureE4Type_p_So06LACSyshJ0_ptcfC
++ _$s23LocalAuthenticationCore18LACPreboardStorageC06secureE010sysUtilityACSo09LACSecureE4Type_p_So06LACSyshJ0_ptcfCTj
++ _$s23LocalAuthenticationCore18LACPreboardStorageC06secureE010sysUtilityACSo09LACSecureE4Type_p_So06LACSyshJ0_ptcfCTq
++ _$s23LocalAuthenticationCore18LACPreboardStorageC06secureE010sysUtilityACSo09LACSecureE4Type_p_So06LACSyshJ0_ptcfc
++ _$s23LocalAuthenticationCore18LACPreboardStorageC10sysUtility33_F71D1BD8614598B9F6981260B7FA3828LLSo06LACSysG4Type_pvpWvd
++ _$s23LocalAuthenticationCore22LACACMContextProviding_pSgMR
++ _$s23LocalAuthenticationCore22LACACMContextProviding_pSgMd
++ _$s23LocalAuthenticationCore22LACACMContextProviding_pSgSgMR
++ _$s23LocalAuthenticationCore22LACACMContextProviding_pSgSgMd
++ _$s23LocalAuthenticationCore27LACPreboardUseCaseProviding_pSgMR
++ _$s23LocalAuthenticationCore27LACPreboardUseCaseProviding_pSgMd
++ _$s23LocalAuthenticationCore27LACPreboardUseCaseProviding_pSgSgMR
++ _$s23LocalAuthenticationCore27LACPreboardUseCaseProviding_pSgSgMd
++ _$s23LocalAuthenticationCore27LACUserRecordFieldCiphering_pMR
++ _$s23LocalAuthenticationCore27LACUserRecordFieldCiphering_pMd
++ _$s23LocalAuthenticationCore27LACUserRecordFieldCiphering_pSgMR
++ _$s23LocalAuthenticationCore27LACUserRecordFieldCiphering_pSgMd
++ _$s23LocalAuthenticationCore27LACUserRecordFieldEncryptedVySSGMR
++ _$s23LocalAuthenticationCore27LACUserRecordFieldEncryptedVySSGMd
++ _$s23LocalAuthenticationCore6LACLogO11credentials2os6LoggerVvgZ
++ _$s23LocalAuthenticationCore6LACLogO11credentials2os6LoggerVvpZMV
++ _$s7Combine10PublishersO0A6LatestVy_AA12AnyPublisherVySbs5NeverOGAJGMR
++ _$s7Combine10PublishersO0A6LatestVy_AA12AnyPublisherVySbs5NeverOGAJGMd
++ _$s7Combine10PublishersO10CompactMapVy_AC16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGSbGMR
++ _$s7Combine10PublishersO10CompactMapVy_AC16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGSbGMd
++ _$s7Combine10PublishersO12HandleEventsVy_AC5ShareCy_AC10CompactMapVy_AC16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGSbGGGMR
++ _$s7Combine10PublishersO12HandleEventsVy_AC5ShareCy_AC10CompactMapVy_AC16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGSbGGGMd
++ _$s7Combine10PublishersO16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGMR
++ _$s7Combine10PublishersO16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGMd
++ _$s7Combine10PublishersO5ShareCy_AA19CurrentValueSubjectCySbs5NeverOGGMR
++ _$s7Combine10PublishersO5ShareCy_AA19CurrentValueSubjectCySbs5NeverOGGMd
++ _$s7Combine10PublishersO5ShareCy_AC10CompactMapVy_AC16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGSbGGMR
++ _$s7Combine10PublishersO5ShareCy_AC10CompactMapVy_AC16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGSbGGMd
++ _$s7Combine10PublishersO9ReceiveOnVy_AC12HandleEventsVy_AC5ShareCy_AC10CompactMapVy_AC16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGSbGGGSo17OS_dispatch_queueCGMR
++ _$s7Combine10PublishersO9ReceiveOnVy_AC12HandleEventsVy_AC5ShareCy_AC10CompactMapVy_AC16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGSbGGGSo17OS_dispatch_queueCGMd
++ _$s7Combine10PublishersO9ReceiveOnVy_AC5ShareCy_AA19CurrentValueSubjectCySbs5NeverOGGSo17OS_dispatch_queueCGMR
++ _$s7Combine10PublishersO9ReceiveOnVy_AC5ShareCy_AA19CurrentValueSubjectCySbs5NeverOGGSo17OS_dispatch_queueCGMd
++ _$s7Combine12AnyPublisherVySbs5NeverOGMR
++ _$s7Combine12AnyPublisherVySbs5NeverOGMd
++ _$s7Combine19CurrentValueSubjectCySbSgs5NeverOGMR
++ _$s7Combine19CurrentValueSubjectCySbSgs5NeverOGMd
++ _$s7Combine19CurrentValueSubjectCySbs5NeverOGMR
++ _$s7Combine19CurrentValueSubjectCySbs5NeverOGMd
++ _$sSDySiypGMR
++ _$sSDySiypGMd
++ _$sSDySo20LACEligibilityDomainaSbGMR
++ _$sSDySo20LACEligibilityDomainaSbGMd
++ _$sSDys11AnyHashableVypGMR
++ _$sSDys11AnyHashableVypGMd
++ _$sSDys11AnyHashableVypGSgMR
++ _$sSDys11AnyHashableVypGSgMd
++ _$sSS9hasPrefixySbSSF
++ _$sSS_SDySiypGtMR
++ _$sSS_SDySiypGtMd
++ _$sSS_yptMR
++ _$sSS_yptMd
++ _$sSay10Foundation4UUIDVGMR
++ _$sSay10Foundation4UUIDVGMd
++ _$sSay23LocalAuthenticationCore37LACConcurrentEvaluationManagedRequest33_C817701C53905B142550A8026D25F95DLLCGMR
++ _$sSay23LocalAuthenticationCore37LACConcurrentEvaluationManagedRequest33_C817701C53905B142550A8026D25F95DLLCGMd
++ _$sSay23LocalAuthenticationCore40LACConcurrentEvaluationAllowListBundleIDOGMR
++ _$sSay23LocalAuthenticationCore40LACConcurrentEvaluationAllowListBundleIDOGMd
++ _$sSay23LocalAuthenticationCore42LACConcurrentEvaluationAllowListBinaryPathOGMR
++ _$sSay23LocalAuthenticationCore42LACConcurrentEvaluationAllowListBinaryPathOGMd
++ _$sSay8Dispatch0A13WorkItemFlagsVGMR
++ _$sSay8Dispatch0A13WorkItemFlagsVGMd
++ _$sSaySSGMR
++ _$sSaySSGMd
++ _$sSaySiGMR
++ _$sSaySiGMd
++ _$sSaySo29LACEvaluationRequestProcessor_pGMR
++ _$sSaySo29LACEvaluationRequestProcessor_pGMd
++ _$sSaySo8NSNumberCGSgMR
++ _$sSaySo8NSNumberCGSgMd
++ _$sSays5UInt8VGMR
++ _$sSays5UInt8VGMd
++ _$sSbSgMR
++ _$sSbSgMd
++ _$sScCyyts5NeverOGMR
++ _$sScCyyts5NeverOGMd
++ _$sScPSgMR
++ _$sScPSgMd
++ _$sScS12ContinuationV11YieldResultOyyyYac__GMR
++ _$sScS12ContinuationV11YieldResultOyyyYac__GMd
++ _$sScS12ContinuationV11YieldResultOyyyYac__GSgMR
++ _$sScS12ContinuationV11YieldResultOyyyYac__GSgMd
++ _$sScS12ContinuationV15BufferingPolicyOyyyYac__GMR
++ _$sScS12ContinuationV15BufferingPolicyOyyyYac__GMd
++ _$sScS12ContinuationVyyyYac_GMR
++ _$sScS12ContinuationVyyyYac_GMd
++ _$sScS12ContinuationVyyyYac_GSgMR
++ _$sScS12ContinuationVyyyYac_GSgMd
++ _$sScS8IteratorVyyyYac_GMR
++ _$sScS8IteratorVyyyYac_GMd
++ _$sScSyyyYacGMR
++ _$sScSyyyYacGMd
++ _$sSccy10Foundation4DataVSgs5Error_pGMR
++ _$sSccy10Foundation4DataVSgs5Error_pGMd
++ _$sSccyypSgs5Error_pGMR
++ _$sSccyypSgs5Error_pGMd
++ _$sSccyyts5Error_pGMR
++ _$sSccyyts5Error_pGMd
++ _$sSh21_nonEmptyArrayLiteralShyxGSayxG_tcfCSS_Tt0g5Tf4g_n
++ _$sSh8containsySbxFSS_Tg5
++ _$sShy23LocalAuthenticationCore013LACUserRecordB9AuthorityOGMR
++ _$sShy23LocalAuthenticationCore013LACUserRecordB9AuthorityOGMd
++ _$sSi_yptMR
++ _$sSi_yptMd
++ _$sSo10NSMapTableCMR
++ _$sSo10NSMapTableCMd
++ _$sSo11CFStringRefaSgMR
++ _$sSo11CFStringRefaSgMd
++ _$sSo15NSXPCConnectionCSgMR
++ _$sSo15NSXPCConnectionCSgMd
++ _$sSo17LACUserServiceXPC_pMR
++ _$sSo17LACUserServiceXPC_pMd
++ _$sSo17OS_dispatch_queueC8DispatchE16SchedulerOptionsVSgMR
++ _$sSo17OS_dispatch_queueC8DispatchE16SchedulerOptionsVSgMd
++ _$sSo18NSFileAttributeKeya_yptMR
++ _$sSo18NSFileAttributeKeya_yptMd
++ _$sSo20LACEvaluationRequest_pMR
++ _$sSo20LACEvaluationRequest_pMd
++ _$sSo29LACEvaluationRequestProcessor_pMR
++ _$sSo29LACEvaluationRequestProcessor_pMd
++ _$sSo38LACConcurrentEvaluationManagerObserver_pMR
++ _$sSo38LACConcurrentEvaluationManagerObserver_pMd
++ _$sSo38LACConcurrentEvaluationManagerObserver_pSgMR
++ _$sSo38LACConcurrentEvaluationManagerObserver_pSgMd
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE022checkOriginatorCanReadB10CredentialyySo17LACOriginatorProt_pKF
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE022checkOriginatorCanReadB10CredentialyySo17LACOriginatorProt_pKFTo
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE022checkOriginatorCanReadB10CredentialyySo17LACOriginatorProt_pKFToTm
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE022checkOriginatorCanReadbC10Credential33_3083616BDF280358C5BA62532A77738FLL_13credentialAgeySo17LACOriginatorProt_p_So8NSNumberCtKFTf4nnd_n
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE023checkOriginatorCanWriteB10CredentialyySo17LACOriginatorProt_pKF
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE023checkOriginatorCanWriteB10CredentialyySo17LACOriginatorProt_pKFTo
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE023checkOriginatorCanWritebC10Credential33_3083616BDF280358C5BA62532A77738FLLyySo17LACOriginatorProt_pKFTf4nd_n
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE05fetchbC13CredentialAge33_3083616BDF280358C5BA62532A77738FLLSo8NSNumberCyKF
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE10signPoster33_3083616BDF280358C5BA62532A77738FLLSo0A21SignpostEventProvider_pvpWvd
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE12featureFlags33_3083616BDF280358C5BA62532A77738FLLSo19LACFlagsCredentials_pvpWvd
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE47checkOriginatorIsExemptedFromAccessRequirements33_3083616BDF280358C5BA62532A77738FLLySbSo17LACOriginatorProt_pFTv_r
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE9acmHelper12featureFlags10signPosterABSo12LACACMHelper_p_So19LACFlagsCredentials_pSo0A21SignpostEventProvider_ptcfC
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE9acmHelper12featureFlags10signPosterABSo12LACACMHelper_p_So19LACFlagsCredentials_pSo0A21SignpostEventProvider_ptcfc
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE9acmHelper12featureFlags10signPosterABSo12LACACMHelper_p_So19LACFlagsCredentials_pSo0A21SignpostEventProvider_ptcfcTo
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE9acmHelper33_3083616BDF280358C5BA62532A77738FLLSo12LACACMHelper_pvpWvd
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE9acmHelperABSo12LACACMHelper_p_tcfC
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE9acmHelperABSo12LACACMHelper_p_tcfc
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreE9acmHelperABSo12LACACMHelper_p_tcfcTo
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreEABycfC
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreEABycfc
++ _$sSo42LACCredentialExtractablePasswordAuthorizerC23LocalAuthenticationCoreEABycfcTo
++ _$sSo42LACCredentialExtractablePasswordAuthorizerCML
++ _$sSo42LACCredentialExtractablePasswordAuthorizerCMa
++ _$sSo42LACCredentialExtractablePasswordAuthorizerCfETo
++ _$sSo48LACCompanionAuthenticationSessionMonitorObserver_pMR
++ _$sSo48LACCompanionAuthenticationSessionMonitorObserver_pMd
++ _$sSo8NSNumberC10FoundationE14integerLiteralABSi_tcfC
++ _$sSo8NSNumberCSgMR
++ _$sSo8NSNumberCSgMd
++ _$sSo8NSObjectCSgMR
++ _$sSo8NSObjectCSgMd
++ _$ss11AnyHashableV_yptMR
++ _$ss11AnyHashableV_yptMd
++ _$ss11_SetStorageCy23LocalAuthenticationCore013LACUserRecordD9AuthorityOGMR
++ _$ss11_SetStorageCy23LocalAuthenticationCore013LACUserRecordD9AuthorityOGMd
++ _$ss11_SetStorageCySSGMR
++ _$ss11_SetStorageCySSGMd
++ _$ss17CodingUserInfoKeyVSgMR
++ _$ss17CodingUserInfoKeyVSgMd
++ _$ss18_DictionaryStorageCy10Foundation4UUIDV23LocalAuthenticationCore012LACCompanionF14PendingRequest33_7C23A2E67F893FA563A4E1A97AE88CD3LLCGMR
++ _$ss18_DictionaryStorageCy10Foundation4UUIDV23LocalAuthenticationCore012LACCompanionF14PendingRequest33_7C23A2E67F893FA563A4E1A97AE88CD3LLCGMd
++ _$ss18_DictionaryStorageCy10Foundation4UUIDV23LocalAuthenticationCore012LACCompanionF24ControllerPendingRequestCGMR
++ _$ss18_DictionaryStorageCy10Foundation4UUIDV23LocalAuthenticationCore012LACCompanionF24ControllerPendingRequestCGMd
++ _$ss18_DictionaryStorageCy10Foundation4UUIDVSSGMR
++ _$ss18_DictionaryStorageCy10Foundation4UUIDVSSGMd
++ _$ss18_DictionaryStorageCy10Foundation4UUIDVSo8NSNumberCGMR
++ _$ss18_DictionaryStorageCy10Foundation4UUIDVSo8NSNumberCGMd
++ _$ss18_DictionaryStorageCySSSDySiypGGMR
++ _$ss18_DictionaryStorageCySSSDySiypGGMd
++ _$ss18_DictionaryStorageCySSSay23LocalAuthenticationCore37LACConcurrentEvaluationManagedRequest33_C817701C53905B142550A8026D25F95DLLCGGMR
++ _$ss18_DictionaryStorageCySSSay23LocalAuthenticationCore37LACConcurrentEvaluationManagedRequest33_C817701C53905B142550A8026D25F95DLLCGGMd
++ _$ss18_DictionaryStorageCySSypGMR
++ _$ss18_DictionaryStorageCySSypGMd
++ _$ss18_DictionaryStorageCySiypGMR
++ _$ss18_DictionaryStorageCySiypGMd
++ _$ss18_DictionaryStorageCySo18NSFileAttributeKeyaypGMR
++ _$ss18_DictionaryStorageCySo18NSFileAttributeKeyaypGMd
++ _$ss18_DictionaryStorageCySo20LACEligibilityDomainaSbGMR
++ _$ss18_DictionaryStorageCySo20LACEligibilityDomainaSbGMd
++ _$ss18_DictionaryStorageCys11AnyHashableVypGMR
++ _$ss18_DictionaryStorageCys11AnyHashableVypGMd
++ _$ss18_DictionaryStorageCys17CodingUserInfoKeyVs8Sendable_pGMR
++ _$ss18_DictionaryStorageCys17CodingUserInfoKeyVs8Sendable_pGMd
++ _$ss22KeyedDecodingContainerVy23LocalAuthenticationCore13LACUserRecordV10CodingKeys33_60E28F91CD5351F7872456F4C8A39299LLOGMR
++ _$ss22KeyedDecodingContainerVy23LocalAuthenticationCore13LACUserRecordV10CodingKeys33_60E28F91CD5351F7872456F4C8A39299LLOGMd
++ _$ss22KeyedDecodingContainerVy23LocalAuthenticationCore26LACUserRegistryEnvironmentV10CodingKeys33_F8CC7FA91F64D54CDD49823B2C74EA69LLOGMR
++ _$ss22KeyedDecodingContainerVy23LocalAuthenticationCore26LACUserRegistryEnvironmentV10CodingKeys33_F8CC7FA91F64D54CDD49823B2C74EA69LLOGMd
++ _$ss22KeyedEncodingContainerVy23LocalAuthenticationCore13LACUserRecordV10CodingKeys33_60E28F91CD5351F7872456F4C8A39299LLOGMR
++ _$ss22KeyedEncodingContainerVy23LocalAuthenticationCore13LACUserRecordV10CodingKeys33_60E28F91CD5351F7872456F4C8A39299LLOGMd
++ _$ss22KeyedEncodingContainerVy23LocalAuthenticationCore26LACUserRegistryEnvironmentV10CodingKeys33_F8CC7FA91F64D54CDD49823B2C74EA69LLOGMR
++ _$ss22KeyedEncodingContainerVy23LocalAuthenticationCore26LACUserRegistryEnvironmentV10CodingKeys33_F8CC7FA91F64D54CDD49823B2C74EA69LLOGMd
++ _$ss23_ContiguousArrayStorageCy10Foundation4UUIDVGMR
++ _$ss23_ContiguousArrayStorageCy10Foundation4UUIDVGMd
++ _$ss23_ContiguousArrayStorageCy23LocalAuthenticationCore16LACFileAttributeOGMR
++ _$ss23_ContiguousArrayStorageCy23LocalAuthenticationCore16LACFileAttributeOGMd
++ _$ss23_ContiguousArrayStorageCy23LocalAuthenticationCore37LACConcurrentEvaluationStashedRequest33_7BE1DBB9B1828B4CA409B089164F0707LLVGMR
++ _$ss23_ContiguousArrayStorageCy23LocalAuthenticationCore37LACConcurrentEvaluationStashedRequest33_7BE1DBB9B1828B4CA409B089164F0707LLVGMd
++ _$ss23_ContiguousArrayStorageCySSGMR
++ _$ss23_ContiguousArrayStorageCySSGMd
++ _$ss23_ContiguousArrayStorageCySS_SDySiypGtGMR
++ _$ss23_ContiguousArrayStorageCySS_SDySiypGtGMd
++ _$ss23_ContiguousArrayStorageCySS_yptGMR
++ _$ss23_ContiguousArrayStorageCySS_yptGMd
++ _$ss23_ContiguousArrayStorageCySiGMR
++ _$ss23_ContiguousArrayStorageCySiGMd
++ _$ss23_ContiguousArrayStorageCySi_yptGMR
++ _$ss23_ContiguousArrayStorageCySi_yptGMd
++ _$ss23_ContiguousArrayStorageCySo18LACPreboardUseCaseaGMR
++ _$ss23_ContiguousArrayStorageCySo18LACPreboardUseCaseaGMd
++ _$ss23_ContiguousArrayStorageCySo18NSFileAttributeKeya_yptGMR
++ _$ss23_ContiguousArrayStorageCySo18NSFileAttributeKeya_yptGMd
++ _$ss23_ContiguousArrayStorageCySo20LACEligibilityDomainaGMR
++ _$ss23_ContiguousArrayStorageCySo20LACEligibilityDomainaGMd
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMR
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMd
++ _$ss23_ContiguousArrayStorageCys7CVarArg_pGMR
++ _$ss23_ContiguousArrayStorageCys7CVarArg_pGMd
++ _$ss23_ContiguousArrayStorageCyyXlGMR
++ _$ss23_ContiguousArrayStorageCyyXlGMd
++ _$ss5ErrorP10FoundationE20localizedDescriptionSSvg
++ _$ss5Error_pMR
++ _$ss5Error_pMd
++ _$ss8Sendable_pSgMR
++ _$ss8Sendable_pSgMd
++ _$sypSgMR
++ _$sypSgMd
++ _$syyYacMR
++ _$syyYacMd
++ _LACEntitlementContextDataExtendedMaxAge
++ _LACLogCredentials
++ _OBJC_$_PROP_LIST_LACXPCClient.90
++ _OBJC_CLASS_$_LACCredentialExtractablePasswordAuthorizer
++ _OBJC_CLASS_$_LACCredentialSignpostEvent
++ _OBJC_METACLASS_$_LACCredentialExtractablePasswordAuthorizer
++ _OBJC_METACLASS_$_LACCredentialSignpostEvent
++ _PROTOCOLS__TtC23LocalAuthenticationCore21LACUserDatabaseClient.16
++ _SecTaskCopySigningIdentifier
++ _SecTaskCreateWithAuditToken
++ _SecTaskGetCodeSignStatus
++ __38-[LACSysUtility _getCodeSigningConfig]_block_invoke.cold.1
++ __41-[LACACMHelper ageForDataWithType:error:]_block_invoke.40
++ __41-[LACACMHelper ageForDataWithType:error:]_block_invoke.40.cold.1
++ __41-[LACACMHelper ageForDataWithType:error:]_block_invoke_2.cold.1
++ __43-[LACSysUtility _getCodeSigningMonitorType]_block_invoke.cold.1
++ __55-[LACSecureStorage objectForRequest:completionHandler:]_block_invoke.3
++ __66-[LACACMHelper _verifyRequirement:satisfiedForType:present:flags:]_block_invoke.93
++ __DATA_LACCredentialExtractablePasswordAuthorizer
++ __INSTANCE_METHODS_LACCredentialExtractablePasswordAuthorizer
++ __IVARS_LACCredentialExtractablePasswordAuthorizer
++ __METACLASS_DATA_LACCredentialExtractablePasswordAuthorizer
++ __NSDictionaryFromACMRequirement_block_invoke.290
++ __NSDictionaryFromACMRequirement_block_invoke_2.291
++ __OBJC_$_CLASS_METHODS_LACCredentialSignpostEvent
++ __OBJC_$_CLASS_PROP_LIST_LACCredentialSignpostEvent
++ __OBJC_$_CLASS_PROP_LIST_LACSysUtility
++ __OBJC_$_INSTANCE_METHODS_LACCredentialSignpostEvent
++ __OBJC_$_INSTANCE_METHODS_LACSysUtility
++ __OBJC_$_PROP_LIST_LACCredentialSignpostEvent
++ __OBJC_$_PROP_LIST_LACFeatureFlagsCredentials
++ __OBJC_$_PROP_LIST_LACSysUtility
++ __OBJC_$_PROP_LIST_LACSysUtilityType
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_LACACMHelper
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_LACCredentialSignpostEventProvider
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_LACFeatureFlagsCredentials
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_LACSysUtilityType
++ __OBJC_$_PROTOCOL_METHOD_TYPES_LACACMHelper
++ __OBJC_$_PROTOCOL_METHOD_TYPES_LACCredentialSignpostEventProvider
++ __OBJC_$_PROTOCOL_METHOD_TYPES_LACFeatureFlagsCredentials
++ __OBJC_$_PROTOCOL_METHOD_TYPES_LACSysUtilityType
++ __OBJC_$_PROTOCOL_REFS_LACACMHelper
++ __OBJC_$_PROTOCOL_REFS_LACCredentialSignpostEventProvider
++ __OBJC_$_PROTOCOL_REFS_LACFeatureFlagsCredentials
++ __OBJC_$_PROTOCOL_REFS_LACFlagsCredentials
++ __OBJC_$_PROTOCOL_REFS_LACSysUtilityType
++ __OBJC_CLASS_PROTOCOLS_$_LACACMHelper
++ __OBJC_CLASS_PROTOCOLS_$_LACCredentialSignpostEvent
++ __OBJC_CLASS_PROTOCOLS_$_LACSysUtility
++ __OBJC_CLASS_RO_$_LACCredentialSignpostEvent
++ __OBJC_LABEL_PROTOCOL_$_LACACMHelper
++ __OBJC_LABEL_PROTOCOL_$_LACCredentialSignpostEventProvider
++ __OBJC_LABEL_PROTOCOL_$_LACFeatureFlagsCredentials
++ __OBJC_LABEL_PROTOCOL_$_LACFlagsCredentials
++ __OBJC_LABEL_PROTOCOL_$_LACSysUtilityType
++ __OBJC_METACLASS_RO_$_LACCredentialSignpostEvent
++ __OBJC_PROTOCOL_$_LACACMHelper
++ __OBJC_PROTOCOL_$_LACCredentialSignpostEventProvider
++ __OBJC_PROTOCOL_$_LACFeatureFlagsCredentials
++ __OBJC_PROTOCOL_$_LACFlagsCredentials
++ __OBJC_PROTOCOL_$_LACSysUtilityType
++ ___31+[LACSysUtility sharedInstance]_block_invoke
++ ___38-[LACSysUtility _getCodeSigningConfig]_block_invoke
++ ___41-[LACACMHelper ageForDataWithType:error:]_block_invoke
++ ___41-[LACACMHelper ageForDataWithType:error:]_block_invoke_2
++ ___43-[LACSysUtility _getCodeSigningMonitorType]_block_invoke
++ ___44+[LACCredentialSignpostEvent sharedInstance]_block_invoke
++ ___46-[LACPasscodeFormatter localizePasscode:type:]_block_invoke
++ ___81-[LACCredentialSignpostEvent extractableCredentialWriteAttemptWithAccessAllowed:]_block_invoke
++ ___81-[LACCredentialSignpostEvent extractableCredentialWriteAttemptWithAccessAllowed:]_block_invoke_2
++ ___83-[LACCredentialSignpostEvent extractableCredentialFailedWriteAttemptWithSigningID:]_block_invoke
++ ___83-[LACCredentialSignpostEvent extractableCredentialFailedWriteAttemptWithSigningID:]_block_invoke_2
++ ___84-[LACCredentialSignpostEvent extractableCredentialReadAttemptWithAge:accessAllowed:]_block_invoke
++ ___84-[LACCredentialSignpostEvent extractableCredentialReadAttemptWithAge:accessAllowed:]_block_invoke_2
++ ___86-[LACCredentialSignpostEvent extractableCredentialFailedReadAttemptWithAge:signingID:]_block_invoke
++ ___86-[LACCredentialSignpostEvent extractableCredentialFailedReadAttemptWithAge:signingID:]_block_invoke_2
++ ___LACLogCredentials_block_invoke
++ ___block_descriptor_33_e23_"LACSignpostEvent"8?0l
++ ___block_descriptor_33_e5_v8?0l
++ ___block_descriptor_36_e36_"NSNumber"24?0^{__ACMHandle=}8^16l
++ ___block_descriptor_40_e8_32s_e23_"LACSignpostEvent"8?0l
++ ___block_descriptor_41_e8_32s_e23_"LACSignpostEvent"8?0l
++ ___block_descriptor_41_e8_32s_e5_v8?0l
++ ___block_descriptor_48_e8_32s40s_e23_"LACSignpostEvent"8?0l
++ ___block_descriptor_56_e8_32s40s48r_e52_v56?0"NSString"8{_NSRange=QQ}16{_NSRange=QQ}32^B48l
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ __block_literal_global.154
++ _flat unique So17LACSysUtilityType_p
++ _getCodeSigningConfig.codeSigningConfig
++ _getCodeSigningConfig.onceToken
++ _getCodeSigningMonitorType.codeSigningMonitor
++ _getCodeSigningMonitorType.onceToken
++ _objc_msgSend$_getCodeSigningConfig
++ _objc_msgSend$_getCodeSigningMonitorType
++ _objc_msgSend$_hasCodeSigningMonitorOfType:
++ _objc_msgSend$belongsToPlatformBinary:
++ _objc_msgSend$enumerateSubstringsInRange:options:usingBlock:
++ _objc_msgSend$hasPPL
++ _objc_msgSend$hasTXM
++ _objc_msgSend$performNumberContextBlock:error:
++ _objc_msgSend$rebootDeviceWithReason:forced:completion:
++ _objc_msgSend$signingID:
++ _symbolic ______p So17LACSysUtilityTypeP
++ _symbolic _____ySSG s11_SetStorageC
+- +[LACSysUtility isTXMDevice]
+- +[LACSysUtility isTXMDevice].cold.1
+- +[LACSysUtility isTXMDevice].cold.2
+- +[LACSysUtility txmSecurityBootMode]
+- -[LACPreboardLauncher init]
+- -[LACXPCClient setAuditToken:]
+- GCC_except_table52
+- GCC_except_table59
+- GCC_except_table76
+- GCC_except_table78
+- GCC_except_table80
+- GCC_except_table82
+- GCC_except_table84
+- GCC_except_table86
+- GCC_except_table93
+- GCC_except_table96
+- _$s10Foundation3URLVSgMD
+- _$s10Foundation4UUIDV3key_23LocalAuthenticationCore012LACCompanionE14PendingRequest33_7C23A2E67F893FA563A4E1A97AE88CD3LLC5valuetMD
+- _$s10Foundation4UUIDV3key_23LocalAuthenticationCore012LACCompanionE14PendingRequest33_7C23A2E67F893FA563A4E1A97AE88CD3LLC5valuetSgMD
+- _$s10Foundation4UUIDVSgMD
+- _$s10Foundation4UUIDVSg_ADtMD
+- _$s10Foundation4UUIDV_23LocalAuthenticationCore012LACCompanionD14PendingRequest33_7C23A2E67F893FA563A4E1A97AE88CD3LLCtMD
+- _$s10Foundation4UUIDV_23LocalAuthenticationCore012LACCompanionD24ControllerPendingRequestCtMD
+- _$s10Foundation4UUIDV_SStMD
+- _$s10Foundation4UUIDV_So8NSNumberCtMD
+- _$s23LocalAuthenticationCore012LACCompanionB16SessionProviding_pSgMD
+- _$s23LocalAuthenticationCore18LACPreboardStorageC06secureE0ACSo09LACSecureE4Type_p_tcfC
+- _$s23LocalAuthenticationCore18LACPreboardStorageC06secureE0ACSo09LACSecureE4Type_p_tcfCTj
+- _$s23LocalAuthenticationCore18LACPreboardStorageC06secureE0ACSo09LACSecureE4Type_p_tcfCTq
+- _$s23LocalAuthenticationCore18LACPreboardStorageC06secureE0ACSo09LACSecureE4Type_p_tcfc
+- _$s23LocalAuthenticationCore22LACACMContextProviding_pSgMD
+- _$s23LocalAuthenticationCore22LACACMContextProviding_pSgSgMD
+- _$s23LocalAuthenticationCore27LACPreboardUseCaseProviding_pSgMD
+- _$s23LocalAuthenticationCore27LACPreboardUseCaseProviding_pSgSgMD
+- _$s23LocalAuthenticationCore27LACUserRecordFieldCiphering_pMD
+- _$s23LocalAuthenticationCore27LACUserRecordFieldCiphering_pSgMD
+- _$s23LocalAuthenticationCore27LACUserRecordFieldEncryptedVySSGMD
+- _$s7Combine10PublishersO0A6LatestVy_AA12AnyPublisherVySbs5NeverOGAJGMD
+- _$s7Combine10PublishersO10CompactMapVy_AC16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGSbGMD
+- _$s7Combine10PublishersO12HandleEventsVy_AC5ShareCy_AC10CompactMapVy_AC16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGSbGGGMD
+- _$s7Combine10PublishersO16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGMD
+- _$s7Combine10PublishersO5ShareCy_AA19CurrentValueSubjectCySbs5NeverOGGMD
+- _$s7Combine10PublishersO5ShareCy_AC10CompactMapVy_AC16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGSbGGMD
+- _$s7Combine10PublishersO9ReceiveOnVy_AC12HandleEventsVy_AC5ShareCy_AC10CompactMapVy_AC16RemoveDuplicatesVy_AA19CurrentValueSubjectCySbSgs5NeverOGGSbGGGSo17OS_dispatch_queueCGMD
+- _$s7Combine10PublishersO9ReceiveOnVy_AC5ShareCy_AA19CurrentValueSubjectCySbs5NeverOGGSo17OS_dispatch_queueCGMD
+- _$s7Combine12AnyPublisherVySbs5NeverOGMD
+- _$s7Combine19CurrentValueSubjectCySbSgs5NeverOGMD
+- _$s7Combine19CurrentValueSubjectCySbs5NeverOGMD
+- _$sSDySiypGMD
+- _$sSDySo20LACEligibilityDomainaSbGMD
+- _$sSDys11AnyHashableVypGMD
+- _$sSDys11AnyHashableVypGSgMD
+- _$sSS_SDySiypGtMD
+- _$sSS_yptMD
+- _$sSay10Foundation4UUIDVGMD
+- _$sSay23LocalAuthenticationCore37LACConcurrentEvaluationManagedRequest33_C817701C53905B142550A8026D25F95DLLCGMD
+- _$sSay23LocalAuthenticationCore40LACConcurrentEvaluationAllowListBundleIDOGMD
+- _$sSay23LocalAuthenticationCore42LACConcurrentEvaluationAllowListBinaryPathOGMD
+- _$sSay8Dispatch0A13WorkItemFlagsVGMD
+- _$sSaySSGMD
+- _$sSaySiGMD
+- _$sSaySo29LACEvaluationRequestProcessor_pGMD
+- _$sSaySo8NSNumberCGSgMD
+- _$sSays5UInt8VGMD
+- _$sSbSgMD
+- _$sScCyyts5NeverOGMD
+- _$sScPSgMD
+- _$sScS12ContinuationV11YieldResultOyyyYac__GMD
+- _$sScS12ContinuationV11YieldResultOyyyYac__GSgMD
+- _$sScS12ContinuationV15BufferingPolicyOyyyYac__GMD
+- _$sScS12ContinuationVyyyYac_GMD
+- _$sScS12ContinuationVyyyYac_GSgMD
+- _$sScS8IteratorVyyyYac_GMD
+- _$sScSyyyYacGMD
+- _$sSccy10Foundation4DataVSgs5Error_pGMD
+- _$sSccyypSgs5Error_pGMD
+- _$sSccyyts5Error_pGMD
+- _$sShy23LocalAuthenticationCore013LACUserRecordB9AuthorityOGMD
+- _$sSi_yptMD
+- _$sSo10NSMapTableCMD
+- _$sSo11CFStringRefaSgMD
+- _$sSo15NSXPCConnectionCSgMD
+- _$sSo17LACUserServiceXPC_pMD
+- _$sSo17OS_dispatch_queueC8DispatchE16SchedulerOptionsVSgMD
+- _$sSo18NSFileAttributeKeya_yptMD
+- _$sSo20LACEvaluationRequest_pMD
+- _$sSo29LACEvaluationRequestProcessor_pMD
+- _$sSo38LACConcurrentEvaluationManagerObserver_pMD
+- _$sSo38LACConcurrentEvaluationManagerObserver_pSgMD
+- _$sSo48LACCompanionAuthenticationSessionMonitorObserver_pMD
+- _$sSo8NSNumberCSgMD
+- _$sSo8NSObjectCSgMD
+- _$ss11AnyHashableV_yptMD
+- _$ss11_SetStorageCy23LocalAuthenticationCore013LACUserRecordD9AuthorityOGMD
+- _$ss17CodingUserInfoKeyVSgMD
+- _$ss18_DictionaryStorageCy10Foundation4UUIDV23LocalAuthenticationCore012LACCompanionF14PendingRequest33_7C23A2E67F893FA563A4E1A97AE88CD3LLCGMD
+- _$ss18_DictionaryStorageCy10Foundation4UUIDV23LocalAuthenticationCore012LACCompanionF24ControllerPendingRequestCGMD
+- _$ss18_DictionaryStorageCy10Foundation4UUIDVSSGMD
+- _$ss18_DictionaryStorageCy10Foundation4UUIDVSo8NSNumberCGMD
+- _$ss18_DictionaryStorageCySSSDySiypGGMD
+- _$ss18_DictionaryStorageCySSSay23LocalAuthenticationCore37LACConcurrentEvaluationManagedRequest33_C817701C53905B142550A8026D25F95DLLCGGMD
+- _$ss18_DictionaryStorageCySSypGMD
+- _$ss18_DictionaryStorageCySiypGMD
+- _$ss18_DictionaryStorageCySo18NSFileAttributeKeyaypGMD
+- _$ss18_DictionaryStorageCySo20LACEligibilityDomainaSbGMD
+- _$ss18_DictionaryStorageCys11AnyHashableVypGMD
+- _$ss18_DictionaryStorageCys17CodingUserInfoKeyVs8Sendable_pGMD
+- _$ss22KeyedDecodingContainerVy23LocalAuthenticationCore13LACUserRecordV10CodingKeys33_60E28F91CD5351F7872456F4C8A39299LLOGMD
+- _$ss22KeyedDecodingContainerVy23LocalAuthenticationCore26LACUserRegistryEnvironmentV10CodingKeys33_F8CC7FA91F64D54CDD49823B2C74EA69LLOGMD
+- _$ss22KeyedEncodingContainerVy23LocalAuthenticationCore13LACUserRecordV10CodingKeys33_60E28F91CD5351F7872456F4C8A39299LLOGMD
+- _$ss22KeyedEncodingContainerVy23LocalAuthenticationCore26LACUserRegistryEnvironmentV10CodingKeys33_F8CC7FA91F64D54CDD49823B2C74EA69LLOGMD
+- _$ss23_ContiguousArrayStorageCy10Foundation4UUIDVGMD
+- _$ss23_ContiguousArrayStorageCy23LocalAuthenticationCore16LACFileAttributeOGMD
+- _$ss23_ContiguousArrayStorageCy23LocalAuthenticationCore37LACConcurrentEvaluationStashedRequest33_7BE1DBB9B1828B4CA409B089164F0707LLVGMD
+- _$ss23_ContiguousArrayStorageCySSGMD
+- _$ss23_ContiguousArrayStorageCySS_SDySiypGtGMD
+- _$ss23_ContiguousArrayStorageCySS_yptGMD
+- _$ss23_ContiguousArrayStorageCySiGMD
+- _$ss23_ContiguousArrayStorageCySi_yptGMD
+- _$ss23_ContiguousArrayStorageCySo18LACPreboardUseCaseaGMD
+- _$ss23_ContiguousArrayStorageCySo18NSFileAttributeKeya_yptGMD
+- _$ss23_ContiguousArrayStorageCySo20LACEligibilityDomainaGMD
+- _$ss23_ContiguousArrayStorageCys5UInt8VGMD
+- _$ss23_ContiguousArrayStorageCys7CVarArg_pGMD
+- _$ss23_ContiguousArrayStorageCyyXlGMD
+- _$ss5Error_pMD
+- _$ss8Sendable_pSgMD
+- _$sypSgMD
+- _$syyYacMD
+- _OBJC_$_PROP_LIST_LACXPCClient.86
+- _PROTOCOLS__TtC23LocalAuthenticationCore21LACUserDatabaseClient.15
+- __55-[LACSecureStorage objectForRequest:completionHandler:]_block_invoke.2
+- __66-[LACACMHelper _verifyRequirement:satisfiedForType:present:flags:]_block_invoke.84
+- __NSDictionaryFromACMRequirement_block_invoke.236
+- __NSDictionaryFromACMRequirement_block_invoke_2.237
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- _objc_msgSend$characterAtIndex:
+- _objc_msgSend$stringWithCharacters:length:
+
+```

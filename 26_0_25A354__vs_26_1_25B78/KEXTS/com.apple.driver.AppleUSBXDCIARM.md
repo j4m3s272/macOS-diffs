@@ -1,0 +1,130 @@
+## com.apple.driver.AppleUSBXDCIARM
+
+> `com.apple.driver.AppleUSBXDCIARM`
+
+```diff
+
+-847.0.5.0.0
++847.40.3.0.0
+   __TEXT.__const: 0x38
+-  __TEXT.__cstring: 0x3bca
+-  __TEXT.__os_log: 0x638f
+-  __TEXT_EXEC.__text: 0x3a32c
++  __TEXT.__cstring: 0x4123
++  __TEXT.__os_log: 0x7431
++  __TEXT_EXEC.__text: 0x4277c
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0xc8
+-  __DATA.__common: 0x1c8
++  __DATA.__common: 0x1f0
+   __DATA_CONST.__auth_got: 0x338
+   __DATA_CONST.__got: 0xd0
+-  __DATA_CONST.__mod_init_func: 0x50
+-  __DATA_CONST.__mod_term_func: 0x50
+-  __DATA_CONST.__const: 0x86b0
+-  __DATA_CONST.__kalloc_type: 0x280
+-  UUID: A1D02DAC-14BA-3D7D-8E50-447DAE17C7A8
+-  Functions: 345
+-  Symbols:   1278
++  __DATA_CONST.__mod_init_func: 0x58
++  __DATA_CONST.__mod_term_func: 0x58
++  __DATA_CONST.__const: 0x9420
++  __DATA_CONST.__kalloc_type: 0x2c0
++  UUID: F6C99F15-7AA8-3D9F-932B-66B642050C3D
++  Functions: 379
++  Symbols:   1372
+   CStrings:  0
+ 
+Symbols:
++ _GLOBAL__sub_I_AppleT8142USBXDCI.cpp
++ _ZN15AppleUSBXDCIARM17hardwareExceptionEiPKc.cold.3
++ _ZN17AppleT8142USBXDCI5startEP9IOService.cold.1
++ _ZN17AppleT8142USBXDCI5startEP9IOService.cold.2
++ __ZL21AppleT8142USBXDCI_ktv
++ __ZN17AppleT8142USBXDCI10gMetaClassE
++ __ZN17AppleT8142USBXDCI10superClassE
++ __ZN17AppleT8142USBXDCI15controllerResetEv
++ __ZN17AppleT8142USBXDCI20enumDoneTimerExpiredEP18IOTimerEventSource
++ __ZN17AppleT8142USBXDCI21applyPlatformTunablesEv
++ __ZN17AppleT8142USBXDCI23handleUSBConnectionDoneEv
++ __ZN17AppleT8142USBXDCI25getPeriodicBandwidthUsageEv
++ __ZN17AppleT8142USBXDCI26initializePlatformSettingsEv
++ __ZN17AppleT8142USBXDCI27updateSystemPowerManagementEN12AppleUSBXDCI26XDCIPeriodicBandwidthUsageE
++ __ZN17AppleT8142USBXDCI4freeEv
++ __ZN17AppleT8142USBXDCI5startEP9IOService
++ __ZN17AppleT8142USBXDCI7powerOnEv
++ __ZN17AppleT8142USBXDCI8powerOffEv
++ __ZN17AppleT8142USBXDCI9MetaClassC1Ev
++ __ZN17AppleT8142USBXDCI9MetaClassC2Ev
++ __ZN17AppleT8142USBXDCI9MetaClassD0Ev
++ __ZN17AppleT8142USBXDCI9MetaClassD1Ev
++ __ZN17AppleT8142USBXDCI9metaClassE
++ __ZN17AppleT8142USBXDCIC1EPK11OSMetaClass
++ __ZN17AppleT8142USBXDCIC1Ev
++ __ZN17AppleT8142USBXDCIC2EPK11OSMetaClass
++ __ZN17AppleT8142USBXDCIC2Ev
++ __ZN17AppleT8142USBXDCID0Ev
++ __ZN17AppleT8142USBXDCID1Ev
++ __ZN17AppleT8142USBXDCID2Ev
++ __ZN17AppleT8142USBXDCIdlEPvm
++ __ZN17AppleT8142USBXDCInwEm
++ __ZNK17AppleT8142USBXDCI12getMetaClassEv
++ __ZNK17AppleT8142USBXDCI9MetaClass5allocEv
++ __ZTV17AppleT8142USBXDCI
++ __ZTVN17AppleT8142USBXDCI9MetaClassE
++ __ZZN15AppleUSBXDCIARM17hardwareExceptionEiPKcE11_os_log_fmt_1
++ __ZZN17AppleT8142USBXDCI15controllerResetEvE11_os_log_fmt
++ __ZZN17AppleT8142USBXDCI15controllerResetEvE11_os_log_fmt_0
++ __ZZN17AppleT8142USBXDCI15controllerResetEvE11_os_log_fmt_1
++ __ZZN17AppleT8142USBXDCI15controllerResetEvE11_os_log_fmt_2
++ __ZZN17AppleT8142USBXDCI20enumDoneTimerExpiredEP18IOTimerEventSourceE11_os_log_fmt
++ __ZZN17AppleT8142USBXDCI25getPeriodicBandwidthUsageEvE11_os_log_fmt
++ __ZZN17AppleT8142USBXDCI27updateSystemPowerManagementEN12AppleUSBXDCI26XDCIPeriodicBandwidthUsageEE11_os_log_fmt
++ __ZZN17AppleT8142USBXDCI5startEP9IOServiceE11_os_log_fmt
++ __ZZN17AppleT8142USBXDCI5startEP9IOServiceE11_os_log_fmt_0
++ __ZZN17AppleT8142USBXDCI5startEP9IOServiceE11_os_log_fmt_1
++ __ZZN17AppleT8142USBXDCI5startEP9IOServiceE11_os_log_fmt_2
++ __ZZN17AppleT8142USBXDCI5startEP9IOServiceE11_os_log_fmt_3
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt_0
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt_1
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt_2
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt_3
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt_4
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt_5
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt_6
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt_7
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt_8
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt_9
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__10_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__11_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__12_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__13_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__14_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__15_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__16_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__17_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__18_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__19_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__20_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__21_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__22_
++ __ZZN17AppleT8142USBXDCI7powerOnEvE11_os_log_fmt__23_
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt_0
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt_1
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt_2
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt_3
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt_4
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt_5
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt_6
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt_7
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt_8
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt_9
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt__10_
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt__11_
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt__12_
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt__13_
++ __ZZN17AppleT8142USBXDCI8powerOffEvE11_os_log_fmt__14_
+
+```

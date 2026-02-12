@@ -1,0 +1,498 @@
+## TCC
+
+> `/System/Library/PrivateFrameworks/TCC.framework/Versions/A/TCC`
+
+```diff
+
+-854.0.1.3.2
+-  __TEXT.__text: 0x1c294
+-  __TEXT.__auth_stubs: 0xd20
++858.0.1.0.1
++  __TEXT.__text: 0x1d13c
++  __TEXT.__auth_stubs: 0xd40
+   __TEXT.__objc_methlist: 0x11c
+   __TEXT.__const: 0x3a8
+-  __TEXT.__cstring: 0x311e
+-  __TEXT.__oslogstring: 0x1da1
+-  __TEXT.__unwind_info: 0x600
++  __TEXT.__cstring: 0x31b0
++  __TEXT.__oslogstring: 0x1f67
++  __TEXT.__unwind_info: 0x638
+   __TEXT.__objc_classname: 0x120
+   __TEXT.__objc_methname: 0x147
+   __TEXT.__objc_methtype: 0xb5
+   __DATA_CONST.__got: 0xe8
+-  __DATA_CONST.__const: 0x908
++  __DATA_CONST.__const: 0x920
+   __DATA_CONST.__objc_classlist: 0x68
+   __DATA_CONST.__objc_protolist: 0x70
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0xa8
+   __DATA_CONST.__objc_superrefs: 0x8
+-  __AUTH_CONST.__auth_got: 0x690
+-  __AUTH_CONST.__const: 0x1b38
+-  __AUTH_CONST.__cfstring: 0x14e0
++  __AUTH_CONST.__auth_got: 0x6a0
++  __AUTH_CONST.__const: 0x1c28
++  __AUTH_CONST.__cfstring: 0x1520
+   __AUTH_CONST.__objc_const: 0xe50
+   __AUTH.__objc_data: 0xf0
+   __AUTH.__data: 0x1e0
+-  __DATA.__data: 0x8a0
++  __DATA.__data: 0x8a8
+   __DATA.__bss: 0x90
+   __DATA_DIRTY.__objc_data: 0x320
+   __DATA_DIRTY.__bss: 0xc0
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libbsm.0.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 86EC079D-F432-3B97-9463-0F203B3EB122
+-  Functions: 639
+-  Symbols:   1505
++  UUID: BF63FEC0-56E5-37BA-B7D4-629EA4C8114A
++  Functions: 662
++  Symbols:   1544
+   CStrings:  0
+ 
+Symbols:
++ _CFUUIDCreateString
++ _TCCAccessResetAll
++ _TCCIntegrityFlagCheck
++ _TCCIntegrityFlagReset
++ __TCCAccessCopyBundleIdentifiersDisabledForService_block_invoke.477
++ __TCCAccessCopyBundleIdentifiersForService_block_invoke.466
++ __TCCAccessCopyInformationForBundleId_block_invoke.455
++ __TCCAccessCopyInformationForBundleId_block_invoke_2.456
++ __TCCAccessCopyInformationForBundleId_block_invoke_2.456.cold.1
++ __TCCAccessCopyInformationForBundleId_block_invoke_2.456.cold.2
++ __TCCAccessPreflightWithAuditToken_block_invoke.373
++ __TCCAccessPreflight_block_invoke.352
++ __TCCAccessRequestIndirectWithOptions_block_invoke.314.cold.2
++ __TCCAccessRequestIndirectWithOptions_block_invoke.314.cold.3
++ __TCCAccessRequestIndirectWithOptions_block_invoke.314.cold.4
++ __TCCAccessRequestIndirectWithOptions_block_invoke.314.cold.5
++ __TCCAccessRequestIndirectWithOptions_block_invoke.314.cold.6
++ __TCCAccessRequestIndirectWithOptions_block_invoke.318.cold.1
++ __TCCAccessRequestIndirectWithOptions_block_invoke.326
++ __TCCAccessRequestIndirectWithOptions_block_invoke.326.cold.1
++ __TCCAccessRequestIndirectWithOptions_block_invoke.326.cold.2
++ __TCCAccessRequestIndirectWithOptions_block_invoke.326.cold.3
++ __TCCAccessRequestIndirectWithOptions_block_invoke.331
++ __TCCAccessRequestIndirectWithOptions_block_invoke.341
++ __TCCAccessRequestIndirect_block_invoke.259
++ __TCCAccessRequestIndirect_block_invoke.259.cold.1
++ __TCCAccessRequestIndirect_block_invoke.259.cold.2
++ __TCCAccessRequestIndirect_block_invoke.259.cold.3
++ __TCCAccessRequestIndirect_block_invoke.259.cold.4
++ __TCCAccessRequestIndirect_block_invoke.259.cold.5
++ __TCCAccessRequestIndirect_block_invoke.259.cold.6
++ __TCCAccessRequestIndirect_block_invoke.271.cold.1
++ __TCCAccessRequestIndirect_block_invoke.275
++ __TCCAccessRequestIndirect_block_invoke.280
++ __TCCAccessRequestIndirect_block_invoke.280.cold.1
++ __TCCAccessRequestIndirect_block_invoke.280.cold.2
++ __TCCAccessRequestIndirect_block_invoke.280.cold.3
++ __TCCAccessRequestIndirect_block_invoke.285
++ __TCCAccessRequestIndirect_block_invoke.295
++ __TCCAccessRequest_block_invoke.197
++ __TCCAccessRequest_block_invoke.205
++ __TCCAccessRequest_block_invoke.205.cold.1
++ __TCCAccessRequest_block_invoke.219
++ __TCCAccessRequest_block_invoke.219.cold.1
++ __TCCAccessRequest_block_invoke.229
++ __TCCAccessRequest_block_invoke.229.cold.1
++ __TCCAccessRequest_block_invoke.229.cold.2
++ __TCCAccessRequest_block_invoke.238
++ __TCCAccessRequest_block_invoke.245
++ __TCCAccessRequest_block_invoke_2.213
++ __TCCAccessRestricted_block_invoke.360
++ __TCCIntegrityFlagCheck_block_invoke.662
++ __TCCIntegrityFlagCheck_block_invoke.662.cold.1
++ __TCCIntegrityFlagCheck_block_invoke.662.cold.2
++ __TCCIntegrityFlagCheck_block_invoke.662.cold.3
++ __TCCIntegrityFlagCheck_block_invoke.662.cold.4
++ __TCCIntegrityFlagCheck_block_invoke.cold.1
++ __TCCIntegrityFlagCheck_block_invoke.cold.2
++ __TCCIntegrityFlagCheck_block_invoke.cold.3
++ __TCCIntegrityFlagCheck_block_invoke.cold.4
++ __TCCIntegrityFlagReset_block_invoke.669
++ __TCCIntegrityFlagReset_block_invoke.669.cold.1
++ __TCCIntegrityFlagReset_block_invoke.669.cold.2
++ __TCCIntegrityFlagReset_block_invoke.669.cold.3
++ __TCCIntegrityFlagReset_block_invoke.669.cold.4
++ __TCCIntegrityFlagReset_block_invoke.cold.1
++ __TCCIntegrityFlagReset_block_invoke.cold.2
++ __TCCIntegrityFlagReset_block_invoke.cold.3
++ __TCCIntegrityFlagReset_block_invoke.cold.4
++ ___TCCIntegrityFlagCheck_block_invoke
++ ___TCCIntegrityFlagReset_block_invoke
++ ___copy_helper_block_8_32r40r
++ ___destroy_helper_block_8_32r40r
++ ___tcc_server_message_get_authorization_records_by_database_block_invoke.231
++ ___tcc_server_message_get_authorization_records_by_database_block_invoke.231.cold.1
++ ___tcc_server_message_get_authorization_records_by_database_block_invoke.235
++ ___tcc_server_message_get_authorization_records_by_database_block_invoke.245
++ ___tcc_server_message_get_authorization_records_by_database_block_invoke.246
++ ___tcc_server_message_get_authorization_records_by_database_block_invoke.250
++ ___tcc_server_message_set_authorization_value_block_invoke
++ ___tcc_server_send_get_authorization_records_block_invoke.140
++ ___tcc_server_send_get_authorization_records_by_services_block_invoke.195
++ ___tcc_server_send_get_authorization_records_by_services_block_invoke.195.cold.1
++ ___tcc_server_send_get_authorization_records_by_services_block_invoke.196
++ ___tcc_server_send_get_authorization_records_by_services_block_invoke.207
++ ___tcc_server_send_get_authorization_records_by_services_block_invoke.211
++ ___tcc_server_send_get_authorization_records_by_services_block_invoke.215
++ ___tcc_server_send_get_authorization_records_by_services_block_invoke.219
++ ___tcc_server_send_get_authorization_records_by_services_block_invoke.223
++ ___tcc_server_send_get_identity_for_credential_block_invoke.155
++ ___tcc_server_send_get_identity_for_credential_block_invoke.165
++ ___tcc_server_send_get_identity_for_credential_block_invoke.165.cold.1
++ ___tcc_server_send_get_identity_for_credential_block_invoke.165.cold.2
++ ___tcc_server_send_prompt_authorization_value_block_invoke.118
++ ___tcc_server_send_prompt_authorization_value_block_invoke.128
++ ___tcc_server_send_prompt_authorization_value_block_invoke.128.cold.1
++ ___tcc_server_send_prompt_authorization_value_block_invoke.128.cold.2
++ ___tcc_server_send_report_resource_use_block_invoke.175
++ ___tcc_server_send_report_resource_use_block_invoke.185
++ ___tcc_server_send_report_resource_use_block_invoke.185.cold.1
++ ___tcc_server_send_report_resource_use_block_invoke.185.cold.2
++ ___tcc_server_send_request_authorization_block_invoke.100
++ ___tcc_server_send_request_authorization_block_invoke.110
++ ___tcc_server_send_request_authorization_block_invoke.74
++ ___tcc_server_send_request_authorization_block_invoke.80
++ __block_descriptor_tmp.103
++ __block_descriptor_tmp.109
++ __block_descriptor_tmp.113
++ __block_descriptor_tmp.121
++ __block_descriptor_tmp.127
++ __block_descriptor_tmp.131
++ __block_descriptor_tmp.132
++ __block_descriptor_tmp.142
++ __block_descriptor_tmp.143
++ __block_descriptor_tmp.146
++ __block_descriptor_tmp.158
++ __block_descriptor_tmp.164
++ __block_descriptor_tmp.168
++ __block_descriptor_tmp.169
++ __block_descriptor_tmp.178
++ __block_descriptor_tmp.184
++ __block_descriptor_tmp.188
++ __block_descriptor_tmp.198
++ __block_descriptor_tmp.204
++ __block_descriptor_tmp.206
++ __block_descriptor_tmp.218
++ __block_descriptor_tmp.222
++ __block_descriptor_tmp.227
++ __block_descriptor_tmp.228
++ __block_descriptor_tmp.238
++ __block_descriptor_tmp.239
++ __block_descriptor_tmp.241
++ __block_descriptor_tmp.248
++ __block_descriptor_tmp.256
++ __block_descriptor_tmp.258
++ __block_descriptor_tmp.260
++ __block_descriptor_tmp.272
++ __block_descriptor_tmp.278
++ __block_descriptor_tmp.288
++ __block_descriptor_tmp.291
++ __block_descriptor_tmp.298
++ __block_descriptor_tmp.313
++ __block_descriptor_tmp.319
++ __block_descriptor_tmp.325
++ __block_descriptor_tmp.334
++ __block_descriptor_tmp.337
++ __block_descriptor_tmp.344
++ __block_descriptor_tmp.351
++ __block_descriptor_tmp.356
++ __block_descriptor_tmp.359
++ __block_descriptor_tmp.361
++ __block_descriptor_tmp.364
++ __block_descriptor_tmp.369
++ __block_descriptor_tmp.376
++ __block_descriptor_tmp.387
++ __block_descriptor_tmp.390
++ __block_descriptor_tmp.408
++ __block_descriptor_tmp.411
++ __block_descriptor_tmp.451
++ __block_descriptor_tmp.454
++ __block_descriptor_tmp.459
++ __block_descriptor_tmp.462
++ __block_descriptor_tmp.470
++ __block_descriptor_tmp.473
++ __block_descriptor_tmp.48
++ __block_descriptor_tmp.480
++ __block_descriptor_tmp.483
++ __block_descriptor_tmp.486
++ __block_descriptor_tmp.505
++ __block_descriptor_tmp.508
++ __block_descriptor_tmp.511
++ __block_descriptor_tmp.514
++ __block_descriptor_tmp.523
++ __block_descriptor_tmp.526
++ __block_descriptor_tmp.533
++ __block_descriptor_tmp.536
++ __block_descriptor_tmp.539
++ __block_descriptor_tmp.542
++ __block_descriptor_tmp.547
++ __block_descriptor_tmp.550
++ __block_descriptor_tmp.553
++ __block_descriptor_tmp.556
++ __block_descriptor_tmp.558
++ __block_descriptor_tmp.561
++ __block_descriptor_tmp.564
++ __block_descriptor_tmp.567
++ __block_descriptor_tmp.574
++ __block_descriptor_tmp.577
++ __block_descriptor_tmp.587
++ __block_descriptor_tmp.590
++ __block_descriptor_tmp.595
++ __block_descriptor_tmp.60
++ __block_descriptor_tmp.602
++ __block_descriptor_tmp.605
++ __block_descriptor_tmp.610
++ __block_descriptor_tmp.613
++ __block_descriptor_tmp.618
++ __block_descriptor_tmp.621
++ __block_descriptor_tmp.63
++ __block_descriptor_tmp.630
++ __block_descriptor_tmp.633
++ __block_descriptor_tmp.661
++ __block_descriptor_tmp.665
++ __block_descriptor_tmp.668
++ __block_descriptor_tmp.672
++ __block_descriptor_tmp.679
++ __block_descriptor_tmp.693
++ __block_descriptor_tmp.696
++ __block_descriptor_tmp.703
++ __block_descriptor_tmp.704
++ __block_descriptor_tmp.710
++ __block_descriptor_tmp.713
++ __block_descriptor_tmp.718
++ __block_descriptor_tmp.721
++ __block_descriptor_tmp.73
++ __block_descriptor_tmp.77
++ __block_literal_global.116
++ __block_literal_global.134
++ __block_literal_global.171
++ __block_literal_global.200
++ __block_literal_global.222
++ __block_literal_global.274
++ __block_literal_global.321
++ __block_literal_global.363
++ __block_literal_global.366
++ __block_literal_global.560
++ __block_literal_global.62
++ __block_literal_global.65
++ __block_literal_global.695
++ __block_literal_global.698
++ _createCStringFromCFUUID
++ _kTCCServiceEnergyKitGuidance
++ _tcc_message_options_get_prompt_string_type
++ _tcc_message_options_set_prompt_string_type
++ _xpc_dictionary_create_empty
++ createCStringFromCFUUID.cold.1
++ createCStringFromCFUUID.cold.2
+- __TCCAccessCopyBundleIdentifiersDisabledForService_block_invoke.473
+- __TCCAccessCopyBundleIdentifiersForService_block_invoke.462
+- __TCCAccessCopyInformationForBundleId_block_invoke.451
+- __TCCAccessCopyInformationForBundleId_block_invoke_2.452
+- __TCCAccessCopyInformationForBundleId_block_invoke_2.452.cold.1
+- __TCCAccessCopyInformationForBundleId_block_invoke_2.452.cold.2
+- __TCCAccessPreflightWithAuditToken_block_invoke.369
+- __TCCAccessPreflight_block_invoke.348
+- __TCCAccessRequestIndirectWithOptions_block_invoke.298
+- __TCCAccessRequestIndirectWithOptions_block_invoke.310.cold.1
+- __TCCAccessRequestIndirectWithOptions_block_invoke.310.cold.2
+- __TCCAccessRequestIndirectWithOptions_block_invoke.310.cold.3
+- __TCCAccessRequestIndirectWithOptions_block_invoke.310.cold.4
+- __TCCAccessRequestIndirectWithOptions_block_invoke.310.cold.5
+- __TCCAccessRequestIndirectWithOptions_block_invoke.310.cold.6
+- __TCCAccessRequestIndirectWithOptions_block_invoke.322.cold.1
+- __TCCAccessRequestIndirectWithOptions_block_invoke.322.cold.2
+- __TCCAccessRequestIndirectWithOptions_block_invoke.322.cold.3
+- __TCCAccessRequestIndirectWithOptions_block_invoke.323
+- __TCCAccessRequestIndirectWithOptions_block_invoke.337
+- __TCCAccessRequestIndirect_block_invoke.251
+- __TCCAccessRequestIndirect_block_invoke.255.cold.1
+- __TCCAccessRequestIndirect_block_invoke.255.cold.2
+- __TCCAccessRequestIndirect_block_invoke.255.cold.3
+- __TCCAccessRequestIndirect_block_invoke.255.cold.4
+- __TCCAccessRequestIndirect_block_invoke.255.cold.5
+- __TCCAccessRequestIndirect_block_invoke.255.cold.6
+- __TCCAccessRequestIndirect_block_invoke.267
+- __TCCAccessRequestIndirect_block_invoke.267.cold.1
+- __TCCAccessRequestIndirect_block_invoke.276
+- __TCCAccessRequestIndirect_block_invoke.276.cold.1
+- __TCCAccessRequestIndirect_block_invoke.276.cold.2
+- __TCCAccessRequestIndirect_block_invoke.276.cold.3
+- __TCCAccessRequestIndirect_block_invoke.277
+- __TCCAccessRequestIndirect_block_invoke.291
+- __TCCAccessRequest_block_invoke.194
+- __TCCAccessRequest_block_invoke.202
+- __TCCAccessRequest_block_invoke.202.cold.1
+- __TCCAccessRequest_block_invoke.211
+- __TCCAccessRequest_block_invoke.215.cold.1
+- __TCCAccessRequest_block_invoke.221
+- __TCCAccessRequest_block_invoke.225.cold.1
+- __TCCAccessRequest_block_invoke.225.cold.2
+- __TCCAccessRequest_block_invoke.234
+- __TCCAccessRequest_block_invoke.241
+- __TCCAccessRequest_block_invoke_2.209
+- __TCCAccessRestricted_block_invoke.356
+- ___tcc_server_message_get_authorization_records_by_database_block_invoke.224
+- ___tcc_server_message_get_authorization_records_by_database_block_invoke.224.cold.1
+- ___tcc_server_message_get_authorization_records_by_database_block_invoke.228
+- ___tcc_server_message_get_authorization_records_by_database_block_invoke.238
+- ___tcc_server_message_get_authorization_records_by_database_block_invoke.239
+- ___tcc_server_message_get_authorization_records_by_database_block_invoke.243
+- ___tcc_server_send_get_authorization_records_block_invoke.133
+- ___tcc_server_send_get_authorization_records_by_services_block_invoke.188
+- ___tcc_server_send_get_authorization_records_by_services_block_invoke.188.cold.1
+- ___tcc_server_send_get_authorization_records_by_services_block_invoke.189
+- ___tcc_server_send_get_authorization_records_by_services_block_invoke.200
+- ___tcc_server_send_get_authorization_records_by_services_block_invoke.204
+- ___tcc_server_send_get_authorization_records_by_services_block_invoke.208
+- ___tcc_server_send_get_authorization_records_by_services_block_invoke.212
+- ___tcc_server_send_get_authorization_records_by_services_block_invoke.216
+- ___tcc_server_send_get_identity_for_credential_block_invoke.148
+- ___tcc_server_send_get_identity_for_credential_block_invoke.158
+- ___tcc_server_send_get_identity_for_credential_block_invoke.158.cold.1
+- ___tcc_server_send_get_identity_for_credential_block_invoke.158.cold.2
+- ___tcc_server_send_prompt_authorization_value_block_invoke.111
+- ___tcc_server_send_prompt_authorization_value_block_invoke.121
+- ___tcc_server_send_prompt_authorization_value_block_invoke.121.cold.1
+- ___tcc_server_send_prompt_authorization_value_block_invoke.121.cold.2
+- ___tcc_server_send_report_resource_use_block_invoke.168
+- ___tcc_server_send_report_resource_use_block_invoke.178
+- ___tcc_server_send_report_resource_use_block_invoke.178.cold.1
+- ___tcc_server_send_report_resource_use_block_invoke.178.cold.2
+- ___tcc_server_send_request_authorization_block_invoke.103
+- ___tcc_server_send_request_authorization_block_invoke.67
+- ___tcc_server_send_request_authorization_block_invoke.73
+- ___tcc_server_send_request_authorization_block_invoke.93
+- __block_descriptor_tmp.102
+- __block_descriptor_tmp.107
+- __block_descriptor_tmp.117
+- __block_descriptor_tmp.120
+- __block_descriptor_tmp.125
+- __block_descriptor_tmp.135
+- __block_descriptor_tmp.136
+- __block_descriptor_tmp.139
+- __block_descriptor_tmp.151
+- __block_descriptor_tmp.154
+- __block_descriptor_tmp.157
+- __block_descriptor_tmp.162
+- __block_descriptor_tmp.171
+- __block_descriptor_tmp.174
+- __block_descriptor_tmp.177
+- __block_descriptor_tmp.192
+- __block_descriptor_tmp.193
+- __block_descriptor_tmp.195
+- __block_descriptor_tmp.201
+- __block_descriptor_tmp.207
+- __block_descriptor_tmp.211
+- __block_descriptor_tmp.215
+- __block_descriptor_tmp.216
+- __block_descriptor_tmp.217
+- __block_descriptor_tmp.231
+- __block_descriptor_tmp.234
+- __block_descriptor_tmp.235
+- __block_descriptor_tmp.237
+- __block_descriptor_tmp.240
+- __block_descriptor_tmp.242
+- __block_descriptor_tmp.246
+- __block_descriptor_tmp.250
+- __block_descriptor_tmp.268
+- __block_descriptor_tmp.274
+- __block_descriptor_tmp.280
+- __block_descriptor_tmp.287
+- __block_descriptor_tmp.290
+- __block_descriptor_tmp.297
+- __block_descriptor_tmp.315
+- __block_descriptor_tmp.321
+- __block_descriptor_tmp.326
+- __block_descriptor_tmp.333
+- __block_descriptor_tmp.336
+- __block_descriptor_tmp.347
+- __block_descriptor_tmp.352
+- __block_descriptor_tmp.355
+- __block_descriptor_tmp.357
+- __block_descriptor_tmp.360
+- __block_descriptor_tmp.365
+- __block_descriptor_tmp.368
+- __block_descriptor_tmp.383
+- __block_descriptor_tmp.386
+- __block_descriptor_tmp.404
+- __block_descriptor_tmp.407
+- __block_descriptor_tmp.447
+- __block_descriptor_tmp.450
+- __block_descriptor_tmp.455
+- __block_descriptor_tmp.458
+- __block_descriptor_tmp.466
+- __block_descriptor_tmp.469
+- __block_descriptor_tmp.472
+- __block_descriptor_tmp.479
+- __block_descriptor_tmp.482
+- __block_descriptor_tmp.501
+- __block_descriptor_tmp.504
+- __block_descriptor_tmp.507
+- __block_descriptor_tmp.510
+- __block_descriptor_tmp.519
+- __block_descriptor_tmp.522
+- __block_descriptor_tmp.525
+- __block_descriptor_tmp.532
+- __block_descriptor_tmp.535
+- __block_descriptor_tmp.538
+- __block_descriptor_tmp.543
+- __block_descriptor_tmp.546
+- __block_descriptor_tmp.549
+- __block_descriptor_tmp.55
+- __block_descriptor_tmp.552
+- __block_descriptor_tmp.554
+- __block_descriptor_tmp.557
+- __block_descriptor_tmp.560
+- __block_descriptor_tmp.563
+- __block_descriptor_tmp.570
+- __block_descriptor_tmp.573
+- __block_descriptor_tmp.58
+- __block_descriptor_tmp.583
+- __block_descriptor_tmp.586
+- __block_descriptor_tmp.591
+- __block_descriptor_tmp.594
+- __block_descriptor_tmp.601
+- __block_descriptor_tmp.606
+- __block_descriptor_tmp.609
+- __block_descriptor_tmp.614
+- __block_descriptor_tmp.617
+- __block_descriptor_tmp.626
+- __block_descriptor_tmp.629
+- __block_descriptor_tmp.66
+- __block_descriptor_tmp.660
+- __block_descriptor_tmp.674
+- __block_descriptor_tmp.677
+- __block_descriptor_tmp.684
+- __block_descriptor_tmp.685
+- __block_descriptor_tmp.691
+- __block_descriptor_tmp.694
+- __block_descriptor_tmp.699
+- __block_descriptor_tmp.70
+- __block_descriptor_tmp.702
+- __block_descriptor_tmp.96
+- __block_descriptor_tmp.99
+- __block_literal_global.109
+- __block_literal_global.127
+- __block_literal_global.164
+- __block_literal_global.197
+- __block_literal_global.218
+- __block_literal_global.270
+- __block_literal_global.317
+- __block_literal_global.359
+- __block_literal_global.362
+- __block_literal_global.556
+- __block_literal_global.57
+- __block_literal_global.60
+- __block_literal_global.676
+- __block_literal_global.679
+
+```

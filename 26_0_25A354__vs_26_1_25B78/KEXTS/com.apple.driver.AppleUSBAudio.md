@@ -1,0 +1,47 @@
+## com.apple.driver.AppleUSBAudio
+
+> `com.apple.driver.AppleUSBAudio`
+
+```diff
+
+-802.57.0.0.0
++810.17.0.0.0
+   __TEXT.__cstring: 0x2a06
+   __TEXT.__const: 0x6b0
+-  __TEXT_EXEC.__text: 0x6aef8
++  __TEXT_EXEC.__text: 0x6af0c
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0xc4
+   __DATA.__common: 0x498
+
+   __DATA_CONST.__const: 0x9bf0
+   __DATA_CONST.__kalloc_type: 0x8c0
+   __DATA_CONST.__kalloc_var: 0x960
+-  UUID: A89A0758-43CF-3472-BD4B-5CAE8E611178
+-  Functions: 1230
+-  Symbols:   2188
++  UUID: 7AA1F14E-A41D-35B3-9110-A653EB4818CA
++  Functions: 1229
++  Symbols:   2187
+   CStrings:  0
+ 
+Symbols:
++ __ZZN19AppleUSBAudioEngine14completionShimEP21pluginCompletionParamijE21kalloc_type_view_2421
++ __ZZN19AppleUSBAudioEngine19pluginDeviceRequestEP15IOUSBDevRequestP15IOUSBCompletionE21kalloc_type_view_2458
++ __ZZN19AppleUSBAudioStream14completionShimEP21pluginCompletionParamijE21kalloc_type_view_6298
++ __ZZN19AppleUSBAudioStream19pluginDeviceRequestEP15IOUSBDevRequestP15IOUSBCompletionE21kalloc_type_view_6335
++ __ZZN19AppleUSBAudioStream20configureAudioStreamE18_IOAudioSampleRateE21kalloc_type_view_3460
++ __ZZN19AppleUSBAudioStream20configureAudioStreamE18_IOAudioSampleRateE21kalloc_type_view_3467
++ __ZZN19AppleUSBAudioStream20configureAudioStreamE18_IOAudioSampleRateE21kalloc_type_view_3470
++ __ZZN19AppleUSBAudioStream26initPacketSizeHistoryArrayEjjjE21kalloc_type_view_6115
+- __ZN29AppleUSBAudioControlInterface27USBStreamSupportsSecureMuteEh
+- __ZZN19AppleUSBAudioEngine14completionShimEP21pluginCompletionParamijE21kalloc_type_view_2418
+- __ZZN19AppleUSBAudioEngine19pluginDeviceRequestEP15IOUSBDevRequestP15IOUSBCompletionE21kalloc_type_view_2455
+- __ZZN19AppleUSBAudioStream14completionShimEP21pluginCompletionParamijE21kalloc_type_view_6282
+- __ZZN19AppleUSBAudioStream19pluginDeviceRequestEP15IOUSBDevRequestP15IOUSBCompletionE21kalloc_type_view_6319
+- __ZZN19AppleUSBAudioStream20configureAudioStreamE18_IOAudioSampleRateE21kalloc_type_view_3444
+- __ZZN19AppleUSBAudioStream20configureAudioStreamE18_IOAudioSampleRateE21kalloc_type_view_3451
+- __ZZN19AppleUSBAudioStream20configureAudioStreamE18_IOAudioSampleRateE21kalloc_type_view_3454
+- __ZZN19AppleUSBAudioStream26initPacketSizeHistoryArrayEjjjE21kalloc_type_view_6099
+
+```

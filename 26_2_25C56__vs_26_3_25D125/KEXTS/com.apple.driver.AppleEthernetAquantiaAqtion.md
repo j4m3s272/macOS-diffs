@@ -1,0 +1,53 @@
+## com.apple.driver.AppleEthernetAquantiaAqtion
+
+> `com.apple.driver.AppleEthernetAquantiaAqtion`
+
+```diff
+
+-249.0.0.0.0
+-  __TEXT.__cstring: 0x6019
++249.80.3.0.0
++  __TEXT.__cstring: 0x604e
+   __TEXT.__os_log: 0xa6f
+   __TEXT.__const: 0x420
+-  __TEXT_EXEC.__text: 0x2a054
++  __TEXT_EXEC.__text: 0x2a304
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0xc8
+   __DATA.__common: 0x1f0
+
+   __DATA_CONST.__const: 0x8b10
+   __DATA_CONST.__kalloc_type: 0x680
+   __DATA_CONST.__kalloc_var: 0x280
+-  UUID: 932BECBC-12E5-338B-9DCD-60EA5D9D2D73
++  UUID: 3A8E9539-9E89-38A7-B263-DA53742F4DBB
+   Functions: 618
+   Symbols:   1620
+   CStrings:  0
+Symbols:
++ __ZZN27AppleEthernetAquantiaAqtion13alloc_rx_ringEjE21kalloc_type_view_3697
++ __ZZN27AppleEthernetAquantiaAqtion13alloc_tx_ringEjE21kalloc_type_view_3308
++ __ZZN27AppleEthernetAquantiaAqtion13freeAvbPacketEPvjE21kalloc_type_view_6044
++ __ZZN27AppleEthernetAquantiaAqtion13freePtpPacketEPN20IOEthernetController19IOEthernetAVBPacketEE21kalloc_type_view_6120
++ __ZZN27AppleEthernetAquantiaAqtion14allocAvbPacketEjE21kalloc_type_view_5989
++ __ZZN27AppleEthernetAquantiaAqtion14allocPtpPacketEjE21kalloc_type_view_6086
++ __ZZN27AppleEthernetAquantiaAqtion14alloc_rx_ringsEvE21kalloc_type_view_3503
++ __ZZN27AppleEthernetAquantiaAqtion14alloc_tx_ringsEvE21kalloc_type_view_3158
++ __ZZN27AppleEthernetAquantiaAqtion15destroy_rx_ringEjE21kalloc_type_view_3870
++ __ZZN27AppleEthernetAquantiaAqtion15destroy_tx_ringEjE21kalloc_type_view_3469
++ __ZZN27AppleEthernetAquantiaAqtion16destroy_rx_ringsEvE21kalloc_type_view_3554
++ __ZZN27AppleEthernetAquantiaAqtion16destroy_tx_ringsEvE21kalloc_type_view_3208
+- __ZZN27AppleEthernetAquantiaAqtion13alloc_rx_ringEjE21kalloc_type_view_3696
+- __ZZN27AppleEthernetAquantiaAqtion13alloc_tx_ringEjE21kalloc_type_view_3307
+- __ZZN27AppleEthernetAquantiaAqtion13freeAvbPacketEPvjE21kalloc_type_view_5984
+- __ZZN27AppleEthernetAquantiaAqtion13freePtpPacketEPN20IOEthernetController19IOEthernetAVBPacketEE21kalloc_type_view_6060
+- __ZZN27AppleEthernetAquantiaAqtion14allocAvbPacketEjE21kalloc_type_view_5929
+- __ZZN27AppleEthernetAquantiaAqtion14allocPtpPacketEjE21kalloc_type_view_6026
+- __ZZN27AppleEthernetAquantiaAqtion14alloc_rx_ringsEvE21kalloc_type_view_3502
+- __ZZN27AppleEthernetAquantiaAqtion14alloc_tx_ringsEvE21kalloc_type_view_3157
+- __ZZN27AppleEthernetAquantiaAqtion15destroy_rx_ringEjE21kalloc_type_view_3869
+- __ZZN27AppleEthernetAquantiaAqtion15destroy_tx_ringEjE21kalloc_type_view_3468
+- __ZZN27AppleEthernetAquantiaAqtion16destroy_rx_ringsEvE21kalloc_type_view_3553
+- __ZZN27AppleEthernetAquantiaAqtion16destroy_tx_ringsEvE21kalloc_type_view_3207
+
+```

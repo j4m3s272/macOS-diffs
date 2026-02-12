@@ -1,0 +1,142 @@
+## swift-backtrace
+
+> `/usr/libexec/swift/swift-backtrace`
+
+```diff
+
+-6.2.0.17.15
+-  __TEXT.__text: 0x270fc
++6.2.1.4.7
++  __TEXT.__text: 0x279d8
+   __TEXT.__auth_stubs: 0x1190
+-  __TEXT.__const: 0x57e
++  __TEXT.__const: 0x69e
+   __TEXT.__gcc_except_tab: 0x5dc
+   __TEXT.__swift5_entry: 0x8
+   __TEXT.__cstring: 0x1c2c
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_DarwinFoundation1.dylib
+   - /usr/lib/swift/libswift_DarwinFoundation2.dylib
+-  UUID: 52BCF4A3-9F9C-3CAE-B3D4-30EF06B1661A
++  UUID: 0F298EDE-471A-3A1B-8567-A179B89D395A
+   Functions: 273
+-  Symbols:   1138
++  Symbols:   1174
+   CStrings:  0
+ 
+Symbols:
++ _$s7Runtime12ARM64ContextVSgMR
++ _$s7Runtime12ARM64ContextVSgMd
++ _$s7Runtime13ARM64RegisterO5lower_AC5uppertMR
++ _$s7Runtime13ARM64RegisterO5lower_AC5uppertMd
++ _$s7Runtime13LimitSequenceVyAA9RichFrameOys6UInt64VGAA0E15PointerUnwinderVyAA12ARM64ContextVAA19CachingMemoryReaderCyAA014UncachedRemotelM0VGGGMR
++ _$s7Runtime13LimitSequenceVyAA9RichFrameOys6UInt64VGAA0E15PointerUnwinderVyAA12ARM64ContextVAA19CachingMemoryReaderCyAA014UncachedRemotelM0VGGGMd
++ _$s7Runtime19CachingMemoryReaderCyAA014UncachedRemotecD0VGMR
++ _$s7Runtime19CachingMemoryReaderCyAA014UncachedRemotecD0VGMd
++ _$s7Runtime20FramePointerUnwinderVyAA12ARM64ContextVAA19CachingMemoryReaderCyAA014UncachedRemotehI0VGGMR
++ _$s7Runtime20FramePointerUnwinderVyAA12ARM64ContextVAA19CachingMemoryReaderCyAA014UncachedRemotehI0VGGMd
++ _$s7Runtime21SymbolicatedBacktraceV14SourceLocationVSgMR
++ _$s7Runtime21SymbolicatedBacktraceV14SourceLocationVSgMd
++ _$s7Runtime21SymbolicatedBacktraceVSgMR
++ _$s7Runtime21SymbolicatedBacktraceVSgMd
++ _$s7Runtime8ImageMapVSgMR
++ _$s7Runtime8ImageMapVSgMd
++ _$s7Runtime9BacktraceV5FrameOSgMR
++ _$s7Runtime9BacktraceV5FrameOSgMd
++ _$s7Runtime9BacktraceV6framesQrvpQOy_Qo_8IteratorSTQxMR
++ _$s7Runtime9BacktraceV6framesQrvpQOy_Qo_8IteratorSTQxMd
++ _$s7Runtime9BacktraceV6framesQrvpQOy_Qo_MR
++ _$s7Runtime9BacktraceV6framesQrvpQOy_Qo_Md
++ _$s7Runtime9RichFrameOys6UInt64VGMR
++ _$s7Runtime9RichFrameOys6UInt64VGMd
++ _$sSay7Runtime9BacktraceV20SymbolicationOptionsVGMR
++ _$sSay7Runtime9BacktraceV20SymbolicationOptionsVGMd
++ _$sSay7Runtime9BacktraceV5ImageVGMR
++ _$sSay7Runtime9BacktraceV5ImageVGMd
++ _$sSaySSGMR
++ _$sSaySSGMd
++ _$sSb8inserted_7Runtime9BacktraceV20SymbolicationOptionsV17memberAfterInserttMR
++ _$sSb8inserted_7Runtime9BacktraceV20SymbolicationOptionsV17memberAfterInserttMd
++ _$sSi6offset_29swift_backtrace_macosx_arm64e12TargetThreadV7elementtMR
++ _$sSi6offset_29swift_backtrace_macosx_arm64e12TargetThreadV7elementtMd
++ _$sSi6offset_29swift_backtrace_macosx_arm64e12TargetThreadV7elementtSgMR
++ _$sSi6offset_29swift_backtrace_macosx_arm64e12TargetThreadV7elementtSgMd
++ _$sSny7Runtime13ARM64RegisterOGMR
++ _$sSny7Runtime13ARM64RegisterOGMd
++ _$ss11_SetStorageCySiGMR
++ _$ss11_SetStorageCySiGMd
++ _$ss16IndexingIteratorVy7Runtime8ImageMapVGMR
++ _$ss16IndexingIteratorVy7Runtime8ImageMapVGMd
++ _$ss16IndexingIteratorVySny7Runtime13ARM64RegisterOGGMR
++ _$ss16IndexingIteratorVySny7Runtime13ARM64RegisterOGGMd
++ _$ss17DropFirstSequenceVy7Runtime20FramePointerUnwinderVyAC12ARM64ContextVAC19CachingMemoryReaderCyAC014UncachedRemotekL0VGGGMR
++ _$ss17DropFirstSequenceVy7Runtime20FramePointerUnwinderVyAC12ARM64ContextVAC19CachingMemoryReaderCyAC014UncachedRemotekL0VGGGMd
++ _$ss18_DictionaryStorageCys6UInt64VSays5UInt8VGGMR
++ _$ss18_DictionaryStorageCys6UInt64VSays5UInt8VGGMd
++ _$ss23_ContiguousArrayStorageCy29swift_backtrace_macosx_arm64e12TargetThreadVGMR
++ _$ss23_ContiguousArrayStorageCy29swift_backtrace_macosx_arm64e12TargetThreadVGMd
++ _$ss23_ContiguousArrayStorageCy7Runtime18BacktraceFormatterV8TableRowOGMR
++ _$ss23_ContiguousArrayStorageCy7Runtime18BacktraceFormatterV8TableRowOGMd
++ _$ss23_ContiguousArrayStorageCy7Runtime18BacktraceFormatterV9AlignmentOGMR
++ _$ss23_ContiguousArrayStorageCy7Runtime18BacktraceFormatterV9AlignmentOGMd
++ _$ss23_ContiguousArrayStorageCy7Runtime9BacktraceV20SymbolicationOptionsVGMR
++ _$ss23_ContiguousArrayStorageCy7Runtime9BacktraceV20SymbolicationOptionsVGMd
++ _$ss23_ContiguousArrayStorageCy7Runtime9BacktraceV5ImageVGMR
++ _$ss23_ContiguousArrayStorageCy7Runtime9BacktraceV5ImageVGMd
++ _$ss23_ContiguousArrayStorageCySSGMR
++ _$ss23_ContiguousArrayStorageCySSGMd
++ _$ss23_ContiguousArrayStorageCySiGMR
++ _$ss23_ContiguousArrayStorageCySiGMd
++ _$ss23_ContiguousArrayStorageCySnySiGGMR
++ _$ss23_ContiguousArrayStorageCySnySiGGMd
++ _$ss23_ContiguousArrayStorageCySpys4Int8VGSgGMR
++ _$ss23_ContiguousArrayStorageCySpys4Int8VGSgGMd
++ _$ss23_ContiguousArrayStorageCySsGMR
++ _$ss23_ContiguousArrayStorageCySsGMd
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMR
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMd
++ _$ss23_ContiguousArrayStorageCyypGMR
++ _$ss23_ContiguousArrayStorageCyypGMd
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
+- _$s7Runtime12ARM64ContextVSgMD
+- _$s7Runtime13ARM64RegisterO5lower_AC5uppertMD
+- _$s7Runtime13LimitSequenceVyAA9RichFrameOys6UInt64VGAA0E15PointerUnwinderVyAA12ARM64ContextVAA19CachingMemoryReaderCyAA014UncachedRemotelM0VGGGMD
+- _$s7Runtime19CachingMemoryReaderCyAA014UncachedRemotecD0VGMD
+- _$s7Runtime20FramePointerUnwinderVyAA12ARM64ContextVAA19CachingMemoryReaderCyAA014UncachedRemotehI0VGGMD
+- _$s7Runtime21SymbolicatedBacktraceV14SourceLocationVSgMD
+- _$s7Runtime21SymbolicatedBacktraceVSgMD
+- _$s7Runtime8ImageMapVSgMD
+- _$s7Runtime9BacktraceV5FrameOSgMD
+- _$s7Runtime9BacktraceV6framesQrvpQOy_Qo_8IteratorSTQxMD
+- _$s7Runtime9BacktraceV6framesQrvpQOy_Qo_MD
+- _$s7Runtime9RichFrameOys6UInt64VGMD
+- _$sSay7Runtime9BacktraceV20SymbolicationOptionsVGMD
+- _$sSay7Runtime9BacktraceV5ImageVGMD
+- _$sSaySSGMD
+- _$sSb8inserted_7Runtime9BacktraceV20SymbolicationOptionsV17memberAfterInserttMD
+- _$sSi6offset_29swift_backtrace_macosx_arm64e12TargetThreadV7elementtMD
+- _$sSi6offset_29swift_backtrace_macosx_arm64e12TargetThreadV7elementtSgMD
+- _$sSny7Runtime13ARM64RegisterOGMD
+- _$ss11_SetStorageCySiGMD
+- _$ss16IndexingIteratorVy7Runtime8ImageMapVGMD
+- _$ss16IndexingIteratorVySny7Runtime13ARM64RegisterOGGMD
+- _$ss17DropFirstSequenceVy7Runtime20FramePointerUnwinderVyAC12ARM64ContextVAC19CachingMemoryReaderCyAC014UncachedRemotekL0VGGGMD
+- _$ss18_DictionaryStorageCys6UInt64VSays5UInt8VGGMD
+- _$ss23_ContiguousArrayStorageCy29swift_backtrace_macosx_arm64e12TargetThreadVGMD
+- _$ss23_ContiguousArrayStorageCy7Runtime18BacktraceFormatterV8TableRowOGMD
+- _$ss23_ContiguousArrayStorageCy7Runtime18BacktraceFormatterV9AlignmentOGMD
+- _$ss23_ContiguousArrayStorageCy7Runtime9BacktraceV20SymbolicationOptionsVGMD
+- _$ss23_ContiguousArrayStorageCy7Runtime9BacktraceV5ImageVGMD
+- _$ss23_ContiguousArrayStorageCySSGMD
+- _$ss23_ContiguousArrayStorageCySiGMD
+- _$ss23_ContiguousArrayStorageCySnySiGGMD
+- _$ss23_ContiguousArrayStorageCySpys4Int8VGSgGMD
+- _$ss23_ContiguousArrayStorageCySsGMD
+- _$ss23_ContiguousArrayStorageCys5UInt8VGMD
+- _$ss23_ContiguousArrayStorageCyypGMD
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+
+```

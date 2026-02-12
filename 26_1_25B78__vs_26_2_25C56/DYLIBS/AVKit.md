@@ -1,0 +1,657 @@
+## AVKit
+
+> `/System/iOSSupport/System/Library/Frameworks/AVKit.framework/Versions/A/AVKit`
+
+```diff
+
+-1300.10.5.3.0
+-  __TEXT.__text: 0x1388bc
+-  __TEXT.__auth_stubs: 0x16b0
+-  __TEXT.__objc_methlist: 0x17884
++1305.4.1.0.0
++  __TEXT.__text: 0x1389e0
++  __TEXT.__auth_stubs: 0x16c0
++  __TEXT.__objc_methlist: 0x1789c
+   __TEXT.__dlopen_cstrs: 0x58
+-  __TEXT.__const: 0x1070
++  __TEXT.__const: 0x1080
+   __TEXT.__constg_swiftt: 0x3fc
+   __TEXT.__swift5_typeref: 0x55a
+   __TEXT.__swift5_builtin: 0x50
+
+   __TEXT.__swift5_capture: 0x80
+   __TEXT.__swift_as_entry: 0xc
+   __TEXT.__swift_as_ret: 0x10
+-  __TEXT.__gcc_except_tab: 0x3850
++  __TEXT.__gcc_except_tab: 0x385c
+   __TEXT.__oslogstring: 0x4913
+   __TEXT.__ustring: 0x3c
+-  __TEXT.__unwind_info: 0x50c8
++  __TEXT.__unwind_info: 0x50c0
+   __TEXT.__eh_frame: 0x3f8
+-  __TEXT.__objc_classname: 0x2fb0
+-  __TEXT.__objc_methname: 0x39e29
++  __TEXT.__objc_classname: 0x2fb1
++  __TEXT.__objc_methname: 0x39ed6
+   __TEXT.__objc_methtype: 0x8515
+-  __TEXT.__objc_stubs: 0x20160
++  __TEXT.__objc_stubs: 0x201c0
+   __DATA_CONST.__got: 0xd88
+   __DATA_CONST.__const: 0x2470
+   __DATA_CONST.__objc_classlist: 0x7b8
+   __DATA_CONST.__objc_catlist: 0xd0
+   __DATA_CONST.__objc_protolist: 0x400
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x9db0
++  __DATA_CONST.__objc_selrefs: 0x9dc8
+   __DATA_CONST.__objc_protorefs: 0x60
+   __DATA_CONST.__objc_superrefs: 0x630
+   __DATA_CONST.__objc_arraydata: 0x1d8
+-  __AUTH_CONST.__auth_got: 0xb68
++  __AUTH_CONST.__auth_got: 0xb70
+   __AUTH_CONST.__auth_ptr: 0x2e8
+   __AUTH_CONST.__const: 0x25b8
+   __AUTH_CONST.__cfstring: 0x5560
+-  __AUTH_CONST.__objc_const: 0x2ae00
++  __AUTH_CONST.__objc_const: 0x2ae20
+   __AUTH_CONST.__objc_intobj: 0x468
+   __AUTH_CONST.__objc_arrayobj: 0x180
+   __AUTH_CONST.__objc_doubleobj: 0x210
+   __AUTH.__objc_data: 0x4110
+   __AUTH.__data: 0x1e0
+-  __DATA.__objc_ivar: 0x269c
++  __DATA.__objc_ivar: 0x26a0
+   __DATA.__data: 0x3140
+   __DATA.__bss: 0xc48
+   __DATA.__common: 0x10
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: A89251D5-4873-3C9B-8633-80A8B7317DE8
+-  Functions: 8435
+-  Symbols:   19031
++  UUID: 793BAF08-3F52-3097-ABA3-B1D8A0039074
++  Functions: 8436
++  Symbols:   19037
+   CStrings:  0
+ 
+Symbols:
++ -[AVPlayerViewController _addObserversOnControlsViewController]
++ -[AVPlayerViewController _stopObserversOnControlsViewController]
++ AVDefaultHitRectInsets.18012
++ GCC_except_table1170
++ GCC_except_table1174
++ GCC_except_table1176
++ GCC_except_table1183
++ GCC_except_table1190
++ GCC_except_table1192
++ GCC_except_table1195
++ GCC_except_table1197
++ GCC_except_table1223
++ GCC_except_table1238
++ GCC_except_table1258
++ GCC_except_table1282
++ GCC_except_table1288
++ GCC_except_table1293
++ GCC_except_table1296
++ GCC_except_table1311
++ GCC_except_table1604
++ GCC_except_table1607
++ GCC_except_table1643
++ GCC_except_table1693
++ GCC_except_table1772
++ GCC_except_table1781
++ GCC_except_table1823
++ GCC_except_table1828
++ GCC_except_table1841
++ GCC_except_table1901
++ GCC_except_table2023
++ GCC_except_table2211
++ GCC_except_table2218
++ GCC_except_table2221
++ GCC_except_table2252
++ GCC_except_table2349
++ GCC_except_table2372
++ GCC_except_table2444
++ GCC_except_table2595
++ GCC_except_table2729
++ GCC_except_table2903
++ GCC_except_table2925
++ GCC_except_table3099
++ GCC_except_table3102
++ GCC_except_table3107
++ GCC_except_table3109
++ GCC_except_table3113
++ GCC_except_table3135
++ GCC_except_table3141
++ GCC_except_table3145
++ GCC_except_table3151
++ GCC_except_table3159
++ GCC_except_table3172
++ GCC_except_table3184
++ GCC_except_table3213
++ GCC_except_table3222
++ GCC_except_table3227
++ GCC_except_table3261
++ GCC_except_table3273
++ GCC_except_table3301
++ GCC_except_table3307
++ GCC_except_table3322
++ GCC_except_table3385
++ GCC_except_table3408
++ GCC_except_table3452
++ GCC_except_table3478
++ GCC_except_table3532
++ GCC_except_table3607
++ GCC_except_table3692
++ GCC_except_table3753
++ GCC_except_table3763
++ GCC_except_table3786
++ GCC_except_table3861
++ GCC_except_table3881
++ GCC_except_table4068
++ GCC_except_table4181
++ GCC_except_table4342
++ GCC_except_table4698
++ GCC_except_table4704
++ GCC_except_table4708
++ GCC_except_table4712
++ GCC_except_table4724
++ GCC_except_table4745
++ GCC_except_table4754
++ GCC_except_table4756
++ GCC_except_table4814
++ GCC_except_table4866
++ GCC_except_table5144
++ GCC_except_table5154
++ GCC_except_table5254
++ GCC_except_table5314
++ GCC_except_table5345
++ GCC_except_table5348
++ GCC_except_table5354
++ GCC_except_table5359
++ GCC_except_table5399
++ GCC_except_table5478
++ GCC_except_table5664
++ GCC_except_table5673
++ GCC_except_table5689
++ GCC_except_table5707
++ GCC_except_table5709
++ GCC_except_table5720
++ GCC_except_table5764
++ GCC_except_table5813
++ GCC_except_table5828
++ GCC_except_table5966
++ GCC_except_table5986
++ GCC_except_table6052
++ GCC_except_table6162
++ GCC_except_table6169
++ GCC_except_table6278
++ GCC_except_table6299
++ GCC_except_table6301
++ GCC_except_table6408
++ GCC_except_table6518
++ GCC_except_table6622
++ GCC_except_table6701
++ GCC_except_table6705
++ GCC_except_table6717
++ GCC_except_table6821
++ GCC_except_table6824
++ GCC_except_table6827
++ GCC_except_table6829
++ GCC_except_table6961
++ GCC_except_table7024
++ GCC_except_table7054
++ GCC_except_table7057
++ GCC_except_table7071
++ GCC_except_table7094
++ GCC_except_table7155
++ GCC_except_table7284
++ GCC_except_table7286
++ GCC_except_table7300
++ GCC_except_table7509
++ GCC_except_table7515
++ GCC_except_table7651
++ GCC_except_table7673
++ GCC_except_table7797
++ GCC_except_table7804
++ GCC_except_table7815
++ GCC_except_table7999
++ GCC_except_table8015
++ GCC_except_table8019
++ GCC_except_table8026
++ GCC_except_table8062
++ GCC_except_table8084
++ GCC_except_table8138
++ OBJC_IVAR_$_AVPlayerViewController._controlsViewControllerTemporarilyVisibleObservationToken
++ _CGSizeNearlyEqualToSizeWithTolerance
++ _CommonInit.15984
++ __Block_byref_object_copy_.25309
++ __Block_byref_object_copy_.5224
++ __Block_byref_object_copy_.9080
++ __Block_byref_object_dispose_.25310
++ __Block_byref_object_dispose_.5225
++ __Block_byref_object_dispose_.9081
++ ___63-[AVPlayerViewController _addObserversOnControlsViewController]_block_invoke
++ __block_literal_global.10.5032
++ __block_literal_global.10117
++ __block_literal_global.102.2561
++ __block_literal_global.10446
++ __block_literal_global.10656
++ __block_literal_global.107
++ __block_literal_global.10767
++ __block_literal_global.109.2563
++ __block_literal_global.10937
++ __block_literal_global.112.13065
++ __block_literal_global.114.13058
++ __block_literal_global.115.5214
++ __block_literal_global.116.13059
++ __block_literal_global.120.9166
++ __block_literal_global.125
++ __block_literal_global.12571
++ __block_literal_global.12772
++ __block_literal_global.13.25743
++ __block_literal_global.13.5033
++ __block_literal_global.130
++ __block_literal_global.13138
++ __block_literal_global.135
++ __block_literal_global.13696
++ __block_literal_global.14.24115
++ __block_literal_global.140
++ __block_literal_global.142.27170
++ __block_literal_global.145
++ __block_literal_global.14709
++ __block_literal_global.150
++ __block_literal_global.152.19164
++ __block_literal_global.155
++ __block_literal_global.15588
++ __block_literal_global.157.2565
++ __block_literal_global.15807
++ __block_literal_global.15991
++ __block_literal_global.16.10938
++ __block_literal_global.16.15805
++ __block_literal_global.16.22570
++ __block_literal_global.16.5034
++ __block_literal_global.162.2567
++ __block_literal_global.167
++ __block_literal_global.172
++ __block_literal_global.17203
++ __block_literal_global.177
++ __block_literal_global.17717
++ __block_literal_global.18007
++ __block_literal_global.182
++ __block_literal_global.187
++ __block_literal_global.19.5035
++ __block_literal_global.192
++ __block_literal_global.19210
++ __block_literal_global.19606
++ __block_literal_global.19727
++ __block_literal_global.201
++ __block_literal_global.206
++ __block_literal_global.20661
++ __block_literal_global.207.19173
++ __block_literal_global.20957
++ __block_literal_global.211
++ __block_literal_global.212.13668
++ __block_literal_global.212.17165
++ __block_literal_global.213
++ __block_literal_global.21390
++ __block_literal_global.215
++ __block_literal_global.21938
++ __block_literal_global.22123
++ __block_literal_global.22299
++ __block_literal_global.225
++ __block_literal_global.22585
++ __block_literal_global.230
++ __block_literal_global.232
++ __block_literal_global.23343
++ __block_literal_global.23749
++ __block_literal_global.23860
++ __block_literal_global.24.15798
++ __block_literal_global.24.5036
++ __block_literal_global.24113
++ __block_literal_global.246
++ __block_literal_global.24926
++ __block_literal_global.25.25498
++ __block_literal_global.251
++ __block_literal_global.25311
++ __block_literal_global.25510
++ __block_literal_global.2559
++ __block_literal_global.256
++ __block_literal_global.25731
++ __block_literal_global.25814
++ __block_literal_global.261
++ __block_literal_global.27.22573
++ __block_literal_global.27.25517
++ __block_literal_global.27.5037
++ __block_literal_global.27169
++ __block_literal_global.27461
++ __block_literal_global.29.17205
++ __block_literal_global.3279
++ __block_literal_global.337.17070
++ __block_literal_global.339.17071
++ __block_literal_global.347.17073
++ __block_literal_global.3615
++ __block_literal_global.3877
++ __block_literal_global.39.6090
++ __block_literal_global.398.17236
++ __block_literal_global.45.19608
++ __block_literal_global.45.23345
++ __block_literal_global.4552
++ __block_literal_global.4619
++ __block_literal_global.4818
++ __block_literal_global.50.19610
++ __block_literal_global.5031
++ __block_literal_global.52.13140
++ __block_literal_global.52.15940
++ __block_literal_global.520
++ __block_literal_global.5216
++ __block_literal_global.528
++ __block_literal_global.545
++ __block_literal_global.56.10103
++ __block_literal_global.56.15941
++ __block_literal_global.5645
++ __block_literal_global.6089
++ __block_literal_global.6813
++ __block_literal_global.7181
++ __block_literal_global.7898
++ __block_literal_global.8034
++ __block_literal_global.8413
++ __block_literal_global.9187
++ __block_literal_global.9441
++ __block_literal_global.95
++ __block_literal_global.9823
++ __block_literal_global.9899
++ _imageNameForMicaPackageState.imageNamesForStates.22300
++ _imageNameForMicaPackageState.onceToken.22298
++ _objc_msgSend$_addObserversOnControlsViewController
++ _objc_msgSend$_stopObserversOnControlsViewController
++ _objc_msgSend$cornerPanGestureForContentTabsEnabled
+- -[AVMobileGlassControlsViewController _isLandscape]
+- AVDefaultHitRectInsets.18039
+- GCC_except_table1171
+- GCC_except_table1175
+- GCC_except_table1177
+- GCC_except_table1184
+- GCC_except_table1191
+- GCC_except_table1193
+- GCC_except_table1196
+- GCC_except_table1198
+- GCC_except_table1224
+- GCC_except_table1239
+- GCC_except_table1259
+- GCC_except_table1283
+- GCC_except_table1289
+- GCC_except_table1294
+- GCC_except_table1299
+- GCC_except_table1312
+- GCC_except_table1605
+- GCC_except_table1608
+- GCC_except_table1644
+- GCC_except_table1694
+- GCC_except_table1774
+- GCC_except_table1782
+- GCC_except_table1824
+- GCC_except_table1829
+- GCC_except_table1842
+- GCC_except_table1902
+- GCC_except_table2024
+- GCC_except_table2212
+- GCC_except_table2219
+- GCC_except_table2222
+- GCC_except_table2254
+- GCC_except_table2350
+- GCC_except_table2373
+- GCC_except_table2445
+- GCC_except_table2596
+- GCC_except_table2730
+- GCC_except_table2904
+- GCC_except_table2926
+- GCC_except_table3100
+- GCC_except_table3103
+- GCC_except_table3108
+- GCC_except_table3110
+- GCC_except_table3114
+- GCC_except_table3136
+- GCC_except_table3142
+- GCC_except_table3148
+- GCC_except_table3152
+- GCC_except_table3160
+- GCC_except_table3173
+- GCC_except_table3185
+- GCC_except_table3214
+- GCC_except_table3223
+- GCC_except_table3228
+- GCC_except_table3262
+- GCC_except_table3274
+- GCC_except_table3302
+- GCC_except_table3308
+- GCC_except_table3323
+- GCC_except_table3384
+- GCC_except_table3407
+- GCC_except_table3450
+- GCC_except_table3477
+- GCC_except_table3531
+- GCC_except_table3605
+- GCC_except_table3691
+- GCC_except_table3752
+- GCC_except_table3762
+- GCC_except_table3785
+- GCC_except_table3860
+- GCC_except_table3880
+- GCC_except_table4067
+- GCC_except_table4180
+- GCC_except_table4341
+- GCC_except_table4697
+- GCC_except_table4703
+- GCC_except_table4707
+- GCC_except_table4711
+- GCC_except_table4723
+- GCC_except_table4744
+- GCC_except_table4753
+- GCC_except_table4755
+- GCC_except_table4813
+- GCC_except_table4865
+- GCC_except_table5141
+- GCC_except_table5153
+- GCC_except_table5253
+- GCC_except_table5313
+- GCC_except_table5344
+- GCC_except_table5347
+- GCC_except_table5353
+- GCC_except_table5358
+- GCC_except_table5398
+- GCC_except_table5477
+- GCC_except_table5663
+- GCC_except_table5672
+- GCC_except_table5688
+- GCC_except_table5706
+- GCC_except_table5708
+- GCC_except_table5719
+- GCC_except_table5763
+- GCC_except_table5812
+- GCC_except_table5827
+- GCC_except_table5965
+- GCC_except_table5985
+- GCC_except_table6051
+- GCC_except_table6161
+- GCC_except_table6168
+- GCC_except_table6277
+- GCC_except_table6298
+- GCC_except_table6300
+- GCC_except_table6407
+- GCC_except_table6517
+- GCC_except_table6621
+- GCC_except_table6700
+- GCC_except_table6704
+- GCC_except_table6716
+- GCC_except_table6820
+- GCC_except_table6823
+- GCC_except_table6826
+- GCC_except_table6828
+- GCC_except_table6960
+- GCC_except_table7023
+- GCC_except_table7052
+- GCC_except_table7056
+- GCC_except_table7070
+- GCC_except_table7093
+- GCC_except_table7154
+- GCC_except_table7283
+- GCC_except_table7285
+- GCC_except_table7299
+- GCC_except_table7508
+- GCC_except_table7514
+- GCC_except_table7650
+- GCC_except_table7672
+- GCC_except_table7796
+- GCC_except_table7803
+- GCC_except_table7814
+- GCC_except_table7998
+- GCC_except_table8013
+- GCC_except_table8018
+- GCC_except_table8025
+- GCC_except_table8061
+- GCC_except_table8083
+- GCC_except_table8137
+- _CommonInit.16008
+- __Block_byref_object_copy_.25323
+- __Block_byref_object_copy_.5247
+- __Block_byref_object_copy_.9108
+- __Block_byref_object_dispose_.25324
+- __Block_byref_object_dispose_.5248
+- __Block_byref_object_dispose_.9109
+- ___39-[AVPlayerViewController _addObservers]_block_invoke_21
+- __block_literal_global.10.5053
+- __block_literal_global.101
+- __block_literal_global.10145
+- __block_literal_global.10473
+- __block_literal_global.106
+- __block_literal_global.10680
+- __block_literal_global.10791
+- __block_literal_global.108
+- __block_literal_global.10961
+- __block_literal_global.112.13089
+- __block_literal_global.114.13082
+- __block_literal_global.114.2582
+- __block_literal_global.116.13083
+- __block_literal_global.119
+- __block_literal_global.124
+- __block_literal_global.12595
+- __block_literal_global.12796
+- __block_literal_global.129.19222
+- __block_literal_global.13.25757
+- __block_literal_global.13.5054
+- __block_literal_global.13161
+- __block_literal_global.134
+- __block_literal_global.13713
+- __block_literal_global.139.19220
+- __block_literal_global.14.24129
+- __block_literal_global.142.27184
+- __block_literal_global.144
+- __block_literal_global.14733
+- __block_literal_global.149.19193
+- __block_literal_global.152.19188
+- __block_literal_global.154
+- __block_literal_global.156
+- __block_literal_global.15612
+- __block_literal_global.15831
+- __block_literal_global.16.10962
+- __block_literal_global.16.15829
+- __block_literal_global.16.22585
+- __block_literal_global.16.5055
+- __block_literal_global.16015
+- __block_literal_global.161
+- __block_literal_global.166
+- __block_literal_global.171
+- __block_literal_global.17233
+- __block_literal_global.176
+- __block_literal_global.17744
+- __block_literal_global.18034
+- __block_literal_global.181
+- __block_literal_global.186
+- __block_literal_global.19.5056
+- __block_literal_global.191
+- __block_literal_global.19225
+- __block_literal_global.19621
+- __block_literal_global.19742
+- __block_literal_global.200
+- __block_literal_global.205
+- __block_literal_global.20676
+- __block_literal_global.207.19199
+- __block_literal_global.20972
+- __block_literal_global.210
+- __block_literal_global.212.13685
+- __block_literal_global.212.17195
+- __block_literal_global.212.2585
+- __block_literal_global.214
+- __block_literal_global.21405
+- __block_literal_global.21953
+- __block_literal_global.22138
+- __block_literal_global.22314
+- __block_literal_global.224
+- __block_literal_global.22600
+- __block_literal_global.229.2552
+- __block_literal_global.231
+- __block_literal_global.23357
+- __block_literal_global.23763
+- __block_literal_global.23874
+- __block_literal_global.24.15822
+- __block_literal_global.24.5057
+- __block_literal_global.24127
+- __block_literal_global.245
+- __block_literal_global.24940
+- __block_literal_global.25.25512
+- __block_literal_global.250.2554
+- __block_literal_global.25325
+- __block_literal_global.255.2556
+- __block_literal_global.25524
+- __block_literal_global.25745
+- __block_literal_global.2578
+- __block_literal_global.25828
+- __block_literal_global.260.2558
+- __block_literal_global.27.22588
+- __block_literal_global.27.25531
+- __block_literal_global.27.5058
+- __block_literal_global.27183
+- __block_literal_global.27472
+- __block_literal_global.29.17235
+- __block_literal_global.3297
+- __block_literal_global.337.17094
+- __block_literal_global.339.17095
+- __block_literal_global.347.17097
+- __block_literal_global.3633
+- __block_literal_global.3895
+- __block_literal_global.39.6113
+- __block_literal_global.398.17266
+- __block_literal_global.45.19623
+- __block_literal_global.45.23359
+- __block_literal_global.4570
+- __block_literal_global.4637
+- __block_literal_global.4836
+- __block_literal_global.50.19625
+- __block_literal_global.5052
+- __block_literal_global.52.13163
+- __block_literal_global.52.15964
+- __block_literal_global.523
+- __block_literal_global.5239
+- __block_literal_global.525
+- __block_literal_global.548
+- __block_literal_global.56.10131
+- __block_literal_global.56.15965
+- __block_literal_global.5668
+- __block_literal_global.6112
+- __block_literal_global.6836
+- __block_literal_global.7204
+- __block_literal_global.7921
+- __block_literal_global.8057
+- __block_literal_global.8436
+- __block_literal_global.9212
+- __block_literal_global.94
+- __block_literal_global.9469
+- __block_literal_global.9850
+- __block_literal_global.9926
+- _imageNameForMicaPackageState.imageNamesForStates.22315
+- _imageNameForMicaPackageState.onceToken.22313
+
+```

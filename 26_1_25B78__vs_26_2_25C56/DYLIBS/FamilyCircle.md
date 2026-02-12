@@ -1,0 +1,450 @@
+## FamilyCircle
+
+> `/System/Library/PrivateFrameworks/FamilyCircle.framework/Versions/A/FamilyCircle`
+
+```diff
+
+-254.125.4.0.0
+-  __TEXT.__text: 0xb0afc
+-  __TEXT.__auth_stubs: 0x22c0
+-  __TEXT.__objc_methlist: 0x3aac
+-  __TEXT.__const: 0x75a8
+-  __TEXT.__oslogstring: 0x40ef
+-  __TEXT.__cstring: 0x6236
+-  __TEXT.__gcc_except_tab: 0x4ec
++254.250.7.0.0
++  __TEXT.__text: 0xcb9bc
++  __TEXT.__auth_stubs: 0x2520
++  __TEXT.__objc_methlist: 0x3ee4
++  __TEXT.__const: 0x8b28
++  __TEXT.__oslogstring: 0x4aaf
++  __TEXT.__cstring: 0x6c76
++  __TEXT.__gcc_except_tab: 0x55c
+   __TEXT.__dlopen_cstrs: 0x10b
+-  __TEXT.__swift5_typeref: 0x22ae
+-  __TEXT.__constg_swiftt: 0x23a8
+-  __TEXT.__swift5_reflstr: 0x1133
+-  __TEXT.__swift5_fieldmd: 0x1904
++  __TEXT.__swift5_typeref: 0x289a
++  __TEXT.__constg_swiftt: 0x2994
++  __TEXT.__swift5_reflstr: 0x139d
++  __TEXT.__swift5_fieldmd: 0x1e1c
+   __TEXT.__swift5_builtin: 0x104
+-  __TEXT.__swift5_assocty: 0x560
+-  __TEXT.__swift5_proto: 0x554
+-  __TEXT.__swift5_types: 0x24c
+-  __TEXT.__swift5_capture: 0x808
+-  __TEXT.__swift_as_entry: 0x18c
+-  __TEXT.__swift_as_ret: 0x1d0
+-  __TEXT.__swift5_protos: 0x58
++  __TEXT.__swift5_assocty: 0x5f0
++  __TEXT.__swift5_proto: 0x688
++  __TEXT.__swift5_types: 0x2d8
++  __TEXT.__swift5_capture: 0x864
++  __TEXT.__swift_as_entry: 0x1d8
++  __TEXT.__swift_as_ret: 0x228
++  __TEXT.__swift5_protos: 0x70
+   __TEXT.__swift5_mpenum: 0x10
+-  __TEXT.__unwind_info: 0x35f0
+-  __TEXT.__eh_frame: 0x4dd0
+-  __TEXT.__objc_classname: 0x949
+-  __TEXT.__objc_methname: 0xa374
+-  __TEXT.__objc_methtype: 0x1759
+-  __TEXT.__objc_stubs: 0x4ac0
+-  __DATA_CONST.__got: 0x9a0
+-  __DATA_CONST.__const: 0xcd8
+-  __DATA_CONST.__objc_classlist: 0x380
++  __TEXT.__unwind_info: 0x3f00
++  __TEXT.__eh_frame: 0x6138
++  __TEXT.__objc_classname: 0x96f
++  __TEXT.__objc_methname: 0xaa18
++  __TEXT.__objc_methtype: 0x1935
++  __TEXT.__objc_stubs: 0x4cc0
++  __DATA_CONST.__got: 0xa58
++  __DATA_CONST.__const: 0xe28
++  __DATA_CONST.__objc_classlist: 0x3c8
+   __DATA_CONST.__objc_catlist: 0x50
+   __DATA_CONST.__objc_protolist: 0xe8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x25a0
++  __DATA_CONST.__objc_selrefs: 0x2700
+   __DATA_CONST.__objc_protorefs: 0x68
+-  __DATA_CONST.__objc_superrefs: 0x170
++  __DATA_CONST.__objc_superrefs: 0x178
+   __DATA_CONST.__objc_arraydata: 0x10
+-  __AUTH_CONST.__auth_got: 0x1170
+-  __AUTH_CONST.__auth_ptr: 0x788
+-  __AUTH_CONST.__const: 0x6538
+-  __AUTH_CONST.__cfstring: 0x3d20
+-  __AUTH_CONST.__objc_const: 0xc1e0
++  __AUTH_CONST.__auth_got: 0x12a0
++  __AUTH_CONST.__auth_ptr: 0x808
++  __AUTH_CONST.__const: 0x7818
++  __AUTH_CONST.__cfstring: 0x3e00
++  __AUTH_CONST.__objc_const: 0xcc30
+   __AUTH_CONST.__objc_dictobj: 0x28
+   __AUTH_CONST.__objc_intobj: 0x150
+-  __AUTH.__objc_data: 0x1368
+-  __AUTH.__data: 0x1240
+-  __DATA.__objc_ivar: 0x418
+-  __DATA.__data: 0x22d0
+-  __DATA.__bss: 0x9dc0
++  __AUTH.__objc_data: 0x15e8
++  __AUTH.__data: 0x16f8
++  __DATA.__objc_ivar: 0x430
++  __DATA.__data: 0x2658
++  __DATA.__bss: 0xc140
+   __DATA.__common: 0x70
+   __DATA_DIRTY.__objc_data: 0x1340
+   __DATA_DIRTY.__data: 0x738
+
+   - /System/Library/PrivateFrameworks/IDS.framework/Versions/A/IDS
+   - /System/Library/PrivateFrameworks/IDSFoundation.framework/Versions/A/IDSFoundation
+   - /System/Library/PrivateFrameworks/InternationalSupport.framework/Versions/A/InternationalSupport
++  - /System/Library/PrivateFrameworks/OSEligibility.framework/Versions/A/OSEligibility
+   - /System/Library/PrivateFrameworks/Rapport.framework/Versions/A/Rapport
+   - /System/Library/PrivateFrameworks/RunningBoardServices.framework/Versions/A/RunningBoardServices
+   - /System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking
++  - /System/Library/PrivateFrameworks/StorageContainersPrivate.framework/Versions/A/StorageContainersPrivate
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libbsm.0.dylib
+   - /usr/lib/libobjc.A.dylib
+
+   - /usr/lib/swift/libswiftOSLog.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftQuartzCore.dylib
++  - /usr/lib/swift/libswiftSystem.dylib
+   - /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: FB66DEBF-5238-3DA4-B06B-FCBC71820422
+-  Functions: 4818
+-  Symbols:   5026
++  UUID: 8EC20039-008D-3E7F-8E72-7B9B171318A8
++  Functions: 5578
++  Symbols:   5332
+   CStrings:  0
+ 
+Symbols:
++ -[FAAgeRangeController fetchDSIDWithCompletionHandler:]
++ -[FAAgeRangeController getAgeVerificationInfoForDSID:completion:]
++ -[FAAgeRangeResponse initWithLowerbound:upperbound:validationLevel:response:parentalControlsInformation:isSharingNewInformation:verificationMethod:]
++ -[FAAgeRangeResponse setVerificationMethod:]
++ -[FAAgeRangeResponse verificationMethod]
++ -[FARemoveFamilyMemberRequest initWithFamilyMemberDSID:connectionProvider:]
++ -[FARequestConfigurator addLocalHeadersToRequest:]
++ -[FASettingAccountRestrictionsRequest setRestrictionsWithAdditionalHeaders:completion:]
++ -[FASettingAccountRestrictionsRequest setRestrictionsWithCompletion:]
++ -[FASettingAccountRestrictionsRequest updateRegulatoryRestrictionsAppliedToSystemWithCompletion:]
++ -[FASettingsPresetConfiguration appAndWebActivity]
++ -[FASettingsPresetConfiguration communicationLimits]
++ -[FASettingsPresetConfiguration communicationSafety]
++ -[FASettingsPresetConfiguration initWithValues:computedProperties:communicationLimits:communicationSafety:appAndWebActivity:screenDistance:strictPolicy:]
++ -[FASettingsPresetConfiguration screenDistance]
++ -[FASettingsPresetConfiguration strictPolicy]
++ -[FASettingsPresetsRequest fetchPresetsWithAdditionalHeaders:completion:]
++ GCC_except_table62
++ GCC_except_table66
++ OBJC_IVAR_$_FAAgeRangeResponse._verificationMethod
++ OBJC_IVAR_$_FASettingsPresetConfiguration._appAndWebActivity
++ OBJC_IVAR_$_FASettingsPresetConfiguration._communicationLimits
++ OBJC_IVAR_$_FASettingsPresetConfiguration._communicationSafety
++ OBJC_IVAR_$_FASettingsPresetConfiguration._screenDistance
++ OBJC_IVAR_$_FASettingsPresetConfiguration._strictPolicy
++ _FASettingsPresetConfigurationKeyAppAndWebActivity
++ _FASettingsPresetConfigurationKeyCommunicationLimits
++ _FASettingsPresetConfigurationKeyCommunicationSafety
++ _FASettingsPresetConfigurationKeyScreenDistance
++ _FASettingsPresetConfigurationKeyStrictPolicy
++ _FAURLEndpointAgeVerificationInfo
++ _OBJC_CLASS_$_FAAppAndWebActivity
++ _OBJC_CLASS_$_FACommunicationLimits
++ _OBJC_CLASS_$_FACommunicationSafety
++ _OBJC_CLASS_$_FARemoveMemberResult
++ _OBJC_CLASS_$_FAScreenDistance
++ _OBJC_CLASS_$_FASettingAccountRestrictionsRequest
++ _OBJC_METACLASS_$_FAAppAndWebActivity
++ _OBJC_METACLASS_$_FACommunicationLimits
++ _OBJC_METACLASS_$_FACommunicationSafety
++ _OBJC_METACLASS_$_FARemoveMemberResult
++ _OBJC_METACLASS_$_FAScreenDistance
++ _OBJC_METACLASS_$_FASettingAccountRestrictionsRequest
++ _PROTOCOLS_FAAppAndWebActivity.26
++ _PROTOCOLS_FACommunicationLimits.18
++ _PROTOCOLS_FACommunicationSafety.22
++ _PROTOCOLS_FAScreenDistance.30
++ __121-[FAAgeRangeController requestAgeRangeWith:userAgeOverride:altDSID:bundleID:appName:attestedAtOverrideInDays:completion:]_block_invoke.77
++ __121-[FAAgeRangeController requestAgeRangeWith:userAgeOverride:altDSID:bundleID:appName:attestedAtOverrideInDays:completion:]_block_invoke.77.cold.1
++ __121-[FAAgeRangeController requestAgeRangeWith:userAgeOverride:altDSID:bundleID:appName:attestedAtOverrideInDays:completion:]_block_invoke.78
++ __121-[FAAgeRangeController requestAgeRangeWith:userAgeOverride:altDSID:bundleID:appName:attestedAtOverrideInDays:completion:]_block_invoke.78.cold.1
++ __54-[FAAgeRangeController fetchAgeWithCompletionHandler:]_block_invoke.70
++ __54-[FAAgeRangeController fetchAgeWithCompletionHandler:]_block_invoke.70.cold.1
++ __54-[FAAgeRangeController fetchAgeWithCompletionHandler:]_block_invoke.71
++ __54-[FAAgeRangeController fetchAgeWithCompletionHandler:]_block_invoke.71.cold.1
++ __55-[FAAgeRangeController fetchDSIDWithCompletionHandler:]_block_invoke.66
++ __55-[FAAgeRangeController fetchDSIDWithCompletionHandler:]_block_invoke.66.cold.1
++ __55-[FAAgeRangeController fetchDSIDWithCompletionHandler:]_block_invoke.67
++ __55-[FAAgeRangeController fetchDSIDWithCompletionHandler:]_block_invoke.67.cold.1
++ __65-[FAAgeRangeController fetchPrivacyVersionForAltDSID:completion:]_block_invoke.72
++ __65-[FAAgeRangeController fetchPrivacyVersionForAltDSID:completion:]_block_invoke.72.cold.1
++ __65-[FAAgeRangeController fetchPrivacyVersionForAltDSID:completion:]_block_invoke.73
++ __65-[FAAgeRangeController fetchPrivacyVersionForAltDSID:completion:]_block_invoke.73.cold.1
++ __65-[FAAgeRangeController getAgeVerificationInfoForDSID:completion:]_block_invoke.84
++ __65-[FAAgeRangeController getAgeVerificationInfoForDSID:completion:]_block_invoke.84.cold.1
++ __65-[FAAgeRangeController getAgeVerificationInfoForDSID:completion:]_block_invoke.85
++ __65-[FAAgeRangeController getAgeVerificationInfoForDSID:completion:]_block_invoke.85.cold.1
++ __65-[FARemoveFamilyMemberRequest startRequestWithCompletionHandler:]_block_invoke.3
++ __87-[FASettingAccountRestrictionsRequest setRestrictionsWithAdditionalHeaders:completion:]_block_invoke.17
++ __CLASS_METHODS_FAAppAndWebActivity
++ __CLASS_METHODS_FACommunicationLimits
++ __CLASS_METHODS_FACommunicationSafety
++ __CLASS_METHODS_FAScreenDistance
++ __CLASS_PROPERTIES_FAAppAndWebActivity
++ __CLASS_PROPERTIES_FACommunicationLimits
++ __CLASS_PROPERTIES_FACommunicationSafety
++ __CLASS_PROPERTIES_FAScreenDistance
++ __DATA_FAAppAndWebActivity
++ __DATA_FACommunicationLimits
++ __DATA_FACommunicationSafety
++ __DATA_FARemoveMemberResult
++ __DATA_FAScreenDistance
++ __DATA__TtC12FamilyCircle15DaemonContainer
++ __DATA__TtC12FamilyCircle19FamilyTestingCenter
++ __DATA__TtC12FamilyCircle27DefaultAccountStoreProvider
++ __INSTANCE_METHODS_FAAppAndWebActivity
++ __INSTANCE_METHODS_FACommunicationLimits
++ __INSTANCE_METHODS_FACommunicationSafety
++ __INSTANCE_METHODS_FARemoveMemberResult
++ __INSTANCE_METHODS_FAScreenDistance
++ __IVARS_FAAppAndWebActivity
++ __IVARS_FACommunicationLimits
++ __IVARS_FACommunicationSafety
++ __IVARS_FARemoveMemberResult
++ __IVARS_FAScreenDistance
++ __IVARS__TtC12FamilyCircle15DaemonContainer
++ __IVARS__TtC12FamilyCircle19FamilyTestingCenter
++ __IVARS__TtC12FamilyCircle27DefaultAccountStoreProvider
++ __METACLASS_DATA_FAAppAndWebActivity
++ __METACLASS_DATA_FACommunicationLimits
++ __METACLASS_DATA_FACommunicationSafety
++ __METACLASS_DATA_FARemoveMemberResult
++ __METACLASS_DATA_FAScreenDistance
++ __METACLASS_DATA__TtC12FamilyCircle15DaemonContainer
++ __METACLASS_DATA__TtC12FamilyCircle19FamilyTestingCenter
++ __METACLASS_DATA__TtC12FamilyCircle27DefaultAccountStoreProvider
++ __OBJC_$_INSTANCE_METHODS_FASettingAccountRestrictionsRequest
++ __OBJC_CLASS_RO_$_FASettingAccountRestrictionsRequest
++ __OBJC_METACLASS_RO_$_FASettingAccountRestrictionsRequest
++ __PROPERTIES_FAAppAndWebActivity
++ __PROPERTIES_FACommunicationLimits
++ __PROPERTIES_FACommunicationSafety
++ __PROPERTIES_FARemoveMemberResult
++ __PROPERTIES_FAScreenDistance
++ __PROTOCOLS_FAAppAndWebActivity
++ __PROTOCOLS_FACommunicationLimits
++ __PROTOCOLS_FACommunicationSafety
++ __PROTOCOLS_FAScreenDistance
++ ___55-[FAAgeRangeController fetchDSIDWithCompletionHandler:]_block_invoke
++ ___65-[FAAgeRangeController getAgeVerificationInfoForDSID:completion:]_block_invoke
++ ___73-[FASettingsPresetsRequest fetchPresetsWithAdditionalHeaders:completion:]_block_invoke
++ ___87-[FASettingAccountRestrictionsRequest setRestrictionsWithAdditionalHeaders:completion:]_block_invoke
++ ___97-[FASettingAccountRestrictionsRequest updateRegulatoryRestrictionsAppliedToSystemWithCompletion:]_block_invoke
++ ___97-[FASettingAccountRestrictionsRequest updateRegulatoryRestrictionsAppliedToSystemWithCompletion:]_block_invoke_2
++ ___block_descriptor_40_e8_32bs_e34_v24?0"NSDictionary"8"NSError"16l
++ ___block_descriptor_40_e8_32bs_e47_v32?0"NSDictionary"8"NSNumber"16"NSError"24l
++ ___block_descriptor_48_e8_32bs40r_e34_v24?0"NSDictionary"8"NSError"16l
++ ___swift_deallocate_boxed_opaque_existential_1
++ ___swift_memcpy2_1
++ ___swift_memcpy50_8
++ ___swift_memcpy99_8
++ __block_literal_global.69
++ __block_literal_global.80
++ __block_literal_global.82
++ __swift_implicitisolationactor_to_executor_cast
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO0h4BandF5ErrorOSHAASQ
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO14RequestMessageV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLOs0L3KeyAAs23CustomStringConvertible
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO14RequestMessageV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLOs0L3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO14RequestMessageV18AAAFoundationSwift0K0AA12ResponseTypeAjKP_SE
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO14RequestMessageV18AAAFoundationSwift0K0AA12ResponseTypeAjKP_Se
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO14RequestMessageV18AAAFoundationSwift0K0AASE
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO14RequestMessageV18AAAFoundationSwift0K0AASe
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO8ResponseV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLOSHAASQ
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO8ResponseV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLOs0K3KeyAAs23CustomStringConvertible
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO8ResponseV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLOs0K3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO0fgJ5ErrorOSHAASQ
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO14RequestMessageV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLOSHAASQ
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO14RequestMessageV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLOs0M3KeyAAs23CustomStringConvertible
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO14RequestMessageV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLOs0M3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO14RequestMessageV18AAAFoundationSwift0L0AA12ResponseTypeAjKP_SE
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO14RequestMessageV18AAAFoundationSwift0L0AA12ResponseTypeAjKP_Se
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO14RequestMessageV18AAAFoundationSwift0L0AASE
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO14RequestMessageV18AAAFoundationSwift0L0AASe
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO8ResponseV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLOs0L3KeyAAs23CustomStringConvertible
++ _associated conformance 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO8ResponseV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLOs0L3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 12FamilyCircle15DaemonContainerC5ErrorOSHAASQ
++ _associated conformance 12FamilyCircle26AgeRangeEligibilityCheckerV0F5Error33_D0D094CB71D6ADA04F0BDCF3C9152309LLOSHAASQ
++ _associated conformance So16FAScreenDistanceC12FamilyCircleE10CodingInfoV0E4KeysOSHACSQ
++ _associated conformance So16FAScreenDistanceC12FamilyCircleE10CodingInfoV0E4KeysOs0E3KeyACs23CustomStringConvertible
++ _associated conformance So16FAScreenDistanceC12FamilyCircleE10CodingInfoV0E4KeysOs0E3KeyACs28CustomDebugStringConvertible
++ _associated conformance So19FAAppAndWebActivityC12FamilyCircleE10CodingInfoV0G4KeysOSHACSQ
++ _associated conformance So19FAAppAndWebActivityC12FamilyCircleE10CodingInfoV0G4KeysOs0G3KeyACs23CustomStringConvertible
++ _associated conformance So19FAAppAndWebActivityC12FamilyCircleE10CodingInfoV0G4KeysOs0G3KeyACs28CustomDebugStringConvertible
++ _associated conformance So21FACommunicationLimitsC12FamilyCircleE10CodingInfoV0E4KeysOSHACSQ
++ _associated conformance So21FACommunicationLimitsC12FamilyCircleE10CodingInfoV0E4KeysOs0E3KeyACs23CustomStringConvertible
++ _associated conformance So21FACommunicationLimitsC12FamilyCircleE10CodingInfoV0E4KeysOs0E3KeyACs28CustomDebugStringConvertible
++ _associated conformance So21FACommunicationSafetyC12FamilyCircleE10CodingInfoV0E4KeysOSHACSQ
++ _associated conformance So21FACommunicationSafetyC12FamilyCircleE10CodingInfoV0E4KeysOs0E3KeyACs23CustomStringConvertible
++ _associated conformance So21FACommunicationSafetyC12FamilyCircleE10CodingInfoV0E4KeysOs0E3KeyACs28CustomDebugStringConvertible
++ _keypath_get_selector_enabled
++ _keypath_get_selector_errorMessage
++ _keypath_get_selector_errorTitle
++ _keypath_get_selector_learnMoreURL
++ _keypath_get_selector_limitType
++ _keypath_get_selector_statusCode
++ _keypath_get_selector_statusMessage
++ _keypath_get_selector_strictPolicy
++ _keypath_get_selector_success
++ _objc_msgSend$appAndWebActivity
++ _objc_msgSend$communicationLimits
++ _objc_msgSend$communicationSafety
++ _objc_msgSend$fetchDSIDWithCompletionHandler:
++ _objc_msgSend$fetchSettingsPresetsForAge:fromCache:storeFront:version:options:additionalHeaders:replyBlock:
++ _objc_msgSend$fetchSettingsPresetsForMemberWithAltDSID:fromCache:storeFront:version:options:additionalHeaders:replyBlock:
++ _objc_msgSend$getAgeVerificationInfoForDSID:completion:
++ _objc_msgSend$initWithFamilyMemberDSID:connectionProvider:
++ _objc_msgSend$initWithValues:computedProperties:communicationLimits:communicationSafety:appAndWebActivity:screenDistance:strictPolicy:
++ _objc_msgSend$isEqualToNumber:
++ _objc_msgSend$screenDistance
++ _objc_msgSend$setRestrictionsForAccountWithAdditionalHeaders:completion:
++ _objc_msgSend$setRestrictionsWithAdditionalHeaders:completion:
++ _objc_msgSend$strictPolicy
++ _objc_msgSend$updateRegulatoryRestrictionsAppliedToSystemWithCompletion:
++ _objc_msgSend$verificationMethod
++ _swift_getObjCClassFromObject
++ _swift_willThrowTypedImpl
++ _symbolic $s12FamilyCircle21AccountStoreProvidingP
++ _symbolic $s12FamilyCircle22ClientMetadataProtocolP
++ _symbolic $s12FamilyCircle27OSEligibilityResultProtocolP
++ _symbolic $s12FamilyCircle29AgeRangeAccountStoreProvidingP
++ _symbolic $s12FamilyCircle34AgeRangeEligibilityCheckerProtocolP
++ _symbolic $s12FamilyCircle37UserDefaultsBackedShareOptionProtocolP
++ _symbolic SDySSypGSgyc
++ _symbolic SS6region_t
++ _symbolic Say_____G 12FamilyCircle16MemberRegionInfoV
++ _symbolic SbSg
++ _symbolic Sb_____c 12FamilyCircle19AuthKitFeatureFlagsO
++ _symbolic ScCySo12NSDictionaryCSg______pG s5ErrorP
++ _symbolic SccySS______pG s5ErrorP
++ _symbolic SccySo9ACAccountCSg______pG s5ErrorP
++ _symbolic So12NSDictionaryCSg
++ _symbolic So16FAScreenDistanceC
++ _symbolic So19FAAppAndWebActivityC
++ _symbolic So20FAAgeRangeControllerC
++ _symbolic So20FAAgeRangeControllerCSgXw
++ _symbolic So21FACommunicationLimitsC
++ _symbolic So21FACommunicationSafetyC
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO0h4BandF5ErrorO
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO14RequestMessageV
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO14RequestMessageV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLO
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO8ResponseV
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO8ResponseV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLO
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO0fgJ5ErrorO
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO14RequestMessageV
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO14RequestMessageV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLO
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO8ResponseV
++ _symbolic _____ 12FamilyCircle0A13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO8ResponseV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLO
++ _symbolic _____ 12FamilyCircle12FeatureFlagsV
++ _symbolic _____ 12FamilyCircle15AgeRangeSandboxO
++ _symbolic _____ 12FamilyCircle15AgeRangeSandboxO5StoreV
++ _symbolic _____ 12FamilyCircle15AgeRangeSandboxO8OverrideV
++ _symbolic _____ 12FamilyCircle15DaemonContainerC
++ _symbolic _____ 12FamilyCircle15DaemonContainerC14ItemDescriptorO
++ _symbolic _____ 12FamilyCircle15DaemonContainerC5ErrorO
++ _symbolic _____ 12FamilyCircle16MemberRegionInfoV
++ _symbolic _____ 12FamilyCircle20RegionDefaultsResultV
++ _symbolic _____ 12FamilyCircle26AgeRangeEligibilityCheckerV
++ _symbolic _____ 12FamilyCircle26AgeRangeEligibilityCheckerV0F5Error33_D0D094CB71D6ADA04F0BDCF3C9152309LLO
++ _symbolic _____ 12FamilyCircle27DefaultAccountStoreProviderC
++ _symbolic _____ 12FamilyCircle32AgeRangeEligibilityCheckerResultO
++ _symbolic _____ 18AAAFoundationSwift12AnyJSONValueV
++ _symbolic _____ 24StorageContainersPrivate9ContainerC
++ _symbolic _____ So16FAScreenDistanceC12FamilyCircleE10CodingInfoV
++ _symbolic _____ So16FAScreenDistanceC12FamilyCircleE10CodingInfoV0E4KeysO
++ _symbolic _____ So19FAAppAndWebActivityC12FamilyCircleE10CodingInfoV
++ _symbolic _____ So19FAAppAndWebActivityC12FamilyCircleE10CodingInfoV0G4KeysO
++ _symbolic _____ So21FACommunicationLimitsC12FamilyCircleE10CodingInfoV
++ _symbolic _____ So21FACommunicationLimitsC12FamilyCircleE10CodingInfoV0E4KeysO
++ _symbolic _____ So21FACommunicationSafetyC12FamilyCircleE10CodingInfoV
++ _symbolic _____ So21FACommunicationSafetyC12FamilyCircleE10CodingInfoV0E4KeysO
++ _symbolic _____2at_t 6System8FilePathV
++ _symbolic _____4from_AA2tot 6System8FilePathV
++ _symbolic _____Sg 6System8FilePathV
++ _symbolic ___________pIegrzo_ 24StorageContainersPrivate9ContainerC s5ErrorP
++ _symbolic ______p 12FamilyCircle21AccountStoreProvidingP
++ _symbolic ______p_____Kc 12FamilyCircle27OSEligibilityResultProtocolP 0C00C6DomainO
++ _symbolic _____ySDySSypGG s23_ContiguousArrayStorageC
++ _symbolic _____ySbG s9TaskLocalC
++ _symbolic _____y_____G 18AAAFoundationSwift22NSSecureCodingEnvelopeC So16FAScreenDistanceC12FamilyCircleE0D4InfoV
++ _symbolic _____y_____G 18AAAFoundationSwift22NSSecureCodingEnvelopeC So19FAAppAndWebActivityC12FamilyCircleE0D4InfoV
++ _symbolic _____y_____G 18AAAFoundationSwift22NSSecureCodingEnvelopeC So21FACommunicationLimitsC12FamilyCircleE0D4InfoV
++ _symbolic _____y_____G 18AAAFoundationSwift22NSSecureCodingEnvelopeC So21FACommunicationSafetyC12FamilyCircleE0D4InfoV
++ _symbolic _____y_____G s22KeyedDecodingContainerV 12FamilyCircle0D13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO8ResponseV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 12FamilyCircle0D13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO14RequestMessageV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV So16FAScreenDistanceC12FamilyCircleE10CodingInfoV0H4KeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV So19FAAppAndWebActivityC12FamilyCircleE10CodingInfoV0J4KeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV So21FACommunicationLimitsC12FamilyCircleE10CodingInfoV0H4KeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV So21FACommunicationSafetyC12FamilyCircleE10CodingInfoV0H4KeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 12FamilyCircle0D13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO14RequestMessageV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 12FamilyCircle0D13TestingCenterC3XPCO23FetchRegulatoryAgeBandsO8ResponseV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 12FamilyCircle0D13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO14RequestMessageV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 12FamilyCircle0D13TestingCenterC3XPCO29UpdateFakeAgeVerificationInfoO8ResponseV10CodingKeys33_CE0002795F062A8860ADFD91A18BCAC2LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV So16FAScreenDistanceC12FamilyCircleE10CodingInfoV0H4KeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV So19FAAppAndWebActivityC12FamilyCircleE10CodingInfoV0J4KeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV So21FACommunicationLimitsC12FamilyCircleE10CodingInfoV0H4KeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV So21FACommunicationSafetyC12FamilyCircleE10CodingInfoV0H4KeysO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 0C17ContainersPrivate5QueryC7OptionsO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 12FamilyCircle16MemberRegionInfoV
++ _symbolic _____y_____yKcG s9TaskLocalC 24StorageContainersPrivate9ContainerC
++ _type_layout_string 12FamilyCircle12FeatureFlagsV
++ _type_layout_string 12FamilyCircle15AgeRangeSandboxO5StoreV
++ _type_layout_string 12FamilyCircle15AgeRangeSandboxO8OverrideV
++ _type_layout_string 12FamilyCircle16MemberRegionInfoV
++ _type_layout_string 12FamilyCircle20RegionDefaultsResultV
++ _type_layout_string 12FamilyCircle26AgeRangeEligibilityCheckerV
++ _type_layout_string 12FamilyCircle29UserDefaultsBackedShareOptionV
++ _type_layout_string 12FamilyCircle32AgeRangeEligibilityCheckerResultO
++ _type_layout_string So16FAScreenDistanceC12FamilyCircleE10CodingInfoV
++ _type_layout_string So21FACommunicationLimitsC12FamilyCircleE10CodingInfoV
++ block_copy_helper.28
++ block_descriptor.30
++ block_destroy_helper.29
+- -[FAAgeRangeResponse initWithLowerbound:upperbound:validationLevel:response:parentalControlsInformation:isSharingNewInformation:]
+- __121-[FAAgeRangeController requestAgeRangeWith:userAgeOverride:altDSID:bundleID:appName:attestedAtOverrideInDays:completion:]_block_invoke.75
+- __121-[FAAgeRangeController requestAgeRangeWith:userAgeOverride:altDSID:bundleID:appName:attestedAtOverrideInDays:completion:]_block_invoke.75.cold.1
+- __121-[FAAgeRangeController requestAgeRangeWith:userAgeOverride:altDSID:bundleID:appName:attestedAtOverrideInDays:completion:]_block_invoke.76
+- __121-[FAAgeRangeController requestAgeRangeWith:userAgeOverride:altDSID:bundleID:appName:attestedAtOverrideInDays:completion:]_block_invoke.76.cold.1
+- __54-[FAAgeRangeController fetchAgeWithCompletionHandler:]_block_invoke.66
+- __54-[FAAgeRangeController fetchAgeWithCompletionHandler:]_block_invoke.66.cold.1
+- __54-[FAAgeRangeController fetchAgeWithCompletionHandler:]_block_invoke.67
+- __54-[FAAgeRangeController fetchAgeWithCompletionHandler:]_block_invoke.67.cold.1
+- __65-[FAAgeRangeController fetchPrivacyVersionForAltDSID:completion:]_block_invoke.70
+- __65-[FAAgeRangeController fetchPrivacyVersionForAltDSID:completion:]_block_invoke.70.cold.1
+- __65-[FAAgeRangeController fetchPrivacyVersionForAltDSID:completion:]_block_invoke.71
+- __65-[FAAgeRangeController fetchPrivacyVersionForAltDSID:completion:]_block_invoke.71.cold.1
+- __65-[FARemoveFamilyMemberRequest startRequestWithCompletionHandler:]_block_invoke.1
+- ___block_descriptor_40_e8_32bs_e33_v28?0B8"NSNumber"12"NSError"20l
+- ___swift_memcpy91_8
+- __block_literal_global.50
+- __block_literal_global.61
+- __block_literal_global.63
+- _swift_cvw_instantiateLayoutString
+- _type_layout_string SeRzSERzl12FamilyCircle29UserDefaultsBackedShareOptionVyxG
+
+```

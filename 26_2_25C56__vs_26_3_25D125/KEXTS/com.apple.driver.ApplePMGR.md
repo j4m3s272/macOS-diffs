@@ -1,0 +1,68 @@
+## com.apple.driver.ApplePMGR
+
+> `com.apple.driver.ApplePMGR`
+
+```diff
+
+-1774.60.2.0.0
+-  __TEXT.__cstring: 0xf386
++1774.80.30.0.0
++  __TEXT.__cstring: 0xf3b5
+   __TEXT.__const: 0x280
+-  __TEXT_EXEC.__text: 0x68aa0
++  __TEXT_EXEC.__text: 0x68bf8
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0x138
+   __DATA.__common: 0x5d8
+
+   __DATA_CONST.__auth_ptr: 0x8
+   __DATA_CONST.__mod_init_func: 0x40
+   __DATA_CONST.__mod_term_func: 0x40
+-  __DATA_CONST.__const: 0xf7c8
++  __DATA_CONST.__const: 0xf7f8
+   __DATA_CONST.__kalloc_type: 0x9c0
+   __DATA_CONST.__kalloc_var: 0xf00
+-  UUID: 01C9F783-7FC5-30D4-A834-00D856250D4F
+-  Functions: 2733
+-  Symbols:   3536
++  UUID: DB047498-D5B4-3728-A3EB-3D61EE4CF370
++  Functions: 2735
++  Symbols:   3538
+   CStrings:  0
+ 
+Symbols:
++ __ZN9ApplePMGR28writePwrGateRetentionV2Reg32ENS_6RegMapEjjj
++ __ZZN9ApplePMGR10_initPMPv2EvE22kalloc_type_view_10008
++ __ZZN9ApplePMGR10_initPMPv2EvE22kalloc_type_view_10081
++ __ZZN9ApplePMGR10initDriverEP9IOServiceE21kalloc_type_view_3079
++ __ZZN9ApplePMGR10initDriverEP9IOServiceE21kalloc_type_view_3082
++ __ZZN9ApplePMGR10initDriverEP9IOServiceE21kalloc_type_view_3084
++ __ZZN9ApplePMGR10initDriverEP9IOServiceE21kalloc_type_view_3097
++ __ZZN9ApplePMGR10initDriverEP9IOServiceE21kalloc_type_view_3110
++ __ZZN9ApplePMGR15_initGenericPTDEvE21kalloc_type_view_9962
++ __ZZN9ApplePMGR19_initPerfCountersV1EP9IOServiceE22kalloc_type_view_16636
++ __ZZN9ApplePMGR19_initPerfCountersV1EP9IOServiceE22kalloc_type_view_16664
++ __ZZN9ApplePMGR19_initPerfCountersV1EP9IOServiceE22kalloc_type_view_16707
++ __ZZN9ApplePMGR19_initPerfCountersV1EP9IOServiceE22kalloc_type_view_16771
++ __ZZN9ApplePMGR19_initPerfCountersV2EP9IOServiceE22kalloc_type_view_17412
++ __ZZN9ApplePMGR19_initPerfCountersV2EP9IOServiceE22kalloc_type_view_17429
++ __ZZN9ApplePMGR24_initFreeRunningCountersEP9IOServiceE22kalloc_type_view_17620
++ __ZZN9ApplePMGR32_pmpWriteDashBoardSetDeviceStateEtjjE22kalloc_type_view_10442
+- __ZZN9ApplePMGR10_initPMPv2EvE22kalloc_type_view_10000
+- __ZZN9ApplePMGR10_initPMPv2EvE22kalloc_type_view_10073
+- __ZZN9ApplePMGR10initDriverEP9IOServiceE21kalloc_type_view_3071
+- __ZZN9ApplePMGR10initDriverEP9IOServiceE21kalloc_type_view_3074
+- __ZZN9ApplePMGR10initDriverEP9IOServiceE21kalloc_type_view_3076
+- __ZZN9ApplePMGR10initDriverEP9IOServiceE21kalloc_type_view_3089
+- __ZZN9ApplePMGR10initDriverEP9IOServiceE21kalloc_type_view_3102
+- __ZZN9ApplePMGR15_initGenericPTDEvE21kalloc_type_view_9954
+- __ZZN9ApplePMGR19_initPerfCountersV1EP9IOServiceE22kalloc_type_view_16583
+- __ZZN9ApplePMGR19_initPerfCountersV1EP9IOServiceE22kalloc_type_view_16611
+- __ZZN9ApplePMGR19_initPerfCountersV1EP9IOServiceE22kalloc_type_view_16654
+- __ZZN9ApplePMGR19_initPerfCountersV1EP9IOServiceE22kalloc_type_view_16718
+- __ZZN9ApplePMGR19_initPerfCountersV2EP9IOServiceE22kalloc_type_view_17359
+- __ZZN9ApplePMGR19_initPerfCountersV2EP9IOServiceE22kalloc_type_view_17376
+- __ZZN9ApplePMGR24_initFreeRunningCountersEP9IOServiceE22kalloc_type_view_17567
+- __ZZN9ApplePMGR32_pmpWriteDashBoardSetDeviceStateEtjjE22kalloc_type_view_10434
+
+```

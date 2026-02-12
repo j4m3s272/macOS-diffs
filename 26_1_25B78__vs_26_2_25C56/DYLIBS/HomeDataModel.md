@@ -1,0 +1,373 @@
+## HomeDataModel
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/HomeDataModel.framework/Versions/A/HomeDataModel`
+
+```diff
+
+-1119.2.10.4.3
+-  __TEXT.__text: 0x775a5c
+-  __TEXT.__auth_stubs: 0x4380
+-  __TEXT.__objc_methlist: 0x24a4
+-  __TEXT.__const: 0x46628
+-  __TEXT.__cstring: 0x18125
+-  __TEXT.__swift5_typeref: 0x138e8
+-  __TEXT.__swift5_reflstr: 0xcb01
+-  __TEXT.__swift5_assocty: 0x2678
+-  __TEXT.__constg_swiftt: 0xdf64
+-  __TEXT.__swift5_fieldmd: 0x10c50
++1136.3.5.4.1
++  __TEXT.__text: 0x796624
++  __TEXT.__auth_stubs: 0x43d0
++  __TEXT.__objc_methlist: 0x23dc
++  __TEXT.__const: 0x47ec8
++  __TEXT.__cstring: 0x18556
++  __TEXT.__swift5_typeref: 0x140e6
++  __TEXT.__swift5_reflstr: 0xcf71
++  __TEXT.__swift5_assocty: 0x2758
++  __TEXT.__constg_swiftt: 0xe51c
++  __TEXT.__swift5_fieldmd: 0x1118c
+   __TEXT.__swift5_builtin: 0x62c
+-  __TEXT.__swift5_proto: 0x3a2c
+-  __TEXT.__swift5_types: 0x1000
+-  __TEXT.__oslogstring: 0xf387
+-  __TEXT.__swift_as_entry: 0xf28
+-  __TEXT.__swift_as_ret: 0x127c
+-  __TEXT.__swift5_capture: 0x3d38
+-  __TEXT.__swift5_protos: 0x154
+-  __TEXT.__swift5_mpenum: 0x1a4
++  __TEXT.__swift5_proto: 0x3b64
++  __TEXT.__swift5_types: 0x105c
++  __TEXT.__oslogstring: 0xf677
++  __TEXT.__swift_as_entry: 0xfbc
++  __TEXT.__swift_as_ret: 0x1334
++  __TEXT.__swift5_capture: 0x3d00
++  __TEXT.__swift5_protos: 0x16c
++  __TEXT.__swift5_mpenum: 0x1ac
+   __TEXT.__lldbsummaries: 0x45
+   __TEXT.__swift5_types2: 0x28
+-  __TEXT.__unwind_info: 0x18358
+-  __TEXT.__eh_frame: 0x36b68
++  __TEXT.__unwind_info: 0x18738
++  __TEXT.__eh_frame: 0x37e10
+   __TEXT.__objc_classname: 0x342
+-  __TEXT.__objc_methname: 0x61a5
++  __TEXT.__objc_methname: 0x6239
+   __TEXT.__objc_methtype: 0x105f
+   __TEXT.__objc_stubs: 0x220
+-  __DATA_CONST.__got: 0x12c0
+-  __DATA_CONST.__const: 0xe98
+-  __DATA_CONST.__objc_classlist: 0x278
++  __DATA_CONST.__got: 0x12f8
++  __DATA_CONST.__const: 0xee8
++  __DATA_CONST.__objc_classlist: 0x270
+   __DATA_CONST.__objc_catlist: 0x40
+   __DATA_CONST.__objc_protolist: 0x1e0
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x1d20
++  __DATA_CONST.__objc_selrefs: 0x1d48
+   __DATA_CONST.__objc_protorefs: 0xf0
+   __DATA_CONST.__objc_superrefs: 0x8
+-  __AUTH_CONST.__auth_got: 0x21c8
+-  __AUTH_CONST.__auth_ptr: 0x2238
+-  __AUTH_CONST.__const: 0x29598
+-  __AUTH_CONST.__objc_const: 0x62b8
+-  __AUTH.__objc_data: 0x3320
+-  __AUTH.__data: 0x6518
+-  __DATA.__data: 0xdf68
+-  __DATA.__bss: 0x6db30
+-  __DATA.__common: 0x2a0
++  __AUTH_CONST.__auth_got: 0x21f0
++  __AUTH_CONST.__auth_ptr: 0x22b0
++  __AUTH_CONST.__const: 0x2a198
++  __AUTH_CONST.__objc_const: 0x62b0
++  __AUTH.__objc_data: 0x3258
++  __AUTH.__data: 0x6668
++  __DATA.__data: 0xe548
++  __DATA.__bss: 0x700b0
++  __DATA.__common: 0x290
+   __DATA_DIRTY.__objc_data: 0x5d8
+-  __DATA_DIRTY.__data: 0x4760
++  __DATA_DIRTY.__data: 0x4790
+   __DATA_DIRTY.__bss: 0x3600
+-  __DATA_DIRTY.__common: 0x198
++  __DATA_DIRTY.__common: 0x190
+   - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+   - /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents
++  - /System/Library/Frameworks/CloudKit.framework/Versions/A/CloudKit
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
++  - /System/Library/Frameworks/CoreData.framework/Versions/A/CoreData
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+   - /System/Library/Frameworks/CoreLocation.framework/Versions/A/CoreLocation
+
+   - /System/iOSSupport/System/Library/Frameworks/SwiftUI.framework/Versions/A/SwiftUI
+   - /System/iOSSupport/System/Library/PrivateFrameworks/EnergyKitInternal.framework/Versions/A/EnergyKitInternal
+   - /System/iOSSupport/System/Library/PrivateFrameworks/HomeEnergyUI.framework/Versions/A/HomeEnergyUI
++  - /System/iOSSupport/System/Library/PrivateFrameworks/HomeUtilityServices.framework/Versions/A/HomeUtilityServices
+   - /System/iOSSupport/usr/lib/swift/libswiftMapKit.dylib
+   - /usr/lib/libMobileGestalt.dylib
+   - /usr/lib/libSystem.B.dylib
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 1F983D1E-D1F5-3BF0-B181-7AF491B68215
+-  Functions: 30369
+-  Symbols:   8247
++  UUID: 2E30872C-293B-310B-9E30-0D5C7934547C
++  Functions: 30953
++  Symbols:   8415
+   CStrings:  0
+ 
+Symbols:
++ _HMCharacteristicTypeIsConfigured
++ _HMCharacteristicTypeSetDuration
++ _HMCharacteristicTypeTemperatureUnits
++ __DATA__TtC13HomeDataModel17PlatformUtilities
++ __IVARS__TtC13HomeDataModel30CancellableCheckedContinuation
++ __IVARS__TtCOO13HomeDataModel6Camera11Environment5Store
++ __METACLASS_DATA__TtC13HomeDataModel17PlatformUtilities
++ ___swift_memcpy6_1
++ ___unnamed_8
++ __swift_implicitisolationactor_to_executor_cast
++ _associated conformance 13HomeDataModel0A5StateV6StreamC05AwaitA11StatesErrorOSHAASQ
++ _associated conformance 13HomeDataModel0A5StateV6StreamC15SetupMilestonesVSHAASQ
++ _associated conformance 13HomeDataModel0A5StateV6StreamC15SetupMilestonesVs10SetAlgebraAASQ
++ _associated conformance 13HomeDataModel0A5StateV6StreamC15SetupMilestonesVs10SetAlgebraAAs25ExpressibleByArrayLiteral
++ _associated conformance 13HomeDataModel0A5StateV6StreamC15SetupMilestonesVs9OptionSetAASY
++ _associated conformance 13HomeDataModel0A5StateV6StreamC15SetupMilestonesVs9OptionSetAAs0I7Algebra
++ _associated conformance 13HomeDataModel12SymptomErrorO36NetworkIssueInternetOutageCodingKeys33_5765CD6D2D04507C41EC244773C59D0BLLOs0J3KeyAAs23CustomStringConvertible
++ _associated conformance 13HomeDataModel12SymptomErrorO36NetworkIssueInternetOutageCodingKeys33_5765CD6D2D04507C41EC244773C59D0BLLOs0J3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 13HomeDataModel14StaticResidentV10CapabilityO26SupportsEventLogCodingKeys33_7250B1BD5C62938CC612D8D7EF54419CLLOs0J3KeyAAs23CustomStringConvertible
++ _associated conformance 13HomeDataModel14StaticResidentV10CapabilityO26SupportsEventLogCodingKeys33_7250B1BD5C62938CC612D8D7EF54419CLLOs0J3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 13HomeDataModel17ResizableTileSizeO10CodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLOSHAASQ
++ _associated conformance 13HomeDataModel17ResizableTileSizeO10CodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 13HomeDataModel17ResizableTileSizeO10CodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 13HomeDataModel17ResizableTileSizeO14FillCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 13HomeDataModel17ResizableTileSizeO14FillCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 13HomeDataModel17ResizableTileSizeO14HalfCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 13HomeDataModel17ResizableTileSizeO14HalfCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 13HomeDataModel17ResizableTileSizeO16CustomCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLOSHAASQ
++ _associated conformance 13HomeDataModel17ResizableTileSizeO16CustomCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLOs0H3KeyAAs0G17StringConvertible
++ _associated conformance 13HomeDataModel17ResizableTileSizeO16CustomCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLOs0H3KeyAAs0G22DebugStringConvertible
++ _associated conformance 13HomeDataModel17ResizableTileSizeOSHAASQ
++ _associated conformance 13HomeDataModel19ResultErrorCategoryOSHAASQ
++ _associated conformance 13HomeDataModel21AutoClimateSetupErrorO10Foundation09LocalizedG0AAs0G0
++ _associated conformance 13HomeDataModel21AutoClimateSetupErrorOSHAASQ
++ _associated conformance 13HomeDataModel21LiveCameraEnvironmentVAA0eF8ProviderAA14ProfileUpdatesAaDP_Sci
++ _associated conformance 13HomeDataModel21LiveCameraEnvironmentVAA0eF8ProviderAA7ProfileAaDP_AA0eH0
++ _associated conformance 13HomeDataModel23AudioAnalysisEventStateO10CodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLOSHAASQ
++ _associated conformance 13HomeDataModel23AudioAnalysisEventStateO10CodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 13HomeDataModel23AudioAnalysisEventStateO10CodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 13HomeDataModel23AudioAnalysisEventStateO15EndedCodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 13HomeDataModel23AudioAnalysisEventStateO15EndedCodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 13HomeDataModel23AudioAnalysisEventStateO17StartedCodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 13HomeDataModel23AudioAnalysisEventStateO17StartedCodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 13HomeDataModel23AudioAnalysisEventStateOSHAASQ
++ _associated conformance 13HomeDataModel24StaticAudioAnalysisEventV10CodingKeys33_9D76EB4690C7DF7A02DD95563A334CD7LLOSHAASQ
++ _associated conformance 13HomeDataModel24StaticAudioAnalysisEventV10CodingKeys33_9D76EB4690C7DF7A02DD95563A334CD7LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 13HomeDataModel24StaticAudioAnalysisEventV10CodingKeys33_9D76EB4690C7DF7A02DD95563A334CD7LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 13HomeDataModel24StaticAudioAnalysisEventVSHAASQ
++ _associated conformance 13HomeDataModel24StaticAudioAnalysisEventVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 13HomeDataModel30CameraClipPosterFrameGeneratorC10AspectModeOSHAASQ
++ _associated conformance 13HomeDataModel37AudioAnalysisEventNotificationOptionsVSHAASQ
++ _associated conformance 13HomeDataModel37AudioAnalysisEventNotificationOptionsVs10SetAlgebraAASQ
++ _associated conformance 13HomeDataModel37AudioAnalysisEventNotificationOptionsVs10SetAlgebraAAs25ExpressibleByArrayLiteral
++ _associated conformance 13HomeDataModel37AudioAnalysisEventNotificationOptionsVs9OptionSetAASY
++ _associated conformance 13HomeDataModel37AudioAnalysisEventNotificationOptionsVs9OptionSetAAs0J7Algebra
++ _generic environment 13HomeDataModel25CameraEnvironmentProviderRzl
++ _keypath_setTm
++ _os_variant_allows_internal_security_policies
++ _symbolic $s13HomeDataModel13CameraProfileP
++ _symbolic $s13HomeDataModel25CameraEnvironmentProviderP
++ _symbolic $s13HomeDataModel25PlatformUtilitiesProviderP
++ _symbolic $s13HomeDataModel26AudioAnalysisEventDelegateP
++ _symbolic $s13HomeDataModel34AudioAnalysisEventBulletinProtocolP
++ _symbolic $s13HomeDataModel36AudioAnalysisEventSubscriberProtocolP
++ _symbolic 14ProfileUpdates_____Qz 13HomeDataModel25CameraEnvironmentProviderP
++ _symbolic 14ProfileUpdates______7ElementSciQZ 13HomeDataModel25CameraEnvironmentProviderP
++ _symbolic 14ProfileUpdates______7FailureSciQZ 13HomeDataModel25CameraEnvironmentProviderP
++ _symbolic 7Profile_____Qz 13HomeDataModel25CameraEnvironmentProviderP
++ _symbolic SDy_____7Profile_____QzG 10Foundation4UUIDV 13HomeDataModel25CameraEnvironmentProviderP
++ _symbolic SDy_____So15HMCameraProfileCG 10Foundation4UUIDV
++ _symbolic SDy__________G 10Foundation4UUIDV 13HomeDataModel16CameraControllerC
++ _symbolic SDy__________G 10Foundation4UUIDV 13HomeDataModel17ResizableTileSizeO
++ _symbolic SDy__________G 10Foundation4UUIDV 13HomeDataModel24StaticAudioAnalysisEventV
++ _symbolic SS3key_yp5valuet
++ _symbolic SaySo15HMCameraProfileCG
++ _symbolic Say_____G 13HomeDataModel24StaticAudioAnalysisEventV
++ _symbolic SccySo8NSNumberC______pG s5ErrorP
++ _symbolic _____ 13HomeDataModel06CameraB6Update33_71B0E2ED001530F092AC720882FE6BFCLLV
++ _symbolic _____ 13HomeDataModel0A5StateV6StreamC05AwaitA11StatesErrorO
++ _symbolic _____ 13HomeDataModel0A5StateV6StreamC15SetupMilestonesV
++ _symbolic _____ 13HomeDataModel12SymptomErrorO36NetworkIssueInternetOutageCodingKeys33_5765CD6D2D04507C41EC244773C59D0BLLO
++ _symbolic _____ 13HomeDataModel14StaticResidentV10CapabilityO26SupportsEventLogCodingKeys33_7250B1BD5C62938CC612D8D7EF54419CLLO
++ _symbolic _____ 13HomeDataModel17PlatformUtilitiesC
++ _symbolic _____ 13HomeDataModel17ResizableTileSizeO
++ _symbolic _____ 13HomeDataModel17ResizableTileSizeO10CodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLO
++ _symbolic _____ 13HomeDataModel17ResizableTileSizeO14FillCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLO
++ _symbolic _____ 13HomeDataModel17ResizableTileSizeO14HalfCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLO
++ _symbolic _____ 13HomeDataModel17ResizableTileSizeO16CustomCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLO
++ _symbolic _____ 13HomeDataModel19ResultErrorCategoryO
++ _symbolic _____ 13HomeDataModel21AutoClimateSetupErrorO
++ _symbolic _____ 13HomeDataModel21LiveCameraEnvironmentV
++ _symbolic _____ 13HomeDataModel23AudioAnalysisEventStateO
++ _symbolic _____ 13HomeDataModel23AudioAnalysisEventStateO10CodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLO
++ _symbolic _____ 13HomeDataModel23AudioAnalysisEventStateO15EndedCodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLO
++ _symbolic _____ 13HomeDataModel23AudioAnalysisEventStateO17StartedCodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLO
++ _symbolic _____ 13HomeDataModel24StaticAudioAnalysisEventV
++ _symbolic _____ 13HomeDataModel24StaticAudioAnalysisEventV10CodingKeys33_9D76EB4690C7DF7A02DD95563A334CD7LLO
++ _symbolic _____ 13HomeDataModel30CameraClipPosterFrameGeneratorC10AspectModeO
++ _symbolic _____ 13HomeDataModel30CancellableCheckedContinuationC
++ _symbolic _____ 13HomeDataModel37AudioAnalysisEventNotificationOptionsV
++ _symbolic _____ 13HomeDataModel6CameraO
++ _symbolic _____ 13HomeDataModel6CameraO11EnvironmentO
++ _symbolic _____ 13HomeDataModel6CameraO11EnvironmentO5StoreC
++ _symbolic _____3key______5valuet 10Foundation4UUIDV 13HomeDataModel17ResizableTileSizeO
++ _symbolic _____3key______5valuet 10Foundation4UUIDV 13HomeDataModel24StaticAudioAnalysisEventV
++ _symbolic _____3key______5valuetSg 10Foundation4UUIDV 13HomeDataModel17ResizableTileSizeO
++ _symbolic _____3key______5valuetSg 10Foundation4UUIDV 13HomeDataModel24StaticAudioAnalysisEventV
++ _symbolic _____5start_Si4rankt 10Foundation4DateV
++ _symbolic _____5start_Si4ranktSg 10Foundation4DateV
++ _symbolic _____5width_AA6heightt 12CoreGraphics7CGFloatV
++ _symbolic _____Sg 13HomeDataModel06CameraB6Update33_71B0E2ED001530F092AC720882FE6BFCLLV
++ _symbolic _____SgSg 10Foundation3URLV
++ _symbolic _____SgSgSg 10Foundation4UUIDV
++ _symbolic ______SSt 13HomeDataModel0A5StateV6StreamC15SetupMilestonesV
++ _symbolic ______So15HMCameraProfileCt 10Foundation4UUIDV
++ _symbolic ___________t 10Foundation4UUIDV 13HomeDataModel17ResizableTileSizeO
++ _symbolic ___________t 10Foundation4UUIDV 13HomeDataModel24StaticAudioAnalysisEventV
++ _symbolic ______p 13HomeDataModel34AudioAnalysisEventBulletinProtocolP
++ _symbolic _____yScTyyt_____GSgG 15Synchronization5MutexVAARi_zrlE s5NeverO
++ _symbolic _____y_____5start_Si4ranktG s23_ContiguousArrayStorageC 10Foundation4DateV
++ _symbolic _____y_____G s11_SetStorageC 13HomeDataModel24StaticAudioAnalysisEventV
++ _symbolic _____y_____G s22KeyedDecodingContainerV 13HomeDataModel12SymptomErrorO36NetworkIssueInternetOutageCodingKeys33_5765CD6D2D04507C41EC244773C59D0BLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 13HomeDataModel14StaticResidentV10CapabilityO26SupportsEventLogCodingKeys33_7250B1BD5C62938CC612D8D7EF54419CLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 13HomeDataModel17ResizableTileSizeO10CodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 13HomeDataModel17ResizableTileSizeO14FillCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 13HomeDataModel17ResizableTileSizeO14HalfCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 13HomeDataModel17ResizableTileSizeO16CustomCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 13HomeDataModel23AudioAnalysisEventStateO10CodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 13HomeDataModel23AudioAnalysisEventStateO15EndedCodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 13HomeDataModel23AudioAnalysisEventStateO17StartedCodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 13HomeDataModel24StaticAudioAnalysisEventV10CodingKeys33_9D76EB4690C7DF7A02DD95563A334CD7LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 13HomeDataModel12SymptomErrorO36NetworkIssueInternetOutageCodingKeys33_5765CD6D2D04507C41EC244773C59D0BLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 13HomeDataModel14StaticResidentV10CapabilityO26SupportsEventLogCodingKeys33_7250B1BD5C62938CC612D8D7EF54419CLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 13HomeDataModel17ResizableTileSizeO10CodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 13HomeDataModel17ResizableTileSizeO14FillCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 13HomeDataModel17ResizableTileSizeO14HalfCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 13HomeDataModel17ResizableTileSizeO16CustomCodingKeys33_CFB6A026FFED163032D00E1EF4D9BB07LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 13HomeDataModel23AudioAnalysisEventStateO10CodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 13HomeDataModel23AudioAnalysisEventStateO15EndedCodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 13HomeDataModel23AudioAnalysisEventStateO17StartedCodingKeys33_A22D4EF2ACE9A51155F4C8BC6D20EB58LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 13HomeDataModel24StaticAudioAnalysisEventV10CodingKeys33_9D76EB4690C7DF7A02DD95563A334CD7LLO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 13HomeDataModel24StaticAudioAnalysisEventV
++ _symbolic _____y_____Sg_____G 11Observation12ObservationsV 13HomeDataModel06CameraD6Update33_71B0E2ED001530F092AC720882FE6BFCLLV s5NeverO
++ _symbolic _____y_____Sg_____GIeAgHr_ 11Observation12ObservationsV 13HomeDataModel06CameraD6Update33_71B0E2ED001530F092AC720882FE6BFCLLV s5NeverO
++ _symbolic _____y_____Sg_____GIeghr_ 11Observation12ObservationsV 13HomeDataModel06CameraD6Update33_71B0E2ED001530F092AC720882FE6BFCLLV s5NeverO
++ _symbolic _____y_____So15HMCameraProfileCG s18_DictionaryStorageC 10Foundation4UUIDV
++ _symbolic _____y______SStG s23_ContiguousArrayStorageC 13HomeDataModel0D5StateV6StreamC15SetupMilestonesV
++ _symbolic _____y_______G 13HomeDataModel6CameraO11EnvironmentO5StoreC AA04LivedE0V
++ _symbolic _____y__________G 11Observation12ObservationsV 13HomeDataModel0C5StateV6StreamC15SetupMilestonesV s5NeverO
++ _symbolic _____y__________G s18_DictionaryStorageC 10Foundation4UUIDV 13HomeDataModel17ResizableTileSizeO
++ _symbolic _____y__________G s18_DictionaryStorageC 10Foundation4UUIDV 13HomeDataModel24StaticAudioAnalysisEventV
++ _symbolic _____y___________G 11Observation12ObservationsV8IteratorV 13HomeDataModel0D5StateV6StreamC15SetupMilestonesV s5NeverO
++ _symbolic _____y___________G SD4KeysV 10Foundation4UUIDV 13HomeDataModel0D5StateV
++ _symbolic _____y___________G_____Ieghrzr_ SD4KeysV 10Foundation4UUIDV 13HomeDataModel0D5StateV s5NeverO
++ _symbolic _____y______pG s23_ContiguousArrayStorageC 13HomeDataModel34AudioAnalysisEventBulletinProtocolP
++ _symbolic _____y_____y_____Sg_____GSDy_____So15HMCameraProfileCGG s16AsyncMapSequenceV 11Observation12ObservationsV 13HomeDataModel06CameraG6Update33_71B0E2ED001530F092AC720882FE6BFCLLV s5NeverO 10Foundation4UUIDV
++ _symbolic _____y_____y___________G_____G 11Observation12ObservationsV SD4KeysV 10Foundation4UUIDV 13HomeDataModel0F5StateV s5NeverO
++ _symbolic _____y_____y___________G______G 11Observation12ObservationsV8IteratorV SD4KeysV 10Foundation4UUIDV 13HomeDataModel0G5StateV s5NeverO
++ _symbolic _____y_x_G 13HomeDataModel6CameraO11EnvironmentO5StoreC
++ _symbolic _____yxq_G 11Observation12ObservationsV
++ _symbolic xq_Ieghrzr_
++ _symbolic ytIeghr_
++ _type_layout_string 13HomeDataModel0A5StateV6StreamC15SetupMilestonesV
++ _type_layout_string 13HomeDataModel37AudioAnalysisEventNotificationOptionsV
++ block_copy_helper.104
++ block_copy_helper.110
++ block_copy_helper.56
++ block_copy_helper.60
++ block_copy_helper.63
++ block_copy_helper.75
++ block_copy_helper.79
++ block_descriptor.106
++ block_descriptor.112
++ block_descriptor.58
++ block_descriptor.62
++ block_descriptor.65
++ block_descriptor.77
++ block_descriptor.81
++ block_destroy_helper.105
++ block_destroy_helper.111
++ block_destroy_helper.57
++ block_destroy_helper.61
++ block_destroy_helper.64
++ block_destroy_helper.76
++ block_destroy_helper.80
++ get_type_metadata 13HomeDataModel25CameraEnvironmentProviderRzl15Synchronization5MutexVyScTyyts5NeverOGSgG.1
++ get_type_metadata 15Synchronization5MutexVy13HomeDataModel0C5StateV6StreamC6ConfigVG.11
++ get_type_metadata 15Synchronization6AtomicVySbG.12
++ get_type_metadata 15Synchronization6AtomicVySbG.3
++ get_type_metadata s5ErrorR_r0_l15Synchronization6AtomicVySbG.9
++ get_witness_table s16AsyncMapSequenceVy11Observation12ObservationsVy13HomeDataModel06CameraG6Update33_71B0E2ED001530F092AC720882FE6BFCLLVSgs5NeverOGSDy10Foundation4UUIDVSo15HMCameraProfileCGGSciHPyHC.7
++ get_witness_table s8SendableRzs5ErrorR_r0_l11Observation12ObservationsVyxq_GSciHPyHC.18
++ objectdestroy.118Tm
++ objectdestroy.15Tm
++ objectdestroy.43Tm
++ objectdestroy.66Tm
++ objectdestroy.96Tm
+- _OBJC_CLASS_$__TtC13HomeDataModel12CamerasModel
+- _OBJC_METACLASS_$__TtC13HomeDataModel12CamerasModel
+- __DATA__TtC13HomeDataModel12CamerasModel
+- __DATA__TtCC13HomeDataModel9DataModel17PlatformUtilities
+- __IVARS__TtC13HomeDataModel12CamerasModel
+- __METACLASS_DATA__TtC13HomeDataModel12CamerasModel
+- __METACLASS_DATA__TtCC13HomeDataModel9DataModel17PlatformUtilities
+- __OBJC_$_INSTANCE_METHODS__TtC13HomeDataModel12CamerasModel(HomeDataModel|HomeDataModel1|HomeDataModel2|HomeDataModel3)
+- __OBJC_CLASS_PROTOCOLS_$__TtC13HomeDataModel12CamerasModel(HomeDataModel|HomeDataModel1|HomeDataModel2|HomeDataModel3)
+- ___swift_memcpy4_1
+- _associated conformance 13HomeDataModel0A5StateV6StreamC14SetupMilestoneOSHAASQ
+- _associated conformance 13HomeDataModel0A5StateV6StreamC14SetupMilestoneOSLAASQ
+- _associated conformance 13HomeDataModel0A5StateV6StreamC14SetupMilestoneOs12CaseIterableAA8AllCasessAHP_Sl
+- _symbolic SDy_____SDyAA_____GG 10Foundation4UUIDV 13HomeDataModel16CameraControllerC
+- _symbolic Say_____G 13HomeDataModel0A5StateV6StreamC14SetupMilestoneO
+- _symbolic _____ 13HomeDataModel07CamerasC0C
+- _symbolic _____ 13HomeDataModel0A5StateV6StreamC14SetupMilestoneO
+- _symbolic _____ 13HomeDataModel0bC0C17PlatformUtilitiesC
+- _symbolic _____3key_SDyAA_____G5valuet 10Foundation4UUIDV 13HomeDataModel16CameraControllerC
+- _symbolic _____3key_SDyAA_____G5valuetSg 10Foundation4UUIDV 13HomeDataModel16CameraControllerC
+- _symbolic _____3key______5valuet 10Foundation4UUIDV 13HomeDataModel16CameraControllerC
+- _symbolic _____3key______5valuetSg 10Foundation4UUIDV 13HomeDataModel16CameraControllerC
+- _symbolic ______SDyAA_____Gt 10Foundation4UUIDV 13HomeDataModel16CameraControllerC
+- _symbolic ___________t 10Foundation4UUIDV 13HomeDataModel16CameraControllerC5StateC
+- _symbolic _____y_____SDyAB_____GG s18_DictionaryStorageC 10Foundation4UUIDV 13HomeDataModel16CameraControllerC
+- _symbolic _____y__________G 11Observation12ObservationsV 13HomeDataModel0C5StateV6StreamC14SetupMilestoneO s5NeverO
+- _symbolic _____y__________G s18_DictionaryStorageC 10Foundation4UUIDV 13HomeDataModel16CameraControllerC5StateC
+- _symbolic _____y___________G 11Observation12ObservationsV8IteratorV 13HomeDataModel0D5StateV6StreamC14SetupMilestoneO s5NeverO
+- block_copy_helper.47
+- block_copy_helper.5
+- block_copy_helper.72
+- block_copy_helper.76
+- block_copy_helper.99
+- block_descriptor.101
+- block_descriptor.49
+- block_descriptor.7
+- block_descriptor.74
+- block_descriptor.78
+- block_destroy_helper.100
+- block_destroy_helper.48
+- block_destroy_helper.6
+- block_destroy_helper.73
+- block_destroy_helper.77
+- get_type_metadata 15Synchronization5MutexVy13HomeDataModel0C5StateV6StreamC6ConfigVG.9
+- get_type_metadata 15Synchronization6AtomicVySbG.10
+- objectdestroy.109Tm
+- objectdestroy.12Tm
+- objectdestroy.14Tm
+- objectdestroy.18Tm
+- objectdestroy.52Tm
+- objectdestroy.6Tm
+- objectdestroy.86Tm
+
+```

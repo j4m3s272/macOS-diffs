@@ -1,0 +1,225 @@
+## AskToUI
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/AskToUI.framework/Versions/A/AskToUI`
+
+```diff
+
+-67.125.6.0.0
+-  __TEXT.__text: 0x2c220
+-  __TEXT.__auth_stubs: 0x1540
+-  __TEXT.__objc_methlist: 0x3a4
+-  __TEXT.__const: 0x17ee
+-  __TEXT.__cstring: 0xdbb
+-  __TEXT.__swift5_typeref: 0xb2e
+-  __TEXT.__swift5_capture: 0x4d0
+-  __TEXT.__swift5_reflstr: 0x61a
+-  __TEXT.__swift5_assocty: 0x90
+-  __TEXT.__constg_swiftt: 0x9c0
+-  __TEXT.__swift5_fieldmd: 0x63c
+-  __TEXT.__oslogstring: 0x1c22
+-  __TEXT.__swift5_builtin: 0x14
+-  __TEXT.__swift5_proto: 0xb4
+-  __TEXT.__swift5_types: 0x7c
+-  __TEXT.__swift_as_entry: 0xb4
+-  __TEXT.__swift_as_ret: 0xbc
++67.250.4.0.0
++  __TEXT.__text: 0x3b868
++  __TEXT.__auth_stubs: 0x1970
++  __TEXT.__objc_methlist: 0x3dc
++  __TEXT.__const: 0x1eb8
++  __TEXT.__cstring: 0x1145
++  __TEXT.__constg_swiftt: 0xb08
++  __TEXT.__swift5_typeref: 0x1048
++  __TEXT.__swift5_reflstr: 0x810
++  __TEXT.__swift5_fieldmd: 0x758
++  __TEXT.__swift5_builtin: 0x28
++  __TEXT.__swift5_assocty: 0xd8
++  __TEXT.__swift5_proto: 0xe8
++  __TEXT.__swift5_types: 0x90
++  __TEXT.__swift5_capture: 0x6cc
++  __TEXT.__oslogstring: 0x2022
++  __TEXT.__swift_as_entry: 0xec
++  __TEXT.__swift_as_ret: 0xf8
+   __TEXT.__swift5_protos: 0x20
+-  __TEXT.__unwind_info: 0xe40
+-  __TEXT.__eh_frame: 0x2260
++  __TEXT.__unwind_info: 0x11f8
++  __TEXT.__eh_frame: 0x2bf8
+   __TEXT.__objc_classname: 0x96
+-  __TEXT.__objc_methname: 0xa10
++  __TEXT.__objc_methname: 0xb99
+   __TEXT.__objc_methtype: 0x37c
+-  __DATA_CONST.__got: 0x340
+-  __DATA_CONST.__const: 0x160
+-  __DATA_CONST.__objc_classlist: 0x40
++  __DATA_CONST.__got: 0x418
++  __DATA_CONST.__const: 0x190
++  __DATA_CONST.__objc_classlist: 0x50
+   __DATA_CONST.__objc_catlist: 0x8
+   __DATA_CONST.__objc_protolist: 0x70
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x338
++  __DATA_CONST.__objc_selrefs: 0x3b8
+   __DATA_CONST.__objc_protorefs: 0x48
+-  __AUTH_CONST.__auth_got: 0xaa0
+-  __AUTH_CONST.__auth_ptr: 0x348
+-  __AUTH_CONST.__const: 0x15a8
+-  __AUTH_CONST.__objc_const: 0xb80
+-  __AUTH.__objc_data: 0x610
+-  __AUTH.__data: 0x3b0
+-  __DATA.__data: 0x8c0
+-  __DATA.__bss: 0x1500
+-  __DATA.__common: 0x88
++  __AUTH_CONST.__auth_got: 0xcb8
++  __AUTH_CONST.__auth_ptr: 0x458
++  __AUTH_CONST.__const: 0x1b88
++  __AUTH_CONST.__objc_const: 0xd10
++  __AUTH.__objc_data: 0x678
++  __AUTH.__data: 0x570
++  __DATA.__data: 0xab8
++  __DATA.__bss: 0x1ba0
++  __DATA.__common: 0xa0
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
++  - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+   - /System/Library/Frameworks/Contacts.framework/Versions/A/Contacts
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+
+   - /System/Library/PrivateFrameworks/AAAFoundationSwift.framework/Versions/A/AAAFoundationSwift
+   - /System/Library/PrivateFrameworks/AskToCore.framework/Versions/A/AskToCore
+   - /System/Library/PrivateFrameworks/FeatureFlags.framework/Versions/A/FeatureFlags
++  - /System/Library/PrivateFrameworks/ScreenTimeCore.framework/Versions/A/ScreenTimeCore
+   - /System/iOSSupport/System/Library/Frameworks/ExtensionKit.framework/Versions/A/ExtensionKit
+   - /System/iOSSupport/System/Library/Frameworks/LinkPresentation.framework/Versions/A/LinkPresentation
+   - /System/iOSSupport/System/Library/Frameworks/Messages.framework/Versions/A/Messages
+   - /System/iOSSupport/System/Library/Frameworks/SwiftUI.framework/Versions/A/SwiftUI
+   - /System/iOSSupport/System/Library/Frameworks/UIKit.framework/Versions/A/UIKit
++  - /System/iOSSupport/System/Library/PrivateFrameworks/ScreenTimeUI.framework/Versions/A/ScreenTimeUI
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/swift/libswiftAVFoundation.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 14390C16-45BD-3134-91D4-E30CA8D06828
+-  Functions: 954
+-  Symbols:   577
++  UUID: 9AB91267-4BB9-3BB6-8723-B8D8966AA0A2
++  Functions: 1216
++  Symbols:   661
+   CStrings:  0
+ 
+Symbols:
++ _OBJC_CLASS_$_LSApplicationRecord
++ _OBJC_CLASS_$_NSDistributedNotificationCenter
++ _OBJC_CLASS_$_NSNumber
++ _OBJC_CLASS_$_STManagementState
++ _OBJC_CLASS_$_STPasscodeController
++ _OBJC_CLASS_$_UIApplication
++ _STNotificationKeyPINSuccess
++ _STRestrictionsPINControllerDidFinishNotification
++ _UILayoutFittingCompressedSize
++ __DATA__TtC7AskToUI27ScreenTimePasscodePresenter
++ __DATA__TtC7AskToUI40ResponseUIExtensionAvailabilityViewModel
++ __INSTANCE_METHODS__TtC7AskToUI27ScreenTimePasscodePresenter
++ __IVARS__TtC7AskToUI27ScreenTimePasscodePresenter
++ __IVARS__TtC7AskToUI40ResponseUIExtensionAvailabilityViewModel
++ __METACLASS_DATA__TtC7AskToUI27ScreenTimePasscodePresenter
++ __METACLASS_DATA__TtC7AskToUI40ResponseUIExtensionAvailabilityViewModel
++ ___swift_project_boxed_opaque_existential_0Tm
++ __swiftEmptySetSingleton
++ _associated conformance 7AskToUI20ApproveInPersonErrorO10Foundation09LocalizedG0AAs0G0
++ _associated conformance 7AskToUI20ApproveInPersonErrorOSHAASQ
++ _associated conformance 7AskToUI37ScreenTimePasscodeAuthenticationStateOSHAASQ
++ _associated conformance 7AskToUI40ResponseUIExtensionAvailabilityViewModelC7Combine16ObservableObjectAA0K19WillChangePublisherAdEP_AD0N0
++ _associated conformance So38UIApplicationOpenExternalURLOptionsKeyaSHSCSQ
++ _associated conformance So38UIApplicationOpenExternalURLOptionsKeyas20_SwiftNewtypeWrapperSCSY
++ _associated conformance So38UIApplicationOpenExternalURLOptionsKeyas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
++ _objc_retain_x27
++ _symbolic $s7Combine16ObservableObjectP
++ _symbolic $ss21_ObjectiveCBridgeableP
++ _symbolic Say_____G 19ExtensionFoundation03AppA8IdentityV
++ _symbolic Say_____G 5AskTo14ATAnswerChoiceC
++ _symbolic So8NSStringC
++ _symbolic _____ 19ExtensionFoundation03AppA5PointV7MonitorC
++ _symbolic _____ 7AskToUI20ApproveInPersonErrorO
++ _symbolic _____ 7AskToUI27ScreenTimePasscodePresenterC
++ _symbolic _____ 7AskToUI37ScreenTimePasscodeAuthenticationStateO
++ _symbolic _____ 7AskToUI40ResponseUIExtensionAvailabilityViewModelC
++ _symbolic _____ 7Combine25ObservableObjectPublisherC
++ _symbolic _____ 9AskToCore9ATPayloadC
++ _symbolic _____ So38UIApplicationOpenExternalURLOptionsKeya
++ _symbolic _____ s12StaticStringV
++ _symbolic _____Sg 7AskToUI27ScreenTimePasscodePresenterC
++ _symbolic _____Sg 9AskToCore9ATPayloadC
++ _symbolic _____SgXw 7AskToUI27ScreenTimePasscodePresenterC
++ _symbolic _____XDXMT 7AskToUI40ResponseUIExtensionAvailabilityViewModelC
++ _symbolic ______ypt So38UIApplicationOpenExternalURLOptionsKeya
++ _symbolic _____ySSG s11_SetStorageC
++ _symbolic _____ySay_____GG 7Combine9PublishedV 19ExtensionFoundation03AppC8IdentityV
++ _symbolic _____ySay_____GSS_____y_____GG 7SwiftUI7ForEachV 5AskTo14ATAnswerChoiceC AA6ButtonV AA4TextV
++ _symbolic _____ySay_____GSS_____y_____GG_AFt 7SwiftUI7ForEachV 5AskTo14ATAnswerChoiceC AA6ButtonV AA4TextV
++ _symbolic _____ySay_____G_G 7Combine9PublishedV9PublisherV 19ExtensionFoundation03AppD8IdentityV
++ _symbolic _____ySbG 7SwiftUI5StateV
++ _symbolic _____y_____G 7SwiftUI11StateObjectV 05AskToB040ResponseUIExtensionAvailabilityViewModelC
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 19ExtensionFoundation03AppD8IdentityV
++ _symbolic _____y_____G_ACt 7SwiftUI6ButtonV AA4TextV
++ _symbolic _____y_____SgG 7SwiftUI5StateV 05AskToB027ScreenTimePasscodePresenterC
++ _symbolic _____y_____SgG 7SwiftUI5StateV 10Foundation3URLV
++ _symbolic _____y_____SgG 7SwiftUI5StateV 9AskToCore9ATPayloadC
++ _symbolic _____y______pSgG 7SwiftUI5StateV s5ErrorP
++ _symbolic _____y_____ySay_____GSS_____y_____GG_AGtG 7SwiftUI9TupleViewV AA7ForEachV 5AskTo14ATAnswerChoiceC AA6ButtonV AA4TextV
++ _symbolic _____y_____y_____G_ADtG 7SwiftUI9TupleViewV AA6ButtonV AA4TextV
++ _symbolic _____y_____y___________y_____y_____y_____G_Qo__A2EtG_____yAdAGQo__ABy_____ySay_____GSSAEG_AEtG_____Qo_ 7SwiftUI4ViewPAAE5alert_11isPresented10presenting7actionsQrAA18LocalizedStringKeyV_AA7BindingVySbGqd_0_Sgqd__qd_0_XEtAaBRd__r0_lFQO AcAEAD_AeG7messageQrAA4TextV_ALqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQO AA05EmptyC0V AA05TupleC0V AcAE16keyboardShortcutyQrAA08KeyboardR0VFQO AA6ButtonV AP AA19_ConditionalContentV AA7ForEachV 5AskTo14ATAnswerChoiceC 0yZ4Core9ATPayloadC
++ _symbolic _____y_____y_____y___________y_____y_____y_____G_Qo__A2EtG_____yAdAGQo__ABy_____ySay_____GSSAEG_AEtG_____Qo__AByAE_AEtGADQo_ 7SwiftUI4ViewPAAE5alert_11isPresented7actions7messageQrAA18LocalizedStringKeyV_AA7BindingVySbGqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQO AcAEAD_AE10presentingAFQrAI_ALqd_0_Sgqd__qd_0_XEtAaBRd__r0_lFQO AcAEAD_AefGQrAA4TextV_ALqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQO AA05EmptyC0V AA05TupleC0V AcAE16keyboardShortcutyQrAA08KeyboardR0VFQO AA6ButtonV AP AA19_ConditionalContentV AA7ForEachV 5AskTo14ATAnswerChoiceC 0yZ4Core9ATPayloadC
++ _symbolic _____y_____y_____y_____y___________y_____y_____y_____G_Qo__A2FtG_____yAeBGQo__ACy_____ySay_____GSSAFG_AFtG_____Qo__ACyAF_AFtGAEQo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE5alert_11isPresented7actions7messageQrAA18LocalizedStringKeyV_AA7BindingVySbGqd__yXEqd_0_yXEtAaDRd__AaDRd_0_r0_lFQO AeAEAF_AG10presentingAHQrAK_ANqd_0_Sgqd__qd_0_XEtAaDRd__r0_lFQO AeAEAF_AghIQrAA4TextV_ANqd__yXEqd_0_yXEtAaDRd__AaDRd_0_r0_lFQO AA05EmptyE0V AA05TupleE0V AeAE16keyboardShortcutyQrAA08KeyboardT0VFQO AA6ButtonV AR AA012_ConditionalD0V AA7ForEachV 5AskTo14ATAnswerChoiceC 0Z6ToCore9ATPayloadC AA25_AppearanceActionModifierV
++ _symbolic _____y_____y_____y_____y_____y___________y_____y_____y_____G_Qo__A2FtG_____yAeBGQo__ACy_____ySay_____GSSAFG_AFtG_____Qo__ACyAF_AFtGAEQo______G_AfE______pQo_ 7SwiftUI4ViewPAAE5alert_11isPresented10presenting7actions7messageQrAA18LocalizedStringKeyV_AA7BindingVySbGqd_1_Sgqd__qd_1_XEqd_0_qd_1_XEtAaBRd__AaBRd_0_r1_lFQO AA15ModifiedContentV AcAEAD_AegHQrAJ_AMqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQO AcAEAD_AefGQrAJ_AMqd_0_Sgqd__qd_0_XEtAaBRd__r0_lFQO AcAEAD_AegHQrAA4TextV_AMqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQO AA05EmptyC0V AA05TupleC0V AcAE16keyboardShortcutyQrAA08KeyboardT0VFQO AA6ButtonV AS AA012_ConditionalO0V AA7ForEachV 5AskTo14ATAnswerChoiceC 0Z6ToCore9ATPayloadC AA25_AppearanceActionModifierV s5ErrorP
++ _symbolic _____y_____y_____y_____y_____y_____y___________y_____y_____y_____G_Qo__A2FtG_____yAeBGQo__ACy_____ySay_____GSSAFG_AFtG_____Qo__ACyAF_AFtGAEQo______G_AfE______pQo__SbQo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AcAE5alert_11isPresented10presenting7actions7messageQrAA18LocalizedStringKeyV_AA7BindingVySbGqd_1_Sgqd__qd_1_XEqd_0_qd_1_XEtAaBRd__AaBRd_0_r1_lFQO AA15ModifiedContentV AcAEAG_AhjKQrAM_APqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQO AcAEAG_AhiJQrAM_APqd_0_Sgqd__qd_0_XEtAaBRd__r0_lFQO AcAEAG_AhjKQrAA4TextV_APqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQO AA05EmptyC0V AA05TupleC0V AcAE16keyboardShortcutyQrAA08KeyboardX0VFQO AA6ButtonV AV AA012_ConditionalS0V AA7ForEachV 5AskTo14ATAnswerChoiceC 9AskToCore9ATPayloadC AA25_AppearanceActionModifierV s5ErrorP
++ _symbolic _____y_____y_____y_____y_____y_____y_____y___________y_____y_____y_____G_Qo__A2FtG_____yAeBGQo__ACy_____ySay_____GSSAFG_AFtG_____Qo__ACyAF_AFtGAEQo______G_AfE______pQo__SbQo__SbQo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AcAEAdeF_Qrqd___Sbyqd___qd__tctSQRd__lFQO AcAE5alert_11isPresented10presenting7actions7messageQrAA18LocalizedStringKeyV_AA7BindingVySbGqd_1_Sgqd__qd_1_XEqd_0_qd_1_XEtAaBRd__AaBRd_0_r1_lFQO AA15ModifiedContentV AcAEAG_AhjKQrAM_APqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQO AcAEAG_AhiJQrAM_APqd_0_Sgqd__qd_0_XEtAaBRd__r0_lFQO AcAEAG_AhjKQrAA4TextV_APqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQO AA05EmptyC0V AA05TupleC0V AcAE16keyboardShortcutyQrAA08KeyboardX0VFQO AA6ButtonV AV AA012_ConditionalS0V AA7ForEachV 5AskTo14ATAnswerChoiceC 9AskToCore9ATPayloadC AA25_AppearanceActionModifierV s5ErrorP
++ _symbolic _____y_____ypG s18_DictionaryStorageC So38UIApplicationOpenExternalURLOptionsKeya
++ _symbolic y_____cSg 7AskToUI37ScreenTimePasscodeAuthenticationStateO
++ _symbolic ypSg
++ _symbolic yyycc
++ _type_layout_string So38UIApplicationOpenExternalURLOptionsKeya
++ block_copy_helper.64
++ block_copy_helper.67
++ block_copy_helper.71
++ block_copy_helper.82
++ block_copy_helper.88
++ block_descriptor.66
++ block_descriptor.69
++ block_descriptor.73
++ block_descriptor.84
++ block_descriptor.90
++ block_destroy_helper.65
++ block_destroy_helper.68
++ block_destroy_helper.72
++ block_destroy_helper.83
++ block_destroy_helper.89
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAcAEAdeF_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAcAE5alert_11isPresented10presenting7actions7messageQrAA18LocalizedStringKeyV_AA7BindingVySbGqd_1_Sgqd__qd_1_XEqd_0_qd_1_XEtAaBRd__AaBRd_0_r1_lFQOyAA15ModifiedContentVyAcAEAG_AhjKQrAM_APqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQOyAcAEAG_AhiJQrAM_APqd_0_Sgqd__qd_0_XEtAaBRd__r0_lFQOyAcAEAG_AhjKQrAA4TextV_APqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQOyAA05EmptyC0V_AA05TupleC0VyAcAE16keyboardShortcutyQrAA08KeyboardX0VFQOyAA6ButtonVyAVG_Qo__A4_A4_tGAA012_ConditionalS0VyAvXGQo__AZyAA7ForEachVySay5AskTo14ATAnswerChoiceCGSSA4_G_A4_tG9AskToCore9ATPayloadCQo__AZyA4__A4_tGAVQo_AA25_AppearanceActionModifierVG_A4_AVs5Error_pQo__SbQo__SbQo_HO.34
++ objectdestroy.18Tm
++ objectdestroy.58Tm
++ objectdestroy.59Tm
++ objectdestroy.5Tm
++ objectdestroy.80Tm
+- ___swift_project_boxed_opaque_existential_1Tm
+- _symbolic _____ 5AskTo10ATQuestionC
+- _symbolic _____y_____y___________y_____y_____y_____G_Qo__A2EtG_____yAdAGQo__SbQo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AcAE5alert_11isPresented7actions7messageQrAA4TextV_AA7BindingVySbGqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQO AA05EmptyC0V AA05TupleC0V AcAE16keyboardShortcutyQrAA08KeyboardR0VFQO AA6ButtonV AL AA19_ConditionalContentV
+- _symbolic _____y_____y_____y___________y_____y_____y_____G_Qo__A2EtG_____yAdAGQo__SbQo__SbQo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AcAEAdeF_Qrqd___Sbyqd___qd__tctSQRd__lFQO AcAE5alert_11isPresented7actions7messageQrAA4TextV_AA7BindingVySbGqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQO AA05EmptyC0V AA05TupleC0V AcAE16keyboardShortcutyQrAA08KeyboardR0VFQO AA6ButtonV AL AA19_ConditionalContentV
+- block_copy_helper.48
+- block_copy_helper.53
+- block_copy_helper.79
+- block_copy_helper.85
+- block_descriptor.50
+- block_descriptor.55
+- block_descriptor.81
+- block_descriptor.87
+- block_destroy_helper.49
+- block_destroy_helper.54
+- block_destroy_helper.80
+- block_destroy_helper.86
+- get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAcAEAdeF_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAcAE5alert_11isPresented7actions7messageQrAA4TextV_AA7BindingVySbGqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQOyAA05EmptyC0V_AA05TupleC0VyAcAE16keyboardShortcutyQrAA08KeyboardR0VFQOyAA6ButtonVyALG_Qo__A2YtGAA19_ConditionalContentVyAlQGQo__SbQo__SbQo_HO.24
+- objectdestroy.77Tm
+
+```

@@ -1,0 +1,177 @@
+## Reminders
+
+> `/System/Applications/Reminders.app/Contents/MacOS/Reminders`
+
+```diff
+
+-3810.0.0.0.0
+-  __TEXT.__text: 0x40af00
+-  __TEXT.__auth_stubs: 0xf900
++3856.0.0.0.0
++  __TEXT.__text: 0x4121bc
++  __TEXT.__auth_stubs: 0xfba0
+   __TEXT.__objc_stubs: 0x2480
+-  __TEXT.__objc_methlist: 0x7174
+-  __TEXT.__const: 0x16694
+-  __TEXT.__objc_methname: 0x101f4
+-  __TEXT.__cstring: 0x1baad
++  __TEXT.__objc_methlist: 0x72cc
++  __TEXT.__const: 0x16774
++  __TEXT.__objc_methname: 0x1025e
++  __TEXT.__cstring: 0x1bc6d
+   __TEXT.__objc_classname: 0x898
+-  __TEXT.__objc_methtype: 0x55b4
++  __TEXT.__objc_methtype: 0x5584
+   __TEXT.__gcc_except_tab: 0x5c
+-  __TEXT.__oslogstring: 0x982a
+-  __TEXT.__swift5_typeref: 0xe888
+-  __TEXT.__constg_swiftt: 0xf434
+-  __TEXT.__swift5_reflstr: 0xb900
+-  __TEXT.__swift5_fieldmd: 0xa12c
++  __TEXT.__oslogstring: 0x98ca
++  __TEXT.__swift5_typeref: 0xe960
++  __TEXT.__constg_swiftt: 0xf574
++  __TEXT.__swift5_reflstr: 0xb9d0
++  __TEXT.__swift5_fieldmd: 0xa1a4
+   __TEXT.__swift5_builtin: 0x2d0
+   __TEXT.__swift5_assocty: 0xd58
+-  __TEXT.__swift5_proto: 0xc38
+-  __TEXT.__swift5_types: 0x9ac
+-  __TEXT.__swift5_capture: 0x3c58
+-  __TEXT.__swift5_protos: 0x464
+-  __TEXT.__swift_as_entry: 0x2b0
+-  __TEXT.__swift_as_ret: 0x2f4
++  __TEXT.__swift5_proto: 0xc34
++  __TEXT.__swift5_types: 0x9a8
++  __TEXT.__swift5_capture: 0x3cc4
++  __TEXT.__swift5_protos: 0x468
++  __TEXT.__swift_as_entry: 0x2b8
++  __TEXT.__swift_as_ret: 0x300
+   __TEXT.__swift5_mpenum: 0x54
+   __TEXT.__swift5_entry: 0x8
+-  __TEXT.__unwind_info: 0x9dc0
+-  __TEXT.__eh_frame: 0xaaa0
+-  __DATA_CONST.__auth_got: 0x7c90
+-  __DATA_CONST.__got: 0x3498
+-  __DATA_CONST.__auth_ptr: 0x3d28
+-  __DATA_CONST.__const: 0x11f48
++  __TEXT.__unwind_info: 0x9ed8
++  __TEXT.__eh_frame: 0xac70
++  __DATA_CONST.__auth_got: 0x7de0
++  __DATA_CONST.__got: 0x3500
++  __DATA_CONST.__auth_ptr: 0x3db0
++  __DATA_CONST.__const: 0x11f90
+   __DATA_CONST.__cfstring: 0x3c0
+   __DATA_CONST.__objc_classlist: 0xa68
+   __DATA_CONST.__objc_catlist: 0x18
+
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_protorefs: 0x1f8
+   __DATA_CONST.__objc_superrefs: 0x50
+-  __DATA.__objc_const: 0x18070
+-  __DATA.__objc_selrefs: 0x4c10
++  __DATA.__objc_const: 0x18188
++  __DATA.__objc_selrefs: 0x4c58
+   __DATA.__objc_ivar: 0xcc
+-  __DATA.__objc_data: 0xb628
+-  __DATA.__data: 0x1ff30
++  __DATA.__objc_data: 0xbae0
++  __DATA.__data: 0x20270
+   __DATA.__objc_stublist: 0x78
+-  __DATA.__bss: 0xeaf8
+-  __DATA.__common: 0x3e8
++  __DATA.__bss: 0xe9f8
++  __DATA.__common: 0x400
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+   - /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 5709AA22-2515-3E4A-9796-7C8DF90DAD65
+-  Functions: 13419
+-  Symbols:   6821
++  UUID: 90283123-6D5A-337F-BD58-58C8AD4BF0C3
++  Functions: 13495
++  Symbols:   6880
+   CStrings:  0
+ 
+Symbols:
++ _$s15RemindersUICore14TTRPrivacyTypeO12urgentAlarmsyACSo26REMFindMyDeviceInformationC_tcACmFWC
++ _$s15RemindersUICore15TTRUserDefaultsC19hasAddedUrgentAlarmSbvg
++ _$s15RemindersUICore15TTRUserDefaultsC20WelcomeScreenVersionO3v24yA2EmFWC
++ _$s15RemindersUICore16TTRListBadgeViewC016ttrAccessibilityD10ColorLabelSSSgvsTj
++ _$s15RemindersUICore18TTRMPrivacyCheckerC8delegate24unUserNotificationCenter10geoService013notificationsK012userDefaults011urgentAlarmK020findMyDeviceProviderAcA0cD8Delegate_p_So06UNUserhI0CAA014TTRGeoLocationK0CSgAA022TTRNotificationsAccessK4Type_pSgAA015TTRNotificationz7FeaturegN0_AA010TTRPrivacydgN0AA09TTRUrgentpz7FeaturegN0pAA09TTRUrgentp13AuthorizationK4Type_pSgAA07TTRFindrsT4Type_pSgtcfc
++ _$s15RemindersUICore20TTRRemindersListTipsV5TipIDO14addUrgentAlarmyA2EmFWC
++ _$s15RemindersUICore20TTRRemindersListTipsV5TipIDOMn
++ _$s15RemindersUICore20TTRRemindersListTipsV5TipIDOSHAAMc
++ _$s15RemindersUICore20TTRRemindersListTipsV5TipIDOSQAAMc
++ _$s15RemindersUICore20TTRTipAddUrgentAlarmV6TipKit0G0AAMc
++ _$s15RemindersUICore20TTRTipAddUrgentAlarmVACycfC
++ _$s15RemindersUICore20TTRTipAddUrgentAlarmVMa
++ _$s15RemindersUICore21TTRLocalizableStringsO0A4ListO41autoCategorizationModelsRestrictedMessage6reason15isMainlandChinaSS19ReminderKitInternal013REMGenerativeh12AvailabilityI6ReasonO_SbtFZ
++ _$s15RemindersUICore21TTRLocalizableStringsO16SuggestGroceriesO03addF14ListButtonNameSSvgZ
++ _$s15RemindersUICore21TTRLocalizableStringsO16SuggestGroceriesO07defaultF8ListNameSSvgZ
++ _$s15RemindersUICore21TTRLocalizableStringsO16SuggestGroceriesO12cellSubtitleSSvgZ
++ _$s15RemindersUICore21TTRLocalizableStringsO16SuggestGroceriesO9cellTitleSSvgZ
++ _$s15RemindersUICore21TTRLocalizableStringsO8WhatsNewO06urgentA11SnoozeTitleSSvgZ
++ _$s15RemindersUICore21TTRLocalizableStringsO8WhatsNewO06urgentA13AddAlarmTitleSSvgZ
++ _$s15RemindersUICore21TTRLocalizableStringsO8WhatsNewO06urgentA17IntroductionTitleSSvgZ
++ _$s15RemindersUICore21TTRLocalizableStringsO8WhatsNewO06urgentA17SnoozeDescriptionSSvgZ
++ _$s15RemindersUICore21TTRLocalizableStringsO8WhatsNewO06urgentA19AddAlarmDescriptionSSvgZ
++ _$s15RemindersUICore21TTRLocalizableStringsO8WhatsNewO06urgentA5TitleSSvgZ
++ _$s15RemindersUICore21TTRLocalizableStringsO8WhatsNewO24generalIntroductionTitleSSvgZ
++ _$s15RemindersUICore25TTRAccountsListsViewModelC4ListV03remG019sharingContactsData14reminderCountsAESo7REMListC_AC07SharingjK0VSg19ReminderKitInternal011REMAccountsgkE0C0pM0V22ComputedCountContainerVtcfC
++ _$s15RemindersUICore25TTRAccountsListsViewModelC5model7options21accountMigrationState23cloudKitNetworkActivity05smartD12DisplayOrder0pD10Visibility06pinnedD12ContactsData23currentHashtagSelection9isEditing3tip17permissionRequest0I14ForUpgradeHint26shouldShowSuggestGroceriesAC08ReminderM8Internal015REMAccountsListvE0C0F0V_AC0F14CreationOptionVAA08TTRCloudmJ7ManagerC0jK0OSo10REMAccountCXEAA08TTRCloudmnO7MonitorC0O0OA1_XEAA11TTRListTypeO015PredefinedSmartdqR0VA7_019PredefinedSmartListS7OptionsVSDySo11REMObjectIDCAC07SharinguV0VGAQ24REMHashtagLabelSpecifierOSgSbAC3TipVSgAA26TTRPermissionConfigurationVSgA1_SgSbyXEtcfc
++ _$s15RemindersUICore25TTRAccountsListsViewModelC7AccountV21supportsGroceriesListSbvg
++ _$s15RemindersUICore29TTRListSectionContextProtocolMp
++ _$s15RemindersUICore29TTRListSectionContextProtocolP11hasSectionsSbvgTj
++ _$s15RemindersUICore30TTRAccountsListsInteractorTypeP020saveLastSelectedListF0yyAA07TTRListF0OFTj
++ _$s15RemindersUICore30TTRAccountsListsInteractorTypeP22createNewGroceriesList7account10completionySo10REMAccountC_ySo7REMListCctFTj
++ _$s15RemindersUICore30TTRAccountsListsInteractorTypeP26shouldShowSuggestGroceriesSbyFTj
++ _$s15RemindersUICore33TTRMDynamicFontSizeCacheProvidingPA2A0c11AccountCelldF8ProviderVRszrlE04bodyD0AEvgZ
++ _$s15RemindersUICore34TTRAccountsListsInteractorDelegateP45interactorShouldShowSuggestGroceriesDidChangeyyAA0cdE4Type_pFTq
++ _$s15RemindersUICore35TTRMDynamicSymbolSizeCacheProvidingPA2A0c16AccountCellImageF8ProviderVRszrlE7defaultAEvgZ
++ _$s15RemindersUICore39TTRMDynamicAccountCellFontCacheProviderV0G6ResultV05countF0So6NSFontCvg
++ _$s15RemindersUICore39TTRMDynamicAccountCellFontCacheProviderV0G6ResultV05titleF0So6NSFontCvg
++ _$s15RemindersUICore39TTRMDynamicAccountCellFontCacheProviderV0G6ResultV06headerF0So6NSFontCvg
++ _$s15RemindersUICore39TTRMDynamicAccountCellFontCacheProviderV0G6ResultVMa
++ _$s15RemindersUICore39TTRMDynamicAccountCellFontCacheProviderVMa
++ _$s15RemindersUICore39TTRMDynamicAccountCellFontCacheProviderVMn
++ _$s15RemindersUICore40TTRMDynamicAccountCellImageCacheProviderV0G6ResultV14addButtonWidth12CoreGraphics7CGFloatVvg
++ _$s15RemindersUICore40TTRMDynamicAccountCellImageCacheProviderV0G6ResultV16shareButtonWidth12CoreGraphics7CGFloatVvg
++ _$s15RemindersUICore40TTRMDynamicAccountCellImageCacheProviderV0G6ResultV9badgeSize12CoreGraphics7CGFloatVvg
++ _$s15RemindersUICore40TTRMDynamicAccountCellImageCacheProviderV0G6ResultVMa
++ _$s15RemindersUICore40TTRMDynamicAccountCellImageCacheProviderVMa
++ _$s15RemindersUICore40TTRMDynamicAccountCellImageCacheProviderVMn
++ _$s15RemindersUICore41TTRAccountsListsInteractorDeleteArgumentsV18isSuggestGroceriesSbvg
++ _$s15RemindersUICore48TTRAccountsListsInteractorSmartListObservingTypeP28setSuggestGroceriesDismissedyySbFTj
++ _$s15RemindersUICore9TTRMAssetO5ImageO14WhatsNewBulletO5alarmSo7NSImageCvgZ
++ _$s15RemindersUICore9TTRMAssetO5ImageO14WhatsNewBulletO6snoozeSo7NSImageCvgZ
++ _$s19ReminderKitInternal15REMFeatureFlagsO11urgentAlertyA2CmFWC
++ _$s19ReminderKitInternal23REMAccountsListDataViewC0A6CountsV22ComputedCountContainerV4zeroAGvgZ
++ _$s19ReminderKitInternal23REMAccountsListDataViewC0A6CountsV22ComputedCountContainerVMa
++ _$s19ReminderKitInternal23REMAccountsListDataViewC12FetchOptionsV13fetchAccounts0jA6Counts0J13HashtagLabels0j5SmartemN00j33UserDefinedVisibilityOfPredefinedO5Lists0j13OrderedPinnedU00J25SuggestGroceriesDismissedAESb_AC016CachablePropertyH5StyleOSbANS3btcfC
++ _$s19ReminderKitInternal38REMGenerativeModelsAvailabilityManagerC15isMainlandChina7featureSbAA0dE7FeatureO_tF
++ _$s19ReminderKitInternal42REMGenerativeModelsAvailabilityManagerTypePAAE28availabilityRestrictedReasonyAA0defjK0OSgAA0dE7FeatureOF
++ _$s19ReminderKitInternal47REMGenerativeModelsAvailabilityRestrictedReasonOMa
++ _$s19ReminderKitInternal47REMGenerativeModelsAvailabilityRestrictedReasonOMn
++ _$sScP10backgroundScPvgZ
++ _$sScT5valuexvg
++ _$sScT5valuexvgTu
++ _$sSo21REMDaemonUserDefaultsC15RemindersUICore027TTRUrgentAlarmAccessFeaturebC0ACWP
++ _$sSo21REMListSectionContextC15RemindersUICore07TTRListbC8ProtocolACWP
++ _$sSo8REMStoreC19ReminderKitInternalE28fetchFindMyDeviceInformationSo07REMFindghI0CyYaKF
++ _$sSo8REMStoreC19ReminderKitInternalE28fetchFindMyDeviceInformationSo07REMFindghI0CyYaKFTu
++ _OBJC_CLASS_$_REMListSectionContext
+- _$s15RemindersUICore14TTRPrivacyTypeO12urgentAlarmsyA2CmFWC
+- _$s15RemindersUICore18TTRMPrivacyCheckerC8delegate24unUserNotificationCenter10geoService013notificationsK012userDefaults011urgentAlarmK0AcA0cD8Delegate_p_So06UNUserhI0CAA014TTRGeoLocationK0CSgAA022TTRNotificationsAccessK4Type_pSgAA015TTRNotificationv7FeaturegN0_AA010TTRPrivacydgN0pAA09TTRUrgentp13AuthorizationkW0_pSgtcfc
+- _$s15RemindersUICore21TTRLocalizableStringsO0A4ListO39autoCategorizationModelsDownloadMessageSSvgZ
+- _$s15RemindersUICore25TTRAccountsListsViewModelC5model7options21accountMigrationState23cloudKitNetworkActivity05smartD12DisplayOrder0pD10Visibility06pinnedD12ContactsData23currentHashtagSelection9isEditing3tip17permissionRequest0I14ForUpgradeHintAC08ReminderM8Internal015REMAccountsListvE0C0F0V_AC0F14CreationOptionVAA08TTRCloudmJ7ManagerC0jK0OSo10REMAccountCXEAA08TTRCloudmnO7MonitorC0O0OA0_XEAA11TTRListTypeO015PredefinedSmartdqR0VA6_019PredefinedSmartListS7OptionsVSDySo11REMObjectIDCAC07SharinguV0VGAP24REMHashtagLabelSpecifierOSgSbAC3TipVSgAA26TTRPermissionConfigurationVSgA0_Sgtcfc
+- _$s15RemindersUICore35TTRMAccessibilitySymbolSizeCategoryO021accountListCountLabelE012CoreGraphics7CGFloatVvg
+- _$s15RemindersUICore35TTRMAccessibilitySymbolSizeCategoryO27accountListShareButtonWidth12CoreGraphics7CGFloatVvg
+- _$s19ReminderKitInternal23REMAccountsListDataViewC12FetchOptionsV13fetchAccounts0jA6Counts0J13HashtagLabels0j5SmartemN00j33UserDefinedVisibilityOfPredefinedO5Lists0j13OrderedPinnedU0AESb_AC016CachablePropertyH5StyleOSbAMS2btcfC
+- _$s19ReminderKitInternal42REMGenerativeModelsAvailabilityManagerTypePAAE19isRestrictedFeatureySbAA0deK0OF
+
+```

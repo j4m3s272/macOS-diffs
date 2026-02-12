@@ -1,0 +1,58 @@
+## WebGPU
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/WebGPU.framework/Versions/A/WebGPU`
+
+```diff
+
+-622.1.22.11.14
+-  __TEXT.__text: 0x21e2b4
++622.2.11.11.9
++  __TEXT.__text: 0x21e8bc
+   __TEXT.__auth_stubs: 0xc50
+   __TEXT.__objc_methlist: 0x1f0
+-  __TEXT.__const: 0x1080
+-  __TEXT.__gcc_except_tab: 0x7b50
+-  __TEXT.__cstring: 0x40bfe
++  __TEXT.__const: 0x1020
++  __TEXT.__gcc_except_tab: 0x7b54
++  __TEXT.__cstring: 0x40c04
+   __TEXT.__unwind_info: 0x1e90
+   __TEXT.__objc_classname: 0x54
+   __TEXT.__objc_methname: 0x2927
+
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libicucore.A.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 6E945FC7-A095-36FE-A0C7-CE21DFFFC3C5
+-  Functions: 2666
+-  Symbols:   4314
++  UUID: 3E16278D-F4D8-313D-B103-E114FE727FCC
++  Functions: 2676
++  Symbols:   4326
+   CStrings:  0
+ 
+Symbols:
++ __ZN3WTF37tryMakeStringImplFromAdaptersInternalIJNS_17StringTypeAdapterINS_12ASCIILiteralEvEENS1_IN4WGSL3AST10IdentifierEvEES3_S7_S3_NS1_INS_6StringEvEES3_S9_S3_EEENS_6RefPtrINS_10StringImplENS_12RawPtrTraitsISB_EENS_21DefaultRefDerefTraitsISB_EEEEjbDpT_
++ __ZN3WTF37tryMakeStringImplFromAdaptersInternalIJNS_17StringTypeAdapterINS_12ASCIILiteralEvEENS1_IN4WGSL3AST10IdentifierEvEES3_S7_S3_S7_S3_S7_S3_NS1_INS_6StringEvEES3_S9_S3_EEENS_6RefPtrINS_10StringImplENS_12RawPtrTraitsISB_EENS_21DefaultRefDerefTraitsISB_EEEEjbDpT_
++ __ZN3WTF6VectorIN4WGSL18CompilationMessageELm0ENS_15CrashOnOverflowELm16ENS_10FastMallocEEC1ESt16initializer_listIS2_E
++ __ZN3WTF6VectorIjLm0ENS_15CrashOnOverflowELm16ENS_10FastMallocEE8growImplILNS_13FailureActionE0EEEbm
++ __ZN4WGSL11FailedCheckD1Ev
++ __ZN4WGSL18AttributeValidator16validateStructIOENS_11ShaderStageERKNS_5Types6StructENS_9DirectionERN3WTF7HashSetINS_7BuiltinENS7_7IntHashIS9_EENS7_20StrongEnumHashTraitsIS9_EENS7_15HashTableTraitsELNS7_17ShouldValidateKeyE1EEERNS8_IyNS7_11DefaultHashIyEENS7_29UnsignedWithZeroKeyHashTraitsIyEESE_LSF_1EEE
++ __ZN4WGSL18AttributeValidator5errorIJN3WTF12ASCIILiteralENS2_6StringES3_EEEvRKNS_10SourceSpanEDpOT_
++ __ZN4WGSL18AttributeValidator5errorIJN3WTF12ASCIILiteralENS2_6StringES3_S4_S3_EEEvRKNS_10SourceSpanEDpOT_
++ __ZN4WGSL18AttributeValidator5errorIJN3WTF12ASCIILiteralERNS_3AST10IdentifierES3_S6_S3_NS2_6StringES3_S7_S3_EEEvRKNS_10SourceSpanEDpOT_
++ __ZN4WGSL18AttributeValidator5errorIJN3WTF12ASCIILiteralERNS_3AST10IdentifierES3_S6_S3_S6_S3_S6_S3_NS2_6StringES3_S7_S3_EEEvRKNS_10SourceSpanEDpOT_
++ __ZN4WGSL18AttributeValidator5errorIJN3WTF12ASCIILiteralERxS3_jEEEvRKNS_10SourceSpanEDpOT_
++ __ZN4WGSL18AttributeValidator5errorIJN3WTF12ASCIILiteralES3_S3_EEEvRKNS_10SourceSpanEDpOT_
++ __ZN4WGSL18AttributeValidator8validateEv
++ __ZN4WGSL19VisibilityValidator8validateEv
++ __ZN4WGSL8toStringENS_7BuiltinE
++ __ZNK4WGSL5Types5Array6strideEv
++ __ZZN4WGSL18AttributeValidator10validateIOEvENK3$_0clEv
+- __ZN3WTF6VectorIN4WGSL18CompilationMessageELm0ENS_15CrashOnOverflowELm16ENS_10FastMallocEE14expandCapacityILNS_13FailureActionE0EEEPS2_mS8_
+- __ZN3WTF6VectorIN4WGSL18CompilationMessageELm0ENS_15CrashOnOverflowELm16ENS_10FastMallocEE14expandCapacityILNS_13FailureActionE0EEEbm
+- __ZN4WGSL10validateIOERNS_12ShaderModuleE
+- __ZN4WGSL18validateAttributesERNS_12ShaderModuleE
+- __ZN4WGSL18validateVisibilityERNS_12ShaderModuleE
+
+```

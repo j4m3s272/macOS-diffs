@@ -1,0 +1,149 @@
+## com.apple.driver.AppleGPIOICController
+
+> `com.apple.driver.AppleGPIOICController`
+
+```diff
+
+-59.0.0.0.0
+-  __TEXT.__const: 0x150
+-  __TEXT.__cstring: 0xe10
+-  __TEXT_EXEC.__text: 0xb408
++61.80.1.0.0
++  __TEXT.__const: 0x15b
++  __TEXT.__cstring: 0xf82
++  __TEXT.__os_log: 0xd9
++  __TEXT_EXEC.__text: 0xc2fc
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0xc8
+-  __DATA.__common: 0x128
+-  __DATA.__bss: 0x10
+-  __DATA_CONST.__auth_got: 0x1b8
+-  __DATA_CONST.__got: 0x68
+-  __DATA_CONST.__mod_init_func: 0x20
+-  __DATA_CONST.__mod_term_func: 0x20
+-  __DATA_CONST.__const: 0x3308
+-  __DATA_CONST.__kalloc_type: 0x1c0
++  __DATA.__common: 0x150
++  __DATA.__bss: 0x18
++  __DATA_CONST.__auth_got: 0x210
++  __DATA_CONST.__got: 0x80
++  __DATA_CONST.__mod_init_func: 0x28
++  __DATA_CONST.__mod_term_func: 0x28
++  __DATA_CONST.__const: 0x3e68
++  __DATA_CONST.__kalloc_type: 0x200
+   __DATA_CONST.__kalloc_var: 0xf0
+-  UUID: 673E1205-30C7-361F-9B7B-37A3438D59F6
+-  Functions: 260
+-  Symbols:   1112
++  UUID: 40E75A13-51C6-3662-9AFA-C279E17A2D0D
++  Functions: 289
++  Symbols:   1213
+   CStrings:  0
+ 
+Symbols:
++ _GLOBAL__sub_I_AppleGPIOUserClient.cpp
++ __ZL17entitlementPrefix
++ __ZL23AppleGPIOUserClient_ktv
++ __ZN12IOUserClient10clientDiedEv
++ __ZN12IOUserClient10getServiceEv
++ __ZN12IOUserClient12initWithTaskEP4taskPvjP12OSDictionary
++ __ZN12IOUserClient13connectClientEPS_
++ __ZN12IOUserClient19clientMemoryForTypeEjPjPP18IOMemoryDescriptor
++ __ZN12IOUserClient20exportObjectToClientEP4taskP8OSObjectPS3_
++ __ZN12IOUserClient21copyClientEntitlementEP4taskPKc
++ __ZN12IOUserClient22_RESERVEDIOUserClient0Ev
++ __ZN12IOUserClient22_RESERVEDIOUserClient1Ev
++ __ZN12IOUserClient22_RESERVEDIOUserClient2Ev
++ __ZN12IOUserClient22_RESERVEDIOUserClient3Ev
++ __ZN12IOUserClient22_RESERVEDIOUserClient4Ev
++ __ZN12IOUserClient22_RESERVEDIOUserClient5Ev
++ __ZN12IOUserClient22_RESERVEDIOUserClient6Ev
++ __ZN12IOUserClient22_RESERVEDIOUserClient7Ev
++ __ZN12IOUserClient22_RESERVEDIOUserClient8Ev
++ __ZN12IOUserClient22_RESERVEDIOUserClient9Ev
++ __ZN12IOUserClient23_RESERVEDIOUserClient10Ev
++ __ZN12IOUserClient23_RESERVEDIOUserClient11Ev
++ __ZN12IOUserClient23_RESERVEDIOUserClient12Ev
++ __ZN12IOUserClient23_RESERVEDIOUserClient13Ev
++ __ZN12IOUserClient23_RESERVEDIOUserClient14Ev
++ __ZN12IOUserClient23_RESERVEDIOUserClient15Ev
++ __ZN12IOUserClient23getExternalTrapForIndexEj
++ __ZN12IOUserClient24getNotificationSemaphoreEjPP9semaphore
++ __ZN12IOUserClient24getTargetAndTrapForIndexEPP9IOServicej
++ __ZN12IOUserClient24registerNotificationPortEP8ipc_portjj
++ __ZN12IOUserClient24registerNotificationPortEP8ipc_portjy
++ __ZN12IOUserClient25getExternalMethodForIndexEj
++ __ZN12IOUserClient26getTargetAndMethodForIndexEPP9IOServicej
++ __ZN12IOUserClient30getExternalAsyncMethodForIndexEj
++ __ZN12IOUserClient31getAsyncTargetAndMethodForIndexEPP9IOServicej
++ __ZN12IOUserClient4freeEv
++ __ZN12IOUserClient4initEP12OSDictionary
++ __ZN12IOUserClient4initEv
++ __ZN12IOUserClient8DispatchE5IORPC
++ __ZN12OSDictionary12withCapacityEj
++ __ZN16IOUserClient202210gMetaClassE
++ __ZN16IOUserClient202214externalMethodEjP25IOExternalMethodArgumentsP24IOExternalMethodDispatchP8OSObjectPv
++ __ZN16IOUserClient202222dispatchExternalMethodEjP31IOExternalMethodArgumentsOpaquePK28IOExternalMethodDispatch2022mP8OSObjectPv
++ __ZN16IOUserClient202226_RESERVEDIOUserClient20220Ev
++ __ZN16IOUserClient202226_RESERVEDIOUserClient20221Ev
++ __ZN16IOUserClient202226_RESERVEDIOUserClient20222Ev
++ __ZN16IOUserClient202226_RESERVEDIOUserClient20223Ev
++ __ZN16IOUserClient2022C2EPK11OSMetaClass
++ __ZN16IOUserClient2022D2Ev
++ __ZN19AppleGPIOUserClient10gMetaClassE
++ __ZN19AppleGPIOUserClient10superClassE
++ __ZN19AppleGPIOUserClient11clientCloseEv
++ __ZN19AppleGPIOUserClient11getGPIODataEPy
++ __ZN19AppleGPIOUserClient11setGPIODataEy
++ __ZN19AppleGPIOUserClient12extSetDeviceEP8OSObjectPvP25IOExternalMethodArguments
++ __ZN19AppleGPIOUserClient12initWithTaskEP4taskPvj
++ __ZN19AppleGPIOUserClient14extGetGPIODataEP8OSObjectPvP25IOExternalMethodArguments
++ __ZN19AppleGPIOUserClient14extSetGPIODataEP8OSObjectPvP25IOExternalMethodArguments
++ __ZN19AppleGPIOUserClient14externalMethodEjP31IOExternalMethodArgumentsOpaque
++ __ZN19AppleGPIOUserClient26findDefaultsPlatformDeviceEv
++ __ZN19AppleGPIOUserClient4stopEP9IOService
++ __ZN19AppleGPIOUserClient5startEP9IOService
++ __ZN19AppleGPIOUserClient7methodsE
++ __ZN19AppleGPIOUserClient9MetaClassC1Ev
++ __ZN19AppleGPIOUserClient9MetaClassC2Ev
++ __ZN19AppleGPIOUserClient9MetaClassD0Ev
++ __ZN19AppleGPIOUserClient9MetaClassD1Ev
++ __ZN19AppleGPIOUserClient9metaClassE
++ __ZN19AppleGPIOUserClient9setDeviceEPKcm
++ __ZN19AppleGPIOUserClientC1EPK11OSMetaClass
++ __ZN19AppleGPIOUserClientC1Ev
++ __ZN19AppleGPIOUserClientC2EPK11OSMetaClass
++ __ZN19AppleGPIOUserClientC2Ev
++ __ZN19AppleGPIOUserClientD0Ev
++ __ZN19AppleGPIOUserClientD1Ev
++ __ZN19AppleGPIOUserClientD2Ev
++ __ZN19AppleGPIOUserClientdlEPvm
++ __ZN19AppleGPIOUserClientnwEm
++ __ZN9IOService20callPlatformFunctionEPK8OSSymbolbPvS3_S3_S3_
++ __ZN9IOService22waitForMatchingServiceEP12OSDictionaryy
++ __ZNK19AppleGPIOUserClient12getMetaClassEv
++ __ZNK19AppleGPIOUserClient9MetaClass5allocEv
++ __ZTV16IOUserClient2022
++ __ZTV19AppleGPIOUserClient
++ __ZTVN19AppleGPIOUserClient9MetaClassE
++ __ZZL7GPIOLogvE3log
++ __ZZN19AppleGPIOUserClient11getGPIODataEPyE11_os_log_fmt
++ __ZZN19AppleGPIOUserClient11setGPIODataEyE11_os_log_fmt
++ __ZZN19AppleGPIOUserClient5startEP9IOServiceE11_os_log_fmt
++ __ZZN19AppleGPIOUserClient5startEP9IOServiceE11_os_log_fmt_0
++ __ZZN19AppleGPIOUserClient5startEP9IOServiceE11_os_log_fmt_1
++ __ZZN19AppleGPIOUserClient9setDeviceEPKcmE11_os_log_fmt
++ __ZZN19AppleGPIOUserClient9setDeviceEPKcmE11_os_log_fmt_0
++ __ZZN19AppleGPIOUserClient9setDeviceEPKcmE11_os_log_fmt_1
++ __ZZN21AppleGPIOICController5startEP9IOServiceE20kalloc_type_view_264
++ __ZZN21AppleGPIOICController5startEP9IOServiceE20kalloc_type_view_300
++ __os_log_internal
++ _kOSBooleanTrue
++ _memcpy
++ _os_log_create
++ _strlen
++ _strnlen
+- __ZZN21AppleGPIOICController5startEP9IOServiceE20kalloc_type_view_262
+- __ZZN21AppleGPIOICController5startEP9IOServiceE20kalloc_type_view_298
+
+```

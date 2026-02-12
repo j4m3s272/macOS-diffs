@@ -1,0 +1,991 @@
+## CoreUtils
+
+> `/System/Library/PrivateFrameworks/CoreUtils.framework/Versions/A/CoreUtils`
+
+```diff
+
+-800.15.0.0.0
+-  __TEXT.__text: 0x11c06c
++810.19.0.0.0
++  __TEXT.__text: 0x11c8a0
+   __TEXT.__auth_stubs: 0x2ac0
+-  __TEXT.__objc_methlist: 0xa048
+-  __TEXT.__cstring: 0x21542
+-  __TEXT.__const: 0x2240
+-  __TEXT.__gcc_except_tab: 0x1d20
+-  __TEXT.__oslogstring: 0xf75
+-  __TEXT.__unwind_info: 0x3818
+-  __TEXT.__eh_frame: 0x50
++  __TEXT.__objc_methlist: 0xa130
++  __TEXT.__cstring: 0x216e2
++  __TEXT.__const: 0x2194
++  __TEXT.__gcc_except_tab: 0x1d68
++  __TEXT.__oslogstring: 0x1032
++  __TEXT.__unwind_info: 0x3850
+   __TEXT.__objc_classname: 0xce3
+-  __TEXT.__objc_methname: 0x16d53
+-  __TEXT.__objc_methtype: 0x48f7
+-  __TEXT.__objc_stubs: 0xa660
+-  __DATA_CONST.__got: 0x658
+-  __DATA_CONST.__const: 0x14b0
++  __TEXT.__objc_methname: 0x17046
++  __TEXT.__objc_methtype: 0x491c
++  __TEXT.__objc_stubs: 0xa820
++  __DATA_CONST.__got: 0x660
++  __DATA_CONST.__const: 0x14a8
+   __DATA_CONST.__objc_classlist: 0x360
+   __DATA_CONST.__objc_catlist: 0x48
+   __DATA_CONST.__objc_protolist: 0x150
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x4fc8
++  __DATA_CONST.__objc_selrefs: 0x5060
+   __DATA_CONST.__objc_protorefs: 0x20
+   __DATA_CONST.__objc_superrefs: 0x248
+   __DATA_CONST.__objc_arraydata: 0x8
+   __AUTH_CONST.__auth_got: 0x1570
+   __AUTH_CONST.__auth_ptr: 0x20
+-  __AUTH_CONST.__const: 0x3ed0
+-  __AUTH_CONST.__cfstring: 0x3e20
+-  __AUTH_CONST.__objc_const: 0x13df0
++  __AUTH_CONST.__const: 0x3ee8
++  __AUTH_CONST.__cfstring: 0x3f00
++  __AUTH_CONST.__objc_const: 0x13ed0
+   __AUTH_CONST.__objc_intobj: 0x180
+   __AUTH_CONST.__objc_arrayobj: 0x18
+   __AUTH.__objc_data: 0x1cc0
+-  __AUTH.__data: 0x8d0
+-  __DATA.__objc_ivar: 0x1524
+-  __DATA.__data: 0x30b0
+-  __DATA.__bss: 0x1088
++  __AUTH.__data: 0x8e0
++  __DATA.__objc_ivar: 0x1534
++  __DATA.__data: 0x3190
++  __DATA.__bss: 0x10c8
+   __DATA.__common: 0x2a
+   __DATA_DIRTY.__objc_data: 0x500
+   __DATA_DIRTY.__data: 0x118
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libz.1.dylib
+-  UUID: FC7F8EED-5DC7-3618-BC2A-AD20F0667EA6
+-  Functions: 5702
+-  Symbols:   11764
++  UUID: 5BA266D2-CBD1-36A9-BD3B-506ABE70BA46
++  Functions: 5724
++  Symbols:   11818
+   CStrings:  0
+ 
+Symbols:
++ +[CUFile fileIODispatchQueue]
++ +[CUFile resolveRelativePath:rootPath:dispatchQueue:completionHandler:]
++ +[CUFile resolveRelativePath:rootPath:error:]
++ +[CUUserNotificationSession addMockSession:mockID:]
++ +[CUUserNotificationSession removeMockSession:mockID:]
++ +[CUUserNotificationSession reportAction:error:mockID:]
++ -[CUNANDataSession pairingBundleID]
++ -[CUNANDataSession setPairingBundleID:]
++ -[CUNANPublisher _scheduleRetry]
++ -[CUNANPublisher pairingBundleID]
++ -[CUNANPublisher scheduleRetry]
++ -[CUNANPublisher setPairingBundleID:]
++ -[CUUserNotificationSession icon]
++ -[CUUserNotificationSession mockID]
++ -[CUUserNotificationSession setIcon:]
++ -[CUUserNotificationSession setMockID:]
++ ACAccountStoreFunction.7960
++ AKAccountManagerFunction.7945
++ AccountsLibrary.sLib.7963
++ AccountsLibrary.sOnce.7957
++ AppleAccountLibrary.sLib.7966
++ AppleAccountLibrary.sOnce.7953
++ AuthKitLibrary.sLib.7948
++ AuthKitLibrary.sOnce.7942
++ CBCentralManagerFunction.1300
++ CBCentralManagerFunction.1873
++ CBManagerIsPrivilegedDaemonKeyFunction.1276
++ CBManagerNeedsRestrictedStateOperationFunction.1295
++ CBPeripheralManagerFunction.1458
++ CBPeripheralManagerFunction.1865
++ CULocalizedString.bundle
++ CULocalizedString.sOnce
++ CWWiFiClientFunction.14256
++ CoreAnalyticsLibrary.sLib.8409
++ CoreAnalyticsLibrary.sOnce.8407
++ CoreBluetoothLibrary.sLib.1084
++ CoreBluetoothLibrary.sLib.1249
++ CoreBluetoothLibrary.sLib.1463
++ CoreBluetoothLibrary.sLib.1868
++ CoreBluetoothLibrary.sOnce.1082
++ CoreBluetoothLibrary.sOnce.1247
++ CoreBluetoothLibrary.sOnce.1453
++ CoreBluetoothLibrary.sOnce.1862
++ CoreHAPLibrary.sLib.5718
++ CoreHAPLibrary.sOnce.5711
++ CoreServicesLibrary.sLib.13463
++ CoreServicesLibrary.sLib.729
++ CoreServicesLibrary.sLib.8051
++ CoreServicesLibrary.sOnce.13462
++ CoreServicesLibrary.sOnce.727
++ CoreServicesLibrary.sOnce.8050
++ CoreWLANLibrary.sLib.14261
++ CoreWLANLibrary.sOnce.14251
++ GCC_except_table1206
++ GCC_except_table1287
++ GCC_except_table1293
++ GCC_except_table1294
++ GCC_except_table1370
++ GCC_except_table1371
++ GCC_except_table1402
++ GCC_except_table1411
++ GCC_except_table1416
++ GCC_except_table1469
++ GCC_except_table1470
++ GCC_except_table1507
++ GCC_except_table1538
++ GCC_except_table1561
++ GCC_except_table1563
++ GCC_except_table1568
++ GCC_except_table1580
++ GCC_except_table1582
++ GCC_except_table1594
++ GCC_except_table2081
++ GCC_except_table2121
++ GCC_except_table2151
++ GCC_except_table2322
++ GCC_except_table2323
++ GCC_except_table2346
++ GCC_except_table2386
++ GCC_except_table2461
++ GCC_except_table2485
++ GCC_except_table2522
++ GCC_except_table2526
++ GCC_except_table2589
++ GCC_except_table2590
++ GCC_except_table2593
++ GCC_except_table2600
++ GCC_except_table2603
++ GCC_except_table2606
++ GCC_except_table2609
++ GCC_except_table2612
++ GCC_except_table2619
++ GCC_except_table2622
++ GCC_except_table2691
++ GCC_except_table3011
++ GCC_except_table3012
++ GCC_except_table3071
++ GCC_except_table3142
++ GCC_except_table3146
++ GCC_except_table3190
++ GCC_except_table3193
++ GCC_except_table3194
++ GCC_except_table3196
++ GCC_except_table3480
++ GCC_except_table3916
++ GCC_except_table4219
++ GCC_except_table4227
++ GCC_except_table4379
++ GCC_except_table4383
++ GCC_except_table4385
++ GCC_except_table4387
++ GCC_except_table4410
++ GCC_except_table4484
++ GCC_except_table4486
++ GCC_except_table4489
++ GCC_except_table4491
++ GCC_except_table4493
++ GCC_except_table4495
++ GCC_except_table4501
++ GCC_except_table4522
++ GCC_except_table4523
++ GCC_except_table4525
++ GCC_except_table4526
++ GCC_except_table4527
++ GCC_except_table4529
++ GCC_except_table4532
++ GCC_except_table4535
++ GCC_except_table4536
++ GCC_except_table4557
++ GCC_except_table4561
++ GCC_except_table4563
++ GCC_except_table4564
++ GCC_except_table4565
++ GCC_except_table4566
++ GCC_except_table4567
++ GCC_except_table4568
++ GCC_except_table4569
++ GCC_except_table4570
++ GCC_except_table4571
++ GCC_except_table4572
++ GCC_except_table4574
++ GCC_except_table4575
++ GCC_except_table4576
++ GCC_except_table4578
++ GCC_except_table5198
++ GCC_except_table5203
++ GCC_except_table5207
++ GCC_except_table5275
++ GCC_except_table5286
++ GCC_except_table5296
++ GCC_except_table5305
++ GCC_except_table5571
++ GCC_except_table5572
++ GCC_except_table5585
++ GCC_except_table661
++ GCC_except_table748
++ GCC_except_table763
++ GCC_except_table765
++ GCC_except_table967
++ HAPSystemKeychainStoreFunction.5715
++ IOBluetoothDeviceFunction.1825
++ IOBluetoothLibrary.sLib.13383
++ IOBluetoothLibrary.sLib.1828
++ IOBluetoothLibrary.sOnce.13378
++ IOBluetoothLibrary.sOnce.1822
++ MobileDeviceLibrary.sLib.4149
++ MobileDeviceLibrary.sOnce.4147
++ OBJC_IVAR_$_CUNANDataSession._pairingBundleID
++ OBJC_IVAR_$_CUNANPublisher._pairingBundleID
++ OBJC_IVAR_$_CUNANPublisher._retryPending
++ OBJC_IVAR_$_CUUserNotificationSession._icon
++ OBJC_IVAR_$_CUUserNotificationSession._mockID
++ RapportLibrary.sLib.5735
++ RapportLibrary.sOnce.5729
++ WiFiAwareInternetSharingConfigurationFunction.4851
++ WiFiAwarePairingMetadataFunction.4840
++ WiFiPeerToPeerLibrary.sLib.4787
++ WiFiPeerToPeerLibrary.sLib.5126
++ WiFiPeerToPeerLibrary.sLib.9702
++ WiFiPeerToPeerLibrary.sOnce.4782
++ WiFiPeerToPeerLibrary.sOnce.5121
++ WiFiPeerToPeerLibrary.sOnce.9701
++ _CULocalizedString
++ _NetTransportFinalize.11816
++ _NetTransportFinalize.11824
++ _NetTransportInitialize.11817
++ _NetTransportInitialize.11827
++ _NetTransportRead.11813
++ _NetTransportRead.11826
++ _NetTransportWriteV.11812
++ _NetTransportWriteV.11825
++ _WiFiAwarePairingMetadataFunction
++ __40-[CUNetLinkManager _monitorSetupSocket:]_block_invoke.34
++ __43-[CUSystemMonitorImp _systemUIMonitorStart]_block_invoke.579
++ __49-[CUUserNotificationSession _runRequestAddStart:]_block_invoke.74
++ __61-[CUNANPublisher sendMessageData:endpoint:completionHandler:]_block_invoke.59
++ __61-[CUNANPublisher sendMessageData:endpoint:completionHandler:]_block_invoke.62
++ __66-[CUNANDataSession generateStatisticsReportWithCompletionHandler:]_block_invoke.42
++ __66-[CUNANDataSession generateStatisticsReportWithCompletionHandler:]_block_invoke_2.43
++ __AccountsLibrary_block_invoke.7962
++ __AddAppInfoTLV
++ __AppleAccountLibrary_block_invoke.7965
++ __AuthKitLibrary_block_invoke.7947
++ __Block_byref_object_copy_.10243
++ __Block_byref_object_copy_.10751
++ __Block_byref_object_copy_.12393
++ __Block_byref_object_copy_.1874
++ __Block_byref_object_copy_.2469
++ __Block_byref_object_copy_.2723
++ __Block_byref_object_copy_.4008
++ __Block_byref_object_copy_.4114
++ __Block_byref_object_copy_.4792
++ __Block_byref_object_copy_.5148
++ __Block_byref_object_copy_.5664
++ __Block_byref_object_copy_.6001
++ __Block_byref_object_copy_.8754
++ __Block_byref_object_dispose_.10244
++ __Block_byref_object_dispose_.10752
++ __Block_byref_object_dispose_.12394
++ __Block_byref_object_dispose_.1875
++ __Block_byref_object_dispose_.2470
++ __Block_byref_object_dispose_.2724
++ __Block_byref_object_dispose_.4009
++ __Block_byref_object_dispose_.4115
++ __Block_byref_object_dispose_.4793
++ __Block_byref_object_dispose_.5149
++ __Block_byref_object_dispose_.5665
++ __Block_byref_object_dispose_.6002
++ __Block_byref_object_dispose_.8755
++ __CoreAnalyticsLibrary_block_invoke.8442
++ __CoreBluetoothLibrary_block_invoke.1087
++ __CoreBluetoothLibrary_block_invoke.1252
++ __CoreBluetoothLibrary_block_invoke.1461
++ __CoreBluetoothLibrary_block_invoke.1867
++ __CoreHAPLibrary_block_invoke.5717
++ __CoreServicesLibrary_block_invoke.13466
++ __CoreServicesLibrary_block_invoke.732
++ __CoreServicesLibrary_block_invoke.8053
++ __CoreWLANLibrary_block_invoke.14259
++ __ExtractAppInfoTLV
++ __IOBluetoothLibrary_block_invoke.13381
++ __IOBluetoothLibrary_block_invoke.1827
++ __MobileDeviceLibrary_block_invoke.4153
++ __OBJC_$_CLASS_METHODS_CUUserNotificationSession
++ __OBJC_$_CLASS_PROP_LIST_CUFile
++ __RapportLibrary_block_invoke.5733
++ __WiFiPeerToPeerLibrary_block_invoke.4785
++ __WiFiPeerToPeerLibrary_block_invoke.5124
++ __WiFiPeerToPeerLibrary_block_invoke.9705
++ ___29+[CUFile fileIODispatchQueue]_block_invoke
++ ___31-[CUNANPublisher scheduleRetry]_block_invoke
++ ___55+[CUUserNotificationSession reportAction:error:mockID:]_block_invoke
++ ___71+[CUFile resolveRelativePath:rootPath:dispatchQueue:completionHandler:]_block_invoke
++ ___CULocalizedString_block_invoke
++ __block_descriptor_tmp.11452
++ __block_descriptor_tmp.11501
++ __block_descriptor_tmp.14358
++ __block_descriptor_tmp.42.11448
++ __block_descriptor_tmp.5.14367
++ __block_descriptor_tmp.7.11507
++ __block_literal_global.10038
++ __block_literal_global.10278
++ __block_literal_global.10328
++ __block_literal_global.10697
++ __block_literal_global.1083
++ __block_literal_global.11284
++ __block_literal_global.11436
++ __block_literal_global.11513
++ __block_literal_global.11790
++ __block_literal_global.12160
++ __block_literal_global.1248
++ __block_literal_global.1281
++ __block_literal_global.1284
++ __block_literal_global.1287
++ __block_literal_global.1290
++ __block_literal_global.1294
++ __block_literal_global.1299
++ __block_literal_global.1307
++ __block_literal_global.1318
++ __block_literal_global.1326
++ __block_literal_global.1329
++ __block_literal_global.1332
++ __block_literal_global.1335
++ __block_literal_global.1340
++ __block_literal_global.1346
++ __block_literal_global.1352
++ __block_literal_global.1356
++ __block_literal_global.1360
++ __block_literal_global.1364
++ __block_literal_global.1370
++ __block_literal_global.1373
++ __block_literal_global.1376
++ __block_literal_global.1379
++ __block_literal_global.1384
++ __block_literal_global.1391
++ __block_literal_global.1394
++ __block_literal_global.1397
++ __block_literal_global.1400
++ __block_literal_global.1403
++ __block_literal_global.14252
++ __block_literal_global.14361
++ __block_literal_global.1454
++ __block_literal_global.1612
++ __block_literal_global.163.728
++ __block_literal_global.1805
++ __block_literal_global.2568
++ __block_literal_global.2750
++ __block_literal_global.286.7995
++ __block_literal_global.299
++ __block_literal_global.302.7976
++ __block_literal_global.3069
++ __block_literal_global.307
++ __block_literal_global.3272
++ __block_literal_global.350.9014
++ __block_literal_global.353
++ __block_literal_global.363
++ __block_literal_global.365
++ __block_literal_global.384.9718
++ __block_literal_global.386
++ __block_literal_global.390.9715
++ __block_literal_global.3900
++ __block_literal_global.393.9712
++ __block_literal_global.395
++ __block_literal_global.399.9709
++ __block_literal_global.412
++ __block_literal_global.414
++ __block_literal_global.4148
++ __block_literal_global.423
++ __block_literal_global.425
++ __block_literal_global.44.11443
++ __block_literal_global.44.8111
++ __block_literal_global.4478
++ __block_literal_global.455
++ __block_literal_global.457
++ __block_literal_global.474
++ __block_literal_global.476.7882
++ __block_literal_global.4809
++ __block_literal_global.494
++ __block_literal_global.496
++ __block_literal_global.500
++ __block_literal_global.502.7867
++ __block_literal_global.5037
++ __block_literal_global.506
++ __block_literal_global.508
++ __block_literal_global.516
++ __block_literal_global.518
++ __block_literal_global.5730
++ __block_literal_global.584
++ __block_literal_global.596
++ __block_literal_global.613
++ __block_literal_global.6525
++ __block_literal_global.6880
++ __block_literal_global.70.8113
++ __block_literal_global.7286
++ __block_literal_global.769
++ __block_literal_global.7735
++ __block_literal_global.8109
++ __block_literal_global.824
++ __block_literal_global.84.8114
++ __block_literal_global.8408
++ __block_literal_global.9010
++ __block_literal_global.9363
++ __block_literal_global.953
++ __block_literal_global.9664
++ __initValCBManagerIsPrivilegedDaemonKey_block_invoke.1274
++ __initValCBManagerNeedsRestrictedStateOperation_block_invoke.1293
++ __logger_block_invoke.12164
++ __logger_block_invoke.14369
++ __logger_block_invoke.4767
++ __logger_block_invoke.5041
++ __logger_block_invoke.7290
++ __logger_block_invoke.7952
++ __logger_block_invoke.9650
++ _classWiFiAwarePairingMetadata
++ _gLogCategory_HTTPMessage
++ _gLogCategory_HTTPUtils
++ _gMockLock
++ _gMockSessions
++ _getWiFiAwarePairingMetadataClass
++ _initWiFiAwarePairingMetadata
++ _objc_msgSend$_scheduleRetry
++ _objc_msgSend$actionHandler
++ _objc_msgSend$addMockSession:mockID:
++ _objc_msgSend$bundleWithIdentifier:
++ _objc_msgSend$initWithBundleID:selfPairingName:peerDeviceName:storageClass:lifetime:pairingClient:
++ _objc_msgSend$initWithContentsOfFile:
++ _objc_msgSend$localizations
++ _objc_msgSend$mockID
++ _objc_msgSend$pathForResource:ofType:inDirectory:forLocalization:
++ _objc_msgSend$preferredLocalizationsFromArray:forPreferences:
++ _objc_msgSend$removeMockSession:mockID:
++ _objc_msgSend$resolveRelativePath:rootPath:error:
++ _objc_msgSend$scheduleRetry
++ _objc_msgSend$setShouldDisplayActionsInline:
++ classACAccountStore.7958
++ classAKAccountManager.7943
++ classCBCentralManager.1298
++ classCBCentralManager.1871
++ classCBPeripheralManager.1456
++ classCBPeripheralManager.1863
++ classCWWiFiClient.14254
++ classHAPSystemKeychainStore.5713
++ classIOBluetoothDevice.1823
++ classWiFiAwareInternetSharingConfiguration.4849
++ classWiFiAwarePairingMetadata.4838
++ constantValCBManagerIsPrivilegedDaemonKey.1272
++ constantValCBManagerNeedsRestrictedStateOperation.1291
++ fileIODispatchQueue.onceToken
++ fileIODispatchQueue.queue
++ gCFArrayType.12084
++ gCFBooleanType.12085
++ gCFDataType.12086
++ gCFDateType.12087
++ gCFDictionaryType.12088
++ gCFNumberType.12083
++ gCFStringType.12089
++ getACAccountStoreClass.7954
++ getAKAccountManagerClass.7935
++ getCBCentralManagerClass.1278
++ getCBCentralManagerClass.1853
++ getCBManagerIsPrivilegedDaemonKey.1268
++ getCBManagerNeedsRestrictedStateOperation.1279
++ getCBPeripheralManagerClass.1448
++ getCBPeripheralManagerClass.1855
++ getCWWiFiClientClass.14236
++ getHAPSystemKeychainStoreClass.5708
++ getIOBluetoothDeviceClass.1804
++ getWiFiAwareInternetSharingConfigurationClass.4819
++ getWiFiAwarePairingMetadataClass.4825
++ initACAccountStore.7956
++ initAKAccountManager.7941
++ initAMDeviceConnect.4170
++ initAMDeviceCopyValue.4162
++ initAMDeviceCreateCopy.4260
++ initAMDeviceDisconnect.4146
++ initAMDeviceStartSession.4167
++ initAMDeviceStopSession.4156
++ initAnalyticsSendEvent.8423
++ initCBCentralManager.1297
++ initCBCentralManager.1870
++ initCBPeripheralManager.1452
++ initCBPeripheralManager.1861
++ initCWWiFiClient.14250
++ initHAPSystemKeychainStore.5710
++ initIOBluetoothDevice.1821
++ initIOBluetoothRegisterForNotifications.1859
++ initIOBluetoothRemoveRegistrationForNotifications.1850
++ initValCBManagerIsPrivilegedDaemonKey.1270
++ initValCBManagerNeedsRestrictedStateOperation.1289
++ initWiFiAwareInternetSharingConfiguration.4847
++ initWiFiAwarePairingMetadata.4836
++ logger.12156
++ logger.4763
++ logger.5034
++ logger.7283
++ logger.7932
++ logger.9645
++ sCUOSLogCreateOnce_logger.12159
++ sCUOSLogCreateOnce_logger.14362
++ sCUOSLogCreateOnce_logger.4764
++ sCUOSLogCreateOnce_logger.5036
++ sCUOSLogCreateOnce_logger.7285
++ sCUOSLogCreateOnce_logger.7949
++ sCUOSLogCreateOnce_logger.9647
++ sCUOSLogHandle_logger.12161
++ sCUOSLogHandle_logger.14363
++ sCUOSLogHandle_logger.4765
++ sCUOSLogHandle_logger.5038
++ sCUOSLogHandle_logger.7287
++ sCUOSLogHandle_logger.7950
++ sCUOSLogHandle_logger.9648
++ softLinkAMDeviceConnect.4128
++ softLinkAMDeviceCopyValue.4137
++ softLinkAMDeviceCreateCopy.4240
++ softLinkAMDeviceDisconnect.4142
++ softLinkAMDeviceStartSession.4130
++ softLinkAMDeviceStopSession.4141
++ softLinkAnalyticsSendEvent.8420
++ softLinkIOBluetoothRegisterForNotifications.1857
++ softLinkIOBluetoothRemoveRegistrationForNotifications.1839
++ softLinkOnceCBManagerIsPrivilegedDaemonKey.1271
++ softLinkOnceCBManagerNeedsRestrictedStateOperation.1290
+- ACAccountStoreFunction.7945
+- AKAccountManagerFunction.7934
+- AccountsLibrary.sLib.7948
+- AccountsLibrary.sOnce.7942
+- AppleAccountLibrary.sLib.7951
+- AppleAccountLibrary.sOnce.7938
+- AuthKitLibrary.sLib.7937
+- AuthKitLibrary.sOnce.7931
+- CBCentralManagerFunction.1324
+- CBCentralManagerFunction.1897
+- CBManagerIsPrivilegedDaemonKeyFunction.1300
+- CBManagerNeedsRestrictedStateOperationFunction.1319
+- CBPeripheralManagerFunction.1482
+- CBPeripheralManagerFunction.1889
+- CWWiFiClientFunction.14233
+- CoreAnalyticsLibrary.sLib.8394
+- CoreAnalyticsLibrary.sOnce.8392
+- CoreBluetoothLibrary.sLib.1108
+- CoreBluetoothLibrary.sLib.1273
+- CoreBluetoothLibrary.sLib.1487
+- CoreBluetoothLibrary.sLib.1892
+- CoreBluetoothLibrary.sOnce.1106
+- CoreBluetoothLibrary.sOnce.1271
+- CoreBluetoothLibrary.sOnce.1477
+- CoreBluetoothLibrary.sOnce.1886
+- CoreHAPLibrary.sLib.5709
+- CoreHAPLibrary.sOnce.5702
+- CoreServicesLibrary.sLib.13441
+- CoreServicesLibrary.sLib.753
+- CoreServicesLibrary.sLib.8039
+- CoreServicesLibrary.sOnce.13440
+- CoreServicesLibrary.sOnce.751
+- CoreServicesLibrary.sOnce.8038
+- CoreWLANLibrary.sLib.14238
+- CoreWLANLibrary.sOnce.14228
+- GCC_except_table1209
+- GCC_except_table1290
+- GCC_except_table1296
+- GCC_except_table1300
+- GCC_except_table1373
+- GCC_except_table1374
+- GCC_except_table1408
+- GCC_except_table1414
+- GCC_except_table1422
+- GCC_except_table1472
+- GCC_except_table1473
+- GCC_except_table1510
+- GCC_except_table1541
+- GCC_except_table1564
+- GCC_except_table1566
+- GCC_except_table1571
+- GCC_except_table1583
+- GCC_except_table1585
+- GCC_except_table1597
+- GCC_except_table2084
+- GCC_except_table2124
+- GCC_except_table2154
+- GCC_except_table2319
+- GCC_except_table2320
+- GCC_except_table2340
+- GCC_except_table2378
+- GCC_except_table2453
+- GCC_except_table2477
+- GCC_except_table2514
+- GCC_except_table2518
+- GCC_except_table2581
+- GCC_except_table2582
+- GCC_except_table2584
+- GCC_except_table2585
+- GCC_except_table2587
+- GCC_except_table2598
+- GCC_except_table2601
+- GCC_except_table2604
+- GCC_except_table2611
+- GCC_except_table2614
+- GCC_except_table2683
+- GCC_except_table3003
+- GCC_except_table3004
+- GCC_except_table3063
+- GCC_except_table3134
+- GCC_except_table3138
+- GCC_except_table3182
+- GCC_except_table3185
+- GCC_except_table3186
+- GCC_except_table3188
+- GCC_except_table3472
+- GCC_except_table3908
+- GCC_except_table4195
+- GCC_except_table4203
+- GCC_except_table4363
+- GCC_except_table4367
+- GCC_except_table4369
+- GCC_except_table4371
+- GCC_except_table4394
+- GCC_except_table4470
+- GCC_except_table4471
+- GCC_except_table4472
+- GCC_except_table4473
+- GCC_except_table4475
+- GCC_except_table4477
+- GCC_except_table4479
+- GCC_except_table4481
+- GCC_except_table4506
+- GCC_except_table4508
+- GCC_except_table4509
+- GCC_except_table4511
+- GCC_except_table4512
+- GCC_except_table4515
+- GCC_except_table4516
+- GCC_except_table4517
+- GCC_except_table4518
+- GCC_except_table4519
+- GCC_except_table4528
+- GCC_except_table4537
+- GCC_except_table4538
+- GCC_except_table4539
+- GCC_except_table4540
+- GCC_except_table4541
+- GCC_except_table4542
+- GCC_except_table4545
+- GCC_except_table4548
+- GCC_except_table4549
+- GCC_except_table4551
+- GCC_except_table4552
+- GCC_except_table4559
+- GCC_except_table5177
+- GCC_except_table5182
+- GCC_except_table5186
+- GCC_except_table5253
+- GCC_except_table5263
+- GCC_except_table5273
+- GCC_except_table5282
+- GCC_except_table5549
+- GCC_except_table5550
+- GCC_except_table5563
+- GCC_except_table664
+- GCC_except_table751
+- GCC_except_table766
+- GCC_except_table771
+- GCC_except_table970
+- HAPSystemKeychainStoreFunction.5706
+- IOBluetoothDeviceFunction.1849
+- IOBluetoothLibrary.sLib.13361
+- IOBluetoothLibrary.sLib.1852
+- IOBluetoothLibrary.sOnce.13356
+- IOBluetoothLibrary.sOnce.1846
+- MobileDeviceLibrary.sLib.4171
+- MobileDeviceLibrary.sOnce.4169
+- OBJC_IVAR_$_CUNANPublisher._activateCompletion
+- RapportLibrary.sLib.5725
+- RapportLibrary.sOnce.5719
+- WiFiAwareInternetSharingConfigurationFunction.4840
+- WiFiPeerToPeerLibrary.sLib.4791
+- WiFiPeerToPeerLibrary.sLib.5116
+- WiFiPeerToPeerLibrary.sLib.9675
+- WiFiPeerToPeerLibrary.sOnce.4786
+- WiFiPeerToPeerLibrary.sOnce.5111
+- WiFiPeerToPeerLibrary.sOnce.9674
+- _GetFairPlayHWInfo
+- _GetFairPlayHWInfoEx
+- _NetTransportFinalize.11781
+- _NetTransportFinalize.11789
+- _NetTransportInitialize.11782
+- _NetTransportInitialize.11792
+- _NetTransportRead.11778
+- _NetTransportRead.11791
+- _NetTransportWriteV.11777
+- _NetTransportWriteV.11790
+- __40-[CUNetLinkManager _monitorSetupSocket:]_block_invoke.33
+- __43-[CUSystemMonitorImp _systemUIMonitorStart]_block_invoke.581
+- __49-[CUUserNotificationSession _runRequestAddStart:]_block_invoke.70
+- __61-[CUNANPublisher sendMessageData:endpoint:completionHandler:]_block_invoke.53
+- __61-[CUNANPublisher sendMessageData:endpoint:completionHandler:]_block_invoke.56
+- __66-[CUNANDataSession generateStatisticsReportWithCompletionHandler:]_block_invoke.38
+- __66-[CUNANDataSession generateStatisticsReportWithCompletionHandler:]_block_invoke_2.39
+- __AccountsLibrary_block_invoke.7947
+- __AppleAccountLibrary_block_invoke.7950
+- __AuthKitLibrary_block_invoke.7936
+- __Block_byref_object_copy_.10210
+- __Block_byref_object_copy_.10717
+- __Block_byref_object_copy_.12364
+- __Block_byref_object_copy_.1898
+- __Block_byref_object_copy_.2493
+- __Block_byref_object_copy_.2747
+- __Block_byref_object_copy_.4030
+- __Block_byref_object_copy_.4136
+- __Block_byref_object_copy_.4793
+- __Block_byref_object_copy_.5139
+- __Block_byref_object_copy_.5655
+- __Block_byref_object_copy_.5989
+- __Block_byref_object_copy_.8739
+- __Block_byref_object_dispose_.10211
+- __Block_byref_object_dispose_.10718
+- __Block_byref_object_dispose_.12365
+- __Block_byref_object_dispose_.1899
+- __Block_byref_object_dispose_.2494
+- __Block_byref_object_dispose_.2748
+- __Block_byref_object_dispose_.4031
+- __Block_byref_object_dispose_.4137
+- __Block_byref_object_dispose_.4794
+- __Block_byref_object_dispose_.5140
+- __Block_byref_object_dispose_.5656
+- __Block_byref_object_dispose_.5990
+- __Block_byref_object_dispose_.8740
+- __CoreAnalyticsLibrary_block_invoke.8427
+- __CoreBluetoothLibrary_block_invoke.1111
+- __CoreBluetoothLibrary_block_invoke.1276
+- __CoreBluetoothLibrary_block_invoke.1485
+- __CoreBluetoothLibrary_block_invoke.1891
+- __CoreHAPLibrary_block_invoke.5708
+- __CoreServicesLibrary_block_invoke.13444
+- __CoreServicesLibrary_block_invoke.756
+- __CoreServicesLibrary_block_invoke.8041
+- __CoreWLANLibrary_block_invoke.14236
+- __IOBluetoothLibrary_block_invoke.13359
+- __IOBluetoothLibrary_block_invoke.1851
+- __MobileDeviceLibrary_block_invoke.4175
+- __RapportLibrary_block_invoke.5723
+- __SHA3Final
+- __SHA3Init
+- __SHA3Update
+- __SHA3_Block
+- __WiFiPeerToPeerLibrary_block_invoke.4789
+- __WiFiPeerToPeerLibrary_block_invoke.5114
+- __WiFiPeerToPeerLibrary_block_invoke.9678
+- __block_descriptor_tmp.11435
+- __block_descriptor_tmp.11484
+- __block_descriptor_tmp.14335
+- __block_descriptor_tmp.42.11431
+- __block_descriptor_tmp.5.14344
+- __block_descriptor_tmp.7.11490
+- __block_literal_global.10005
+- __block_literal_global.10245
+- __block_literal_global.10295
+- __block_literal_global.1107
+- __block_literal_global.11267
+- __block_literal_global.11419
+- __block_literal_global.11496
+- __block_literal_global.12127
+- __block_literal_global.1272
+- __block_literal_global.1283
+- __block_literal_global.1286
+- __block_literal_global.1289
+- __block_literal_global.1292
+- __block_literal_global.1296
+- __block_literal_global.1301
+- __block_literal_global.1309
+- __block_literal_global.1320
+- __block_literal_global.1328
+- __block_literal_global.1331
+- __block_literal_global.1334
+- __block_literal_global.1337
+- __block_literal_global.1342
+- __block_literal_global.1350
+- __block_literal_global.1354
+- __block_literal_global.1358
+- __block_literal_global.1362
+- __block_literal_global.1366
+- __block_literal_global.1372
+- __block_literal_global.1375
+- __block_literal_global.1378
+- __block_literal_global.1381
+- __block_literal_global.1386
+- __block_literal_global.1393
+- __block_literal_global.1396
+- __block_literal_global.1399
+- __block_literal_global.1402
+- __block_literal_global.1405
+- __block_literal_global.14229
+- __block_literal_global.14338
+- __block_literal_global.1478
+- __block_literal_global.163.752
+- __block_literal_global.1636
+- __block_literal_global.1829
+- __block_literal_global.2592
+- __block_literal_global.2774
+- __block_literal_global.286.7983
+- __block_literal_global.287
+- __block_literal_global.290
+- __block_literal_global.292
+- __block_literal_global.3091
+- __block_literal_global.3294
+- __block_literal_global.331
+- __block_literal_global.334
+- __block_literal_global.368
+- __block_literal_global.370
+- __block_literal_global.389
+- __block_literal_global.390.9685
+- __block_literal_global.391
+- __block_literal_global.3922
+- __block_literal_global.398
+- __block_literal_global.399.9682
+- __block_literal_global.400
+- __block_literal_global.417
+- __block_literal_global.4170
+- __block_literal_global.419.7901
+- __block_literal_global.428
+- __block_literal_global.430.9618
+- __block_literal_global.44.11426
+- __block_literal_global.44.8099
+- __block_literal_global.4492
+- __block_literal_global.460
+- __block_literal_global.462
+- __block_literal_global.479
+- __block_literal_global.481
+- __block_literal_global.4810
+- __block_literal_global.499
+- __block_literal_global.501
+- __block_literal_global.5026
+- __block_literal_global.505
+- __block_literal_global.507
+- __block_literal_global.511
+- __block_literal_global.513
+- __block_literal_global.521
+- __block_literal_global.523
+- __block_literal_global.5720
+- __block_literal_global.588
+- __block_literal_global.600
+- __block_literal_global.617
+- __block_literal_global.64.8101
+- __block_literal_global.6510
+- __block_literal_global.6865
+- __block_literal_global.7271
+- __block_literal_global.7722
+- __block_literal_global.793
+- __block_literal_global.8097
+- __block_literal_global.8393
+- __block_literal_global.84.8102
+- __block_literal_global.848
+- __block_literal_global.8988
+- __block_literal_global.9334
+- __block_literal_global.9637
+- __block_literal_global.977
+- __initValCBManagerIsPrivilegedDaemonKey_block_invoke.1298
+- __initValCBManagerNeedsRestrictedStateOperation_block_invoke.1317
+- __kCryptoHashDescriptor_SHA3
+- __logger_block_invoke.12131
+- __logger_block_invoke.14346
+- __logger_block_invoke.4766
+- __logger_block_invoke.5030
+- __logger_block_invoke.7275
+- __logger_block_invoke.7965
+- __logger_block_invoke.9622
+- _kCryptoHashDescriptor_SHA3
+- _kSHA3RoundConstants
+- classACAccountStore.7943
+- classAKAccountManager.7932
+- classCBCentralManager.1322
+- classCBCentralManager.1895
+- classCBPeripheralManager.1480
+- classCBPeripheralManager.1887
+- classCWWiFiClient.14231
+- classHAPSystemKeychainStore.5704
+- classIOBluetoothDevice.1847
+- classWiFiAwareInternetSharingConfiguration.4838
+- constantValCBManagerIsPrivilegedDaemonKey.1296
+- constantValCBManagerNeedsRestrictedStateOperation.1315
+- gCFArrayType.12051
+- gCFBooleanType.12052
+- gCFDataType.12053
+- gCFDateType.12054
+- gCFDictionaryType.12055
+- gCFNumberType.12050
+- gCFStringType.12056
+- getACAccountStoreClass.7939
+- getAKAccountManagerClass.7924
+- getCBCentralManagerClass.1302
+- getCBCentralManagerClass.1877
+- getCBManagerIsPrivilegedDaemonKey.1292
+- getCBManagerNeedsRestrictedStateOperation.1303
+- getCBPeripheralManagerClass.1472
+- getCBPeripheralManagerClass.1879
+- getCWWiFiClientClass.14213
+- getHAPSystemKeychainStoreClass.5699
+- getIOBluetoothDeviceClass.1828
+- getWiFiAwareInternetSharingConfigurationClass.4820
+- initACAccountStore.7941
+- initAKAccountManager.7930
+- initAMDeviceConnect.4192
+- initAMDeviceCopyValue.4184
+- initAMDeviceCreateCopy.4282
+- initAMDeviceDisconnect.4168
+- initAMDeviceStartSession.4189
+- initAMDeviceStopSession.4178
+- initAnalyticsSendEvent.8408
+- initCBCentralManager.1321
+- initCBCentralManager.1894
+- initCBPeripheralManager.1476
+- initCBPeripheralManager.1885
+- initCWWiFiClient.14227
+- initHAPSystemKeychainStore.5701
+- initIOBluetoothDevice.1845
+- initIOBluetoothRegisterForNotifications.1883
+- initIOBluetoothRemoveRegistrationForNotifications.1874
+- initValCBManagerIsPrivilegedDaemonKey.1294
+- initValCBManagerNeedsRestrictedStateOperation.1313
+- initWiFiAwareInternetSharingConfiguration.4837
+- logger.12123
+- logger.4762
+- logger.5023
+- logger.7268
+- logger.7960
+- logger.9615
+- sCUOSLogCreateOnce_logger.12126
+- sCUOSLogCreateOnce_logger.14339
+- sCUOSLogCreateOnce_logger.4763
+- sCUOSLogCreateOnce_logger.5025
+- sCUOSLogCreateOnce_logger.7270
+- sCUOSLogCreateOnce_logger.7962
+- sCUOSLogCreateOnce_logger.9617
+- sCUOSLogHandle_logger.12128
+- sCUOSLogHandle_logger.14340
+- sCUOSLogHandle_logger.4764
+- sCUOSLogHandle_logger.5027
+- sCUOSLogHandle_logger.7272
+- sCUOSLogHandle_logger.7963
+- sCUOSLogHandle_logger.9619
+- softLinkAMDeviceConnect.4150
+- softLinkAMDeviceCopyValue.4159
+- softLinkAMDeviceCreateCopy.4262
+- softLinkAMDeviceDisconnect.4164
+- softLinkAMDeviceStartSession.4152
+- softLinkAMDeviceStopSession.4163
+- softLinkAnalyticsSendEvent.8405
+- softLinkIOBluetoothRegisterForNotifications.1881
+- softLinkIOBluetoothRemoveRegistrationForNotifications.1863
+- softLinkOnceCBManagerIsPrivilegedDaemonKey.1295
+- softLinkOnceCBManagerNeedsRestrictedStateOperation.1314
+
+```

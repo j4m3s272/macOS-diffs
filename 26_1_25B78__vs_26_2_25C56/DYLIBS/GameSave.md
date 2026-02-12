@@ -1,0 +1,225 @@
+## GameSave
+
+> `/System/iOSSupport/System/Library/Frameworks/GameSave.framework/Versions/A/GameSave`
+
+```diff
+
+ 1.0.0.0.0
+-  __TEXT.__text: 0x31c44
++  __TEXT.__text: 0x31de0
+   __TEXT.__auth_stubs: 0x15f0
+   __TEXT.__objc_methlist: 0x698
+-  __TEXT.__const: 0x19e8
+-  __TEXT.__constg_swiftt: 0xed8
+-  __TEXT.__swift5_typeref: 0x13ca
+-  __TEXT.__swift5_reflstr: 0x74a
+-  __TEXT.__swift5_fieldmd: 0x644
+-  __TEXT.__cstring: 0x1391
++  __TEXT.__const: 0x19f8
++  __TEXT.__constg_swiftt: 0xeb4
++  __TEXT.__swift5_typeref: 0x13d8
++  __TEXT.__swift5_reflstr: 0x75a
++  __TEXT.__swift5_fieldmd: 0x5f8
++  __TEXT.__cstring: 0x13a1
+   __TEXT.__swift5_builtin: 0x50
+   __TEXT.__swift5_assocty: 0x1a0
+   __TEXT.__swift5_proto: 0xb4
+   __TEXT.__swift5_types: 0x68
+   __TEXT.__oslogstring: 0x8c8
+-  __TEXT.__swift5_capture: 0x3f8
++  __TEXT.__swift5_capture: 0x400
+   __TEXT.__swift_as_entry: 0x90
+   __TEXT.__swift_as_ret: 0x80
+   __TEXT.__unwind_info: 0xc90
+   __TEXT.__eh_frame: 0x1598
+   __TEXT.__objc_classname: 0x31
+-  __TEXT.__objc_methname: 0xfd6
++  __TEXT.__objc_methname: 0xfe6
+   __TEXT.__objc_methtype: 0x22a
+   __DATA_CONST.__got: 0x450
+   __DATA_CONST.__const: 0xc0
+   __DATA_CONST.__objc_classlist: 0x78
+   __DATA_CONST.__objc_protolist: 0x48
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x550
++  __DATA_CONST.__objc_selrefs: 0x558
+   __DATA_CONST.__objc_protorefs: 0x28
+   __AUTH_CONST.__auth_got: 0xaf8
+-  __AUTH_CONST.__auth_ptr: 0x538
+-  __AUTH_CONST.__const: 0xe78
++  __AUTH_CONST.__auth_ptr: 0x540
++  __AUTH_CONST.__const: 0xe28
+   __AUTH_CONST.__objc_const: 0x1790
+   __AUTH.__objc_data: 0xa80
+   __AUTH.__data: 0xd70
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 591AFE06-E4E6-3A76-B3FC-89DCD0DE2A43
+-  Functions: 973
+-  Symbols:   2901
++  UUID: A3D46919-75AD-3D9F-B287-CBEEB3657483
++  Functions: 969
++  Symbols:   2895
+   CStrings:  0
+ 
+Symbols:
++ $s8GameSave0aB15SyncedDirectoryC11drawStateUI6windowySo8UIWindowC_tFyyYaYbScMYccfU_TA.322
++ $s8GameSave0aB15SyncedDirectoryC11drawStateUI6windowySo8UIWindowC_tFyyYaYbScMYccfU_TA.322TQ0_
++ $s8GameSave0aB15SyncedDirectoryC11drawStateUI6windowySo8UIWindowC_tFyyYaYbScMYccfU_TA.322Tu
++ $s8GameSave0aB15SyncedDirectoryC12continuation33_F22FEAF55C33D8D98858C131D7DCE32CLLScCyyts5NeverOGSgvsyyXEfU_TA.257
++ $s8GameSave0aB15SyncedDirectoryC12continuation33_F22FEAF55C33D8D98858C131D7DCE32CLLScCyyts5NeverOGSgvsyyXEfU_TA.270
++ $s8GameSave0aB15SyncedDirectoryC12lastResponse33_F22FEAF55C33D8D98858C131D7DCE32CLLAA0acdF0CSgvsyyXEfU_TA.268
++ $s8GameSave0aB15SyncedDirectoryC13stateObserver33_F22FEAF55C33D8D98858C131D7DCE32CLLAC05StateF0CSgvsyyXEfU_TA.280
++ $s8GameSave0aB15SyncedDirectoryC13stateObserver33_F22FEAF55C33D8D98858C131D7DCE32CLLAC05StateF0CSgvsyyXEfU_TA.285
++ $s8GameSave0aB15SyncedDirectoryC13stateObserver33_F22FEAF55C33D8D98858C131D7DCE32CLLAC05StateF0CSgvsyyXEfU_TA.307
++ $s8GameSave0aB15SyncedDirectoryC19alertPresentedStateAC0G0OSgvsyyXEfU_TA.276
++ $s8GameSave0aB15SyncedDirectoryC19alertPresentedStateAC0G0OSgvsyyXEfU_TA.279
++ $s8GameSave0aB15SyncedDirectoryC19alertPresentedStateAC0G0OSgvsyyXEfU_TA.284
++ $s8GameSave0aB15SyncedDirectoryC19alertPresentedStateAC0G0OSgvsyyXEfU_TA.304
++ $s8GameSave0aB15SyncedDirectoryC19alertPresentedStateAC0G0OSgvsyyXEfU_TA.306
++ $s8GameSave0aB15SyncedDirectoryC24accountSigningInObserver33_F22FEAF55C33D8D98858C131D7DCE32CLLSo8NSObject_pSgvsyyXEfU_TA.227
++ $s8GameSave0aB15SyncedDirectoryC24accountSigningInObserver33_F22FEAF55C33D8D98858C131D7DCE32CLLSo8NSObject_pSgvsyyXEfU_TA.267
++ $s8GameSave0aB15SyncedDirectoryC33directoryStateTransitionStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvsyyXEfU_TA.335
++ $s8GameSave0aB15SyncedDirectoryC5alert33_F22FEAF55C33D8D98858C131D7DCE32CLLSo17UIAlertControllerCSgvsyyXEfU_TA.278
++ $s8GameSave0aB15SyncedDirectoryC5alert33_F22FEAF55C33D8D98858C131D7DCE32CLLSo17UIAlertControllerCSgvsyyXEfU_TA.305
++ $s8GameSave0aB15SyncedDirectoryC6_state33_F22FEAF55C33D8D98858C131D7DCE32CLLAC5StateOvsyyXEfU_TA.343
++ $s8GameSave0aB15SyncedDirectoryC6window33_F22FEAF55C33D8D98858C131D7DCE32CLLSo8UIWindowCSgvsyyXEfU_TA.277
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRSb_TG5TA.192
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRSb_TG5TA.192TQ0_
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRSb_TG5TA.192Tu
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.331
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.331TQ0_
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.331Tu
++ _$s8GameSave0aB15SyncedDirectoryC04sendD13TelemetryLazy33_F22FEAF55C33D8D98858C131D7DCE32CLL4from2to11elapsedTimeyAC5StateO_AJSdtFSDySSSo8NSObjectCGSgycfU_
++ _$s8GameSave0aB15SyncedDirectoryC04sendD13TelemetryLazy33_F22FEAF55C33D8D98858C131D7DCE32CLL4from2to11elapsedTimeyAC5StateO_AJSdtFSDySSSo8NSObjectCGSgycfU_TA
++ _$s8GameSave0aB15SyncedDirectoryC04sendD13TelemetryLazy33_F22FEAF55C33D8D98858C131D7DCE32CLL4from2to11elapsedTimeyAC5StateO_AJSdtFTf4nnnd_n
++ _$s8GameSave0aB15SyncedDirectoryC11moveToState33_F22FEAF55C33D8D98858C131D7DCE32CLLyyAC0G0OF
++ _$s8GameSave0aB15SyncedDirectoryC33directoryStateTransitionStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvg
++ _$s8GameSave0aB15SyncedDirectoryC33directoryStateTransitionStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvgTm
++ _$s8GameSave0aB15SyncedDirectoryC33directoryStateTransitionStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvpACTKTm
++ _$s8GameSave0aB15SyncedDirectoryC33directoryStateTransitionStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvs
++ _$s8GameSave0aB15SyncedDirectoryC33directoryStateTransitionStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvsTm
++ _$s8GameSave0aB15SyncedDirectoryC33directoryStateTransitionStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvsyyXEfU_TA
++ _$s8GameSave0aB15SyncedDirectoryC34_directoryStateTransitionStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvpWvd
++ _symbolic _____Sg 8GameSave0aB5ErrorO
++ _symbolic _____Sgz_Xx 8GameSave0aB5ErrorO
++ block_copy_helper.228
++ block_copy_helper.231
++ block_copy_helper.234
++ block_copy_helper.240
++ block_copy_helper.281
++ block_copy_helper.286
++ block_copy_helper.289
++ block_copy_helper.295
++ block_copy_helper.301
++ block_copy_helper.308
++ block_copy_helper.340
++ block_descriptor.230
++ block_descriptor.233
++ block_descriptor.236
++ block_descriptor.242
++ block_descriptor.283
++ block_descriptor.288
++ block_descriptor.291
++ block_descriptor.297
++ block_descriptor.303
++ block_descriptor.310
++ block_descriptor.342
++ block_destroy_helper.229
++ block_destroy_helper.232
++ block_destroy_helper.235
++ block_destroy_helper.241
++ block_destroy_helper.282
++ block_destroy_helper.287
++ block_destroy_helper.290
++ block_destroy_helper.296
++ block_destroy_helper.302
++ block_destroy_helper.309
++ block_destroy_helper.341
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx8GameSave0fg7LoadingC8ModifierVGAaBHPxAaBHD1__AgA0cI0HPyHCHC.180
++ objectdestroy.16Tm
+- $s8GameSave0aB15SyncedDirectoryC11drawStateUI6windowySo8UIWindowC_tFyyYaYbScMYccfU_TA.321
+- $s8GameSave0aB15SyncedDirectoryC11drawStateUI6windowySo8UIWindowC_tFyyYaYbScMYccfU_TA.321TQ0_
+- $s8GameSave0aB15SyncedDirectoryC11drawStateUI6windowySo8UIWindowC_tFyyYaYbScMYccfU_TA.321Tu
+- $s8GameSave0aB15SyncedDirectoryC12continuation33_F22FEAF55C33D8D98858C131D7DCE32CLLScCyyts5NeverOGSgvsyyXEfU_TA.269
+- $s8GameSave0aB15SyncedDirectoryC12continuation33_F22FEAF55C33D8D98858C131D7DCE32CLLScCyyts5NeverOGSgvsyyXEfU_TA.346
+- $s8GameSave0aB15SyncedDirectoryC12lastResponse33_F22FEAF55C33D8D98858C131D7DCE32CLLAA0acdF0CSgvsyyXEfU_TA.267
+- $s8GameSave0aB15SyncedDirectoryC13stateObserver33_F22FEAF55C33D8D98858C131D7DCE32CLLAC05StateF0CSgvsyyXEfU_TA.279
+- $s8GameSave0aB15SyncedDirectoryC13stateObserver33_F22FEAF55C33D8D98858C131D7DCE32CLLAC05StateF0CSgvsyyXEfU_TA.284
+- $s8GameSave0aB15SyncedDirectoryC13stateObserver33_F22FEAF55C33D8D98858C131D7DCE32CLLAC05StateF0CSgvsyyXEfU_TA.306
+- $s8GameSave0aB15SyncedDirectoryC19alertPresentedStateAC0G0OSgvsyyXEfU_TA.275
+- $s8GameSave0aB15SyncedDirectoryC19alertPresentedStateAC0G0OSgvsyyXEfU_TA.278
+- $s8GameSave0aB15SyncedDirectoryC19alertPresentedStateAC0G0OSgvsyyXEfU_TA.283
+- $s8GameSave0aB15SyncedDirectoryC19alertPresentedStateAC0G0OSgvsyyXEfU_TA.303
+- $s8GameSave0aB15SyncedDirectoryC19alertPresentedStateAC0G0OSgvsyyXEfU_TA.305
+- $s8GameSave0aB15SyncedDirectoryC22directorySyncStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvsyyXEfU_TA.347
+- $s8GameSave0aB15SyncedDirectoryC24accountSigningInObserver33_F22FEAF55C33D8D98858C131D7DCE32CLLSo8NSObject_pSgvsyyXEfU_TA.231
+- $s8GameSave0aB15SyncedDirectoryC24accountSigningInObserver33_F22FEAF55C33D8D98858C131D7DCE32CLLSo8NSObject_pSgvsyyXEfU_TA.266
+- $s8GameSave0aB15SyncedDirectoryC5alert33_F22FEAF55C33D8D98858C131D7DCE32CLLSo17UIAlertControllerCSgvsyyXEfU_TA.277
+- $s8GameSave0aB15SyncedDirectoryC5alert33_F22FEAF55C33D8D98858C131D7DCE32CLLSo17UIAlertControllerCSgvsyyXEfU_TA.304
+- $s8GameSave0aB15SyncedDirectoryC6_state33_F22FEAF55C33D8D98858C131D7DCE32CLLAC5StateOvsyyXEfU_TA.348
+- $s8GameSave0aB15SyncedDirectoryC6window33_F22FEAF55C33D8D98858C131D7DCE32CLLSo8UIWindowCSgvsyyXEfU_TA.276
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRSb_TG5TA.196
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRSb_TG5TA.196TQ0_
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRSb_TG5TA.196Tu
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.330
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.330TQ0_
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.330Tu
+- _$s8GameSave0aB15SyncedDirectoryC04sendD13TelemetryLazy33_F22FEAF55C33D8D98858C131D7DCE32CLL4fromyAC5StateO_tF
+- _$s8GameSave0aB15SyncedDirectoryC04sendD13TelemetryLazy33_F22FEAF55C33D8D98858C131D7DCE32CLL4fromyAC5StateO_tFSDySSSo8NSObjectCGSgycfU0_
+- _$s8GameSave0aB15SyncedDirectoryC04sendD13TelemetryLazy33_F22FEAF55C33D8D98858C131D7DCE32CLL4fromyAC5StateO_tFSDySSSo8NSObjectCGSgycfU0_TA
+- _$s8GameSave0aB15SyncedDirectoryC04sendD13TelemetryLazy33_F22FEAF55C33D8D98858C131D7DCE32CLL4fromyAC5StateO_tFSDySSSo8NSObjectCGSgycfU_
+- _$s8GameSave0aB15SyncedDirectoryC04sendD13TelemetryLazy33_F22FEAF55C33D8D98858C131D7DCE32CLL4fromyAC5StateO_tFSDySSSo8NSObjectCGSgycfU_TA
+- _$s8GameSave0aB15SyncedDirectoryC14StateTelemetry33_F22FEAF55C33D8D98858C131D7DCE32CLLOMF
+- _$s8GameSave0aB15SyncedDirectoryC14StateTelemetry33_F22FEAF55C33D8D98858C131D7DCE32CLLOMXX
+- _$s8GameSave0aB15SyncedDirectoryC14StateTelemetry33_F22FEAF55C33D8D98858C131D7DCE32CLLOMn
+- _$s8GameSave0aB15SyncedDirectoryC22directorySyncStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvg
+- _$s8GameSave0aB15SyncedDirectoryC22directorySyncStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvgTm
+- _$s8GameSave0aB15SyncedDirectoryC22directorySyncStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvpACTKTm
+- _$s8GameSave0aB15SyncedDirectoryC22directorySyncStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvs
+- _$s8GameSave0aB15SyncedDirectoryC22directorySyncStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvsTm
+- _$s8GameSave0aB15SyncedDirectoryC22directorySyncStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvsyyXEfU_TA
+- _$s8GameSave0aB15SyncedDirectoryC23_directorySyncStartTime33_F22FEAF55C33D8D98858C131D7DCE32CLLSdvpWvd
+- _symbolic _____ 8GameSave0aB15SyncedDirectoryC14StateTelemetry33_F22FEAF55C33D8D98858C131D7DCE32CLLO
+- block_copy_helper.232
+- block_copy_helper.235
+- block_copy_helper.238
+- block_copy_helper.244
+- block_copy_helper.280
+- block_copy_helper.285
+- block_copy_helper.288
+- block_copy_helper.294
+- block_copy_helper.300
+- block_copy_helper.307
+- block_copy_helper.337
+- block_copy_helper.343
+- block_descriptor.234
+- block_descriptor.237
+- block_descriptor.240
+- block_descriptor.246
+- block_descriptor.282
+- block_descriptor.287
+- block_descriptor.290
+- block_descriptor.296
+- block_descriptor.302
+- block_descriptor.309
+- block_descriptor.339
+- block_descriptor.345
+- block_destroy_helper.233
+- block_destroy_helper.236
+- block_destroy_helper.239
+- block_destroy_helper.245
+- block_destroy_helper.281
+- block_destroy_helper.286
+- block_destroy_helper.289
+- block_destroy_helper.295
+- block_destroy_helper.301
+- block_destroy_helper.308
+- block_destroy_helper.338
+- block_destroy_helper.344
+- get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx8GameSave0fg7LoadingC8ModifierVGAaBHPxAaBHD1__AgA0cI0HPyHCHC.184
+- objectdestroy.24Tm
+
+```

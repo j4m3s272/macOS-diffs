@@ -1,0 +1,640 @@
+## AudioDSPManager
+
+> `/System/Library/PrivateFrameworks/AudioDSPManager.framework/Versions/A/AudioDSPManager`
+
+```diff
+
+-197.101.0.0.0
+-  __TEXT.__text: 0xa5b78
+-  __TEXT.__auth_stubs: 0x25d0
++203.205.0.0.0
++  __TEXT.__text: 0xa8f18
++  __TEXT.__auth_stubs: 0x25f0
+   __TEXT.__init_offsets: 0x14
+   __TEXT.__objc_methlist: 0x6a8
+   __TEXT.__dlopen_cstrs: 0x56
+-  __TEXT.__const: 0xc4c8
+-  __TEXT.__cstring: 0x5a4c
++  __TEXT.__const: 0xca50
++  __TEXT.__cstring: 0x5ab9
+   __TEXT.__swift5_typeref: 0x1f56
+   __TEXT.__swift5_fieldmd: 0x1398
+   __TEXT.__constg_swiftt: 0x1728
+
+   __TEXT.__swift5_assocty: 0x328
+   __TEXT.__swift_as_entry: 0x4c
+   __TEXT.__swift_as_ret: 0x48
+-  __TEXT.__gcc_except_tab: 0x6cf8
++  __TEXT.__gcc_except_tab: 0x6d50
+   __TEXT.__swift5_capture: 0x188
+-  __TEXT.__oslogstring: 0x2efa
++  __TEXT.__oslogstring: 0x3104
+   __TEXT.__swift5_builtin: 0x64
+   __TEXT.__swift5_mpenum: 0x2c
+   __TEXT.__swift5_types2: 0x4
+-  __TEXT.__unwind_info: 0x33c0
+-  __TEXT.__eh_frame: 0x2e4c
++  __TEXT.__unwind_info: 0x33f0
++  __TEXT.__eh_frame: 0x2e54
+   __TEXT.__objc_classname: 0x99
+   __TEXT.__objc_methname: 0xe49
+   __TEXT.__objc_methtype: 0x3dc4
+   __TEXT.__objc_stubs: 0xd40
+   __DATA_CONST.__got: 0x530
+-  __DATA_CONST.__const: 0x5e8
++  __DATA_CONST.__const: 0x5e0
+   __DATA_CONST.__objc_classlist: 0x80
+   __DATA_CONST.__objc_protolist: 0x28
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x490
+   __DATA_CONST.__objc_superrefs: 0x10
+-  __AUTH_CONST.__auth_got: 0x1308
++  __AUTH_CONST.__auth_got: 0x1318
+   __AUTH_CONST.__auth_ptr: 0x620
+-  __AUTH_CONST.__const: 0x6ff0
++  __AUTH_CONST.__const: 0x6d50
+   __AUTH_CONST.__cfstring: 0xec0
+   __AUTH_CONST.__objc_const: 0xf20
+   __AUTH.__objc_data: 0xb58
+   __AUTH.__data: 0x3c0
+   __DATA.__objc_ivar: 0x50
+-  __DATA.__data: 0x100c
++  __DATA.__data: 0x1254
+   __DATA.__cf_except_bt: 0x2000
+   __DATA.__crash_info: 0x148
+-  __DATA.__bss: 0x5960
+-  __DATA.__common: 0x20
++  __DATA.__bss: 0x58e8
++  __DATA.__common: 0x18
+   __DATA_DIRTY.__objc_data: 0x50
+-  __DATA_DIRTY.__data: 0xbd8
+-  __DATA_DIRTY.__bss: 0x1a10
+-  __DATA_DIRTY.__common: 0x20
++  __DATA_DIRTY.__data: 0x990
++  __DATA_DIRTY.__bss: 0x1a90
++  __DATA_DIRTY.__common: 0x28
+   - /System/Library/Frameworks/AudioToolbox.framework/Versions/A/AudioToolbox
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+   - /usr/lib/swift/libswiftAccelerate.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+-  - /usr/lib/swift/libswiftCoreImage.dylib
+   - /usr/lib/swift/libswiftDispatch.dylib
+   - /usr/lib/swift/libswiftIOKit.dylib
+   - /usr/lib/swift/libswiftMetal.dylib
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 333A0132-004A-3C93-B672-71D2E5F7A0B8
+-  Functions: 2993
+-  Symbols:   4012
++  UUID: 3A2BAF3E-44EC-3651-B829-A955B19FBB62
++  Functions: 3005
++  Symbols:   4007
+   CStrings:  0
+ 
+Symbols:
++ GCC_except_table1016
++ GCC_except_table1017
++ GCC_except_table1018
++ GCC_except_table1020
++ GCC_except_table1030
++ GCC_except_table1032
++ GCC_except_table1033
++ GCC_except_table1040
++ GCC_except_table1042
++ GCC_except_table1044
++ GCC_except_table1046
++ GCC_except_table1048
++ GCC_except_table1050
++ GCC_except_table1052
++ GCC_except_table1059
++ GCC_except_table1063
++ GCC_except_table1070
++ GCC_except_table1087
++ GCC_except_table1091
++ GCC_except_table1137
++ GCC_except_table1140
++ GCC_except_table1142
++ GCC_except_table1152
++ GCC_except_table1162
++ GCC_except_table1172
++ GCC_except_table1182
++ GCC_except_table1192
++ GCC_except_table1202
++ GCC_except_table1212
++ GCC_except_table1222
++ GCC_except_table1232
++ GCC_except_table1242
++ GCC_except_table1252
++ GCC_except_table1260
++ GCC_except_table1262
++ GCC_except_table1266
++ GCC_except_table1275
++ GCC_except_table1279
++ GCC_except_table1284
++ GCC_except_table1286
++ GCC_except_table1296
++ GCC_except_table1299
++ GCC_except_table1304
++ GCC_except_table1308
++ GCC_except_table1311
++ GCC_except_table1316
++ GCC_except_table1323
++ GCC_except_table1325
++ GCC_except_table1332
++ GCC_except_table1336
++ GCC_except_table1362
++ GCC_except_table1379
++ GCC_except_table1385
++ GCC_except_table1386
++ GCC_except_table1389
++ GCC_except_table1392
++ GCC_except_table1393
++ GCC_except_table1408
++ GCC_except_table1410
++ GCC_except_table1414
++ GCC_except_table1416
++ GCC_except_table1424
++ GCC_except_table1427
++ GCC_except_table1428
++ GCC_except_table1429
++ GCC_except_table1431
++ GCC_except_table1432
++ GCC_except_table1451
++ GCC_except_table1458
++ GCC_except_table1471
++ GCC_except_table1481
++ GCC_except_table1482
++ GCC_except_table1489
++ GCC_except_table1490
++ GCC_except_table1491
++ GCC_except_table1501
++ GCC_except_table1503
++ GCC_except_table1505
++ GCC_except_table1517
++ GCC_except_table1522
++ GCC_except_table1527
++ GCC_except_table1529
++ GCC_except_table1532
++ GCC_except_table1541
++ GCC_except_table1543
++ GCC_except_table1552
++ GCC_except_table1553
++ GCC_except_table1554
++ GCC_except_table1555
++ GCC_except_table1556
++ GCC_except_table1585
++ GCC_except_table263
++ GCC_except_table266
++ GCC_except_table269
++ GCC_except_table277
++ GCC_except_table282
++ GCC_except_table286
++ GCC_except_table291
++ GCC_except_table297
++ GCC_except_table306
++ GCC_except_table307
++ GCC_except_table310
++ GCC_except_table316
++ GCC_except_table322
++ GCC_except_table327
++ GCC_except_table338
++ GCC_except_table339
++ GCC_except_table344
++ GCC_except_table349
++ GCC_except_table350
++ GCC_except_table352
++ GCC_except_table377
++ GCC_except_table380
++ GCC_except_table393
++ GCC_except_table399
++ GCC_except_table401
++ GCC_except_table406
++ GCC_except_table413
++ GCC_except_table414
++ GCC_except_table415
++ GCC_except_table423
++ GCC_except_table453
++ GCC_except_table459
++ GCC_except_table462
++ GCC_except_table468
++ GCC_except_table469
++ GCC_except_table477
++ GCC_except_table479
++ GCC_except_table480
++ GCC_except_table485
++ GCC_except_table490
++ GCC_except_table491
++ GCC_except_table501
++ GCC_except_table502
++ GCC_except_table503
++ GCC_except_table509
++ GCC_except_table514
++ GCC_except_table519
++ GCC_except_table520
++ GCC_except_table526
++ GCC_except_table527
++ GCC_except_table529
++ GCC_except_table534
++ GCC_except_table538
++ GCC_except_table539
++ GCC_except_table543
++ GCC_except_table544
++ GCC_except_table545
++ GCC_except_table557
++ GCC_except_table558
++ GCC_except_table559
++ GCC_except_table563
++ GCC_except_table564
++ GCC_except_table568
++ GCC_except_table583
++ GCC_except_table585
++ GCC_except_table596
++ GCC_except_table609
++ GCC_except_table611
++ GCC_except_table618
++ GCC_except_table619
++ GCC_except_table634
++ GCC_except_table636
++ GCC_except_table638
++ GCC_except_table642
++ GCC_except_table643
++ GCC_except_table648
++ GCC_except_table710
++ GCC_except_table711
++ GCC_except_table715
++ GCC_except_table800
++ GCC_except_table804
++ GCC_except_table805
++ GCC_except_table807
++ GCC_except_table808
++ GCC_except_table821
++ GCC_except_table825
++ GCC_except_table829
++ GCC_except_table831
++ GCC_except_table844
++ GCC_except_table847
++ GCC_except_table856
++ GCC_except_table859
++ GCC_except_table860
++ GCC_except_table862
++ GCC_except_table863
++ GCC_except_table866
++ GCC_except_table869
++ GCC_except_table877
++ GCC_except_table891
++ GCC_except_table892
++ GCC_except_table893
++ GCC_except_table894
++ GCC_except_table895
++ GCC_except_table902
++ GCC_except_table904
++ GCC_except_table910
++ GCC_except_table911
++ GCC_except_table913
++ GCC_except_table917
++ GCC_except_table924
++ GCC_except_table934
++ GCC_except_table935
++ GCC_except_table958
++ GCC_except_table959
++ GCC_except_table962
++ GCC_except_table969
++ GCC_except_table970
++ GCC_except_table971
++ GCC_except_table977
++ GCC_except_table978
++ GCC_except_table989
++ GCC_except_table991
++ GCC_except_table997
++ _CADSPGraphCalculateExpectedNumberOfOutputPCMFramesWithFlags
++ _CADSPGraphCalculateRequiredNumberOfInputPCMFramesWithFlags
++ _ZZ31AudioIssueDetectorLibraryLoadervE6libSym.13
++ __Block_byref_object_copy_.127
++ __Block_byref_object_copy_.36
++ __Block_byref_object_copy_.42
++ __Block_byref_object_copy_.48
++ __Block_byref_object_copy_.57
++ __Block_byref_object_copy_.87
++ __Block_byref_object_dispose_.128
++ __Block_byref_object_dispose_.37
++ __Block_byref_object_dispose_.43
++ __Block_byref_object_dispose_.49
++ __Block_byref_object_dispose_.58
++ __Block_byref_object_dispose_.88
++ __ZN12_GLOBAL__N_112ServiceNamesD1Ev
++ __ZN12_GLOBAL__N_115isStudioDisplayERKN3adm17DeviceDescriptionE
++ __ZN12_GLOBAL__N_125getReferenceTerminalIndexERKNSt3__16vectorIN3adm5graph11SemanticSetENS0_9allocatorIS4_EEEE
++ __ZN2CA3DSP1C3API4CallIFhP12__CADSPGraphPjmS6_mPK23CADSPAudioSliceDurationjPP20__CADSPRealTimeErrorEEclIJS5_RS6_RmSG_SH_RS9_jEEEDaDpOT_
++ __ZN3adm13config_policy22isBuiltInSpeakerDeviceERKNS_17DeviceDescriptionE
++ __ZN3adm13config_policy23exclaveUseCaseDirectionERKNSt3__13setINS1_12basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEENS1_4lessIS8_EENS6_IS8_EEEE
++ __ZN3adm13config_policy31exclaveUseCaseRequiresRefStreamERKNSt3__13setINS1_12basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEENS1_4lessIS8_EENS6_IS8_EEEE
++ __ZN3adm5graph24AudioIssueDetectorClient16performDetectionEmPKN4AMCP11Proc_StreamENS_14AudioDirectionERK14AudioTimeStampRNS_4util8RTLoggerE
++ __ZN3adm5graph30ExclaveDSPControllerClientImpl7processEPKN4AMCP11Proc_StreamE
++ __ZN3adm5graph30ExclaveDSPControllerClientImpl9configureEjNS_8exclaves10OutputPortE
++ __ZN3adm5graph30ExclaveDSPControllerClientImpl9configureEjNS_8exclaves9InputPortE
++ __ZN3adm5graph9DSPKernel15doEndProcessingEj
++ __ZN3adm5graph9DSPKernelC2EjRKNSt3__16vectorIN2CA17StreamDescriptionENS2_9allocatorIS5_EEEEjSA_RKNS2_12basic_stringIcNS2_11char_traitsIcEENS6_IcEEEE
++ __ZN3adm8exclaves7utility10convert_toINSt3__18optionalI28audiodsputility_outputport_sEENS0_10OutputPortEJEEET_T0_DpT1_
++ __ZNK3adm5graph9DSPKernel28supportsEndProcessingHandlerEv
++ __ZNSt3__128__exception_guard_exceptionsINS_29_AllocatorDestroyRangeReverseINS_9allocatorINS_12basic_stringIcNS_11char_traitsIcEENS2_IcEEEEEEPS7_EEED2B8ne200100Ev
++ __ZNSt3__16vectorIN2CA17StreamDescriptionENS_9allocatorIS2_EEE11__vallocateB8ne200100Em
++ __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE16__init_with_sizeB8ne200100IPKS6_SB_EEvT_T0_m
++ __ZZN3adm5graph32createExclaveDSPControllerClientENS_8exclaves7UseCaseERKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS1_18AudioCapturePointsEbENK3$_0clEPKcNS3_6vectorIjNS7_IjEEEESI_
++ ___Z31AudioIssueDetectorLibraryLoaderv_block_invoke.908
++ ____ZN3adm5graph30ExclaveDSPControllerClientImpl7processEPKN4AMCP11Proc_StreamE_block_invoke
++ ____ZN3adm5graph30ExclaveDSPControllerClientImpl9configureEjNS_8exclaves10OutputPortE_block_invoke
++ ____ZN3adm5graph30ExclaveDSPControllerClientImpl9configureEjNS_8exclaves9InputPortE_block_invoke
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ __block_descriptor_tmp.132
++ __block_descriptor_tmp.41
++ __block_descriptor_tmp.47
++ __block_descriptor_tmp.522
++ __block_descriptor_tmp.53
++ __block_descriptor_tmp.561
++ __block_descriptor_tmp.62
++ __block_descriptor_tmp.92
++ __block_literal_global.902
++ _audiodspcontrollerdebug_audiodspcontroldebug_sethosttime
++ _audiodsputility_outputport__raw_encode
++ _tb_message_decode_u32
++ _tb_message_raw_encode_u8
+- GCC_except_table1001
+- GCC_except_table1002
+- GCC_except_table1022
+- GCC_except_table1023
+- GCC_except_table1025
+- GCC_except_table1035
+- GCC_except_table1037
+- GCC_except_table1041
+- GCC_except_table1043
+- GCC_except_table1045
+- GCC_except_table1047
+- GCC_except_table1049
+- GCC_except_table1051
+- GCC_except_table1053
+- GCC_except_table1055
+- GCC_except_table1057
+- GCC_except_table1062
+- GCC_except_table1068
+- GCC_except_table1086
+- GCC_except_table1090
+- GCC_except_table1135
+- GCC_except_table1138
+- GCC_except_table1141
+- GCC_except_table1151
+- GCC_except_table1161
+- GCC_except_table1171
+- GCC_except_table1181
+- GCC_except_table1191
+- GCC_except_table1201
+- GCC_except_table1211
+- GCC_except_table1221
+- GCC_except_table1231
+- GCC_except_table1241
+- GCC_except_table1244
+- GCC_except_table1259
+- GCC_except_table1261
+- GCC_except_table1265
+- GCC_except_table1274
+- GCC_except_table1277
+- GCC_except_table1283
+- GCC_except_table1285
+- GCC_except_table1295
+- GCC_except_table1298
+- GCC_except_table1303
+- GCC_except_table1306
+- GCC_except_table1310
+- GCC_except_table1312
+- GCC_except_table1322
+- GCC_except_table1324
+- GCC_except_table1331
+- GCC_except_table1334
+- GCC_except_table1348
+- GCC_except_table1357
+- GCC_except_table1363
+- GCC_except_table1364
+- GCC_except_table1365
+- GCC_except_table1366
+- GCC_except_table1372
+- GCC_except_table1384
+- GCC_except_table1402
+- GCC_except_table1403
+- GCC_except_table1404
+- GCC_except_table1405
+- GCC_except_table1406
+- GCC_except_table1418
+- GCC_except_table1419
+- GCC_except_table1420
+- GCC_except_table1421
+- GCC_except_table1422
+- GCC_except_table1445
+- GCC_except_table1452
+- GCC_except_table1465
+- GCC_except_table1475
+- GCC_except_table1476
+- GCC_except_table1477
+- GCC_except_table1484
+- GCC_except_table1485
+- GCC_except_table1487
+- GCC_except_table1495
+- GCC_except_table1497
+- GCC_except_table1510
+- GCC_except_table1511
+- GCC_except_table1514
+- GCC_except_table1521
+- GCC_except_table1523
+- GCC_except_table1535
+- GCC_except_table1537
+- GCC_except_table1542
+- GCC_except_table1544
+- GCC_except_table1546
+- GCC_except_table1547
+- GCC_except_table1549
+- GCC_except_table1579
+- GCC_except_table260
+- GCC_except_table264
+- GCC_except_table272
+- GCC_except_table283
+- GCC_except_table285
+- GCC_except_table289
+- GCC_except_table294
+- GCC_except_table300
+- GCC_except_table313
+- GCC_except_table315
+- GCC_except_table320
+- GCC_except_table326
+- GCC_except_table331
+- GCC_except_table346
+- GCC_except_table347
+- GCC_except_table348
+- GCC_except_table354
+- GCC_except_table356
+- GCC_except_table357
+- GCC_except_table381
+- GCC_except_table384
+- GCC_except_table397
+- GCC_except_table403
+- GCC_except_table405
+- GCC_except_table410
+- GCC_except_table417
+- GCC_except_table418
+- GCC_except_table419
+- GCC_except_table427
+- GCC_except_table461
+- GCC_except_table470
+- GCC_except_table471
+- GCC_except_table472
+- GCC_except_table473
+- GCC_except_table481
+- GCC_except_table487
+- GCC_except_table489
+- GCC_except_table492
+- GCC_except_table494
+- GCC_except_table495
+- GCC_except_table505
+- GCC_except_table506
+- GCC_except_table507
+- GCC_except_table513
+- GCC_except_table518
+- GCC_except_table523
+- GCC_except_table524
+- GCC_except_table530
+- GCC_except_table531
+- GCC_except_table533
+- GCC_except_table537
+- GCC_except_table541
+- GCC_except_table542
+- GCC_except_table547
+- GCC_except_table548
+- GCC_except_table549
+- GCC_except_table560
+- GCC_except_table561
+- GCC_except_table562
+- GCC_except_table567
+- GCC_except_table571
+- GCC_except_table572
+- GCC_except_table586
+- GCC_except_table588
+- GCC_except_table599
+- GCC_except_table612
+- GCC_except_table614
+- GCC_except_table621
+- GCC_except_table622
+- GCC_except_table639
+- GCC_except_table640
+- GCC_except_table645
+- GCC_except_table646
+- GCC_except_table708
+- GCC_except_table709
+- GCC_except_table713
+- GCC_except_table743
+- GCC_except_table760
+- GCC_except_table811
+- GCC_except_table819
+- GCC_except_table820
+- GCC_except_table826
+- GCC_except_table837
+- GCC_except_table839
+- GCC_except_table840
+- GCC_except_table841
+- GCC_except_table849
+- GCC_except_table852
+- GCC_except_table853
+- GCC_except_table861
+- GCC_except_table864
+- GCC_except_table872
+- GCC_except_table878
+- GCC_except_table880
+- GCC_except_table881
+- GCC_except_table882
+- GCC_except_table884
+- GCC_except_table897
+- GCC_except_table898
+- GCC_except_table899
+- GCC_except_table900
+- GCC_except_table906
+- GCC_except_table907
+- GCC_except_table914
+- GCC_except_table915
+- GCC_except_table916
+- GCC_except_table918
+- GCC_except_table927
+- GCC_except_table929
+- GCC_except_table939
+- GCC_except_table940
+- GCC_except_table964
+- GCC_except_table967
+- GCC_except_table968
+- GCC_except_table980
+- GCC_except_table982
+- GCC_except_table983
+- GCC_except_table984
+- GCC_except_table986
+- GCC_except_table999
+- _CADSPGraphCalculateExpectedNumberOfOutputPCMFrames
+- _CADSPGraphCalculateRequiredNumberOfInputPCMFrames
+- __Block_byref_object_copy_.122
+- __Block_byref_object_copy_.43
+- __Block_byref_object_copy_.52
+- __Block_byref_object_copy_.82
+- __Block_byref_object_dispose_.123
+- __Block_byref_object_dispose_.44
+- __Block_byref_object_dispose_.53
+- __Block_byref_object_dispose_.83
+- __ZN12_GLOBAL__N_115getControllerEKEyRKNS_12ServiceNamesE
+- __ZN2CA3DSP1C3API4CallIFhP12__CADSPGraphPjmS6_mPK23CADSPAudioSliceDurationPP20__CADSPRealTimeErrorEEclIJS5_RS6_RmSG_SH_RS9_EEEDaDpOT_
+- __ZN3adm5graph24AudioIssueDetectorClient16performDetectionEmPN4AMCP11Proc_StreamENS_14AudioDirectionERK14AudioTimeStampRNS_4util8RTLoggerE
+- __ZN3adm5graph24AudioIssueDetectorClientC2EjRKNSt3__16vectorIN2CA17StreamDescriptionENS2_9allocatorIS5_EEEEjSA_RKNS2_12basic_stringIcNS2_11char_traitsIcEENS6_IcEEEE
+- __ZN3adm5graph29ExclaveDSPControllerClientMTDD0Ev
+- __ZN3adm5graph29ExclaveDSPControllerClientMTDD1Ev
+- __ZN3adm5graph30ExclaveDSPControllerClientImpl7processERKN4AMCP11Proc_StreamE
+- __ZN3adm5graph30ExclaveDSPControllerClientImplC2ENSt3__18weak_ptrIN12_GLOBAL__N_117ControllerContextEEESt16initializer_listIjES8_NS_8exclaves7UseCaseENS9_18AudioCapturePointsEb
+- __ZN3adm5graph30ExclaveDSPControllerClientSiriD0Ev
+- __ZN3adm5graph30ExclaveDSPControllerClientSiriD1Ev
+- __ZN3adm5graph35ExclaveDSPControllerClientSharedDSPD0Ev
+- __ZN3adm5graph35ExclaveDSPControllerClientSharedDSPD1Ev
+- __ZN3adm5graph36ExclaveDSPControllerClientPerceptionD0Ev
+- __ZN3adm5graph36ExclaveDSPControllerClientPerceptionD1Ev
+- __ZN3adm5graph39ExclaveDSPControllerClientSoundAnalysisD0Ev
+- __ZN3adm5graph39ExclaveDSPControllerClientSoundAnalysisD1Ev
+- __ZN3adm5graph41ExclaveDSPControllerClientHistoricalAudioD0Ev
+- __ZN3adm5graph41ExclaveDSPControllerClientHistoricalAudioD1Ev
+- __ZN5caulk7numeric16exceptional_castIjyEET_T0_
+- __ZNK3adm5graph13ExclaveKernel28supportsEndProcessingHandlerEv
+- __ZTIN3adm5graph29ExclaveDSPControllerClientMTDE
+- __ZTIN3adm5graph30ExclaveDSPControllerClientSiriE
+- __ZTIN3adm5graph35ExclaveDSPControllerClientSharedDSPE
+- __ZTIN3adm5graph36ExclaveDSPControllerClientPerceptionE
+- __ZTIN3adm5graph39ExclaveDSPControllerClientSoundAnalysisE
+- __ZTIN3adm5graph41ExclaveDSPControllerClientHistoricalAudioE
+- __ZTSN3adm5graph29ExclaveDSPControllerClientMTDE
+- __ZTSN3adm5graph30ExclaveDSPControllerClientSiriE
+- __ZTSN3adm5graph35ExclaveDSPControllerClientSharedDSPE
+- __ZTSN3adm5graph36ExclaveDSPControllerClientPerceptionE
+- __ZTSN3adm5graph39ExclaveDSPControllerClientSoundAnalysisE
+- __ZTSN3adm5graph41ExclaveDSPControllerClientHistoricalAudioE
+- __ZTVN3adm5graph29ExclaveDSPControllerClientMTDE
+- __ZTVN3adm5graph30ExclaveDSPControllerClientSiriE
+- __ZTVN3adm5graph35ExclaveDSPControllerClientSharedDSPE
+- __ZTVN3adm5graph36ExclaveDSPControllerClientPerceptionE
+- __ZTVN3adm5graph39ExclaveDSPControllerClientSoundAnalysisE
+- __ZTVN3adm5graph41ExclaveDSPControllerClientHistoricalAudioE
+- ____ZN3adm5graph30ExclaveDSPControllerClientImpl7processERKN4AMCP11Proc_StreamE_block_invoke
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- __block_descriptor_tmp.127
+- __block_descriptor_tmp.48
+- __block_descriptor_tmp.494
+- __block_descriptor_tmp.533
+- __block_descriptor_tmp.57
+- __block_descriptor_tmp.87
+- __swift_FORCE_LOAD_$_swiftCoreImage
+- __swift_FORCE_LOAD_$_swiftCoreImage_$_AudioDSPManagerSwift
+
+```

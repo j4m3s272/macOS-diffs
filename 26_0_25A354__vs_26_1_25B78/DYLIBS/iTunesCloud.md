@@ -1,0 +1,1020 @@
+## iTunesCloud
+
+> `/System/Library/PrivateFrameworks/iTunesCloud.framework/Versions/A/iTunesCloud`
+
+```diff
+
+-4025.100.129.0.0
+-  __TEXT.__text: 0x2ee54c
++4025.200.18.0.0
++  __TEXT.__text: 0x2ef27c
+   __TEXT.__auth_stubs: 0x12d0
+-  __TEXT.__objc_methlist: 0x17684
++  __TEXT.__objc_methlist: 0x17724
+   __TEXT.__const: 0x263e0
+   __TEXT.__dlopen_cstrs: 0x2ff
+-  __TEXT.__gcc_except_tab: 0x32f0
+-  __TEXT.__cstring: 0x16c1b
+-  __TEXT.__oslogstring: 0x1f807
++  __TEXT.__gcc_except_tab: 0x3338
++  __TEXT.__cstring: 0x16ca0
++  __TEXT.__oslogstring: 0x1fb2d
+   __TEXT.__ustring: 0x8e
+-  __TEXT.__unwind_info: 0x62c0
++  __TEXT.__unwind_info: 0x62f0
+   __TEXT.__eh_frame: 0xb8
+-  __TEXT.__objc_classname: 0x3aa5
+-  __TEXT.__objc_methname: 0x34d31
+-  __TEXT.__objc_methtype: 0x7c3d
+-  __TEXT.__objc_stubs: 0x1ada0
+-  __DATA_CONST.__got: 0xf48
+-  __DATA_CONST.__const: 0x2868
++  __TEXT.__objc_classname: 0x3aa6
++  __TEXT.__objc_methname: 0x34ec5
++  __TEXT.__objc_methtype: 0x7cb6
++  __TEXT.__objc_stubs: 0x1aea0
++  __DATA_CONST.__got: 0xf58
++  __DATA_CONST.__const: 0x2890
+   __DATA_CONST.__objc_classlist: 0xd58
+   __DATA_CONST.__objc_catlist: 0x78
+   __DATA_CONST.__objc_protolist: 0x2b8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x9f08
++  __DATA_CONST.__objc_selrefs: 0x9f40
+   __DATA_CONST.__objc_protorefs: 0xb8
+   __DATA_CONST.__objc_superrefs: 0xb80
+   __DATA_CONST.__objc_arraydata: 0x468
+   __AUTH_CONST.__auth_got: 0x978
+   __AUTH_CONST.__auth_ptr: 0x8
+-  __AUTH_CONST.__const: 0x176f0
+-  __AUTH_CONST.__cfstring: 0x18180
+-  __AUTH_CONST.__objc_const: 0x2f458
++  __AUTH_CONST.__const: 0x177b0
++  __AUTH_CONST.__cfstring: 0x181e0
++  __AUTH_CONST.__objc_const: 0x2f590
+   __AUTH_CONST.__objc_intobj: 0x408
+   __AUTH_CONST.__objc_arrayobj: 0x30
+   __AUTH_CONST.__objc_dictobj: 0x230
+   __AUTH.__objc_data: 0x4b50
+-  __DATA.__objc_ivar: 0x22e4
++  __DATA.__objc_ivar: 0x22f0
+   __DATA.__data: 0x2680
+-  __DATA.__bss: 0x350
++  __DATA.__bss: 0x390
+   __DATA.__common: 0xa54
+   __DATA_DIRTY.__objc_data: 0x3a20
+   __DATA_DIRTY.__data: 0xa0
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libsqlite3.dylib
+-  UUID: A9DDFDF6-9029-3CEE-B256-F98ECFDCD2E9
+-  Functions: 9749
+-  Symbols:   21388
++  UUID: 556678DC-7DA6-32F7-AC57-DD4BA97AAE5F
++  Functions: 9766
++  Symbols:   21437
+   CStrings:  0
+ 
+Symbols:
++ -[ACAccount(ICAccountAdditions) ic_isActive]
++ -[ICContentKeySession _shouldRequestPersistentKeyForKeyRequest:]
++ -[ICContentKeyStoreEntry expirationDate]
++ -[ICContentKeyStoreEntry setExpirationDate:]
++ -[ICDeviceInfo isStoreDemoModeEnabled]
++ -[ICDeviceInfo observeValueForKeyPath:ofObject:change:context:]
++ -[ICFileContentKeyStore saveKey:forIdentifier:adamID:withRenewalDate:expirationDate:accountDSID:keyServerProtocolType:]
++ -[ICInAppMessageManager _supportedInterfaceForXPCConnection]
++ -[ICLibraryAuthServiceClientTokenProvider _supportedInterfaceForXPCConnection]
++ -[ICMemoryContentKeyStore saveKey:forIdentifier:adamID:withRenewalDate:expirationDate:accountDSID:keyServerProtocolType:]
++ -[ICPrivacyInfo _privacyDetailsForIdentifier:]
++ GCC_except_table1000
++ GCC_except_table1088
++ GCC_except_table1115
++ GCC_except_table1250
++ GCC_except_table1329
++ GCC_except_table1497
++ GCC_except_table1510
++ GCC_except_table1763
++ GCC_except_table1946
++ GCC_except_table1977
++ GCC_except_table1992
++ GCC_except_table2040
++ GCC_except_table2152
++ GCC_except_table2168
++ GCC_except_table2219
++ GCC_except_table2225
++ GCC_except_table2232
++ GCC_except_table2260
++ GCC_except_table2275
++ GCC_except_table2282
++ GCC_except_table2287
++ GCC_except_table2290
++ GCC_except_table2303
++ GCC_except_table2399
++ GCC_except_table2441
++ GCC_except_table2478
++ GCC_except_table2828
++ GCC_except_table2880
++ GCC_except_table3043
++ GCC_except_table3060
++ GCC_except_table3072
++ GCC_except_table3095
++ GCC_except_table3105
++ GCC_except_table3204
++ GCC_except_table3472
++ GCC_except_table3478
++ GCC_except_table3481
++ GCC_except_table3496
++ GCC_except_table3507
++ GCC_except_table3526
++ GCC_except_table3566
++ GCC_except_table3582
++ GCC_except_table3695
++ GCC_except_table3855
++ GCC_except_table4022
++ GCC_except_table4065
++ GCC_except_table4173
++ GCC_except_table4177
++ GCC_except_table4179
++ GCC_except_table4183
++ GCC_except_table4190
++ GCC_except_table4194
++ GCC_except_table4209
++ GCC_except_table4213
++ GCC_except_table4392
++ GCC_except_table4445
++ GCC_except_table4452
++ GCC_except_table4457
++ GCC_except_table4521
++ GCC_except_table4563
++ GCC_except_table4567
++ GCC_except_table4569
++ GCC_except_table4636
++ GCC_except_table4713
++ GCC_except_table4875
++ GCC_except_table4943
++ GCC_except_table5024
++ GCC_except_table5186
++ GCC_except_table5443
++ GCC_except_table5538
++ GCC_except_table5585
++ GCC_except_table5609
++ GCC_except_table5650
++ GCC_except_table5651
++ GCC_except_table5726
++ GCC_except_table5744
++ GCC_except_table6004
++ GCC_except_table6011
++ GCC_except_table6019
++ GCC_except_table6032
++ GCC_except_table6033
++ GCC_except_table6034
++ GCC_except_table6045
++ GCC_except_table6050
++ GCC_except_table6061
++ GCC_except_table6077
++ GCC_except_table6079
++ GCC_except_table6085
++ GCC_except_table6094
++ GCC_except_table6103
++ GCC_except_table6137
++ GCC_except_table6179
++ GCC_except_table6186
++ GCC_except_table6187
++ GCC_except_table6247
++ GCC_except_table6250
++ GCC_except_table6270
++ GCC_except_table6298
++ GCC_except_table6304
++ GCC_except_table6307
++ GCC_except_table6310
++ GCC_except_table6313
++ GCC_except_table6316
++ GCC_except_table6319
++ GCC_except_table6322
++ GCC_except_table6325
++ GCC_except_table6328
++ GCC_except_table6331
++ GCC_except_table6334
++ GCC_except_table6435
++ GCC_except_table6646
++ GCC_except_table6653
++ GCC_except_table6827
++ GCC_except_table6831
++ GCC_except_table6833
++ GCC_except_table6860
++ GCC_except_table6906
++ GCC_except_table705
++ GCC_except_table7088
++ GCC_except_table719
++ GCC_except_table7221
++ GCC_except_table7365
++ GCC_except_table7378
++ GCC_except_table7401
++ GCC_except_table7414
++ GCC_except_table7458
++ GCC_except_table7459
++ GCC_except_table7460
++ GCC_except_table7461
++ GCC_except_table7462
++ GCC_except_table7503
++ GCC_except_table7521
++ GCC_except_table7576
++ GCC_except_table7587
++ GCC_except_table7596
++ GCC_except_table7643
++ GCC_except_table7662
++ GCC_except_table7695
++ GCC_except_table771
++ GCC_except_table7761
++ GCC_except_table8179
++ GCC_except_table8183
++ GCC_except_table8187
++ GCC_except_table8209
++ GCC_except_table8215
++ GCC_except_table8228
++ GCC_except_table8233
++ GCC_except_table8268
++ GCC_except_table8271
++ GCC_except_table8338
++ GCC_except_table8383
++ GCC_except_table8432
++ GCC_except_table8460
++ GCC_except_table8465
++ GCC_except_table8467
++ GCC_except_table8469
++ GCC_except_table8501
++ GCC_except_table8644
++ GCC_except_table8652
++ GCC_except_table8657
++ GCC_except_table8672
++ GCC_except_table8680
++ GCC_except_table8724
++ GCC_except_table8759
++ GCC_except_table885
++ GCC_except_table8874
++ GCC_except_table8878
++ GCC_except_table8880
++ GCC_except_table8917
++ GCC_except_table8920
++ GCC_except_table8927
++ GCC_except_table8930
++ GCC_except_table896
++ GCC_except_table9139
++ GCC_except_table9145
++ GCC_except_table9185
++ GCC_except_table9283
++ GCC_except_table9288
++ GCC_except_table990
++ ICCDelegationProviderServiceXPCGetInterface._supportedInterfaceForXPCConnection
++ ICCDelegationProviderServiceXPCGetInterface.onceToken
++ ICSDelegationProviderServiceXPCGetInterface._supportedInterfaceForXPCConnection
++ ICSDelegationProviderServiceXPCGetInterface.onceToken
++ MSVFastHexStringFromBytes.hexCharacters.42159
++ MusicLibraryLibraryCore.frameworkLibrary.22270
++ MusicLibraryLibraryCore.frameworkLibrary.31821
++ OBJC_IVAR_$_ICContentKeySession._pendingPersistentKeyRenewalIdentifiers
++ OBJC_IVAR_$_ICContentKeyStoreEntry._expirationDate
++ OBJC_IVAR_$_ICDeviceInfo._commerceDefaults
++ _ICDeviceInfoStoreDemoModeDidChangeNotification
++ _MSV_XXH_XXH32_update.11805
++ _MSV_XXH_XXH32_update.17712
++ _MSV_XXH_XXH32_update.17830
++ _MSV_XXH_XXH32_update.20670
++ _MSV_XXH_XXH32_update.31759
++ _MSV_XXH_XXH32_update.42149
++ _MSV_XXH_XXH64_digest.17837
++ _MSV_XXH_XXH64_digest.31765
++ _MSV_XXH_XXH64_update.11806
++ _MSV_XXH_XXH64_update.17713
++ _MSV_XXH_XXH64_update.17831
++ _MSV_XXH_XXH64_update.20671
++ _MSV_XXH_XXH64_update.31760
++ _MSV_XXH_XXH64_update.42150
++ _NSKeyValueChangeNewKey
++ _NSKeyValueChangeOldKey
++ __102-[ICMusicSubscriptionLeaseController musicLeaseSession:requestsFairPlayKeyStatusUpdateWithCompletion:]_block_invoke.34
++ __102-[ICMusicSubscriptionLeaseController musicLeaseSession:requestsFairPlayKeyStatusUpdateWithCompletion:]_block_invoke_2.31
++ __110-[ICContentKeySession _invalidateKeyWithIdentifier:forAdamID:offline:usingAccountDSID:keyData:withCompletion:]_block_invoke.130
++ __110-[ICContentKeySession _invalidateKeyWithIdentifier:forAdamID:offline:usingAccountDSID:keyData:withCompletion:]_block_invoke.131
++ __114-[ICMusicKitURLRequest _buildUserTokenBasedMusicKitURLRequestWithBaseURLRequest:developerToken:completionHandler:]_block_invoke.131
++ __114-[ICMusicKitURLRequest _buildUserTokenBasedMusicKitURLRequestWithBaseURLRequest:developerToken:completionHandler:]_block_invoke.141
++ __40-[ICContentKeySession _renewExpiredKeys]_block_invoke.118
++ __47-[ICContentKeySession _scheduleKeyRefreshTimer]_block_invoke.114
++ __56-[ICPrivacyInfo _updateForPrivacyAcknowledgementChanged]_block_invoke.63
++ __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke.47
++ __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke.51
++ __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke.55
++ __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke.61
++ __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke_2.48
++ __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke_2.54
++ __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke_2.56
++ __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke_3.49
++ __Block_byref_object_copy_.10579
++ __Block_byref_object_copy_.10782
++ __Block_byref_object_copy_.10913
++ __Block_byref_object_copy_.12389
++ __Block_byref_object_copy_.13727
++ __Block_byref_object_copy_.14278
++ __Block_byref_object_copy_.14504
++ __Block_byref_object_copy_.14772
++ __Block_byref_object_copy_.15187
++ __Block_byref_object_copy_.16350
++ __Block_byref_object_copy_.16860
++ __Block_byref_object_copy_.17091
++ __Block_byref_object_copy_.17441
++ __Block_byref_object_copy_.18909
++ __Block_byref_object_copy_.19273
++ __Block_byref_object_copy_.19484
++ __Block_byref_object_copy_.20499
++ __Block_byref_object_copy_.21437
++ __Block_byref_object_copy_.22230
++ __Block_byref_object_copy_.22845
++ __Block_byref_object_copy_.22955
++ __Block_byref_object_copy_.25373
++ __Block_byref_object_copy_.25831
++ __Block_byref_object_copy_.26433
++ __Block_byref_object_copy_.26797
++ __Block_byref_object_copy_.27778
++ __Block_byref_object_copy_.28750
++ __Block_byref_object_copy_.29788
++ __Block_byref_object_copy_.30142
++ __Block_byref_object_copy_.31178
++ __Block_byref_object_copy_.32113
++ __Block_byref_object_copy_.32505
++ __Block_byref_object_copy_.32697
++ __Block_byref_object_copy_.32866
++ __Block_byref_object_copy_.33612
++ __Block_byref_object_copy_.35769
++ __Block_byref_object_copy_.36009
++ __Block_byref_object_copy_.36145
++ __Block_byref_object_copy_.37087
++ __Block_byref_object_copy_.37262
++ __Block_byref_object_copy_.37968
++ __Block_byref_object_copy_.38238
++ __Block_byref_object_copy_.38875
++ __Block_byref_object_copy_.39057
++ __Block_byref_object_copy_.39370
++ __Block_byref_object_copy_.40224
++ __Block_byref_object_copy_.40814
++ __Block_byref_object_copy_.4261
++ __Block_byref_object_copy_.4439
++ __Block_byref_object_copy_.4473
++ __Block_byref_object_copy_.5366
++ __Block_byref_object_copy_.5521
++ __Block_byref_object_copy_.5610
++ __Block_byref_object_copy_.6364
++ __Block_byref_object_copy_.6814
++ __Block_byref_object_copy_.6932
++ __Block_byref_object_copy_.7386
++ __Block_byref_object_copy_.9612
++ __Block_byref_object_copy_.9722
++ __Block_byref_object_dispose_.10580
++ __Block_byref_object_dispose_.10783
++ __Block_byref_object_dispose_.10914
++ __Block_byref_object_dispose_.12390
++ __Block_byref_object_dispose_.13728
++ __Block_byref_object_dispose_.14279
++ __Block_byref_object_dispose_.14505
++ __Block_byref_object_dispose_.14773
++ __Block_byref_object_dispose_.15188
++ __Block_byref_object_dispose_.16351
++ __Block_byref_object_dispose_.16861
++ __Block_byref_object_dispose_.17092
++ __Block_byref_object_dispose_.17442
++ __Block_byref_object_dispose_.18910
++ __Block_byref_object_dispose_.19274
++ __Block_byref_object_dispose_.19485
++ __Block_byref_object_dispose_.20500
++ __Block_byref_object_dispose_.21438
++ __Block_byref_object_dispose_.22231
++ __Block_byref_object_dispose_.22846
++ __Block_byref_object_dispose_.22956
++ __Block_byref_object_dispose_.25374
++ __Block_byref_object_dispose_.25832
++ __Block_byref_object_dispose_.26434
++ __Block_byref_object_dispose_.26798
++ __Block_byref_object_dispose_.27779
++ __Block_byref_object_dispose_.28751
++ __Block_byref_object_dispose_.29789
++ __Block_byref_object_dispose_.30143
++ __Block_byref_object_dispose_.31179
++ __Block_byref_object_dispose_.32114
++ __Block_byref_object_dispose_.32506
++ __Block_byref_object_dispose_.32698
++ __Block_byref_object_dispose_.32867
++ __Block_byref_object_dispose_.33613
++ __Block_byref_object_dispose_.35770
++ __Block_byref_object_dispose_.36010
++ __Block_byref_object_dispose_.36146
++ __Block_byref_object_dispose_.37088
++ __Block_byref_object_dispose_.37263
++ __Block_byref_object_dispose_.37969
++ __Block_byref_object_dispose_.38239
++ __Block_byref_object_dispose_.38876
++ __Block_byref_object_dispose_.39058
++ __Block_byref_object_dispose_.39371
++ __Block_byref_object_dispose_.40225
++ __Block_byref_object_dispose_.40815
++ __Block_byref_object_dispose_.4262
++ __Block_byref_object_dispose_.4440
++ __Block_byref_object_dispose_.4474
++ __Block_byref_object_dispose_.5367
++ __Block_byref_object_dispose_.5522
++ __Block_byref_object_dispose_.5611
++ __Block_byref_object_dispose_.6365
++ __Block_byref_object_dispose_.6815
++ __Block_byref_object_dispose_.6933
++ __Block_byref_object_dispose_.7387
++ __Block_byref_object_dispose_.9613
++ __Block_byref_object_dispose_.9723
++ __MusicLibraryLibraryCore_block_invoke.22271
++ __MusicLibraryLibraryCore_block_invoke.31822
++ __OBJC_$_PROP_LIST_ICMemoryContentKeyStore
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_ICContentKeyStoreProtocol
++ __OBJC_$_PROTOCOL_REFS_ICContentKeyStoreProtocol
++ ___60-[ICInAppMessageManager _supportedInterfaceForXPCConnection]_block_invoke
++ ___78-[ICLibraryAuthServiceClientTokenProvider _supportedInterfaceForXPCConnection]_block_invoke
++ ___ICCDelegationProviderServiceXPCGetInterface_block_invoke
++ ___ICSDelegationProviderServiceXPCGetInterface_block_invoke
++ ___block_descriptor_32_e46_B16?0"ICMusicSubscriptionFairPlayKeyStatus"8l
++ ___block_descriptor_67_e8_32s40s48s56s_e49_v24?0"ICSecureKeyDeliveryResponse"8"NSError"16l
++ ___block_descriptor_83_e8_32s40s48s56s64s72s_e5_v8?0l
++ __block_literal_global.10117
++ __block_literal_global.11544
++ __block_literal_global.11959
++ __block_literal_global.12.15232
++ __block_literal_global.12.25163
++ __block_literal_global.12.26447
++ __block_literal_global.124
++ __block_literal_global.12528
++ __block_literal_global.13.39381
++ __block_literal_global.13152
++ __block_literal_global.13194
++ __block_literal_global.13766
++ __block_literal_global.14.26445
++ __block_literal_global.14954
++ __block_literal_global.15248
++ __block_literal_global.16781
++ __block_literal_global.17499
++ __block_literal_global.17962
++ __block_literal_global.18.26443
++ __block_literal_global.18.35843
++ __block_literal_global.18333
++ __block_literal_global.18730
++ __block_literal_global.18963
++ __block_literal_global.19177
++ __block_literal_global.20361
++ __block_literal_global.22.26438
++ __block_literal_global.22067
++ __block_literal_global.22294
++ __block_literal_global.22749
++ __block_literal_global.22860
++ __block_literal_global.230.41411
++ __block_literal_global.243.25362
++ __block_literal_global.24403
++ __block_literal_global.24529
++ __block_literal_global.250
++ __block_literal_global.25162
++ __block_literal_global.25358
++ __block_literal_global.25937
++ __block_literal_global.26089
++ __block_literal_global.26305
++ __block_literal_global.26453
++ __block_literal_global.27817
++ __block_literal_global.28332
++ __block_literal_global.28579
++ __block_literal_global.29160
++ __block_literal_global.29508
++ __block_literal_global.29805
++ __block_literal_global.29955
++ __block_literal_global.3.17969
++ __block_literal_global.30
++ __block_literal_global.30962
++ __block_literal_global.31483
++ __block_literal_global.31583
++ __block_literal_global.31997
++ __block_literal_global.32590
++ __block_literal_global.33
++ __block_literal_global.33221
++ __block_literal_global.33651
++ __block_literal_global.34893
++ __block_literal_global.35400
++ __block_literal_global.35865
++ __block_literal_global.37028
++ __block_literal_global.37982
++ __block_literal_global.38351
++ __block_literal_global.38447
++ __block_literal_global.38741
++ __block_literal_global.39198
++ __block_literal_global.39391
++ __block_literal_global.40338
++ __block_literal_global.40478
++ __block_literal_global.40631
++ __block_literal_global.40819
++ __block_literal_global.41410
++ __block_literal_global.41641
++ __block_literal_global.41985
++ __block_literal_global.4236
++ __block_literal_global.4491
++ __block_literal_global.4555
++ __block_literal_global.4673
++ __block_literal_global.47.31623
++ __block_literal_global.543
++ __block_literal_global.5777
++ __block_literal_global.58.31632
++ __block_literal_global.6.26451
++ __block_literal_global.62
++ __block_literal_global.6250
++ __block_literal_global.7007
++ __block_literal_global.7104
++ __block_literal_global.73.22726
++ __block_literal_global.7405
++ __block_literal_global.7603
++ __block_literal_global.8.26449
++ __block_literal_global.8327
++ __block_literal_global.8398
++ __block_literal_global.9316
++ __block_literal_global.96.29459
++ __getML3MusicLibraryClass_block_invoke.22269
++ _objc_msgSend$_privacyDetailsForIdentifier:
++ _objc_msgSend$_shouldRequestPersistentKeyForKeyRequest:
++ _objc_msgSend$_supportedInterfaceForXPCConnection
++ _objc_msgSend$ams_isActiveForMediaType:
++ _objc_msgSend$ic_isActive
++ _objc_msgSend$isStoreDemoModeEnabled
++ _objc_msgSend$rentalExpirationDate
++ _objc_msgSend$saveKey:forIdentifier:adamID:withRenewalDate:expirationDate:accountDSID:keyServerProtocolType:
++ _supportedInterfaceForXPCConnection._supportedInterfaceForXPCConnection
++ _supportedInterfaceForXPCConnection._supportedInterfaceForXPCConnection.25345
++ _supportedInterfaceForXPCConnection.onceToken
++ _supportedInterfaceForXPCConnection.onceToken.25344
++ audit_stringMusicLibrary.22286
++ audit_stringMusicLibrary.31825
++ getML3MusicLibraryClass.22267
++ getML3MusicLibraryClass.softClass.22268
++ shared.onceToken.38740
++ sharedCache.sOnceToken.29954
++ sharedCache.sSharedCache.29956
++ sharedController.sOnceToken.35864
++ sharedController.sOnceToken.39390
++ sharedController.sSharedController.35866
++ sharedController.sSharedController.39392
++ sharedManager.sOnceToken.19176
++ sharedManager.sOnceToken.28331
++ sharedManager.sSharedManager.19178
++ sharedManager.sSharedManager.28333
++ sharedMonitor.sOnceToken.18332
++ sharedMonitor.sOnceToken.40337
++ sharedMonitor.sSharedMonitor.18334
++ sharedMonitor.sSharedMonitor.40339
++ sharedProvider.sOnceToken.40630
++ sharedProvider.sSharedProvider.40632
+- GCC_except_table1086
+- GCC_except_table1113
+- GCC_except_table1248
+- GCC_except_table1327
+- GCC_except_table1495
+- GCC_except_table1508
+- GCC_except_table1761
+- GCC_except_table1944
+- GCC_except_table1975
+- GCC_except_table1990
+- GCC_except_table2038
+- GCC_except_table2150
+- GCC_except_table2166
+- GCC_except_table2215
+- GCC_except_table2223
+- GCC_except_table2230
+- GCC_except_table2258
+- GCC_except_table2273
+- GCC_except_table2278
+- GCC_except_table2285
+- GCC_except_table2288
+- GCC_except_table2301
+- GCC_except_table2397
+- GCC_except_table2439
+- GCC_except_table2470
+- GCC_except_table2826
+- GCC_except_table2878
+- GCC_except_table3041
+- GCC_except_table3058
+- GCC_except_table3070
+- GCC_except_table3093
+- GCC_except_table3103
+- GCC_except_table3202
+- GCC_except_table3470
+- GCC_except_table3476
+- GCC_except_table3479
+- GCC_except_table3494
+- GCC_except_table3505
+- GCC_except_table3524
+- GCC_except_table3564
+- GCC_except_table3580
+- GCC_except_table3693
+- GCC_except_table3851
+- GCC_except_table4014
+- GCC_except_table4057
+- GCC_except_table4155
+- GCC_except_table4165
+- GCC_except_table4167
+- GCC_except_table4169
+- GCC_except_table4182
+- GCC_except_table4186
+- GCC_except_table4201
+- GCC_except_table4205
+- GCC_except_table4384
+- GCC_except_table4437
+- GCC_except_table4441
+- GCC_except_table4444
+- GCC_except_table4513
+- GCC_except_table4555
+- GCC_except_table4559
+- GCC_except_table4561
+- GCC_except_table4628
+- GCC_except_table4705
+- GCC_except_table4867
+- GCC_except_table4935
+- GCC_except_table5016
+- GCC_except_table5178
+- GCC_except_table5435
+- GCC_except_table5530
+- GCC_except_table5577
+- GCC_except_table5601
+- GCC_except_table5642
+- GCC_except_table5643
+- GCC_except_table5718
+- GCC_except_table5736
+- GCC_except_table5994
+- GCC_except_table6001
+- GCC_except_table6009
+- GCC_except_table6020
+- GCC_except_table6022
+- GCC_except_table6023
+- GCC_except_table6024
+- GCC_except_table6025
+- GCC_except_table6051
+- GCC_except_table6067
+- GCC_except_table6069
+- GCC_except_table6075
+- GCC_except_table6084
+- GCC_except_table6093
+- GCC_except_table6127
+- GCC_except_table6168
+- GCC_except_table6175
+- GCC_except_table6176
+- GCC_except_table6236
+- GCC_except_table6239
+- GCC_except_table6259
+- GCC_except_table6282
+- GCC_except_table6287
+- GCC_except_table6296
+- GCC_except_table6299
+- GCC_except_table6302
+- GCC_except_table6305
+- GCC_except_table6308
+- GCC_except_table6311
+- GCC_except_table6314
+- GCC_except_table6317
+- GCC_except_table6320
+- GCC_except_table6323
+- GCC_except_table6424
+- GCC_except_table6635
+- GCC_except_table6642
+- GCC_except_table6814
+- GCC_except_table6818
+- GCC_except_table6820
+- GCC_except_table6847
+- GCC_except_table6893
+- GCC_except_table703
+- GCC_except_table7075
+- GCC_except_table717
+- GCC_except_table7208
+- GCC_except_table7351
+- GCC_except_table7364
+- GCC_except_table7387
+- GCC_except_table7400
+- GCC_except_table7444
+- GCC_except_table7445
+- GCC_except_table7446
+- GCC_except_table7447
+- GCC_except_table7448
+- GCC_except_table7489
+- GCC_except_table7507
+- GCC_except_table7559
+- GCC_except_table7562
+- GCC_except_table7582
+- GCC_except_table7629
+- GCC_except_table7648
+- GCC_except_table7681
+- GCC_except_table769
+- GCC_except_table7747
+- GCC_except_table8164
+- GCC_except_table8168
+- GCC_except_table8172
+- GCC_except_table8194
+- GCC_except_table8198
+- GCC_except_table8211
+- GCC_except_table8216
+- GCC_except_table8251
+- GCC_except_table8254
+- GCC_except_table8321
+- GCC_except_table8366
+- GCC_except_table8415
+- GCC_except_table8443
+- GCC_except_table8448
+- GCC_except_table8450
+- GCC_except_table8452
+- GCC_except_table8484
+- GCC_except_table8627
+- GCC_except_table8635
+- GCC_except_table8640
+- GCC_except_table8655
+- GCC_except_table8663
+- GCC_except_table8707
+- GCC_except_table8742
+- GCC_except_table883
+- GCC_except_table8857
+- GCC_except_table8861
+- GCC_except_table8863
+- GCC_except_table8900
+- GCC_except_table8903
+- GCC_except_table8910
+- GCC_except_table8913
+- GCC_except_table894
+- GCC_except_table9122
+- GCC_except_table9128
+- GCC_except_table9168
+- GCC_except_table9266
+- GCC_except_table9271
+- GCC_except_table988
+- GCC_except_table998
+- MSVFastHexStringFromBytes.hexCharacters.42070
+- MusicLibraryLibraryCore.frameworkLibrary.22214
+- MusicLibraryLibraryCore.frameworkLibrary.31741
+- _MSV_XXH_XXH32_update.11808
+- _MSV_XXH_XXH32_update.17658
+- _MSV_XXH_XXH32_update.17776
+- _MSV_XXH_XXH32_update.20614
+- _MSV_XXH_XXH32_update.31679
+- _MSV_XXH_XXH32_update.42060
+- _MSV_XXH_XXH64_digest.17782
+- _MSV_XXH_XXH64_digest.31685
+- _MSV_XXH_XXH64_update.11809
+- _MSV_XXH_XXH64_update.17659
+- _MSV_XXH_XXH64_update.17777
+- _MSV_XXH_XXH64_update.20615
+- _MSV_XXH_XXH64_update.31680
+- _MSV_XXH_XXH64_update.42061
+- __110-[ICContentKeySession _invalidateKeyWithIdentifier:forAdamID:offline:usingAccountDSID:keyData:withCompletion:]_block_invoke.126
+- __110-[ICContentKeySession _invalidateKeyWithIdentifier:forAdamID:offline:usingAccountDSID:keyData:withCompletion:]_block_invoke.129
+- __114-[ICMusicKitURLRequest _buildUserTokenBasedMusicKitURLRequestWithBaseURLRequest:developerToken:completionHandler:]_block_invoke.130
+- __114-[ICMusicKitURLRequest _buildUserTokenBasedMusicKitURLRequestWithBaseURLRequest:developerToken:completionHandler:]_block_invoke.140
+- __40-[ICContentKeySession _renewExpiredKeys]_block_invoke.116
+- __47-[ICContentKeySession _scheduleKeyRefreshTimer]_block_invoke.112
+- __56-[ICPrivacyInfo _updateForPrivacyAcknowledgementChanged]_block_invoke.62
+- __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke.40
+- __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke.44
+- __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke.48
+- __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke.54
+- __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke_2.41
+- __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke_2.47
+- __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke_2.49
+- __90-[ICMusicSubscriptionLeaseController getLeaseSessionWithRequestContext:completionHandler:]_block_invoke_3.42
+- __Block_byref_object_copy_.10582
+- __Block_byref_object_copy_.10785
+- __Block_byref_object_copy_.10916
+- __Block_byref_object_copy_.12388
+- __Block_byref_object_copy_.13731
+- __Block_byref_object_copy_.14279
+- __Block_byref_object_copy_.14454
+- __Block_byref_object_copy_.14722
+- __Block_byref_object_copy_.15132
+- __Block_byref_object_copy_.16295
+- __Block_byref_object_copy_.16807
+- __Block_byref_object_copy_.17038
+- __Block_byref_object_copy_.17388
+- __Block_byref_object_copy_.18856
+- __Block_byref_object_copy_.19219
+- __Block_byref_object_copy_.19428
+- __Block_byref_object_copy_.20443
+- __Block_byref_object_copy_.21382
+- __Block_byref_object_copy_.22174
+- __Block_byref_object_copy_.22789
+- __Block_byref_object_copy_.22899
+- __Block_byref_object_copy_.25315
+- __Block_byref_object_copy_.25773
+- __Block_byref_object_copy_.26377
+- __Block_byref_object_copy_.26741
+- __Block_byref_object_copy_.27723
+- __Block_byref_object_copy_.28691
+- __Block_byref_object_copy_.29726
+- __Block_byref_object_copy_.30080
+- __Block_byref_object_copy_.31117
+- __Block_byref_object_copy_.32032
+- __Block_byref_object_copy_.32422
+- __Block_byref_object_copy_.32614
+- __Block_byref_object_copy_.32783
+- __Block_byref_object_copy_.33529
+- __Block_byref_object_copy_.35681
+- __Block_byref_object_copy_.35916
+- __Block_byref_object_copy_.36052
+- __Block_byref_object_copy_.36997
+- __Block_byref_object_copy_.37172
+- __Block_byref_object_copy_.37878
+- __Block_byref_object_copy_.38149
+- __Block_byref_object_copy_.38787
+- __Block_byref_object_copy_.38969
+- __Block_byref_object_copy_.39282
+- __Block_byref_object_copy_.40136
+- __Block_byref_object_copy_.40726
+- __Block_byref_object_copy_.4264
+- __Block_byref_object_copy_.4442
+- __Block_byref_object_copy_.4476
+- __Block_byref_object_copy_.5369
+- __Block_byref_object_copy_.5524
+- __Block_byref_object_copy_.5613
+- __Block_byref_object_copy_.6367
+- __Block_byref_object_copy_.6817
+- __Block_byref_object_copy_.6935
+- __Block_byref_object_copy_.7389
+- __Block_byref_object_copy_.9615
+- __Block_byref_object_copy_.9725
+- __Block_byref_object_dispose_.10583
+- __Block_byref_object_dispose_.10786
+- __Block_byref_object_dispose_.10917
+- __Block_byref_object_dispose_.12389
+- __Block_byref_object_dispose_.13732
+- __Block_byref_object_dispose_.14280
+- __Block_byref_object_dispose_.14455
+- __Block_byref_object_dispose_.14723
+- __Block_byref_object_dispose_.15133
+- __Block_byref_object_dispose_.16296
+- __Block_byref_object_dispose_.16808
+- __Block_byref_object_dispose_.17039
+- __Block_byref_object_dispose_.17389
+- __Block_byref_object_dispose_.18857
+- __Block_byref_object_dispose_.19220
+- __Block_byref_object_dispose_.19429
+- __Block_byref_object_dispose_.20444
+- __Block_byref_object_dispose_.21383
+- __Block_byref_object_dispose_.22175
+- __Block_byref_object_dispose_.22790
+- __Block_byref_object_dispose_.22900
+- __Block_byref_object_dispose_.25316
+- __Block_byref_object_dispose_.25774
+- __Block_byref_object_dispose_.26378
+- __Block_byref_object_dispose_.26742
+- __Block_byref_object_dispose_.27724
+- __Block_byref_object_dispose_.28692
+- __Block_byref_object_dispose_.29727
+- __Block_byref_object_dispose_.30081
+- __Block_byref_object_dispose_.31118
+- __Block_byref_object_dispose_.32033
+- __Block_byref_object_dispose_.32423
+- __Block_byref_object_dispose_.32615
+- __Block_byref_object_dispose_.32784
+- __Block_byref_object_dispose_.33530
+- __Block_byref_object_dispose_.35682
+- __Block_byref_object_dispose_.35917
+- __Block_byref_object_dispose_.36053
+- __Block_byref_object_dispose_.36998
+- __Block_byref_object_dispose_.37173
+- __Block_byref_object_dispose_.37879
+- __Block_byref_object_dispose_.38150
+- __Block_byref_object_dispose_.38788
+- __Block_byref_object_dispose_.38970
+- __Block_byref_object_dispose_.39283
+- __Block_byref_object_dispose_.40137
+- __Block_byref_object_dispose_.40727
+- __Block_byref_object_dispose_.4265
+- __Block_byref_object_dispose_.4443
+- __Block_byref_object_dispose_.4477
+- __Block_byref_object_dispose_.5370
+- __Block_byref_object_dispose_.5525
+- __Block_byref_object_dispose_.5614
+- __Block_byref_object_dispose_.6368
+- __Block_byref_object_dispose_.6818
+- __Block_byref_object_dispose_.6936
+- __Block_byref_object_dispose_.7390
+- __Block_byref_object_dispose_.9616
+- __Block_byref_object_dispose_.9726
+- __MusicLibraryLibraryCore_block_invoke.22215
+- __MusicLibraryLibraryCore_block_invoke.31742
+- ___block_descriptor_66_e8_32s40s48s56s_e49_v24?0"ICSecureKeyDeliveryResponse"8"NSError"16l
+- ___block_descriptor_82_e8_32s40s48s56s64s72s_e5_v8?0l
+- __block_literal_global.10120
+- __block_literal_global.11547
+- __block_literal_global.11962
+- __block_literal_global.12.15177
+- __block_literal_global.12.25106
+- __block_literal_global.12.26391
+- __block_literal_global.122
+- __block_literal_global.12527
+- __block_literal_global.13.39293
+- __block_literal_global.13151
+- __block_literal_global.13193
+- __block_literal_global.13767
+- __block_literal_global.14.26389
+- __block_literal_global.14899
+- __block_literal_global.15193
+- __block_literal_global.16728
+- __block_literal_global.17446
+- __block_literal_global.17909
+- __block_literal_global.18.26387
+- __block_literal_global.18.35751
+- __block_literal_global.18280
+- __block_literal_global.18677
+- __block_literal_global.18910
+- __block_literal_global.19124
+- __block_literal_global.20305
+- __block_literal_global.22.26382
+- __block_literal_global.22011
+- __block_literal_global.22238
+- __block_literal_global.22693
+- __block_literal_global.22804
+- __block_literal_global.230.41323
+- __block_literal_global.243.25304
+- __block_literal_global.24346
+- __block_literal_global.24472
+- __block_literal_global.25105
+- __block_literal_global.25300
+- __block_literal_global.25882
+- __block_literal_global.26034
+- __block_literal_global.26249
+- __block_literal_global.26397
+- __block_literal_global.27762
+- __block_literal_global.28276
+- __block_literal_global.29098
+- __block_literal_global.29446
+- __block_literal_global.29743
+- __block_literal_global.29893
+- __block_literal_global.3.17916
+- __block_literal_global.30901
+- __block_literal_global.31404
+- __block_literal_global.31505
+- __block_literal_global.31916
+- __block_literal_global.32507
+- __block_literal_global.33138
+- __block_literal_global.33568
+- __block_literal_global.34805
+- __block_literal_global.35312
+- __block_literal_global.35773
+- __block_literal_global.36938
+- __block_literal_global.37892
+- __block_literal_global.38262
+- __block_literal_global.38359
+- __block_literal_global.38653
+- __block_literal_global.39110
+- __block_literal_global.39303
+- __block_literal_global.40250
+- __block_literal_global.40390
+- __block_literal_global.40543
+- __block_literal_global.40731
+- __block_literal_global.41322
+- __block_literal_global.41552
+- __block_literal_global.41896
+- __block_literal_global.4239
+- __block_literal_global.4494
+- __block_literal_global.4558
+- __block_literal_global.4676
+- __block_literal_global.52
+- __block_literal_global.5780
+- __block_literal_global.58.31552
+- __block_literal_global.6.26395
+- __block_literal_global.6253
+- __block_literal_global.7010
+- __block_literal_global.7107
+- __block_literal_global.73.22670
+- __block_literal_global.7408
+- __block_literal_global.7606
+- __block_literal_global.8.26393
+- __block_literal_global.8330
+- __block_literal_global.8401
+- __block_literal_global.9319
+- __block_literal_global.96.29397
+- __getML3MusicLibraryClass_block_invoke.22213
+- audit_stringMusicLibrary.22230
+- audit_stringMusicLibrary.31745
+- getML3MusicLibraryClass.22211
+- getML3MusicLibraryClass.softClass.22212
+- shared.onceToken.38652
+- sharedCache.sOnceToken.29892
+- sharedCache.sSharedCache.29894
+- sharedController.sOnceToken.35772
+- sharedController.sOnceToken.39302
+- sharedController.sSharedController.35774
+- sharedController.sSharedController.39304
+- sharedManager.sOnceToken.19123
+- sharedManager.sOnceToken.28275
+- sharedManager.sSharedManager.19125
+- sharedManager.sSharedManager.28277
+- sharedMonitor.sOnceToken.18279
+- sharedMonitor.sOnceToken.40249
+- sharedMonitor.sSharedMonitor.18281
+- sharedMonitor.sSharedMonitor.40251
+- sharedProvider.sOnceToken.40542
+- sharedProvider.sSharedProvider.40544
+
+```

@@ -1,0 +1,265 @@
+## USDStageKit
+
+> `/System/Library/PrivateFrameworks/USDStageKit.framework/Versions/A/USDStageKit`
+
+```diff
+
+ 19.0.0.0.1
+-  __TEXT.__text: 0x17dd34
++  __TEXT.__text: 0x17db1c
+   __TEXT.__auth_stubs: 0x7210
+   __TEXT.__init_offsets: 0x10
+   __TEXT.__const: 0x17ad8
+-  __TEXT.__gcc_except_tab: 0x200c0
++  __TEXT.__gcc_except_tab: 0x2001c
+   __TEXT.__cstring: 0xe7c5
+   __TEXT.__swift5_typeref: 0x3718
+   __TEXT.__swift5_reflstr: 0xdc7
+
+   __TEXT.__oslogstring: 0x320
+   __TEXT.__swift5_protos: 0x9c
+   __TEXT.__swift5_mpenum: 0x8
+-  __TEXT.__unwind_info: 0x1db48
+-  __TEXT.__eh_frame: 0x51528
++  __TEXT.__unwind_info: 0x1da40
++  __TEXT.__eh_frame: 0x51498
+   __TEXT.__objc_classname: 0x1
+   __TEXT.__objc_methname: 0xe4
+   __TEXT.__objc_stubs: 0xe0
+
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+   - /usr/lib/usd/libusd_ms.dylib
+-  UUID: 430954F6-6935-3CEA-AAAE-E75E600548E0
+-  Functions: 17833
+-  Symbols:   41040
++  UUID: 577F7A0A-9DCE-376F-BA25-88C2F0A03B0D
++  Functions: 17801
++  Symbols:   40978
+   CStrings:  0
+ 
+Symbols:
++ GCC_except_table1042
++ GCC_except_table1043
++ GCC_except_table1311
++ GCC_except_table1367
++ GCC_except_table1372
++ GCC_except_table1383
++ GCC_except_table1705
++ GCC_except_table1708
++ GCC_except_table1710
++ GCC_except_table1711
++ GCC_except_table1713
++ GCC_except_table1716
++ GCC_except_table1718
++ GCC_except_table1721
++ GCC_except_table1722
++ GCC_except_table1724
++ GCC_except_table1725
++ GCC_except_table1845
++ GCC_except_table1846
++ GCC_except_table1847
++ GCC_except_table1850
++ GCC_except_table1851
++ GCC_except_table1854
++ GCC_except_table1855
++ GCC_except_table1864
++ GCC_except_table1865
++ GCC_except_table1866
++ GCC_except_table1867
++ GCC_except_table1868
++ GCC_except_table1875
++ GCC_except_table1878
++ GCC_except_table1889
++ GCC_except_table1898
++ GCC_except_table1906
++ GCC_except_table2102
++ GCC_except_table2103
++ GCC_except_table2104
++ GCC_except_table2106
++ GCC_except_table2108
++ GCC_except_table2135
++ GCC_except_table2136
++ GCC_except_table2137
++ GCC_except_table2138
++ GCC_except_table2139
++ GCC_except_table2149
++ GCC_except_table2151
++ GCC_except_table2153
++ GCC_except_table2154
++ GCC_except_table2155
++ GCC_except_table2157
++ GCC_except_table2158
++ GCC_except_table2159
++ GCC_except_table2161
++ GCC_except_table2162
++ GCC_except_table2163
++ GCC_except_table2165
++ GCC_except_table2166
++ GCC_except_table2167
++ GCC_except_table2232
++ GCC_except_table2289
++ GCC_except_table2293
++ GCC_except_table2297
++ GCC_except_table2298
++ GCC_except_table2299
++ GCC_except_table373
++ GCC_except_table375
++ GCC_except_table376
++ GCC_except_table377
++ GCC_except_table378
++ GCC_except_table433
++ GCC_except_table434
++ GCC_except_table435
++ GCC_except_table436
++ GCC_except_table437
++ GCC_except_table438
++ GCC_except_table439
++ GCC_except_table440
++ GCC_except_table441
++ GCC_except_table442
++ GCC_except_table443
++ GCC_except_table444
++ GCC_except_table445
++ GCC_except_table446
++ GCC_except_table447
++ GCC_except_table523
++ GCC_except_table526
++ GCC_except_table636
++ GCC_except_table657
++ GCC_except_table659
++ GCC_except_table824
++ GCC_except_table894
++ GCC_except_table895
++ GCC_except_table897
++ GCC_except_table946
++ GCC_except_table952
++ GCC_except_table953
++ GCC_except_table960
++ GCC_except_table964
++ GCC_except_table966
++ ___swift_cannot_copy_noncopyable_type
+- GCC_except_table1093
+- GCC_except_table1115
+- GCC_except_table1248
+- GCC_except_table1321
+- GCC_except_table1408
+- GCC_except_table1449
+- GCC_except_table1450
+- GCC_except_table1454
+- GCC_except_table1455
+- GCC_except_table1462
+- GCC_except_table1744
+- GCC_except_table1749
+- GCC_except_table1750
+- GCC_except_table1751
+- GCC_except_table1752
+- GCC_except_table1753
+- GCC_except_table1755
+- GCC_except_table1756
+- GCC_except_table1916
+- GCC_except_table1919
+- GCC_except_table1921
+- GCC_except_table1927
+- GCC_except_table1929
+- GCC_except_table1932
+- GCC_except_table1934
+- GCC_except_table1936
+- GCC_except_table1951
+- GCC_except_table1953
+- GCC_except_table1954
+- GCC_except_table1956
+- GCC_except_table1958
+- GCC_except_table1961
+- GCC_except_table1975
+- GCC_except_table2118
+- GCC_except_table2119
+- GCC_except_table2120
+- GCC_except_table2121
+- GCC_except_table2194
+- GCC_except_table2251
+- GCC_except_table2252
+- GCC_except_table2253
+- GCC_except_table2254
+- GCC_except_table2255
+- GCC_except_table2256
+- GCC_except_table2257
+- GCC_except_table2258
+- GCC_except_table2259
+- GCC_except_table2260
+- GCC_except_table2261
+- GCC_except_table2262
+- GCC_except_table2263
+- GCC_except_table2264
+- GCC_except_table2265
+- GCC_except_table2266
+- GCC_except_table2268
+- GCC_except_table2271
+- GCC_except_table2273
+- GCC_except_table2275
+- GCC_except_table2276
+- GCC_except_table2277
+- GCC_except_table2279
+- GCC_except_table2280
+- GCC_except_table2287
+- GCC_except_table2288
+- GCC_except_table2323
+- GCC_except_table2327
+- GCC_except_table2328
+- GCC_except_table2329
+- GCC_except_table2331
+- GCC_except_table2332
+- GCC_except_table2333
+- GCC_except_table2335
+- GCC_except_table2336
+- GCC_except_table2337
+- GCC_except_table288
+- GCC_except_table358
+- GCC_except_table464
+- GCC_except_table465
+- GCC_except_table578
+- GCC_except_table653
+- GCC_except_table672
+- GCC_except_table819
+- GCC_except_table878
+- GCC_except_table887
+- GCC_except_table898
+- GCC_except_table911
+- GCC_except_table957
+- _$sSC0110__defaultArg_4__ZN32pxrInternal__aapl__pxrReserved__25SdfLayerStateDelegateBase22SetFieldDictValueByKeyERKNS_7h4Paths21_7TfTokenES6_RKNS_7VtP5EPS7_SpySo0fd2__e2__fG2__O0yP0VGSgyF
+- _$sSC0144__defaultArg_1__ZN32pxrInternal__aapl__pxrReserved__38USDStageKitHostedSdfLayerStateDelegate16SetSwiftDelegateEP11objc_objectNS_9TfWeakPtrINS_25klmQ7BaseEEESo0fd2__e2__fG2__O0078TfWeakPtrpxrInternal__aapl__pxrReserved__SdfLayerStateDelegateBase_tFDDBajAavfVyF
+- _$sSC0145__defaultArg_3__ZN32pxrInternal__aapl__pxrReserved__28UsdUtilsCreateNewUsdzPackageERKNS_12SdfAssetPathERKNSt3__112basic_stringIcNS3_11char_traitsu16EENS3_9allocatorU8EEEESB_bSbyF
+- _$sSC078__defaultArg_2__ZNK32pxrInternal__aapl__pxrReserved__8SdfLayer8HasFieldERKNS_7h4PathL23_7TfTokenEPNS_7VtValueESpySo0fd2__e2__fG2__O0qR0VGSgyF
+- _$sSC081__defaultArg_0__ZNK32pxrInternal__aapl__pxrReserved__13UsdVariantSet27HasAuthoredi51SelectionEPNSt3__112basic_stringIcNS1_11char_traitsq16EENS1_9allocatorQ4EEEESpySo3stdO3__1O0088basic_stringCCharstd__1char_traitsCCharstd__1allocatorCChar_cyHBywaEDexaCidvdFCgAayGjzaaVGSgyF
+- _$sSC086__defaultArg_3__ZNK32pxrInternal__aapl__pxrReserved__8SdfLayer15HasFieldDictKeyERKNS_7h4PathN26_7TfTokenES6_PNS_7VtValueESpySo0fd2__e2__fG2__O0tU0VGSgyF
+- _$sSC095__defaultArg_3__ZN32pxrInternal__aapl__pxrReserved__25SdfLayerStateDelegateBase8SetFieldERKNS_7h4Patho9_7TfTokenO14_7VtValueEPS7_SpySo0fd2__e2__fG2__O0sT0VGSgyF
+- _$sSC138__defaultArg_1__ZN14USDStageKitCxx31HostedVt_ArrayForeignDataSource12MakeInstanceEP11objc_objectPU15__autoreleasingU13block_pointerFvS2_EmSAyyypXBSgGSgyF
+- _$sSC138__defaultArg_2__ZN14USDStageKitCxx31HostedVt_ArrayForeignDataSource12MakeInstanceEP11objc_objectPU15__autoreleasingU13block_pointerFvS2_EmSiyF
+- _$sSC81__defaultArg_0__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix2d10GetInverseEPddSpySdGSgyF
+- _$sSC81__defaultArg_0__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix2f10GetInverseEPddSpySdGSgyF
+- _$sSC81__defaultArg_0__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix3d10GetInverseEPddSpySdGSgyF
+- _$sSC81__defaultArg_0__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix3f10GetInverseEPddSpySdGSgyF
+- _$sSC81__defaultArg_0__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix4d10GetInverseEPddSpySdGSgyF
+- _$sSC81__defaultArg_0__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix4f10GetInverseEPddSpySdGSgyF
+- _$sSC81__defaultArg_1__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix2d10GetInverseEPddSdyF
+- _$sSC81__defaultArg_1__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix2f10GetInverseEPddSdyF
+- _$sSC81__defaultArg_1__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix3d10GetInverseEPddSdyF
+- _$sSC81__defaultArg_1__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix3f10GetInverseEPddSdyF
+- _$sSC81__defaultArg_1__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix4d10GetInverseEPddSdyF
+- _$sSC81__defaultArg_1__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix4f10GetInverseEPddSdyF
+- _$sSC87__defaultArg_0__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix3d18GetOrthonormalizedEbSbyF
+- _$sSC87__defaultArg_0__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix3f18GetOrthonormalizedEbSbyF
+- _$sSC87__defaultArg_0__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix4d18GetOrthonormalizedEbSbyF
+- _$sSC87__defaultArg_0__ZNK32pxrInternal__aapl__pxrReserved__10GfMatrix4f18GetOrthonormalizedEbSbyF
+- _$sSo019pxrInternal__aapl__A10Reserved__O16UsdZipFileWriterVwCP
+- _$sSo019pxrInternal__aapl__A10Reserved__O16UsdZipFileWriterVwca
+- _$sSo019pxrInternal__aapl__A10Reserved__O16UsdZipFileWriterVwcp
+- _$sSo26TfDiagnosticsAggregatorCppVwCP
+- _$sSo26TfDiagnosticsAggregatorCppVwca
+- _$sSo26TfDiagnosticsAggregatorCppVwcp
+- __ZNSt3__18functionIFvNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEEC1ERKS8_
+- __ZNSt3__18functionIFvNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEED1Ev
+- __ZNSt3__18functionIFvNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES6_EEC1ERKS8_
+- __ZNSt3__18functionIFvNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES6_EED1Ev
+
+```

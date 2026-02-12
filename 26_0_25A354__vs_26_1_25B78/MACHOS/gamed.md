@@ -1,0 +1,305 @@
+## gamed
+
+> `/usr/libexec/gamed`
+
+```diff
+
+-820.0.79.1.3
+-  __TEXT.__text: 0x34e4cc
+-  __TEXT.__auth_stubs: 0x3e70
+-  __TEXT.__objc_stubs: 0x19a20
+-  __TEXT.__objc_methlist: 0xda3c
+-  __TEXT.__const: 0x6dfa0
+-  __TEXT.__objc_classname: 0x1cb8
+-  __TEXT.__oslogstring: 0x16fc9
+-  __TEXT.__cstring: 0x1b654
+-  __TEXT.__objc_methname: 0x21c30
+-  __TEXT.__objc_methtype: 0x5beb
+-  __TEXT.__gcc_except_tab: 0x33a4
+-  __TEXT.__swift5_typeref: 0x2cf2
+-  __TEXT.__constg_swiftt: 0x20ec
+-  __TEXT.__swift5_reflstr: 0x1429
+-  __TEXT.__swift5_fieldmd: 0x1c80
+-  __TEXT.__swift5_builtin: 0xf0
++820.1.14.0.0
++  __TEXT.__text: 0x366780
++  __TEXT.__auth_stubs: 0x4230
++  __TEXT.__objc_stubs: 0x19ae0
++  __TEXT.__objc_methlist: 0xdaec
++  __TEXT.__const: 0x6f4f0
++  __TEXT.__objc_classname: 0x1cd6
++  __TEXT.__oslogstring: 0x17669
++  __TEXT.__cstring: 0x1bb54
++  __TEXT.__objc_methname: 0x21dfc
++  __TEXT.__objc_methtype: 0x5cdb
++  __TEXT.__gcc_except_tab: 0x33e0
++  __TEXT.__swift5_typeref: 0x3142
++  __TEXT.__constg_swiftt: 0x2258
++  __TEXT.__swift5_reflstr: 0x14a9
++  __TEXT.__swift5_fieldmd: 0x1d7c
++  __TEXT.__swift5_builtin: 0x104
+   __TEXT.__swift5_assocty: 0x288
+-  __TEXT.__swift5_proto: 0x3d0
+-  __TEXT.__swift5_types: 0x258
+-  __TEXT.__swift5_capture: 0xddc
+-  __TEXT.__swift5_protos: 0x38
+-  __TEXT.__swift_as_entry: 0x410
+-  __TEXT.__swift_as_ret: 0x47c
++  __TEXT.__swift5_proto: 0x3f0
++  __TEXT.__swift5_types: 0x260
++  __TEXT.__swift5_capture: 0xf68
++  __TEXT.__swift_as_entry: 0x54c
++  __TEXT.__swift_as_ret: 0x5e8
++  __TEXT.__swift5_protos: 0x3c
+   __TEXT.__swift5_mpenum: 0x1c
+-  __TEXT.__info_plist: 0x502
+-  __TEXT.__unwind_info: 0x87f0
+-  __TEXT.__eh_frame: 0xa268
+-  __DATA_CONST.__auth_got: 0x1f50
+-  __DATA_CONST.__got: 0x1cb0
+-  __DATA_CONST.__auth_ptr: 0xb70
+-  __DATA_CONST.__const: 0x1b7a0
+-  __DATA_CONST.__cfstring: 0xbf80
+-  __DATA_CONST.__objc_classlist: 0x940
++  __TEXT.__info_plist: 0x4fb
++  __TEXT.__unwind_info: 0x8fa8
++  __TEXT.__eh_frame: 0xba88
++  __DATA_CONST.__auth_got: 0x2130
++  __DATA_CONST.__got: 0x1d70
++  __DATA_CONST.__auth_ptr: 0xe18
++  __DATA_CONST.__const: 0x1bc40
++  __DATA_CONST.__cfstring: 0xc060
++  __DATA_CONST.__objc_classlist: 0x950
+   __DATA_CONST.__objc_catlist: 0x158
+-  __DATA_CONST.__objc_protolist: 0x220
++  __DATA_CONST.__objc_protolist: 0x230
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_protorefs: 0x78
++  __DATA_CONST.__objc_protorefs: 0x80
+   __DATA_CONST.__objc_superrefs: 0x4b8
+-  __DATA_CONST.__objc_intobj: 0x8e8
+-  __DATA_CONST.__objc_arraydata: 0x390
+-  __DATA_CONST.__objc_dictobj: 0x2a8
++  __DATA_CONST.__objc_intobj: 0x8d0
++  __DATA_CONST.__objc_arraydata: 0x378
++  __DATA_CONST.__objc_dictobj: 0x280
+   __DATA_CONST.__objc_arrayobj: 0x138
+-  __DATA.__objc_const: 0x1fad0
+-  __DATA.__objc_selrefs: 0x7f50
+-  __DATA.__objc_ivar: 0x708
+-  __DATA.__objc_data: 0x6f18
+-  __DATA.__data: 0x4cd8
+-  __DATA.__bss: 0x78d0
+-  __DATA.__common: 0xaa0
++  __DATA.__objc_const: 0x1fd90
++  __DATA.__objc_selrefs: 0x7f58
++  __DATA.__objc_ivar: 0x704
++  __DATA.__objc_data: 0x6fd0
++  __DATA.__data: 0x5138
++  __DATA.__bss: 0x7c60
++  __DATA.__common: 0xad0
+   - /AppleInternal/Library/Frameworks/TapToRadarKit.framework/Versions/A/TapToRadarKit
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+
+   - /System/Library/PrivateFrameworks/IMFoundation.framework/Versions/A/IMFoundation
+   - /System/Library/PrivateFrameworks/IntelligencePlatformLibrary.framework/Versions/A/IntelligencePlatformLibrary
+   - /System/Library/PrivateFrameworks/JetEngine.framework/Versions/A/JetEngine
++  - /System/Library/PrivateFrameworks/MobileKeyBag.framework/Versions/A/MobileKeyBag
+   - /System/Library/PrivateFrameworks/PeopleSuggester.framework/Versions/A/PeopleSuggester
+   - /System/Library/PrivateFrameworks/SetupAssistantFramework.framework/Versions/A/SetupAssistantFramework
+   - /System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 03409CD7-E686-3725-9A87-9ED063BD7E97
+-  Functions: 11630
+-  Symbols:   2216
++  UUID: C539386A-BE43-3FA0-B710-7C663DB6D779
++  Functions: 12246
++  Symbols:   2379
+   CStrings:  0
+ 
+Symbols:
++ _$s10Foundation12NotificationVMa
++ _$s10Foundation12NotificationVMn
++ _$s10Foundation4DateV1soiyA2C_SdtFZ
++ _$s12GameServices0A11DescriptionV12CapabilitiesV10activitiesAEvgZ
++ _$s12GameServices0A11DescriptionV12CapabilitiesV10challengesAEvgZ
++ _$s12GameServices0A11DescriptionV12CapabilitiesV10controllerAEvgZ
++ _$s12GameServices0A11DescriptionV12CapabilitiesV12achievementsAEvgZ
++ _$s12GameServices0A11DescriptionV12CapabilitiesV12leaderboardsAEvgZ
++ _$s12GameServices0A11DescriptionV12CapabilitiesV15leaderboardSetsAEvgZ
++ _$s12GameServices0A11DescriptionV12CapabilitiesV20challengeDefinitionsAEvgZ
++ _$s12GameServices0A11DescriptionV12CapabilitiesV21leaderboardChallengesAEvgZ
++ _$s12GameServices0A11DescriptionV12CapabilitiesVMa
++ _$s12GameServices0A11DescriptionV12CapabilitiesVMn
++ _$s12GameServices0A11DescriptionV12CapabilitiesVSQAAMc
++ _$s12GameServices0A11DescriptionV12CapabilitiesVs10SetAlgebraAAMc
++ _$s12GameServices0A11DescriptionV19CompatiblePlatformsV3iOSAEvgZ
++ _$s12GameServices0A11DescriptionV19CompatiblePlatformsV4tvOSAEvgZ
++ _$s12GameServices0A11DescriptionV19CompatiblePlatformsV5macOSAEvgZ
++ _$s12GameServices0A11DescriptionV19CompatiblePlatformsV7watchOSAEvgZ
++ _$s12GameServices0A11DescriptionV19CompatiblePlatformsV8rawValueAESi_tcfC
++ _$s12GameServices0A11DescriptionV19CompatiblePlatformsV8rawValueSivg
++ _$s12GameServices0A11DescriptionV19CompatiblePlatformsV8visionOSAEvgZ
++ _$s12GameServices0A11DescriptionV19CompatiblePlatformsVMa
++ _$s12GameServices0A11DescriptionV19CompatiblePlatformsVMn
++ _$s12GameServices0A11DescriptionV19CompatiblePlatformsVSQAAMc
++ _$s12GameServices0A11DescriptionV19CompatiblePlatformsVs10SetAlgebraAAMc
++ _$s12GameServices0A5GenreV2id4name8parentIdACSS_S2StcfC
++ _$s12GameServices0A5GenreV2idSSvg
++ _$s12GameServices0A5GenreV4nameSSvg
++ _$s12GameServices0A5GenreV8parentIdSSvg
++ _$s12GameServices0A5GenreVMa
++ _$s12GameServices0A5GenreVMn
++ _$s12GameServices0A5GenreVSEAAMc
++ _$s12GameServices0A5GenreVSeAAMc
++ _$s12GameServices3RefVA2A11ImageEntity_pRszlE11templateURLACyAaD_pGSS_tKcfC
++ _$s12GameServices7ArtworkV3ref15sourceImageSize15backgroundColor10textColor10J6Color20J6Color30J6Color4AcA3RefVyAA0F6Entity_pG_AC0G0VSSSgA4QtcfC
++ _$s12GameServices7ArtworkV4SizeV5width6heightAESd_SdtcfC
++ _$s12GameServices7ArtworkV4SizeVMa
++ _$s12GameServices7ArtworkVMa
++ _$s12GameServices7ProfileV13SubscriptionsV6arcadeAEvgZ
++ _$s12GameServices7ProfileV13SubscriptionsVMa
++ _$s12GameServices7ProfileV13SubscriptionsVMn
++ _$s12GameServices7ProfileV13SubscriptionsVSQAAMc
++ _$s12GameServices7ProfileV13SubscriptionsVs10SetAlgebraAAMc
++ _$s16GameServicesCore0A15SummaryProtocolMp
++ _$s16GameServicesCore0A15SummaryProtocolP6adamIDSo8NSNumberCSgvgTq
++ _$s16GameServicesCore0A15SummaryProtocolP8bundleIDSSvgTq
++ _$s16GameServicesCore0A15SummaryProtocolP8playedAt10Foundation4DateVvgTq
++ _$s16GameServicesCore0A16InternalProtocolMp
++ _$s16GameServicesCore0A16InternalProtocolP13subscriptions0aB07ProfileV13SubscriptionsVvgTq
++ _$s16GameServicesCore0A16InternalProtocolP15servicesArtwork0aB00G0VSgvgTq
++ _$s16GameServicesCore0A16InternalProtocolP16bundleIdentifierSSvgTq
++ _$s16GameServicesCore0A16InternalProtocolP20servicesCapabilities0aB00A11DescriptionV0G0VvgTq
++ _$s16GameServicesCore0A16InternalProtocolP27servicesCompatiblePlatforms0aB00A11DescriptionV0gH0VvgTq
++ _$s16GameServicesCore0A16InternalProtocolP4nameSSvgTq
++ _$s16GameServicesCore0A16InternalProtocolP6adamIDSo8NSNumberCvgTq
++ _$s16GameServicesCore0A17PolicyAppProtocolMp
++ _$s16GameServicesCore0A17PolicyAppProtocolP02isA0SbvgTq
++ _$s16GameServicesCore0A17PolicyAppProtocolP6adamIDSSSgvgTq
++ _$s16GameServicesCore0A17PolicyAppProtocolP8bundleIDSSvgTq
++ _$s16GameServicesCore0A26RestrictionsPolicyProviderC08registerD16DidChangeHandleryyyycYaKF
++ _$s16GameServicesCore0A26RestrictionsPolicyProviderC08registerD16DidChangeHandleryyyycYaKFTu
++ _$s16GameServicesCore0A26RestrictionsPolicyProviderC18notificationCenter023distributedNotificationH0ACSo014NSNotificationH0C_So013NSDistributedjH0CtcfC
++ _$s16GameServicesCore0A26RestrictionsPolicyProviderCAA0adF8ProtocolAAWP
++ _$s16GameServicesCore0A26RestrictionsPolicyProviderCMa
++ _$s16GameServicesCore0A26RestrictionsPolicyProviderCMn
++ _$s16GameServicesCore0aB12DataProviderC11clearStores3forySS_tYaF
++ _$s16GameServicesCore0aB12DataProviderC11clearStores3forySS_tYaFTu
++ _$s16GameServicesCore0aB12DataProviderC7support016gameRestrictionsE0AcA0aB7Support_p_AA0ahE8Protocol_ptcfC
++ _$s16GameServicesCore0aB7SupportP03getA8Metadata3forSayAA0A16InternalProtocol_pGSaySSG_tYaKFTq
++ _$s16GameServicesCore0aB7SupportP03getA8Policies3forSDySSAA0A17PolicyAppProtocol_pGSaySSGSg_tYaKFTq
++ _$s16GameServicesCore0aB7SupportP04readA8Metadata3forSDySSAA0A16InternalProtocol_pGSaySSG_tYaKFTq
++ _$s16GameServicesCore0aB7SupportP14getAppMetadata3for7adamIDs9ttlOption11environment13localDataOnlySDySSAA0fG8Protocol_pGSaySSG_AlA0fG3TTLOAA0fG11EnvironmentOSbtYaKFTq
++ _$s16GameServicesCore0aB7SupportP18getInstallMetadata3for30deleteNonmatchingCachedEntriesSDySSAA0fG8Protocol_pGSaySSG_SbtYaKFTq
++ _$s16GameServicesCore0aB7SupportP19getInternalPlayerID6playerSSSg0aB03RefVyAG0G0_pG_tYaKFTq
++ _$s16GameServicesCore0aB7SupportP23getGamesPlayedSummaries3forSayAA0A15SummaryProtocol_pGSS_tYaKFTq
++ _$s16GameServicesCore0aB7SupportP24readGamesPlayedSummaries3forSayAA0A15SummaryProtocol_pGSS_tYaKFTq
++ _$s16GameServicesCore0aB7SupportP26getRecentlyPlayedBiomeData3forSDySS10Foundation4DateVGSgSaySSG_tYaKFTq
++ _$s16GameServicesCore14AppMetadataTTLO8rawValueSivg
++ _$s16GameServicesCore15ApplicationTypeO14appleDeveloperyA2CmFWC
++ _$s16GameServicesCore15ApplicationTypeO4useryA2CmFWC
++ _$s16GameServicesCore15ApplicationTypeO8internalyA2CmFWC
++ _$s16GameServicesCore15ApplicationTypeOMa
++ _$s16GameServicesCore17ScopedIDsProtocolMp
++ _$s16GameServicesCore17ScopedIDsProtocolP12gameBundleIDSSvgTq
++ _$s16GameServicesCore17ScopedIDsProtocolP12gamePlayerIDSSvgTq
++ _$s16GameServicesCore17ScopedIDsProtocolP12teamPlayerIDSSvgTq
++ _$s16GameServicesCore17ScopedIDsProtocolP13arePersistentSbvgTq
++ _$s16GameServicesCore17ScopedIDsProtocolP8playerIDSSvgTq
++ _$s16GameServicesCore19AppMetadataProtocolMp
++ _$s16GameServicesCore19AppMetadataProtocolP018isEligibleForGamesD0SbvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP02isA5GenreSo8NSNumberCSgvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP08supportsA6CenterSo8NSNumberCSgvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP10gameGenresSay0aB00A5GenreVGvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP11rawResponseSSvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP12capabilities0aB00A11DescriptionV12CapabilitiesVvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP13subscriptions0aB07ProfileV13SubscriptionsVvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP15gameDisplayNameSSSgvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP15servicesArtwork0aB00H0VSgvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP16genreDisplayNameSSSgvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP17miniGamesDeepLinkSSSgvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP19compatiblePlatforms0aB00A11DescriptionV010CompatibleH0VvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP25servicesCustomIconArtwork0aB00J0VSgvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP26isIOSBinaryMacOSCompatibleSo8NSNumberCSgvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP4nameSSvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP6adamIDSSvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP8bundleIDSSvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP9ageRatingSo8NSNumberCSgvgTq
++ _$s16GameServicesCore19AppMetadataProtocolP9shortNameSSSgvgTq
++ _$s16GameServicesCore19MetadataEligibilityV10appSandboxACvgZ
++ _$s16GameServicesCore19MetadataEligibilityV10gameCenterACvgZ
++ _$s16GameServicesCore19MetadataEligibilityV13appProductionACvgZ
++ _$s16GameServicesCore19MetadataEligibilityVMa
++ _$s16GameServicesCore19MetadataEligibilityVMn
++ _$s16GameServicesCore19MetadataEligibilityVSQAAMc
++ _$s16GameServicesCore19MetadataEligibilityVs10SetAlgebraAAMc
++ _$s16GameServicesCore20FriendServiceSupportMp
++ _$s16GameServicesCore20FriendServiceSupportP10getFriends3for14includeRecentsSaySSGSSSg_SbtYaKFTq
++ _$s16GameServicesCore21ProfileServiceSupportMp
++ _$s16GameServicesCore21ProfileServiceSupportP12getScopedIDs12gameBundleID06playerI0SayAA0hI8Protocol_pGSS_SaySSGtYaKFTq
++ _$s16GameServicesCore22AppMetadataEnvironmentO8rawValueSivg
++ _$s16GameServicesCore23InstallMetadataProtocolMp
++ _$s16GameServicesCore23InstallMetadataProtocolP08servicesE11EligibilityAA0eH0VvgTq
++ _$s16GameServicesCore23InstallMetadataProtocolP09estimatedD4Date10Foundation0H0VSgvgTq
++ _$s16GameServicesCore23InstallMetadataProtocolP12capabilities0aB00A11DescriptionV12CapabilitiesVvgTq
++ _$s16GameServicesCore23InstallMetadataProtocolP13subscriptions0aB07ProfileV13SubscriptionsVvgTq
++ _$s16GameServicesCore23InstallMetadataProtocolP19compatiblePlatforms0aB00A11DescriptionV010CompatibleH0VvgTq
++ _$s16GameServicesCore23InstallMetadataProtocolP23servicesApplicationTypeAA0hI0OvgTq
++ _$s16GameServicesCore23InstallMetadataProtocolP4nameSSvgTq
++ _$s16GameServicesCore23InstallMetadataProtocolP6adamIDSSSgvgTq
++ _$s16GameServicesCore23InstallMetadataProtocolP6isBetaSbvgTq
++ _$s16GameServicesCore23InstallMetadataProtocolP8bundleIDSSvgTq
++ _$s16GameServicesCore23InstallMetadataProtocolP8isHiddenSbvgTq
++ _$s16GameServicesCore23InstallMetadataProtocolP9shortNameSSSgvgTq
++ _$s16GameServicesCore24InternalPlayerIDProviderV03getdE2ID6playerSSSg0aB03RefVyAG0E0_pG_tYaKF
++ _$s16GameServicesCore24InternalPlayerIDProviderV03getdE2ID6playerSSSg0aB03RefVyAG0E0_pG_tYaKFTu
++ _$s16GameServicesCore24InternalPlayerIDProviderV20friendServiceSupport07profilehI005localE0AcA06FriendhI0_p_AA07ProfilehI0_p0aB03RefVyAI0E0_pGSgtcfC
++ _$s16GameServicesCore24InternalPlayerIDProviderVMa
++ _$s20GameCenterFoundation011AppMetadataaB7FeatureO10activitiesyA2CmFWC
++ _$s20GameCenterFoundation011AppMetadataaB7FeatureO10challengesyA2CmFWC
++ _$s20GameCenterFoundation011AppMetadataaB7FeatureO12achievementsyA2CmFWC
++ _$s20GameCenterFoundation011AppMetadataaB7FeatureO12leaderboardsyA2CmFWC
++ _$s20GameCenterFoundation011AppMetadataaB7FeatureO8rawValueSSvg
++ _$s20GameCenterFoundation011AppMetadataaB7FeatureOMa
++ _$s9JetEngine3BagV5ValueV7current2orxxyXK_tF
++ _$s9JetEngine3BagV5ValueVMn
++ _$s9JetEngine3BagV6stringAC5ValueVy_SSGSo9AMSBagKeya_tcig
++ _$sSi20GameCenterFoundationE10asNSNumberSo0E0Cvg
++ _$sSo20NSNotificationCenterC10FoundationE13NotificationsC17makeAsyncIteratorAE0G0VyF
++ _$sSo20NSNotificationCenterC10FoundationE13NotificationsC8IteratorVMa
++ _$sSo20NSNotificationCenterC10FoundationE13NotificationsC8IteratorVScIACMc
++ _$sSo20NSNotificationCenterC10FoundationE13notifications5named6objectAbCE13NotificationsCSo0A4Namea_yXlSgtF
++ _$sSq16GameServicesCoreE13notNilOrThrowxvg
++ _$ss10SetAlgebraP12intersectionyxxFTj
++ _$ss10SetAlgebraP6insertySb8inserted_7ElementQz17memberAfterInserttAFnFTj
++ _$ss10SetAlgebraP9formUnionyyxnFTj
++ _$ss10SetAlgebraPxycfCTj
++ _$ss13withTaskGroup2of9returning9isolation4bodyq_xm_q_mScA_pSgYiq_ScGyxGzYaXEtYas8SendableRzr0_lF
++ _$ss13withTaskGroup2of9returning9isolation4bodyq_xm_q_mScA_pSgYiq_ScGyxGzYaXEtYas8SendableRzr0_lFTu
++ _$ss22KeyedDecodingContainerV15decodeIfPresent_6forKeySiSgSim_xtKF
++ _$ss22KeyedEncodingContainerV15encodeIfPresent_6forKeyySiSg_xtKF
++ _$ss6UInt64VMn
++ _GKServerPlatformStringMacOS
++ _GKServerPlatformStringTVOS
++ _GKServerPlatformStringWatchOS
++ _GKServerPlatformStringiOS
++ _GKServerPlatformStringxrOS
++ _MKBDeviceUnlockedSinceBoot
++ _OBJC_CLASS_$_AMSSnapshotBag
++ _OBJC_CLASS_$_GKGameGenre
++ _OBJC_CLASS_$_NSDistributedNotificationCenter
+- _$s10Foundation3URLV6schemeSSSgvg
+- _$s16GameServicesCore0aB12DataProviderC7supportAcA0aB7Support_p_tcfC
+- _$s9SwiftData15FetchDescriptorV012propertiesToC0Says14PartialKeyPathCyxGGvs
+- _$ss5Int64VMn
+- _AMSAccountMediaTypeAppStore
+- _OBJC_CLASS_$_ASDPurchaseHistory
+- _OBJC_CLASS_$_ASDPurchaseHistoryApp
+- _OBJC_CLASS_$_ASDPurchaseHistoryQuery
+
+```

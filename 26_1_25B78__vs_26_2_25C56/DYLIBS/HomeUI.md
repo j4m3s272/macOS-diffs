@@ -1,0 +1,513 @@
+## HomeUI
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/HomeUI.framework/Versions/A/HomeUI`
+
+```diff
+
+-1119.2.10.4.3
+-  __TEXT.__text: 0x5e04d8
+-  __TEXT.__auth_stubs: 0x6950
+-  __TEXT.__objc_methlist: 0x49dac
+-  __TEXT.__const: 0xe050
++1136.3.5.4.1
++  __TEXT.__text: 0x5de660
++  __TEXT.__auth_stubs: 0x67f0
++  __TEXT.__objc_methlist: 0x49d4c
++  __TEXT.__const: 0xddc8
+   __TEXT.__dlopen_cstrs: 0x97
+-  __TEXT.__cstring: 0x42431
+-  __TEXT.__swift5_typeref: 0xb82e
+-  __TEXT.__swift5_fieldmd: 0x3b98
+-  __TEXT.__constg_swiftt: 0x8088
+-  __TEXT.__swift5_reflstr: 0x4258
++  __TEXT.__cstring: 0x41fd4
++  __TEXT.__swift5_typeref: 0xb5be
++  __TEXT.__swift5_fieldmd: 0x3aec
++  __TEXT.__constg_swiftt: 0x7fe0
++  __TEXT.__swift5_reflstr: 0x4180
+   __TEXT.__swift5_builtin: 0x410
+-  __TEXT.__swift5_assocty: 0xae8
++  __TEXT.__swift5_assocty: 0xa98
+   __TEXT.__swift5_protos: 0x48
+-  __TEXT.__swift5_proto: 0x54c
+-  __TEXT.__swift5_types: 0x494
+-  __TEXT.__swift5_capture: 0x2400
+-  __TEXT.__oslogstring: 0x20795
+-  __TEXT.__swift_as_entry: 0x1f8
+-  __TEXT.__swift_as_ret: 0x220
++  __TEXT.__swift5_proto: 0x540
++  __TEXT.__swift5_types: 0x488
++  __TEXT.__oslogstring: 0x20e7e
++  __TEXT.__swift5_capture: 0x2340
++  __TEXT.__swift_as_entry: 0x1f0
++  __TEXT.__swift_as_ret: 0x218
+   __TEXT.__swift5_mpenum: 0x3c
+-  __TEXT.__gcc_except_tab: 0x8f90
++  __TEXT.__gcc_except_tab: 0x8fa0
+   __TEXT.__ustring: 0x7e
+-  __TEXT.__unwind_info: 0x14e88
+-  __TEXT.__eh_frame: 0x82b8
+-  __TEXT.__objc_classname: 0xbdcf
+-  __TEXT.__objc_methname: 0xa23d0
+-  __TEXT.__objc_methtype: 0x1496f
+-  __TEXT.__objc_stubs: 0x659c0
+-  __DATA_CONST.__got: 0x5ad8
+-  __DATA_CONST.__const: 0xdf70
+-  __DATA_CONST.__objc_classlist: 0x2580
++  __TEXT.__unwind_info: 0x14e50
++  __TEXT.__eh_frame: 0x83d0
++  __TEXT.__objc_classname: 0xbdbd
++  __TEXT.__objc_methname: 0xa25f8
++  __TEXT.__objc_methtype: 0x149b2
++  __TEXT.__objc_stubs: 0x65b00
++  __DATA_CONST.__got: 0x5b68
++  __DATA_CONST.__const: 0xde60
++  __DATA_CONST.__objc_classlist: 0x2570
+   __DATA_CONST.__objc_catlist: 0x200
+   __DATA_CONST.__objc_protolist: 0x10d8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x1f8a8
++  __DATA_CONST.__objc_selrefs: 0x1f8e0
+   __DATA_CONST.__objc_protorefs: 0x640
+   __DATA_CONST.__objc_superrefs: 0x1ce0
+   __DATA_CONST.__objc_arraydata: 0x848
+-  __AUTH_CONST.__auth_got: 0x34b8
+-  __AUTH_CONST.__auth_ptr: 0x18c0
+-  __AUTH_CONST.__const: 0xff28
+-  __AUTH_CONST.__cfstring: 0x20800
+-  __AUTH_CONST.__objc_const: 0x82de8
+-  __AUTH_CONST.__objc_intobj: 0x1a70
++  __AUTH_CONST.__auth_got: 0x3408
++  __AUTH_CONST.__auth_ptr: 0x1880
++  __AUTH_CONST.__const: 0xfd48
++  __AUTH_CONST.__cfstring: 0x20280
++  __AUTH_CONST.__objc_const: 0x82da8
++  __AUTH_CONST.__objc_intobj: 0x19e0
+   __AUTH_CONST.__objc_arrayobj: 0x3d8
+   __AUTH_CONST.__objc_dictobj: 0x578
+   __AUTH_CONST.__objc_doubleobj: 0x4a0
+   __AUTH_CONST.__objc_floatobj: 0x40
+-  __AUTH.__objc_data: 0x18ad0
+-  __AUTH.__data: 0x2b60
+-  __DATA.__objc_ivar: 0x1790
+-  __DATA.__data: 0xeb20
++  __AUTH.__objc_data: 0x189e0
++  __AUTH.__data: 0x2b68
++  __DATA.__objc_ivar: 0x1798
++  __DATA.__data: 0xea08
+   __DATA.__objc_stublist: 0x30
+-  __DATA.__bss: 0x92e0
+-  __DATA.__common: 0x220
+-  __DATA_DIRTY.__objc_ivar: 0x365c
+-  __DATA_DIRTY.__objc_data: 0x73b8
+-  __DATA_DIRTY.__data: 0xf60
++  __DATA.__bss: 0x9258
++  __DATA.__common: 0x218
++  __DATA_DIRTY.__objc_ivar: 0x3660
++  __DATA_DIRTY.__objc_data: 0x7370
++  __DATA_DIRTY.__data: 0xef8
+   __DATA_DIRTY.__common: 0x68
+-  __DATA_DIRTY.__bss: 0x1440
++  __DATA_DIRTY.__bss: 0x1328
+   - /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+   - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+
+   - /System/Library/PrivateFrameworks/MediaRemote.framework/Versions/A/MediaRemote
+   - /System/Library/PrivateFrameworks/MobileTimer.framework/Versions/A/MobileTimer
+   - /System/Library/PrivateFrameworks/NetAppsUtilities.framework/Versions/A/NetAppsUtilities
+-  - /System/Library/PrivateFrameworks/PowerLog.framework/Versions/A/PowerLog
+   - /System/Library/PrivateFrameworks/RunningBoardServices.framework/Versions/A/RunningBoardServices
+   - /System/Library/PrivateFrameworks/SFSymbols.framework/Versions/A/SFSymbols
+   - /System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: D48063F9-0E52-3558-89DE-42C72FCBABA6
+-  Functions: 34406
+-  Symbols:   57903
++  UUID: AD9B3B43-F0F6-36E9-B132-3EAD8DDCE469
++  Functions: 34325
++  Symbols:   57867
+   CStrings:  0
+ 
+Symbols:
++ -[HUDashboardViewController energyDashboardItemModuleController]
++ -[HUDashboardViewController handleUserInterfaceStyleDidChangeForWindow:previousTraitCollection:]
++ -[HUDashboardViewController reconfigureCellsForUserInterfaceStyleUpdate]
++ -[HUDashboardViewController setEnergyDashboardItemModuleController:]
++ -[HUHomeHubMigrationOnboardingFlow didShowAppleTVUpdate]
++ -[HUHomeHubMigrationOnboardingFlow didShowHomePodUpdate]
++ -[HUHomeHubMigrationOnboardingFlow setDidShowAppleTVUpdate:]
++ -[HUHomeHubMigrationOnboardingFlow setDidShowHomePodUpdate:]
++ -[HUHomeHubUpdateHomePodsViewController _allHomesCanSupportHH2Migration]
++ -[HUServiceDetailsItemManager _prebuiltSectionForIdentifier:]
++ -[HUWallpaperView initWithFrame:parentViewController:]
++ -[UIViewController(HUPresentation) hu_presentViewController:animated:completion:]
++ GCC_except_table211
++ GCC_except_table260
++ GCC_except_table295
++ OBJC_IVAR_$_HUHomeHubMigrationOnboardingFlow._didShowAppleTVUpdate
++ OBJC_IVAR_$_HUHomeHubMigrationOnboardingFlow._didShowHomePodUpdate
++ _HFAnalyticsEventFieldNameAnySymptom
++ _HFAnalyticsEventFieldNameSymptomDHCPAcquisitionFailure
++ _HFAnalyticsEventFieldNameSymptomDNSServerOutage
++ _HFAnalyticsEventFieldNameSymptomInternetOutageController
++ _HFAnalyticsEventFieldNameSymptomInternetOutageHomeHub
++ _HFAnalyticsEventFieldNameSymptomMisconfigurationDoubleNAT
++ _HFAnalyticsEventFieldNameSymptomMisconfigurationMultipleNetworks
++ _HFAnalyticsEventFieldNameSymptomMisconfigurationPeerToPeer
++ _HFAnalyticsEventFieldNameSymptomMisconfigurationUnknown
++ _HFAnalyticsEventFieldNameSymptomWifiDisassociation
++ _OBJC_CLASS_$_HFEnergyAnalytics
++ _OBJC_CLASS_$_UITraitUserInterfaceStyle
++ _OnboardingDisplayOption_UseFullScreen
++ __101+[HUHomeFeatureOnboardingUtilities home:onboardAllFeaturesFromPresentingViewController:usageOptions:]_block_invoke.88
++ __103+[HUHomeFeatureOnboardingUtilities home:onboardIdentifyVoiceFromPresentingViewController:usageOptions:]_block_invoke.45
++ __106+[HUHomeFeatureOnboardingUtilities home:onboardFeaturesForKeyPaths:presentingViewController:usageOptions:]_block_invoke.89
++ __106+[HUHomeFeatureOnboardingUtilities home:onboardHomeHub2FromPresentingViewController:devices:usageOptions:]_block_invoke.95
++ __106-[HUDashboardViewController(ContextMenu) collectionView:contextMenuConfigurationForItemAtIndexPath:point:]_block_invoke.1254
++ __106-[HUDashboardViewController(ContextMenu) collectionView:contextMenuConfigurationForItemAtIndexPath:point:]_block_invoke.1308
++ __106-[HUDashboardViewController(ContextMenu) collectionView:contextMenuConfigurationForItemAtIndexPath:point:]_block_invoke_2.1262
++ __116-[HUDashboardViewController(HomeKitObjectPresenting) presentItemWithUUID:destination:secondaryDestination:animated:]_block_invoke.762
++ __116-[HUDashboardViewController(HomeKitObjectPresenting) presentItemWithUUID:destination:secondaryDestination:animated:]_block_invoke.764
++ __116-[HUDashboardViewController(HomeKitObjectPresenting) presentItemWithUUID:destination:secondaryDestination:animated:]_block_invoke.765
++ __46-[HUBannerItemModuleController didSelectItem:]_block_invoke.141
++ __46-[HUBannerItemModuleController didSelectItem:]_block_invoke_2.145
++ __46-[HUBannerItemModuleController didSelectItem:]_block_invoke_3.149
++ __50-[HUPinCodeDetailsViewController commitNewPinCode]_block_invoke.119
++ __50-[HUPinCodeDetailsViewController commitNewPinCode]_block_invoke.140
++ __50-[HUPinCodeDetailsViewController commitNewPinCode]_block_invoke.148
++ __50-[HUPinCodeDetailsViewController commitNewPinCode]_block_invoke_2.138
++ __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke.223
++ __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke.224
++ __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke.227
++ __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke.233
++ __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke.235
++ __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke_2.225
++ __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke_2.232
++ __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke_2.236
++ __57-[HUBannerItemModuleController fetchMediaAccountForHome:]_block_invoke.163
++ __61-[HUHomeHubUpdateHomePodsViewController _presentGenericError]_block_invoke.123
++ __62-[HUAccessorySettingsItemModuleController _handleButtonPress:]_block_invoke.489
++ __62-[HUPinCodeDetailsViewController textFieldDidEndEditing:item:]_block_invoke.169
++ __63-[HUHomeHubMigrationOnboardingFlow _checkResidentStatusInHome:]_block_invoke.81
++ __63-[HUHomeHubMigrationOnboardingFlow _checkResidentStatusInHome:]_block_invoke.91
++ __63-[HUHomeHubMigrationOnboardingFlow _checkResidentStatusInHome:]_block_invoke_2.85
++ __63-[HUHomeHubMigrationOnboardingFlow _checkResidentStatusInHome:]_block_invoke_3.86
++ __64-[HUAccessorySettingsItemModuleController switchCell:didTurnOn:]_block_invoke.432
++ __64-[HUAccessorySettingsItemModuleController switchCell:didTurnOn:]_block_invoke.446
++ __66-[HUHomeHubUpdateHomePodsViewController _presentErrorWithMessage:]_block_invoke.126
++ __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke.173
++ __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke.192
++ __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke.198
++ __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke.203
++ __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke.216
++ __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke_2.205
++ __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke_2.217
++ __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke_3.206
++ __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke_3.218
++ __72-[HUHomeHubUpdateHomePodsViewController _allHomesCanSupportHH2Migration]_block_invoke.130
++ __72-[HUHomeHubUpdateHomePodsViewController _allHomesCanSupportHH2Migration]_block_invoke.132
++ __75+[HUHomeFeatureOnboardingUtilities checkSiriForiCloudEnabledPromptingUser:]_block_invoke.154
++ __75+[HUHomeFeatureOnboardingUtilities checkSiriForiCloudEnabledPromptingUser:]_block_invoke.159
++ __75+[HUHomeFeatureOnboardingUtilities checkSiriForiCloudEnabledPromptingUser:]_block_invoke.160
++ __76+[HUHomeFeatureOnboardingUtilities home:processHomeFeatureOnboarderResults:]_block_invoke.166
++ __76+[HUHomeFeatureOnboardingUtilities home:processHomeFeatureOnboarderResults:]_block_invoke.173
++ __76+[HUHomeFeatureOnboardingUtilities home:processHomeFeatureOnboarderResults:]_block_invoke_2.167
++ __76+[HUHomeFeatureOnboardingUtilities home:processHomeFeatureOnboarderResults:]_block_invoke_2.174
++ __86+[HUHomeFeatureOnboardingUtilities atLeastOneHomePodHasLanguageSettingsForHomeFuture:]_block_invoke.100
++ __86+[HUHomeFeatureOnboardingUtilities atLeastOneHomePodHasLanguageSettingsForHomeFuture:]_block_invoke.101
++ __87-[HUDashboardViewController presentationCoordinator:didRecognizeTapForItem:tappedArea:]_block_invoke.330
++ __87-[HUDashboardViewController presentationCoordinator:didRecognizeTapForItem:tappedArea:]_block_invoke.342
++ __87-[HUDashboardViewController presentationCoordinator:didRecognizeTapForItem:tappedArea:]_block_invoke_2.338
++ __88+[HUHomeFeatureOnboardingUtilities presentAlertConfirmingTurningOfVoiceRecognitionFrom:]_block_invoke.124
++ __88+[HUHomeFeatureOnboardingUtilities presentAlertConfirmingTurningOfVoiceRecognitionFrom:]_block_invoke.125
++ __88-[HUDashboardViewController presentationCoordinator:shouldBeginPresentationWithContext:]_block_invoke.316
++ __89+[HUHomeFeatureOnboardingUtilities presentAlertConfirmingTurningOffPersonalRequestsFrom:]_block_invoke.141
++ __93+[HUHomeFeatureOnboardingUtilities home:onboardPersonalRequestsFromPresentingViewController:]_block_invoke.35
++ __93-[HUHomeHubAppleTVUpdateWarningViewController initWithAppleTVsToUpdate:shouldBlockMigration:]_block_invoke.3
++ __OBJC_$_CATEGORY_CLASS_METHODS_UIAlertController_$_HUAdditions
++ __OBJC_$_CATEGORY_CLASS_METHODS_UIViewController_$_HUCommonAlertController
++ __OBJC_$_CATEGORY_UIAlertController_$_HUAdditions
++ __OBJC_$_CATEGORY_UITableViewCell_$_HUAdditions
++ __OBJC_$_CATEGORY_UIViewController_$_HUCommonAlertController
++ __OBJC_$_CATEGORY_UIView_$_HULayoutAnchorAdditions
++ __OBJC_$_CLASS_METHODS_UITableViewCell(HUAdditions|HUCheckmarkAdditions)
++ __OBJC_$_INSTANCE_METHODS_HUDashboardViewController(HomeUI|HomeUI1|HomeUI2|HomeUI3|HomeUI4|HomeUI5|HomeKitObjectPresenting|Observer|RoomSettingsNavigation|NavigationBar|Announce|ContextMenu|FilterBarPaletteHack|PPT)
++ __OBJC_$_INSTANCE_METHODS_UIAlertController(HUAdditions|HUPreloadingModalPresentation)
++ __OBJC_$_INSTANCE_METHODS_UINavigationController(HUPreloadingNavigationPresentation|HUModalPresentation|HUItemPresentationContainer)
++ __OBJC_$_INSTANCE_METHODS_UITableViewCell(HUAdditions|HUCheckmarkAdditions)
++ __OBJC_$_INSTANCE_METHODS_UIView(HULayoutAnchorAdditions|HUGeometryAdditions)
++ __OBJC_$_INSTANCE_METHODS_UIViewController(HUCommonAlertController|HUPreloadingModalPresentation|HUPresentation|HUModalPresentation|HUItemPresentationContainer|PocketAdditions)
++ __OBJC_$_PROP_LIST_UITableViewCell_$_HUAdditions
++ __OBJC_$_PROP_LIST_UIView_$_HULayoutAnchorAdditions
++ __OBJC_CATEGORY_PROTOCOLS_$_UIView_$_HULayoutAnchorAdditions
++ __OBJC_CLASS_PROTOCOLS_$_HUDashboardViewController(HomeUI|HomeUI1|HomeUI2|HomeUI3|HomeUI4|HomeUI5|HomeKitObjectPresenting|Observer|RoomSettingsNavigation|NavigationBar|Announce|ContextMenu|FilterBarPaletteHack|PPT)
++ __OBJC_CLASS_PROTOCOLS_$_UIAlertController(HUAdditions|HUPreloadingModalPresentation)
++ __OBJC_CLASS_PROTOCOLS_$_UINavigationController(HUPreloadingNavigationPresentation|HUModalPresentation|HUItemPresentationContainer)
++ __OBJC_CLASS_PROTOCOLS_$_UIViewController(HUCommonAlertController|HUPreloadingModalPresentation|HUPresentation|HUModalPresentation|HUItemPresentationContainer|PocketAdditions)
++ __PROTOCOL_HUHomeEnergyDashboardViewDelegate
++ __PROTOCOL_INSTANCE_METHODS_HUHomeEnergyDashboardViewDelegate
++ __PROTOCOL_METHOD_TYPES_HUHomeEnergyDashboardViewDelegate
++ ___61-[HUServiceDetailsItemManager _prebuiltSectionForIdentifier:]_block_invoke
++ ___72-[HUHomeHubUpdateHomePodsViewController _allHomesCanSupportHH2Migration]_block_invoke
++ ___93-[HUHomeHubAppleTVUpdateWarningViewController initWithAppleTVsToUpdate:shouldBlockMigration:]_block_invoke_2
++ ___block_descriptor_32_e26_16?0"HMResidentDevice"8l
++ ___block_descriptor_40_e8_32s_e26_v16?0"HMResidentDevice"8ls32l8
++ ___block_descriptor_49_e8_32s_e23_v16?0"UIAlertAction"8ls32l8
++ ___unnamed_2
++ ___unnamed_9
++ __block_literal_global.1155
++ __block_literal_global.1159
++ __block_literal_global.1248
++ __block_literal_global.1301
++ __block_literal_global.148
++ __block_literal_global.151
++ __block_literal_global.153
++ __block_literal_global.155
++ __block_literal_global.157
++ __block_literal_global.159
++ __block_literal_global.177
++ __block_literal_global.344
++ __block_literal_global.404
++ __block_literal_global.409
++ __block_literal_global.429
++ __block_literal_global.761
++ __block_literal_global.80
++ __block_literal_global.842
++ _flat unique So33HUHomeEnergyDashboardViewDelegate_p
++ _objc_msgSend$_allHomesCanSupportHH2Migration
++ _objc_msgSend$_prebuiltSectionForIdentifier:
++ _objc_msgSend$didShowAppleTVUpdate
++ _objc_msgSend$didShowHomePodUpdate
++ _objc_msgSend$energyDashboardItemModuleController
++ _objc_msgSend$hf_configureTextViewForTextLists:
++ _objc_msgSend$hf_isFirstPartyAccessory
++ _objc_msgSend$hu_presentViewController:animated:completion:
++ _objc_msgSend$initWithFrame:parentViewController:
++ _objc_msgSend$noResponseErrorStringForType:date:currentDate:batteryStatus:
++ _objc_msgSend$overrideUserInterfaceStyle
++ _objc_msgSend$reconfigureCellsForUserInterfaceStyleUpdate
++ _objc_msgSend$registerForTraitChanges:withTarget:action:
++ _objc_msgSend$setDidShowAppleTVUpdate:
++ _objc_msgSend$setDidShowHomePodUpdate:
++ _objc_msgSend$setEnergyDashboardItemModuleController:
++ _symbolic ______pSgXw 12HomeUICommon0A27EnergyDashboardViewDelegateP
++ _symbolic _____yAAy_____yAAyAAy__________y_____GG_____y_____SgGG_Qo______G_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA022_EnvironmentKeyWritingL0V AH AA14_OpacityEffectV AA023AccessibilityAttachmentL0V
++ _symbolic _____y__________G 7SwiftUI22UIHostingConfigurationV 12HomeUICommon0E19EnergyDashboardViewV AA05EmptyI0V
++ _symbolic _____y___________y_____y_____yACy_____yAFy_____yAFyAFy__________G_____GSgG_____y_____GG_____G______yACy______AVSgtGGtGGAUyACyAEyACyAT_AVtGG_AWtGGG______AFyAFy_____yAFyAFyAH_____y_____GG_____y_____SgGG_Qo______GAKGtGG 7SwiftUI13_VariadicViewO4TreeV AA13_HStackLayoutV AA05TupleD0V AA19_ConditionalContentV AA0F0V AA08ModifiedJ0V AA10AsyncImageV AA0M0V AA012_AspectRatioG0V AA31AccessibilityAttachmentModifierV AA11_ClipEffectV AA16RoundedRectangleV AA06_FrameG0V AA6VStackV AA4TextV AA6SpacerV AA0D0PAAE10fontWeightyQrAA4FontV6WeightVSgFQO AA016_ForegroundStyleR0V AA5ColorV AA022_EnvironmentKeyWritingR0V A12_ AA08_OpacityT0V
++ _symbolic _____y_____y_____yAAyABy_____yADy_____yADyADy__________G_____GSgG_____y_____GG_____G______yABy______ATSgtGGtGGASyAByAAyAByAR_ATtGG_AUtGGG______ADyADy_____yADyADyAF_____y_____GG_____y_____SgGG_Qo______GAIGtGG 7SwiftUI6HStackV AA9TupleViewV AA19_ConditionalContentV AA08ModifiedG0V AA10AsyncImageV AA0J0V AA18_AspectRatioLayoutV AA31AccessibilityAttachmentModifierV AA11_ClipEffectV AA16RoundedRectangleV AA06_FrameM0V AA6VStackV AA4TextV AA6SpacerV AA0E0PAAE10fontWeightyQrAA4FontV0Z0VSgFQO AA016_ForegroundStyleP0V AA5ColorV AA022_EnvironmentKeyWritingP0V A6_ AA08_OpacityR0V
++ _symbolic _____y_____y_____y_____yAByACyAAyAAy_____yAAyAAy__________G_____GSgG_____y_____GG_____G______yACy______ATSgtGGtGGASyACyAByACyAR_ATtGG_AUtGGG______AAyAAy_____yAAyAAyAF_____y_____GG_____y_____SgGG_Qo______GAIGtGGAIG 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA012_ConditionalD0V AA10AsyncImageV AA0J0V AA18_AspectRatioLayoutV AA31AccessibilityAttachmentModifierV AA11_ClipEffectV AA16RoundedRectangleV AA06_FrameM0V AA6VStackV AA4TextV AA6SpacerV AA0G0PAAE10fontWeightyQrAA4FontV0Z0VSgFQO AA016_ForegroundStyleP0V AA5ColorV AA022_EnvironmentKeyWritingP0V A6_ AA08_OpacityR0V
++ _symbolic _____y_____y_____y_____yADy_____yADyADy__________G_____GSgG_____y_____GG_____G______yACy______ATSgtGGtGGASyACyAByACyAR_ATtGG_AUtGGG______ADyADy_____yADyADyAF_____y_____GG_____y_____SgGG_Qo______GAIGt 7SwiftUI19_ConditionalContentV AA6HStackV AA9TupleViewV AA08ModifiedD0V AA10AsyncImageV AA0J0V AA18_AspectRatioLayoutV AA31AccessibilityAttachmentModifierV AA11_ClipEffectV AA16RoundedRectangleV AA06_FrameM0V AA6VStackV AA4TextV AA6SpacerV AA0G0PAAE10fontWeightyQrAA4FontV0Z0VSgFQO AA016_ForegroundStyleP0V AA5ColorV AA022_EnvironmentKeyWritingP0V A6_ AA08_OpacityR0V
++ _type_layout_string So28HUDashboardSectionIdentifiera
++ get_witness_table 7SwiftUI15ModifiedContentVyAA6HStackVyAA9TupleViewVyAA012_ConditionalD0VyAEyAGyACyACyAA10AsyncImageVyACyACyAA0J0VAA18_AspectRatioLayoutVGAA31AccessibilityAttachmentModifierVGSgGAA11_ClipEffectVyAA16RoundedRectangleVGGAA06_FrameM0VG_AA6VStackVyAGyAA4TextV_A6_SgtGGtGGA4_yAGyAEyAGyA2__A6_tGG_A7_tGGG_AA6SpacerVACyACyAA0G0PAAE10fontWeightyQrAA4FontV0Z0VSgFQOyACyACyAmA016_ForegroundStyleP0VyAA5ColorVGGAA022_EnvironmentKeyWritingP0VyA23_SgGG_Qo_AA08_OpacityR0VGARGtGGARGAAA19_HPA44_AAA19_HPyHC_ArA0gP0HPyHCHC.65
++ get_witness_table 7SwiftUI15ModifiedContentVyAA7SectionVyAA4TextVAA7ForEachVySay4Home7HFEventVGSS0iB019ActivityLogListCellVGAA9EmptyViewVGAA13_TaskModifierVGAA0P0HPAtaXHPAgaXHPyHC_AqaXHPApaXHPyHC_HCAsaXHPyHCHC_AvA0pR0HPyHCHC.14
++ get_witness_table 7SwiftUI6HStackVyAA9TupleViewVyAA6SpacerV_AA08ProgressE0VyAA05EmptyE0VAKGAGtGGAA0E0HPyHC.13
++ get_witness_table 7SwiftUI9TupleViewVyAA15ModifiedContentVyAEyAA4TextVAA23SafeAreaPaddingModifierVGAA027_EnvironmentBackgroundStyleK0VyAA0mN0VGGSg_AqEyAEyAA0D0PAAE04listN0yQrqd__AA04ListN0Rd__lFQOyAA0P0Vys5NeverOACyAA7ForEachVySay10Foundation4DateVGA2_04HomeB018ActivityLogSection33_8830C853C26C0CBC79367E773C2849B7LLVG_AA6IDViewVyA4_11SpinnerCellA6_LLVA0_4UUIDVGSgtGG_AA012InsetGroupedpN0VQo_AA010_AnimationK0VySDyA2_Say0V07HFEventVGGGGAA01_l10KeyWritingK0VyA24_0wX11CoordinatorCSgGGtGAaRHPyHC.1
+- +[HUEnergyAnalytics getUTFAnalyticsEventTypeFrom:]
+- +[HUEnergyAnalytics saveTapEvent:withInteractionType:]
+- +[HUEnergyAnalytics saveViewAccessedFromURLEvent:deepLinkFrom:]
+- +[HUEnergyAnalytics saveViewDurationEvent:withDuration:]
+- +[HUEnergyAnalytics saveViewDurationEvent:withDuration:withUserHasAccessories:]
+- +[HUEnergyAnalytics saveViewVisitEvent:]
+- +[HUEnergyAnalytics saveViewVisitEvent:withData:]
+- +[HUEnergyAnalytics saveViewVisitEvent:withState:]
+- +[HUEnergyAnalytics saveWidgetSettingsEvent:withLocation:]
+- +[HUEnergyAnalytics sendEnergyWindowsToUTFFromData:]
+- +[HUEnergyAnalytics sendToUTFWithData:withSubsystem:withCategory:]
+- -[HUServiceDetailsItemManager _characteristicSectionForIdentifier:]
+- -[HUWallpaperView initWithFrame:]
+- GCC_except_table207
+- GCC_except_table256
+- GCC_except_table291
+- _HEUIAnalyticsAdviceTextKey
+- _HEUIAnalyticsEnergyDashboardDoublePaneEnabledKey
+- _HEUIAnalyticsEnergyWindowEndTimeKey
+- _HEUIAnalyticsEnergyWindowStartTimeKey
+- _HEUIAnalyticsEnergyWindowsKey
+- _HEUIAnalyticsGridIDKey
+- _HEUIAnalyticsHomeEnergyStateKey
+- _HFAnalyticsEducationTipViewStateKey
+- _HFAnalyticsEnergyCategoryViewAccessedFromURLKey
+- _HFAnalyticsEnergyCategoryViewDurationKey
+- _HFAnalyticsEnergyCategoryViewUserHasAccessoriesKey
+- _HFAnalyticsEnergyDashboardDoublePaneEnabledKey
+- _HFAnalyticsEnergyDashboardStatusKey
+- _HFAnalyticsEnergyForecastGridIDKey
+- _HFAnalyticsEnergyIndicatorAdviceTextKey
+- _HFAnalyticsEnergyModelInformationSheetViewDurationKey
+- _HFAnalyticsEnergyWidgetAndComplicationLocationSettingKey
+- _HUBaseColorDarkBlue
+- _HUBaseColorDarkGreen
+- _HUBaseColorLightBlue
+- _HUBaseColorLightGreen
+- _HUBaseColorOrange
+- _HUBaseColorRed
+- _OBJC_CLASS_$_HUEnergyAnalytics
+- _OBJC_CLASS_$_HUHomeEnergyEducationalPanelViewController
+- _OBJC_CLASS_$_NSNull
+- _OBJC_METACLASS_$_HUEnergyAnalytics
+- _OBJC_METACLASS_$_HUHomeEnergyEducationalPanelViewController
+- _PPSCreateTelemetryIdentifier
+- _PPSSendTelemetry
+- _UTFAnalyticsCategoryHomeAppCleanEnergyForecastKey
+- _UTFAnalyticsCategoryHomeAppUIInteractionsKey
+- _UTFAnalyticsPayloadKeyEnergyForecastGridIDKey
+- _UTFAnalyticsPayloadKeyEnergyForecastStatusKey
+- _UTFAnalyticsPayloadKeyEnergyForecastWindowEndKey
+- _UTFAnalyticsPayloadKeyEnergyForecastWindowStartKey
+- _UTFAnalyticsPayloadKeyEventType
+- _UTFAnalyticsPayloadKeyViewState
+- _UTFAnalyticsSubsystemHomeEnergyKey
+- __101+[HUHomeFeatureOnboardingUtilities home:onboardAllFeaturesFromPresentingViewController:usageOptions:]_block_invoke.85
+- __103+[HUHomeFeatureOnboardingUtilities home:onboardIdentifyVoiceFromPresentingViewController:usageOptions:]_block_invoke.42
+- __106+[HUHomeFeatureOnboardingUtilities home:onboardFeaturesForKeyPaths:presentingViewController:usageOptions:]_block_invoke.86
+- __106+[HUHomeFeatureOnboardingUtilities home:onboardHomeHub2FromPresentingViewController:devices:usageOptions:]_block_invoke.92
+- __106-[HUDashboardViewController(ContextMenu) collectionView:contextMenuConfigurationForItemAtIndexPath:point:]_block_invoke.1243
+- __106-[HUDashboardViewController(ContextMenu) collectionView:contextMenuConfigurationForItemAtIndexPath:point:]_block_invoke.1297
+- __106-[HUDashboardViewController(ContextMenu) collectionView:contextMenuConfigurationForItemAtIndexPath:point:]_block_invoke_2.1251
+- __116-[HUDashboardViewController(HomeKitObjectPresenting) presentItemWithUUID:destination:secondaryDestination:animated:]_block_invoke.751
+- __116-[HUDashboardViewController(HomeKitObjectPresenting) presentItemWithUUID:destination:secondaryDestination:animated:]_block_invoke.753
+- __116-[HUDashboardViewController(HomeKitObjectPresenting) presentItemWithUUID:destination:secondaryDestination:animated:]_block_invoke.754
+- __46-[HUBannerItemModuleController didSelectItem:]_block_invoke.140
+- __46-[HUBannerItemModuleController didSelectItem:]_block_invoke_2.144
+- __46-[HUBannerItemModuleController didSelectItem:]_block_invoke_3.148
+- __50-[HUPinCodeDetailsViewController commitNewPinCode]_block_invoke.41
+- __50-[HUPinCodeDetailsViewController commitNewPinCode]_block_invoke.62
+- __50-[HUPinCodeDetailsViewController commitNewPinCode]_block_invoke.70
+- __50-[HUPinCodeDetailsViewController commitNewPinCode]_block_invoke_2.60
+- __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke.145
+- __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke.146
+- __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke.149
+- __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke.155
+- __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke.157
+- __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke_2.147
+- __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke_2.154
+- __55-[HUPinCodeDetailsViewController switchCell:didTurnOn:]_block_invoke_2.158
+- __57-[HUBannerItemModuleController fetchMediaAccountForHome:]_block_invoke.162
+- __61-[HUHomeHubUpdateHomePodsViewController _presentGenericError]_block_invoke.113
+- __62-[HUAccessorySettingsItemModuleController _handleButtonPress:]_block_invoke.480
+- __62-[HUPinCodeDetailsViewController textFieldDidEndEditing:item:]_block_invoke.91
+- __63-[HUHomeHubMigrationOnboardingFlow _checkResidentStatusInHome:]_block_invoke.78
+- __63-[HUHomeHubMigrationOnboardingFlow _checkResidentStatusInHome:]_block_invoke_2.82
+- __64-[HUAccessorySettingsItemModuleController switchCell:didTurnOn:]_block_invoke.423
+- __64-[HUAccessorySettingsItemModuleController switchCell:didTurnOn:]_block_invoke.437
+- __66-[HUHomeHubUpdateHomePodsViewController _presentErrorWithMessage:]_block_invoke.116
+- __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke.114
+- __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke.120
+- __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke.125
+- __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke.138
+- __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke.95
+- __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke_2.127
+- __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke_2.139
+- __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke_3.128
+- __68-[HUPinCodeDetailsViewController tableView:didSelectRowAtIndexPath:]_block_invoke_3.140
+- __75+[HUHomeFeatureOnboardingUtilities checkSiriForiCloudEnabledPromptingUser:]_block_invoke.151
+- __75+[HUHomeFeatureOnboardingUtilities checkSiriForiCloudEnabledPromptingUser:]_block_invoke.156
+- __75+[HUHomeFeatureOnboardingUtilities checkSiriForiCloudEnabledPromptingUser:]_block_invoke.157
+- __76+[HUHomeFeatureOnboardingUtilities home:processHomeFeatureOnboarderResults:]_block_invoke.160
+- __76+[HUHomeFeatureOnboardingUtilities home:processHomeFeatureOnboarderResults:]_block_invoke.167
+- __76+[HUHomeFeatureOnboardingUtilities home:processHomeFeatureOnboarderResults:]_block_invoke_2.164
+- __76+[HUHomeFeatureOnboardingUtilities home:processHomeFeatureOnboarderResults:]_block_invoke_2.168
+- __86+[HUHomeFeatureOnboardingUtilities atLeastOneHomePodHasLanguageSettingsForHomeFuture:]_block_invoke.97
+- __86+[HUHomeFeatureOnboardingUtilities atLeastOneHomePodHasLanguageSettingsForHomeFuture:]_block_invoke.98
+- __87-[HUDashboardViewController presentationCoordinator:didRecognizeTapForItem:tappedArea:]_block_invoke.327
+- __87-[HUDashboardViewController presentationCoordinator:didRecognizeTapForItem:tappedArea:]_block_invoke.339
+- __87-[HUDashboardViewController presentationCoordinator:didRecognizeTapForItem:tappedArea:]_block_invoke_2.335
+- __88+[HUHomeFeatureOnboardingUtilities presentAlertConfirmingTurningOfVoiceRecognitionFrom:]_block_invoke.121
+- __88+[HUHomeFeatureOnboardingUtilities presentAlertConfirmingTurningOfVoiceRecognitionFrom:]_block_invoke.122
+- __88-[HUDashboardViewController presentationCoordinator:shouldBeginPresentationWithContext:]_block_invoke.313
+- __89+[HUHomeFeatureOnboardingUtilities presentAlertConfirmingTurningOffPersonalRequestsFrom:]_block_invoke.135
+- __93+[HUHomeFeatureOnboardingUtilities home:onboardPersonalRequestsFromPresentingViewController:]_block_invoke.32
+- __DATA_HUHomeEnergyEducationalPanelViewController
+- __INSTANCE_METHODS_HUHomeEnergyEducationalPanelViewController
+- __IVARS_HUHomeEnergyEducationalPanelViewController
+- __METACLASS_DATA_HUHomeEnergyEducationalPanelViewController
+- __OBJC_$_CATEGORY_CLASS_METHODS_UITableViewCell_$_HUCheckmarkAdditions
+- __OBJC_$_CATEGORY_INSTANCE_METHODS_UIView_$_HUGeometryAdditions
+- __OBJC_$_CATEGORY_UIAlertController_$_HUPreloadingModalPresentation
+- __OBJC_$_CATEGORY_UITableViewCell_$_HUCheckmarkAdditions
+- __OBJC_$_CATEGORY_UIViewController_$_HUPresentation
+- __OBJC_$_CATEGORY_UIView_$_HUGeometryAdditions
+- __OBJC_$_CLASS_METHODS_HUEnergyAnalytics
+- __OBJC_$_CLASS_METHODS_UIAlertController(HUPreloadingModalPresentation|HUAdditions)
+- __OBJC_$_CLASS_METHODS_UIViewController(HUPresentation|HUPreloadingModalPresentation|HUCommonAlertController|HUItemPresentationContainer|PocketAdditions|HUModalPresentation)
+- __OBJC_$_INSTANCE_METHODS_HUDashboardViewController(HomeUI|HomeUI1|HomeUI2|HomeUI3|HomeUI4|HomeUI5|PPT|HomeKitObjectPresenting|Observer|RoomSettingsNavigation|NavigationBar|Announce|ContextMenu|FilterBarPaletteHack)
+- __OBJC_$_INSTANCE_METHODS_UIAlertController(HUPreloadingModalPresentation|HUAdditions)
+- __OBJC_$_INSTANCE_METHODS_UINavigationController(HUPreloadingNavigationPresentation|HUItemPresentationContainer|HUModalPresentation)
+- __OBJC_$_INSTANCE_METHODS_UITableViewCell(HUCheckmarkAdditions|HUAdditions)
+- __OBJC_$_INSTANCE_METHODS_UIViewController(HUPresentation|HUPreloadingModalPresentation|HUCommonAlertController|HUItemPresentationContainer|PocketAdditions|HUModalPresentation)
+- __OBJC_$_PROP_LIST_UIAlertController_$_HUPreloadingModalPresentation
+- __OBJC_CATEGORY_PROTOCOLS_$_UIAlertController_$_HUPreloadingModalPresentation
+- __OBJC_CLASS_PROTOCOLS_$_HUDashboardViewController(HomeUI|HomeUI1|HomeUI2|HomeUI3|HomeUI4|HomeUI5|PPT|HomeKitObjectPresenting|Observer|RoomSettingsNavigation|NavigationBar|Announce|ContextMenu|FilterBarPaletteHack)
+- __OBJC_CLASS_PROTOCOLS_$_UINavigationController(HUPreloadingNavigationPresentation|HUItemPresentationContainer|HUModalPresentation)
+- __OBJC_CLASS_PROTOCOLS_$_UIView(HUGeometryAdditions|HULayoutAnchorAdditions)
+- __OBJC_CLASS_PROTOCOLS_$_UIViewController(HUPresentation|HUPreloadingModalPresentation|HUCommonAlertController|HUItemPresentationContainer|PocketAdditions|HUModalPresentation)
+- __OBJC_CLASS_RO_$_HUEnergyAnalytics
+- __OBJC_METACLASS_RO_$_HUEnergyAnalytics
+- __PROTOCOL_HUEnergyDashboardItemModuleControllerDelegate
+- __PROTOCOL_INSTANCE_METHODS_HUEnergyDashboardItemModuleControllerDelegate
+- __PROTOCOL_METHOD_TYPES_HUEnergyDashboardItemModuleControllerDelegate
+- ___66+[HUEnergyAnalytics sendToUTFWithData:withSubsystem:withCategory:]_block_invoke
+- ___66+[HUEnergyAnalytics sendToUTFWithData:withSubsystem:withCategory:]_block_invoke_2
+- ___67-[HUServiceDetailsItemManager _characteristicSectionForIdentifier:]_block_invoke
+- ___swift_mutable_project_boxed_opaque_existential_0
+- ___unnamed_3
+- __block_literal_global.1144
+- __block_literal_global.1148
+- __block_literal_global.1237
+- __block_literal_global.1290
+- __block_literal_global.158
+- __block_literal_global.217
+- __block_literal_global.341
+- __block_literal_global.406
+- __block_literal_global.426
+- __block_literal_global.72
+- __block_literal_global.831
+- _associated conformance 6HomeUI28EducationPanelViewControllerV05SwiftB006UIViewF13RepresentableAaD0E0
+- _associated conformance 6HomeUI28EducationPanelViewControllerV05SwiftB00E0AA4BodyAdEP_AdE
+- _associated conformance 6HomeUI35EnergyDashboardItemModuleControllerC11ContentViewV05SwiftB00I0AA4BodyAfGP_AfG
+- _flat unique So45HUEnergyDashboardItemModuleControllerDelegate_p
+- _objc_msgSend$_characteristicSectionForIdentifier:
+- _objc_msgSend$getUTFAnalyticsEventTypeFrom:
+- _objc_msgSend$noResponseErrorDescriptionString:
+- _objc_msgSend$null
+- _objc_msgSend$sendEnergyWindowsToUTFFromData:
+- _objc_msgSend$sendToUTFWithData:withSubsystem:withCategory:
+- _symbolic $s6HomeUI43EnergyDashboardItemModuleControllerDelegateP
+- _symbolic _____ 6HomeUI0A36EnergyEducationalPanelViewControllerC
+- _symbolic _____ 6HomeUI28EducationPanelViewControllerV
+- _symbolic _____ 6HomeUI35EnergyDashboardItemModuleControllerC11ContentViewV
+- _symbolic _____Sg 12HomeEnergyUI24UtilityUsageAndRatesViewV
+- _symbolic _____Sg______Sgt 7SwiftUI7AnyViewV 010HomeEnergyB0020UtilityUsageAndRatesD0V
+- _symbolic ______pSgXw 6HomeUI43EnergyDashboardItemModuleControllerDelegateP
+- _symbolic _____ySDySSypGG 7SwiftUI5StateV
+- _symbolic _____y_____AAyAB_____y_____y_____y_____Sg______SgtGG_____GGG 7SwiftUI16SubscriptionViewV So20NSNotificationCenterC10FoundationE9PublisherV AA15ModifiedContentV AA6VStackV AA05TupleD0V AA03AnyD0V 010HomeEnergyB0020UtilityUsageAndRatesD0V AA25_AppearanceActionModifierV
+- _symbolic _____y_____G 7SwiftUI19UIHostingControllerC 010HomeEnergyB014EducationSheetV
+- _symbolic _____y__________G 7SwiftUI22UIHostingConfigurationV 04HomeB035EnergyDashboardItemModuleControllerC11ContentViewV AA05EmptyL0V
+- _symbolic _____y___________Qo_ 7SwiftUI4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQO 010HomeEnergyB0015GridForecastAppC0V 0kB0014EducationPanelC10ControllerV
+- _symbolic _____y___________Qo_______y_____y______Qo______GSgt 7SwiftUI4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQO 010HomeEnergyB0015GridForecastAppC0V 0kB0014EducationPanelC10ControllerV AA15ModifiedContentV AcAE0G10TapGesture5count7performQrSi_yyctFQO AL06InlineP3TipV AA25_AppearanceActionModifierV
+- _symbolic _____y___________y_____Sg______SgtGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV AA05TupleD0V AA03AnyD0V 010HomeEnergyB0020UtilityUsageAndRatesD0V
+- _symbolic _____y___________y_____y___________Qo_______y_____y______Qo______GSgtGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV AA05TupleD0V AA0D0PAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaJRd__lFQO 010HomeEnergyB0015GridForecastAppD0V 0pB0014EducationPanelD10ControllerV AA15ModifiedContentV AkAE0L10TapGesture5count7performQrSi_yyctFQO AT06InlineU3TipV AA25_AppearanceActionModifierV
+- _symbolic _____y___________y_____y_____yACy_____yAFy_____yAFyAFy__________G_____GSgG_____y_____GG_____G______yACy______AVSgtGGtGGAUyACyAEyACyAT_AVtGG_AWtGGG______AFy_____yAFyAFyAH_____y_____GG_____y_____SgGG_Qo______GtGG 7SwiftUI13_VariadicViewO4TreeV AA13_HStackLayoutV AA05TupleD0V AA19_ConditionalContentV AA0F0V AA08ModifiedJ0V AA10AsyncImageV AA0M0V AA012_AspectRatioG0V AA31AccessibilityAttachmentModifierV AA11_ClipEffectV AA16RoundedRectangleV AA06_FrameG0V AA6VStackV AA4TextV AA6SpacerV AA0D0PAAE10fontWeightyQrAA4FontV6WeightVSgFQO AA016_ForegroundStyleR0V AA5ColorV AA022_EnvironmentKeyWritingR0V A12_ AA08_OpacityT0V
+- _symbolic _____y__________y_____y_____y_____Sg______SgtGG_____GG 7SwiftUI16SubscriptionViewV So20NSNotificationCenterC10FoundationE9PublisherV AA15ModifiedContentV AA6VStackV AA05TupleD0V AA03AnyD0V 010HomeEnergyB0020UtilityUsageAndRatesD0V AA25_AppearanceActionModifierV
+- _symbolic _____y_____y______Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE12onTapGesture5count7performQrSi_yyctFQO 010HomeEnergyB018InlineEducationTipV AA25_AppearanceActionModifierV
+- _symbolic _____y_____y______Qo______GSg 7SwiftUI15ModifiedContentV AA4ViewPAAE12onTapGesture5count7performQrSi_yyctFQO 010HomeEnergyB018InlineEducationTipV AA25_AppearanceActionModifierV
+- _symbolic _____y_____y_____yAAyABy_____yADy_____yADyADy__________G_____GSgG_____y_____GG_____G______yABy______ATSgtGGtGGASyAByAAyAByAR_ATtGG_AUtGGG______ADy_____yADyADyAF_____y_____GG_____y_____SgGG_Qo______GtGG 7SwiftUI6HStackV AA9TupleViewV AA19_ConditionalContentV AA08ModifiedG0V AA10AsyncImageV AA0J0V AA18_AspectRatioLayoutV AA31AccessibilityAttachmentModifierV AA11_ClipEffectV AA16RoundedRectangleV AA06_FrameM0V AA6VStackV AA4TextV AA6SpacerV AA0E0PAAE10fontWeightyQrAA4FontV0Z0VSgFQO AA016_ForegroundStyleP0V AA5ColorV AA022_EnvironmentKeyWritingP0V A6_ AA08_OpacityR0V
+- _symbolic _____y_____y_____y_____Sg______SgtGG_____G 7SwiftUI15ModifiedContentV AA6VStackV AA9TupleViewV AA03AnyG0V 010HomeEnergyB0020UtilityUsageAndRatesG0V AA25_AppearanceActionModifierV
+- _symbolic _____y_____y_____y___________Qo_______y_____y______Qo______GSgtGG 7SwiftUI6VStackV AA9TupleViewV AA0E0PAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaFRd__lFQO 010HomeEnergyB0015GridForecastAppE0V 0mB0014EducationPanelE10ControllerV AA15ModifiedContentV AgAE0I10TapGesture5count7performQrSi_yyctFQO AP06InlineR3TipV AA25_AppearanceActionModifierV
+- _symbolic _____y_____y_____y_____yAByACyAAyAAy_____yAAyAAy__________G_____GSgG_____y_____GG_____G______yACy______ATSgtGGtGGASyACyAByACyAR_ATtGG_AUtGGG______AAy_____yAAyAAyAF_____y_____GG_____y_____SgGG_Qo______GtGGAIG 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA012_ConditionalD0V AA10AsyncImageV AA0J0V AA18_AspectRatioLayoutV AA31AccessibilityAttachmentModifierV AA11_ClipEffectV AA16RoundedRectangleV AA06_FrameM0V AA6VStackV AA4TextV AA6SpacerV AA0G0PAAE10fontWeightyQrAA4FontV0Z0VSgFQO AA016_ForegroundStyleP0V AA5ColorV AA022_EnvironmentKeyWritingP0V A6_ AA08_OpacityR0V
+- _symbolic _____y_____y_____y_____yADy_____yADyADy__________G_____GSgG_____y_____GG_____G______yACy______ATSgtGGtGGASyACyAByACyAR_ATtGG_AUtGGG______ADy_____yADyADyAF_____y_____GG_____y_____SgGG_Qo______Gt 7SwiftUI19_ConditionalContentV AA6HStackV AA9TupleViewV AA08ModifiedD0V AA10AsyncImageV AA0J0V AA18_AspectRatioLayoutV AA31AccessibilityAttachmentModifierV AA11_ClipEffectV AA16RoundedRectangleV AA06_FrameM0V AA6VStackV AA4TextV AA6SpacerV AA0G0PAAE10fontWeightyQrAA4FontV0Z0VSgFQO AA016_ForegroundStyleP0V AA5ColorV AA022_EnvironmentKeyWritingP0V A6_ AA08_OpacityR0V
+- _symbolic _____y_____y_____y_____y___________Qo__AAy_____y______Qo______GSgtGGAIG 7SwiftUI15ModifiedContentV AA6VStackV AA9TupleViewV AA0G0PAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaHRd__lFQO 010HomeEnergyB0015GridForecastAppG0V 0oB0014EducationPanelG10ControllerV AiAE0K10TapGesture5count7performQrSi_yyctFQO AR06InlineT3TipV AA25_AppearanceActionModifierV
+- _symbolic yt
+- _type_layout_string 6HomeUI35EnergyDashboardItemModuleControllerC11ContentViewV
+- _type_layout_string So17HUEventUIFlowStepa
+- get_witness_table 7SwiftUI15ModifiedContentVyAA6HStackVyAA9TupleViewVyAA012_ConditionalD0VyAEyAGyACyACyAA10AsyncImageVyACyACyAA0J0VAA18_AspectRatioLayoutVGAA31AccessibilityAttachmentModifierVGSgGAA11_ClipEffectVyAA16RoundedRectangleVGGAA06_FrameM0VG_AA6VStackVyAGyAA4TextV_A6_SgtGGtGGA4_yAGyAEyAGyA2__A6_tGG_A7_tGGG_AA6SpacerVACyAA0G0PAAE10fontWeightyQrAA4FontV0Z0VSgFQOyACyACyAmA016_ForegroundStyleP0VyAA5ColorVGGAA022_EnvironmentKeyWritingP0VyA23_SgGG_Qo_AA08_OpacityR0VGtGGARGAAA19_HPA43_AAA19_HPyHC_ArA0gP0HPyHCHC.64
+- get_witness_table 7SwiftUI15ModifiedContentVyAA7SectionVyAA4TextVAA7ForEachVySay4Home7HFEventVGSS0iB019ActivityLogListCellVGAA9EmptyViewVGAA13_TaskModifierVGAA0P0HPAtaXHPAgaXHPyHC_AqaXHPApaXHPyHC_HCAsaXHPyHCHC_AvA0pR0HPyHCHC.13
+- get_witness_table 7SwiftUI16SubscriptionViewVySo20NSNotificationCenterC10FoundationE9PublisherVACyAhA15ModifiedContentVyAA6VStackVyAA05TupleD0VyAA03AnyD0VSg_010HomeEnergyB0020UtilityUsageAndRatesD0VSgtGGAA25_AppearanceActionModifierVGGGAA0D0HPyHC.44
+- get_witness_table 7SwiftUI6HStackVyAA9TupleViewVyAA6SpacerV_AA08ProgressE0VyAA05EmptyE0VAKGAGtGGAA0E0HPyHC.14
+- get_witness_table 7SwiftUI9TupleViewVyAA15ModifiedContentVyAEyAA4TextVAA23SafeAreaPaddingModifierVGAA027_EnvironmentBackgroundStyleK0VyAA0mN0VGGSg_AqEyAEyAA0D0PAAE04listN0yQrqd__AA04ListN0Rd__lFQOyAA0P0Vys5NeverOACyAA7ForEachVySay10Foundation4DateVGA2_04HomeB018ActivityLogSection33_8830C853C26C0CBC79367E773C2849B7LLVG_AA6IDViewVyA4_11SpinnerCellA6_LLVA0_4UUIDVGSgtGG_AA012InsetGroupedpN0VQo_AA010_AnimationK0VySDyA2_Say0V07HFEventVGGGGAA01_l10KeyWritingK0VyA24_0wX11CoordinatorCSgGGtGAaRHPyHC.7
+
+```

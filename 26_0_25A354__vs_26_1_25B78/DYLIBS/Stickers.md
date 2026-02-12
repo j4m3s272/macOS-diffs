@@ -1,0 +1,163 @@
+## Stickers
+
+> `/System/Library/PrivateFrameworks/Stickers.framework/Versions/A/Stickers`
+
+```diff
+
+-57.0.0.0.0
+-  __TEXT.__text: 0x772cc
+-  __TEXT.__auth_stubs: 0x1da0
+-  __TEXT.__objc_methlist: 0xb2c
+-  __TEXT.__const: 0x2cb8
+-  __TEXT.__cstring: 0x2733
+-  __TEXT.__constg_swiftt: 0x1b74
+-  __TEXT.__swift5_typeref: 0x1026
++62.1.500.0.0
++  __TEXT.__text: 0x7d4f8
++  __TEXT.__auth_stubs: 0x1e10
++  __TEXT.__objc_methlist: 0xb34
++  __TEXT.__const: 0x3b88
++  __TEXT.__cstring: 0x27f3
++  __TEXT.__constg_swiftt: 0x1d08
++  __TEXT.__swift5_typeref: 0x1262
+   __TEXT.__swift5_reflstr: 0xd78
+-  __TEXT.__swift5_fieldmd: 0x11f8
++  __TEXT.__swift5_fieldmd: 0x1368
+   __TEXT.__swift5_builtin: 0x78
+   __TEXT.__swift5_assocty: 0x190
+-  __TEXT.__swift5_proto: 0x1b4
+-  __TEXT.__swift5_types: 0x154
+-  __TEXT.__oslogstring: 0x1b6b
+-  __TEXT.__swift5_capture: 0x644
+-  __TEXT.__swift_as_entry: 0xb0
+-  __TEXT.__swift_as_ret: 0x84
++  __TEXT.__swift5_proto: 0x26c
++  __TEXT.__swift5_types: 0x180
++  __TEXT.__oslogstring: 0x1c3b
++  __TEXT.__swift5_capture: 0x680
++  __TEXT.__swift_as_entry: 0xc8
++  __TEXT.__swift_as_ret: 0x9c
+   __TEXT.__swift5_protos: 0x14
+   __TEXT.__swift5_mpenum: 0x10
+-  __TEXT.__unwind_info: 0x1cb0
+-  __TEXT.__eh_frame: 0x3ab8
++  __TEXT.__unwind_info: 0x1eb0
++  __TEXT.__eh_frame: 0x3ec0
+   __TEXT.__objc_classname: 0x87
+-  __TEXT.__objc_methname: 0x14c9
++  __TEXT.__objc_methname: 0x14ec
+   __TEXT.__objc_methtype: 0x231
+-  __DATA_CONST.__got: 0x568
++  __DATA_CONST.__got: 0x588
+   __DATA_CONST.__const: 0x520
+   __DATA_CONST.__objc_classlist: 0x160
+   __DATA_CONST.__objc_protolist: 0xa0
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x820
++  __DATA_CONST.__objc_selrefs: 0x828
+   __DATA_CONST.__objc_protorefs: 0x58
+-  __AUTH_CONST.__auth_got: 0xed0
+-  __AUTH_CONST.__auth_ptr: 0x580
+-  __AUTH_CONST.__const: 0x23b8
++  __AUTH_CONST.__auth_got: 0xf08
++  __AUTH_CONST.__auth_ptr: 0x588
++  __AUTH_CONST.__const: 0x2858
+   __AUTH_CONST.__objc_const: 0x2c58
+   __AUTH.__objc_data: 0x158
+   __AUTH.__data: 0x758
+-  __DATA.__data: 0xde8
+-  __DATA.__bss: 0x23e0
++  __DATA.__data: 0x10c0
++  __DATA.__bss: 0x3a60
+   __DATA.__common: 0xf8
+   __DATA_DIRTY.__objc_data: 0x15a0
+-  __DATA_DIRTY.__data: 0x1ac0
+-  __DATA_DIRTY.__bss: 0xf80
++  __DATA_DIRTY.__data: 0x19c0
++  __DATA_DIRTY.__bss: 0x1000
+   __DATA_DIRTY.__common: 0x138
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+   - /System/Library/Frameworks/CoreData.framework/Versions/A/CoreData
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 010BC9A5-E401-3FB3-8742-998D831663E7
+-  Functions: 2357
+-  Symbols:   999
++  UUID: EB7B5A84-54FB-3662-8C70-52284E0081D4
++  Functions: 2522
++  Symbols:   1057
+   CStrings:  0
+ 
+Symbols:
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ _associated conformance 8Stickers14ImageGlyphTypeO10CodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOSHAASQ
++ _associated conformance 8Stickers14ImageGlyphTypeO10CodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8Stickers14ImageGlyphTypeO10CodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8Stickers14ImageGlyphTypeO15EmojiCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8Stickers14ImageGlyphTypeO15EmojiCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8Stickers14ImageGlyphTypeO17StickerCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8Stickers14ImageGlyphTypeO17StickerCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8Stickers14ImageGlyphTypeO17UnknownCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8Stickers14ImageGlyphTypeO17UnknownCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8Stickers14ImageGlyphTypeO19CharacterCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8Stickers14ImageGlyphTypeO19CharacterCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8Stickers14ImageGlyphTypeOSHAASQ
++ _associated conformance 8Stickers20RecencyRecordWrapperO10CodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOSHAASQ
++ _associated conformance 8Stickers20RecencyRecordWrapperO10CodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8Stickers20RecencyRecordWrapperO10CodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8Stickers20RecencyRecordWrapperO15EmojiCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOSHAASQ
++ _associated conformance 8Stickers20RecencyRecordWrapperO15EmojiCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8Stickers20RecencyRecordWrapperO15EmojiCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8Stickers20RecencyRecordWrapperO17StickerCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOSHAASQ
++ _associated conformance 8Stickers20RecencyRecordWrapperO17StickerCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8Stickers20RecencyRecordWrapperO17StickerCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8Stickers20RecencyRecordWrapperO17UnknownCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8Stickers20RecencyRecordWrapperO17UnknownCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8Stickers20RecencyRecordWrapperO19CharacterCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOSHAASQ
++ _associated conformance 8Stickers20RecencyRecordWrapperO19CharacterCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8Stickers20RecencyRecordWrapperO19CharacterCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLOs0F3KeyAAs28CustomDebugStringConvertible
++ _symbolic _____ 8Stickers14ImageGlyphTypeO
++ _symbolic _____ 8Stickers14ImageGlyphTypeO10CodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____ 8Stickers14ImageGlyphTypeO15EmojiCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____ 8Stickers14ImageGlyphTypeO17StickerCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____ 8Stickers14ImageGlyphTypeO17UnknownCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____ 8Stickers14ImageGlyphTypeO19CharacterCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____ 8Stickers20RecencyRecordWrapperO10CodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____ 8Stickers20RecencyRecordWrapperO15EmojiCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____ 8Stickers20RecencyRecordWrapperO17StickerCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____ 8Stickers20RecencyRecordWrapperO17UnknownCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____ 8Stickers20RecencyRecordWrapperO19CharacterCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s10ArraySliceV 8Stickers20RecencyRecordWrapperO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8Stickers14ImageGlyphTypeO10CodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8Stickers14ImageGlyphTypeO15EmojiCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8Stickers14ImageGlyphTypeO17StickerCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8Stickers14ImageGlyphTypeO17UnknownCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8Stickers14ImageGlyphTypeO19CharacterCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8Stickers20RecencyRecordWrapperO10CodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8Stickers20RecencyRecordWrapperO15EmojiCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8Stickers20RecencyRecordWrapperO17StickerCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8Stickers20RecencyRecordWrapperO17UnknownCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8Stickers20RecencyRecordWrapperO19CharacterCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8Stickers14ImageGlyphTypeO10CodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8Stickers14ImageGlyphTypeO15EmojiCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8Stickers14ImageGlyphTypeO17StickerCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8Stickers14ImageGlyphTypeO17UnknownCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8Stickers14ImageGlyphTypeO19CharacterCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8Stickers20RecencyRecordWrapperO10CodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8Stickers20RecencyRecordWrapperO15EmojiCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8Stickers20RecencyRecordWrapperO17StickerCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8Stickers20RecencyRecordWrapperO17UnknownCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8Stickers20RecencyRecordWrapperO19CharacterCodingKeys33_F0A04A2AB67204C8A97CE5F54FA07C4ALLO
++ _symbolic ypXmT______t s13DecodingErrorO7ContextV
++ objectdestroy.12Tm
++ objectdestroy.33Tm
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- _symbolic Say_____G 8Stickers20RecencyRecordWrapperO
+- objectdestroy.10Tm
+- objectdestroy.31Tm
+
+```

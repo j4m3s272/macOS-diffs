@@ -1,0 +1,63 @@
+## GroupActivities
+
+> `/System/Library/Frameworks/GroupActivities.framework/Versions/A/GroupActivities`
+
+```diff
+
+-267.200.31.0.0
+-  __TEXT.__text: 0x189ee4
++267.300.11.0.0
++  __TEXT.__text: 0x189d90
+   __TEXT.__auth_stubs: 0x37f0
+   __TEXT.__objc_methlist: 0x5f8
+   __TEXT.__const: 0xe87c
+
+   __TEXT.__swift_as_entry: 0x388
+   __TEXT.__swift_as_ret: 0x404
+   __TEXT.__swift5_mpenum: 0x5c
+-  __TEXT.__unwind_info: 0x6238
+-  __TEXT.__eh_frame: 0xb614
++  __TEXT.__unwind_info: 0x6220
++  __TEXT.__eh_frame: 0xb61c
+   __TEXT.__objc_classname: 0x9a
+   __TEXT.__objc_methname: 0x1647
+   __TEXT.__objc_methtype: 0x2c4
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 7F1E5701-EC62-3007-8BB6-1005CF636E7A
+-  Functions: 8614
+-  Symbols:   19996
++  UUID: A29FE06A-7F84-3DE9-B2E6-11E9B4014CC3
++  Functions: 8606
++  Symbols:   19988
+   CStrings:  0
+ 
+Symbols:
++ _$s15GroupActivities08PresenceA23SessionProviderObserverC4joinyyYaKFyyYaKcfU1_TQ4_
++ _$s15GroupActivities08PresenceA23SessionProviderObserverC4joinyyYaKFyyYaKcfU1_TY5_
++ _$s15GroupActivities0A23SessionProviderObserverC5startyyFyyYaKcfU_TQ4_
++ _$s15GroupActivities0A23SessionProviderObserverC5startyyFyyYaKcfU_TQ7_
++ _$s15GroupActivities0A23SessionProviderObserverC5startyyFyyYaKcfU_TY5_
++ _$s15GroupActivities0A23SessionProviderObserverC5startyyFyyYaKcfU_TY8_
++ _$s15GroupActivities18_PublisherElementsV8IteratorV4next6OutputQzSgyYaFAIyYaXEfU0_7Combine03AnyC0VySayAA0A14SessionJournalC10AttachmentVGs5NeverOG_TG5TQ1_
++ _$s15GroupActivities18_PublisherElementsV8IteratorV4next6OutputQzSgyYaFAIyYaXEfU0_7Combine03AnyC0VySayAA0A24SessionAttachmentManagerC0K0VGs5NeverOG_TG5TQ1_
+- _$s15GroupActivities010BackgroundA14SessionManagerC6clientAC14CopresenceCore0cdE14ClientProtocol_p_tcfcyyYacfU_TY5_
+- _$s15GroupActivities08PresenceA23SessionProviderObserverC4joinyyYaKFyyYaKcfU1_TQ5_
+- _$s15GroupActivities08PresenceA23SessionProviderObserverC4joinyyYaKFyyYaKcfU1_TY4_
+- _$s15GroupActivities08PresenceA23SessionProviderObserverC4joinyyYaKFyyYaKcfU1_TY7_
+- _$s15GroupActivities0A23SessionProviderObserverC5startyyFyyYaKcfU_TQ5_
+- _$s15GroupActivities0A23SessionProviderObserverC5startyyFyyYaKcfU_TQ8_
+- _$s15GroupActivities0A23SessionProviderObserverC5startyyFyyYaKcfU_TY10_
+- _$s15GroupActivities0A23SessionProviderObserverC5startyyFyyYaKcfU_TY4_
+- _$s15GroupActivities0A23SessionProviderObserverC5startyyFyyYaKcfU_TY7_
+- _$s15GroupActivities11LinkManagerC26fetchAttachmentLedgerTopicAA0fgH0CyYaKFAFyYaKcfU_TY4_
+- _$s15GroupActivities18_PublisherElementsV8IteratorV4next6OutputQzSgyYaFAIyYaXEfU0_7Combine03AnyC0VySayAA0A14SessionJournalC10AttachmentVGs5NeverOG_TG5TQ2_
+- _$s15GroupActivities18_PublisherElementsV8IteratorV4next6OutputQzSgyYaFAIyYaXEfU0_7Combine03AnyC0VySayAA0A14SessionJournalC10AttachmentVGs5NeverOG_TG5TY1_
+- _$s15GroupActivities18_PublisherElementsV8IteratorV4next6OutputQzSgyYaFAIyYaXEfU0_7Combine03AnyC0VySayAA0A24SessionAttachmentManagerC0K0VGs5NeverOG_TG5TQ2_
+- _$s15GroupActivities18_PublisherElementsV8IteratorV4next6OutputQzSgyYaFAIyYaXEfU0_7Combine03AnyC0VySayAA0A24SessionAttachmentManagerC0K0VGs5NeverOG_TG5TY1_
+- _$s15GroupActivities21AttachmentLedgerTopicC05fetchE08function4lineAA06PlugincdE8Provider_pSS_SitYaKFScTyAaG_ps5Error_pGyXEfU_AaG_pyYaKcfU_TY4_
+- _$s15GroupActivities22SystemCoordinatorTableC06systemD03forAA0cD0CSgAA0cD14ClientProvider_p_tYaFyyYacfU0_TY5_
+
+```

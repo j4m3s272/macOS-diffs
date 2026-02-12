@@ -1,0 +1,584 @@
+## MapsUI
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/MapsUI.framework/Versions/A/MapsUI`
+
+```diff
+
+-241.21.8.4.25
+-  __TEXT.__text: 0x2275b4
++241.22.10.2.5
++  __TEXT.__text: 0x227744
+   __TEXT.__auth_stubs: 0x2b50
+-  __TEXT.__objc_methlist: 0x161fc
++  __TEXT.__objc_methlist: 0x1628c
+   __TEXT.__const: 0x128c0
+   __TEXT.__swift5_typeref: 0x4e9a
+   __TEXT.__swift5_fieldmd: 0x568c
+
+   __TEXT.__swift5_protos: 0x50
+   __TEXT.__swift5_proto: 0xea4
+   __TEXT.__swift5_types: 0x614
+-  __TEXT.__cstring: 0x1b778
++  __TEXT.__cstring: 0x1b78a
+   __TEXT.__swift5_builtin: 0x280
+   __TEXT.__swift5_assocty: 0x768
+   __TEXT.__swift5_capture: 0xefc
+
+   __TEXT.__swift_as_ret: 0x34
+   __TEXT.__gcc_except_tab: 0x23b8
+   __TEXT.__ustring: 0x9c
+-  __TEXT.__unwind_info: 0x8b10
++  __TEXT.__unwind_info: 0x8b08
+   __TEXT.__eh_frame: 0x3f40
+   __TEXT.__objc_classname: 0x39fd
+-  __TEXT.__objc_methname: 0x30388
+-  __TEXT.__objc_methtype: 0xb0be
+-  __TEXT.__objc_stubs: 0x1f780
+-  __DATA_CONST.__got: 0x1660
++  __TEXT.__objc_methname: 0x30482
++  __TEXT.__objc_methtype: 0xb0f8
++  __TEXT.__objc_stubs: 0x1f820
++  __DATA_CONST.__got: 0x1658
+   __DATA_CONST.__const: 0x4270
+   __DATA_CONST.__objc_classlist: 0xe20
+   __DATA_CONST.__objc_catlist: 0x110
+   __DATA_CONST.__objc_protolist: 0x7c8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0xa838
++  __DATA_CONST.__objc_selrefs: 0xa868
+   __DATA_CONST.__objc_protorefs: 0x240
+   __DATA_CONST.__objc_superrefs: 0x748
+   __DATA_CONST.__objc_arraydata: 0x178
+   __AUTH_CONST.__auth_got: 0x15b8
+   __AUTH_CONST.__auth_ptr: 0x928
+   __AUTH_CONST.__const: 0x78c0
+-  __AUTH_CONST.__cfstring: 0x15480
+-  __AUTH_CONST.__objc_const: 0x2def8
++  __AUTH_CONST.__cfstring: 0x154a0
++  __AUTH_CONST.__objc_const: 0x2df70
+   __AUTH_CONST.__objc_intobj: 0x8b8
+   __AUTH_CONST.__objc_floatobj: 0x50
+   __AUTH_CONST.__objc_arrayobj: 0x198
+
+   __AUTH_CONST.__objc_dictobj: 0x28
+   __AUTH.__objc_data: 0x7ed0
+   __AUTH.__data: 0x1b58
+-  __DATA.__objc_ivar: 0x1664
++  __DATA.__objc_ivar: 0x166c
+   __DATA.__data: 0x70e8
+   __DATA.__bss: 0x16058
+   __DATA.__common: 0xad0
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: E030EF3C-4AD1-38FF-8DCD-84E2251186E8
+-  Functions: 14096
+-  Symbols:   18962
++  UUID: FA1DA12B-E6F4-3FA2-8E59-3234D5EA143C
++  Functions: 14099
++  Symbols:   18975
+   CStrings:  0
+ 
+Symbols:
++ -[MUPlaceEnrichmentSectionController didTapContextMenuButton]
++ -[MUPlaceEnrichmentSectionController didTapShowcase]
++ -[MURatingsAndReviewsSectionController _performInstrumentationForScrollLeft]
++ -[MURatingsAndReviewsSectionController _performInstrumentationForScrollRight]
++ -[MURatingsAndReviewsSectionController scrollViewWillBeginDragging:]
++ -[MURatingsAndReviewsSectionController scrollViewWillEndDragging:withVelocity:targetContentOffset:]
++ -[MURouteActivityDataProviderConfiguration initWithSourceMapItem:waypointMapItems:destinationMapItem:route:]
++ -[MURouteActivityDataProviderConfiguration setWaypointMapItems:]
++ -[MURouteActivityDataProviderConfiguration waypointMapItems]
++ GCC_except_table1083
++ GCC_except_table1109
++ GCC_except_table1164
++ GCC_except_table1237
++ GCC_except_table1296
++ GCC_except_table1353
++ GCC_except_table1354
++ GCC_except_table136
++ GCC_except_table1413
++ GCC_except_table1414
++ GCC_except_table1426
++ GCC_except_table1520
++ GCC_except_table1529
++ GCC_except_table1546
++ GCC_except_table157
++ GCC_except_table163
++ GCC_except_table1688
++ GCC_except_table1702
++ GCC_except_table1738
++ GCC_except_table1835
++ GCC_except_table1882
++ GCC_except_table1971
++ GCC_except_table1973
++ GCC_except_table200
++ GCC_except_table2005
++ GCC_except_table2010
++ GCC_except_table2013
++ GCC_except_table2018
++ GCC_except_table2044
++ GCC_except_table2046
++ GCC_except_table2049
++ GCC_except_table2076
++ GCC_except_table2088
++ GCC_except_table2131
++ GCC_except_table2138
++ GCC_except_table2213
++ GCC_except_table2228
++ GCC_except_table2236
++ GCC_except_table2239
++ GCC_except_table2285
++ GCC_except_table2291
++ GCC_except_table2320
++ GCC_except_table2367
++ GCC_except_table2413
++ GCC_except_table2416
++ GCC_except_table2448
++ GCC_except_table2475
++ GCC_except_table2476
++ GCC_except_table2479
++ GCC_except_table2515
++ GCC_except_table264
++ GCC_except_table2711
++ GCC_except_table2733
++ GCC_except_table274
++ GCC_except_table2745
++ GCC_except_table282
++ GCC_except_table2820
++ GCC_except_table2838
++ GCC_except_table285
++ GCC_except_table2864
++ GCC_except_table2917
++ GCC_except_table2924
++ GCC_except_table2934
++ GCC_except_table308
++ GCC_except_table310
++ GCC_except_table3141
++ GCC_except_table3171
++ GCC_except_table3189
++ GCC_except_table3197
++ GCC_except_table3228
++ GCC_except_table328
++ GCC_except_table3285
++ GCC_except_table335
++ GCC_except_table340
++ GCC_except_table3409
++ GCC_except_table3498
++ GCC_except_table3548
++ GCC_except_table362
++ GCC_except_table3703
++ GCC_except_table3779
++ GCC_except_table3808
++ GCC_except_table3816
++ GCC_except_table3820
++ GCC_except_table3823
++ GCC_except_table3824
++ GCC_except_table3848
++ GCC_except_table3927
++ GCC_except_table396
++ GCC_except_table3968
++ GCC_except_table397
++ GCC_except_table405
++ GCC_except_table407
++ GCC_except_table4103
++ GCC_except_table4115
++ GCC_except_table415
++ GCC_except_table417
++ GCC_except_table4215
++ GCC_except_table4227
++ GCC_except_table4279
++ GCC_except_table429
++ GCC_except_table4372
++ GCC_except_table4435
++ GCC_except_table4493
++ GCC_except_table4524
++ GCC_except_table4528
++ GCC_except_table456
++ GCC_except_table4605
++ GCC_except_table4631
++ GCC_except_table464
++ GCC_except_table466
++ GCC_except_table467
++ GCC_except_table4677
++ GCC_except_table4685
++ GCC_except_table4689
++ GCC_except_table4699
++ GCC_except_table4702
++ GCC_except_table4705
++ GCC_except_table4710
++ GCC_except_table4754
++ GCC_except_table4779
++ GCC_except_table485
++ GCC_except_table490
++ GCC_except_table4952
++ GCC_except_table5042
++ GCC_except_table5048
++ GCC_except_table5059
++ GCC_except_table5095
++ GCC_except_table5101
++ GCC_except_table522
++ GCC_except_table524
++ GCC_except_table527
++ GCC_except_table5497
++ GCC_except_table553
++ GCC_except_table5550
++ GCC_except_table5554
++ GCC_except_table5577
++ GCC_except_table560
++ GCC_except_table645
++ GCC_except_table653
++ GCC_except_table669
++ GCC_except_table710
++ GCC_except_table712
++ GCC_except_table722
++ GCC_except_table725
++ GCC_except_table770
++ GCC_except_table777
++ GCC_except_table866
++ GCC_except_table867
++ GCC_except_table88
++ MUGetMUWebContentLog.22536
++ MUGetMUWebContentLog.log.22540
++ MUGetMUWebContentLog.log.24014
++ MUGetMUWebContentLog.onceToken.22538
++ MUGetMUWebContentLog.onceToken.24012
++ OBJC_IVAR_$_MURatingsAndReviewsSectionController._beginAnalyticsContentOffsetX
++ OBJC_IVAR_$_MURouteActivityDataProviderConfiguration._waypointMapItems
++ __Block_byref_object_copy_.10246
++ __Block_byref_object_copy_.12501
++ __Block_byref_object_copy_.12637
++ __Block_byref_object_copy_.16377
++ __Block_byref_object_copy_.18455
++ __Block_byref_object_copy_.5523
++ __Block_byref_object_copy_.8781
++ __Block_byref_object_copy_.9298
++ __Block_byref_object_dispose_.10247
++ __Block_byref_object_dispose_.12502
++ __Block_byref_object_dispose_.12638
++ __Block_byref_object_dispose_.16378
++ __Block_byref_object_dispose_.18456
++ __Block_byref_object_dispose_.5524
++ __Block_byref_object_dispose_.8782
++ __Block_byref_object_dispose_.9299
++ __MUGetMUWebContentLog_block_invoke.22543
++ __MUGetMUWebContentLog_block_invoke.24018
++ __block_literal_global.10242
++ __block_literal_global.104.22991
++ __block_literal_global.10441
++ __block_literal_global.10863
++ __block_literal_global.11492
++ __block_literal_global.11514
++ __block_literal_global.12.22915
++ __block_literal_global.12001
++ __block_literal_global.12680
++ __block_literal_global.12757
++ __block_literal_global.13266
++ __block_literal_global.136.12790
++ __block_literal_global.13780
++ __block_literal_global.14576
++ __block_literal_global.150.23031
++ __block_literal_global.152
++ __block_literal_global.15830
++ __block_literal_global.16429
++ __block_literal_global.16507
++ __block_literal_global.16722
++ __block_literal_global.17024
++ __block_literal_global.17698
++ __block_literal_global.18430
++ __block_literal_global.1889
++ __block_literal_global.18948
++ __block_literal_global.1981
++ __block_literal_global.19890
++ __block_literal_global.20193
++ __block_literal_global.20854
++ __block_literal_global.21435
++ __block_literal_global.2155
++ __block_literal_global.22132
++ __block_literal_global.22572
++ __block_literal_global.22744
++ __block_literal_global.22832
++ __block_literal_global.22907
++ __block_literal_global.23.22926
++ __block_literal_global.23642
++ __block_literal_global.23947
++ __block_literal_global.24013
++ __block_literal_global.24025
++ __block_literal_global.2417
++ __block_literal_global.24907
++ __block_literal_global.259
++ __block_literal_global.301.22539
++ __block_literal_global.309.23122
++ __block_literal_global.3565
++ __block_literal_global.42.22945
++ __block_literal_global.4371
++ __block_literal_global.445
++ __block_literal_global.52.11491
++ __block_literal_global.5298
++ __block_literal_global.54.22955
++ __block_literal_global.5473
++ __block_literal_global.5537
++ __block_literal_global.5745
++ __block_literal_global.592
++ __block_literal_global.64.23951
++ __block_literal_global.6495
++ __block_literal_global.686
++ __block_literal_global.7316
++ __block_literal_global.7646
++ __block_literal_global.7975
++ __block_literal_global.8789
++ __block_literal_global.9662
++ __block_literal_global.9989
++ _objc_msgSend$URLForDirectionsToMapItems:transport:
++ _objc_msgSend$_performInstrumentationForScrollLeft
++ _objc_msgSend$_performInstrumentationForScrollRight
++ _objc_msgSend$didTapContextMenuButton
++ _objc_msgSend$didTapShowcase
++ _objc_msgSend$waypointMapItems
++ sharedInstance.onceToken.19889
+- -[MURouteActivityDataProviderConfiguration initWithSourceMapItem:destinationMapItem:route:]
+- GCC_except_table1079
+- GCC_except_table1105
+- GCC_except_table1160
+- GCC_except_table1233
+- GCC_except_table1292
+- GCC_except_table132
+- GCC_except_table1349
+- GCC_except_table1350
+- GCC_except_table1409
+- GCC_except_table1410
+- GCC_except_table1422
+- GCC_except_table1516
+- GCC_except_table1525
+- GCC_except_table153
+- GCC_except_table1542
+- GCC_except_table159
+- GCC_except_table1684
+- GCC_except_table1698
+- GCC_except_table1734
+- GCC_except_table1831
+- GCC_except_table1878
+- GCC_except_table192
+- GCC_except_table1965
+- GCC_except_table1967
+- GCC_except_table2001
+- GCC_except_table2006
+- GCC_except_table2009
+- GCC_except_table2014
+- GCC_except_table2040
+- GCC_except_table2042
+- GCC_except_table2045
+- GCC_except_table2072
+- GCC_except_table2084
+- GCC_except_table2127
+- GCC_except_table2134
+- GCC_except_table2209
+- GCC_except_table2224
+- GCC_except_table2232
+- GCC_except_table2235
+- GCC_except_table2277
+- GCC_except_table2287
+- GCC_except_table2316
+- GCC_except_table2363
+- GCC_except_table2409
+- GCC_except_table2412
+- GCC_except_table2442
+- GCC_except_table2469
+- GCC_except_table2470
+- GCC_except_table2473
+- GCC_except_table2509
+- GCC_except_table260
+- GCC_except_table270
+- GCC_except_table2705
+- GCC_except_table2727
+- GCC_except_table2739
+- GCC_except_table278
+- GCC_except_table281
+- GCC_except_table2814
+- GCC_except_table2832
+- GCC_except_table2858
+- GCC_except_table2911
+- GCC_except_table2918
+- GCC_except_table2928
+- GCC_except_table304
+- GCC_except_table306
+- GCC_except_table3135
+- GCC_except_table3165
+- GCC_except_table3183
+- GCC_except_table3185
+- GCC_except_table3216
+- GCC_except_table324
+- GCC_except_table3279
+- GCC_except_table331
+- GCC_except_table336
+- GCC_except_table3403
+- GCC_except_table3492
+- GCC_except_table3542
+- GCC_except_table358
+- GCC_except_table3697
+- GCC_except_table3773
+- GCC_except_table3802
+- GCC_except_table3810
+- GCC_except_table3814
+- GCC_except_table3817
+- GCC_except_table3818
+- GCC_except_table3842
+- GCC_except_table392
+- GCC_except_table3921
+- GCC_except_table393
+- GCC_except_table3962
+- GCC_except_table401
+- GCC_except_table403
+- GCC_except_table409
+- GCC_except_table4097
+- GCC_except_table4109
+- GCC_except_table411
+- GCC_except_table4209
+- GCC_except_table4221
+- GCC_except_table425
+- GCC_except_table4273
+- GCC_except_table4366
+- GCC_except_table4429
+- GCC_except_table4486
+- GCC_except_table4517
+- GCC_except_table452
+- GCC_except_table4521
+- GCC_except_table4598
+- GCC_except_table460
+- GCC_except_table462
+- GCC_except_table4624
+- GCC_except_table463
+- GCC_except_table4670
+- GCC_except_table4678
+- GCC_except_table4682
+- GCC_except_table4688
+- GCC_except_table4692
+- GCC_except_table4698
+- GCC_except_table4703
+- GCC_except_table4747
+- GCC_except_table4772
+- GCC_except_table481
+- GCC_except_table486
+- GCC_except_table4945
+- GCC_except_table5035
+- GCC_except_table5041
+- GCC_except_table5052
+- GCC_except_table5088
+- GCC_except_table5094
+- GCC_except_table518
+- GCC_except_table520
+- GCC_except_table523
+- GCC_except_table545
+- GCC_except_table5490
+- GCC_except_table5543
+- GCC_except_table5547
+- GCC_except_table556
+- GCC_except_table5570
+- GCC_except_table641
+- GCC_except_table649
+- GCC_except_table665
+- GCC_except_table706
+- GCC_except_table708
+- GCC_except_table718
+- GCC_except_table721
+- GCC_except_table766
+- GCC_except_table773
+- GCC_except_table84
+- GCC_except_table859
+- GCC_except_table862
+- MUGetMUWebContentLog.22507
+- MUGetMUWebContentLog.log.22510
+- MUGetMUWebContentLog.log.23988
+- MUGetMUWebContentLog.onceToken.22509
+- MUGetMUWebContentLog.onceToken.23986
+- _OBJC_CLASS_$_GEOAPWebPortal
+- __Block_byref_object_copy_.10230
+- __Block_byref_object_copy_.12485
+- __Block_byref_object_copy_.12621
+- __Block_byref_object_copy_.16362
+- __Block_byref_object_copy_.18436
+- __Block_byref_object_copy_.5515
+- __Block_byref_object_copy_.8769
+- __Block_byref_object_copy_.9281
+- __Block_byref_object_dispose_.10231
+- __Block_byref_object_dispose_.12486
+- __Block_byref_object_dispose_.12622
+- __Block_byref_object_dispose_.16363
+- __Block_byref_object_dispose_.18437
+- __Block_byref_object_dispose_.5516
+- __Block_byref_object_dispose_.8770
+- __Block_byref_object_dispose_.9282
+- __MUGetMUWebContentLog_block_invoke.22512
+- __MUGetMUWebContentLog_block_invoke.23992
+- ___42-[MURouteActivityDataProvider activityURL]_block_invoke
+- __block_literal_global.10226
+- __block_literal_global.104.22961
+- __block_literal_global.10425
+- __block_literal_global.10849
+- __block_literal_global.11476
+- __block_literal_global.11498
+- __block_literal_global.11985
+- __block_literal_global.12.22885
+- __block_literal_global.12664
+- __block_literal_global.12741
+- __block_literal_global.13250
+- __block_literal_global.136.12774
+- __block_literal_global.13764
+- __block_literal_global.14555
+- __block_literal_global.150.23001
+- __block_literal_global.157
+- __block_literal_global.15815
+- __block_literal_global.16414
+- __block_literal_global.16492
+- __block_literal_global.16707
+- __block_literal_global.17008
+- __block_literal_global.17682
+- __block_literal_global.18411
+- __block_literal_global.1888
+- __block_literal_global.18929
+- __block_literal_global.1982
+- __block_literal_global.19864
+- __block_literal_global.20166
+- __block_literal_global.20827
+- __block_literal_global.21409
+- __block_literal_global.2157
+- __block_literal_global.22104
+- __block_literal_global.22541
+- __block_literal_global.22714
+- __block_literal_global.22802
+- __block_literal_global.22877
+- __block_literal_global.23.22896
+- __block_literal_global.23616
+- __block_literal_global.23921
+- __block_literal_global.23987
+- __block_literal_global.23999
+- __block_literal_global.2416
+- __block_literal_global.24880
+- __block_literal_global.265
+- __block_literal_global.296
+- __block_literal_global.315
+- __block_literal_global.3564
+- __block_literal_global.42.22915
+- __block_literal_global.4367
+- __block_literal_global.448
+- __block_literal_global.52.11475
+- __block_literal_global.5290
+- __block_literal_global.54.22925
+- __block_literal_global.5465
+- __block_literal_global.5529
+- __block_literal_global.5739
+- __block_literal_global.588
+- __block_literal_global.64.23925
+- __block_literal_global.6483
+- __block_literal_global.669
+- __block_literal_global.7303
+- __block_literal_global.7635
+- __block_literal_global.7963
+- __block_literal_global.8777
+- __block_literal_global.9646
+- __block_literal_global.9973
+- _objc_msgSend$URLForDirectionsFrom:to:transport:
+- sharedInstance.onceToken.19863
+
+```

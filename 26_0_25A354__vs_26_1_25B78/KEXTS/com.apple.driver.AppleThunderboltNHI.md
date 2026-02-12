@@ -1,0 +1,116 @@
+## com.apple.driver.AppleThunderboltNHI
+
+> `com.apple.driver.AppleThunderboltNHI`
+
+```diff
+
+-817.0.0.0.0
++817.40.2.0.0
+   __TEXT.__const: 0x28a18
+-  __TEXT.__cstring: 0xab46
+-  __TEXT.__os_log: 0x6e76
+-  __TEXT_EXEC.__text: 0x398a4
++  __TEXT.__cstring: 0xb3c2
++  __TEXT.__os_log: 0x70ad
++  __TEXT_EXEC.__text: 0x3b09c
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0x280
+   __DATA.__common: 0x450
+-  __DATA_CONST.__auth_got: 0x3b0
+-  __DATA_CONST.__got: 0x130
++  __DATA_CONST.__auth_got: 0x3d8
++  __DATA_CONST.__got: 0x138
+   __DATA_CONST.__mod_init_func: 0xd8
+   __DATA_CONST.__mod_term_func: 0xd8
+-  __DATA_CONST.__const: 0xa888
++  __DATA_CONST.__const: 0xa9b8
+   __DATA_CONST.__kalloc_type: 0x6c0
+   __DATA_CONST.__kalloc_var: 0x460
+-  UUID: DA3E6545-F6FF-3D2F-970C-EE478CCE8FFF
+-  Functions: 901
+-  Symbols:   2003
++  UUID: C1A23708-D562-3A39-BACE-13BFEC87738D
++  Functions: 922
++  Symbols:   2062
+   CStrings:  0
+ 
+Symbols:
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.1
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.10
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.11
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.12
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.13
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.14
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.15
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.16
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.2
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.3
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.4
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.5
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.6
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.7
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.8
++ _ZN30AppleThunderboltHALGenericACIO17initializeMappersEv.cold.9
++ _ZN30AppleThunderboltHALGenericACIO19copyMapperForRXRingEt.cold.1
++ _ZN30AppleThunderboltHALGenericACIO19copyMapperForRXRingEt.cold.2
++ _ZN30AppleThunderboltHALGenericACIO19copyMapperForRXRingEt.cold.3
++ _ZN30AppleThunderboltHALGenericACIO19copyMapperForTXRingEt.cold.1
++ _ZN30AppleThunderboltHALGenericACIO19copyMapperForTXRingEt.cold.2
++ _ZN30AppleThunderboltHALGenericACIO19copyMapperForTXRingEt.cold.3
++ _ZN30AppleThunderboltHALGenericACIO8finalizeEj.cold.1
++ _ZN30AppleThunderboltHALGenericACIO8finalizeEj.cold.2
++ _ZN30AppleThunderboltHALGenericACIO8finalizeEj.cold.3
++ _ZNK30AppleThunderboltHALGenericACIO24determineSIDPartitioningEPK9IOService.cold.1
++ _ZNK30AppleThunderboltHALGenericACIO24determineSIDPartitioningEPK9IOService.cold.2
++ _ZNK30AppleThunderboltHALGenericACIO24determineSIDPartitioningEPK9IOService.cold.3
++ __ZN14IODeviceMemory12withSubRangeEPS_yy
++ __ZN24IOThunderboltMultiMapper6createEv
++ __ZN24IOThunderboltMultiMapper9addMapperEP8IOMapper
++ __ZN26AppleThunderboltGenericHAL19copyMapperForRXRingEt
++ __ZN26AppleThunderboltGenericHAL19copyMapperForTXRingEt
++ __ZN27IOThunderboltNHIReceiveRing16copyDeviceMemoryEv
++ __ZN27IOThunderboltNHIReceiveRing20copyDescriptorMemoryEv
++ __ZN28IOThunderboltNHITransmitRing16copyDeviceMemoryEv
++ __ZN28IOThunderboltNHITransmitRing20copyDescriptorMemoryEv
++ __ZN30AppleThunderboltHALGenericACIO17initializeMappersEv
++ __ZN30AppleThunderboltHALGenericACIO19copyMapperForRXRingEt
++ __ZN30AppleThunderboltHALGenericACIO19copyMapperForTXRingEt
++ __ZN30AppleThunderboltHALGenericACIO25copyBackwardsCompatMapperEv
++ __ZN30AppleThunderboltHALGenericACIO26createDeviceMemoryForRangeEjmm
++ __ZN41AppleThunderboltNHIReceiveRingGenericACIO16copyDeviceMemoryEv
++ __ZN41AppleThunderboltNHIReceiveRingGenericACIO20copyDescriptorMemoryEv
++ __ZN42AppleThunderboltNHITransmitRingGenericACIO16copyDeviceMemoryEv
++ __ZN42AppleThunderboltNHITransmitRingGenericACIO20copyDescriptorMemoryEv
++ __ZN8IOMapper28copyMapperForDeviceWithIndexEP9IOServicej
++ __ZN8IOMapper9metaClassE
++ __ZN9os_detail21panic_trapping_policy4trapEPKc
++ __ZNK11OSMetaClass12getClassNameEv
++ __ZNK30AppleThunderboltHALGenericACIO24determineSIDPartitioningEPK9IOService
++ __ZNK30AppleThunderboltNHIReceiveRing10copyMapperEv
++ __ZNK31AppleThunderboltNHITransmitRing10copyMapperEv
++ __ZZN30AppleThunderboltHALGenericACIO17initializeMappersEvE11_os_log_fmt
++ __ZZN30AppleThunderboltHALGenericACIO17initializeMappersEvE11_os_log_fmt_0
++ __ZZN30AppleThunderboltHALGenericACIO26createDeviceMemoryForRangeEjmmE11_os_log_fmt
++ __ZZN30AppleThunderboltHALGenericACIO26createDeviceMemoryForRangeEjmmE11_os_log_fmt_0
++ __ZZN30AppleThunderboltNHIReceiveRing11unconfigureEvE11_os_log_fmt
++ __ZZN30AppleThunderboltNHIReceiveRing19createDoubleBuffersEvE20kalloc_type_view_453
++ __ZZN30AppleThunderboltNHIReceiveRing4stopEvE20kalloc_type_view_537
++ __ZZN30AppleThunderboltNHIReceiveRing4stopEvE20kalloc_type_view_555
++ __ZZN30AppleThunderboltNHIReceiveRing5startEvE20kalloc_type_view_381
++ __ZZN31AppleThunderboltNHITransmitRing19createDoubleBuffersEvE20kalloc_type_view_438
++ __ZZN31AppleThunderboltNHITransmitRing4stopEvE20kalloc_type_view_536
++ __ZZN31AppleThunderboltNHITransmitRing4stopEvE20kalloc_type_view_554
++ __ZZN31AppleThunderboltNHITransmitRing5startEvE20kalloc_type_view_343
++ __ZZN38AppleThunderboltNHITransmitRingManager22deallocateTransmitRingEP28IOThunderboltNHITransmitRingE11_os_log_fmt
++ __ZZN42AppleThunderboltNHITransmitRingGenericACIO19createDoubleBuffersEvE20kalloc_type_view_227
+- __ZZN30AppleThunderboltNHIReceiveRing19createDoubleBuffersEvE20kalloc_type_view_437
+- __ZZN30AppleThunderboltNHIReceiveRing4stopEvE20kalloc_type_view_521
+- __ZZN30AppleThunderboltNHIReceiveRing4stopEvE20kalloc_type_view_539
+- __ZZN30AppleThunderboltNHIReceiveRing5startEvE20kalloc_type_view_370
+- __ZZN31AppleThunderboltNHITransmitRing19createDoubleBuffersEvE20kalloc_type_view_424
+- __ZZN31AppleThunderboltNHITransmitRing4stopEvE20kalloc_type_view_522
+- __ZZN31AppleThunderboltNHITransmitRing4stopEvE20kalloc_type_view_540
+- __ZZN31AppleThunderboltNHITransmitRing5startEvE20kalloc_type_view_334
+- __ZZN42AppleThunderboltNHITransmitRingGenericACIO19createDoubleBuffersEvE20kalloc_type_view_217
+
+```

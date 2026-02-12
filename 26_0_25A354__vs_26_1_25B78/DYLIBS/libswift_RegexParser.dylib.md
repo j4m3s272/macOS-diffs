@@ -1,0 +1,205 @@
+## libswift_RegexParser.dylib
+
+> `/usr/lib/swift/libswift_RegexParser.dylib`
+
+```diff
+
+-6.2.0.17.15
+-  __TEXT.__text: 0x867ac
++6.2.1.4.7
++  __TEXT.__text: 0x86e30
+   __TEXT.__auth_stubs: 0xb80
+-  __TEXT.__const: 0x56c8
++  __TEXT.__const: 0x5858
+   __TEXT.__cstring: 0x4f06
+   __TEXT.__swift5_typeref: 0xbe3
+   __TEXT.__swift5_capture: 0x2e8
+
+   __TEXT.__swift5_protos: 0x14
+   __TEXT.__swift5_proto: 0x544
+   __TEXT.__swift5_types: 0x1d8
+-  __TEXT.__info_plist: 0x242
++  __TEXT.__info_plist: 0x244
+   __TEXT.__unwind_info: 0x1730
+   __TEXT.__eh_frame: 0x4b0
+   __DATA_CONST.__got: 0x1e0
+
+   __AUTH_CONST.__auth_got: 0x5c0
+   __AUTH_CONST.__auth_ptr: 0x3c8
+   __AUTH_CONST.__const: 0x6d40
+-  __DATA.__data: 0x838
++  __DATA.__data: 0x8a8
+   __DATA.__bss: 0xa7c0
+-  __DATA_DIRTY.__data: 0x410
++  __DATA_DIRTY.__data: 0x3a0
+   __DATA_DIRTY.__bss: 0x1f0
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+-  UUID: A33C0F27-09E6-3695-A895-741D5C65FC7A
++  UUID: E51A20EA-8D41-379F-ABD0-E4DD24AC8EE6
+   Functions: 2721
+-  Symbols:   6549
++  Symbols:   6599
+   CStrings:  0
+ 
+Symbols:
++ _$s12_RegexParser10_ASTParent_pMR
++ _$s12_RegexParser10_ASTParent_pMd
++ _$s12_RegexParser10_ASTParent_pSgMR
++ _$s12_RegexParser10_ASTParent_pSgMd
++ _$s12_RegexParser20LocatedErrorProtocol_pMR
++ _$s12_RegexParser20LocatedErrorProtocol_pMd
++ _$s12_RegexParser20LocatedErrorProtocol_pSgMR
++ _$s12_RegexParser20LocatedErrorProtocol_pSgMd
++ _$s12_RegexParser3ASTV11ConditionalV9ConditionV4KindO_AItMR
++ _$s12_RegexParser3ASTV11ConditionalV9ConditionV4KindO_AItMd
++ _$s12_RegexParser3ASTV20CustomCharacterClassV6MemberOSgMR
++ _$s12_RegexParser3ASTV20CustomCharacterClassV6MemberOSgMd
++ _$s12_RegexParser3ASTV20CustomCharacterClassV6MemberO_AGtMR
++ _$s12_RegexParser3ASTV20CustomCharacterClassV6MemberO_AGtMd
++ _$s12_RegexParser3ASTV4AtomV17CharacterPropertyV4KindOSgMR
++ _$s12_RegexParser3ASTV4AtomV17CharacterPropertyV4KindOSgMd
++ _$s12_RegexParser3ASTV4AtomV17CharacterPropertyV4KindO_AItMR
++ _$s12_RegexParser3ASTV4AtomV17CharacterPropertyV4KindO_AItMd
++ _$s12_RegexParser3ASTV4AtomV17CharacterPropertyVSgMR
++ _$s12_RegexParser3ASTV4AtomV17CharacterPropertyVSgMd
++ _$s12_RegexParser3ASTV4AtomV4KindOSgMR
++ _$s12_RegexParser3ASTV4AtomV4KindOSgMd
++ _$s12_RegexParser3ASTV4AtomV4KindO_AGtMR
++ _$s12_RegexParser3ASTV4AtomV4KindO_AGtMd
++ _$s12_RegexParser3ASTV4AtomV7CalloutO12OnigurumaTagVSg_AJtMR
++ _$s12_RegexParser3ASTV4AtomV7CalloutO12OnigurumaTagVSg_AJtMd
++ _$s12_RegexParser3ASTV4AtomV7CalloutO_AGtMR
++ _$s12_RegexParser3ASTV4AtomV7CalloutO_AGtMd
++ _$s12_RegexParser3ASTV4AtomVSgMR
++ _$s12_RegexParser3ASTV4AtomVSgMd
++ _$s12_RegexParser3ASTV5GroupV4KindO_AGtMR
++ _$s12_RegexParser3ASTV5GroupV4KindO_AGtMd
++ _$s12_RegexParser6SourceV12LocatedErrorVy_AA11DiagnosticsV08throwAnyE0yyKF0E10DiagnosticL_VGMR
++ _$s12_RegexParser6SourceV12LocatedErrorVy_AA11DiagnosticsV08throwAnyE0yyKF0E10DiagnosticL_VGMd
++ _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV14QuantificationV6AmountOG_AEy_AI4KindOGSayAG6TriviaVGtSgMR
++ _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV14QuantificationV6AmountOG_AEy_AI4KindOGSayAG6TriviaVGtSgMd
++ _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV4AtomV17CharacterPropertyVGMR
++ _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV4AtomV17CharacterPropertyVGMd
++ _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV4AtomV17CharacterPropertyVGSgMR
++ _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV4AtomV17CharacterPropertyVGSgMd
++ _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV4AtomV4KindOGMR
++ _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV4AtomV4KindOGMd
++ _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV4AtomV4KindOGSgMR
++ _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV4AtomV4KindOGSgMd
++ _$s12_RegexParser6SourceV7LocatedVy_AEy_AA3ASTV14QuantificationV6AmountOG_AEy_AI4KindOGSayAG6TriviaVGtGSgMR
++ _$s12_RegexParser6SourceV7LocatedVy_AEy_AA3ASTV14QuantificationV6AmountOG_AEy_AI4KindOGSayAG6TriviaVGtGSgMd
++ _$s12_RegexParser8_ASTNode_pMR
++ _$s12_RegexParser8_ASTNode_pMd
++ _$sSay12_RegexParser3ASTV14MatchingOptionVG_SbtMR
++ _$sSay12_RegexParser3ASTV14MatchingOptionVG_SbtMd
++ _$ss11_SetStorageCySSGMR
++ _$ss11_SetStorageCySSGMd
++ _$ss16IndexingIteratorVys7UnicodeO6ScalarV12_RegexParserE10AllScalarsVGMR
++ _$ss16IndexingIteratorVys7UnicodeO6ScalarV12_RegexParserE10AllScalarsVGMd
++ _$ss19_HasContiguousBytes_pMR
++ _$ss19_HasContiguousBytes_pMd
++ _$ss19_HasContiguousBytes_pSgMR
++ _$ss19_HasContiguousBytes_pSgMd
++ _$ss23_ContiguousArrayStorageCy12_RegexParser10DiagnosticVGMR
++ _$ss23_ContiguousArrayStorageCy12_RegexParser10DiagnosticVGMd
++ _$ss23_ContiguousArrayStorageCy12_RegexParser11CaptureListV0F0VGMR
++ _$ss23_ContiguousArrayStorageCy12_RegexParser11CaptureListV0F0VGMd
++ _$ss23_ContiguousArrayStorageCy12_RegexParser16CaptureStructureOGMR
++ _$ss23_ContiguousArrayStorageCy12_RegexParser16CaptureStructureOGMd
++ _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV14MatchingOptionVGMR
++ _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV14MatchingOptionVGMd
++ _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV20CustomCharacterClassV6MemberOGMR
++ _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV20CustomCharacterClassV6MemberOGMd
++ _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV20GlobalMatchingOptionVGMR
++ _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV20GlobalMatchingOptionVGMd
++ _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV4AtomV6ScalarVGMR
++ _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV4AtomV6ScalarVGMd
++ _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV4NodeOGMR
++ _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV4NodeOGMd
++ _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV6TriviaVGMR
++ _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV6TriviaVGMd
++ _$ss23_ContiguousArrayStorageCy12_RegexParser6SourceV7LocatedVy_SSGGMR
++ _$ss23_ContiguousArrayStorageCy12_RegexParser6SourceV7LocatedVy_SSGGMd
++ _$ss23_ContiguousArrayStorageCy12_RegexParser6SourceV8LocationVGMR
++ _$ss23_ContiguousArrayStorageCy12_RegexParser6SourceV8LocationVGMd
++ _$ss23_ContiguousArrayStorageCySSGMR
++ _$ss23_ContiguousArrayStorageCySSGMd
++ _$ss23_ContiguousArrayStorageCySay12_RegexParser3ASTV14MatchingOptionVG_SbtGMR
++ _$ss23_ContiguousArrayStorageCySay12_RegexParser3ASTV14MatchingOptionVG_SbtGMd
++ _$ss23_ContiguousArrayStorageCys12StaticStringVGMR
++ _$ss23_ContiguousArrayStorageCys12StaticStringVGMd
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMR
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMd
++ _$ss23_ContiguousArrayStorageCys7UnicodeO6ScalarVGMR
++ _$ss23_ContiguousArrayStorageCys7UnicodeO6ScalarVGMd
++ _$ss5Error_pMR
++ _$ss5Error_pMd
++ _$ss5SliceVys7UnicodeO6ScalarV12_RegexParserE10AllScalarsVGMR
++ _$ss5SliceVys7UnicodeO6ScalarV12_RegexParserE10AllScalarsVGMd
++ _$ss7UnicodeO11NumericTypeOSgMR
++ _$ss7UnicodeO11NumericTypeOSgMd
++ _$sypXp5value_Si5statetMR
++ _$sypXp5value_Si5statetMd
++ _$sypXpMR
++ _$sypXpMd
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
+- _$s12_RegexParser10_ASTParent_pMD
+- _$s12_RegexParser10_ASTParent_pSgMD
+- _$s12_RegexParser20LocatedErrorProtocol_pMD
+- _$s12_RegexParser20LocatedErrorProtocol_pSgMD
+- _$s12_RegexParser3ASTV11ConditionalV9ConditionV4KindO_AItMD
+- _$s12_RegexParser3ASTV20CustomCharacterClassV6MemberOSgMD
+- _$s12_RegexParser3ASTV20CustomCharacterClassV6MemberO_AGtMD
+- _$s12_RegexParser3ASTV4AtomV17CharacterPropertyV4KindOSgMD
+- _$s12_RegexParser3ASTV4AtomV17CharacterPropertyV4KindO_AItMD
+- _$s12_RegexParser3ASTV4AtomV17CharacterPropertyVSgMD
+- _$s12_RegexParser3ASTV4AtomV4KindOSgMD
+- _$s12_RegexParser3ASTV4AtomV4KindO_AGtMD
+- _$s12_RegexParser3ASTV4AtomV7CalloutO12OnigurumaTagVSg_AJtMD
+- _$s12_RegexParser3ASTV4AtomV7CalloutO_AGtMD
+- _$s12_RegexParser3ASTV4AtomVSgMD
+- _$s12_RegexParser3ASTV5GroupV4KindO_AGtMD
+- _$s12_RegexParser6SourceV12LocatedErrorVy_AA11DiagnosticsV08throwAnyE0yyKF0E10DiagnosticL_VGMD
+- _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV14QuantificationV6AmountOG_AEy_AI4KindOGSayAG6TriviaVGtSgMD
+- _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV4AtomV17CharacterPropertyVGMD
+- _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV4AtomV17CharacterPropertyVGSgMD
+- _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV4AtomV4KindOGMD
+- _$s12_RegexParser6SourceV7LocatedVy_AA3ASTV4AtomV4KindOGSgMD
+- _$s12_RegexParser6SourceV7LocatedVy_AEy_AA3ASTV14QuantificationV6AmountOG_AEy_AI4KindOGSayAG6TriviaVGtGSgMD
+- _$s12_RegexParser8_ASTNode_pMD
+- _$sSay12_RegexParser3ASTV14MatchingOptionVG_SbtMD
+- _$ss11_SetStorageCySSGMD
+- _$ss16IndexingIteratorVys7UnicodeO6ScalarV12_RegexParserE10AllScalarsVGMD
+- _$ss19_HasContiguousBytes_pMD
+- _$ss19_HasContiguousBytes_pSgMD
+- _$ss23_ContiguousArrayStorageCy12_RegexParser10DiagnosticVGMD
+- _$ss23_ContiguousArrayStorageCy12_RegexParser11CaptureListV0F0VGMD
+- _$ss23_ContiguousArrayStorageCy12_RegexParser16CaptureStructureOGMD
+- _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV14MatchingOptionVGMD
+- _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV20CustomCharacterClassV6MemberOGMD
+- _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV20GlobalMatchingOptionVGMD
+- _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV4AtomV6ScalarVGMD
+- _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV4NodeOGMD
+- _$ss23_ContiguousArrayStorageCy12_RegexParser3ASTV6TriviaVGMD
+- _$ss23_ContiguousArrayStorageCy12_RegexParser6SourceV7LocatedVy_SSGGMD
+- _$ss23_ContiguousArrayStorageCy12_RegexParser6SourceV8LocationVGMD
+- _$ss23_ContiguousArrayStorageCySSGMD
+- _$ss23_ContiguousArrayStorageCySay12_RegexParser3ASTV14MatchingOptionVG_SbtGMD
+- _$ss23_ContiguousArrayStorageCys12StaticStringVGMD
+- _$ss23_ContiguousArrayStorageCys5UInt8VGMD
+- _$ss23_ContiguousArrayStorageCys7UnicodeO6ScalarVGMD
+- _$ss5Error_pMD
+- _$ss5SliceVys7UnicodeO6ScalarV12_RegexParserE10AllScalarsVGMD
+- _$ss7UnicodeO11NumericTypeOSgMD
+- _$sypXp5value_Si5statetMD
+- _$sypXpMD
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+
+```

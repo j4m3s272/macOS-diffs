@@ -1,0 +1,264 @@
+## WorkflowEditor
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/WorkflowEditor.framework/Versions/A/WorkflowEditor`
+
+```diff
+
+-4042.0.2.2.0
+-  __TEXT.__text: 0x23edd8
+-  __TEXT.__auth_stubs: 0x63b0
+-  __TEXT.__objc_methlist: 0x88f4
++4046.0.2.2.0
++  __TEXT.__text: 0x23e54c
++  __TEXT.__auth_stubs: 0x63c0
++  __TEXT.__objc_methlist: 0x88e4
+   __TEXT.__const: 0x19f28
+   __TEXT.__dlopen_cstrs: 0x52
+-  __TEXT.__swift5_typeref: 0x2359a
+-  __TEXT.__swift5_capture: 0x4734
+-  __TEXT.__cstring: 0x9061
+-  __TEXT.__constg_swiftt: 0xadc4
+-  __TEXT.__swift5_reflstr: 0x5d6c
+-  __TEXT.__swift5_fieldmd: 0x6198
++  __TEXT.__swift5_typeref: 0x2371a
++  __TEXT.__swift5_capture: 0x476c
++  __TEXT.__cstring: 0x9021
++  __TEXT.__constg_swiftt: 0xad80
++  __TEXT.__swift5_reflstr: 0x5dac
++  __TEXT.__swift5_fieldmd: 0x61a0
+   __TEXT.__swift5_builtin: 0x294
+   __TEXT.__swift5_assocty: 0x1b88
+   __TEXT.__swift5_proto: 0x84c
+-  __TEXT.__swift5_types: 0x6d4
++  __TEXT.__swift5_types: 0x6d0
+   __TEXT.__oslogstring: 0xf2f
+   __TEXT.__swift5_protos: 0x5c
+   __TEXT.__swift_as_entry: 0x150
+
+   __TEXT.__swift5_mpenum: 0x50
+   __TEXT.__gcc_except_tab: 0x42c
+   __TEXT.__ustring: 0xfe
+-  __TEXT.__unwind_info: 0x8838
+-  __TEXT.__eh_frame: 0x4960
++  __TEXT.__unwind_info: 0x8848
++  __TEXT.__eh_frame: 0x49ac
+   __TEXT.__objc_classname: 0x1190
+-  __TEXT.__objc_methname: 0x17522
+-  __TEXT.__objc_methtype: 0x6050
+-  __TEXT.__objc_stubs: 0xbee0
+-  __DATA_CONST.__got: 0x2000
++  __TEXT.__objc_methname: 0x175ec
++  __TEXT.__objc_methtype: 0x608a
++  __TEXT.__objc_stubs: 0xbf00
++  __DATA_CONST.__got: 0x2008
+   __DATA_CONST.__const: 0x10b0
+-  __DATA_CONST.__objc_classlist: 0x568
++  __DATA_CONST.__objc_classlist: 0x560
+   __DATA_CONST.__objc_catlist: 0x158
+   __DATA_CONST.__objc_protolist: 0x4b8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x5d40
++  __DATA_CONST.__objc_selrefs: 0x5d68
+   __DATA_CONST.__objc_protorefs: 0x1f0
+   __DATA_CONST.__objc_superrefs: 0x160
+   __DATA_CONST.__objc_arraydata: 0x88
+-  __AUTH_CONST.__auth_got: 0x31e8
+-  __AUTH_CONST.__auth_ptr: 0x1f40
+-  __AUTH_CONST.__const: 0x127e0
++  __AUTH_CONST.__auth_got: 0x31f0
++  __AUTH_CONST.__auth_ptr: 0x1f48
++  __AUTH_CONST.__const: 0x128a8
+   __AUTH_CONST.__cfstring: 0x1440
+-  __AUTH_CONST.__objc_const: 0x10d00
++  __AUTH_CONST.__objc_const: 0x10d30
+   __AUTH_CONST.__objc_intobj: 0xc0
+   __AUTH_CONST.__objc_arrayobj: 0x48
+   __AUTH_CONST.__objc_dictobj: 0x50
+   __AUTH_CONST.__objc_floatobj: 0x20
+-  __AUTH.__objc_data: 0x7680
+-  __AUTH.__data: 0x5870
+-  __DATA.__objc_ivar: 0x4d4
+-  __DATA.__data: 0xc540
++  __AUTH.__objc_data: 0x75d0
++  __AUTH.__data: 0x5860
++  __DATA.__objc_ivar: 0x4d8
++  __DATA.__data: 0xc550
+   __DATA.__objc_stublist: 0x10
+   __DATA.__bss: 0x10488
+   __DATA.__common: 0x1b8
+
+   - /System/Library/Frameworks/CoreLocation.framework/Versions/A/CoreLocation
+   - /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+   - /System/Library/Frameworks/CoreText.framework/Versions/A/CoreText
+-  - /System/Library/Frameworks/DeveloperToolsSupport.framework/Versions/A/DeveloperToolsSupport
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+   - /System/Library/Frameworks/Intents.framework/Versions/A/Intents
+   - /System/Library/Frameworks/Photos.framework/Versions/A/Photos
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: A3D6D5B3-5B39-375F-848D-690302EB0D15
+-  Functions: 15047
+-  Symbols:   12327
++  UUID: 52A9C7F4-0D7A-37A2-B48A-4E4E4DC86A6A
++  Functions: 15061
++  Symbols:   12352
+   CStrings:  0
+ 
+Symbols:
++ -[WFRunWorkflowToolbar infoEnabled]
++ -[WFRunWorkflowToolbar setInfoEnabled:]
++ GCC_except_table1044
++ GCC_except_table1358
++ GCC_except_table1362
++ GCC_except_table1365
++ GCC_except_table1426
++ GCC_except_table227
++ GCC_except_table280
++ GCC_except_table284
++ GCC_except_table375
++ GCC_except_table380
++ GCC_except_table582
++ GCC_except_table748
++ GCC_except_table757
++ GCC_except_table769
++ GCC_except_table950
++ GCC_except_table958
++ GCC_except_table967
++ GCC_except_table972
++ HUShortcutsTriggerViewUtilitiesFunction.3408
++ HomeUILibrary.sLib.3412
++ HomeUILibrary.sOnce.3404
++ OBJC_IVAR_$_WFRunWorkflowToolbar._infoEnabled
++ __HomeUILibrary_block_invoke.3411
++ __block_literal_global.1187
++ __block_literal_global.1268
++ __block_literal_global.137
++ __block_literal_global.1455
++ __block_literal_global.2039
++ __block_literal_global.220
++ __block_literal_global.2399
++ __block_literal_global.267.2373
++ __block_literal_global.3405
++ __block_literal_global.3700
++ __block_literal_global.3757
++ __block_literal_global.4774
++ _objc_msgSend$tertiarySystemGroupedBackgroundColor
++ _symbolic _____y__________y_____y_____y_____y_____yACy_____y_____y_____yAFy_____yAGy___________ACyACy_____y_____yAIG_Qo______G_____y_____GGtGG_____GSg_ACyACyAFyAHyAGy_____y_____y_____yACyACyAHyAZyAGyAI_AjCy_____APy_____SgGGtGAGyA3__AItGGG_____GA8_GADyAGyAJ_ADyA6_GtGGGG______Qo__A17_SgA18_tGGAVG_____y_____GGA22_y_____GGSg_____tGAVGGAPy_____SgGG______Qo_G_____ySo10WFVariableCGG______Qo_______y______y_____yytAHyAGy_____Sg_ACyAI_____GtGGG_Qo_Qo_Qo_G 7SwiftUI15NavigationStackV AA0C4PathV AA4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AgAE19containerBackground_3forQrqd___AA09ContainerL9PlacementVtAA10ShapeStyleRd__lFQO AA08ModifiedJ0V AA6VStackV AgAE04listQ0yQrqd__AA04ListQ0Rd__lFQO AA4FormV 14WorkflowEditor28VariableConfigurationSectionV AA05TupleF0V AA6HStackV AA4TextV AA6SpacerV AgAE8onSubmit2of_QrAA14SubmitTriggersV_yyctFQO AA9TextFieldV AA25_AppearanceActionModifierV AA30_EnvironmentKeyWritingModifierV AA13TextAlignmentO AA05EmptyF0V AgAE06buttonQ0yQrqd__AA06ButtonQ0Rd__lFQO AA6ButtonV AA012_ConditionalJ0V AA5ImageV AA4FontV AA14_PaddingLayoutV AX012ActionButtonQ033_3A4E596208A98E41D8ECAAFB4C79E73DLLV AA21_TraitWritingModifierV AA0u3RowL8TraitKeyV AA0U17RowInsetsTraitKeyV AX0yzjF0V 12CoreGraphics7CGFloatV AA012InsetGroupeduQ0V AA20_ValueActionModifierV AA5ColorV AA0iJ7BuilderV10buildBlockyQrxAaJRzlFZQO AaJPAAE06sharedL10VisibilityyQrAA10VisibilityOFQO AA0I4ItemV 0W10UIServices04IconF0V AA16_FixedSizeLayoutV
++ _symbolic _____y_____y_____y_____yAAy_____y_____y_____yADy_____yAEy___________AAyAAy_____y_____yAGG_Qo______G_____y_____GGtGG_____GSg_AAyAAyADyAFyAEy_____y_____y_____yAAyAAyAFyAXyAEyAG_AhAy_____ANy_____SgGGtGAEyA1__AGtGGG_____GA6_GAByAEyAH_AByA4_GtGGGG______Qo__A15_SgA16_tGGATG_____y_____GGA20_y_____GGSg_____tGATGGANy_____SgGG______Qo_G_____ySo10WFVariableCGG______Qo_ 7SwiftUI4ViewPAAE19containerBackground_3forQrqd___AA09ContainerE9PlacementVtAA10ShapeStyleRd__lFQO AA15ModifiedContentV AA6VStackV AcAE04listJ0yQrqd__AA04ListJ0Rd__lFQO AA4FormV 14WorkflowEditor28VariableConfigurationSectionV AA05TupleC0V AA6HStackV AA4TextV AA6SpacerV AcAE8onSubmit2of_QrAA14SubmitTriggersV_yyctFQO AA0X5FieldV AA25_AppearanceActionModifierV AA30_EnvironmentKeyWritingModifierV AA0X9AlignmentO AA05EmptyC0V AcAE06buttonJ0yQrqd__AA06ButtonJ0Rd__lFQO AA6ButtonV AA012_ConditionalL0V AA5ImageV AA4FontV AA14_PaddingLayoutV AQ012ActionButtonJ033_3A4E596208A98E41D8ECAAFB4C79E73DLLV AA21_TraitWritingModifierV AA0o3RowE8TraitKeyV AA0O17RowInsetsTraitKeyV AQ0stlC0V 12CoreGraphics7CGFloatV AA012InsetGroupedoJ0V AA20_ValueActionModifierV AA5ColorV
++ _symbolic _____y_____y_____y_____y_____yAAy_____y_____y_____yADy_____yAEy___________AAyAAy_____y_____yAGG_Qo______G_____y_____GGtGG_____GSg_AAyAAyADyAFyAEy_____y_____y_____yAAyAAyAFyAXyAEyAG_AhAy_____ANy_____SgGGtGAEyA1__AGtGGG_____GA6_GAByAEyAH_AByA4_GtGGGG______Qo__A15_SgA16_tGGATG_____y_____GGA20_y_____GGSg_____tGATGGANy_____SgGG______Qo_G_____ySo10WFVariableCGG______Qo_______y______y_____yytAFyAEy_____Sg_AAyAG_____GtGGG_Qo_Qo_Qo_ 7SwiftUI4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AcAE19containerBackground_3forQrqd___AA09ContainerI9PlacementVtAA10ShapeStyleRd__lFQO AA08ModifiedG0V AA6VStackV AcAE04listN0yQrqd__AA04ListN0Rd__lFQO AA4FormV 14WorkflowEditor28VariableConfigurationSectionV AA05TupleC0V AA6HStackV AA4TextV AA6SpacerV AcAE8onSubmit2of_QrAA14SubmitTriggersV_yyctFQO AA9TextFieldV AA25_AppearanceActionModifierV AA30_EnvironmentKeyWritingModifierV AA13TextAlignmentO AA05EmptyC0V AcAE06buttonN0yQrqd__AA06ButtonN0Rd__lFQO AA6ButtonV AA012_ConditionalG0V AA5ImageV AA4FontV AA14_PaddingLayoutV AT012ActionButtonN033_3A4E596208A98E41D8ECAAFB4C79E73DLLV AA21_TraitWritingModifierV AA0r3RowI8TraitKeyV AA0R17RowInsetsTraitKeyV AT0vwgC0V 12CoreGraphics7CGFloatV AA012InsetGroupedrN0V AA20_ValueActionModifierV AA5ColorV AA0fG7BuilderV10buildBlockyQrxAaFRzlFZQO AaFPAAE06sharedI10VisibilityyQrAA10VisibilityOFQO AA0F4ItemV 0T10UIServices04IconC0V AA16_FixedSizeLayoutV
++ block_copy_helper.22
++ block_copy_helper.301
++ block_copy_helper.307
++ block_copy_helper.31
++ block_copy_helper.316
++ block_copy_helper.322
++ block_copy_helper.328
++ block_copy_helper.355
++ block_copy_helper.361
++ block_copy_helper.384
++ block_copy_helper.57
++ block_descriptor.24
++ block_descriptor.303
++ block_descriptor.309
++ block_descriptor.318
++ block_descriptor.324
++ block_descriptor.33
++ block_descriptor.330
++ block_descriptor.357
++ block_descriptor.363
++ block_descriptor.386
++ block_descriptor.59
++ block_destroy_helper.23
++ block_destroy_helper.302
++ block_destroy_helper.308
++ block_destroy_helper.317
++ block_destroy_helper.32
++ block_destroy_helper.323
++ block_destroy_helper.329
++ block_destroy_helper.356
++ block_destroy_helper.362
++ block_destroy_helper.385
++ block_destroy_helper.58
++ classHUShortcutsTriggerViewUtilities.3406
++ getHUShortcutsTriggerViewUtilitiesClass.3401
++ get_witness_table 7SwiftUI15ModifiedContentVyACyACyACyAA012_ConditionalD0VyACyAA24ButtonStyleConfigurationV5LabelVAA14_PaddingLayoutVGACyAlA010_FlexFrameK0VGGAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGAA011_BackgroundQ0VyACyAA16RoundedRectangleVAVGGGAA14_OpacityEffectVGAA010_AnimationQ0VySbGGAA4ViewHPA5_AAA10_HPA2_AAA10_HPAwAA10_HPApAA10_HPAlAA10_HPAiAA10_HPyHC_AkA0yQ0HPyHCHC_AoAA10_HPAlAA10_HPAiAA10_HPyHC_AkAA11_HPyHCHC_AnAA11_HPyHCHCHC_AvAA11_HPyHCHC_A1_AAA11_HPyHCHC_A4_AAA11_HPyHCHC_A8_AAA11_HPyHCHC.69
++ get_witness_table 7SwiftUI15NavigationStackVyAA0C4PathVAA4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAgAE19containerBackground_3forQrqd___AA09ContainerL9PlacementVtAA10ShapeStyleRd__lFQOyAA08ModifiedJ0VyAA6VStackVyAgAE04listQ0yQrqd__AA04ListQ0Rd__lFQOyAQyAA4FormVy14WorkflowEditor28VariableConfigurationSectionVyAA05TupleF0VyAZyAA6HStackVyA0_yAA4TextV_AA6SpacerVAQyAQyAgAE8onSubmit2of_QrAA14SubmitTriggersV_yyctFQOyAA9TextFieldVyA4_G_Qo_AA25_AppearanceActionModifierVGAA30_EnvironmentKeyWritingModifierVyAA13TextAlignmentOGGtGGAA05EmptyF0VGSg_AQyAQyAZyA2_yA0_yAgAE06buttonQ0yQrqd__AA06ButtonQ0Rd__lFQOyAA6ButtonVyAA012_ConditionalJ0VyAQyAQyA2_yA35_yA0_yA4__A6_AQyAA5ImageVA19_yAA4FontVSgGGtGA0_yA42__A4_tGGGAA14_PaddingLayoutVGA48_GASyA0_yA6__ASyA45_GtGGGG_AX012ActionButtonQ033_3A4E596208A98E41D8ECAAFB4C79E73DLLVQo__A59_SgA60_tGGA27_GAA21_TraitWritingModifierVyAA0u3RowL8TraitKeyVGGA65_yAA0U17RowInsetsTraitKeyVGGSgAX0yzjF0VtGA27_GGA19_y12CoreGraphics7CGFloatVSgGG_AA012InsetGroupeduQ0VQo_GAA20_ValueActionModifierVySo10WFVariableCGG_AA5ColorVQo__AA0iJ7BuilderV10buildBlockyQrxAaJRzlFZQOy_AaJPAAE06sharedL10VisibilityyQrAA10VisibilityOFQOyAA0I4ItemVyytA2_yA0_y0W10UIServices04IconF0VSg_AQyA4_AA16_FixedSizeLayoutVGtGGG_Qo_Qo_Qo_GAaFHPyHC.64
++ initHUShortcutsTriggerViewUtilities.3403
++ objectdestroy.290Tm
+- GCC_except_table1042
+- GCC_except_table1356
+- GCC_except_table1360
+- GCC_except_table1363
+- GCC_except_table1424
+- GCC_except_table225
+- GCC_except_table278
+- GCC_except_table282
+- GCC_except_table371
+- GCC_except_table378
+- GCC_except_table580
+- GCC_except_table746
+- GCC_except_table755
+- GCC_except_table767
+- GCC_except_table948
+- GCC_except_table956
+- GCC_except_table965
+- GCC_except_table970
+- HUShortcutsTriggerViewUtilitiesFunction.3358
+- HomeUILibrary.sLib.3362
+- HomeUILibrary.sOnce.3354
+- _OBJC_CLASS_$_CALayer
+- _OBJC_METACLASS_$_CALayer
+- _OBJC_METACLASS_$__TtC14WorkflowEditorP33_8FDBF9E8088A1008826C0E098104910313ProgressLayer
+- __DATA__TtC14WorkflowEditorP33_8FDBF9E8088A1008826C0E098104910313ProgressLayer
+- __HomeUILibrary_block_invoke.3361
+- __INSTANCE_METHODS__TtC14WorkflowEditorP33_8FDBF9E8088A1008826C0E098104910313ProgressLayer
+- __METACLASS_DATA__TtC14WorkflowEditorP33_8FDBF9E8088A1008826C0E098104910313ProgressLayer
+- __block_literal_global.1133
+- __block_literal_global.1212
+- __block_literal_global.1399
+- __block_literal_global.140
+- __block_literal_global.1983
+- __block_literal_global.2344
+- __block_literal_global.238
+- __block_literal_global.287
+- __block_literal_global.3355
+- __block_literal_global.3652
+- __block_literal_global.3709
+- __block_literal_global.4723
+- _symbolic _____ 14WorkflowEditor13ProgressLayer33_8FDBF9E8088A1008826C0E0981049103LLC
+- _symbolic _____y__________y_____y_____y_____yACy_____y_____y_____yAFy_____yAGy___________ACyACy_____y_____yAIG_Qo______G_____y_____GGtGG_____GSg_ACyACyAFyAHyAGy_____y_____y_____yACyACyAHyAZyAGyAI_AjCy_____APy_____SgGGtGAGyA3__AItGGG_____GA8_GADyAGyAJ_ADyA6_GtGGGG______Qo__A17_SgA18_tGGAVG_____y_____GGA22_y_____GGSg_____tGAVGGAPy_____SgGG______Qo_G_____ySo10WFVariableCGG______y______y_____yytAHyAGy_____Sg_ACyAI_____GtGGG_Qo_Qo_Qo_G 7SwiftUI15NavigationStackV AA0C4PathV AA4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AA08ModifiedJ0V AA6VStackV AgAE9listStyleyQrqd__AA04ListN0Rd__lFQO AA4FormV 14WorkflowEditor28VariableConfigurationSectionV AA05TupleF0V AA6HStackV AA4TextV AA6SpacerV AgAE8onSubmit2of_QrAA14SubmitTriggersV_yyctFQO AA0X5FieldV AA25_AppearanceActionModifierV AA30_EnvironmentKeyWritingModifierV AA0X9AlignmentO AA05EmptyF0V AgAE06buttonN0yQrqd__AA06ButtonN0Rd__lFQO AA6ButtonV AA012_ConditionalJ0V AA5ImageV AA4FontV AA14_PaddingLayoutV AS012ActionButtonN033_3A4E596208A98E41D8ECAAFB4C79E73DLLV AA21_TraitWritingModifierV AA0O21RowBackgroundTraitKeyV AA0O17RowInsetsTraitKeyV AS0stjF0V 12CoreGraphics7CGFloatV AA012InsetGroupedoN0V AA20_ValueActionModifierV AA0iJ7BuilderV10buildBlockyQrxAaJRzlFZQO AaJPAAE26sharedBackgroundVisibilityyQrAA10VisibilityOFQO AA0I4ItemV 0Q10UIServices04IconF0V AA16_FixedSizeLayoutV
+- _symbolic _____y_____y_____y_____yAAy_____y_____y_____yADy_____yAEy___________AAyAAy_____y_____yAGG_Qo______G_____y_____GGtGG_____GSg_AAyAAyADyAFyAEy_____y_____y_____yAAyAAyAFyAXyAEyAG_AhAy_____ANy_____SgGGtGAEyA1__AGtGGG_____GA6_GAByAEyAH_AByA4_GtGGGG______Qo__A15_SgA16_tGGATG_____y_____GGA20_y_____GGSg_____tGATGGANy_____SgGG______Qo_G_____ySo10WFVariableCGG______y______y_____yytAFyAEy_____Sg_AAyAG_____GtGGG_Qo_Qo_Qo_ 7SwiftUI4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AA08ModifiedG0V AA6VStackV AcAE9listStyleyQrqd__AA04ListK0Rd__lFQO AA4FormV 14WorkflowEditor28VariableConfigurationSectionV AA05TupleC0V AA6HStackV AA4TextV AA6SpacerV AcAE8onSubmit2of_QrAA0X8TriggersV_yyctFQO AA0U5FieldV AA25_AppearanceActionModifierV AA30_EnvironmentKeyWritingModifierV AA0U9AlignmentO AA05EmptyC0V AcAE06buttonK0yQrqd__AA06ButtonK0Rd__lFQO AA6ButtonV AA012_ConditionalG0V AA5ImageV AA4FontV AA14_PaddingLayoutV AO012ActionButtonK033_3A4E596208A98E41D8ECAAFB4C79E73DLLV AA21_TraitWritingModifierV AA0L21RowBackgroundTraitKeyV AA0L17RowInsetsTraitKeyV AO0pqgC0V 12CoreGraphics7CGFloatV AA012InsetGroupedlK0V AA20_ValueActionModifierV AA0fG7BuilderV10buildBlockyQrxAaFRzlFZQO AaFPAAE26sharedBackgroundVisibilityyQrAA10VisibilityOFQO AA0F4ItemV 0N10UIServices04IconC0V AA16_FixedSizeLayoutV
+- block_copy_helper.306
+- block_copy_helper.312
+- block_copy_helper.321
+- block_copy_helper.327
+- block_copy_helper.333
+- block_copy_helper.360
+- block_copy_helper.366
+- block_copy_helper.389
+- block_descriptor.308
+- block_descriptor.314
+- block_descriptor.323
+- block_descriptor.329
+- block_descriptor.335
+- block_descriptor.362
+- block_descriptor.368
+- block_descriptor.391
+- block_destroy_helper.307
+- block_destroy_helper.313
+- block_destroy_helper.322
+- block_destroy_helper.328
+- block_destroy_helper.334
+- block_destroy_helper.361
+- block_destroy_helper.367
+- block_destroy_helper.390
+- classHUShortcutsTriggerViewUtilities.3356
+- getHUShortcutsTriggerViewUtilitiesClass.3351
+- get_witness_table 7SwiftUI15ModifiedContentVyACyACyACyAA012_ConditionalD0VyACyAA24ButtonStyleConfigurationV5LabelVAA14_PaddingLayoutVGACyAlA010_FlexFrameK0VGGAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGAA011_BackgroundQ0VyACyAA16RoundedRectangleVAVGGGAA14_OpacityEffectVGAA010_AnimationQ0VySbGGAA4ViewHPA5_AAA10_HPA2_AAA10_HPAwAA10_HPApAA10_HPAlAA10_HPAiAA10_HPyHC_AkA0yQ0HPyHCHC_AoAA10_HPAlAA10_HPAiAA10_HPyHC_AkAA11_HPyHCHC_AnAA11_HPyHCHCHC_AvAA11_HPyHCHC_A1_AAA11_HPyHCHC_A4_AAA11_HPyHCHC_A8_AAA11_HPyHCHC.68
+- get_witness_table 7SwiftUI15NavigationStackVyAA0C4PathVAA4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAA08ModifiedJ0VyAA6VStackVyAgAE9listStyleyQrqd__AA04ListN0Rd__lFQOyALyAA4FormVy14WorkflowEditor28VariableConfigurationSectionVyAA05TupleF0VyAUyAA6HStackVyAWyAA4TextV_AA6SpacerVALyALyAgAE8onSubmit2of_QrAA14SubmitTriggersV_yyctFQOyAA0X5FieldVyA_G_Qo_AA25_AppearanceActionModifierVGAA30_EnvironmentKeyWritingModifierVyAA0X9AlignmentOGGtGGAA05EmptyF0VGSg_ALyALyAUyAYyAWyAgAE06buttonN0yQrqd__AA06ButtonN0Rd__lFQOyAA6ButtonVyAA012_ConditionalJ0VyALyALyAYyA30_yAWyA__A1_ALyAA5ImageVA14_yAA4FontVSgGGtGAWyA37__A_tGGGAA14_PaddingLayoutVGA43_GANyAWyA1__ANyA40_GtGGGG_AS012ActionButtonN033_3A4E596208A98E41D8ECAAFB4C79E73DLLVQo__A54_SgA55_tGGA22_GAA21_TraitWritingModifierVyAA0O21RowBackgroundTraitKeyVGGA60_yAA0O17RowInsetsTraitKeyVGGSgAS0stjF0VtGA22_GGA14_y12CoreGraphics7CGFloatVSgGG_AA012InsetGroupedoN0VQo_GAA20_ValueActionModifierVySo10WFVariableCGG_AA0iJ7BuilderV10buildBlockyQrxAaJRzlFZQOy_AaJPAAE26sharedBackgroundVisibilityyQrAA10VisibilityOFQOyAA0I4ItemVyytAYyAWy0Q10UIServices04IconF0VSg_ALyA_AA16_FixedSizeLayoutVGtGGG_Qo_Qo_Qo_GAaFHPyHC.63
+- initHUShortcutsTriggerViewUtilities.3353
+- objectdestroy.295Tm
+
+```

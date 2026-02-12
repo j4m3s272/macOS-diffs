@@ -1,0 +1,1190 @@
+## AGXMetalG16G_B0
+
+> `/System/Library/Extensions/AGXMetalG16G_B0.bundle/Contents/MacOS/AGXMetalG16G_B0`
+
+```diff
+
+-341.11.0.0.0
+-  __TEXT.__text: 0x7b20f8
++342.3.0.0.0
++  __TEXT.__text: 0x7b4d40
+   __TEXT.__auth_stubs: 0x1090
+-  __TEXT.__objc_methlist: 0xae54
++  __TEXT.__objc_methlist: 0xae14
+   __TEXT.__const: 0xdc28
+-  __TEXT.__gcc_except_tab: 0xbf24
+-  __TEXT.__cstring: 0x84f1
++  __TEXT.__gcc_except_tab: 0xc6c8
++  __TEXT.__cstring: 0x8a8d
+   __TEXT.__oslogstring: 0x25dc
+-  __TEXT.__unwind_info: 0x5d18
++  __TEXT.__unwind_info: 0x5ee0
+   __TEXT.__eh_frame: 0x1d8
+   __TEXT.__objc_classname: 0xf85
+-  __TEXT.__objc_methname: 0x16ca1
+-  __TEXT.__objc_methtype: 0x164d7
+-  __TEXT.__objc_stubs: 0x9040
++  __TEXT.__objc_methname: 0x16cb2
++  __TEXT.__objc_methtype: 0x1663e
++  __TEXT.__objc_stubs: 0x90a0
+   __DATA_CONST.__got: 0x650
+   __DATA_CONST.__const: 0x26c8
+   __DATA_CONST.__objc_classlist: 0x240
+   __DATA_CONST.__objc_catlist: 0x8
+   __DATA_CONST.__objc_protolist: 0x278
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x5330
++  __DATA_CONST.__objc_selrefs: 0x5348
+   __DATA_CONST.__objc_superrefs: 0x1d0
+   __DATA_CONST.__objc_arraydata: 0x58
+   __AUTH_CONST.__auth_got: 0x858
+   __AUTH_CONST.__auth_ptr: 0x8
+   __AUTH_CONST.__const: 0x67c0
+-  __AUTH_CONST.__cfstring: 0x3e20
+-  __AUTH_CONST.__objc_const: 0xeeb8
++  __AUTH_CONST.__cfstring: 0x4260
++  __AUTH_CONST.__objc_const: 0xee90
+   __AUTH_CONST.__objc_intobj: 0x78
+   __AUTH_CONST.__objc_dictobj: 0x50
+   __AUTH_CONST.__objc_arrayobj: 0x18
+   __AUTH.__objc_data: 0x1680
+   __AUTH.__data: 0x28
+-  __DATA.__objc_ivar: 0x328
++  __DATA.__objc_ivar: 0x324
+   __DATA.__data: 0x1dd0
+   __DATA.__bss: 0x33d8
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libcompression.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: A22549F3-D4F5-3B88-AF18-E06837F0D352
+-  Functions: 7420
+-  Symbols:   13567
++  UUID: 9B7B6D4D-007D-3C9A-9764-8F0253020490
++  Functions: 7419
++  Symbols:   13612
+   CStrings:  0
+ 
+Symbols:
++ -[AGXG16GFamilyCommandBuffer_mtlnext sampledComputeCommandEncoder]
++ -[AGXG16GFamilyCommandBuffer_mtlnext sampledRenderCommandEncoderWithDescriptor:]
++ -[AGXG16GFamilyComputeContext_mtlnext initWithCommandBuffer:allocator:captureProgramAddressTable:]
++ -[AGXG16GFamilyComputeContext_mtlnext performEndEncoding]
++ -[AGXG16GFamilyRenderContext_mtlnext commandBatchIdOffset]
++ -[AGXG16GFamilyRenderContext_mtlnext commandBatchIdRangeMin:max:]
++ -[AGXG16GFamilyRenderContext_mtlnext filterCounterRangeWithFirstBatch:lastBatch:filterIndex:]
++ -[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]
++ -[AGXG16GFamilySampledComputeContext_mtlnext initWithCommandBuffer:allocator:]
++ -[AGXG16GFamilySampledRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:]
++ GCC_except_table2426
++ GCC_except_table2431
++ GCC_except_table2452
++ GCC_except_table2456
++ GCC_except_table2475
++ GCC_except_table2478
++ GCC_except_table2492
++ GCC_except_table2510
++ GCC_except_table2513
++ GCC_except_table2527
++ GCC_except_table2529
++ GCC_except_table2538
++ GCC_except_table2547
++ GCC_except_table2562
++ GCC_except_table2577
++ GCC_except_table2592
++ GCC_except_table2594
++ GCC_except_table2601
++ GCC_except_table2608
++ GCC_except_table2610
++ GCC_except_table2618
++ GCC_except_table2625
++ GCC_except_table2642
++ GCC_except_table2657
++ GCC_except_table2672
++ GCC_except_table2687
++ GCC_except_table2702
++ GCC_except_table2704
++ GCC_except_table2712
++ GCC_except_table2719
++ GCC_except_table2734
++ GCC_except_table2749
++ GCC_except_table2764
++ GCC_except_table2779
++ GCC_except_table2803
++ GCC_except_table2817
++ GCC_except_table2842
++ GCC_except_table2843
++ GCC_except_table2848
++ GCC_except_table2852
++ GCC_except_table2855
++ GCC_except_table2858
++ GCC_except_table2859
++ GCC_except_table2863
++ GCC_except_table2867
++ GCC_except_table2870
++ GCC_except_table2875
++ GCC_except_table2891
++ GCC_except_table2892
++ GCC_except_table2898
++ GCC_except_table2901
++ GCC_except_table2902
++ GCC_except_table2929
++ GCC_except_table2959
++ GCC_except_table2981
++ GCC_except_table2991
++ GCC_except_table3039
++ GCC_except_table3055
++ GCC_except_table3056
++ GCC_except_table3060
++ GCC_except_table3064
++ GCC_except_table3105
++ GCC_except_table3106
++ GCC_except_table3107
++ GCC_except_table3116
++ GCC_except_table3119
++ GCC_except_table3129
++ GCC_except_table3130
++ GCC_except_table3142
++ GCC_except_table3143
++ GCC_except_table3168
++ GCC_except_table3177
++ GCC_except_table3182
++ GCC_except_table3208
++ GCC_except_table3223
++ GCC_except_table3224
++ GCC_except_table3241
++ GCC_except_table3243
++ GCC_except_table3244
++ GCC_except_table3246
++ GCC_except_table3251
++ GCC_except_table3262
++ GCC_except_table3264
++ GCC_except_table3269
++ GCC_except_table3291
++ GCC_except_table3292
++ GCC_except_table3298
++ GCC_except_table3300
++ GCC_except_table3301
++ GCC_except_table3324
++ GCC_except_table3325
++ GCC_except_table3327
++ GCC_except_table3347
++ GCC_except_table3350
++ GCC_except_table3368
++ GCC_except_table3375
++ GCC_except_table3377
++ GCC_except_table3379
++ GCC_except_table3387
++ GCC_except_table3388
++ GCC_except_table3396
++ GCC_except_table3398
++ GCC_except_table3476
++ GCC_except_table3507
++ GCC_except_table3509
++ GCC_except_table3515
++ GCC_except_table3537
++ GCC_except_table3566
++ GCC_except_table3567
++ GCC_except_table3570
++ GCC_except_table3578
++ GCC_except_table3579
++ GCC_except_table3595
++ GCC_except_table3620
++ GCC_except_table3624
++ GCC_except_table3626
++ GCC_except_table3632
++ GCC_except_table3633
++ GCC_except_table3653
++ GCC_except_table3656
++ GCC_except_table3657
++ GCC_except_table3661
++ GCC_except_table3662
++ GCC_except_table3665
++ GCC_except_table3683
++ GCC_except_table3684
++ GCC_except_table3703
++ GCC_except_table3715
++ GCC_except_table3725
++ GCC_except_table3726
++ GCC_except_table3759
++ GCC_except_table3762
++ GCC_except_table3766
++ GCC_except_table3770
++ GCC_except_table3776
++ GCC_except_table3785
++ GCC_except_table3786
++ GCC_except_table3787
++ GCC_except_table3790
++ GCC_except_table3791
++ GCC_except_table3792
++ GCC_except_table3793
++ GCC_except_table3794
++ GCC_except_table3795
++ GCC_except_table3796
++ GCC_except_table3797
++ GCC_except_table3798
++ GCC_except_table3801
++ GCC_except_table3805
++ GCC_except_table3806
++ GCC_except_table3807
++ GCC_except_table3808
++ GCC_except_table3810
++ GCC_except_table3825
++ GCC_except_table3826
++ GCC_except_table3828
++ GCC_except_table3829
++ GCC_except_table3830
++ GCC_except_table3831
++ GCC_except_table3832
++ GCC_except_table3833
++ GCC_except_table3835
++ GCC_except_table3836
++ GCC_except_table3837
++ GCC_except_table3838
++ GCC_except_table3839
++ GCC_except_table3840
++ GCC_except_table3841
++ GCC_except_table3842
++ GCC_except_table3843
++ GCC_except_table3844
++ GCC_except_table3845
++ GCC_except_table3883
++ GCC_except_table3885
++ GCC_except_table3886
++ GCC_except_table3889
++ GCC_except_table3891
++ GCC_except_table3892
++ GCC_except_table3895
++ GCC_except_table3907
++ GCC_except_table3909
++ GCC_except_table3916
++ GCC_except_table3921
++ GCC_except_table3938
++ GCC_except_table3948
++ GCC_except_table3988
++ GCC_except_table3989
++ GCC_except_table3990
++ GCC_except_table3991
++ GCC_except_table4003
++ GCC_except_table4011
++ GCC_except_table4016
++ GCC_except_table4073
++ GCC_except_table4074
++ GCC_except_table4075
++ GCC_except_table4076
++ GCC_except_table4077
++ GCC_except_table4078
++ GCC_except_table4082
++ GCC_except_table4129
++ GCC_except_table4141
++ GCC_except_table4143
++ GCC_except_table4144
++ GCC_except_table4145
++ GCC_except_table4258
++ GCC_except_table4260
++ GCC_except_table4261
++ GCC_except_table4279
++ GCC_except_table4281
++ GCC_except_table4283
++ GCC_except_table4288
++ GCC_except_table4297
++ GCC_except_table4306
++ GCC_except_table4319
++ GCC_except_table4321
++ GCC_except_table4323
++ GCC_except_table4325
++ GCC_except_table4335
++ GCC_except_table4348
++ GCC_except_table4382
++ GCC_except_table4383
++ GCC_except_table4387
++ GCC_except_table4397
++ GCC_except_table4401
++ GCC_except_table4413
++ GCC_except_table4422
++ GCC_except_table4432
++ GCC_except_table4442
++ GCC_except_table4451
++ GCC_except_table4496
++ GCC_except_table4502
++ GCC_except_table4505
++ GCC_except_table4522
++ GCC_except_table4524
++ GCC_except_table4526
++ GCC_except_table4528
++ GCC_except_table4529
++ GCC_except_table4530
++ GCC_except_table4534
++ GCC_except_table4547
++ GCC_except_table4552
++ GCC_except_table4553
++ GCC_except_table4554
++ GCC_except_table4561
++ GCC_except_table4562
++ GCC_except_table4570
++ GCC_except_table4576
++ GCC_except_table4579
++ GCC_except_table4580
++ GCC_except_table4592
++ GCC_except_table4593
++ GCC_except_table4600
++ GCC_except_table4602
++ GCC_except_table4607
++ GCC_except_table4608
++ GCC_except_table4610
++ GCC_except_table4612
++ GCC_except_table4614
++ GCC_except_table4626
++ GCC_except_table4627
++ GCC_except_table4632
++ GCC_except_table4639
++ GCC_except_table4640
++ GCC_except_table4642
++ GCC_except_table4646
++ GCC_except_table4647
++ GCC_except_table4654
++ GCC_except_table4659
++ GCC_except_table4661
++ GCC_except_table4662
++ GCC_except_table4663
++ GCC_except_table4666
++ GCC_except_table4667
++ GCC_except_table4668
++ GCC_except_table4736
++ GCC_except_table4784
++ GCC_except_table4786
++ GCC_except_table4793
++ GCC_except_table4799
++ GCC_except_table4806
++ GCC_except_table4814
++ GCC_except_table4821
++ GCC_except_table4831
++ GCC_except_table4834
++ GCC_except_table4837
++ GCC_except_table4838
++ GCC_except_table4839
++ GCC_except_table4846
++ GCC_except_table4852
++ GCC_except_table4855
++ GCC_except_table4856
++ GCC_except_table4858
++ GCC_except_table4910
++ GCC_except_table4914
++ GCC_except_table4915
++ GCC_except_table4918
++ GCC_except_table4920
++ GCC_except_table4922
++ GCC_except_table4923
++ GCC_except_table4924
++ GCC_except_table4954
++ GCC_except_table4955
++ GCC_except_table4956
++ GCC_except_table4958
++ GCC_except_table4973
++ GCC_except_table5000
++ GCC_except_table5034
++ GCC_except_table5057
++ GCC_except_table5063
++ GCC_except_table5070
++ GCC_except_table5080
++ GCC_except_table5083
++ GCC_except_table5084
++ GCC_except_table5096
++ GCC_except_table5097
++ GCC_except_table5100
++ GCC_except_table5103
++ GCC_except_table5117
++ GCC_except_table5123
++ GCC_except_table5132
++ GCC_except_table5133
++ GCC_except_table5149
++ GCC_except_table5151
++ GCC_except_table5163
++ GCC_except_table5165
++ GCC_except_table5180
++ GCC_except_table5195
++ GCC_except_table5257
++ GCC_except_table5270
++ GCC_except_table5271
++ GCC_except_table5292
++ GCC_except_table5319
++ GCC_except_table5327
++ GCC_except_table5328
++ GCC_except_table5359
++ GCC_except_table5371
++ GCC_except_table5372
++ GCC_except_table5400
++ GCC_except_table5401
++ GCC_except_table5404
++ GCC_except_table5410
++ GCC_except_table5419
++ GCC_except_table5436
++ GCC_except_table5452
++ GCC_except_table5538
++ GCC_except_table5582
++ GCC_except_table5584
++ GCC_except_table5615
++ GCC_except_table5630
++ GCC_except_table5650
++ GCC_except_table5676
++ GCC_except_table5682
++ GCC_except_table5683
++ GCC_except_table5691
++ GCC_except_table5826
++ GCC_except_table5833
++ GCC_except_table5841
++ GCC_except_table5855
++ GCC_except_table5878
++ GCC_except_table5879
++ GCC_except_table5881
++ GCC_except_table5886
++ GCC_except_table5897
++ GCC_except_table5899
++ GCC_except_table5904
++ GCC_except_table5916
++ GCC_except_table5917
++ GCC_except_table5918
++ GCC_except_table5920
++ GCC_except_table5924
++ GCC_except_table5932
++ GCC_except_table5955
++ GCC_except_table5958
++ GCC_except_table5959
++ GCC_except_table5965
++ GCC_except_table5971
++ GCC_except_table5972
++ GCC_except_table5973
++ GCC_except_table5979
++ GCC_except_table5989
++ GCC_except_table5990
++ GCC_except_table5993
++ GCC_except_table6035
++ GCC_except_table6038
++ GCC_except_table6041
++ GCC_except_table6046
++ GCC_except_table6052
++ GCC_except_table6053
++ GCC_except_table6054
++ GCC_except_table6057
++ GCC_except_table6060
++ GCC_except_table6075
++ GCC_except_table6076
++ GCC_except_table6079
++ GCC_except_table6094
++ GCC_except_table6109
++ GCC_except_table6127
++ GCC_except_table6177
++ GCC_except_table6213
++ GCC_except_table6312
++ GCC_except_table6336
++ GCC_except_table6347
++ GCC_except_table6354
++ GCC_except_table6357
++ GCC_except_table6359
++ GCC_except_table6381
++ GCC_except_table6384
++ GCC_except_table6394
++ GCC_except_table6396
++ GCC_except_table6399
++ GCC_except_table6419
++ GCC_except_table6426
++ GCC_except_table6430
++ GCC_except_table6439
++ GCC_except_table6458
++ GCC_except_table7876
++ GCC_except_table7882
++ GCC_except_table7909
++ GCC_except_table7916
++ GCC_except_table7919
++ GCC_except_table7925
++ GCC_except_table7934
++ GCC_except_table7944
++ GCC_except_table7946
++ GCC_except_table7948
++ GCC_except_table7962
++ GCC_except_table7977
++ GCC_except_table7981
++ GCC_except_table7994
++ GCC_except_table7996
++ GCC_except_table7999
++ GCC_except_table8058
++ GCC_except_table8062
++ GCC_except_table8115
++ GCC_except_table8126
++ GCC_except_table8224
++ OBJC_IVAR_$_AGXG16GFamilyRenderContext_mtlnext._user_draw_token_offset
++ _ZL19agxCalcSparseInputsjjjjjjjjjjjjbbjjjjP27AGXSparseTextureConstInputsb.9107
++ _ZL19agxCalcSparseInputsjjjjjjjjjjjjbbjjjjP27AGXSparseTextureConstInputsb.9870
++ _ZL19agxsTwiddleAddressZI21AGXSConverterPassThruILb0ELm2ELj1EL12TwiddleOrder1EEEvNT_13twid_ptr_typeENS3_12lin_ptr_typeEjjjjjjjjmP21agxsTwiddledBlockInfoP14agxsSparseInfo.9874
++ _ZL19agxsTwiddleAddressZI21AGXSConverterPassThruILb1ELm2ELj1EL12TwiddleOrder1EEEvNT_13twid_ptr_typeENS3_12lin_ptr_typeEjjjjjjjjmP21agxsTwiddledBlockInfoP14agxsSparseInfo.9882
++ _ZL28get_level_offset_within_tailjjjjjjjb.9871
++ _ZZL37agxaBindNullResourceToHardwareCommandP17IOGPUResourceListjE18null_resource_data.7843
++ _ZZL56dispatchTheadgroupDimensionMismatchedWithComputePipelinevENK3$_0clB14[AGX] Crashed.Ev.4970
++ __Block_byref_object_copy_.255
++ __Block_byref_object_copy_.273
++ __Block_byref_object_copy_.278
++ __Block_byref_object_copy_.3125
++ __Block_byref_object_copy_.3551
++ __Block_byref_object_copy_.3912
++ __Block_byref_object_copy_.494
++ __Block_byref_object_copy_.499
++ __Block_byref_object_copy_.6456
++ __Block_byref_object_copy_.7853
++ __Block_byref_object_copy_.9552
++ __Block_byref_object_dispose_.256
++ __Block_byref_object_dispose_.274
++ __Block_byref_object_dispose_.279
++ __Block_byref_object_dispose_.3126
++ __Block_byref_object_dispose_.3552
++ __Block_byref_object_dispose_.3913
++ __Block_byref_object_dispose_.495
++ __Block_byref_object_dispose_.500
++ __Block_byref_object_dispose_.6457
++ __Block_byref_object_dispose_.7854
++ __Block_byref_object_dispose_.9553
++ __ZGVZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE20performEnqueueKernelE19eAGXDataBufferPoolsyjPyE22per_shader_extra_space
++ __ZGVZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE20performEnqueueKernelE19eAGXDataBufferPoolsyjPyE31brk_handler_end_of_shader_alloc
++ __ZGVZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE20performEnqueueKernelE19eAGXDataBufferPoolsyjPyE22per_shader_extra_space
++ __ZGVZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE20performEnqueueKernelE19eAGXDataBufferPoolsyjPyE31brk_handler_end_of_shader_alloc
++ __ZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE20performEnqueueKernelE19eAGXDataBufferPoolsyjPy
++ __ZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE24duplicateShaderAddressesEv
++ __ZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE26appendProgramAddressTablesEv
++ __ZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE16UserCommandScopeD1Ev
++ __ZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE20performEnqueueKernelE19eAGXDataBufferPoolsyjPy
++ __ZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE24duplicateShaderAddressesEv
++ __ZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE26appendProgramAddressTablesEv
++ __ZNK3AGX15ComputePipelineINS_6HAL20010ObjClassesENS1_7ClassesENS1_8EncodersEE22getPipelineBinariesMapEP8NSString
++ __ZNK3AGX15ComputePipelineINS_6HAL20010ObjClassesENS1_7ClassesENS1_8EncodersEE26appendProgramAddressTablesEP14NSMutableArrayIPU45objcproto34MTLProgramAddressTableMappedBinary11objc_objectEP8NSString
++ __ZNK3AGX26StateLoaderProgramsTrackerINS_6HAL2006DeviceEE26appendProgramAddressTablesEP14NSMutableArrayIPU45objcproto34MTLProgramAddressTableMappedBinary11objc_objectEP19NSMutableDictionaryIP8NSStringPS4_IPU33objcproto22MTLPipelineStateBinary11objc_objectEESB_
++ __ZNKSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE7__cloneEPNS0_6__baseIS9_EE
++ __ZNKSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE7__cloneEv
++ __ZNKSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE7__cloneEPNS0_6__baseIS9_EE
++ __ZNKSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE7__cloneEv
++ __ZNKSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE7__cloneEPNS0_6__baseIS9_EE
++ __ZNKSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE7__cloneEv
++ __ZNKSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE7__cloneEPNS0_6__baseIS9_EE
++ __ZNKSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE7__cloneEv
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE18destroy_deallocateEv
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE7destroyEv
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEED0Ev
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEED1Ev
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEEclEOS8_
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE18destroy_deallocateEv
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE7destroyEv
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEED0Ev
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEED1Ev
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEEclEOS8_
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE18destroy_deallocateEv
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE7destroyEv
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEED0Ev
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEED1Ev
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEEclEOS8_
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE18destroy_deallocateEv
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE7destroyEv
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEED0Ev
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEED1Ev
++ __ZNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEEclEOS8_
++ __ZNSt3__112__hash_tableIyNS_4hashIyEENS_8equal_toIyEENS_9allocatorIyEEE25__emplace_unique_key_argsIyJRKyEEENS_4pairINS_15__hash_iteratorIPNS_11__hash_nodeIyPvEEEEbEERKT_DpOT0_
++ __ZNSt3__113unordered_setIyNS_4hashIyEENS_8equal_toIyEENS_9allocatorIyEEED1B8nn200100Ev
++ __ZNSt3__16vectorIN3AGX14ComputeContextINS1_6HAL2008EncodersENS3_7ClassesENS3_10ObjClassesENS3_15CommandEncodingENS3_28EncoderComputeServiceClassesEE16VirtualSubstreamENS_9allocatorISA_EEED1B8nn200100Ev
++ __ZNSt3__16vectorIN3AGX14ComputeContextINS1_6HAL2008EncodersENS3_7ClassesENS3_10ObjClassesENS3_19CommandEncodingNextENS3_32EncoderComputeServiceClassesNextEE16VirtualSubstreamENS_9allocatorISA_EEED1B8nn200100Ev
++ __ZTVNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEEE
++ __ZTVNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEEE
++ __ZTVNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEEE
++ __ZTVNSt3__110__function6__funcIZ116-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEEE
++ __ZZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE20performEnqueueKernelE19eAGXDataBufferPoolsyjPyE22per_shader_extra_space
++ __ZZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE20performEnqueueKernelE19eAGXDataBufferPoolsyjPyE31brk_handler_end_of_shader_alloc
++ __ZZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE20performEnqueueKernelE19eAGXDataBufferPoolsyjPyE22per_shader_extra_space
++ __ZZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE20performEnqueueKernelE19eAGXDataBufferPoolsyjPyE31brk_handler_end_of_shader_alloc
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.240
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.241
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.244
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.253
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.254
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.258
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.263
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke_2.262
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.497
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.502
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke_2.498
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke_2.505
++ ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke_3.506
++ ___ZN3AGX17LegacyBlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS7_jjjj_block_invoke.276
++ ___ZN3AGX17LegacyBlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS7_jjjj_block_invoke.281
++ ___ZN3AGX17LegacyBlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS7_jjjj_block_invoke_2.284
++ ___ZN3AGX17LegacyBlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS7_jjjj_block_invoke_3.285
++ ___ZN3AGX23UserCommonShaderFactoryINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE23createIntersectionFnSetEP21MTLFunctionDescriptorPU22objcproto11MTLFunction11objc_objectP19AGXG16GFamilyDeviceP26AGXG16GFamilyBinaryArchivePP7NSErrorPU27objcproto16MTL4CompilerTask11objc_objectU13block_pointerFvSF_E_block_invoke.3924
++ ___ZN3AGX23UserCommonShaderFactoryINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE31createDynamicLibraryForFunctionEP21MTLFunctionDescriptorPU22objcproto11MTLFunction11objc_objectP19AGXG16GFamilyDeviceP26AGXG16GFamilyBinaryArchivePP7NSErrorPU27objcproto16MTL4CompilerTask11objc_objectU13block_pointerFvSF_E_block_invoke.3921
++ ___ZN3AGX23UserCommonShaderFactoryINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE31createDynamicLibraryForFunctionEP21MTLFunctionDescriptorPU22objcproto11MTLFunction11objc_objectP19AGXG16GFamilyDeviceP26AGXG16GFamilyBinaryArchivePP7NSErrorPU27objcproto16MTL4CompilerTask11objc_objectU13block_pointerFvSF_E_block_invoke_2.3922
++ ___ZN3AGX6DeviceINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE30getOrCreateIFBEmulationIFTableILb1EEENSt3__19enable_ifIXT_EPNS1_41IntersectionFunctionBuffersEmulationTableEE4typeEv_block_invoke.4770
++ ___ZN3AGX6DeviceINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE30getOrCreateIFBEmulationIFTableILb1EEENSt3__19enable_ifIXT_EPNS1_41IntersectionFunctionBuffersEmulationTableEE4typeEv_block_invoke.4978
++ ___ZN3AGX6DeviceINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE30getOrCreateIFBEmulationIFTableILb1EEENSt3__19enable_ifIXT_EPNS1_41IntersectionFunctionBuffersEmulationTableEE4typeEv_block_invoke.6943
++ ___ZN3AGX6DeviceINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE30getOrCreateIFBEmulationIFTableILb1EEENSt3__19enable_ifIXT_EPNS1_41IntersectionFunctionBuffersEmulationTableEE4typeEv_block_invoke.7861
++ ___ZN3AGX6DeviceINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE30getOrCreateIFBEmulationIFTableILb1EEENSt3__19enable_ifIXT_EPNS1_41IntersectionFunctionBuffersEmulationTableEE4typeEv_block_invoke.8488
++ __block_descriptor_tmp.11187
++ __block_descriptor_tmp.11601
++ __block_literal_global.10204
++ __block_literal_global.10244
++ __block_literal_global.10687
++ __block_literal_global.11185
++ __block_literal_global.11599
++ __block_literal_global.247
++ __block_literal_global.261
++ __block_literal_global.270
++ __block_literal_global.283
++ __block_literal_global.396
++ __block_literal_global.415
++ __block_literal_global.417
++ __block_literal_global.423
++ __block_literal_global.491
++ __block_literal_global.504
++ __block_literal_global.609
++ __block_literal_global.7411
++ __block_literal_global.7858
++ _objc_msgSend$initWithCommandBuffer:allocator:captureProgramAddressTable:
++ _objc_msgSend$initWithCommandBuffer:allocator:descriptor:options:
++ _objc_msgSend$initWithCommandBuffer:allocator:descriptor:options:captureProgramAddressTable:
++ _objc_msgSend$performEndEncoding
++ _objc_msgSend$sampledComputeCommandEncoder
++ _objc_msgSend$sampledRenderCommandEncoderWithDescriptor:
++ _objc_msgSend$stringByAppendingString:
+- -[AGXG16GFamilyComputeContext_mtlnext initWithCommandBuffer:allocator:enableStateLoaderProgramTracking:]
+- -[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]
+- -[AGXG16GFamilySampledComputeContext_mtlnext dealloc]
+- -[AGXG16GFamilySampledComputeContext_mtlnext destroyImpl]
+- -[AGXG16GFamilySampledComputeContext_mtlnext dispatchThreadgroups:threadsPerThreadgroup:]
+- -[AGXG16GFamilySampledComputeContext_mtlnext dispatchThreadgroupsWithIndirectBuffer:threadsPerThreadgroup:]
+- -[AGXG16GFamilySampledComputeContext_mtlnext dispatchThreads:threadsPerThreadgroup:]
+- -[AGXG16GFamilySampledComputeContext_mtlnext dispatchThreadsWithIndirectBuffer:]
+- -[AGXG16GFamilySampledComputeContext_mtlnext executeCommandsInBuffer:indirectBuffer:]
+- -[AGXG16GFamilySampledComputeContext_mtlnext executeCommandsInBuffer:withRange:]
+- -[AGXG16GFamilySampledComputeContext_mtlnext initWithCommandBuffer:allocator:programInfoBuffer:capacity:]
+- -[AGXG16GFamilySampledRenderContext_mtlnext commandBatchIdOffset]
+- -[AGXG16GFamilySampledRenderContext_mtlnext commandBatchIdRangeMin:max:]
+- -[AGXG16GFamilySampledRenderContext_mtlnext endEncoding]
+- -[AGXG16GFamilySampledRenderContext_mtlnext filterCounterRangeWithFirstBatch:lastBatch:filterIndex:]
+- -[AGXG16GFamilySampledRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:programInfoBuffer:capacity:]
+- GCC_except_table2430
+- GCC_except_table2450
+- GCC_except_table2455
+- GCC_except_table2474
+- GCC_except_table2476
+- GCC_except_table2491
+- GCC_except_table2509
+- GCC_except_table2511
+- GCC_except_table2526
+- GCC_except_table2528
+- GCC_except_table2537
+- GCC_except_table2546
+- GCC_except_table2561
+- GCC_except_table2576
+- GCC_except_table2591
+- GCC_except_table2593
+- GCC_except_table2600
+- GCC_except_table2607
+- GCC_except_table2609
+- GCC_except_table2617
+- GCC_except_table2624
+- GCC_except_table2641
+- GCC_except_table2656
+- GCC_except_table2671
+- GCC_except_table2686
+- GCC_except_table2701
+- GCC_except_table2703
+- GCC_except_table2711
+- GCC_except_table2718
+- GCC_except_table2733
+- GCC_except_table2748
+- GCC_except_table2763
+- GCC_except_table2778
+- GCC_except_table2800
+- GCC_except_table2815
+- GCC_except_table2838
+- GCC_except_table2839
+- GCC_except_table2844
+- GCC_except_table2849
+- GCC_except_table2850
+- GCC_except_table2856
+- GCC_except_table2857
+- GCC_except_table2861
+- GCC_except_table2865
+- GCC_except_table2868
+- GCC_except_table2873
+- GCC_except_table2884
+- GCC_except_table2889
+- GCC_except_table2896
+- GCC_except_table2899
+- GCC_except_table2900
+- GCC_except_table2925
+- GCC_except_table2957
+- GCC_except_table2979
+- GCC_except_table2987
+- GCC_except_table3037
+- GCC_except_table3052
+- GCC_except_table3053
+- GCC_except_table3058
+- GCC_except_table3062
+- GCC_except_table3101
+- GCC_except_table3102
+- GCC_except_table3103
+- GCC_except_table3112
+- GCC_except_table3115
+- GCC_except_table3125
+- GCC_except_table3126
+- GCC_except_table3134
+- GCC_except_table3139
+- GCC_except_table3164
+- GCC_except_table3173
+- GCC_except_table3178
+- GCC_except_table3204
+- GCC_except_table3219
+- GCC_except_table3220
+- GCC_except_table3234
+- GCC_except_table3237
+- GCC_except_table3239
+- GCC_except_table3240
+- GCC_except_table3247
+- GCC_except_table3258
+- GCC_except_table3260
+- GCC_except_table3265
+- GCC_except_table3286
+- GCC_except_table3287
+- GCC_except_table3288
+- GCC_except_table3296
+- GCC_except_table3297
+- GCC_except_table3319
+- GCC_except_table3320
+- GCC_except_table3322
+- GCC_except_table3342
+- GCC_except_table3345
+- GCC_except_table3360
+- GCC_except_table3363
+- GCC_except_table3372
+- GCC_except_table3374
+- GCC_except_table3382
+- GCC_except_table3383
+- GCC_except_table3391
+- GCC_except_table3393
+- GCC_except_table3471
+- GCC_except_table3502
+- GCC_except_table3504
+- GCC_except_table3510
+- GCC_except_table3532
+- GCC_except_table3557
+- GCC_except_table3561
+- GCC_except_table3565
+- GCC_except_table3568
+- GCC_except_table3569
+- GCC_except_table3590
+- GCC_except_table3614
+- GCC_except_table3615
+- GCC_except_table3621
+- GCC_except_table3627
+- GCC_except_table3628
+- GCC_except_table3643
+- GCC_except_table3650
+- GCC_except_table3651
+- GCC_except_table3654
+- GCC_except_table3655
+- GCC_except_table3658
+- GCC_except_table3676
+- GCC_except_table3677
+- GCC_except_table3696
+- GCC_except_table3708
+- GCC_except_table3718
+- GCC_except_table3719
+- GCC_except_table3752
+- GCC_except_table3758
+- GCC_except_table3767
+- GCC_except_table3774
+- GCC_except_table3812
+- GCC_except_table3814
+- GCC_except_table3819
+- GCC_except_table3894
+- GCC_except_table3896
+- GCC_except_table3898
+- GCC_except_table3910
+- GCC_except_table3927
+- GCC_except_table3937
+- GCC_except_table3977
+- GCC_except_table3978
+- GCC_except_table3979
+- GCC_except_table3980
+- GCC_except_table3992
+- GCC_except_table4000
+- GCC_except_table4005
+- GCC_except_table4062
+- GCC_except_table4063
+- GCC_except_table4064
+- GCC_except_table4065
+- GCC_except_table4066
+- GCC_except_table4067
+- GCC_except_table4071
+- GCC_except_table4118
+- GCC_except_table4119
+- GCC_except_table4122
+- GCC_except_table4132
+- GCC_except_table4134
+- GCC_except_table4239
+- GCC_except_table4247
+- GCC_except_table4249
+- GCC_except_table4264
+- GCC_except_table4268
+- GCC_except_table4270
+- GCC_except_table4272
+- GCC_except_table4277
+- GCC_except_table4295
+- GCC_except_table4308
+- GCC_except_table4310
+- GCC_except_table4312
+- GCC_except_table4314
+- GCC_except_table4324
+- GCC_except_table4337
+- GCC_except_table4371
+- GCC_except_table4372
+- GCC_except_table4376
+- GCC_except_table4386
+- GCC_except_table4390
+- GCC_except_table4402
+- GCC_except_table4411
+- GCC_except_table4421
+- GCC_except_table4431
+- GCC_except_table4440
+- GCC_except_table4485
+- GCC_except_table4491
+- GCC_except_table4494
+- GCC_except_table4504
+- GCC_except_table4506
+- GCC_except_table4511
+- GCC_except_table4513
+- GCC_except_table4518
+- GCC_except_table4519
+- GCC_except_table4523
+- GCC_except_table4536
+- GCC_except_table4541
+- GCC_except_table4542
+- GCC_except_table4543
+- GCC_except_table4548
+- GCC_except_table4549
+- GCC_except_table4550
+- GCC_except_table4551
+- GCC_except_table4558
+- GCC_except_table4565
+- GCC_except_table4568
+- GCC_except_table4581
+- GCC_except_table4589
+- GCC_except_table4590
+- GCC_except_table4591
+- GCC_except_table4596
+- GCC_except_table4597
+- GCC_except_table4599
+- GCC_except_table4603
+- GCC_except_table4604
+- GCC_except_table4613
+- GCC_except_table4616
+- GCC_except_table4620
+- GCC_except_table4621
+- GCC_except_table4625
+- GCC_except_table4628
+- GCC_except_table4629
+- GCC_except_table4641
+- GCC_except_table4643
+- GCC_except_table4644
+- GCC_except_table4648
+- GCC_except_table4650
+- GCC_except_table4651
+- GCC_except_table4656
+- GCC_except_table4657
+- GCC_except_table4725
+- GCC_except_table4773
+- GCC_except_table4775
+- GCC_except_table4782
+- GCC_except_table4788
+- GCC_except_table4795
+- GCC_except_table4803
+- GCC_except_table4809
+- GCC_except_table4810
+- GCC_except_table4811
+- GCC_except_table4817
+- GCC_except_table4819
+- GCC_except_table4823
+- GCC_except_table4824
+- GCC_except_table4825
+- GCC_except_table4826
+- GCC_except_table4827
+- GCC_except_table4845
+- GCC_except_table4899
+- GCC_except_table4904
+- GCC_except_table4907
+- GCC_except_table4909
+- GCC_except_table4911
+- GCC_except_table4912
+- GCC_except_table4913
+- GCC_except_table4933
+- GCC_except_table4943
+- GCC_except_table4945
+- GCC_except_table4947
+- GCC_except_table4962
+- GCC_except_table4989
+- GCC_except_table5012
+- GCC_except_table5046
+- GCC_except_table5052
+- GCC_except_table5059
+- GCC_except_table5069
+- GCC_except_table5072
+- GCC_except_table5073
+- GCC_except_table5074
+- GCC_except_table5081
+- GCC_except_table5086
+- GCC_except_table5089
+- GCC_except_table5106
+- GCC_except_table5111
+- GCC_except_table5112
+- GCC_except_table5138
+- GCC_except_table5140
+- GCC_except_table5152
+- GCC_except_table5154
+- GCC_except_table5169
+- GCC_except_table5184
+- GCC_except_table5246
+- GCC_except_table5259
+- GCC_except_table5260
+- GCC_except_table5281
+- GCC_except_table5308
+- GCC_except_table5316
+- GCC_except_table5317
+- GCC_except_table5348
+- GCC_except_table5360
+- GCC_except_table5361
+- GCC_except_table5382
+- GCC_except_table5389
+- GCC_except_table5390
+- GCC_except_table5399
+- GCC_except_table5408
+- GCC_except_table5425
+- GCC_except_table5441
+- GCC_except_table5527
+- GCC_except_table5568
+- GCC_except_table5570
+- GCC_except_table5601
+- GCC_except_table5616
+- GCC_except_table5636
+- GCC_except_table5662
+- GCC_except_table5668
+- GCC_except_table5669
+- GCC_except_table5677
+- GCC_except_table5798
+- GCC_except_table5819
+- GCC_except_table5827
+- GCC_except_table5845
+- GCC_except_table5868
+- GCC_except_table5869
+- GCC_except_table5870
+- GCC_except_table5872
+- GCC_except_table5888
+- GCC_except_table5890
+- GCC_except_table5895
+- GCC_except_table5907
+- GCC_except_table5908
+- GCC_except_table5909
+- GCC_except_table5911
+- GCC_except_table5915
+- GCC_except_table5923
+- GCC_except_table5946
+- GCC_except_table5949
+- GCC_except_table5950
+- GCC_except_table5953
+- GCC_except_table5954
+- GCC_except_table5956
+- GCC_except_table5964
+- GCC_except_table5970
+- GCC_except_table5980
+- GCC_except_table5981
+- GCC_except_table5984
+- GCC_except_table6016
+- GCC_except_table6024
+- GCC_except_table6026
+- GCC_except_table6029
+- GCC_except_table6032
+- GCC_except_table6037
+- GCC_except_table6039
+- GCC_except_table6044
+- GCC_except_table6045
+- GCC_except_table6066
+- GCC_except_table6067
+- GCC_except_table6070
+- GCC_except_table6085
+- GCC_except_table6100
+- GCC_except_table6118
+- GCC_except_table6168
+- GCC_except_table6204
+- GCC_except_table6303
+- GCC_except_table6327
+- GCC_except_table6338
+- GCC_except_table6345
+- GCC_except_table6348
+- GCC_except_table6350
+- GCC_except_table6382
+- GCC_except_table6387
+- GCC_except_table6395
+- GCC_except_table6398
+- GCC_except_table6400
+- GCC_except_table6420
+- GCC_except_table6429
+- GCC_except_table6431
+- GCC_except_table6440
+- GCC_except_table6459
+- GCC_except_table7877
+- GCC_except_table7883
+- GCC_except_table7912
+- GCC_except_table7917
+- GCC_except_table7920
+- GCC_except_table7927
+- GCC_except_table7935
+- GCC_except_table7945
+- GCC_except_table7947
+- GCC_except_table7951
+- GCC_except_table7964
+- GCC_except_table7979
+- GCC_except_table7982
+- GCC_except_table7995
+- GCC_except_table7997
+- GCC_except_table8000
+- GCC_except_table8060
+- GCC_except_table8063
+- GCC_except_table8118
+- GCC_except_table8127
+- GCC_except_table8225
+- OBJC_IVAR_$_AGXG16GFamilySampledComputeContext_mtlnext._sampled_impl
+- OBJC_IVAR_$_AGXG16GFamilySampledRenderContext_mtlnext._user_draw_token_offset
+- _ZL19agxCalcSparseInputsjjjjjjjjjjjjbbjjjjP27AGXSparseTextureConstInputsb.9035
+- _ZL19agxCalcSparseInputsjjjjjjjjjjjjbbjjjjP27AGXSparseTextureConstInputsb.9797
+- _ZL19agxsTwiddleAddressZI21AGXSConverterPassThruILb0ELm2ELj1EL12TwiddleOrder1EEEvNT_13twid_ptr_typeENS3_12lin_ptr_typeEjjjjjjjjmP21agxsTwiddledBlockInfoP14agxsSparseInfo.9801
+- _ZL19agxsTwiddleAddressZI21AGXSConverterPassThruILb1ELm2ELj1EL12TwiddleOrder1EEEvNT_13twid_ptr_typeENS3_12lin_ptr_typeEjjjjjjjjmP21agxsTwiddledBlockInfoP14agxsSparseInfo.9809
+- _ZL28get_level_offset_within_tailjjjjjjjb.9798
+- _ZZL37agxaBindNullResourceToHardwareCommandP17IOGPUResourceListjE18null_resource_data.7754
+- _ZZL56dispatchTheadgroupDimensionMismatchedWithComputePipelinevENK3$_0clB14[AGX] Crashed.Ev.4937
+- __Block_byref_object_copy_.248
+- __Block_byref_object_copy_.266
+- __Block_byref_object_copy_.271
+- __Block_byref_object_copy_.3122
+- __Block_byref_object_copy_.3541
+- __Block_byref_object_copy_.3900
+- __Block_byref_object_copy_.439
+- __Block_byref_object_copy_.444
+- __Block_byref_object_copy_.6352
+- __Block_byref_object_copy_.7764
+- __Block_byref_object_copy_.9479
+- __Block_byref_object_dispose_.249
+- __Block_byref_object_dispose_.267
+- __Block_byref_object_dispose_.272
+- __Block_byref_object_dispose_.3123
+- __Block_byref_object_dispose_.3542
+- __Block_byref_object_dispose_.3901
+- __Block_byref_object_dispose_.440
+- __Block_byref_object_dispose_.445
+- __Block_byref_object_dispose_.6353
+- __Block_byref_object_dispose_.7765
+- __Block_byref_object_dispose_.9480
+- __OBJC_$_INSTANCE_VARIABLES_AGXG16GFamilySampledComputeContext_mtlnext
+- __ZGVZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE20performEnqueueKernelE19eAGXDataBufferPoolsyPKNS1_15ComputePipelineEjPyE22per_shader_extra_space
+- __ZGVZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE20performEnqueueKernelE19eAGXDataBufferPoolsyPKNS1_15ComputePipelineEjPyE31brk_handler_end_of_shader_alloc
+- __ZGVZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE20performEnqueueKernelE19eAGXDataBufferPoolsyPKNS1_15ComputePipelineEjPyE22per_shader_extra_space
+- __ZGVZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE20performEnqueueKernelE19eAGXDataBufferPoolsyPKNS1_15ComputePipelineEjPyE31brk_handler_end_of_shader_alloc
+- __ZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE20performEnqueueKernelE19eAGXDataBufferPoolsyPKNS1_15ComputePipelineEjPy
+- __ZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE20performEnqueueKernelE19eAGXDataBufferPoolsyPKNS1_15ComputePipelineEjPy
+- __ZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE41executeKernelThreadgroupsIndirectInternalE19eAGXDataBufferPoolsy7MTLSize
+- __ZN3AGX20SampledRenderContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextEE24duplicateShaderAddressesEv
+- __ZN3AGX21SampledComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE24duplicateShaderAddressesEv
+- __ZN3AGX21SampledComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE24duplicateShaderAddressesEv
+- __ZN3AGX6HAL20013ContextCommonD2Ev
+- __ZNK3AGX15ComputePipelineINS_6HAL20010ObjClassesENS1_7ClassesENS1_8EncodersEE26appendProgramAddressTablesEP14NSMutableArrayIPU45objcproto34MTLProgramAddressTableMappedBinary11objc_objectE
+- __ZNK3AGX26StateLoaderProgramsTrackerINS_6HAL2006DeviceEE26appendProgramAddressTablesEP14NSMutableArrayIPU45objcproto34MTLProgramAddressTableMappedBinary11objc_objectEP19NSMutableDictionaryIP8NSStringPS4_IPU33objcproto22MTLPipelineStateBinary11objc_objectEE
+- __ZNKSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE7__cloneEPNS0_6__baseIS9_EE
+- __ZNKSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE7__cloneEv
+- __ZNKSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE7__cloneEPNS0_6__baseIS9_EE
+- __ZNKSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE7__cloneEv
+- __ZNKSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE7__cloneEPNS0_6__baseIS9_EE
+- __ZNKSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE7__cloneEv
+- __ZNKSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE7__cloneEPNS0_6__baseIS9_EE
+- __ZNKSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE7__cloneEv
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE18destroy_deallocateEv
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE7destroyEv
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEED0Ev
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEED1Ev
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEEclEOS8_
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE18destroy_deallocateEv
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEE7destroyEv
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEED0Ev
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEED1Ev
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEEclEOS8_
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE18destroy_deallocateEv
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE7destroyEv
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEED0Ev
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEED1Ev
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEEclEOS8_
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE18destroy_deallocateEv
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEE7destroyEv
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEED0Ev
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEED1Ev
+- __ZNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEEclEOS8_
+- __ZTVNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_11NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEEE
+- __ZTVNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_12NS_9allocatorIS2_EEFvPN3AGX6HAL20011FramebufferEEEE
+- __ZTVNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_13NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEEE
+- __ZTVNSt3__110__function6__funcIZ122-[AGXG16GFamilyRenderContext_mtlnext initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:]E4$_14NS_9allocatorIS2_EEFvPN3AGX6HAL20014RenderContextBEEEE
+- __ZZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE20performEnqueueKernelE19eAGXDataBufferPoolsyPKNS1_15ComputePipelineEjPyE22per_shader_extra_space
+- __ZZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingENS1_28EncoderComputeServiceClassesEE20performEnqueueKernelE19eAGXDataBufferPoolsyPKNS1_15ComputePipelineEjPyE31brk_handler_end_of_shader_alloc
+- __ZZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE20performEnqueueKernelE19eAGXDataBufferPoolsyPKNS1_15ComputePipelineEjPyE22per_shader_extra_space
+- __ZZN3AGX14ComputeContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextENS1_32EncoderComputeServiceClassesNextEE20performEnqueueKernelE19eAGXDataBufferPoolsyPKNS1_15ComputePipelineEjPyE31brk_handler_end_of_shader_alloc
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.233
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.234
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.237
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.246
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.247
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.251
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.256
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_15CommandEncodingEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke_2.255
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.442
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke.447
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke_2.443
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke_2.450
+- ___ZN3AGX11BlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesENS1_19CommandEncodingNextEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS8_jjjj_block_invoke_3.451
+- ___ZN3AGX17LegacyBlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS7_jjjj_block_invoke.269
+- ___ZN3AGX17LegacyBlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS7_jjjj_block_invoke.274
+- ___ZN3AGX17LegacyBlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS7_jjjj_block_invoke_2.270
+- ___ZN3AGX17LegacyBlitContextINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE20copyTextureToTextureEP20AGXG16GFamilyTexturejjS7_jjjj_block_invoke_3.278
+- ___ZN3AGX23UserCommonShaderFactoryINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE23createIntersectionFnSetEP21MTLFunctionDescriptorPU22objcproto11MTLFunction11objc_objectP19AGXG16GFamilyDeviceP26AGXG16GFamilyBinaryArchivePP7NSErrorPU27objcproto16MTL4CompilerTask11objc_objectU13block_pointerFvSF_E_block_invoke.3912
+- ___ZN3AGX23UserCommonShaderFactoryINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE31createDynamicLibraryForFunctionEP21MTLFunctionDescriptorPU22objcproto11MTLFunction11objc_objectP19AGXG16GFamilyDeviceP26AGXG16GFamilyBinaryArchivePP7NSErrorPU27objcproto16MTL4CompilerTask11objc_objectU13block_pointerFvSF_E_block_invoke.3909
+- ___ZN3AGX23UserCommonShaderFactoryINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE31createDynamicLibraryForFunctionEP21MTLFunctionDescriptorPU22objcproto11MTLFunction11objc_objectP19AGXG16GFamilyDeviceP26AGXG16GFamilyBinaryArchivePP7NSErrorPU27objcproto16MTL4CompilerTask11objc_objectU13block_pointerFvSF_E_block_invoke_2.3910
+- ___ZN3AGX6DeviceINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE30getOrCreateIFBEmulationIFTableILb1EEENSt3__19enable_ifIXT_EPNS1_41IntersectionFunctionBuffersEmulationTableEE4typeEv_block_invoke.4751
+- ___ZN3AGX6DeviceINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE30getOrCreateIFBEmulationIFTableILb1EEENSt3__19enable_ifIXT_EPNS1_41IntersectionFunctionBuffersEmulationTableEE4typeEv_block_invoke.4939
+- ___ZN3AGX6DeviceINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE30getOrCreateIFBEmulationIFTableILb1EEENSt3__19enable_ifIXT_EPNS1_41IntersectionFunctionBuffersEmulationTableEE4typeEv_block_invoke.6837
+- ___ZN3AGX6DeviceINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE30getOrCreateIFBEmulationIFTableILb1EEENSt3__19enable_ifIXT_EPNS1_41IntersectionFunctionBuffersEmulationTableEE4typeEv_block_invoke.7772
+- ___ZN3AGX6DeviceINS_6HAL2008EncodersENS1_7ClassesENS1_10ObjClassesEE30getOrCreateIFBEmulationIFTableILb1EEENSt3__19enable_ifIXT_EPNS1_41IntersectionFunctionBuffersEmulationTableEE4typeEv_block_invoke.8411
+- __block_descriptor_tmp.11085
+- __block_descriptor_tmp.11499
+- __block_literal_global.10134
+- __block_literal_global.10174
+- __block_literal_global.10586
+- __block_literal_global.11083
+- __block_literal_global.11497
+- __block_literal_global.240
+- __block_literal_global.254
+- __block_literal_global.263
+- __block_literal_global.276
+- __block_literal_global.354
+- __block_literal_global.373
+- __block_literal_global.375
+- __block_literal_global.381
+- __block_literal_global.436
+- __block_literal_global.449
+- __block_literal_global.567
+- __block_literal_global.7320
+- __block_literal_global.7769
+- _objc_msgSend$initWithCommandBuffer:allocator:descriptor:options:enableStateLoaderProgramTracking:
+- _objc_msgSend$initWithCommandBuffer:allocator:descriptor:options:programInfoBuffer:capacity:
+- _objc_msgSend$initWithCommandBuffer:allocator:enableStateLoaderProgramTracking:
+- _objc_msgSend$initWithCommandBuffer:allocator:programInfoBuffer:capacity:
+
+```

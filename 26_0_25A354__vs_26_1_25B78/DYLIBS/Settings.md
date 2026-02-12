@@ -1,0 +1,183 @@
+## Settings
+
+> `/System/Library/PrivateFrameworks/Settings.framework/Versions/A/Settings`
+
+```diff
+
+-224.0.0.0.0
+-  __TEXT.__text: 0x8c2d0
+-  __TEXT.__auth_stubs: 0x24b0
++224.1.3.0.0
++  __TEXT.__text: 0x935cc
++  __TEXT.__auth_stubs: 0x25b0
+   __TEXT.__delay_helper: 0x158
+   __TEXT.__objc_methlist: 0xc98
+-  __TEXT.__const: 0x54d8
+-  __TEXT.__cstring: 0x48bd
+-  __TEXT.__constg_swiftt: 0x2aa0
+-  __TEXT.__swift5_typeref: 0x2769
+-  __TEXT.__swift5_reflstr: 0x15cb
+-  __TEXT.__swift5_fieldmd: 0x1778
+-  __TEXT.__swift5_builtin: 0x104
+-  __TEXT.__swift5_assocty: 0x6c0
+-  __TEXT.__swift5_capture: 0x624
+-  __TEXT.__swift5_proto: 0x308
+-  __TEXT.__swift5_types: 0x1dc
+-  __TEXT.__swift5_mpenum: 0x20
+-  __TEXT.__swift5_protos: 0x2c
++  __TEXT.__const: 0x6860
++  __TEXT.__cstring: 0x491d
++  __TEXT.__constg_swiftt: 0x30a4
++  __TEXT.__swift5_typeref: 0x2bd5
++  __TEXT.__swift5_reflstr: 0x174b
++  __TEXT.__swift5_fieldmd: 0x1928
++  __TEXT.__swift5_builtin: 0x118
++  __TEXT.__swift5_assocty: 0x780
++  __TEXT.__swift5_capture: 0x654
++  __TEXT.__swift5_proto: 0x328
++  __TEXT.__swift5_types: 0x208
++  __TEXT.__swift5_mpenum: 0x28
++  __TEXT.__swift5_protos: 0x30
+   __TEXT.__oslogstring: 0x1121
+   __TEXT.__swift_as_entry: 0x90
+   __TEXT.__swift_as_ret: 0x90
+   __TEXT.__lldbsummaries: 0x86
+-  __TEXT.__unwind_info: 0x20e8
+-  __TEXT.__eh_frame: 0x1f30
++  __TEXT.__unwind_info: 0x2318
++  __TEXT.__eh_frame: 0x1f98
+   __TEXT.__objc_classname: 0xc1
+   __TEXT.__objc_methname: 0x149a
+   __TEXT.__objc_methtype: 0x303
+-  __DATA_CONST.__got: 0x7d0
+-  __DATA_CONST.__const: 0x4f8
+-  __DATA_CONST.__objc_classlist: 0x120
++  __DATA_CONST.__got: 0x848
++  __DATA_CONST.__const: 0x508
++  __DATA_CONST.__objc_classlist: 0x128
+   __DATA_CONST.__objc_protolist: 0x100
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x7b8
+   __DATA_CONST.__objc_protorefs: 0xb8
+-  __AUTH_CONST.__auth_got: 0x1258
+-  __AUTH_CONST.__auth_ptr: 0xd50
+-  __AUTH_CONST.__const: 0x36f8
+-  __AUTH_CONST.__objc_const: 0x4cd8
+-  __AUTH.__objc_data: 0x1c0
+-  __AUTH.__data: 0x468
+-  __DATA.__data: 0x1008
+-  __DATA.__bss: 0x23a0
+-  __DATA.__common: 0x48
++  __AUTH_CONST.__auth_got: 0x12d8
++  __AUTH_CONST.__auth_ptr: 0xdf0
++  __AUTH_CONST.__const: 0x3978
++  __AUTH_CONST.__objc_const: 0x4dc8
++  __AUTH.__objc_data: 0x210
++  __AUTH.__data: 0x6b8
++  __DATA.__data: 0x1658
++  __DATA.__bss: 0x27a0
++  __DATA.__common: 0x30
+   __DATA_DIRTY.__objc_data: 0x13b8
+-  __DATA_DIRTY.__data: 0x2e44
++  __DATA_DIRTY.__data: 0x29a4
+   __DATA_DIRTY.__crash_info: 0x148
+-  __DATA_DIRTY.__bss: 0x3380
+-  __DATA_DIRTY.__common: 0x80
++  __DATA_DIRTY.__bss: 0x3400
++  __DATA_DIRTY.__common: 0x98
+   - /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 6294767E-9788-36BA-AA03-8AC060B335AE
+-  Functions: 3196
+-  Symbols:   1634
++  UUID: 45D17FDD-466F-3446-AEB1-32B3CB310972
++  Functions: 3377
++  Symbols:   1704
+   CStrings:  0
+ 
+Symbols:
++ __DATA__TtCV8Settings53SettingsFeatureDescriptionNavigationTitleViewModifier13ModifierState
++ __IVARS__TtCV8Settings53SettingsFeatureDescriptionNavigationTitleViewModifier13ModifierState
++ __METACLASS_DATA__TtCV8Settings53SettingsFeatureDescriptionNavigationTitleViewModifier13ModifierState
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ ___swift_memcpy81_8
++ _associated conformance 8Settings014LeadingAlignedA22FeatureDescriptionViewV7SwiftUI0F0AA4BodyAdEP_AdE
++ _associated conformance 8Settings0A22FeatureDescriptionViewV0abcD5ImageV7SwiftUI0D0AA4BodyAfGP_AfG
++ _associated conformance 8Settings0A22FeatureDescriptionViewV7SwiftUI0D0AA4BodyAdEP_AdE
++ _associated conformance 8Settings0A45FeatureDescriptionNavigationTitleViewModifierV7SwiftUI0fG0AA4BodyAdEP_AD0F0
++ _get_enum_tag_for_layout_string 7SwiftUI11EnvironmentV7ContentOy12CoreGraphics7CGFloatV_G
++ _get_enum_tag_for_layout_string 8Settings0A40FeatureDescriptionViewStyleConfigurationV9ImageTypeO
++ _symbolic $s8Settings0A27FeatureDescriptionViewStyleP
++ _symbolic 4Body_____Qz 8Settings0A27FeatureDescriptionViewStyleP
++ _symbolic SS14typeIdentifier_t
++ _symbolic SS16bundleIdentifier_t
++ _symbolic Sd
++ _symbolic _____ 7SwiftUI17EnvironmentValuesV8SettingsE49__Key_settingsFeatureDescriptionViewCenterAligned33_66E628254D190A1C9ECBD889E04E8896LLV
++ _symbolic _____ 8Settings014LeadingAlignedA22FeatureDescriptionViewV
++ _symbolic _____ 8Settings0A22FeatureDescriptionViewV
++ _symbolic _____ 8Settings0A22FeatureDescriptionViewV0abcD5ImageV
++ _symbolic _____ 8Settings0A31FeatureDescriptionViewURLActionV
++ _symbolic _____ 8Settings0A34FeatureDescriptionViewSupportedKey33_51EB20A5ADF1FA3A2ECB31AF8008CFA7LLV
++ _symbolic _____ 8Settings0A34FeatureDescriptionViewURLActionKey33_15678903DF5AFC4B3F496B97AC36144CLLV
++ _symbolic _____ 8Settings0A40FeatureDescriptionViewStyleConfigurationV
++ _symbolic _____ 8Settings0A40FeatureDescriptionViewStyleConfigurationV9ImageTypeO
++ _symbolic _____ 8Settings0A41FeatureDescriptionShowBetaOverlayBadgeKey33_2CABBA1FA01DFB85A2542648F4770545LLV
++ _symbolic _____ 8Settings0A45FeatureDescriptionNavigationTitleViewModifierV
++ _symbolic _____ 8Settings0A45FeatureDescriptionNavigationTitleViewModifierV0G5StateC
++ _symbolic _____Sg 7SwiftUI22ToolbarDefaultItemKindV
++ _symbolic _____Sg 8Settings0A31FeatureDescriptionViewURLActionV
++ _symbolic _____Sg So20NSNotificationCenterC10FoundationE16ObservationTokenV
++ _symbolic _____Sg_ABt So20NSNotificationCenterC10FoundationE16ObservationTokenV
++ _symbolic _____ySbG 7SwiftUI11EnvironmentV
++ _symbolic _____ySbG 7SwiftUI30_EnvironmentKeyWritingModifierV
++ _symbolic _____y_____G 21_IconServices_SwiftUI05AsyncA5ImageV 0cD00F0V
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV AA0C6ValuesV
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 8Settings0f33FeatureDescriptionNavigationTitlecD0V
++ _symbolic _____y_____G 7SwiftUI23_GeometryActionModifierV 12CoreGraphics7CGFloatV
++ _symbolic _____y_____G 7SwiftUI5GroupV 8Settings014LeadingAlignedD22FeatureDescriptionViewV
++ _symbolic _____y_____G 7SwiftUI5StateV 8Settings0D45FeatureDescriptionNavigationTitleViewModifierV0jC0C
++ _symbolic _____y_____SgG 7SwiftUI30_EnvironmentKeyWritingModifierV 8Settings0G31FeatureDescriptionViewURLActionV
++ _symbolic _____y______G 7SwiftUI11EnvironmentV7ContentO AA0C6ValuesV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA4TextV AA14_OpacityEffectV
++ _symbolic _____y______y______yyt_____y__________GGQo_SgQo_ 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AcDyQrxAaERzlFZQO AA0C4ItemV AA08ModifiedD0V AA4TextV AA14_OpacityEffectV
++ _symbolic _____y______yyt_____y__________GGQo_ 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C4ItemV AA08ModifiedD0V AA4TextV AA14_OpacityEffectV
++ _symbolic _____y______yyt_____y__________GGQo_Sg 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C4ItemV AA08ModifiedD0V AA4TextV AA14_OpacityEffectV
++ _symbolic _____y_____y_____G_____G 7SwiftUI15ModifiedContentV 014_IconServices_aB005AsyncE5ImageV AA0H0V 8Settings0iE4SizeV
++ _symbolic _____y_____y_____yAAy_____y_____y_____G______Qo______G_Qo_______y______y______yytAAyAE_____GGQo_SgQo_Qo______y_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE7toolbar7contentQrqd__yXE_tAA07ToolbarD0Rd__lFQO AeAEAF8removingQrAA0H15DefaultItemKindVSg_tFQO AeAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA01_e9Modifier_D0V 8Settings0r33FeatureDescriptionNavigationTitleeQ0V AA4TextV AA017_AppearanceActionQ0V AA0hD7BuilderV10buildBlockyQrxAaHRzlFZQO AZA_yQrxAaHRzlFZQO AA0hK0V AA14_OpacityEffectV AA09_GeometryyQ0V 12CoreGraphics7CGFloatV
++ _symbolic _____y_____y_____y_____G_____GAGG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V 014_IconServices_aB005AsyncF5ImageV AA0I0V 8Settings0jF4SizeV
++ _symbolic _____y_____y_____y_____G_____GAG_G 7SwiftUI19_ConditionalContentV7StorageO AA08ModifiedD0V 014_IconServices_aB005AsyncG5ImageV AA0J0V 8Settings0kG4SizeV
++ _symbolic _____y_____y_____y_____G______Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA01_e9Modifier_D0V 8Settings0k33FeatureDescriptionNavigationTitleeJ0V AA4TextV AA017_AppearanceActionJ0V
++ _symbolic _____y_____y_____y_____y_____G______Qo______G_Qo_ 7SwiftUI4ViewPAAE7toolbar8removingQrAA22ToolbarDefaultItemKindVSg_tFQO AA15ModifiedContentV AcAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA01_c9Modifier_K0V 8Settings0q33FeatureDescriptionNavigationTitlecP0V AA4TextV AA017_AppearanceActionP0V
++ _symbolic _____y_____y_____y_____y______AEtGGG_____G 7SwiftUI5LabelV AA6VStackV AA0C5GroupV AA9TupleViewV AA4TextV 8Settings0i18FeatureDescriptionG0V0ijkG5ImageV
++ _symbolic _____y_____y_____y_____y_____y_____G______Qo______G_Qo_______y______y______yytAAyAE_____GGQo_SgQo_Qo_ 7SwiftUI4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AcAEAD8removingQrAA0F15DefaultItemKindVSg_tFQO AA08ModifiedG0V AcAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA01_c9Modifier_G0V 8Settings0r33FeatureDescriptionNavigationTitlecQ0V AA4TextV AA017_AppearanceActionQ0V AA0fG7BuilderV10buildBlockyQrxAaFRzlFZQO AZA_yQrxAaFRzlFZQO AA0fJ0V AA14_OpacityEffectV
++ _symbolic _____yx_Qo_ 7SwiftUI4ViewPAAE15navigationTitleyQrAA4TextVFQO
++ _symbolic _____yx_____ySbGG 7SwiftUI15ModifiedContentV AA30_EnvironmentKeyWritingModifierV
++ _symbolic _____yx_____y_____SgGG 7SwiftUI15ModifiedContentV AA30_EnvironmentKeyWritingModifierV 8Settings0I31FeatureDescriptionViewURLActionV
++ _symbolic _____yyt_____y__________GG 7SwiftUI11ToolbarItemV AA15ModifiedContentV AA4TextV AA14_OpacityEffectV
++ _symbolic qd0__
++ _symbolic y_____c 10Foundation3URLV
++ _type_layout_string 8Settings0A22FeatureDescriptionViewV0abcD5ImageV
++ _type_layout_string 8Settings0A31FeatureDescriptionViewURLActionV
++ _type_layout_string 8Settings0A40FeatureDescriptionViewStyleConfigurationV
++ _type_layout_string 8Settings0A40FeatureDescriptionViewStyleConfigurationV9ImageTypeO
++ get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE7toolbar7contentQrqd__yXE_tAA07ToolbarD0Rd__lFQOyAeAEAF8removingQrAA0H15DefaultItemKindVSg_tFQOyACyAeAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAA01_e9Modifier_D0Vy8Settings0r33FeatureDescriptionNavigationTitleeQ0VG_AA4TextVQo_AA017_AppearanceActionQ0VG_Qo__AA0hD7BuilderV10buildBlockyQrxAaHRzlFZQOy_A2_A3_yQrxAaHRzlFZQOy_AA0hK0VyytACyAwA14_OpacityEffectVGGQo_SgQo_Qo_AA09_GeometryyQ0Vy12CoreGraphics7CGFloatVGGAaDHPqd0__AaDHD3_A13_HO_A19_AA0eQ0HPyHCHC.30
++ get_witness_table 7SwiftUI19_ConditionalContentVyAA08ModifiedD0Vy014_IconServices_aB005AsyncF5ImageVyAA0I0VG8Settings0jF4SizeVGAOGAA4ViewHPAoaQHPAkaQHPyHC_AnA0L8ModifierHPyHCHC_AoaQHPAkaQHPyHC_AnaRHPyHCHCHC.10
++ get_witness_table 7SwiftUI4ViewRzSyRd__r__lqd__AaBHD2_AaBPAAE15navigationTitleyQrAA4TextVFQOyx_Qo_HO.5
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA30_EnvironmentKeyWritingModifierVy8Settings0j18FeatureDescriptionC9URLActionVSgGGAaBHPxAaBHD1__AkA0cI0HPyHCHC.11
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA30_EnvironmentKeyWritingModifierVySbGGAaBHPxAaBHD1__AgA0cI0HPyHCHC.1
++ get_witness_table 7SwiftUI4ViewRzlqd__AaBHD2_AaBPAAE15navigationTitleyQrAA4TextVFQOyx_Qo_HO.4
++ get_witness_table 7SwiftUI4ViewRzlxAaBHD1_.1
++ get_witness_table 7SwiftUI5GroupVy8Settings014LeadingAlignedD22FeatureDescriptionViewVGAA0I0HPAfaHHPyHC_HC.10
++ get_witness_table 7SwiftUI5LabelVyAA6VStackVyAA0C5GroupVyAA9TupleViewVyAA4TextV_AKtGGG8Settings0i18FeatureDescriptionG0V0ijkG5ImageVGAA0G0HPyHC.2
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- _associated conformance 8Settings0A15AppFeatureFlagsOSHAASQ
+- _symbolic _____ 8Settings0A15AppFeatureFlagsO
+
+```

@@ -1,0 +1,141 @@
+## CoreRE
+
+> `/System/Library/PrivateFrameworks/CoreRE.framework/Versions/A/CoreRE`
+
+```diff
+
+-403.40.7.0.0
+-  __TEXT.__text: 0x15bc420
++403.60.3.0.0
++  __TEXT.__text: 0x15bd03c
+   __TEXT.__auth_stubs: 0x7ff0
+   __TEXT.__objc_methlist: 0x4448
+-  __TEXT.__const: 0xf3a00
++  __TEXT.__const: 0xf3ba0
+   __TEXT.__constg_swiftt: 0x44
+   __TEXT.__swift5_typeref: 0x2f
+   __TEXT.__swift5_fieldmd: 0x44
+   __TEXT.__swift5_reflstr: 0x1f
+   __TEXT.__swift5_types: 0x8
+-  __TEXT.__cstring: 0xb6455
+-  __TEXT.__gcc_except_tab: 0xd8e4
+-  __TEXT.__oslogstring: 0x4cdf5
++  __TEXT.__cstring: 0xb64d9
++  __TEXT.__gcc_except_tab: 0xd8f8
++  __TEXT.__oslogstring: 0x4ce93
+   __TEXT.__ustring: 0x1a
+   __TEXT.__dlopen_cstrs: 0xb0
+-  __TEXT.__unwind_info: 0x5c60
++  __TEXT.__unwind_info: 0x5c68
+   __TEXT.__objc_classname: 0x913
+-  __TEXT.__objc_methname: 0x11ec7
+-  __TEXT.__objc_methtype: 0xa67f
++  __TEXT.__objc_methname: 0x11edb
++  __TEXT.__objc_methtype: 0xa849
+   __TEXT.__objc_stubs: 0xe260
+   __DATA_CONST.__got: 0x1038
+-  __DATA_CONST.__const: 0xb300
++  __DATA_CONST.__const: 0xb308
+   __DATA_CONST.__objc_classlist: 0x230
+   __DATA_CONST.__objc_catlist: 0x10
+   __DATA_CONST.__objc_protolist: 0xe0
+
+   __DATA_CONST.__objc_arraydata: 0x308
+   __AUTH_CONST.__auth_got: 0x4010
+   __AUTH_CONST.__auth_ptr: 0x378
+-  __AUTH_CONST.__const: 0x97278
+-  __AUTH_CONST.__cfstring: 0x123e0
++  __AUTH_CONST.__const: 0x973e8
++  __AUTH_CONST.__cfstring: 0x12400
+   __AUTH_CONST.__objc_const: 0x82f0
+   __AUTH_CONST.__objc_intobj: 0x4f8
+   __AUTH_CONST.__objc_arrayobj: 0x30
+
+   __AUTH.__thread_bss: 0x310
+   __DATA.__objc_ivar: 0x49c
+   __DATA.__data: 0x23530
+-  __DATA.__bss: 0x49c0
++  __DATA.__bss: 0x49d0
+   __DATA.__common: 0x6660
+   __DATA_DIRTY.__objc_ivar: 0x110
+   __DATA_DIRTY.__objc_data: 0x5a0
+   __DATA_DIRTY.__data: 0x3388
+-  __DATA_DIRTY.__bss: 0x406a8
++  __DATA_DIRTY.__bss: 0x407a8
+   __DATA_DIRTY.__common: 0x3768
+   - /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+   - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 0998B0D8-3BF3-3BC3-A53C-7F58533F5E88
+-  Functions: 81065
+-  Symbols:   122681
++  UUID: AE3A31CC-FE9B-3C2C-83C2-EEBE7B2A2F98
++  Functions: 81092
++  Symbols:   122722
+   CStrings:  0
+ 
+Symbols:
++ .str.416
++ .str.417
++ .str.418
++ .str.419
++ _REImagePresentationComponentGetEnableSpatial3DDepthPatching
++ _REImagePresentationComponentSetEnableSpatial3DDepthPatching
++ __ZN2re17MXIDepthPatchNode7executeERNS_18RenderGraphContextE
++ __ZN2re17MXIDepthPatchNodeD0Ev
++ __ZN2re17MXIDepthPatchNodeD1Ev
++ __ZN2re20DynamicOverflowArrayIPKvLm41EE11setCapacityEm
++ __ZN2re20DynamicOverflowArrayIPKvLm41EE6resizeEm
++ __ZN2re21CASeparatedOptionKeys12kWritesDepthE
++ __ZN2re26initInfo_MXIDepthPatchNodeEPNS_17IntrospectionBaseE
++ __ZN2re27allocInfo_MXIDepthPatchNodeEv
++ __ZN2re28introspect_MXIDepthPatchNodeEb
++ __ZN2re4ecs226VideoPlayerStatusComponent27onVideoPlayerComponentAddedEyNS_11AssetHandleE
++ __ZN2re4ecs226VideoPlayerStatusComponent29onVideoPlayerComponentRemovedEy
++ __ZN2re8internal15defaultDestructINS_17MXIDepthPatchNodeEEEvRKNS_17IntrospectionBaseEPNS_20IntrospectionContextEPv
++ __ZN2re8internal16defaultConstructINS_17MXIDepthPatchNodeEEEvRKNS_17IntrospectionBaseEPNS_20IntrospectionContextEPv
++ __ZN2re8internal17defaultDestructV2INS_17MXIDepthPatchNodeEEEvPvRKNS_8TypeInfoEPNS_9AllocatorES3_
++ __ZN2re8internal18defaultConstructV2INS_17MXIDepthPatchNodeEEEvPvRKNS_8TypeInfoEPNS_9AllocatorES3_
++ __ZN2re8internal24introspectionInfoStorageINS_17MXIDepthPatchNodeEEE
++ __ZNK2re27RenderGraphNodeRegistryItemINS_17MXIDepthPatchNodeEE10dataOffsetEv
++ __ZNK2re27RenderGraphNodeRegistryItemINS_17MXIDepthPatchNodeEE17introspectionInfoEb
++ __ZNK2re27RenderGraphNodeRegistryItemINS_17MXIDepthPatchNodeEE18makeCreateFunctionEv
++ __ZNK2re27RenderGraphNodeRegistryItemINS_17MXIDepthPatchNodeEE8typeNameEv
++ __ZNKSt3__110__function6__funcIZNK2re27RenderGraphNodeRegistryItemINS2_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS2_11RenderGraphEPKcE_NS_9allocatorISA_EEFRNS2_15RenderGraphNodeES7_S9_EE11target_typeEv
++ __ZNKSt3__110__function6__funcIZNK2re27RenderGraphNodeRegistryItemINS2_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS2_11RenderGraphEPKcE_NS_9allocatorISA_EEFRNS2_15RenderGraphNodeES7_S9_EE6targetERKSt9type_info
++ __ZNKSt3__110__function6__funcIZNK2re27RenderGraphNodeRegistryItemINS2_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS2_11RenderGraphEPKcE_NS_9allocatorISA_EEFRNS2_15RenderGraphNodeES7_S9_EE7__cloneEPNS0_6__baseISF_EE
++ __ZNKSt3__110__function6__funcIZNK2re27RenderGraphNodeRegistryItemINS2_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS2_11RenderGraphEPKcE_NS_9allocatorISA_EEFRNS2_15RenderGraphNodeES7_S9_EE7__cloneEv
++ __ZNSt3__110__function6__funcIZNK2re27RenderGraphNodeRegistryItemINS2_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS2_11RenderGraphEPKcE_NS_9allocatorISA_EEFRNS2_15RenderGraphNodeES7_S9_EE18destroy_deallocateEv
++ __ZNSt3__110__function6__funcIZNK2re27RenderGraphNodeRegistryItemINS2_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS2_11RenderGraphEPKcE_NS_9allocatorISA_EEFRNS2_15RenderGraphNodeES7_S9_EE7destroyEv
++ __ZNSt3__110__function6__funcIZNK2re27RenderGraphNodeRegistryItemINS2_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS2_11RenderGraphEPKcE_NS_9allocatorISA_EEFRNS2_15RenderGraphNodeES7_S9_EED0Ev
++ __ZNSt3__110__function6__funcIZNK2re27RenderGraphNodeRegistryItemINS2_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS2_11RenderGraphEPKcE_NS_9allocatorISA_EEFRNS2_15RenderGraphNodeES7_S9_EED1Ev
++ __ZNSt3__110__function6__funcIZNK2re27RenderGraphNodeRegistryItemINS2_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS2_11RenderGraphEPKcE_NS_9allocatorISA_EEFRNS2_15RenderGraphNodeES7_S9_EEclES7_OS9_
++ __ZNSt3__111__introsortINS_17_ClassicAlgPolicyERZZZN2re11CADebugging18startFrameProfilerEdPU15__autoreleasingP5NSURLEUb_EUb0_E3$_2PNS2_23CADebuggingFrameProfileELb0EEEvT1_SC_T0_NS_15iterator_traitsISC_E15difference_typeEb
++ __ZNSt3__127__insertion_sort_incompleteB8nn200100INS_17_ClassicAlgPolicyERZZZN2re11CADebugging18startFrameProfilerEdPU15__autoreleasingP5NSURLEUb_EUb0_E3$_2PNS2_23CADebuggingFrameProfileEEEbT1_SC_T0_
++ __ZNSt3__17__sort5B8nn200100INS_17_ClassicAlgPolicyERZZZN2re11CADebugging18startFrameProfilerEdPU15__autoreleasingP5NSURLEUb_EUb0_E3$_2PNS2_23CADebuggingFrameProfileELi0EEEvT1_SC_SC_SC_SC_T0_
++ __ZTIN2re17MXIDepthPatchNodeE
++ __ZTIN2re27RenderGraphNodeRegistryItemINS_17MXIDepthPatchNodeEEE
++ __ZTINSt3__110__function6__funcIZNK2re27RenderGraphNodeRegistryItemINS2_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS2_11RenderGraphEPKcE_NS_9allocatorISA_EEFRNS2_15RenderGraphNodeES7_S9_EEE
++ __ZTIZNK2re27RenderGraphNodeRegistryItemINS_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS_11RenderGraphEPKcE_
++ __ZTSN2re17MXIDepthPatchNodeE
++ __ZTSN2re27RenderGraphNodeRegistryItemINS_17MXIDepthPatchNodeEEE
++ __ZTSNSt3__110__function6__funcIZNK2re27RenderGraphNodeRegistryItemINS2_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS2_11RenderGraphEPKcE_NS_9allocatorISA_EEFRNS2_15RenderGraphNodeES7_S9_EEE
++ __ZTSZNK2re27RenderGraphNodeRegistryItemINS_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS_11RenderGraphEPKcE_
++ __ZTVN2re17MXIDepthPatchNodeE
++ __ZTVN2re27RenderGraphNodeRegistryItemINS_17MXIDepthPatchNodeEEE
++ __ZTVNSt3__110__function6__funcIZNK2re27RenderGraphNodeRegistryItemINS2_17MXIDepthPatchNodeEE18makeCreateFunctionEvEUlRNS2_11RenderGraphEPKcE_NS_9allocatorISA_EEFRNS2_15RenderGraphNodeES7_S9_EEE
+- .str.411
+- .str.412
+- .str.413
+- .str.414
+- .str.427
+- __ZN2re20DynamicOverflowArrayIPKvLm40EE11setCapacityEm
+- __ZN2re20DynamicOverflowArrayIPKvLm40EE6resizeEm
+- __ZNSt3__111__introsortINS_17_ClassicAlgPolicyERZZZN2re11CADebugging18startFrameProfilerEdPU15__autoreleasingP5NSURLEUb_EUb0_E3$_1PNS2_23CADebuggingFrameProfileELb0EEEvT1_SC_T0_NS_15iterator_traitsISC_E15difference_typeEb
+- __ZNSt3__127__insertion_sort_incompleteB8nn200100INS_17_ClassicAlgPolicyERZZZN2re11CADebugging18startFrameProfilerEdPU15__autoreleasingP5NSURLEUb_EUb0_E3$_1PNS2_23CADebuggingFrameProfileEEEbT1_SC_T0_
+- __ZNSt3__17__sort5B8nn200100INS_17_ClassicAlgPolicyERZZZN2re11CADebugging18startFrameProfilerEdPU15__autoreleasingP5NSURLEUb_EUb0_E3$_1PNS2_23CADebuggingFrameProfileELi0EEEvT1_SC_SC_SC_SC_T0_
+
+```

@@ -1,0 +1,423 @@
+## LaunchServices
+
+> `/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/LaunchServices.framework/Versions/A/LaunchServices`
+
+```diff
+
+-1441.5.0.0.0
+-  __TEXT.__text: 0x234144
+-  __TEXT.__auth_stubs: 0x3c20
+-  __TEXT.__objc_methlist: 0xd8b4
+-  __TEXT.__const: 0xa18
+-  __TEXT.__cstring: 0x2e52e
+-  __TEXT.__oslogstring: 0x1dcff
+-  __TEXT.__gcc_except_tab: 0x31ae4
++1444.1.4.200.0
++  __TEXT.__text: 0x23babc
++  __TEXT.__auth_stubs: 0x3c60
++  __TEXT.__objc_methlist: 0xda74
++  __TEXT.__const: 0xa38
++  __TEXT.__cstring: 0x2f131
++  __TEXT.__oslogstring: 0x1ecd2
++  __TEXT.__gcc_except_tab: 0x32238
+   __TEXT.__ustring: 0x1be
+   __TEXT.__dof_LSFSNode: 0x2b6
+-  __TEXT.__unwind_info: 0xcd08
++  __TEXT.__unwind_info: 0xcf08
+   __TEXT.__eh_frame: 0x60
+-  __TEXT.__objc_classname: 0x1f04
+-  __TEXT.__objc_methname: 0x1e68a
+-  __TEXT.__objc_methtype: 0x9b88
+-  __TEXT.__objc_stubs: 0x10e80
+-  __DATA_CONST.__got: 0xd18
+-  __DATA_CONST.__const: 0x3af0
+-  __DATA_CONST.__objc_classlist: 0x690
++  __TEXT.__objc_classname: 0x1f89
++  __TEXT.__objc_methname: 0x1eaf1
++  __TEXT.__objc_methtype: 0xa2a6
++  __TEXT.__objc_stubs: 0x11080
++  __DATA_CONST.__got: 0xd30
++  __DATA_CONST.__const: 0x3b48
++  __DATA_CONST.__objc_classlist: 0x6b0
+   __DATA_CONST.__objc_catlist: 0x68
+   __DATA_CONST.__objc_protolist: 0x150
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x6760
++  __DATA_CONST.__objc_selrefs: 0x6808
+   __DATA_CONST.__objc_protorefs: 0x98
+-  __DATA_CONST.__objc_superrefs: 0x548
+-  __DATA_CONST.__objc_arraydata: 0x210
+-  __AUTH_CONST.__auth_got: 0x1e28
++  __DATA_CONST.__objc_superrefs: 0x568
++  __DATA_CONST.__objc_arraydata: 0x220
++  __AUTH_CONST.__auth_got: 0x1e48
+   __AUTH_CONST.__auth_ptr: 0x68
+-  __AUTH_CONST.__const: 0x9ce8
+-  __AUTH_CONST.__cfstring: 0x1c4c0
+-  __AUTH_CONST.__objc_const: 0x13d48
++  __AUTH_CONST.__const: 0x9df0
++  __AUTH_CONST.__cfstring: 0x1c720
++  __AUTH_CONST.__objc_const: 0x14170
+   __AUTH_CONST.__objc_intobj: 0x768
+-  __AUTH_CONST.__objc_arrayobj: 0x120
++  __AUTH_CONST.__objc_arrayobj: 0x138
+   __AUTH_CONST.__objc_dictobj: 0x78
+-  __AUTH.__objc_data: 0x2fd0
+-  __AUTH.__data: 0x238
+-  __DATA.__objc_ivar: 0xb10
++  __AUTH.__objc_data: 0x3110
++  __AUTH.__data: 0x240
++  __DATA.__objc_ivar: 0xb40
+   __DATA.__data: 0x12e0
+-  __DATA.__bss: 0x1788
++  __DATA.__bss: 0x17c0
+   __DATA.__common: 0x5
+   __DATA_DIRTY.__objc_data: 0x11d0
+   __DATA_DIRTY.__data: 0x248
+
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libsqlite3.dylib
+   - /usr/lib/system/libxpc.dylib
+-  UUID: 60E2575F-D02A-3963-8384-5AD129CD1E10
+-  Functions: 10123
+-  Symbols:   22355
++  UUID: DA6825F5-2792-3F79-93E4-6669C93302AA
++  Functions: 10231
++  Symbols:   22591
+   CStrings:  0
+ 
+Symbols:
++ +[LSApplicationRecord(Enumeration) enumeratorForApplicationsOnSameVolumeWithinDirectoryAtURL:enumerationOptions:filteringOptions:]
++ +[LSApplicationRecord(Enumeration) enumeratorForApplicationsOnSameVolumeWithinDirectoryAtURL:enumerationOptions:filteringOptions:].cold.1
++ +[LSBundleURLRelationshipPrecondition supportsSecureCoding]
++ +[LSPrecondition preconditionCheckingRelationshipToURL:ofBundleWithIdentifier:placeholderFetchBehavior:requiredRelationship:]
++ +[_LSApplicationLoadedJobMonitor jobMonitorForJobArray:block:]
++ -[FSNode getFSID:error:]
++ -[LSApplicationRecord(AlternateIcons) setAlternateIconNameSilently:completionHandler:]
++ -[LSApplicationWorkspace(OpenAdditions) isBundleEligibleForOpenDocumentViaOpenURL:]
++ -[LSApplicationWorkspace(OpenAdditions) isCurrentProcessEligibleForOpenDocumentViaOpenURL]
++ -[LSBundleURLRelationshipPrecondition .cxx_destruct]
++ -[LSBundleURLRelationshipPrecondition description]
++ -[LSBundleURLRelationshipPrecondition encodeWithCoder:]
++ -[LSBundleURLRelationshipPrecondition initWithCoder:]
++ -[LSBundleURLRelationshipPrecondition initWithURL:bundleIdentifier:placeholderFetchBehavior:requiredRelationship:]
++ -[LSBundleURLRelationshipPrecondition isMet]
++ -[LSBundleURLRelationshipPrecondition isMet].cold.1
++ -[LSDatabaseBuilder scanAndRegisterOSModuleContent:]
++ -[LSDatabaseBuilder scanAndRegisterOSModuleContent:].cold.1
++ -[_LSApplicationLoadedJobMonitor .cxx_destruct]
++ -[_LSApplicationLoadedJobMonitor block]
++ -[_LSApplicationLoadedJobMonitor cancel]
++ -[_LSApplicationLoadedJobMonitor initWithJobs:block:]
++ -[_LSApplicationLoadedJobMonitor job]
++ -[_LSApplicationLoadedJobMonitor start]
++ -[_LSApplicationLoadedJobMonitor start].cold.1
++ -[_LSApplicationRecordsWithinDirectoryEnumerator .cxx_construct]
++ -[_LSApplicationRecordsWithinDirectoryEnumerator .cxx_destruct]
++ -[_LSApplicationRecordsWithinDirectoryEnumerator _createPostflightedApplicationRecordWithContext:bundleUnit:bundleData:]
++ -[_LSApplicationRecordsWithinDirectoryEnumerator _getObject:atIndex:context:]
++ -[_LSApplicationRecordsWithinDirectoryEnumerator _preflightPathOfBundleWithContext:bundleUnit:bundleData:]
++ -[_LSApplicationRecordsWithinDirectoryEnumerator _prepareWithContext:error:]
++ -[_LSApplicationRecordsWithinDirectoryEnumerator initWithContext:directoryURL:volumeURL:enumerationOptions:filteringOptions:]
++ -[_LSDefaults simulatorSharedResourcesDirectoryURL]
++ -[_LSDefaults simulatorSharedResourcesDirectoryURL].cold.1
++ -[_LSErrorEnumerator .cxx_destruct]
++ -[_LSErrorEnumerator initWithPreparationError:]
++ -[_LSErrorEnumerator nextObject]
++ -[_LSOpen2Options launchedWithUserIntent]
++ -[_LSOpen2Options setLaunchedWithUserIntent:]
++ GCC_except_table171
++ GCC_except_table180
++ GCC_except_table184
++ GCC_except_table195
++ GCC_except_table199
++ GCC_except_table247
++ OBJC_IVAR_$_LSBundleURLRelationshipPrecondition._bundleIdentifier
++ OBJC_IVAR_$_LSBundleURLRelationshipPrecondition._placeholderFetchBehavior
++ OBJC_IVAR_$_LSBundleURLRelationshipPrecondition._requiredRelationship
++ OBJC_IVAR_$_LSBundleURLRelationshipPrecondition._url
++ OBJC_IVAR_$__LSApplicationLoadedJobMonitor._block
++ OBJC_IVAR_$__LSApplicationLoadedJobMonitor._job
++ OBJC_IVAR_$__LSApplicationRecordEnumerator._volumeContainerAdapter
++ OBJC_IVAR_$__LSApplicationRecordsWithinDirectoryEnumerator._bundleIdentifiersOrUnits
++ OBJC_IVAR_$__LSApplicationRecordsWithinDirectoryEnumerator._directoryURL
++ OBJC_IVAR_$__LSApplicationRecordsWithinDirectoryEnumerator._enumerationOptions
++ OBJC_IVAR_$__LSApplicationRecordsWithinDirectoryEnumerator._filteringOptions
++ OBJC_IVAR_$__LSApplicationRecordsWithinDirectoryEnumerator._volumeContainerAdapter
++ OBJC_IVAR_$__LSErrorEnumerator._error
++ OBJC_IVAR_$__LSOpen2Options._launchedWithUserIntent
++ _LSServerMain.cold.2
++ _LSServer_URLIsOnTrustedCryptex.cold.1
++ _LSSetNodeQuarantineProperties.cold.1
++ _NSURLFileIdentifierKey
++ _NSURLVolumeIdentifierKey
++ _NSURLVolumeTypeNameKey
++ _OBJC_CLASS_$_LSBundleURLRelationshipPrecondition
++ _OBJC_CLASS_$__LSApplicationLoadedJobMonitor
++ _OBJC_CLASS_$__LSApplicationRecordsWithinDirectoryEnumerator
++ _OBJC_CLASS_$__LSErrorEnumerator
++ _OBJC_METACLASS_$_LSBundleURLRelationshipPrecondition
++ _OBJC_METACLASS_$__LSApplicationLoadedJobMonitor
++ _OBJC_METACLASS_$__LSApplicationRecordsWithinDirectoryEnumerator
++ _OBJC_METACLASS_$__LSErrorEnumerator
++ _OUTLINED_FUNCTION_23
++ _OUTLINED_FUNCTION_24
++ _OUTLINED_FUNCTION_25
++ _OUTLINED_FUNCTION_26
++ _OUTLINED_FUNCTION_27
++ _OUTLINED_FUNCTION_28
++ _OUTLINED_FUNCTION_29
++ _OUTLINED_FUNCTION_30
++ _ZL25createListeningConnectionv.cold.1
++ _ZL32_LSServer_NodeIsOnTrustedCryptexP6FSNode.cold.1
++ _ZL32_LSServer_NodeIsOnTrustedCryptexP6FSNode.cold.2
++ _ZL33_LSGatherBundleCryptexInformationP6FSNodeP14__CFDictionaryPU15__autoreleasingP7NSError.cold.1
++ _ZN14LaunchServices20AppRecordEnumerationL24evaluateBundleNoIOCommonEP9LSContextjPK12LSBundleDatayj.cold.1
++ _ZN14LaunchServices20AppRecordEnumerationL24evaluateBundleNoIOCommonEP9LSContextjPK12LSBundleDatayj.cold.2
++ _ZN14LaunchServices20AppRecordEnumerationL24evaluateBundleNoIOCommonEP9LSContextjPK12LSBundleDatayj.cold.3
++ _ZN14LaunchServices20AppRecordEnumerationL24evaluateBundleNoIOCommonEP9LSContextjPK12LSBundleDatayj.cold.4
++ _ZN14LaunchServices20AppRecordEnumerationL24evaluateBundleNoIOCommonEP9LSContextjPK12LSBundleDatayj.cold.5
++ _ZN14LaunchServices20AppRecordEnumerationL32findAppByIdentifierForEnumeratorEP9LSContextP8NSStringj13LSBundleClassjyS4_U13block_pointerFbS2_jPK12LSBundleDataEPjPS8_.cold.1
++ _ZZN14LaunchServices20AppRecordEnumeration32VolumeContainerResolutionAdapter7resolveEP9LSContextENKUlRKT_E_clIU8__strongP5NSURLEEP7NSErrorS6_.cold.1
++ __40-[LSBundleRecordBuilder parseInfoPlist:]_block_invoke.523
++ __52-[LSDatabaseBuilder scanAndRegisterOSModuleContent:]_block_invoke.cold.1
++ __54-[LSDatabaseBuilder scanAndRegisterSpotlightContents:]_block_invoke.46
++ __85-[LSApplicationRecord(Localization) localizedNameWithContext:preferredLocalizations:]_block_invoke.561
++ __89-[LSApplicationRecord(Diagnostic) getApplicationExtensionDiagnosticDescriptionWithError:]_block_invoke.818
++ __Block_byref_object_copy_.171
++ __Block_byref_object_copy_.50
++ __Block_byref_object_copy_.626
++ __Block_byref_object_dispose_.172
++ __Block_byref_object_dispose_.51
++ __Block_byref_object_dispose_.627
++ __LSEntitledForPluginQuery
++ __LSEnumerateCryptexGraftsOnVolume
++ __LSFirstBootSemName
++ __LSNodeIsOnCryptex
++ __LSPathMatchesPath_NoIO
++ __LSServer_LSDatabaseRemoveNonexistentCryptexBundlesForReboot
++ __LSServer_URLIsAlwaysTrusted
++ __LSServer_URLIsOnTrustedCryptex
++ __LSVersionNumberGetDYLDVersion
++ __LSVersionNumberMakeWithDYLDVersion
++ __OBJC_$_CLASS_METHODS_LSBundleURLRelationshipPrecondition
++ __OBJC_$_CLASS_METHODS__LSApplicationLoadedJobMonitor
++ __OBJC_$_INSTANCE_METHODS_LSBundleURLRelationshipPrecondition
++ __OBJC_$_INSTANCE_METHODS__LSApplicationLoadedJobMonitor
++ __OBJC_$_INSTANCE_METHODS__LSApplicationRecordsWithinDirectoryEnumerator
++ __OBJC_$_INSTANCE_METHODS__LSErrorEnumerator
++ __OBJC_$_INSTANCE_VARIABLES_LSBundleURLRelationshipPrecondition
++ __OBJC_$_INSTANCE_VARIABLES__LSApplicationLoadedJobMonitor
++ __OBJC_$_INSTANCE_VARIABLES__LSApplicationRecordsWithinDirectoryEnumerator
++ __OBJC_$_INSTANCE_VARIABLES__LSErrorEnumerator
++ __OBJC_$_PROP_LIST__LSApplicationLoadedJobMonitor
++ __OBJC_CLASS_RO_$_LSBundleURLRelationshipPrecondition
++ __OBJC_CLASS_RO_$__LSApplicationLoadedJobMonitor
++ __OBJC_CLASS_RO_$__LSApplicationRecordsWithinDirectoryEnumerator
++ __OBJC_CLASS_RO_$__LSErrorEnumerator
++ __OBJC_METACLASS_RO_$_LSBundleURLRelationshipPrecondition
++ __OBJC_METACLASS_RO_$__LSApplicationLoadedJobMonitor
++ __OBJC_METACLASS_RO_$__LSApplicationRecordsWithinDirectoryEnumerator
++ __OBJC_METACLASS_RO_$__LSErrorEnumerator
++ __Z8asStringPK18LSNotificationCodej
++ __Z8asStringRK11LSSessionID
++ __ZL15copyAbsoluteURLPKv
++ __ZL25createListeningConnectionv
++ __ZL32_LSServer_NodeIsOnTrustedCryptexP6FSNode
++ __ZL33_LSGatherBundleCryptexInformationP6FSNodeP14__CFDictionaryPU15__autoreleasingP7NSError
++ __ZN14LaunchServices17BindingEvaluationL28compareVendorsAndBundleClassERNS0_5StateEbRKNS0_15ExtendedBindingES5_
++ __ZN14LaunchServices20AppRecordEnumeration32VolumeContainerResolutionAdapter7resolveEP9LSContext
++ __ZN14LaunchServices20AppRecordEnumerationL24evaluateBundleNoIOCommonEP9LSContextjPK12LSBundleDatayj
++ __ZN14LaunchServices20AppRecordEnumerationL32findAppByIdentifierForEnumeratorEP9LSContextP8NSStringj13LSBundleClassjyS4_U13block_pointerFbS2_jPK12LSBundleDataEPjPS8_
++ __ZNK14LaunchServices17BindingEvaluation5State31getDefaultAppCategoryBeingBoundEv
++ __ZNKSt3__116__variant_detail12__visitation9__variant15__value_visitorIZN14LaunchServices20AppRecordEnumeration32VolumeContainerResolutionAdapter7resolveEP9LSContextEUlRKT_E_EclB8nn200100IJRNS0_5__altILm2EU8__strongP7NSErrorEEEEEDcDpOT_
++ __ZNSt3__114__split_bufferINS_4pairIjU8__strongP6FSNodeEERNS_9allocatorIS5_EEED2Ev
++ __ZNSt3__116__variant_detail12__assignmentINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEEE12__assign_altB8nn200100ILm1ES5_RU8__strongKS4_EEvRNS0_5__altIXT_ET0_EEOT1_
++ __ZNSt3__116__variant_detail12__assignmentINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEEE12__assign_altB8nn200100ILm2ES8_RS8_EEvRNS0_5__altIXT_ET0_EEOT1_
++ __ZNSt3__116__variant_detail12__assignmentINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEEE12__assign_altB8nn200100ILm2ES8_RU8__strongKS7_EEvRNS0_5__altIXT_ET0_EEOT1_
++ __ZNSt3__116__variant_detail12__assignmentINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEEE16__generic_assignB8nn200100IRKNS0_17__copy_assignmentIS9_LNS0_6_TraitE1EEEEEvOT_
++ __ZNSt3__116__variant_detail12__assignmentINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEEE9__emplaceB8nn200100ILm1EJRU8__strongKS4_EEERDaDpOT0_
++ __ZNSt3__116__variant_detail12__assignmentINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEEE9__emplaceB8nn200100ILm2EJRS8_EEERDaDpOT0_
++ __ZNSt3__116__variant_detail12__assignmentINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEEE9__emplaceB8nn200100ILm2EJRU8__strongKS7_EEERDaDpOT0_
++ __ZNSt3__116__variant_detail12__visitation6__base12__dispatcherIJLm0EEE10__dispatchB8nn200100IONS1_9__variant15__value_visitorIZN14LaunchServices20AppRecordEnumeration32VolumeContainerResolutionAdapter7resolveEP9LSContextEUlRKT_E_EEJRNS0_6__baseILNS0_6_TraitE1EJjU8__strongP5NSURLU8__strongP7NSErrorEEEEEEDcSD_DpT0_
++ __ZNSt3__116__variant_detail12__visitation6__base12__dispatcherIJLm0EEE10__dispatchB8nn200100IOZNS0_6__dtorINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEELNS0_6_TraitE1EE9__destroyB8nn200100EvEUlRT_E_JRNS0_6__baseILSF_1EJjSA_SD_EEEEEEDcSH_DpT0_
++ __ZNSt3__116__variant_detail12__visitation6__base12__dispatcherIJLm0ELm0EEE10__dispatchB8nn200100IOZNS0_12__assignmentINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEEE16__generic_assignB8nn200100IRKNS0_17__copy_assignmentISE_LNS0_6_TraitE1EEEEEvOT_EUlRSM_OT0_E_JRNS0_6__baseILSI_1EJjSA_SD_EEERKSU_EEEDcSM_DpT0_
++ __ZNSt3__116__variant_detail12__visitation6__base12__dispatcherIJLm1EEE10__dispatchB8nn200100IONS1_9__variant15__value_visitorIZN14LaunchServices20AppRecordEnumeration32VolumeContainerResolutionAdapter7resolveEP9LSContextEUlRKT_E_EEJRNS0_6__baseILNS0_6_TraitE1EJjU8__strongP5NSURLU8__strongP7NSErrorEEEEEEDcSD_DpT0_
++ __ZNSt3__116__variant_detail12__visitation6__base12__dispatcherIJLm1EEE10__dispatchB8nn200100IOZNS0_6__dtorINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEELNS0_6_TraitE1EE9__destroyB8nn200100EvEUlRT_E_JRNS0_6__baseILSF_1EJjSA_SD_EEEEEEDcSH_DpT0_
++ __ZNSt3__116__variant_detail12__visitation6__base12__dispatcherIJLm1ELm1EEE10__dispatchB8nn200100IOZNS0_12__assignmentINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEEE16__generic_assignB8nn200100IRKNS0_17__copy_assignmentISE_LNS0_6_TraitE1EEEEEvOT_EUlRSM_OT0_E_JRNS0_6__baseILSI_1EJjSA_SD_EEERKSU_EEEDcSM_DpT0_
++ __ZNSt3__116__variant_detail12__visitation6__base12__dispatcherIJLm2EEE10__dispatchB8nn200100IONS1_9__variant15__value_visitorIZN14LaunchServices20AppRecordEnumeration32VolumeContainerResolutionAdapter7resolveEP9LSContextEUlRKT_E_EEJRNS0_6__baseILNS0_6_TraitE1EJjU8__strongP5NSURLU8__strongP7NSErrorEEEEEEDcSD_DpT0_
++ __ZNSt3__116__variant_detail12__visitation6__base12__dispatcherIJLm2EEE10__dispatchB8nn200100IOZNS0_6__dtorINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEELNS0_6_TraitE1EE9__destroyB8nn200100EvEUlRT_E_JRNS0_6__baseILSF_1EJjSA_SD_EEEEEEDcSH_DpT0_
++ __ZNSt3__116__variant_detail12__visitation6__base12__dispatcherIJLm2ELm2EEE10__dispatchB8nn200100IOZNS0_12__assignmentINS0_8__traitsIJjU8__strongP5NSURLU8__strongP7NSErrorEEEE16__generic_assignB8nn200100IRKNS0_17__copy_assignmentISE_LNS0_6_TraitE1EEEEEvOT_EUlRSM_OT0_E_JRNS0_6__baseILSI_1EJjSA_SD_EEERKSU_EEEDcSM_DpT0_
++ __ZNSt3__116__variant_detail12__visitation9__variant13__visit_valueB8nn200100IZN14LaunchServices20AppRecordEnumeration32VolumeContainerResolutionAdapter7resolveEP9LSContextEUlRKT_E_JRNS_7variantIJjU8__strongP5NSURLU8__strongP7NSErrorEEEEEEDcOS9_DpOT0_
++ __ZNSt3__126__throw_bad_variant_accessB8nn200100Ev
++ __ZNSt3__134__uninitialized_allocator_relocateB8nn200100INS_9allocatorINS_4pairIjU8__strongP6FSNodeEEEEPS6_EEvRT_T0_SB_SB_
++ __ZNSt3__16__treeIiNS_4lessIiEENS_9allocatorIiEEE16__insert_node_atEPNS_15__tree_end_nodeIPNS_16__tree_node_baseIPvEEEERSA_SA_
++ __ZNSt3__16__treeIiNS_4lessIiEENS_9allocatorIiEEE25__emplace_unique_key_argsIiJRKiEEENS_4pairINS_15__tree_iteratorIiPNS_11__tree_nodeIiPvEElEEbEERKT_DpOT0_
++ __ZNSt3__16__treeIiNS_4lessIiEENS_9allocatorIiEEE7destroyEPNS_11__tree_nodeIiPvEE
++ __ZNSt3__16vectorINS_4pairIjU8__strongP6FSNodeEENS_9allocatorIS5_EEE16__destroy_vectorclB8nn200100Ev
++ __ZNSt3__16vectorINS_4pairIjU8__strongP6FSNodeEENS_9allocatorIS5_EEE20__throw_length_errorB8nn200100Ev
++ __ZNSt3__16vectorINS_4pairIjU8__strongP6FSNodeEENS_9allocatorIS5_EEE24__emplace_back_slow_pathIJRjRS4_EEEPS5_DpOT_
++ __ZNSt3__19allocatorINS_4pairIjU8__strongP6FSNodeEEE17allocate_at_leastB8nn200100Em
++ __ZZL21launchJobMonitorQueuevE5sOnce
++ __ZZL21launchJobMonitorQueuevE6sQueue
++ __ZZN14LaunchServices20AppRecordEnumeration32VolumeContainerResolutionAdapter7resolveEP9LSContextENKUlRKT_E_clIU8__strongP5NSURLEEP7NSErrorS6_
++ __ZZZ24clientIsAllowedToConnectPK14__CFDictionaryEUb_E5sOnce_0
++ ___39-[_LSApplicationLoadedJobMonitor start]_block_invoke
++ ___51-[_LSDefaults simulatorSharedResourcesDirectoryURL]_block_invoke
++ ___52-[LSDatabaseBuilder scanAndRegisterOSModuleContent:]_block_invoke
++ ___76-[_LSApplicationRecordsWithinDirectoryEnumerator _prepareWithContext:error:]_block_invoke
++ ___76-[_LSApplicationRecordsWithinDirectoryEnumerator _prepareWithContext:error:]_block_invoke_2
++ ___77-[_LSApplicationRecordsWithinDirectoryEnumerator _getObject:atIndex:context:]_block_invoke
++ ___LSKillApplication_block_invoke.7.cold.1
++ ___LSKillApplication_block_invoke.7.cold.2
++ ___LSServer_LSDatabaseRemoveNonexistentCryptexBundlesForReboot_block_invoke.cold.1
++ ___ZL15_LSContainerAddP9LSContextP6FSNodeP6NSDataS2_S4_tyhU13block_pointerFvjP7NSErrorE_block_invoke.62
++ ___ZL15_LSContainerAddP9LSContextP6FSNodeP6NSDataS2_S4_tyhU13block_pointerFvjP7NSErrorE_block_invoke.63
++ ___ZL18_LSOpenAsyncCommonP11objc_objectP7NSArrayIP5NSURLES3_S0_P15_LSOpen2OptionsU13block_pointerFvPK7__LSASNhP9__CFErrorE_block_invoke.651
++ ___ZL20_LSHoistLibraryItemsP9LSContextP16_LSHoistingState_block_invoke.793
++ ___ZL23_LSRegisterDocumentTypeP11_LSDatabasejPK12LSBundleDataPK14__CFDictionaryP12NSDictionaryIP8NSStringPS7_IS9_S9_EEjP19LSBindingListBuffer_block_invoke.511
++ ___ZL31_LSServerRegisterExtensionPointP11_LSDatabasejPK10__CFStringjPK14__CFDictionaryPK7__CFURL_block_invoke.557
++ ___ZL33_LSContainerFindWithNodesAndFlagsP11_LSDatabaseP6FSNodeS2_tPjPPK15LSContainerData_block_invoke.58
++ ___ZL34_LSCreateRegistrationDataForBundleP9LSContextP18LSRegistrationInfoPK7__CFURLPK14__CFDictionaryPPK9__CFArray_block_invoke.646
++ ___ZN18LSSharedMemoryPage16CopyForSessionIDE11LSSessionIDb_block_invoke.11
++ ___ZN18LSSharedMemoryPage16CopyForSessionIDE11LSSessionIDb_block_invoke.11.cold.1
++ ___ZN18LSSharedMemoryPage16CopyForSessionIDE11LSSessionIDb_block_invoke.11.cold.2
++ ___ZN18LSSharedMemoryPage16CopyForSessionIDE11LSSessionIDb_block_invoke.7
++ ___ZN18LSSharedMemoryPage16CopyForSessionIDE11LSSessionIDb_block_invoke.7.cold.1
++ ___ZN18LSSharedMemoryPage16CopyForSessionIDE11LSSessionIDb_block_invoke.7.cold.2
++ ____LSServer_LSDatabaseRemoveNonexistentCryptexBundlesForReboot_block_invoke
++ ____ZL21launchJobMonitorQueuev_block_invoke
++ ____ZN14LaunchServices20AppRecordEnumerationL32findAppByIdentifierForEnumeratorEP9LSContextP8NSStringj13LSBundleClassjyS4_U13block_pointerFbS2_jPK12LSBundleDataEPjPS8__block_invoke
++ ___block_descriptor_40_e28_v24?0"FSNode"8"NSError"16l
++ ___block_descriptor_48_ea8_32s40s_e29_v20?0"OSLaunchdJobInfo"8i16l
++ ___block_descriptor_56_ea8_32r40r_e19_v32?0I8r^v12I20*24l
++ ___block_descriptor_68_ea8_32s40s48bs_e31_B28?0I8^I12r^^{LSBundleData}20l
++ ___copy_helper_block_8_32r40r48r
++ ___destroy_helper_block_8_32r40r48r
++ ___performFirstBootWorkIfNecessary_block_invoke
++ __block_descriptor_tmp.19
++ __block_literal_global.1091
++ __block_literal_global.202
++ __block_literal_global.237
++ __block_literal_global.417
++ __block_literal_global.455
++ __block_literal_global.487
++ __block_literal_global.49
++ __block_literal_global.551
++ __block_literal_global.581
++ __block_literal_global.587
++ __block_literal_global.601
++ __block_literal_global.649
++ __block_literal_global.66
++ __block_literal_global.676
++ __block_literal_global.73
++ __block_literal_global.797
++ __block_literal_global.83
++ __block_literal_global.830
++ __block_literal_global.87
++ __kLSApplicationCoalitionNonForegroundApplicationPIDsKey
++ __kLSApplicationCopyMatchingApplicationsIncludeExitedApplicationsKey
++ __kLSApplicationExitedButHasRemainingCoalitionPIDsOrNonForegroundChildrenApplicationsKey
++ __kLSApplicationExitedTimeKey
++ __kLSApplicationNonForegroundChildApplicationASNsArrayKey
++ __performFirstBootWorkIfNecessary_block_invoke.cold.1
++ _fsgetpath
++ _objc_msgSend$_createPostflightedApplicationRecordWithContext:bundleUnit:bundleData:
++ _objc_msgSend$_preflightPathOfBundleWithContext:bundleUnit:bundleData:
++ _objc_msgSend$block
++ _objc_msgSend$canReadWithAuditToken:
++ _objc_msgSend$cancelMonitor
++ _objc_msgSend$enumeratorOnVolumeAtURL:options:
++ _objc_msgSend$getFSID:error:
++ _objc_msgSend$initWithContext:directoryURL:volumeURL:enumerationOptions:filteringOptions:
++ _objc_msgSend$initWithJobs:block:
++ _objc_msgSend$initWithPreparationError:
++ _objc_msgSend$initWithURL:bundleIdentifier:placeholderFetchBehavior:requiredRelationship:
++ _objc_msgSend$isBundleEligibleForOpenDocumentViaOpenURL:
++ _objc_msgSend$job
++ _objc_msgSend$launchedWithUserIntent
++ _objc_msgSend$monitorOnQueue:withHandler:
++ _objc_msgSend$scanAndRegisterOSModuleContent:
++ _objc_msgSend$setDownloadURL:andDataURL:forURL:
++ _sem_close
++ _sem_open
++ _statfs
++ preferredLocalizations.once.226
++ simulatorSharedResourcesDirectoryURL.onceToken
++ simulatorSharedResourcesDirectoryURL.result
+- -[LSApplicationRecord(InfoPlistRarities) serializedPlaceholderPath]
+- -[_LSApplicationRecordEnumerator(Private) _applicationRecordWithContext:bundleIdentifierOrUnit:].cold.1
+- -[_LSApplicationRecordEnumerator(Private) _getContainer:context:error:]
+- -[_LSApplicationRecordEnumerator(Private) _getContainer:context:error:].cold.1
+- -[_LSApplicationRecordEnumerator(Private) _getContainer:context:error:].cold.2
+- GCC_except_table133
+- GCC_except_table237
+- OBJC_IVAR_$__LSApplicationRecordEnumerator._container
+- OBJC_IVAR_$__LSApplicationRecordEnumerator._volumeURL
+- _LSKillApplication.cold.5
+- _ZL24evaluateBundleNoIOCommonP9LSContextjPK12LSBundleDatayj.cold.1
+- _ZL24evaluateBundleNoIOCommonP9LSContextjPK12LSBundleDatayj.cold.2
+- _ZL24evaluateBundleNoIOCommonP9LSContextjPK12LSBundleDatayj.cold.3
+- _ZL24evaluateBundleNoIOCommonP9LSContextjPK12LSBundleDatayj.cold.4
+- _ZL24evaluateBundleNoIOCommonP9LSContextjPK12LSBundleDatayj.cold.5
+- __40-[LSBundleRecordBuilder parseInfoPlist:]_block_invoke.520
+- __54-[LSDatabaseBuilder scanAndRegisterSpotlightContents:]_block_invoke.36
+- __85-[LSApplicationRecord(Localization) localizedNameWithContext:preferredLocalizations:]_block_invoke.563
+- __89-[LSApplicationRecord(Diagnostic) getApplicationExtensionDiagnosticDescriptionWithError:]_block_invoke.817
+- __Block_byref_object_copy_.165
+- __Block_byref_object_copy_.627
+- __Block_byref_object_dispose_.166
+- __Block_byref_object_dispose_.628
+- __LSFaultForPluginQuery
+- __LSMakeDYLDVersionFromVersionNumber
+- __LSMakeVersionNumberFromDYLDVersion
+- __LSURLIsAlwaysTrusted
+- __ZL24evaluateBundleNoIOCommonP9LSContextjPK12LSBundleDatayj
+- __ZN14LaunchServices17BindingEvaluationL28defaultAppCategoryBeingBoundERKNS0_5StateE
+- __ZZZ24clientIsAllowedToConnectPK14__CFDictionaryEUb_E5sOnce
+- ___96-[_LSApplicationRecordEnumerator(Private) _applicationRecordWithContext:bundleIdentifierOrUnit:]_block_invoke_2
+- ___LSClientSideRegisterAsReconnectionHelper_block_invoke.4.cold.1
+- ___LSClientSideRegisterAsReconnectionHelper_block_invoke_2.cold.2
+- ___ZL15_LSContainerAddP9LSContextP6FSNodeP6NSDataS2_S4_tyhU13block_pointerFvjP7NSErrorE_block_invoke.55
+- ___ZL15_LSContainerAddP9LSContextP6FSNodeP6NSDataS2_S4_tyhU13block_pointerFvjP7NSErrorE_block_invoke.58
+- ___ZL18_LSOpenAsyncCommonP11objc_objectP7NSArrayIP5NSURLES3_S0_P15_LSOpen2OptionsU13block_pointerFvPK7__LSASNhP9__CFErrorE_block_invoke.640
+- ___ZL20_LSHoistLibraryItemsP9LSContextP16_LSHoistingState_block_invoke.787
+- ___ZL23_LSRegisterDocumentTypeP11_LSDatabasejPK12LSBundleDataPK14__CFDictionaryP12NSDictionaryIP8NSStringPS7_IS9_S9_EEjP19LSBindingListBuffer_block_invoke.508
+- ___ZL31_LSServerRegisterExtensionPointP11_LSDatabasejPK10__CFStringjPK14__CFDictionaryPK7__CFURL_block_invoke.554
+- ___ZL33_LSContainerFindWithNodesAndFlagsP11_LSDatabaseP6FSNodeS2_tPjPPK15LSContainerData_block_invoke.54
+- ___ZL34_LSCreateRegistrationDataForBundleP9LSContextP18LSRegistrationInfoPK7__CFURLPK14__CFDictionaryPPK9__CFArray_block_invoke.643
+- ___ZN18LSSharedMemoryPage16CopyForSessionIDE11LSSessionIDb_block_invoke.5
+- ___ZN18LSSharedMemoryPage16CopyForSessionIDE11LSSessionIDb_block_invoke.5.cold.1
+- ___ZN18LSSharedMemoryPage16CopyForSessionIDE11LSSessionIDb_block_invoke.5.cold.2
+- ___ZN18LSSharedMemoryPage16CopyForSessionIDE11LSSessionIDb_block_invoke.9
+- ___ZN18LSSharedMemoryPage16CopyForSessionIDE11LSSessionIDb_block_invoke.9.cold.1
+- ___ZN18LSSharedMemoryPage16CopyForSessionIDE11LSSessionIDb_block_invoke.9.cold.2
+- ___block_descriptor_60_ea8_32s40s_e31_B28?0I8^I12r^^{LSBundleData}20l
+- __block_descriptor_tmp.11
+- __block_descriptor_tmp.17
+- __block_literal_global.1088
+- __block_literal_global.159
+- __block_literal_global.196
+- __block_literal_global.214
+- __block_literal_global.225
+- __block_literal_global.234
+- __block_literal_global.414
+- __block_literal_global.432
+- __block_literal_global.439
+- __block_literal_global.452
+- __block_literal_global.47
+- __block_literal_global.485
+- __block_literal_global.52
+- __block_literal_global.549
+- __block_literal_global.583
+- __block_literal_global.585
+- __block_literal_global.599
+- __block_literal_global.646
+- __block_literal_global.665
+- __block_literal_global.72
+- __block_literal_global.791
+- __block_literal_global.824
+- _objc_msgSend$_getContainer:context:error:
+- preferredLocalizations.once.223
+
+```

@@ -1,0 +1,352 @@
+## SpotlightUIShared
+
+> `/System/Library/PrivateFrameworks/SpotlightUIShared.framework/Versions/A/SpotlightUIShared`
+
+```diff
+
+-181.0.2.0.0
+-  __TEXT.__text: 0xc2454
+-  __TEXT.__auth_stubs: 0x3400
+-  __TEXT.__objc_methlist: 0xb10
+-  __TEXT.__const: 0x72fc
+-  __TEXT.__cstring: 0x33e8
++181.1.16.0.0
++  __TEXT.__text: 0xd67fc
++  __TEXT.__auth_stubs: 0x3640
++  __TEXT.__objc_methlist: 0xb88
++  __TEXT.__const: 0x8ecc
++  __TEXT.__cstring: 0x45d9
+   __TEXT.__ustring: 0x7d2
+-  __TEXT.__oslogstring: 0xdd3
++  __TEXT.__oslogstring: 0xecd
+   __TEXT.__gcc_except_tab: 0x94
+-  __TEXT.__swift5_typeref: 0x2e54
+-  __TEXT.__swift5_reflstr: 0x1545
+-  __TEXT.__swift5_assocty: 0x8b0
+-  __TEXT.__constg_swiftt: 0x3084
+-  __TEXT.__swift5_fieldmd: 0x19a8
+-  __TEXT.__swift5_proto: 0x5b4
+-  __TEXT.__swift5_types: 0x290
+-  __TEXT.__swift_as_entry: 0x4e0
+-  __TEXT.__swift_as_ret: 0x468
+-  __TEXT.__swift5_builtin: 0xdc
++  __TEXT.__swift5_typeref: 0x33b2
++  __TEXT.__swift5_reflstr: 0x1829
++  __TEXT.__swift5_assocty: 0xa90
++  __TEXT.__constg_swiftt: 0x31e0
++  __TEXT.__swift5_fieldmd: 0x1b50
++  __TEXT.__swift5_proto: 0x6cc
++  __TEXT.__swift5_types: 0x2ac
++  __TEXT.__swift_as_entry: 0x504
++  __TEXT.__swift_as_ret: 0x498
+   __TEXT.__swift5_protos: 0x88
+-  __TEXT.__swift5_capture: 0x61c
++  __TEXT.__swift5_capture: 0x664
++  __TEXT.__swift5_builtin: 0xdc
+   __TEXT.__swift5_mpenum: 0x10
+-  __TEXT.__unwind_info: 0x37c0
+-  __TEXT.__eh_frame: 0x7f20
++  __TEXT.__unwind_info: 0x3d40
++  __TEXT.__eh_frame: 0x8920
+   __TEXT.__objc_classname: 0x1d6
+-  __TEXT.__objc_methname: 0x39d9
+-  __TEXT.__objc_methtype: 0x43e
+-  __TEXT.__objc_stubs: 0x2540
+-  __DATA_CONST.__got: 0xfc8
++  __TEXT.__objc_methname: 0x3c3d
++  __TEXT.__objc_methtype: 0x461
++  __TEXT.__objc_stubs: 0x2560
++  __DATA_CONST.__got: 0x1060
+   __DATA_CONST.__const: 0x3e8
+   __DATA_CONST.__objc_classlist: 0x190
+-  __DATA_CONST.__objc_catlist: 0x8
++  __DATA_CONST.__objc_catlist: 0x28
+   __DATA_CONST.__objc_protolist: 0x70
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x13c0
++  __DATA_CONST.__objc_selrefs: 0x14a0
+   __DATA_CONST.__objc_protorefs: 0x38
+   __DATA_CONST.__objc_superrefs: 0x18
+   __DATA_CONST.__objc_arraydata: 0x18
+-  __AUTH_CONST.__auth_got: 0x1a10
+-  __AUTH_CONST.__auth_ptr: 0x1070
+-  __AUTH_CONST.__const: 0x4f20
+-  __AUTH_CONST.__cfstring: 0x7c0
+-  __AUTH_CONST.__objc_const: 0x2a88
++  __AUTH_CONST.__auth_got: 0x1b30
++  __AUTH_CONST.__auth_ptr: 0x10f8
++  __AUTH_CONST.__const: 0x5cc8
++  __AUTH_CONST.__cfstring: 0x7e0
++  __AUTH_CONST.__objc_const: 0x2bf0
+   __AUTH_CONST.__objc_arrayobj: 0x30
+   __AUTH.__objc_data: 0xdb0
+-  __AUTH.__data: 0x2560
++  __AUTH.__data: 0x2600
+   __DATA.__objc_ivar: 0x40
+-  __DATA.__data: 0x1300
++  __DATA.__data: 0x1910
+   __DATA.__objc_stublist: 0x8
+-  __DATA.__bss: 0x8d68
+-  __DATA.__common: 0xf8
+-  __DATA_DIRTY.__objc_data: 0x958
+-  __DATA_DIRTY.__data: 0x1200
+-  __DATA_DIRTY.__bss: 0x24f0
++  __DATA.__bss: 0xb3e0
++  __DATA.__common: 0x190
++  __DATA_DIRTY.__objc_data: 0x9d0
++  __DATA_DIRTY.__data: 0xfd0
++  __DATA_DIRTY.__bss: 0x2210
+   __DATA_DIRTY.__common: 0x60
+   - /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+
+   - /System/Library/PrivateFrameworks/IntentsFoundation.framework/Versions/A/IntentsFoundation
+   - /System/Library/PrivateFrameworks/ProactivePredictionClient.framework/Versions/A/ProactivePredictionClient
+   - /System/Library/PrivateFrameworks/SearchFoundation.framework/Versions/A/SearchFoundation
++  - /System/Library/PrivateFrameworks/SearchIntrospectionKit.framework/Versions/A/SearchIntrospectionKit
+   - /System/Library/PrivateFrameworks/SearchUI.framework/Versions/A/SearchUI
+   - /System/Library/PrivateFrameworks/SnippetUI.framework/Versions/A/SnippetUI
+   - /System/Library/PrivateFrameworks/Spotlight.framework/Versions/A/Spotlight
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 19DB3440-9FAA-317C-B3FE-88064C4C6E82
+-  Functions: 4069
+-  Symbols:   2327
++  UUID: 603F6A67-5058-3244-8F35-DF5EF4A3B96D
++  Functions: 4461
++  Symbols:   2500
+   CStrings:  0
+ 
+Symbols:
++ +[SUIUtilities isWiderFilesBrowseViewEnabled]
++ _OBJC_CLASS_$_ATXSpotlightClientResponse
++ _OBJC_CLASS_$_SFResultSectionsDidLoadFeedback
++ _OBJC_CLASS_$_SFShortcutsImage
++ _OBJC_CLASS_$_SFText
++ _OBJC_CLASS_$_SSSearchInAppResultBuilder
++ _PRSRankingAppStoreBundleString
++ __30-[SUISPasteboardManager setup]_block_invoke.656
++ __37+[SUIUtilities performDeleteCommand:]_block_invoke.281.cold.1
++ __37+[SUIUtilities performDeleteCommand:]_block_invoke.284
++ __73-[SUISPasteboardManager _deleteExpiredItemsAndDispatchForNextExpiration:]_block_invoke.676
++ __73-[SUISPasteboardManager _deleteExpiredItemsAndDispatchForNextExpiration:]_block_invoke.684
++ __73-[SUISPasteboardManager _deleteExpiredItemsAndDispatchForNextExpiration:]_block_invoke.691
++ __73-[SUISPasteboardManager _deleteExpiredItemsAndDispatchForNextExpiration:]_block_invoke_2.677
++ __CATEGORY_INSTANCE_METHODS_SFAppIconImage_$_SpotlightUIShared
++ __CATEGORY_INSTANCE_METHODS_SFImage_$_SpotlightUIShared
++ __CATEGORY_INSTANCE_METHODS_SFQuickLookThumbnailImage_$_SpotlightUIShared
++ __CATEGORY_INSTANCE_METHODS_SFSymbolImage_$_SpotlightUIShared
++ __CATEGORY_PROPERTIES_SFAppIconImage_$_SpotlightUIShared
++ __CATEGORY_PROPERTIES_SFImage_$_SpotlightUIShared
++ __CATEGORY_PROPERTIES_SFQuickLookThumbnailImage_$_SpotlightUIShared
++ __CATEGORY_PROPERTIES_SFSymbolImage_$_SpotlightUIShared
++ __CATEGORY_SFAppIconImage_$_SpotlightUIShared
++ __CATEGORY_SFImage_$_SpotlightUIShared
++ __CATEGORY_SFQuickLookThumbnailImage_$_SpotlightUIShared
++ __CATEGORY_SFSymbolImage_$_SpotlightUIShared
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ ___swift_memcpy64_8
++ __block_literal_global.249
++ __block_literal_global.263
++ __block_literal_global.268
++ __block_literal_global.283
++ __block_literal_global.564
++ __block_literal_global.624
++ __block_literal_global.629
++ __block_literal_global.641
++ __block_literal_global.655
++ __block_literal_global.664
++ _associated conformance 17SpotlightUIShared06SearchA14IntentInternalV10AppIntents06ShowInfc7ResultsD0AA8CriteriaAdEP_AD0cK0
++ _associated conformance 17SpotlightUIShared06SearchA14IntentInternalV10AppIntents06ShowInfc7ResultsD0AaD06SystemD0
++ _associated conformance 17SpotlightUIShared06SearchA14IntentInternalV10AppIntents06SystemD0AaD0fD0
++ _associated conformance 17SpotlightUIShared06SearchA14IntentInternalV10AppIntents0fD0AA13PerformResultAdEP_AD0dI0
++ _associated conformance 17SpotlightUIShared06SearchA14IntentInternalV10AppIntents0fD0AA14SummaryContentAdEP_AD09ParameterH0
++ _associated conformance 17SpotlightUIShared06SearchA14IntentInternalV10AppIntents0fD0AaD09_SupportsF12Dependencies
++ _associated conformance 17SpotlightUIShared06SearchA14IntentInternalV10AppIntents0fD0AaD24PersistentlyIdentifiable
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents0F4EnumAA8RawValueSY_s25LosslessStringConvertible
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents0F4EnumAASY
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents0F4EnumAaD0F5Value
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents0F4EnumAaD26StaticDisplayRepresentable
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents0F5ValueAaD07_IntentH0
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents0F5ValueAaD24PersistentlyIdentifiable
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents0F5ValueAaD24TypeDisplayRepresentable
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents12_IntentValueAA0I4TypeAdEP_AdE
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents12_IntentValueAA13SpecificationAdEP_AD08ResolverJ0
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents12_IntentValueAA13UnwrappedTypeAdEP_AdE
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents24CaseDisplayRepresentableAA10Foundation40CustomLocalizedStringResourceConvertible
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents24CaseDisplayRepresentableAASH
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents24CaseDisplayRepresentableAAs0H8Iterable
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents26StaticDisplayRepresentableAaD04CaseiJ0
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindO10AppIntents26StaticDisplayRepresentableAaD04TypeiJ0
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindOSHAASQ
++ _associated conformance 17SpotlightUIShared06SearchA9QueryKindOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents0F4EnumAA8RawValueSY_s25LosslessStringConvertible
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents0F4EnumAASY
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents0F4EnumAaD0F5Value
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents0F4EnumAaD26StaticDisplayRepresentable
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents0F5ValueAaD07_IntentH0
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents0F5ValueAaD0E20DisplayRepresentable
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents0F5ValueAaD24PersistentlyIdentifiable
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents12_IntentValueAA09UnwrappedE0AdEP_AdE
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents12_IntentValueAA0iE0AdEP_AdE
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents12_IntentValueAA13SpecificationAdEP_AD08ResolverJ0
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents24CaseDisplayRepresentableAA10Foundation40CustomLocalizedStringResourceConvertible
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents24CaseDisplayRepresentableAASH
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents24CaseDisplayRepresentableAAs0H8Iterable
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents26StaticDisplayRepresentableAaD04CaseiJ0
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeO10AppIntents26StaticDisplayRepresentableAaD0eiJ0
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeOSHAASQ
++ _associated conformance 17SpotlightUIShared16SearchEntityTypeOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents09TransientfD0AaD0fD0
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents0F5ValueAaD07_IntentH0
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents0F5ValueAaD24PersistentlyIdentifiable
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents0F5ValueAaD24TypeDisplayRepresentable
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents0fD0AA12DefaultQueryAdEP_AD0dI0
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents0fD0AA2IDs12IdentifiableP_AD0D21IdentifierConvertible
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents0fD0AAs12Identifiable
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents0fD0AaD0F5Value
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents0fD0AaD20DisplayRepresentable
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents12_IntentValueAA0I4TypeAdEP_AdE
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents12_IntentValueAA13SpecificationAdEP_AD08ResolverJ0
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents12_IntentValueAA13UnwrappedTypeAdEP_AdE
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents20DisplayRepresentableAaD04TypehI0
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents20DisplayRepresentableAaD08InstancehI0
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10AppIntents28InstanceDisplayRepresentableAA10Foundation40CustomLocalizedStringResourceConvertible
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10CodingKeys33_CA711B09671C92D9F2C828C2FA335898LLOSHAASQ
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10CodingKeys33_CA711B09671C92D9F2C828C2FA335898LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterV10CodingKeys33_CA711B09671C92D9F2C828C2FA335898LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 17SpotlightUIShared18SearchEntityFilterVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents0G4EnumAA8RawValueSY_s25LosslessStringConvertible
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents0G4EnumAASY
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents0G4EnumAaD0G5Value
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents0G4EnumAaD26StaticDisplayRepresentable
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents0G5ValueAaD07_IntentI0
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents0G5ValueAaD24PersistentlyIdentifiable
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents0G5ValueAaD24TypeDisplayRepresentable
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents12_IntentValueAA0J4TypeAdEP_AdE
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents12_IntentValueAA13SpecificationAdEP_AD08ResolverK0
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents12_IntentValueAA13UnwrappedTypeAdEP_AdE
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents24CaseDisplayRepresentableAA10Foundation40CustomLocalizedStringResourceConvertible
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents24CaseDisplayRepresentableAASH
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents24CaseDisplayRepresentableAAs0I8Iterable
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents26StaticDisplayRepresentableAaD04CasejK0
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterO10AppIntents26StaticDisplayRepresentableAaD04TypejK0
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterOSHAASQ
++ _associated conformance 17SpotlightUIShared20SearchTopLevelFilterOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 17SpotlightUIShared22WindowCollapseSignpostOSHAASQ
++ _associated conformance 17SpotlightUIShared22WindowCollapseSignpostOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 17SpotlightUIShared23WindowExpansionSignpostOSHAASQ
++ _associated conformance 17SpotlightUIShared23WindowExpansionSignpostOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 17SpotlightUIShared28UIResponseProcessingIntervalOSHAASQ
++ _associated conformance 17SpotlightUIShared28UIResponseProcessingIntervalOs12CaseIterableAA8AllCasessADP_Sl
++ _objc_msgSend$addPasteboardHistoryEnabledSettingObserver:selector:
++ _objc_msgSend$addRequestToDeletePasteboardHistoryObserver:selector:
++ _swift_asyncLet_begin
++ _swift_asyncLet_finish
++ _swift_asyncLet_get_throwing
++ _symbolic SDySSypG
++ _symbolic SDySo8NSNumberCSSG
++ _symbolic SS_ypt
++ _symbolic SaySo14SSFilterResultCG
++ _symbolic Say_____G 17SpotlightUIShared06SearchA9QueryKindO
++ _symbolic Say_____G 17SpotlightUIShared16SearchEntityTypeO
++ _symbolic Say_____G 17SpotlightUIShared20SearchTopLevelFilterO
++ _symbolic Say_____G 17SpotlightUIShared22WindowCollapseSignpostO
++ _symbolic Say_____G 17SpotlightUIShared23WindowExpansionSignpostO
++ _symbolic Say_____G 17SpotlightUIShared28UIResponseProcessingIntervalO
++ _symbolic SccySo26ATXSpotlightClientResponseC______pG s5ErrorP
++ _symbolic So26ATXActionSuggestionRequestC
++ _symbolic _____ 10AppIntents21DisplayRepresentationV
++ _symbolic _____ 10Foundation4UUIDV
++ _symbolic _____ 17SpotlightUIShared06SearchA14IntentInternalV
++ _symbolic _____ 17SpotlightUIShared06SearchA9QueryKindO
++ _symbolic _____ 17SpotlightUIShared16SearchEntityTypeO
++ _symbolic _____ 17SpotlightUIShared18SearchEntityFilterV
++ _symbolic _____ 17SpotlightUIShared18SearchEntityFilterV10CodingKeys33_CA711B09671C92D9F2C828C2FA335898LLO
++ _symbolic _____ 17SpotlightUIShared20SearchTopLevelFilterO
++ _symbolic _____ 17SpotlightUIShared22WindowCollapseSignpostO
++ _symbolic _____ 17SpotlightUIShared23WindowExpansionSignpostO
++ _symbolic _____ 17SpotlightUIShared28UIResponseProcessingIntervalO
++ _symbolic _____Sg 17SpotlightUIShared18SearchEntityFilterV
++ _symbolic _____Sg 7ToolKit0A4IconO
++ _symbolic _____Sg SS10AppIntentsE18IntentInputOptionsV
++ _symbolic ___________t 17SpotlightUIShared06SearchA9QueryKindO 10AppIntents21DisplayRepresentationV
++ _symbolic ___________t 17SpotlightUIShared16SearchEntityTypeO 10AppIntents21DisplayRepresentationV
++ _symbolic ___________t 17SpotlightUIShared20SearchTopLevelFilterO 10AppIntents21DisplayRepresentationV
++ _symbolic _____ySSSaySo16CSSearchableItemCGG s18_DictionaryStorageC
++ _symbolic _____ySSSbG s18_DictionaryStorageC
++ _symbolic _____ySSSgG 10AppIntents14EntityPropertyC
++ _symbolic _____ySSSgG 10AppIntents15IntentParameterC
++ _symbolic _____ySSypG s18_DictionaryStorageC
++ _symbolic _____ySo14SSFilterResultCG s11_SetStorageC
++ _symbolic _____ySo8NSNumberCSSG s18_DictionaryStorageC
++ _symbolic _____y_____G 10AppIntents010_TransientA11EntityQueryV 17SpotlightUIShared06SearchD6FilterV
++ _symbolic _____y_____G 10AppIntents14EntityPropertyC 17SpotlightUIShared06SearchC4TypeO
++ _symbolic _____y_____G 10AppIntents15IntentParameterC 17SpotlightUIShared06SearchE9QueryKindO
++ _symbolic _____y_____G 10AppIntents22IntentParameterSummaryV 17SpotlightUIShared06SearchfC8InternalV
++ _symbolic _____y_____G 10AppIntents22ParameterSummaryStringV 17SpotlightUIShared06SearchF14IntentInternalV
++ _symbolic _____y_____G 10AppIntents26EmptyResolverSpecificationV 17SpotlightUIShared18SearchEntityFilterV
++ _symbolic _____y_____G s22KeyedDecodingContainerV 17SpotlightUIShared18SearchEntityFilterV10CodingKeys33_CA711B09671C92D9F2C828C2FA335898LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 17SpotlightUIShared18SearchEntityFilterV10CodingKeys33_CA711B09671C92D9F2C828C2FA335898LLO
++ _symbolic _____y_____SgG 10AppIntents15IntentParameterC 17SpotlightUIShared18SearchEntityFilterV
++ _symbolic _____y_____SgG 10AppIntents15IntentParameterC 17SpotlightUIShared20SearchTopLevelFilterO
++ _symbolic _____y______Qo_ 10AppIntents0A4EnumPAAE28defaultResolverSpecificationQrvpZQO 17SpotlightUIShared06SearchG9QueryKindO
++ _symbolic _____y______Qo_ 10AppIntents0A4EnumPAAE28defaultResolverSpecificationQrvpZQO 17SpotlightUIShared16SearchEntityTypeO
++ _symbolic _____y______Qo_ 10AppIntents0A4EnumPAAE28defaultResolverSpecificationQrvpZQO 17SpotlightUIShared20SearchTopLevelFilterO
++ _symbolic _____y__________G s18_DictionaryStorageC 17SpotlightUIShared06SearchC9QueryKindO 10AppIntents21DisplayRepresentationV
++ _symbolic _____y__________G s18_DictionaryStorageC 17SpotlightUIShared16SearchEntityTypeO 10AppIntents21DisplayRepresentationV
++ _symbolic _____y__________G s18_DictionaryStorageC 17SpotlightUIShared20SearchTopLevelFilterO 10AppIntents21DisplayRepresentationV
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 17SpotlightUIShared06SearchD9QueryKindO 10AppIntents21DisplayRepresentationV
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 17SpotlightUIShared16SearchEntityTypeO 10AppIntents21DisplayRepresentationV
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 17SpotlightUIShared20SearchTopLevelFilterO 10AppIntents21DisplayRepresentationV
++ _type_layout_string 17SpotlightUIShared06SearchA14IntentInternalV
++ block_copy_helper.10
++ block_copy_helper.11
++ block_copy_helper.18
++ block_descriptor.12
++ block_descriptor.13
++ block_descriptor.20
++ block_destroy_helper.11
++ block_destroy_helper.12
++ block_destroy_helper.19
++ get_witness_table 10AppIntents21IntentResultContainerVys5NeverOA3EGAA0cD0HPyHC.6
++ get_witness_table 10AppIntents22IntentParameterSummaryVy17SpotlightUIShared06SearchfC8InternalVGAA0dE0HPyHC.5
+- __30-[SUISPasteboardManager setup]_block_invoke.591
+- __37+[SUIUtilities performDeleteCommand:]_block_invoke.278
+- __37+[SUIUtilities performDeleteCommand:]_block_invoke.278.cold.1
+- __73-[SUISPasteboardManager _deleteExpiredItemsAndDispatchForNextExpiration:]_block_invoke.611
+- __73-[SUISPasteboardManager _deleteExpiredItemsAndDispatchForNextExpiration:]_block_invoke.619
+- __73-[SUISPasteboardManager _deleteExpiredItemsAndDispatchForNextExpiration:]_block_invoke.626
+- __73-[SUISPasteboardManager _deleteExpiredItemsAndDispatchForNextExpiration:]_block_invoke_2.612
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- ___swift_memcpy20_8
+- ___swift_memcpy3_1
+- __block_literal_global.246
+- __block_literal_global.260
+- __block_literal_global.265
+- __block_literal_global.280
+- __block_literal_global.498
+- __block_literal_global.561
+- __block_literal_global.566
+- __block_literal_global.576
+- __block_literal_global.590
+- __block_literal_global.599
+- _associated conformance 17SpotlightUIShared0A15QueryDataSourceC23RunningApplicationCacheC0fG0VSHAASQ
+- _associated conformance 17SpotlightUIShared17QuerySortPropertyOSHAASQ
+- _objc_msgSend$isFTEEngaged
+- _symbolic Shy_____G 17SpotlightUIShared0A15QueryDataSourceC23RunningApplicationCacheC0fG0V
+- _symbolic _____ 17SpotlightUIShared0A15QueryDataSourceC23RunningApplicationCacheC0fG0V
+- _symbolic _____ 17SpotlightUIShared17QuerySortPropertyO
+- _symbolic _____Sg 17SpotlightUIShared17QuerySortPropertyO
+- _symbolic _____y_____G s11_SetStorageC 17SpotlightUIShared0C15QueryDataSourceC23RunningApplicationCacheC0hI0V
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 17SpotlightUIShared0D15QueryDataSourceC23RunningApplicationCacheC0iJ0V
+- _type_layout_string 17SpotlightUIShared0A15QueryDataSourceC23RunningApplicationCacheC0fG0V
+- block_copy_helper.14
+- block_descriptor.16
+- block_destroy_helper.15
+
+```

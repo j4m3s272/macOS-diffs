@@ -1,0 +1,265 @@
+## MetricsFramework
+
+> `/System/Library/PrivateFrameworks/MetricsFramework.framework/Versions/A/MetricsFramework`
+
+```diff
+
+-3510.3.2.0.0
+-  __TEXT.__text: 0x12ceb4
+-  __TEXT.__auth_stubs: 0x1c50
++3515.9.1.0.0
++  __TEXT.__text: 0x12a634
++  __TEXT.__auth_stubs: 0x1d10
+   __TEXT.__objc_methlist: 0x44
+-  __TEXT.__const: 0xcb70
+-  __TEXT.__cstring: 0x8701
+-  __TEXT.__swift5_typeref: 0x3120
+-  __TEXT.__swift5_capture: 0x540
+-  __TEXT.__oslogstring: 0x625c
+-  __TEXT.__swift5_reflstr: 0x50e8
+-  __TEXT.__swift5_assocty: 0xdf0
+-  __TEXT.__constg_swiftt: 0x523c
+-  __TEXT.__swift5_fieldmd: 0x4734
++  __TEXT.__const: 0xcd00
++  __TEXT.__cstring: 0x8911
++  __TEXT.__swift5_typeref: 0x30aa
++  __TEXT.__swift5_capture: 0x544
++  __TEXT.__oslogstring: 0x623c
++  __TEXT.__swift5_reflstr: 0x5268
++  __TEXT.__swift5_assocty: 0xe80
++  __TEXT.__constg_swiftt: 0x5228
++  __TEXT.__swift5_fieldmd: 0x485c
+   __TEXT.__swift5_builtin: 0x1f4
+-  __TEXT.__swift5_proto: 0x7b8
+-  __TEXT.__swift5_types: 0x468
+-  __TEXT.__swift_as_entry: 0x48c
+-  __TEXT.__swift_as_ret: 0x414
++  __TEXT.__swift5_proto: 0x7e4
++  __TEXT.__swift5_types: 0x46c
++  __TEXT.__swift_as_entry: 0x490
++  __TEXT.__swift_as_ret: 0x424
+   __TEXT.__swift5_protos: 0x64
+-  __TEXT.__unwind_info: 0x3d78
+-  __TEXT.__eh_frame: 0x80b8
++  __TEXT.__unwind_info: 0x3dd0
++  __TEXT.__eh_frame: 0x7f10
+   __TEXT.__objc_classname: 0xa
+-  __TEXT.__objc_methname: 0x2940
++  __TEXT.__objc_methname: 0x28e8
+   __TEXT.__objc_methtype: 0x15
+   __TEXT.__objc_stubs: 0x20
+-  __DATA_CONST.__got: 0x788
+-  __DATA_CONST.__const: 0x170
++  __DATA_CONST.__got: 0x740
++  __DATA_CONST.__const: 0x1d0
+   __DATA_CONST.__objc_classlist: 0x3a8
+   __DATA_CONST.__objc_catlist: 0x10
+   __DATA_CONST.__objc_protolist: 0x10
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0xb28
++  __DATA_CONST.__objc_selrefs: 0xab0
+   __DATA_CONST.__objc_protorefs: 0x8
+-  __AUTH_CONST.__auth_got: 0xe30
+-  __AUTH_CONST.__auth_ptr: 0xc18
+-  __AUTH_CONST.__const: 0x7f58
+-  __AUTH_CONST.__cfstring: 0x3b00
++  __AUTH_CONST.__auth_got: 0xe90
++  __AUTH_CONST.__auth_ptr: 0xc70
++  __AUTH_CONST.__const: 0x82f0
++  __AUTH_CONST.__cfstring: 0x3c40
+   __AUTH_CONST.__objc_const: 0x5e20
+   __AUTH.__objc_data: 0x1090
+-  __AUTH.__data: 0x5b48
+-  __DATA.__data: 0x26a8
++  __AUTH.__data: 0x5b58
++  __DATA.__data: 0x2670
+   __DATA.__common: 0x270
+-  __DATA.__bss: 0xd0a0
++  __DATA.__bss: 0xd600
+   __DATA_DIRTY.__objc_data: 0x820
+-  __DATA_DIRTY.__data: 0x18c8
++  __DATA_DIRTY.__data: 0x18c0
+   __DATA_DIRTY.__common: 0xe0
+   __DATA_DIRTY.__bss: 0x1780
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+
+   - /System/Library/PrivateFrameworks/FeedbackLogger.framework/Versions/A/FeedbackLogger
+   - /System/Library/PrivateFrameworks/IntelligencePlatformLibrary.framework/Versions/A/IntelligencePlatformLibrary
+   - /System/Library/PrivateFrameworks/LighthouseBackground.framework/Versions/A/LighthouseBackground
++  - /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Versions/A/MobileSoftwareUpdate
+   - /System/Library/PrivateFrameworks/ODDIFramework.framework/Versions/A/ODDIFramework
+   - /System/Library/PrivateFrameworks/PoirotBlocks.framework/Versions/A/PoirotBlocks
+   - /System/Library/PrivateFrameworks/SiriAnalytics.framework/Versions/A/SiriAnalytics
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 781ECF12-6041-3830-9FD4-942FDDB15607
+-  Functions: 4937
+-  Symbols:   2062
++  UUID: 09074EB9-84DB-3ABE-8937-98FF4EB8DF3B
++  Functions: 4983
++  Symbols:   2055
+   CStrings:  0
+ 
+Symbols:
++ _MSURetrievePreviousRestoreDate
++ _MSURetrievePreviousUpdateDate
++ _OBJC_CLASS_$_BMSQLColumn
++ _OBJC_CLASS_$_BMSQLSchema
++ _OBJC_CLASS_$_BMStreamVirtualTable
++ _OBJC_CLASS_$_NSArray
++ _OBJC_CLASS_$_NSDictionary
++ _OBJC_CLASS_$_NSNull
++ __DATA__TtC16MetricsFramework11BiomeClient
++ __IVARS__TtC16MetricsFramework11BiomeClient
++ __METACLASS_DATA__TtC16MetricsFramework11BiomeClient
++ ___swift_memcpy168_8
++ ___swift_memcpy337_8
++ ___swift_memcpy56_8
++ ___swift_memcpy67_8
++ ___swift_project_boxed_opaque_existential_0Tm
++ _associated conformance 16MetricsFramework11UAFAssetSetV10CodingKeysOSHAASQ
++ _associated conformance 16MetricsFramework11UAFAssetSetV10CodingKeysOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 16MetricsFramework11UAFAssetSetV10CodingKeysOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 16MetricsFramework14AssetSetStatusV10CodingKeysOSHAASQ
++ _associated conformance 16MetricsFramework14AssetSetStatusV10CodingKeysOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 16MetricsFramework14AssetSetStatusV10CodingKeysOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 16MetricsFramework14UAFAssetLocaleV10CodingKeysOSHAASQ
++ _associated conformance 16MetricsFramework14UAFAssetLocaleV10CodingKeysOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 16MetricsFramework14UAFAssetLocaleV10CodingKeysOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 16MetricsFramework16AssetDailyStatusV10CodingKeysOSHAASQ
++ _associated conformance 16MetricsFramework16AssetDailyStatusV10CodingKeysOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 16MetricsFramework16AssetDailyStatusV10CodingKeysOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 16MetricsFramework8UAFAssetV10CodingKeysOSHAASQ
++ _associated conformance 16MetricsFramework8UAFAssetV10CodingKeysOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 16MetricsFramework8UAFAssetV10CodingKeysOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance So19BMUseCaseIdentifieraSHSCSQ
++ _associated conformance So19BMUseCaseIdentifieras20_SwiftNewtypeWrapperSCSY
++ _associated conformance So19BMUseCaseIdentifieras20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
++ _symbolic $s16MetricsFramework19BiomeClientProtocolP
++ _symbolic $ss21_ObjectiveCBridgeableP
++ _symbolic B1
++ _symbolic SS16streamIdentifier_t
++ _symbolic Say_____GSg 16MetricsFramework11UAFAssetSetV
++ _symbolic Sayq_G
++ _symbolic Sayq_Gz_x_q_r0_lXX
++ _symbolic ScCySayq_G______pG s5ErrorP
++ _symbolic So12BMStreamBaseC
++ _symbolic So8NSStringC
++ _symbolic _____ 16MetricsFramework11BiomeClientC
++ _symbolic _____ 16MetricsFramework11UAFAssetSetV10CodingKeysO
++ _symbolic _____ 16MetricsFramework14AssetSetStatusV10CodingKeysO
++ _symbolic _____ 16MetricsFramework14UAFAssetLocaleV10CodingKeysO
++ _symbolic _____ 16MetricsFramework16AssetDailyStatusV10CodingKeysO
++ _symbolic _____ 16MetricsFramework26BiomeSQLDatabaseUtilsErrorO
++ _symbolic _____ 16MetricsFramework8UAFAssetV10CodingKeysO
++ _symbolic _____ So19BMUseCaseIdentifiera
++ _symbolic _____Sg 7Combine14AnyCancellableC
++ _symbolic _____SgXw 16MetricsFramework11BiomeClientC
++ _symbolic _____SgXwz_Xx 16MetricsFramework11BiomeClientC
++ _symbolic _____Sgz_Xx 7Combine14AnyCancellableC
++ _symbolic ______p 16MetricsFramework032AssistantDimensionsSourceRequestA0P
++ _symbolic ______p 16MetricsFramework19BiomeClientProtocolP
++ _symbolic ______pSg 16MetricsFramework19BiomeClientProtocolP
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16MetricsFramework11UAFAssetSetV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16MetricsFramework14AssetSetStatusV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16MetricsFramework14UAFAssetLocaleV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16MetricsFramework16AssetDailyStatusV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16MetricsFramework8UAFAssetV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16MetricsFramework11UAFAssetSetV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16MetricsFramework14AssetSetStatusV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16MetricsFramework14UAFAssetLocaleV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16MetricsFramework16AssetDailyStatusV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16MetricsFramework8UAFAssetV10CodingKeysO
++ _symbolic xSSIegno_Sg
++ _symbolic xq_SgIegnr_
++ _type_layout_string 16MetricsFramework26BiomeSQLDatabaseUtilsErrorO
++ _type_layout_string So19BMUseCaseIdentifiera
++ block_copy_helper.16
++ block_descriptor.18
++ block_destroy_helper.17
+- _BMAvailableAssetStatusReasonAsString
+- _BMUAFAssetUAFAssetSourceAsString
+- _OBJC_CLASS_$_BMUAFAsset
+- _OBJC_CLASS_$_BMUAFAssetSet
+- _OBJC_CLASS_$_BMUAFAssetSetStatus
+- _OBJC_CLASS_$_BMUAFAssetSetSubscription
+- _OBJC_CLASS_$_BMUAFAssetSetUsage
+- _OBJC_CLASS_$_BMUAFAssetSubscriberSubscriptions
+- _OBJC_CLASS_$_BMUAFAssetUsageAlias
+- _OBJC_CLASS_$_BMUAFMobileAssetDownloadErrorCodeFrequency
+- __DATA__TtC16MetricsFrameworkP33_08D689A1C5D72AB5B6F41FBD0395FA4D22AssetEventsBiomeClient
+- __IVARS__TtC16MetricsFrameworkP33_08D689A1C5D72AB5B6F41FBD0395FA4D22AssetEventsBiomeClient
+- __METACLASS_DATA__TtC16MetricsFrameworkP33_08D689A1C5D72AB5B6F41FBD0395FA4D22AssetEventsBiomeClient
+- ___swift_memcpy136_8
+- ___swift_memcpy272_8
+- ___swift_memcpy66_8
+- __swift_isClassOrObjCExistentialType
+- _associated conformance 16MetricsFramework11UAFAssetSetV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOSHAASQ
+- _associated conformance 16MetricsFramework11UAFAssetSetV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOs0E3KeyAAs23CustomStringConvertible
+- _associated conformance 16MetricsFramework11UAFAssetSetV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOs0E3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 16MetricsFramework14AssetSetStatusV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOSHAASQ
+- _associated conformance 16MetricsFramework14AssetSetStatusV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOs0F3KeyAAs23CustomStringConvertible
+- _associated conformance 16MetricsFramework14AssetSetStatusV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOs0F3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 16MetricsFramework14UAFAssetLocaleV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOSHAASQ
+- _associated conformance 16MetricsFramework14UAFAssetLocaleV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOs0E3KeyAAs23CustomStringConvertible
+- _associated conformance 16MetricsFramework14UAFAssetLocaleV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOs0E3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 16MetricsFramework16AssetDailyStatusV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOSHAASQ
+- _associated conformance 16MetricsFramework16AssetDailyStatusV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOs0F3KeyAAs23CustomStringConvertible
+- _associated conformance 16MetricsFramework16AssetDailyStatusV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOs0F3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 16MetricsFramework8UAFAssetV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOSHAASQ
+- _associated conformance 16MetricsFramework8UAFAssetV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOs0D3KeyAAs23CustomStringConvertible
+- _associated conformance 16MetricsFramework8UAFAssetV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLOs0D3KeyAAs28CustomDebugStringConvertible
+- _swift_getKeyPath
+- _swift_readAtKeyPath
+- _swift_setAtWritableKeyPath
+- _symbolic $s16MetricsFramework30AssetEventsBiomeClientProtocolP
+- _symbolic SaySd2ts______7payloadtG 16MetricsFramework23AssetPenetrationPayloadV
+- _symbolic SaySd2ts______7payloadtGz_Xx 16MetricsFramework23AssetPenetrationPayloadV
+- _symbolic Say_____G 16MetricsFramework19GMAssetAvailabilityV
+- _symbolic Say_____Gz_Xx 16MetricsFramework19GMAssetAvailabilityV
+- _symbolic ScCySaySd2ts______7payloadtG______pG 16MetricsFramework23AssetPenetrationPayloadV s5ErrorP
+- _symbolic ScCySay_____G______pG 16MetricsFramework19GMAssetAvailabilityV s5ErrorP
+- _symbolic Sd2ts______7payloadt 16MetricsFramework23AssetPenetrationPayloadV
+- _symbolic SnySiG
+- _symbolic _____ 16MetricsFramework11UAFAssetSetV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____ 16MetricsFramework14AssetSetStatusV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____ 16MetricsFramework14UAFAssetLocaleV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____ 16MetricsFramework16AssetDailyStatusV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____ 16MetricsFramework22AssetEventsBiomeClient33_08D689A1C5D72AB5B6F41FBD0395FA4DLLC
+- _symbolic _____ 16MetricsFramework8UAFAssetV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____ So28BMAvailableAssetStatusReasonV
+- _symbolic _____SgXw 16MetricsFramework22AssetEventsBiomeClient33_08D689A1C5D72AB5B6F41FBD0395FA4DLLC
+- _symbolic _____SgXwz_Xx 16MetricsFramework22AssetEventsBiomeClient33_08D689A1C5D72AB5B6F41FBD0395FA4DLLC
+- _symbolic ______p 16MetricsFramework30AssetEventsBiomeClientProtocolP
+- _symbolic ______pSg 16MetricsFramework30AssetEventsBiomeClientProtocolP
+- _symbolic _____ySd2ts______7payloadtG s23_ContiguousArrayStorageC 16MetricsFramework23AssetPenetrationPayloadV
+- _symbolic _____y_____G s22KeyedDecodingContainerV 16MetricsFramework11UAFAssetSetV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 16MetricsFramework14AssetSetStatusV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 16MetricsFramework14UAFAssetLocaleV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 16MetricsFramework16AssetDailyStatusV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 16MetricsFramework8UAFAssetV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 16MetricsFramework11UAFAssetSetV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 16MetricsFramework14AssetSetStatusV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 16MetricsFramework14UAFAssetLocaleV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 16MetricsFramework16AssetDailyStatusV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 16MetricsFramework8UAFAssetV10CodingKeys33_5F8C2E9E8EE48F9A7A9CEB1B3F6E3338LLO
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 16MetricsFramework10UsageAliasV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 16MetricsFramework11UAFAssetSetV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 16MetricsFramework13AssetSetUsageV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 16MetricsFramework14AssetSetStatusV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 16MetricsFramework15UAFSubscriptionV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 16MetricsFramework19GMAssetAvailabilityV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 16MetricsFramework20UAFAssetSubscriptionV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 16MetricsFramework37MobileAssetDownloadErrorCodeFrequencyV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 16MetricsFramework8UAFAssetV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC s6UInt32V
+- block_copy_helper.30
+- block_copy_helper.33
+- block_descriptor.32
+- block_descriptor.35
+- block_destroy_helper.31
+- block_destroy_helper.34
+
+```

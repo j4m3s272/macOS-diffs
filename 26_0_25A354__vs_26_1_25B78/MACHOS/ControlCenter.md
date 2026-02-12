@@ -1,0 +1,300 @@
+## ControlCenter
+
+> `/System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter`
+
+```diff
+
+-682.0.2.0.0
+-  __TEXT.__text: 0x6b751c
+-  __TEXT.__auth_stubs: 0xa9e0
++682.1.31.101.0
++  __TEXT.__text: 0x68f6f8
++  __TEXT.__auth_stubs: 0xa880
+   __TEXT.__objc_stubs: 0x4e0
+-  __TEXT.__objc_methlist: 0x2f80
+-  __TEXT.__const: 0x5c760
+-  __TEXT.__objc_methname: 0xb48e
+-  __TEXT.__cstring: 0x1cf52
++  __TEXT.__objc_methlist: 0x2f28
++  __TEXT.__const: 0x64d80
++  __TEXT.__objc_methname: 0xb4e3
++  __TEXT.__cstring: 0x1ca72
+   __TEXT.__objc_classname: 0x539
+-  __TEXT.__objc_methtype: 0x2432
+-  __TEXT.__swift5_typeref: 0x6341c
+-  __TEXT.__constg_swiftt: 0x1f2fc
+-  __TEXT.__swift5_fieldmd: 0x18d14
+-  __TEXT.__swift5_reflstr: 0x14dc0
+-  __TEXT.__swift5_builtin: 0x8fc
+-  __TEXT.__swift5_assocty: 0x6aa0
+-  __TEXT.__swift5_capture: 0x800c
+-  __TEXT.__oslogstring: 0xf73c
++  __TEXT.__objc_methtype: 0x24d5
++  __TEXT.__swift5_typeref: 0x57e7e
++  __TEXT.__constg_swiftt: 0x1dde8
++  __TEXT.__swift5_fieldmd: 0x17dec
++  __TEXT.__swift5_reflstr: 0x141c0
++  __TEXT.__swift5_builtin: 0x910
++  __TEXT.__swift5_assocty: 0x6500
++  __TEXT.__swift5_capture: 0x7b00
++  __TEXT.__oslogstring: 0x100dc
+   __TEXT.__swift5_protos: 0x140
+-  __TEXT.__swift5_proto: 0x3000
+-  __TEXT.__swift5_types: 0x1c28
+-  __TEXT.__swift5_mpenum: 0x1dc
++  __TEXT.__swift5_proto: 0x2ed0
++  __TEXT.__swift5_types: 0x1b10
++  __TEXT.__swift5_mpenum: 0x1f8
+   __TEXT.__swift5_entry: 0x8
+   __TEXT.__swift_as_entry: 0x14c
+   __TEXT.__swift_as_ret: 0xac
+-  __TEXT.__unwind_info: 0x19bb8
+-  __TEXT.__eh_frame: 0x123c0
+-  __DATA_CONST.__auth_got: 0x54f8
+-  __DATA_CONST.__got: 0x3138
+-  __DATA_CONST.__auth_ptr: 0x4378
+-  __DATA_CONST.__const: 0x3c2a0
++  __TEXT.__unwind_info: 0x18ab8
++  __TEXT.__eh_frame: 0x1239c
++  __DATA_CONST.__auth_got: 0x5448
++  __DATA_CONST.__got: 0x2fd0
++  __DATA_CONST.__auth_ptr: 0x41b0
++  __DATA_CONST.__const: 0x3a1b8
+   __DATA_CONST.__cfstring: 0x40
+-  __DATA_CONST.__objc_classlist: 0xa30
++  __DATA_CONST.__objc_classlist: 0xa00
+   __DATA_CONST.__objc_catlist: 0x8
+   __DATA_CONST.__objc_protolist: 0x3a8
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_protorefs: 0x1f0
+   __DATA_CONST.__objc_superrefs: 0x8
+-  __DATA.__objc_const: 0x17c60
+-  __DATA.__objc_selrefs: 0x3868
++  __DATA.__objc_const: 0x16fd8
++  __DATA.__objc_selrefs: 0x3858
+   __DATA.__objc_ivar: 0x14
+-  __DATA.__objc_data: 0x79b0
+-  __DATA.__data: 0x3eb38
++  __DATA.__objc_data: 0x7528
++  __DATA.__data: 0x3c260
+   __DATA.__objc_stublist: 0x10
+-  __DATA.__bss: 0x5fdf0
+-  __DATA.__common: 0x2358
++  __DATA.__bss: 0x5d350
++  __DATA.__common: 0x2340
+   - /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+   - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+   - /System/Library/Frameworks/AVKit.framework/Versions/A/AVKit
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 3333B0B2-33B1-32FC-B166-69398F4383D1
+-  Functions: 43422
+-  Symbols:   4709
++  UUID: B1962FE3-6944-39A7-85A8-F32C42AEEB6D
++  Functions: 41863
++  Symbols:   4665
+   CStrings:  0
+ 
+Symbols:
++ _$s10Foundation4DateV8advanced2byACSd_tF
++ _$s13ControlCenter16ClockPreferencesC8showDateSbvg
++ _$s13ControlCenter22ClockSpeechPreferencesC7Combine16ObservableObjectAAMc
++ _$s7SwiftUI10FocusStateV12wrappedValuexvg
++ _$s7SwiftUI10FocusStateV14projectedValueAC7BindingVyx_Gvg
++ _$s7SwiftUI10FocusStateVACySbGycSbRszrlufC
++ _$s7SwiftUI10FocusStateVMa
++ _$s7SwiftUI10FocusStateVMn
++ _$s7SwiftUI10SliderTickVMa
++ _$s7SwiftUI10SliderTickVyxGAA0cD7ContentAAMc
++ _$s7SwiftUI11ControlSizeO4miniyA2CmFWC
++ _$s7SwiftUI12_ColorMatrixVAA10ShapeStyleAAWP
++ _$s7SwiftUI12_ColorMatrixVN
++ _$s7SwiftUI16MaterialProviderP22resolveBackgroundStyle5level2inAA0C0VAAE010ForegroundG0VSgSi_AhAE7ContextVtFTq
++ _$s7SwiftUI16MaterialProviderPAAE22resolveBackgroundStyle5level2inAA0C0VAAE010ForegroundG0VSgSi_AhAE7ContextVtF
++ _$s7SwiftUI17ContentShapeKindsV11focusEffectACvgZ
++ _$s7SwiftUI17ContentShapeKindsV11interactionACvgZ
++ _$s7SwiftUI17ContentShapeKindsVMa
++ _$s7SwiftUI17ContentTransitionV12symbolEffect_7optionsACx_7Symbols06SymbolF7OptionsVtAF0cdiF0RzAF0iF0RzlFZ
++ _$s7SwiftUI17ContentTransitionV7defaultACvgZ
++ _$s7SwiftUI17FocusInteractionsV8activateACvgZ
++ _$s7SwiftUI17FocusInteractionsVMa
++ _$s7SwiftUI17VerticalAlignmentV2eeoiySbAC_ACtFZ
++ _$s7SwiftUI17VerticalAlignmentVMn
++ _$s7SwiftUI17VerticalAlignmentVN
++ _$s7SwiftUI24SliderTickContentForEachVMn
++ _$s7SwiftUI24SliderTickContentForEachV_2id7contentACyxq_q0_Gx_s7KeyPathCyqd__q_Gq0_qd__ctc7ElementQzRsd__5ValueQy0_AKRSlufC
++ _$s7SwiftUI24SliderTickContentForEachVyxq_q0_GAA0cdE0AAMc
++ _$s7SwiftUI25_AppearanceActionModifierVN
++ _$s7SwiftUI25_ContentShapeKindModifierVMn
++ _$s7SwiftUI25_ContentShapeKindModifierVyxGAA04ViewF0AAMc
++ _$s7SwiftUI4FontVAAE7resolve2inAcAE8ResolvedVAC7ContextV_tF
++ _$s7SwiftUI4FontVAAE8ResolvedV02ctC0So9CTFontRefavg
++ _$s7SwiftUI4FontVAAE8ResolvedVMa
++ _$s7SwiftUI4ViewPAAE11controlSizeyQrAA07ControlE0OF
++ _$s7SwiftUI4ViewPAAE12contentShape__6eoFillQrAA07ContentE5KindsV_qd__SbtAA0E0Rd__lF
++ _$s7SwiftUI4ViewPAAE16onGeometryChange3for2of6actionQrqd__m_qd__AA0E5ProxyVcyqd___qd__tctSQRd__lF
++ _$s7SwiftUI4ViewPAAE16onGeometryChange3for2of6actionQrqd__m_qd__AA0E5ProxyVcyqd___qd__tctSQRd__lFQOMQ
++ _$s7SwiftUI4ViewPAAE18accessibilityLabelyAA15ModifiedContentVyxAA31AccessibilityAttachmentModifierVGAA18LocalizedStringKeyVF
++ _$s7SwiftUI4ViewPAAE18onLongPressGesture15minimumDuration15maximumDistance8pressing7performQrSd_12CoreGraphics7CGFloatVySbcSgyyctF
++ _$s7SwiftUI4ViewPAAE18onLongPressGesture15minimumDuration15maximumDistance8pressing7performQrSd_12CoreGraphics7CGFloatVySbcSgyyctFQOMQ
++ _$s7SwiftUI4ViewPAAE4tintyQrqd__SgAA10ShapeStyleRd__lF
++ _$s7SwiftUI4ViewPAAE7focusedyQrAA10FocusStateV7BindingVySb_GF
++ _$s7SwiftUI4ViewPAAE7focusedyQrAA10FocusStateV7BindingVySb_GFQOMQ
++ _$s7SwiftUI4ViewPAAE8onAppear7performQryycSg_tF
++ _$s7SwiftUI4ViewPAAE9animation_5valueQrAA9AnimationVSg_qd__tSQRd__lF
++ _$s7SwiftUI4ViewPAAE9focusable_12interactionsQrSb_AA17FocusInteractionsVtF
++ _$s7SwiftUI4ViewPAAE9focusable_12interactionsQrSb_AA17FocusInteractionsVtFQOMQ
++ _$s7SwiftUI4ViewPAAE9onCommand_7performQr10ObjectiveC8SelectorV_yycSgtF
++ _$s7SwiftUI4ViewPAAE9onCommand_7performQr10ObjectiveC8SelectorV_yycSgtFQOMQ
++ _$s7SwiftUI5ColorV8ResolvedV3redSfvg
++ _$s7SwiftUI5ColorV8ResolvedV4blueSfvg
++ _$s7SwiftUI5ColorV8ResolvedV5greenSfvg
++ _$s7SwiftUI5LabelVA2A4TextVRszAA5ImageVRs_rlE_06systemE0ACyAeGGAA18LocalizedStringKeyV_SStcfC
++ _$s7SwiftUI6SliderV5value2in12neutralValue13enabledBounds5label07currentG5Label07minimumgL007maximumgL016onEditingChangedACyxq_GAA7BindingVyqd__G_SNyqd__Gqd__SgAQSgxyXEqd_0_yXEq_yXEq_yXEySbctcSBRd__AA4ViewRd_0_SB6StrideRpd__r0_lufC
++ _$s7SwiftUI6SliderV5value2in12neutralValue13enabledBounds5label07currentG5Label07minimumgL007maximumgL05ticks16onEditingChangedACyxq_GAA7BindingVyqd__G_SNyqd__Gqd__SgARSgxyXEqd_0_yXEq_yXEq_yXEqd_1_yXEySbctc0G0Qyd_1_Rsd__AA4ViewRd_0_AA0C11TickContentRd_1_SB6StrideRpd__r1_lufC
++ _$s7SwiftUI6SliderV5value2in4step12neutralValue13enabledBounds5label07currentH5Label07minimumhM007maximumhM04tick16onEditingChangedACyxq_GAA7BindingVyqd__G_SNyqd__G6StrideQyd__qd__SgASSgxyXEqd_0_yXEq_yXEq_yXEAA0C4TickVyqd__GSgqd__XEySbctcSBRd__AA4ViewRd_0_SBAURQr0_lufC
++ _$s7SwiftUI6SliderVMa
++ _$s7SwiftUI7CapsuleVAA4ViewAAMc
++ _$s7SwiftUI8GradientV4StopVN
++ _$s7SwiftUI8MaterialV13_GlassVariantV10subvariantyAESSF
++ _$s7SwiftUI8MaterialV13_GlassVariantV12forceSubduedAEyF
++ _$s7SwiftUI9AlignmentV6bottomACvgZ
++ _$s7Symbols19ReplaceSymbolEffectVAA0cD0AAMc
++ _$s7Symbols19ReplaceSymbolEffectVACycfC
++ _$s7Symbols19ReplaceSymbolEffectVMa
++ _$sxSg7SwiftUI17SliderTickContentA2bCRzlMc
++ _CGSIsMenuBarVisibleOnSpace
++ _IOPSGetProvidingPowerSourceType
++ _OBJC_CLASS_$_AAAssetHelper
++ _OBJC_CLASS_$_CHSInteractionEventService
++ _SASNotifySessionStateForUser
++ _kCAFilterPlusDIgnoreAlpha
++ _kCAFilterPlusLIgnoreAlpha
++ _kSLSSpaceAbsoluteLevelNotificationCenterAtScreenLock
++ _swift_stdlib_random
++ _ucol_setAttribute
+- _$s12CoreGraphics7CGFloatVSBAAMc
+- _$s13ControlCenter16ClockPreferencesC8ShowDateO15whenSpaceAllowsyA2EmFWC
+- _$s13ControlCenter16ClockPreferencesC8ShowDateO5neveryA2EmFWC
+- _$s13ControlCenter16ClockPreferencesC8ShowDateO6alwaysyA2EmFWC
+- _$s13ControlCenter16ClockPreferencesC8ShowDateOMa
+- _$s13ControlCenter16ClockPreferencesC8showDateAC04ShowF0Ovg
+- _$s13WindowManagerAAC07isStageB9SupportedSbvg
+- _$s7SwiftUI012GestureStateC0VMa
+- _$s7SwiftUI10SliderTickVyxGAA0C12TrackContentAAMc
+- _$s7SwiftUI10TapGestureV5countACSi_tcfC
+- _$s7SwiftUI10TapGestureVAA0D0AAWP
+- _$s7SwiftUI10TapGestureVMa
+- _$s7SwiftUI10TapGestureVMn
+- _$s7SwiftUI11PPTTestCaseV10finishTestyyF
+- _$s7SwiftUI11PPTTestCaseV4NameVMa
+- _$s7SwiftUI11PPTTestCaseV4NameVyAESScfC
+- _$s7SwiftUI11PPTTestCaseV9startTestyyF
+- _$s7SwiftUI11PPTTestCaseVMa
+- _$s7SwiftUI11PPTTestCaseVMn
+- _$s7SwiftUI12GestureStateVAAs23ExpressibleByNilLiteralRzlE5resetACyxGyx_AA11TransactionVztc_tcfC
+- _$s7SwiftUI12ViewThatFitsV2in7contentACyxGAA4AxisO3SetV_xyXEtcfC
+- _$s7SwiftUI12ViewThatFitsVMa
+- _$s7SwiftUI14ScrollGeometryV11contentSizeSo6CGSizeVvg
+- _$s7SwiftUI14ViewDimensionsV5width12CoreGraphics7CGFloatVvg
+- _$s7SwiftUI15CoordinateSpaceOMn
+- _$s7SwiftUI15CoordinateSpaceOSHAAMc
+- _$s7SwiftUI15CoordinateSpaceOSQAAMc
+- _$s7SwiftUI15ModifiedContentVA2A31AccessibilityAttachmentModifierVRs_rlE20accessibilitySubroleyACyxAEGSo015NSAccessibilityI0aF
+- _$s7SwiftUI16ExclusiveGestureVMn
+- _$s7SwiftUI16ExclusiveGestureVyxq_GAA0D0AAMc
+- _$s7SwiftUI16_BlendModeEffectVMa
+- _$s7SwiftUI17EnvironmentValuesV11lineSpacing12CoreGraphics7CGFloatVvg
+- _$s7SwiftUI17EnvironmentValuesV11lineSpacing12CoreGraphics7CGFloatVvpMV
+- _$s7SwiftUI17EnvironmentValuesV11lineSpacing12CoreGraphics7CGFloatVvs
+- _$s7SwiftUI17EnvironmentValuesV4tintAA13AnyShapeStyleVSgvg
+- _$s7SwiftUI17EnvironmentValuesV4tintAA13AnyShapeStyleVSgvpMV
+- _$s7SwiftUI17EnvironmentValuesV4tintAA13AnyShapeStyleVSgvs
+- _$s7SwiftUI18SliderTrackBuilderV10buildBlockyQrAA0cD7Content_px5ValueRts_XPd_tFZ
+- _$s7SwiftUI18SliderTrackBuilderV10buildBlockyQrAA0cD7Content_px5ValueRts_XPd_tFZQOMQ
+- _$s7SwiftUI18SliderTrackContentMp
+- _$s7SwiftUI18SliderTrackForEachVA2A0cD7ContentR0_rlE_2id7contentACyxq_q0_Gx_s7KeyPathCyqd__q_Gq0_qd__ctc7ElementQzRsd__5ValueQy0_ALRSlufC
+- _$s7SwiftUI18SliderTrackForEachVMn
+- _$s7SwiftUI18SliderTrackForEachVyxq_q0_GAA0cD7ContentA2aER0_rlMc
+- _$s7SwiftUI18ViewInputPredicateMp
+- _$s7SwiftUI18ViewInputPredicateP8evaluate10listInputsSbAA01_c4ListH0V_tFZTq
+- _$s7SwiftUI18ViewInputPredicateP8evaluate6inputsSbAA12_GraphInputsV_tFZTq
+- _$s7SwiftUI18ViewInputPredicatePAAE1nopyQrxFZ
+- _$s7SwiftUI18ViewInputPredicatePAAE1nopyQrxFZQOMQ
+- _$s7SwiftUI18ViewInputPredicatePAAE8evaluate10listInputsSbAA01_c4ListH0V_tFZ
+- _$s7SwiftUI21_ContentShapeModifierVMa
+- _$s7SwiftUI24MaterialActiveAppearanceV6activeACvgZ
+- _$s7SwiftUI24MaterialActiveAppearanceVMa
+- _$s7SwiftUI25ScrollIndicatorVisibilityV6hiddenACvgZ
+- _$s7SwiftUI26_OverlayPreferenceModifierVMa
+- _$s7SwiftUI26_OverlayPreferenceModifierVMn
+- _$s7SwiftUI26_OverlayPreferenceModifierVyxq_GAA04ViewE0AAMc
+- _$s7SwiftUI29_BackgroundPreferenceModifierVMa
+- _$s7SwiftUI30HierarchicalShapeStyleModifierVyxGAA0dE0AAMc
+- _$s7SwiftUI4FontV08platformC02inSo9CTFontRefaAC7ContextV_tF
+- _$s7SwiftUI4FontV10largeTitleACvgZ
+- _$s7SwiftUI4PathV10addEllipse2in9transformySo6CGRectV_So17CGAffineTransformVtF
+- _$s7SwiftUI4PathV14addRoundedRect2in10cornerSize5style9transformySo6CGRectV_So6CGSizeVAA0E11CornerStyleOSo17CGAffineTransformVtF
+- _$s7SwiftUI4PathV7addRect_9transformySo6CGRectV_So17CGAffineTransformVtF
+- _$s7SwiftUI4PathV8contains_6eoFillSbSo7CGPointV_SbtF
+- _$s7SwiftUI4TextV15foregroundColoryAcA0E0VSgF
+- _$s7SwiftUI4ViewPAAE16allowsTighteningyQrSbF
+- _$s7SwiftUI4ViewPAAE17maximumLineHeightyQr12CoreGraphics7CGFloatVF
+- _$s7SwiftUI4ViewPAAE17maximumLineHeightyQr12CoreGraphics7CGFloatVFQOMQ
+- _$s7SwiftUI4ViewPAAE18onPreferenceChange_7performQrqd__m_y5ValueQyd__ctAA0E3KeyRd__SQAGRQlF
+- _$s7SwiftUI4ViewPAAE18scrollClipDisabledyQrSbF
+- _$s7SwiftUI4ViewPAAE18scrollClipDisabledyQrSbFQOMQ
+- _$s7SwiftUI4ViewPAAE22overlayPreferenceValue_9alignment_Qrqd__m_AA9AlignmentVqd_0_0F0Qyd__ctAA0E3KeyRd__AaBRd_0_r0_lF
+- _$s7SwiftUI4ViewPAAE6onTest_7handlerQrAA11PPTTestCaseV4NameV_yAGctF
+- _$s7SwiftUI4ViewPAAE6onTest_7handlerQrAA11PPTTestCaseV4NameV_yAGctFQOMQ
+- _$s7SwiftUI4ViewPAAE8staticIf_4then4elseQrqd___qd_0_xXEqd_1_xXEtAA0C14InputPredicateRd__AaBRd_0_AaBRd_1_r1_lF
+- _$s7SwiftUI4ViewPAAE8staticIf_4then4elseQrqd___qd_0_xXEqd_1_xXEtAA0C14InputPredicateRd__AaBRd_0_AaBRd_1_r1_lFQOMQ
+- _$s7SwiftUI4ViewPAAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lF
+- _$s7SwiftUI4ViewPAAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lFQOMQ
+- _$s7SwiftUI4ViewPAAE9blendModeyQrAA05BlendE0OF
+- _$s7SwiftUI5LabelVA2A4TextVRszAA5ImageVRs_rlE_06systemE0ACyAeGGqd___SStcSyRd__lufC
+- _$s7SwiftUI5ShapeP4path2inAA4PathVSo6CGRectV_tFTj
+- _$s7SwiftUI6SliderV5value2in12neutralValue13enabledBounds5label07currentG5Label07minimumgL007maximumgL012trackContent16onEditingChangedACyxq_GAA7BindingVyqd__G_SNyqd__Gqd__SgARSgxyXEqd_0_yXEq_yXEq_yXEqd_1_yXEySbctc0G0Qyd_1_Rsd__AA4ViewRd_0_AA0c5TrackP0Rd_1_SB6StrideRpd__r1_lufC
+- _$s7SwiftUI6SliderV5value2in16onEditingChanged17minimumValueLabel07maximumjK05labelACyxq_GAA7BindingVyqd__G_SNyqd__GySbcq_q_xyXEtcSBRd__SB6StrideRpd__lufC
+- _$s7SwiftUI7GesturePAAE8updating_4bodyAA0c5StateC0Vyxqd__GAA0cF0Vyqd__G_y5ValueQz_qd__zAA11TransactionVztctlF
+- _$s7SwiftUI8AnyShapeVMn
+- _$s7SwiftUI8AnyShapeVyACxcAA0D0RzlufC
+- _$s7SwiftUI8MaterialV13_GlassVariantV15excludingShadowAEyF
+- _$s7SwiftUI8MaterialV24materialActiveAppearanceyAcA0ceF0VF
+- _$s7SwiftUI8SolariumVAA18ViewInputPredicateAAWP
+- _$s7SwiftUI8SolariumVACycfC
+- _$s7SwiftUI8SolariumVMn
+- _$s7SwiftUI8SolariumVN
+- _$s7SwiftUI8StaticIfVA2A18ViewInputPredicateRzAA0E0R_AaER0_rlE_4then4elseACyxq_q0_Gx_q_yXEq0_yXEtcfC
+- _$s7SwiftUI8StaticIfVA2A18ViewInputPredicateRzAA0E0R_AaER0_rlE_4thenACyxq_AA05EmptyE0VGx_q_yXEtcAHRs0_rlufC
+- _$s7SwiftUI8StaticIfVMn
+- _$s7SwiftUI8StaticIfVyxq_q0_GAA4ViewA2A0E14InputPredicateRzAaER_AaER0_rlMc
+- _$sSBsEyxqd__cSBRd__lufC
+- _$sSByxSdcfCTj
+- _$sSo10CGColorRefa12CoreGraphicsE10componentsSayAC7CGFloatVGSgvg
+- _$sSo17OS_dispatch_queueC8DispatchE17SchedulerTimeTypeV6StrideVMn
+- _$sSo17OS_dispatch_queueC8DispatchE17SchedulerTimeTypeV6StrideVyAgC0dF8IntervalOcfC
+- _$ss5UInt8Vs23CustomStringConvertiblesWP
+- _$sxSg7SwiftUI18SliderTrackContentA2bCRzlMc
+- _$sxSgs23ExpressibleByNilLiteralsMc
+- _CGColorCreate
+- _CGColorCreateCopyByMatchingToColorSpace
+- _CGColorGetNumberOfComponents
+- _CGColorSpaceCreateWithName
+- _CGRectIsNull
+- _NSAccessibilityToggleSubrole
+- _OBJC_CLASS_$_CAChameleonLayer
+- _abort
+- _hearingAidReceivingAudio
+- _kCAFilterColorAdd
+- _kCAFilterColorSaturate
+- _kCAFilterPlusD
+- _kCAFilterPlusL
+- _kCGColorSpaceGenericRGBLinear
+- _kCGColorSpaceSRGB
+- _log
+- _pow
+
+```

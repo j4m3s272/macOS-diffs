@@ -1,0 +1,23 @@
+## SiriIntentEvents
+
+> `/System/Library/PrivateFrameworks/SiriIntentEvents.framework/Versions/A/SiriIntentEvents`
+
+```diff
+
+ 3510.5.2.0.0
+-  __TEXT.__text: 0x14b64
++  __TEXT.__text: 0x14b68
+   __TEXT.__auth_stubs: 0x790
+   __TEXT.__objc_methlist: 0x90
+   __TEXT.__const: 0x1fd0
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: B8F41252-8DBE-3BD0-A566-C70B8D323CCC
++  UUID: 16F01391-CC22-3E88-A06D-58F7DBFBD5BC
+   Functions: 856
+   Symbols:   425
+   CStrings:  0
+
+```

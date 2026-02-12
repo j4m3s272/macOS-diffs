@@ -1,0 +1,340 @@
+## SafetyMonitorUI
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/SafetyMonitorUI.framework/Versions/A/SafetyMonitorUI`
+
+```diff
+
+-1062.3.1.0.0
+-  __TEXT.__text: 0x14ff48
+-  __TEXT.__auth_stubs: 0x3020
++1069.0.3.0.0
++  __TEXT.__text: 0x163634
++  __TEXT.__auth_stubs: 0x30b0
+   __TEXT.__objc_methlist: 0x8e4
+-  __TEXT.__const: 0x8b58
+-  __TEXT.__cstring: 0xc264
+-  __TEXT.__swift5_typeref: 0x183a4
+-  __TEXT.__swift5_capture: 0x1690
+-  __TEXT.__constg_swiftt: 0x35ec
+-  __TEXT.__swift5_reflstr: 0x2421
+-  __TEXT.__swift5_assocty: 0x9c0
+-  __TEXT.__swift5_fieldmd: 0x1e7c
++  __TEXT.__const: 0xb0e8
++  __TEXT.__cstring: 0xc654
++  __TEXT.__swift5_typeref: 0x184fe
++  __TEXT.__swift5_capture: 0x1698
++  __TEXT.__constg_swiftt: 0x3610
++  __TEXT.__swift5_reflstr: 0x2701
++  __TEXT.__swift5_assocty: 0x9f0
++  __TEXT.__swift5_fieldmd: 0x1f64
+   __TEXT.__swift5_builtin: 0x1b8
+-  __TEXT.__oslogstring: 0x6a66
+-  __TEXT.__swift5_proto: 0x2b0
+-  __TEXT.__swift5_types: 0x25c
++  __TEXT.__oslogstring: 0x6ae6
++  __TEXT.__swift5_proto: 0x2c8
++  __TEXT.__swift5_types: 0x260
+   __TEXT.__swift_as_entry: 0xe0
+   __TEXT.__swift_as_ret: 0xcc
+   __TEXT.__swift5_protos: 0xc
+   __TEXT.__swift5_mpenum: 0x18
+-  __TEXT.__unwind_info: 0x37a0
+-  __TEXT.__eh_frame: 0x2c9c
++  __TEXT.__unwind_info: 0x39e0
++  __TEXT.__eh_frame: 0x2cbc
+   __TEXT.__objc_classname: 0x9d
+-  __TEXT.__objc_methname: 0x3048
++  __TEXT.__objc_methname: 0x31d0
+   __TEXT.__objc_methtype: 0x7bd
+-  __DATA_CONST.__got: 0xc48
++  __DATA_CONST.__got: 0xcb8
+   __DATA_CONST.__const: 0xc38
+   __DATA_CONST.__objc_classlist: 0x130
+   __DATA_CONST.__objc_protolist: 0xa0
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0xf28
++  __DATA_CONST.__objc_selrefs: 0xf60
+   __DATA_CONST.__objc_protorefs: 0x50
+-  __AUTH_CONST.__auth_got: 0x1810
+-  __AUTH_CONST.__auth_ptr: 0x11d8
+-  __AUTH_CONST.__const: 0x6f50
+-  __AUTH_CONST.__objc_const: 0x2a38
++  __AUTH_CONST.__auth_got: 0x1858
++  __AUTH_CONST.__auth_ptr: 0x11f0
++  __AUTH_CONST.__const: 0x6fe0
++  __AUTH_CONST.__objc_const: 0x2bf8
+   __AUTH.__objc_data: 0x1e38
+-  __AUTH.__data: 0x25f8
+-  __DATA.__data: 0x4b38
++  __AUTH.__data: 0x2668
++  __DATA.__data: 0x4be8
+   __DATA.__objc_stublist: 0x8
+-  __DATA.__bss: 0x6138
++  __DATA.__bss: 0x6448
+   __DATA.__common: 0xd8
+   - /System/Library/Frameworks/CloudKit.framework/Versions/A/CloudKit
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: A75D2F08-EFA1-3A4B-AE25-0B5A2511AB7E
+-  Functions: 6276
+-  Symbols:   2623
++  UUID: EB8048C1-6877-3DB7-A863-993924C08DFC
++  Functions: 6358
++  Symbols:   2638
+   CStrings:  0
+ 
+Symbols:
++ _OBJC_CLASS_$_SMSuggestion
++ _OBJC_CLASS_$_SMSuggestionEnumerationOptions
++ _SMInitiatorEligibilityStatusKey
++ _SMReceiverEligibilityStatusKey
++ _SMStagingPerformanceAnalyticsEvent
++ _SMSuggestionConversionAnalyticsEvent
++ _SMSuggestionConversionPresentedKey
++ _SMSuggestionConversionSelectedKey
++ _SMSuggestionConversionStartedKey
++ _SMSuggestionConversionTriggerKey
++ _SMSuggestionConversionUserTypeKey
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ _associated conformance 15SafetyMonitorUI16SessionViewModelC15OperationStatus33_799B108FE6BA4259A05103C35498DFDALLOSHAASQ
++ _symbolic _____ 10Foundation12DateIntervalV
++ _symbolic _____ 15SafetyMonitorUI16SessionViewModelC15OperationStatus33_799B108FE6BA4259A05103C35498DFDALLO
++ _symbolic _____ 7SwiftUI5ImageV5ScaleO
++ _symbolic _____y_____G 7SwiftUI30_EnvironmentKeyWritingModifierV AA5ImageV5ScaleO
++ _symbolic _____y__________y_____GG 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AE5ScaleO
++ _symbolic _____y_____yAAy__________y_____GGGSg_____G 7SwiftUI15ModifiedContentV AA6ButtonV AA5ImageV AA30_EnvironmentKeyWritingModifierV AG5ScaleO AA16_FixedSizeLayoutV
++ _symbolic _____y_____yAAy__________y_____GGGSg_____G______AAyABy_____GSgAJGALt 7SwiftUI15ModifiedContentV AA6ButtonV AA5ImageV AA30_EnvironmentKeyWritingModifierV AG5ScaleO AA16_FixedSizeLayoutV AA6SpacerV AA4TextV
++ _symbolic _____y_____y_____GSg_____G 7SwiftUI15ModifiedContentV AA6ButtonV AA4TextV AA16_FixedSizeLayoutV
++ _symbolic _____y_____y__________y_____GGG 7SwiftUI6ButtonV AA15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AG5ScaleO
++ _symbolic _____y_____y_____yABy__________y_____GGGSg_____G______AByACy_____GSgAKGAMtG 7SwiftUI9TupleViewV AA15ModifiedContentV AA6ButtonV AA5ImageV AA30_EnvironmentKeyWritingModifierV AI5ScaleO AA16_FixedSizeLayoutV AA6SpacerV AA4TextV
++ _symbolic _____y_____y_____y_____yACy__________y_____GGGSg_____G______ACyADy_____GSgALGANtGG 7SwiftUI16ToolbarItemGroupV AA9TupleViewV AA15ModifiedContentV AA6ButtonV AA5ImageV AA30_EnvironmentKeyWritingModifierV AK5ScaleO AA16_FixedSizeLayoutV AA6SpacerV AA4TextV
++ _symbolic _____y_____y_____y_____yACy__________y_____GGGSg_____G______ACyADy_____GSgALGANtGG______yyt_____y__________GG_____t 7SwiftUI16ToolbarItemGroupV AA9TupleViewV AA15ModifiedContentV AA6ButtonV AA5ImageV AA30_EnvironmentKeyWritingModifierV AK5ScaleO AA16_FixedSizeLayoutV AA6SpacerV AA4TextV AA0cD0V AA08TimelineG0V AA011EveryMinuteV8ScheduleV 013SafetyMonitorB026CacheMapNavigationBarTitle33_5E16E42CC70EC0C4E148E00B4FDB694CLLV A0_010CustomBackJ0V
++ _symbolic _____y_____y_____y_____y__________G_Qo_______AAyAE_____GQo_______y_____y_____yAAy_____yAAy__________y_____GGGSg_____G______AAyAMy_____GSgAUGAWtGG______yyt_____y__________GG_____tGQo_ 7SwiftUI4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AcAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lFQO AcAE29navigationBarBackButtonHiddenyQrSbFQO AA08ModifiedG0V 013SafetyMonitorB00s8CacheMapC0V AA25_AppearanceActionModifierV AA8SolariumV AA30_SafeAreaRegionsIgnoringLayoutV AA05TuplefG0V AA0F9ItemGroupV AA05TupleC0V AA0P0V AA5ImageV AA022_EnvironmentKeyWritingY0V A3_5ScaleO AA16_FixedSizeLayoutV AA6SpacerV AA4TextV AA0F4ItemV AA08TimelineC0V AA27EveryMinuteTimelineScheduleV AM0uv10NavigationN5Title33_5E16E42CC70EC0C4E148E00B4FDB694CLLV AM06CustomoP0V
++ _symbolic _____y_____y_____y_____y_____yADy__________y_____GGGSg_____G______ADyAEy_____GSgAMGAOtGG______yyt_____y__________GG_____tG 7SwiftUI19TupleToolbarContentV AA0D9ItemGroupV AA0C4ViewV AA08ModifiedE0V AA6ButtonV AA5ImageV AA30_EnvironmentKeyWritingModifierV AM5ScaleO AA16_FixedSizeLayoutV AA6SpacerV AA4TextV AA0dF0V AA08TimelineH0V AA011EveryMinuteV8ScheduleV 013SafetyMonitorB026CacheMapNavigationBarTitle33_5E16E42CC70EC0C4E148E00B4FDB694CLLV A2_010CustomBackJ0V
++ _symbolic _____y_____y_____y_____y_____y__________G_Qo_______AAyAE_____GQo_______y_____y_____yAAy_____yAAy__________y_____GGGSg_____G______AAyAMy_____GSgAUGAWtGG______yyt_____y__________GG_____tGQo_______SgQo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQO AcAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AcAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lFQO AcAE29navigationBarBackButtonHiddenyQrSbFQO AA08ModifiedK0V 013SafetyMonitorB00w8CacheMapC0V AA25_AppearanceActionModifierV AA8SolariumV AA30_SafeAreaRegionsIgnoringLayoutV AA05TuplejK0V AA0J9ItemGroupV AA05TupleC0V AA0T0V AA5ImageV AA30_EnvironmentKeyWritingModifierV A6_5ScaleO AA16_FixedSizeLayoutV AA6SpacerV AA4TextV AA0J4ItemV AA08TimelineC0V AA27EveryMinuteTimelineScheduleV AP0yz10NavigationR5Title33_5E16E42CC70EC0C4E148E00B4FDB694CLLV AP06CustomsT0V AR10AnnotationV
++ block_copy_helper.230
++ block_copy_helper.243
++ block_copy_helper.250
++ block_copy_helper.257
++ block_copy_helper.260
++ block_copy_helper.273
++ block_copy_helper.286
++ block_copy_helper.289
++ block_copy_helper.445
++ block_copy_helper.451
++ block_copy_helper.457
++ block_copy_helper.463
++ block_copy_helper.469
++ block_copy_helper.475
++ block_copy_helper.488
++ block_copy_helper.494
++ block_copy_helper.505
++ block_copy_helper.509
++ block_copy_helper.515
++ block_copy_helper.529
++ block_copy_helper.533
++ block_copy_helper.537
++ block_copy_helper.543
++ block_copy_helper.556
++ block_copy_helper.562
++ block_copy_helper.565
++ block_copy_helper.583
++ block_copy_helper.587
++ block_copy_helper.593
++ block_copy_helper.599
++ block_copy_helper.605
++ block_copy_helper.611
++ block_descriptor.232
++ block_descriptor.245
++ block_descriptor.252
++ block_descriptor.259
++ block_descriptor.262
++ block_descriptor.275
++ block_descriptor.288
++ block_descriptor.291
++ block_descriptor.447
++ block_descriptor.453
++ block_descriptor.459
++ block_descriptor.465
++ block_descriptor.471
++ block_descriptor.477
++ block_descriptor.490
++ block_descriptor.496
++ block_descriptor.507
++ block_descriptor.511
++ block_descriptor.517
++ block_descriptor.531
++ block_descriptor.535
++ block_descriptor.539
++ block_descriptor.545
++ block_descriptor.558
++ block_descriptor.564
++ block_descriptor.567
++ block_descriptor.585
++ block_descriptor.589
++ block_descriptor.595
++ block_descriptor.601
++ block_descriptor.607
++ block_descriptor.613
++ block_destroy_helper.231
++ block_destroy_helper.244
++ block_destroy_helper.251
++ block_destroy_helper.258
++ block_destroy_helper.261
++ block_destroy_helper.274
++ block_destroy_helper.287
++ block_destroy_helper.290
++ block_destroy_helper.446
++ block_destroy_helper.452
++ block_destroy_helper.458
++ block_destroy_helper.464
++ block_destroy_helper.470
++ block_destroy_helper.476
++ block_destroy_helper.489
++ block_destroy_helper.495
++ block_destroy_helper.506
++ block_destroy_helper.510
++ block_destroy_helper.516
++ block_destroy_helper.530
++ block_destroy_helper.534
++ block_destroy_helper.538
++ block_destroy_helper.544
++ block_destroy_helper.557
++ block_destroy_helper.563
++ block_destroy_helper.566
++ block_destroy_helper.584
++ block_destroy_helper.588
++ block_destroy_helper.594
++ block_destroy_helper.600
++ block_destroy_helper.606
++ block_destroy_helper.612
++ get_witness_table 7SwiftUI6VStackVyAA9TupleViewVyAA4TextV_AGSgtGGAA0E0HPyHC.67
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQOyAcAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAcAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lFQOyAcAE29navigationBarBackButtonHiddenyQrSbFQOyAA08ModifiedK0Vy013SafetyMonitorB00w8CacheMapC0VAA25_AppearanceActionModifierVG_Qo__AA8SolariumVAOyAvA30_SafeAreaRegionsIgnoringLayoutVGQo__AA05TuplejK0VyAA0J4ItemVyytAP0yz10NavigationR5Title33_5E16E42CC70EC0C4E148E00B4FDB694CLLVG_AP06CustomsT0VtGQo__AR10AnnotationVSgQo_HO.65
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQOyAcAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAcAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lFQOyAcAE29navigationBarBackButtonHiddenyQrSbFQOyAA08ModifiedK0Vy013SafetyMonitorB00w8CacheMapC0VAA25_AppearanceActionModifierVG_Qo__AA8SolariumVAOyAvA30_SafeAreaRegionsIgnoringLayoutVGQo__AA05TuplejK0VyAA0J9ItemGroupVyAA05TupleC0VyAOyAA0T0VyAOyAA5ImageVAA30_EnvironmentKeyWritingModifierVyA10_5ScaleOGGGSgAA16_FixedSizeLayoutVG_AA6SpacerVAOyA8_yAA4TextVGSgA20_GA23_tGG_AA0J4ItemVyytAA08TimelineC0VyAA27EveryMinuteTimelineScheduleVAP0yz10NavigationR5Title33_5E16E42CC70EC0C4E148E00B4FDB694CLLVGGAP06CustomsT0VtGQo__AR10AnnotationVSgQo_HO.66
++ objectdestroy.271Tm
++ objectdestroy.443Tm
++ objectdestroy.461Tm
++ objectdestroy.467Tm
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- _get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQOyAcAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAcAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lFQOyAcAE29navigationBarBackButtonHiddenyQrSbFQOyAA08ModifiedK0Vy013SafetyMonitorB00w8CacheMapC0VAA25_AppearanceActionModifierVG_Qo__AA8SolariumVAOyAvA30_SafeAreaRegionsIgnoringLayoutVGQo__AA05TuplejK0VyAA0J4ItemVyytAP0yz10NavigationR5Title33_5E16E42CC70EC0C4E148E00B4FDB694CLLVG_AP06CustomsT0VtGQo__AR10AnnotationVSgQo_HOTm
+- _symbolic So17OS_dispatch_queueC
+- _symbolic _____y_____GSg 7SwiftUI6ButtonV AA4TextV
+- _symbolic _____y_____GSg 7SwiftUI6ButtonV AA5ImageV
+- _symbolic _____y_____GSg______AAy_____GSgAEt 7SwiftUI6ButtonV AA5ImageV AA6SpacerV AA4TextV
+- _symbolic _____y_____y_____GSg______ABy_____GSgAFtG 7SwiftUI9TupleViewV AA6ButtonV AA5ImageV AA6SpacerV AA4TextV
+- _symbolic _____y_____y_____y_____GSg______ACy_____GSgAGtGG 7SwiftUI16ToolbarItemGroupV AA9TupleViewV AA6ButtonV AA5ImageV AA6SpacerV AA4TextV
+- _symbolic _____y_____y_____y_____GSg______ACy_____GSgAGtGG______yyt_____y__________GG_____t 7SwiftUI16ToolbarItemGroupV AA9TupleViewV AA6ButtonV AA5ImageV AA6SpacerV AA4TextV AA0cD0V AA08TimelineG0V AA011EveryMinuteL8ScheduleV 013SafetyMonitorB026CacheMapNavigationBarTitle33_5E16E42CC70EC0C4E148E00B4FDB694CLLV AT010CustomBackH0V
+- _symbolic _____y_____y_____y_____y_____GSg______ADy_____GSgAHtGG______yyt_____y__________GG_____tG 7SwiftUI19TupleToolbarContentV AA0D9ItemGroupV AA0C4ViewV AA6ButtonV AA5ImageV AA6SpacerV AA4TextV AA0dF0V AA08TimelineH0V AA011EveryMinuteM8ScheduleV 013SafetyMonitorB026CacheMapNavigationBarTitle33_5E16E42CC70EC0C4E148E00B4FDB694CLLV AV010CustomBackI0V
+- _symbolic _____y_____y_____y_____y__________G_Qo_______AAyAE_____GQo_______y_____y_____y_____y_____GSg______AMy_____GSgAQtGG______yyt_____y__________GG_____tGQo_ 7SwiftUI4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AcAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lFQO AcAE29navigationBarBackButtonHiddenyQrSbFQO AA08ModifiedG0V 013SafetyMonitorB00s8CacheMapC0V AA25_AppearanceActionModifierV AA8SolariumV AA30_SafeAreaRegionsIgnoringLayoutV AA05TuplefG0V AA0F9ItemGroupV AA05TupleC0V AA0P0V AA5ImageV AA6SpacerV AA4TextV AA0F4ItemV AA08TimelineC0V AA27EveryMinuteTimelineScheduleV AM0uv10NavigationN5Title33_5E16E42CC70EC0C4E148E00B4FDB694CLLV AM06CustomoP0V
+- _symbolic _____y_____y_____y_____y_____y__________G_Qo_______AAyAE_____GQo_______y_____y_____y_____y_____GSg______AMy_____GSgAQtGG______yyt_____y__________GG_____tGQo_______SgQo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQO AcAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AcAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lFQO AcAE29navigationBarBackButtonHiddenyQrSbFQO AA08ModifiedK0V 013SafetyMonitorB00w8CacheMapC0V AA25_AppearanceActionModifierV AA8SolariumV AA30_SafeAreaRegionsIgnoringLayoutV AA05TuplejK0V AA0J9ItemGroupV AA05TupleC0V AA0T0V AA5ImageV AA6SpacerV AA4TextV AA0J4ItemV AA08TimelineC0V AA27EveryMinuteTimelineScheduleV AP0yz10NavigationR5Title33_5E16E42CC70EC0C4E148E00B4FDB694CLLV AP06CustomsT0V AR10AnnotationV
+- block_copy_helper.239
+- block_copy_helper.242
+- block_copy_helper.249
+- block_copy_helper.256
+- block_copy_helper.266
+- block_copy_helper.269
+- block_copy_helper.285
+- block_copy_helper.292
+- block_copy_helper.301
+- block_copy_helper.444
+- block_copy_helper.450
+- block_copy_helper.456
+- block_copy_helper.462
+- block_copy_helper.468
+- block_copy_helper.474
+- block_copy_helper.487
+- block_copy_helper.498
+- block_copy_helper.502
+- block_copy_helper.508
+- block_copy_helper.522
+- block_copy_helper.526
+- block_copy_helper.530
+- block_copy_helper.536
+- block_copy_helper.542
+- block_copy_helper.555
+- block_copy_helper.558
+- block_copy_helper.576
+- block_copy_helper.580
+- block_copy_helper.586
+- block_copy_helper.592
+- block_copy_helper.598
+- block_copy_helper.604
+- block_descriptor.241
+- block_descriptor.244
+- block_descriptor.251
+- block_descriptor.258
+- block_descriptor.268
+- block_descriptor.271
+- block_descriptor.287
+- block_descriptor.294
+- block_descriptor.303
+- block_descriptor.446
+- block_descriptor.452
+- block_descriptor.458
+- block_descriptor.464
+- block_descriptor.470
+- block_descriptor.476
+- block_descriptor.489
+- block_descriptor.500
+- block_descriptor.504
+- block_descriptor.510
+- block_descriptor.524
+- block_descriptor.528
+- block_descriptor.532
+- block_descriptor.538
+- block_descriptor.544
+- block_descriptor.557
+- block_descriptor.560
+- block_descriptor.578
+- block_descriptor.582
+- block_descriptor.588
+- block_descriptor.594
+- block_descriptor.600
+- block_descriptor.606
+- block_destroy_helper.240
+- block_destroy_helper.243
+- block_destroy_helper.250
+- block_destroy_helper.257
+- block_destroy_helper.267
+- block_destroy_helper.270
+- block_destroy_helper.286
+- block_destroy_helper.293
+- block_destroy_helper.302
+- block_destroy_helper.445
+- block_destroy_helper.451
+- block_destroy_helper.457
+- block_destroy_helper.463
+- block_destroy_helper.469
+- block_destroy_helper.475
+- block_destroy_helper.488
+- block_destroy_helper.499
+- block_destroy_helper.503
+- block_destroy_helper.509
+- block_destroy_helper.523
+- block_destroy_helper.527
+- block_destroy_helper.531
+- block_destroy_helper.537
+- block_destroy_helper.543
+- block_destroy_helper.556
+- block_destroy_helper.559
+- block_destroy_helper.577
+- block_destroy_helper.581
+- block_destroy_helper.587
+- block_destroy_helper.593
+- block_destroy_helper.599
+- block_destroy_helper.605
+- get_witness_table 7SwiftUI6VStackVyAA9TupleViewVyAA4TextV_AGSgtGGAA0E0HPyHC.63
+- get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQOyAcAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAcAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lFQOyAcAE29navigationBarBackButtonHiddenyQrSbFQOyAA08ModifiedK0Vy013SafetyMonitorB00w8CacheMapC0VAA25_AppearanceActionModifierVG_Qo__AA8SolariumVAOyAvA30_SafeAreaRegionsIgnoringLayoutVGQo__AA05TuplejK0VyAA0J4ItemVyytAP0yz10NavigationR5Title33_5E16E42CC70EC0C4E148E00B4FDB694CLLVG_AP06CustomsT0VtGQo__AR10AnnotationVSgQo_HO.61
+- get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQOyAcAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAcAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lFQOyAcAE29navigationBarBackButtonHiddenyQrSbFQOyAA08ModifiedK0Vy013SafetyMonitorB00w8CacheMapC0VAA25_AppearanceActionModifierVG_Qo__AA8SolariumVAOyAvA30_SafeAreaRegionsIgnoringLayoutVGQo__AA05TuplejK0VyAA0J9ItemGroupVyAA05TupleC0VyAA0T0VyAA5ImageVGSg_AA6SpacerVA8_yAA4TextVGSgA14_tGG_AA0J4ItemVyytAA08TimelineC0VyAA27EveryMinuteTimelineScheduleVAP0yz10NavigationR5Title33_5E16E42CC70EC0C4E148E00B4FDB694CLLVGGAP06CustomsT0VtGQo__AR10AnnotationVSgQo_HO.62
+- objectdestroy.231Tm
+- objectdestroy.277Tm
+- objectdestroy.391Tm
+- objectdestroy.460Tm
+- objectdestroy.479Tm
+
+```

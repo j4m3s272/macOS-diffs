@@ -1,0 +1,99 @@
+## CopresenceCore
+
+> `/System/Library/PrivateFrameworks/CopresenceCore.framework/Versions/A/CopresenceCore`
+
+```diff
+
+-267.200.31.0.0
+-  __TEXT.__text: 0x2d37c0
++267.300.11.0.0
++  __TEXT.__text: 0x2d345c
+   __TEXT.__auth_stubs: 0x3880
+-  __TEXT.__objc_methlist: 0x315c
++  __TEXT.__objc_methlist: 0x316c
+   __TEXT.__const: 0x15e04
+   __TEXT.__oslogstring: 0xfb65
+   __TEXT.__cstring: 0xb12e
+
+   __TEXT.__swift_as_entry: 0x2f0
+   __TEXT.__swift_as_ret: 0x310
+   __TEXT.__swift5_types2: 0x4
+-  __TEXT.__unwind_info: 0xa248
+-  __TEXT.__eh_frame: 0xe1dc
++  __TEXT.__unwind_info: 0xa1f8
++  __TEXT.__eh_frame: 0xe0e4
+   __TEXT.__objc_classname: 0x43b
+-  __TEXT.__objc_methname: 0x7b46
++  __TEXT.__objc_methname: 0x7b65
+   __TEXT.__objc_methtype: 0x205d
+   __TEXT.__objc_stubs: 0xd00
+   __DATA_CONST.__got: 0xde0
+
+   __DATA_CONST.__objc_catlist: 0x68
+   __DATA_CONST.__objc_protolist: 0x2a8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x1ca8
++  __DATA_CONST.__objc_selrefs: 0x1cb0
+   __DATA_CONST.__objc_protorefs: 0x198
+   __DATA_CONST.__objc_superrefs: 0x20
+   __AUTH_CONST.__auth_got: 0x1c50
+   __AUTH_CONST.__auth_ptr: 0x15e0
+   __AUTH_CONST.__const: 0x10650
+   __AUTH_CONST.__cfstring: 0x800
+-  __AUTH_CONST.__objc_const: 0xa800
++  __AUTH_CONST.__objc_const: 0xa808
+   __AUTH.__objc_data: 0x1fe0
+   __AUTH.__data: 0x6428
+   __DATA.__objc_ivar: 0x54
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 6EB62857-2D0F-3D15-A902-B64C55C7AB2F
+-  Functions: 16210
+-  Symbols:   33469
++  UUID: 624952D1-C1E3-3219-BE91-6D26E774DB00
++  Functions: 16197
++  Symbols:   33456
+   CStrings:  0
+ 
+Symbols:
++ _$s14CopresenceCore19PresenceHostSessionC26acquireSuspensionAssertion7Combine14AnyCancellableCyYaKFTQ1_
++ _$s14CopresenceCore19PresenceHostSessionC26acquireSuspensionAssertion7Combine14AnyCancellableCyYaKFTY2_
++ _$s14CopresenceCore19PresenceHostSessionC26releaseSuspensionAssertionyy10Foundation4UUIDVYaKFTQ1_
++ _$s14CopresenceCore19PresenceHostSessionC26releaseSuspensionAssertionyy10Foundation4UUIDVYaKFTY2_
++ _$s14CopresenceCore19PresenceHostSessionC4joinyyYaKFTQ1_
++ _$s14CopresenceCore19PresenceHostSessionC4joinyyYaKFTY2_
++ _$s14CopresenceCore19PresenceHostSessionC5leaveyyYaKFTQ1_
++ _$s14CopresenceCore19PresenceHostSessionC5leaveyyYaKFTY2_
++ _$s14CopresenceCore26PersonalPresenceControllerC06assertD03fory10Foundation4UUIDV_tYaKFTQ1_
++ _$s14CopresenceCore26PersonalPresenceControllerC06assertD03fory10Foundation4UUIDV_tYaKFTY2_
++ _$s14CopresenceCore26PersonalPresenceControllerC07releaseD03fory10Foundation4UUIDV_tYaKFTQ1_
++ _$s14CopresenceCore26PersonalPresenceControllerC07releaseD03fory10Foundation4UUIDV_tYaKFTY2_
+- _$s14CopresenceCore10AttachmentC12mmcsMetadataScsyAC12MMCSMetadataVs5Error_pGvgyScs12ContinuationVyAFsAG_p_GXEfU_yyYacfU_TY4_
+- _$s14CopresenceCore10AttachmentC17waitForDecryptionAA011UnencryptedC0VyYaKFTY4_
+- _$s14CopresenceCore17BackgroundSessionC10identifier8activity7members11localMember7service9serverBag18presenceController8delegate15sessionProvider12featureFlagsAC10Foundation4UUIDV_So22TUConversationActivityCShyAA011AddressableI0CGAA0I0_pSgAA18IDSServiceProtocol_pSo020CPConversationServerL0_pAA08PresenceN0CAA0cD8Delegate_pAA08IDSGroupdqZ0_pSgSo09CPFeatureS0CtcfcyyYacfU_TY5_
+- _$s14CopresenceCore19PresenceHostSessionC23listenForUpdatedDevicesyyYaFTY4_
+- _$s14CopresenceCore19PresenceHostSessionC26acquireSuspensionAssertion7Combine14AnyCancellableCyYaKFTQ2_
+- _$s14CopresenceCore19PresenceHostSessionC26acquireSuspensionAssertion7Combine14AnyCancellableCyYaKFTY1_
+- _$s14CopresenceCore19PresenceHostSessionC26acquireSuspensionAssertion7Combine14AnyCancellableCyYaKFTY4_
+- _$s14CopresenceCore19PresenceHostSessionC26releaseSuspensionAssertionyy10Foundation4UUIDVYaKFTQ2_
+- _$s14CopresenceCore19PresenceHostSessionC26releaseSuspensionAssertionyy10Foundation4UUIDVYaKFTY1_
+- _$s14CopresenceCore19PresenceHostSessionC26releaseSuspensionAssertionyy10Foundation4UUIDVYaKFTY3_
+- _$s14CopresenceCore19PresenceHostSessionC4joinyyYaKFTQ2_
+- _$s14CopresenceCore19PresenceHostSessionC4joinyyYaKFTY1_
+- _$s14CopresenceCore19PresenceHostSessionC4joinyyYaKFTY3_
+- _$s14CopresenceCore19PresenceHostSessionC5leaveyyYaKFTQ2_
+- _$s14CopresenceCore19PresenceHostSessionC5leaveyyYaKFTY1_
+- _$s14CopresenceCore19PresenceHostSessionC5leaveyyYaKFTY3_
+- _$s14CopresenceCore24BackgroundSessionManagerC014createPresenceD04with16bundleIdentifier07processJ010completionyAA0gD15CreationRequestC_SSs5Int32VyAA0gD14ConnectionInfoCSg_s5Error_pSgtctFyyYbcfU_yyYacfU0_TY4_
+- _$s14CopresenceCore26PersonalPresenceControllerC06assertD03fory10Foundation4UUIDV_tYaKFTQ2_
+- _$s14CopresenceCore26PersonalPresenceControllerC06assertD03fory10Foundation4UUIDV_tYaKFTY1_
+- _$s14CopresenceCore26PersonalPresenceControllerC06assertD03fory10Foundation4UUIDV_tYaKFTY3_
+- _$s14CopresenceCore26PersonalPresenceControllerC07releaseD03fory10Foundation4UUIDV_tYaKFTQ2_
+- _$s14CopresenceCore26PersonalPresenceControllerC07releaseD03fory10Foundation4UUIDV_tYaKFTY1_
+- _$s14CopresenceCore26PersonalPresenceControllerC07releaseD03fory10Foundation4UUIDV_tYaKFTY3_
+- _$s14CopresenceCore27PluginAttachmentLedgerTopicC17waitForReadyStateyyYaKFTY4_
+- _$s14CopresenceCore27PluginAttachmentLedgerTopicC40processInitializeAckMissingEncryptionIDs022_2539D2666188815C3F2C6P9C53AB8F06LLyyAA0dE18_SubscribeResponseV0hI0VKFyyYaKcfU0_Say10Foundation4UUIDVGyYaYbKcfU_TY4_
+
+```

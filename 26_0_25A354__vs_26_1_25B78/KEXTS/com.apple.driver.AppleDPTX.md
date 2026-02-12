@@ -1,0 +1,123 @@
+## com.apple.driver.AppleDPTX
+
+> `com.apple.driver.AppleDPTX`
+
+```diff
+
+-387.0.5.0.0
+-  __TEXT.__cstring: 0x4fe3
+-  __TEXT.__os_log: 0x65b7
+-  __TEXT.__const: 0x170
+-  __TEXT_EXEC.__text: 0x3aab4
++387.40.2.0.0
++  __TEXT.__cstring: 0x50f5
++  __TEXT.__os_log: 0x66e1
++  __TEXT.__const: 0x190
++  __TEXT_EXEC.__text: 0x3c0c0
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0x248
+-  __DATA.__common: 0x1f0
++  __DATA.__common: 0x240
+   __DATA_CONST.__auth_got: 0x3b0
+   __DATA_CONST.__got: 0xf0
+-  __DATA_CONST.__mod_init_func: 0x60
+-  __DATA_CONST.__mod_term_func: 0x60
+-  __DATA_CONST.__const: 0x8c80
+-  __DATA_CONST.__kalloc_type: 0x300
+-  UUID: E757DBBF-564C-3FB7-9B9F-2FA8A3D07DDD
+-  Functions: 1220
+-  Symbols:   2351
++  __DATA_CONST.__mod_init_func: 0x70
++  __DATA_CONST.__mod_term_func: 0x70
++  __DATA_CONST.__const: 0xa5e8
++  __DATA_CONST.__kalloc_type: 0x380
++  UUID: 6CE30897-3EBE-360E-9155-930278517B7A
++  Functions: 1335
++  Symbols:   2486
+   CStrings:  0
+ 
+Symbols:
++ _GLOBAL__sub_I_AppleAUXDPTX.cpp
++ _GLOBAL__sub_I_AppleDPTXCrossbarAUXOnlyUFP.cpp
++ _ZN12AppleAUXDPTX18validateConnectionEPK12AppleDPTXNub20IODPTXPortAttributesPj.cold.1
++ _ZN12AppleAUXDPTX18validateConnectionEPK12AppleDPTXNub20IODPTXPortAttributesPj.cold.2
++ __ZL16AppleAUXDPTX_ktv
++ __ZL31AppleDPTXCrossbarAUXOnlyUFP_ktv
++ __ZN12AppleAUXDPTX10gMetaClassE
++ __ZN12AppleAUXDPTX10superClassE
++ __ZN12AppleAUXDPTX11prepareLinkEPK12AppleDPTXNubPK12IOAVLinkData
++ __ZN12AppleAUXDPTX12completeLinkEPK12AppleDPTXNubPK12IOAVLinkData
++ __ZN12AppleAUXDPTX12didStartLinkEPK12AppleDPTXNubPK12IOAVLinkData
++ __ZN12AppleAUXDPTX12validateLinkEPK12AppleDPTXNubPK12IOAVLinkData
++ __ZN12AppleAUXDPTX12willStopLinkEPK12AppleDPTXNubPK12IOAVLinkData
++ __ZN12AppleAUXDPTX18validateConnectionEPK12AppleDPTXNub20IODPTXPortAttributesPj
++ __ZN12AppleAUXDPTX5startEP9IOService
++ __ZN12AppleAUXDPTX8stopLinkEPK12AppleDPTXNubPK12IOAVLinkData
++ __ZN12AppleAUXDPTX9MetaClassC1Ev
++ __ZN12AppleAUXDPTX9MetaClassC2Ev
++ __ZN12AppleAUXDPTX9MetaClassD0Ev
++ __ZN12AppleAUXDPTX9MetaClassD1Ev
++ __ZN12AppleAUXDPTX9connectToEPK12AppleDPTXNub20IODPTXPortAttributes
++ __ZN12AppleAUXDPTX9metaClassE
++ __ZN12AppleAUXDPTX9startLinkEPK12AppleDPTXNubPK12IOAVLinkData
++ __ZN12AppleAUXDPTXC1EPK11OSMetaClass
++ __ZN12AppleAUXDPTXC1Ev
++ __ZN12AppleAUXDPTXC2EPK11OSMetaClass
++ __ZN12AppleAUXDPTXC2Ev
++ __ZN12AppleAUXDPTXD0Ev
++ __ZN12AppleAUXDPTXD1Ev
++ __ZN12AppleAUXDPTXD2Ev
++ __ZN12AppleAUXDPTXdlEPvm
++ __ZN12AppleAUXDPTXnwEm
++ __ZN27AppleDPTXCrossbarAUXOnlyUFP10gMetaClassE
++ __ZN27AppleDPTXCrossbarAUXOnlyUFP10superClassE
++ __ZN27AppleDPTXCrossbarAUXOnlyUFP11handleStartEP9IOService
++ __ZN27AppleDPTXCrossbarAUXOnlyUFP11setLinkRateEh
++ __ZN27AppleDPTXCrossbarAUXOnlyUFP26didChangeLinkConfigurationEv
++ __ZN27AppleDPTXCrossbarAUXOnlyUFP27willChangeLinkConfigurationEv
++ __ZN27AppleDPTXCrossbarAUXOnlyUFP9MetaClassC1Ev
++ __ZN27AppleDPTXCrossbarAUXOnlyUFP9MetaClassC2Ev
++ __ZN27AppleDPTXCrossbarAUXOnlyUFP9MetaClassD0Ev
++ __ZN27AppleDPTXCrossbarAUXOnlyUFP9MetaClassD1Ev
++ __ZN27AppleDPTXCrossbarAUXOnlyUFP9metaClassE
++ __ZN27AppleDPTXCrossbarAUXOnlyUFPC1EPK11OSMetaClass
++ __ZN27AppleDPTXCrossbarAUXOnlyUFPC1Ev
++ __ZN27AppleDPTXCrossbarAUXOnlyUFPC2EPK11OSMetaClass
++ __ZN27AppleDPTXCrossbarAUXOnlyUFPC2Ev
++ __ZN27AppleDPTXCrossbarAUXOnlyUFPD0Ev
++ __ZN27AppleDPTXCrossbarAUXOnlyUFPD1Ev
++ __ZN27AppleDPTXCrossbarAUXOnlyUFPD2Ev
++ __ZN27AppleDPTXCrossbarAUXOnlyUFPdlEPvm
++ __ZN27AppleDPTXCrossbarAUXOnlyUFPnwEm
++ __ZNK12AppleAUXDPTX12getMetaClassEv
++ __ZNK12AppleAUXDPTX14getAuxSelValueE20IODPTXPortAttributes
++ __ZNK12AppleAUXDPTX14getHpdSelValueE20IODPTXPortAttributes
++ __ZNK12AppleAUXDPTX18getRegisterSetSizeEv
++ __ZNK12AppleAUXDPTX9MetaClass5allocEv
++ __ZNK27AppleDPTXCrossbarAUXOnlyUFP12getMetaClassEv
++ __ZNK27AppleDPTXCrossbarAUXOnlyUFP9MetaClass5allocEv
++ __ZTV12AppleAUXDPTX
++ __ZTV27AppleDPTXCrossbarAUXOnlyUFP
++ __ZTVN12AppleAUXDPTX9MetaClassE
++ __ZTVN27AppleDPTXCrossbarAUXOnlyUFP9MetaClassE
++ __ZThn136_N12AppleAUXDPTXD0Ev
++ __ZThn136_N12AppleAUXDPTXD1Ev
++ __ZThn136_N27AppleDPTXCrossbarAUXOnlyUFPD0Ev
++ __ZThn136_N27AppleDPTXCrossbarAUXOnlyUFPD1Ev
++ __ZThn144_N27AppleDPTXCrossbarAUXOnlyUFP11setLinkRateEh
++ __ZThn144_N27AppleDPTXCrossbarAUXOnlyUFP26didChangeLinkConfigurationEv
++ __ZThn144_N27AppleDPTXCrossbarAUXOnlyUFP27willChangeLinkConfigurationEv
++ __ZThn144_N27AppleDPTXCrossbarAUXOnlyUFPD0Ev
++ __ZThn144_N27AppleDPTXCrossbarAUXOnlyUFPD1Ev
++ __ZThn152_N27AppleDPTXCrossbarAUXOnlyUFPD0Ev
++ __ZThn152_N27AppleDPTXCrossbarAUXOnlyUFPD1Ev
++ __ZThn160_N27AppleDPTXCrossbarAUXOnlyUFPD0Ev
++ __ZThn160_N27AppleDPTXCrossbarAUXOnlyUFPD1Ev
++ __ZZN12AppleAUXDPTX18validateConnectionEPK12AppleDPTXNub20IODPTXPortAttributesPjE11_os_log_fmt
++ __ZZN12AppleAUXDPTX18validateConnectionEPK12AppleDPTXNub20IODPTXPortAttributesPjE11_os_log_fmt_0
++ __ZZN12AppleAUXDPTX18validateConnectionEPK12AppleDPTXNub20IODPTXPortAttributesPjE11_os_log_fmt_1
++ __ZZN12AppleAUXDPTX5startEP9IOServiceE11_os_log_fmt
++ __ZZN12AppleAUXDPTX9connectToEPK12AppleDPTXNub20IODPTXPortAttributesE11_os_log_fmt
++ __ZZN12AppleAUXDPTX9connectToEPK12AppleDPTXNub20IODPTXPortAttributesE11_os_log_fmt_0
+
+```

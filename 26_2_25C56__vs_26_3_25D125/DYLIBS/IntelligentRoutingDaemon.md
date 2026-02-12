@@ -1,0 +1,23 @@
+## IntelligentRoutingDaemon
+
+> `/System/Library/PrivateFrameworks/IntelligentRoutingDaemon.framework/Versions/A/IntelligentRoutingDaemon`
+
+```diff
+
+ 97.0.3.0.0
+-  __TEXT.__text: 0x760ec
++  __TEXT.__text: 0x760f8
+   __TEXT.__auth_stubs: 0xad0
+   __TEXT.__objc_methlist: 0x6ebc
+   __TEXT.__const: 0x190
+
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswiftos.dylib
+-  UUID: 42CD1AE3-C2C4-3DE7-AA96-5FF7DA2F8ED1
++  UUID: B3A1BB4A-443E-3D37-8173-9BDFF86DBD60
+   Functions: 2590
+   Symbols:   6750
+   CStrings:  0
+
+```

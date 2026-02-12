@@ -1,0 +1,107 @@
+## com.apple.driver.AppleMobileFileIntegrity
+
+> `com.apple.driver.AppleMobileFileIntegrity`
+
+```diff
+
+-1045.1.1.0.0
+-  __TEXT.__cstring: 0x1bb51
++1045.41.1.0.0
++  __TEXT.__cstring: 0x1ba24
+   __TEXT.__const: 0x1b80
+   __TEXT.__os_log: 0x47a
+-  __TEXT_EXEC.__text: 0x34f6c
++  __TEXT_EXEC.__text: 0x3543c
+   __TEXT_EXEC.__auth_stubs: 0x0
+-  __DATA.__data: 0xbca
++  __DATA.__data: 0xa52
+   __DATA.__common: 0xb0
+   __DATA.__bss: 0x121
+   __DATA_CONST.__auth_got: 0x938
+-  __DATA_CONST.__got: 0x148
++  __DATA_CONST.__got: 0x150
+   __DATA_CONST.__auth_ptr: 0x28
+   __DATA_CONST.__mod_init_func: 0x20
+   __DATA_CONST.__mod_term_func: 0x18
+-  __DATA_CONST.__const: 0xbde0
+-  __DATA_CONST.__kalloc_type: 0x1240
++  __DATA_CONST.__const: 0xbe90
++  __DATA_CONST.__kalloc_type: 0x12c0
+   __DATA_CONST.__kalloc_var: 0x1310
+   __DATA_CONST.__assert: 0xdc
+-  UUID: 3309BA0E-03CD-3311-AE04-487C5045C7CF
+-  Functions: 1020
+-  Symbols:   2173
++  UUID: 9577E6A9-5945-3507-9E2D-EF39F32680C7
++  Functions: 1026
++  Symbols:   2182
+   CStrings:  0
+ 
+Symbols:
++ __ZL27_checkSMACLibraryValidationR15ProcessAccessorR16FileGlobAccessor
++ __ZN22AbstractCSBlobAccessor14isInTrustCacheEv
++ __ZN22AbstractCSBlobAccessor14trustCacheTypeEv
++ __ZN22AbstractCSBlobAccessor14trustCacheUUIDEv
++ __ZTC15ProcessAccessor104_21AbstractVnodeAccessor
++ __ZTC16FileGlobAccessor104_21AbstractVnodeAccessor
++ __ZThn104_N15ProcessAccessor10hasFactForE8CEBuffer
++ __ZThn104_N15ProcessAccessor11resolveFactE8CEBuffer
++ __ZThn104_N15ProcessAccessor12wrappedVnodeEv
++ __ZThn104_N15ProcessAccessor20resolveFactIfPresentE8CEBufferPb
++ __ZThn104_N15ProcessAccessor7getFactE8CEBuffer
++ __ZThn104_N15ProcessAccessorD0Ev
++ __ZThn104_N15ProcessAccessorD1Ev
++ __ZThn104_N16FileGlobAccessor10hasFactForE8CEBuffer
++ __ZThn104_N16FileGlobAccessor11resolveFactE8CEBuffer
++ __ZThn104_N16FileGlobAccessor12wrappedVnodeEv
++ __ZThn104_N16FileGlobAccessor20resolveFactIfPresentE8CEBufferPb
++ __ZThn104_N16FileGlobAccessor7getFactE8CEBuffer
++ __ZThn104_N16FileGlobAccessorD0Ev
++ __ZThn104_N16FileGlobAccessorD1Ev
++ __ZZ13amfiFreeIndexPK9CERuntimePvmE19kalloc_type_view_52
++ __ZZ14amfiAllocIndexPK9CERuntimemE19kalloc_type_view_48
++ __ZZL26_cacheJitCodeDirectoryHashPKhE20kalloc_type_view_460
++ __ZZL27_process_matches_constraintP4procyE21kalloc_type_view_5212
++ __ZZL27_process_matches_constraintP4procyE21kalloc_type_view_5235
++ __ZZN15ProcessAccessordlEPvE19kalloc_type_view_43
++ __ZZN15ProcessAccessornwEmE19kalloc_type_view_38
++ __ZZN20StaticPlatformPolicyILb1ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELb1ELb0ELb1ELb0ELb0ELb1ELb0ELj2ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_2977
++ __ZZN20StaticPlatformPolicyILb1ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELb1ELb0ELb1ELb0ELb0ELb1ELb0ELj2ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_3211
++ __ZZN20StaticPlatformPolicyILb1ELb1ELb1ELb1ELb1ELb1ELb1ELb0ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELj1ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_2977
++ __ZZN20StaticPlatformPolicyILb1ELb1ELb1ELb1ELb1ELb1ELb1ELb0ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELj1ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_3211
++ __block_descriptor_tmp.398
++ __block_descriptor_tmp.439
++ __block_descriptor_tmp.456
++ __img4_chip_cryptex1_asset_code_load
++ _img4ChipEnvironmentMobileAssetCodeLoad
++ _trustCacheQueryGetUUID
+- __ZTC15ProcessAccessor88_21AbstractVnodeAccessor
+- __ZTC16FileGlobAccessor88_21AbstractVnodeAccessor
+- __ZThn88_N15ProcessAccessor10hasFactForE8CEBuffer
+- __ZThn88_N15ProcessAccessor11resolveFactE8CEBuffer
+- __ZThn88_N15ProcessAccessor12wrappedVnodeEv
+- __ZThn88_N15ProcessAccessor20resolveFactIfPresentE8CEBufferPb
+- __ZThn88_N15ProcessAccessor7getFactE8CEBuffer
+- __ZThn88_N15ProcessAccessorD0Ev
+- __ZThn88_N15ProcessAccessorD1Ev
+- __ZThn88_N16FileGlobAccessor10hasFactForE8CEBuffer
+- __ZThn88_N16FileGlobAccessor11resolveFactE8CEBuffer
+- __ZThn88_N16FileGlobAccessor12wrappedVnodeEv
+- __ZThn88_N16FileGlobAccessor20resolveFactIfPresentE8CEBufferPb
+- __ZThn88_N16FileGlobAccessor7getFactE8CEBuffer
+- __ZThn88_N16FileGlobAccessorD0Ev
+- __ZThn88_N16FileGlobAccessorD1Ev
+- __ZZ13amfiFreeIndexPK9CERuntimePvmE19kalloc_type_view_47
+- __ZZ14amfiAllocIndexPK9CERuntimemE19kalloc_type_view_43
+- __ZZL26_cacheJitCodeDirectoryHashPKhE20kalloc_type_view_442
+- __ZZL27_process_matches_constraintP4procyE21kalloc_type_view_5177
+- __ZZL27_process_matches_constraintP4procyE21kalloc_type_view_5200
+- __ZZN20StaticPlatformPolicyILb1ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELb1ELb0ELb1ELb0ELb0ELb1ELb0ELj2ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_2945
+- __ZZN20StaticPlatformPolicyILb1ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELb1ELb0ELb1ELb0ELb0ELb1ELb0ELj2ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_3179
+- __ZZN20StaticPlatformPolicyILb1ELb1ELb1ELb1ELb1ELb1ELb1ELb0ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELj1ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_2945
+- __ZZN20StaticPlatformPolicyILb1ELb1ELb1ELb1ELb1ELb1ELb1ELb0ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELj1ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_3179
+- __block_descriptor_tmp.392
+- __block_descriptor_tmp.433
+- __block_descriptor_tmp.450
+
+```

@@ -1,0 +1,158 @@
+## PaperKit
+
+> `/System/iOSSupport/System/Library/Frameworks/PaperKit.framework/Versions/A/PaperKit`
+
+```diff
+
+-344.1.0.0.0
+-  __TEXT.__text: 0x73e074
++344.1.1.0.0
++  __TEXT.__text: 0x73e4a8
+   __TEXT.__auth_stubs: 0x8580
+   __TEXT.__objc_methlist: 0x7b34
+-  __TEXT.__const: 0x29044
++  __TEXT.__const: 0x29064
+   __TEXT.__cstring: 0x13d0c
+   __TEXT.__gcc_except_tab: 0x404
+   __TEXT.__oslogstring: 0x2b9f
+   __TEXT.__dlopen_cstrs: 0x164
+   __TEXT.__constg_swiftt: 0x132a8
+-  __TEXT.__swift5_typeref: 0x1526e
++  __TEXT.__swift5_typeref: 0x1525e
+   __TEXT.__swift5_builtin: 0x410
+-  __TEXT.__swift5_reflstr: 0xb415
++  __TEXT.__swift5_reflstr: 0xb425
+   __TEXT.__swift5_fieldmd: 0xafd8
+   __TEXT.__swift5_assocty: 0x2470
+   __TEXT.__swift5_capture: 0x5e40
+
+   __TEXT.__swift_as_ret: 0x4b8
+   __TEXT.__swift5_protos: 0x140
+   __TEXT.__swift5_mpenum: 0x78
+-  __TEXT.__unwind_info: 0x130d0
+-  __TEXT.__eh_frame: 0x190e8
++  __TEXT.__unwind_info: 0x130f8
++  __TEXT.__eh_frame: 0x191c8
+   __TEXT.__objc_classname: 0xa78
+   __TEXT.__objc_methname: 0x12efd
+   __TEXT.__objc_methtype: 0x5cfb
+
+   __DATA.__bss: 0x1cc10
+   __DATA.__common: 0x700
+   __DATA_DIRTY.__objc_data: 0x71d0
+-  __DATA_DIRTY.__data: 0x8fd8
++  __DATA_DIRTY.__data: 0x8fc8
+   __DATA_DIRTY.__bss: 0xca30
+   __DATA_DIRTY.__common: 0x6b9
+   - /System/Library/Frameworks/Accessibility.framework/Versions/A/Accessibility
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 39570D95-94B4-3CE9-BB34-CFE7D1DC0E18
+-  Functions: 27322
+-  Symbols:   60240
++  UUID: 909CCF41-27C8-3558-B31C-EA88130D6F6F
++  Functions: 27327
++  Symbols:   60272
+   CStrings:  0
+ 
+Symbols:
++ $s2os21OSAllocatedUnfairLockVAAytRszlE04withD0yqd__qd__yYbKXEKs8SendableRd__lFqd__ytz_tYbKXEfU_8PaperKit6PageIdVSg_Tg5TA.592
++ $s8PaperKit0A12DocumentViewC09calculateC0AA015CanvasCalculateC0_pSgvsyyXEfU_TA.575
++ $s8PaperKit0A12DocumentViewC19liveStreamMessengerAA0ab4LivefG0_pSgvsyyXEfU_TA.578
++ $s8PaperKit0A12DocumentViewC20quadEditorControlleryXlSgvsyyXEfU_TA.355
++ $s8PaperKit0A12DocumentViewC20quadEditorControlleryXlSgvsyyXEfU_TA.356
++ $s8PaperKit0A12DocumentViewC22textualContextProviderAA0a17AttachmentTextualfG0_pSgvsyyXEfU_TA.579
++ $s8PaperKit0A12DocumentViewC23_insertingFromFileIndex33_8424FDA94F5165E454D761243B26314ALLSivsyyXEfU_TA.430
++ $s8PaperKit0A12DocumentViewC23isInCanvasSelectionModeSbvsyyXEfU_TA.391
++ $s8PaperKit0A12DocumentViewC28participantDetailsDataSourceAA011ParticipantfgH0_pSgvsyyXEfU_TA.577
++ $s8PaperKit0A12DocumentViewC5apply6filter2toyAA16BasicImageFilterOSg_9Coherence7WeakRefVyAA0I0VGtFytSgyXEfU_TA.388
++ $s8PaperKit0A12DocumentViewC5apply6filter2toyAA16BasicImageFilterOSg_9Coherence7WeakRefVyAA0I0VGtFytSgyXEfU_TA.389
++ $s8PaperKit0A12DocumentViewC5apply6filter2toyAA16BasicImageFilterOSg_9Coherence7WeakRefVyAA0I0VGtFytSgyXEfU_TA.390
++ $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFSbAA0aB7PDFPageC3key_AA0j7OverlayD0_p5valuet_tXEfU_TA.361
++ $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFSbAA0aB7PDFPageC3key_AA0j7OverlayD0_p5valuet_tXEfU_TA.466
++ $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFSbAA0aB7PDFPageC3key_AA0j7OverlayD0_p5valuet_tXEfU_TA.485
++ $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFSbAA0aB7PDFPageC3key_AA0j7OverlayD0_p5valuet_tXEfU_TA.88
++ $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFyACScMYccfU0_TA.360
++ $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFyACScMYccfU0_TA.465
++ $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFyACScMYccfU0_TA.484
++ $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFyACScMYccfU0_TA.87
++ $s8PaperKit0aB11PDFDocumentC8pageIdAtAA04PageE0VSi_tcigAFSgyYbXEfU_TA.591
++ _$s8PaperKit0A12DocumentViewC10deletePage2atySi_tFTj
++ _PROTOCOLS__TtC8PaperKit17PaperDocumentView.132
++ _PROTOCOLS__TtC8PaperKit21PaperDocumentDelegate.295
++ _PROTOCOLS__TtCC8PaperKit17PaperDocumentViewP33_8424FDA94F5165E454D761243B26314A22PaperDocumentViewProxy.289
++ block_copy_helper.369
++ block_copy_helper.434
++ block_copy_helper.446
++ block_copy_helper.489
++ block_copy_helper.495
++ block_descriptor.371
++ block_descriptor.436
++ block_descriptor.448
++ block_descriptor.491
++ block_descriptor.497
++ block_destroy_helper.370
++ block_destroy_helper.435
++ block_destroy_helper.447
++ block_destroy_helper.490
++ block_destroy_helper.496
++ keypath_get.104Tm
++ keypath_set.420Tm
++ objectdestroy.336Tm
++ objectdestroy.349Tm
++ objectdestroy.454Tm
+- $s2os21OSAllocatedUnfairLockVAAytRszlE04withD0yqd__qd__yYbKXEKs8SendableRd__lFqd__ytz_tYbKXEfU_8PaperKit6PageIdVSg_Tg5TA.581
+- $s8PaperKit0A12DocumentViewC09calculateC0AA015CanvasCalculateC0_pSgvsyyXEfU_TA.583
+- $s8PaperKit0A12DocumentViewC19liveStreamMessengerAA0ab4LivefG0_pSgvsyyXEfU_TA.586
+- $s8PaperKit0A12DocumentViewC20quadEditorControlleryXlSgvsyyXEfU_TA.350
+- $s8PaperKit0A12DocumentViewC20quadEditorControlleryXlSgvsyyXEfU_TA.351
+- $s8PaperKit0A12DocumentViewC22textualContextProviderAA0a17AttachmentTextualfG0_pSgvsyyXEfU_TA.587
+- $s8PaperKit0A12DocumentViewC23_insertingFromFileIndex33_8424FDA94F5165E454D761243B26314ALLSivsyyXEfU_TA.425
+- $s8PaperKit0A12DocumentViewC23isInCanvasSelectionModeSbvsyyXEfU_TA.386
+- $s8PaperKit0A12DocumentViewC28participantDetailsDataSourceAA011ParticipantfgH0_pSgvsyyXEfU_TA.585
+- $s8PaperKit0A12DocumentViewC5apply6filter2toyAA16BasicImageFilterOSg_9Coherence7WeakRefVyAA0I0VGtFytSgyXEfU_TA.383
+- $s8PaperKit0A12DocumentViewC5apply6filter2toyAA16BasicImageFilterOSg_9Coherence7WeakRefVyAA0I0VGtFytSgyXEfU_TA.384
+- $s8PaperKit0A12DocumentViewC5apply6filter2toyAA16BasicImageFilterOSg_9Coherence7WeakRefVyAA0I0VGtFytSgyXEfU_TA.385
+- $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFSbAA0aB7PDFPageC3key_AA0j7OverlayD0_p5valuet_tXEfU_TA.356
+- $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFSbAA0aB7PDFPageC3key_AA0j7OverlayD0_p5valuet_tXEfU_TA.461
+- $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFSbAA0aB7PDFPageC3key_AA0j7OverlayD0_p5valuet_tXEfU_TA.475
+- $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFSbAA0aB7PDFPageC3key_AA0j7OverlayD0_p5valuet_tXEfU_TA.517
+- $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFyACScMYccfU0_TA.355
+- $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFyACScMYccfU0_TA.460
+- $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFyACScMYccfU0_TA.474
+- $s8PaperKit0A12DocumentViewC8undoable9updatePDF0F9PDFOnUndo0F4Page6actionxSb_Sb9Coherence12WeakTagged_3VyAA0naJ0VGSgxyXEtlFyACScMYccfU0_TA.516
+- $s8PaperKit0aB11PDFDocumentC8pageIdAtAA04PageE0VSi_tcigAFSgyYbXEfU_TA.580
+- _$s8PaperKit6PageIdVWObTm
+- _PROTOCOLS__TtC8PaperKit17PaperDocumentView.127
+- _PROTOCOLS__TtC8PaperKit21PaperDocumentDelegate.290
+- _PROTOCOLS__TtCC8PaperKit17PaperDocumentViewP33_8424FDA94F5165E454D761243B26314A22PaperDocumentViewProxy.284
+- block_copy_helper.364
+- block_copy_helper.429
+- block_copy_helper.435
+- block_copy_helper.441
+- block_copy_helper.468
+- block_copy_helper.484
+- block_copy_helper.490
+- block_descriptor.366
+- block_descriptor.431
+- block_descriptor.437
+- block_descriptor.443
+- block_descriptor.470
+- block_descriptor.486
+- block_descriptor.492
+- block_destroy_helper.365
+- block_destroy_helper.430
+- block_destroy_helper.436
+- block_destroy_helper.442
+- block_destroy_helper.469
+- block_destroy_helper.485
+- block_destroy_helper.491
+- keypath_get.99Tm
+- keypath_set.415Tm
+- objectdestroy.331Tm
+- objectdestroy.344Tm
+- objectdestroy.449Tm
+
+```

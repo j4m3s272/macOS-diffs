@@ -1,0 +1,407 @@
+## SafariFoundation
+
+> `/System/Library/PrivateFrameworks/SafariFoundation.framework/Versions/A/SafariFoundation`
+
+```diff
+
+-622.2.11.11.9
+-  __TEXT.__text: 0x2b640
+-  __TEXT.__auth_stubs: 0x860
+-  __TEXT.__objc_methlist: 0x1c9c
+-  __TEXT.__cstring: 0x281c
+-  __TEXT.__const: 0x278
+-  __TEXT.__gcc_except_tab: 0x11c8
+-  __TEXT.__oslogstring: 0x1026
++623.1.14.11.9
++  __TEXT.__text: 0x2da34
++  __TEXT.__auth_stubs: 0x8c0
++  __TEXT.__objc_methlist: 0x1e2c
++  __TEXT.__cstring: 0x2a5c
++  __TEXT.__const: 0x214
++  __TEXT.__gcc_except_tab: 0x1340
++  __TEXT.__oslogstring: 0x1080
+   __TEXT.__dlopen_cstrs: 0x146
+-  __TEXT.__ustring: 0x1ee
+-  __TEXT.__swift5_typeref: 0x163
++  __TEXT.__ustring: 0x224
++  __TEXT.__swift5_typeref: 0x15a
+   __TEXT.__swift5_capture: 0x128
+   __TEXT.__swift_as_entry: 0x2c
+   __TEXT.__swift_as_ret: 0x2c
+-  __TEXT.__constg_swiftt: 0x60
+-  __TEXT.__swift5_reflstr: 0x1c
+-  __TEXT.__swift5_fieldmd: 0x1c
+-  __TEXT.__swift5_types: 0x4
+-  __TEXT.__unwind_info: 0xf60
++  __TEXT.__unwind_info: 0x1060
+   __TEXT.__eh_frame: 0x518
+   __TEXT.__objc_classname: 0x46b
+-  __TEXT.__objc_methname: 0x6d66
+-  __TEXT.__objc_methtype: 0xa86
+-  __TEXT.__objc_stubs: 0x4640
++  __TEXT.__objc_methname: 0x76b5
++  __TEXT.__objc_methtype: 0xb14
++  __TEXT.__objc_stubs: 0x49c0
+   __DATA_CONST.__got: 0x478
+-  __DATA_CONST.__const: 0x480
+-  __DATA_CONST.__objc_classlist: 0x118
++  __DATA_CONST.__const: 0x4b8
++  __DATA_CONST.__objc_classlist: 0x110
+   __DATA_CONST.__objc_catlist: 0x8
+   __DATA_CONST.__objc_protolist: 0x40
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x1670
++  __DATA_CONST.__objc_selrefs: 0x1780
+   __DATA_CONST.__objc_protorefs: 0x10
+   __DATA_CONST.__objc_superrefs: 0xa8
+-  __DATA_CONST.__objc_arraydata: 0x138
+-  __AUTH_CONST.__auth_got: 0x448
++  __DATA_CONST.__objc_arraydata: 0x140
++  __AUTH_CONST.__auth_got: 0x478
+   __AUTH_CONST.__auth_ptr: 0x18
+-  __AUTH_CONST.__const: 0x1680
+-  __AUTH_CONST.__cfstring: 0x1a80
+-  __AUTH_CONST.__objc_const: 0x2ff8
++  __AUTH_CONST.__const: 0x1780
++  __AUTH_CONST.__cfstring: 0x1c40
++  __AUTH_CONST.__objc_const: 0x30b8
+   __AUTH_CONST.__objc_intobj: 0xa8
+   __AUTH_CONST.__objc_arrayobj: 0x60
+   __AUTH.__objc_data: 0x1f0
+-  __AUTH.__data: 0x130
+-  __DATA.__objc_ivar: 0x19c
++  __AUTH.__data: 0x78
++  __DATA.__objc_ivar: 0x1b0
+   __DATA.__data: 0x3b8
+-  __DATA.__bss: 0xa0
++  __DATA.__bss: 0x98
+   __DATA_DIRTY.__objc_data: 0x910
+-  __DATA_DIRTY.__bss: 0xa0
++  __DATA_DIRTY.__bss: 0x70
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 704AD993-3606-3ED9-8648-0B375947BDDA
+-  Functions: 1038
+-  Symbols:   2485
++  UUID: 092DE209-E18E-305B-8C39-E10512823DCE
++  Functions: 1078
++  Symbols:   2574
+   CStrings:  0
+ 
+Symbols:
++ +[SFSafariCredentialStore _addBestDomainToAppCredentialWithAppID:userName:]
++ +[SFSafariCredentialStore _applicationIDsForAppsToNotOfferToSavePasswords]
++ +[SFSafariCredentialStore _applicationIDsForAppsToOfferToSaveEvenIfEnabledAsCredentialProvider]
++ +[SFSafariCredentialStore _approvedAndValidSharedWebCredentialsDatabaseEntriesForAppWithAppID:appIsEntitledWebBrowser:domain:completionHandler:]
++ +[SFSafariCredentialStore _credentialsForAppID:matchingSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:websiteURL:savedAccounts:]
++ +[SFSafariCredentialStore _credentialsForAppWithAppID:completionHandler:]
++ +[SFSafariCredentialStore _ensureQuirksManagerIsInitialized]
++ +[SFSafariCredentialStore _ensureQuirksManagerIsInitialized].cold.1
++ +[SFSafariCredentialStore _fetchKeychainCredentialsIfRequiredForAppID:withSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:websiteURL:webFrameIdentifier:isEntitledWebBrowser:testOptions:completion:]
++ +[SFSafariCredentialStore _getAllowedActionForAppCredentialsWithAppID:websiteURL:user:password:shouldAnalyzePasswordsAppState:completionHandler:]
++ +[SFSafariCredentialStore _getAllowedActionForAppCredentialsWithAppID:websiteURL:user:password:shouldAnalyzePasswordsAppState:completionHandler:].cold.1
++ +[SFSafariCredentialStore _getCredentialsForAppWithAppID:approvedAndValidSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:websiteURL:webFrameIdentifier:isEntitledWebBrowser:hasPasskeyRequest:testOptions:completionHandler:]
++ +[SFSafariCredentialStore _isEnabledCredentialProviderApp:enabledExtensions:]
++ +[SFSafariCredentialStore _sortCredentials:appID:usingApprovedSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:]
++ +[SFSafariCredentialStore _titleForCredentialIdentityType:matchingSite:providerName:showCredentialProviderName:isForAppID:]
++ +[SFSafariCredentialStore appIsEntitledWebBrowser:]
++ +[SFSafariCredentialStore bundleRecordIsEntitledWebBrowser:]
++ +[SFSafariCredentialStore didUsePasswordForUserName:appID:]
++ +[SFSafariCredentialStore isAppEligibleForSavingPasswords:isEnabledAsCredentialProvider:]
++ +[SFSafariCredentialStore isAppIDEligibleForSavingPasswords:isEnabledAsCredentialProvider:]
++ +[SFSafariCredentialStore textSuggestionHeaderForCredential:]
++ -[SFAppAutoFillOneTimeCodeProvider test_setOverrideForAppIdentifier:associatedDomainEntriess:]
++ -[SFAppAutoFillOneTimeCodeProvider test_setOverrideForAppIdentifier:isWebBrowser:]
++ -[SFAppAutoFillPasskeyProvider didFillCredentialForUsername:password:serviceIdentifierType:serviceIdentifier:providerApplicationBundleIdentifier:providerExtensionBundleIdentifier:hostApplicationBundleIdentifier:]
++ -[SFAutoFillFeatureManager _preferredCredentialProviderForSaving]
++ -[SFAutoFillFeatureManager preferredCredentialProviderForSaving]
++ -[SFAutoFillFeatureManager setPreferredCredentialProviderForSaving:]
++ -[SFCredentialIdentity externalProviderBundleID]
++ -[SFCredentialIdentity externalProviderExtensionBundleID]
++ -[SFCredentialIdentity initWithRowIdentifier:serviceIdentifier:serviceIdentifierType:serviceDisplayName:externalRecordIdentifier:user:rank:]
++ -[SFCredentialIdentity initWithRowIdentifier:serviceIdentifier:serviceIdentifierType:serviceDisplayName:externalRecordIdentifier:user:rank:owningExtensionState:]
++ -[SFCredentialIdentity initWithServiceIdentifier:serviceIdentifierType:serviceDisplayName:externalRecordIdentifier:user:rank:]
++ -[SFCredentialIdentity serviceDisplayName]
++ -[SFCredentialIdentity wbsServiceIdentifierType]
++ -[SFCredentialProviderExtensionManager extensionSupportsGeneratingPasswordCredentials:]
++ -[SFCredentialProviderExtensionManager extensionSupportsGeneratingPasswordCredentialsWithUI:]
++ -[SFCredentialProviderExtensionManager extensionSupportsSavingPasswordCredentials:]
++ -[SFCredentialProviderExtensionState initWithEnabledState:supportsIncrementalUpdates:localizedDisplayName:credentialIdentityStoreIdentifier:providerBundleID:providerExtensionBundleID:]
++ -[SFCredentialProviderExtensionState initWithEnabledState:supportsIncrementalUpdates:localizedDisplayName:providerBundleID:providerExtensionBundleID:]
++ -[SFCredentialProviderExtensionState providerExtensionBundleID]
++ -[SFExternalCredentialIdentityStore _migrateToSchemaVersion_4]
++ -[SFSafariCredential externalProviderBundleID]
++ -[SFSafariCredential externalProviderExtensionBundleID]
++ -[SFSafariCredential isForAppID]
++ -[SFSafariCredential setIsForAppID:]
++ -[SFSharablePassword initWithSavedAccount:passkeyCredentialID:exportedPasskeyData:]
++ GCC_except_table112
++ GCC_except_table113
++ GCC_except_table114
++ GCC_except_table115
++ GCC_except_table116
++ GCC_except_table117
++ GCC_except_table118
++ GCC_except_table119
++ GCC_except_table121
++ GCC_except_table122
++ GCC_except_table123
++ GCC_except_table124
++ GCC_except_table125
++ GCC_except_table140
++ GCC_except_table24
++ GCC_except_table31
++ GCC_except_table43
++ GCC_except_table45
++ GCC_except_table47
++ GCC_except_table51
++ GCC_except_table58
++ GCC_except_table61
++ GCC_except_table62
++ OBJC_IVAR_$_SFAppAutoFillOneTimeCodeProvider._test_overrideAppIdentifierToAssociatedDomainEntries
++ OBJC_IVAR_$_SFAppAutoFillOneTimeCodeProvider._test_overrideAppIdentifierToIsWebBrowser
++ OBJC_IVAR_$_SFCredentialIdentity._serviceDisplayName
++ OBJC_IVAR_$_SFCredentialProviderExtensionState._providerExtensionBundleID
++ OBJC_IVAR_$_SFSafariCredential._isForAppID
++ _CFGetTypeID
++ _CFPreferencesCopyAppValue
++ _CFPreferencesSetAppValue
++ _CFStringGetTypeID
++ _OBJC_CLASS_$_WBSSavedAccountAppURL
++ _SFCredentialProviderCapabilitiesSupportsGeneratePasswordCredentials
++ _SFCredentialProviderCapabilitiesSupportsGeneratePasswordCredentialsWithUI
++ _SFCredentialProviderCapabilitiesSupportsSavePasswordCredentials
++ _WBSOSLogAutoFill
++ _WBSOSLogCredentialProviderExtension
++ _WBSOSLogCredentials
++ _WBSOSLogPasswordSharing
++ __145+[SFSafariCredentialStore _getAllowedActionForAppCredentialsWithAppID:websiteURL:user:password:shouldAnalyzePasswordsAppState:completionHandler:]_block_invoke.72
++ __145+[SFSafariCredentialStore _getAllowedActionForAppCredentialsWithAppID:websiteURL:user:password:shouldAnalyzePasswordsAppState:completionHandler:]_block_invoke.75
++ __151+[SFSafariCredentialStore _getApprovedSharedWebCredentialsEntriesSortedByHighestValueForAppWithAppID:maximumNumberOfEntriesToReturn:completionHandler:]_block_invoke.106
++ __151+[SFSafariCredentialStore _getApprovedSharedWebCredentialsEntriesSortedByHighestValueForAppWithAppID:maximumNumberOfEntriesToReturn:completionHandler:]_block_invoke.110
++ __153+[SFSafariCredentialStore getOneTimeCodeCredentialsForAppWithAppID:externallyVerifiedAndApprovedSharedWebCredentialDomains:websiteURL:completionHandler:]_block_invoke.218
++ __153+[SFSafariCredentialStore getOneTimeCodeCredentialsForAppWithAppID:externallyVerifiedAndApprovedSharedWebCredentialDomains:websiteURL:completionHandler:]_block_invoke_2.219
++ __153+[SFSafariCredentialStore getOneTimeCodeCredentialsForAppWithAppID:externallyVerifiedAndApprovedSharedWebCredentialDomains:websiteURL:completionHandler:]_block_invoke_3.222
++ __252+[SFSafariCredentialStore _getCredentialsForAppWithAppID:approvedAndValidSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:websiteURL:webFrameIdentifier:isEntitledWebBrowser:hasPasskeyRequest:testOptions:completionHandler:]_block_invoke.25
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi1ERlJU8__strongP8NSString33SFCredentialServiceIdentifierTypeS4_S4_S4_lEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi1ERlJU8__strongP8NSString33SFCredentialServiceIdentifierTypeS4_S4_S4_llEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi2EU8__strongP8NSStringJ33SFCredentialServiceIdentifierTypeS3_S3_S3_lEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi2EU8__strongP8NSStringJ33SFCredentialServiceIdentifierTypeS3_S3_S3_llEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi3E33SFCredentialServiceIdentifierTypeJU8__strongP8NSStringS4_S4_lEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi3E33SFCredentialServiceIdentifierTypeJU8__strongP8NSStringS4_S4_llEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi4EU8__strongP8NSStringJS3_S3_lEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi4EU8__strongP8NSStringJS3_S3_llEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi5EU8__strongP8NSStringJS3_lEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi5EU8__strongP8NSStringJS3_llEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi6EU8__strongP8NSStringJlEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi6EU8__strongP8NSStringJllEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ __ZN12SafariShared36_WBSSQLiteStatementBindAllParametersILi7ElJlEEEvP18WBSSQLiteStatementOT0_DpOT1_
++ ___142+[SFSafariCredentialStore _sortCredentials:appID:usingApprovedSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:]_block_invoke
++ ___144+[SFSafariCredentialStore _approvedAndValidSharedWebCredentialsDatabaseEntriesForAppWithAppID:appIsEntitledWebBrowser:domain:completionHandler:]_block_invoke
++ ___145+[SFSafariCredentialStore _getAllowedActionForAppCredentialsWithAppID:websiteURL:user:password:shouldAnalyzePasswordsAppState:completionHandler:]_block_invoke
++ ___228+[SFSafariCredentialStore _fetchKeychainCredentialsIfRequiredForAppID:withSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:websiteURL:webFrameIdentifier:isEntitledWebBrowser:testOptions:completion:]_block_invoke
++ ___228+[SFSafariCredentialStore _fetchKeychainCredentialsIfRequiredForAppID:withSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:websiteURL:webFrameIdentifier:isEntitledWebBrowser:testOptions:completion:]_block_invoke_2
++ ___252+[SFSafariCredentialStore _getCredentialsForAppWithAppID:approvedAndValidSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:websiteURL:webFrameIdentifier:isEntitledWebBrowser:hasPasskeyRequest:testOptions:completionHandler:]_block_invoke
++ ___252+[SFSafariCredentialStore _getCredentialsForAppWithAppID:approvedAndValidSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:websiteURL:webFrameIdentifier:isEntitledWebBrowser:hasPasskeyRequest:testOptions:completionHandler:]_block_invoke_2
++ ___60+[SFSafariCredentialStore _ensureQuirksManagerIsInitialized]_block_invoke
++ ___64-[SFAutoFillFeatureManager preferredCredentialProviderForSaving]_block_invoke
++ ___73+[SFSafariCredentialStore _credentialsForAppWithAppID:completionHandler:]_block_invoke
++ ___73+[SFSafariCredentialStore _credentialsForAppWithAppID:completionHandler:]_block_invoke_2
++ ___75+[SFSafariCredentialStore _addBestDomainToAppCredentialWithAppID:userName:]_block_invoke
++ ___75+[SFSafariCredentialStore _addBestDomainToAppCredentialWithAppID:userName:]_block_invoke_2
++ ___75+[SFSafariCredentialStore _addBestDomainToAppCredentialWithAppID:userName:]_block_invoke_3
++ ___77+[SFSafariCredentialStore _isEnabledCredentialProviderApp:enabledExtensions:]_block_invoke
++ ___99+[SFSafariCredentialStore getApprovedSharedWebCredentialsEntriesForAppWithAppID:completionHandler:]_block_invoke
++ ___block_descriptor_32_e28_B16?0"SFSafariCredential"8l
++ ___block_descriptor_32_e50_"SFSafariCredential"16?0"WBSSavedAccountMatch"8l
++ ___block_descriptor_40_e8_32bs_e29_v24?0"NSArray"8"NSArray"16l
++ ___block_descriptor_40_e8_32bs_e36_v16?0"WBSSavedAccountMatchResult"8l
++ ___block_descriptor_40_e8_32s_e18_v16?0"NSString"8l
++ ___block_descriptor_48_e8_32s40r_e29_v24?0"NSArray"8"NSArray"16l
++ ___block_descriptor_48_e8_32s_e36_v16?0"WBSSavedAccountMatchResult"8l
++ ___block_descriptor_56_e8_32s40bs_e29_v24?0"NSArray"8"NSArray"16l
++ ___block_descriptor_64_e8_32s40s48r_e17_v16?0"NSArray"8l
++ ___block_descriptor_65_e8_32s40s48bs_e29_v24?0"NSArray"8"NSArray"16l
++ ___block_descriptor_97_e8_32s40s48s56s64s72bs80r_e29_v24?0"NSArray"8"NSArray"16l
++ ___block_descriptor_97_e8_32s40s48s56s64s72s80bs_e5_v8?0l
++ ___copy_helper_block_e8_32s40s48s56s64s72s80b
++ ___destroy_helper_block_e8_32s40s48s56s64s72s80s
++ __block_literal_global.119
++ __block_literal_global.126
++ __block_literal_global.129
++ __block_literal_global.132
++ __block_literal_global.203
++ __block_literal_global.210
++ __block_literal_global.212
++ __block_literal_global.214
++ __block_literal_global.221
++ __block_literal_global.224
++ __block_literal_global.226
++ __block_literal_global.25
++ __block_literal_global.28
++ __block_literal_global.31
++ __block_literal_global.38
++ __block_literal_global.44
++ __block_literal_global.84
++ __block_literal_global.98
++ _ensureQuirksManagerIsInitialized.onceToken
++ _objc_msgSend$_addBestDomainToAppCredentialWithAppID:userName:
++ _objc_msgSend$_applicationIDsForAppsToNotOfferToSavePasswords
++ _objc_msgSend$_applicationIDsForAppsToOfferToSaveEvenIfEnabledAsCredentialProvider
++ _objc_msgSend$_approvedAndValidSharedWebCredentialsDatabaseEntriesForAppWithAppID:appIsEntitledWebBrowser:domain:completionHandler:
++ _objc_msgSend$_credentialsForAppID:matchingSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:websiteURL:savedAccounts:
++ _objc_msgSend$_credentialsForAppWithAppID:completionHandler:
++ _objc_msgSend$_ensureQuirksManagerIsInitialized
++ _objc_msgSend$_fetchKeychainCredentialsIfRequiredForAppID:withSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:websiteURL:webFrameIdentifier:isEntitledWebBrowser:testOptions:completion:
++ _objc_msgSend$_getAllowedActionForAppCredentialsWithAppID:websiteURL:user:password:shouldAnalyzePasswordsAppState:completionHandler:
++ _objc_msgSend$_getCredentialsForAppWithAppID:approvedAndValidSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:websiteURL:webFrameIdentifier:isEntitledWebBrowser:hasPasskeyRequest:testOptions:completionHandler:
++ _objc_msgSend$_isEnabledCredentialProviderApp:enabledExtensions:
++ _objc_msgSend$_migrateToSchemaVersion_4
++ _objc_msgSend$_preferredCredentialProviderForSaving
++ _objc_msgSend$_sortCredentials:appID:usingApprovedSharedWebCredentialsDatabaseEntries:domainsAssociatedToApprovedDomainsByQuirks:
++ _objc_msgSend$_titleForCredentialIdentityType:matchingSite:providerName:showCredentialProviderName:isForAppID:
++ _objc_msgSend$addAdditionalSite:toSavedAccount:completionHandler:
++ _objc_msgSend$appIDFromAppURL:
++ _objc_msgSend$appIdentifiersFromAdditionalSites
++ _objc_msgSend$appIsEntitledWebBrowser:
++ _objc_msgSend$bestDomainForAppID:completionHandler:
++ _objc_msgSend$bundleRecordIsEntitledWebBrowser:
++ _objc_msgSend$didFillCredentialForUsername:password:serviceIdentifierType:serviceIdentifier:providerApplicationBundleIdentifier:providerExtensionBundleIdentifier:hostApplicationBundleIdentifier:externalProviderConditionalRegistrationRequester:
++ _objc_msgSend$extensionSupportsGeneratingPasswordCredentials:
++ _objc_msgSend$extensionSupportsSavingPasswordCredentials:
++ _objc_msgSend$externalProviderBundleID
++ _objc_msgSend$externalProviderExtensionBundleID
++ _objc_msgSend$getPasskeysForRunningAssertionWithApplicationIdentifier:webPageURL:withCompletionHandler:
++ _objc_msgSend$initWithAppID:options:userNameQuery:
++ _objc_msgSend$initWithEnabledState:supportsIncrementalUpdates:localizedDisplayName:credentialIdentityStoreIdentifier:providerBundleID:providerExtensionBundleID:
++ _objc_msgSend$initWithRowIdentifier:serviceIdentifier:serviceIdentifierType:serviceDisplayName:externalRecordIdentifier:user:rank:
++ _objc_msgSend$initWithRowIdentifier:serviceIdentifier:serviceIdentifierType:serviceDisplayName:externalRecordIdentifier:user:rank:owningExtensionState:
++ _objc_msgSend$isAppEligibleForSavingPasswords:isEnabledAsCredentialProvider:
++ _objc_msgSend$isAppIDEligibleForSavingPasswords:isEnabledAsCredentialProvider:
++ _objc_msgSend$isForAppID
++ _objc_msgSend$providerBundleID
++ _objc_msgSend$providerExtensionBundleID
++ _objc_msgSend$safari_firstObjectPassingTest:
++ _objc_msgSend$safari_isPasswordEligibleForAutoFill
++ _objc_msgSend$savedAccountsMatchingCriteria:withCompletionHandler:
++ _objc_msgSend$serviceDisplayName
++ _objc_msgSend$setByAddingObjectsFromArray:
++ _objc_msgSend$setIsForAppID:
++ _objc_msgSend$textSuggestionHeaderForExternalCredential:
+- +[SFSafariCredentialStore _appIsEntitledWebBrowser:]
+- +[SFSafariCredentialStore _approvedAndValidSharedWebCredentialsDatabaseEntriesForAppWithAppID:completionHandler:]
+- +[SFSafariCredentialStore _credentialsForAppID:matchingSharedWebCredentialsDatabaseEntries:websiteURL:savedAccounts:]
+- +[SFSafariCredentialStore _fetchKeychainCredentialsIfRequiredForAppID:withSharedWebCredentialsDatabaseEntries:websiteURL:webFrameIdentifier:isEntitledWebBrowser:testOptions:completion:]
+- +[SFSafariCredentialStore _getAllowedActionForAppCredentialsWithAppID:websiteURL:user:password:shouldAnalyzeExistingCredentials:completionHandler:]
+- +[SFSafariCredentialStore _getAllowedActionForAppCredentialsWithAppID:websiteURL:user:password:shouldAnalyzeExistingCredentials:completionHandler:].cold.1
+- +[SFSafariCredentialStore _getBundleIDForEnabledCredentialProvidersWithCompletionHandler:]
+- +[SFSafariCredentialStore _getCredentialsForAppWithAppID:approvedAndValidSharedWebCredentialsDatabaseEntries:websiteURL:webFrameIdentifier:isEntitledWebBrowser:hasPasskeyRequest:testOptions:completionHandler:]
+- +[SFSafariCredentialStore _sortCredentials:appID:usingApprovedSharedWebCredentialsDatabaseEntries:]
+- -[SFCredentialIdentity initWithRowIdentifier:serviceIdentifier:serviceIdentifierType:externalRecordIdentifier:user:rank:]
+- -[SFCredentialIdentity initWithRowIdentifier:serviceIdentifier:serviceIdentifierType:externalRecordIdentifier:user:rank:owningExtensionState:]
+- -[SFCredentialIdentity initWithServiceIdentifier:serviceIdentifierType:externalRecordIdentifier:user:rank:]
+- -[SFCredentialProviderExtensionState initWithEnabledState:supportsIncrementalUpdates:localizedDisplayName:credentialIdentityStoreIdentifier:providerBundleID:]
+- -[SFCredentialProviderExtensionState initWithEnabledState:supportsIncrementalUpdates:localizedDisplayName:providerBundleID:]
+- -[SFSharablePassword initWithSavedPassword:]
+- GCC_except_table23
+- GCC_except_table30
+- GCC_except_table35
+- GCC_except_table36
+- GCC_except_table44
+- GCC_except_table46
+- GCC_except_table48
+- GCC_except_table50
+- GCC_except_table52
+- GCC_except_table60
+- GCC_except_table66
+- WBS_LOG_CHANNEL_PREFIXAutoFill.cold.1
+- WBS_LOG_CHANNEL_PREFIXAutoFill.log
+- WBS_LOG_CHANNEL_PREFIXAutoFill.onceToken
+- WBS_LOG_CHANNEL_PREFIXCredentialProviderExtension.cold.1
+- WBS_LOG_CHANNEL_PREFIXCredentialProviderExtension.log
+- WBS_LOG_CHANNEL_PREFIXCredentialProviderExtension.onceToken
+- WBS_LOG_CHANNEL_PREFIXCredentials.cold.1
+- WBS_LOG_CHANNEL_PREFIXCredentials.log
+- WBS_LOG_CHANNEL_PREFIXCredentials.onceToken
+- WBS_LOG_CHANNEL_PREFIXPasswordSharing.cold.1
+- WBS_LOG_CHANNEL_PREFIXPasswordSharing.log
+- WBS_LOG_CHANNEL_PREFIXPasswordSharing.onceToken
+- _OBJC_CLASS_$_NSProcessInfo
+- _OBJC_CLASS_$__TtCs12_SwiftObject
+- _OBJC_METACLASS_$__TtCs12_SwiftObject
+- _WBS_LOG_CHANNEL_PREFIXAutoFill
+- _WBS_LOG_CHANNEL_PREFIXCredentialProviderExtension
+- _WBS_LOG_CHANNEL_PREFIXCredentials
+- _WBS_LOG_CHANNEL_PREFIXPasswordSharing
+- __147+[SFSafariCredentialStore _getAllowedActionForAppCredentialsWithAppID:websiteURL:user:password:shouldAnalyzeExistingCredentials:completionHandler:]_block_invoke.52
+- __151+[SFSafariCredentialStore _getApprovedSharedWebCredentialsEntriesSortedByHighestValueForAppWithAppID:maximumNumberOfEntriesToReturn:completionHandler:]_block_invoke.78
+- __151+[SFSafariCredentialStore _getApprovedSharedWebCredentialsEntriesSortedByHighestValueForAppWithAppID:maximumNumberOfEntriesToReturn:completionHandler:]_block_invoke.82
+- __153+[SFSafariCredentialStore getOneTimeCodeCredentialsForAppWithAppID:externallyVerifiedAndApprovedSharedWebCredentialDomains:websiteURL:completionHandler:]_block_invoke.193
+- __153+[SFSafariCredentialStore getOneTimeCodeCredentialsForAppWithAppID:externallyVerifiedAndApprovedSharedWebCredentialDomains:websiteURL:completionHandler:]_block_invoke_2.194
+- __153+[SFSafariCredentialStore getOneTimeCodeCredentialsForAppWithAppID:externallyVerifiedAndApprovedSharedWebCredentialDomains:websiteURL:completionHandler:]_block_invoke_3.197
+- __209+[SFSafariCredentialStore _getCredentialsForAppWithAppID:approvedAndValidSharedWebCredentialsDatabaseEntries:websiteURL:webFrameIdentifier:isEntitledWebBrowser:hasPasskeyRequest:testOptions:completionHandler:]_block_invoke.24
+- __DATA__TtC16SafariFoundation39SymbolOfNewBeginningsInSafariFoundation
+- __IVARS__TtC16SafariFoundation39SymbolOfNewBeginningsInSafariFoundation
+- __METACLASS_DATA__TtC16SafariFoundation39SymbolOfNewBeginningsInSafariFoundation
+- ___147+[SFSafariCredentialStore _getAllowedActionForAppCredentialsWithAppID:websiteURL:user:password:shouldAnalyzeExistingCredentials:completionHandler:]_block_invoke
+- ___147+[SFSafariCredentialStore _getAllowedActionForAppCredentialsWithAppID:websiteURL:user:password:shouldAnalyzeExistingCredentials:completionHandler:]_block_invoke_2
+- ___185+[SFSafariCredentialStore _fetchKeychainCredentialsIfRequiredForAppID:withSharedWebCredentialsDatabaseEntries:websiteURL:webFrameIdentifier:isEntitledWebBrowser:testOptions:completion:]_block_invoke
+- ___209+[SFSafariCredentialStore _getCredentialsForAppWithAppID:approvedAndValidSharedWebCredentialsDatabaseEntries:websiteURL:webFrameIdentifier:isEntitledWebBrowser:hasPasskeyRequest:testOptions:completionHandler:]_block_invoke
+- ___90+[SFSafariCredentialStore _getBundleIDForEnabledCredentialProvidersWithCompletionHandler:]_block_invoke
+- ___90+[SFSafariCredentialStore _getBundleIDForEnabledCredentialProvidersWithCompletionHandler:]_block_invoke_2
+- ___99+[SFSafariCredentialStore _sortCredentials:appID:usingApprovedSharedWebCredentialsDatabaseEntries:]_block_invoke
+- ___WBS_LOG_CHANNEL_PREFIXAutoFill_block_invoke
+- ___WBS_LOG_CHANNEL_PREFIXCredentialProviderExtension_block_invoke
+- ___WBS_LOG_CHANNEL_PREFIXCredentials_block_invoke
+- ___WBS_LOG_CHANNEL_PREFIXPasswordSharing_block_invoke
+- ___block_descriptor_32_e31_"NSString"16?0"NSExtension"8l
+- ___block_descriptor_56_e8_32s40s48r_e17_v16?0"NSArray"8l
+- ___block_descriptor_65_e8_32s40s48bs_e17_v16?0"NSArray"8l
+- ___block_descriptor_89_e8_32s40s48s56s64s72bs_e5_v8?0l
+- ___block_descriptor_97_e8_32s40s48s56s64s72bs80r_e17_v16?0"NSArray"8l
+- ___copy_helper_block_e8_32s40s48s56s64s72b
+- ___destroy_helper_block_e8_32s40s48s56s64s72s
+- __block_literal_global.104
+- __block_literal_global.109
+- __block_literal_global.112
+- __block_literal_global.115
+- __block_literal_global.16
+- __block_literal_global.181
+- __block_literal_global.185
+- __block_literal_global.187
+- __block_literal_global.189
+- __block_literal_global.19
+- __block_literal_global.196
+- __block_literal_global.199
+- __block_literal_global.200
+- __block_literal_global.23
+- __block_literal_global.27
+- __block_literal_global.73
+- __block_literal_global.81
+- _objc_msgSend$_appIsEntitledWebBrowser:
+- _objc_msgSend$_approvedAndValidSharedWebCredentialsDatabaseEntriesForAppWithAppID:completionHandler:
+- _objc_msgSend$_credentialsForAppID:matchingSharedWebCredentialsDatabaseEntries:websiteURL:savedAccounts:
+- _objc_msgSend$_exportPasskeyCredential
+- _objc_msgSend$_fetchKeychainCredentialsIfRequiredForAppID:withSharedWebCredentialsDatabaseEntries:websiteURL:webFrameIdentifier:isEntitledWebBrowser:testOptions:completion:
+- _objc_msgSend$_getAllowedActionForAppCredentialsWithAppID:websiteURL:user:password:shouldAnalyzeExistingCredentials:completionHandler:
+- _objc_msgSend$_getBundleIDForEnabledCredentialProvidersWithCompletionHandler:
+- _objc_msgSend$_getCredentialsForAppWithAppID:approvedAndValidSharedWebCredentialsDatabaseEntries:websiteURL:webFrameIdentifier:isEntitledWebBrowser:hasPasskeyRequest:testOptions:completionHandler:
+- _objc_msgSend$_sortCredentials:appID:usingApprovedSharedWebCredentialsDatabaseEntries:
+- _objc_msgSend$getPasskeysForRunningAssertionWithApplicationIdentifier:withCompletionHandler:
+- _objc_msgSend$initWithEnabledState:supportsIncrementalUpdates:localizedDisplayName:credentialIdentityStoreIdentifier:providerBundleID:
+- _objc_msgSend$initWithRowIdentifier:serviceIdentifier:serviceIdentifierType:externalRecordIdentifier:user:rank:
+- _objc_msgSend$initWithRowIdentifier:serviceIdentifier:serviceIdentifierType:externalRecordIdentifier:user:rank:owningExtensionState:
+- _objc_msgSend$processInfo
+- _objc_msgSend$safari_isInRecoverySystem
+- _os_log_create
+- _swift_deallocClassInstance
+- _swift_deletedMethodError
+- _symbolic SS
+- _symbolic _____ 16SafariFoundation023SymbolOfNewBeginningsInaB0C
+
+```

@@ -1,0 +1,992 @@
+## PhotoLibraryServicesCore
+
+> `/System/Library/PrivateFrameworks/PhotoLibraryServicesCore.framework/Versions/A/PhotoLibraryServicesCore`
+
+```diff
+
+-801.43.240.0.0
+-  __TEXT.__text: 0xd29fc
++811.0.106.0.0
++  __TEXT.__text: 0xd3750
+   __TEXT.__auth_stubs: 0x1a10
+-  __TEXT.__objc_methlist: 0x7f14
++  __TEXT.__objc_methlist: 0x7fbc
+   __TEXT.__const: 0x2324
+-  __TEXT.__cstring: 0x13e18
++  __TEXT.__cstring: 0x1407a
+   __TEXT.__dlopen_cstrs: 0xe1
+-  __TEXT.__gcc_except_tab: 0x72c4
+-  __TEXT.__oslogstring: 0xa37b
++  __TEXT.__gcc_except_tab: 0x7378
++  __TEXT.__oslogstring: 0xa414
+   __TEXT.__ustring: 0x4
+-  __TEXT.__unwind_info: 0x2f30
++  __TEXT.__unwind_info: 0x2f60
+   __TEXT.__objc_classname: 0x10df
+-  __TEXT.__objc_methname: 0x15f17
+-  __TEXT.__objc_methtype: 0x4a36
+-  __TEXT.__objc_stubs: 0xc260
++  __TEXT.__objc_methname: 0x160bc
++  __TEXT.__objc_methtype: 0x4adf
++  __TEXT.__objc_stubs: 0xc2e0
+   __DATA_CONST.__got: 0x9f8
+-  __DATA_CONST.__const: 0x2128
++  __DATA_CONST.__const: 0x2190
+   __DATA_CONST.__objc_classlist: 0x400
+   __DATA_CONST.__objc_catlist: 0x10
+   __DATA_CONST.__objc_protolist: 0x158
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x4d48
++  __DATA_CONST.__objc_selrefs: 0x4d88
+   __DATA_CONST.__objc_protorefs: 0xc0
+   __DATA_CONST.__objc_superrefs: 0x258
+-  __DATA_CONST.__objc_arraydata: 0x408
++  __DATA_CONST.__objc_arraydata: 0x420
+   __AUTH_CONST.__auth_got: 0xd18
+   __AUTH_CONST.__auth_ptr: 0x8
+-  __AUTH_CONST.__const: 0x4ec0
+-  __AUTH_CONST.__cfstring: 0x109a0
+-  __AUTH_CONST.__objc_const: 0xa9e8
++  __AUTH_CONST.__const: 0x4f40
++  __AUTH_CONST.__cfstring: 0x10c00
++  __AUTH_CONST.__objc_const: 0xaa10
+   __AUTH_CONST.__objc_intobj: 0x948
+   __AUTH_CONST.__objc_dictobj: 0x50
+-  __AUTH_CONST.__objc_arrayobj: 0x240
+-  __AUTH.__objc_data: 0x2a8
++  __AUTH_CONST.__objc_arrayobj: 0x258
++  __AUTH.__objc_data: 0x280
+   __DATA.__objc_ivar: 0x674
+   __DATA.__data: 0x1080
+   __DATA.__bss: 0x6e0
+-  __DATA_DIRTY.__objc_data: 0x2558
++  __DATA_DIRTY.__objc_data: 0x2580
+   __DATA_DIRTY.__data: 0x8
+   __DATA_DIRTY.__bss: 0x930
+   - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libperfcheck.dylib
+   - /usr/lib/libsqlite3.dylib
+-  UUID: F767F51F-0FB5-3CE1-9975-ED5DCA79BDF4
+-  Functions: 3822
+-  Symbols:   9753
++  UUID: 637994A4-D362-33E4-A016-742309BB5A83
++  Functions: 3836
++  Symbols:   9790
+   CStrings:  0
+ 
+Symbols:
++ -[PLAssetsdCloudInternalClient getCPLConfigurationValueForKey:completionHandler:]
++ -[PLAssetsdDebugClient backgroundAssetResourceNetworkStatusForBundleID:withLevel:]
++ -[PLAssetsdDebugClient insertBackgroundResourceJobConfigurationWithBundleIdentifier:state:error:]
++ -[PLAssetsdDebugClient verifyAssetResourceJobConsistency]
++ -[PLPhotoLibraryPathManagerCore cloudRestoreBackgroundCompletePath]
++ -[PLPhotoLibraryPathManagerCore cloudRestoreInfoDirectoryPath]
++ -[PLPhotoLibraryPathManagerCore purgeableSubdirectoriesWithType:createIfNeeded:error:]
++ -[PLPhotoLibraryPathManagerCore purgeableSubdirectoryNamesWithType:]
++ -[PLPhotoLibraryPathManagerUBF cloudRestoreBackgroundCompletePath]
++ -[PLPhotoLibraryPathManagerUBF cloudRestoreInfoDirectoryPath]
++ -[PLPhotoLibraryPathManagerUBF purgeableSubdirectoryNamesWithType:]
++ GCC_except_table1000
++ GCC_except_table1003
++ GCC_except_table1006
++ GCC_except_table1009
++ GCC_except_table1012
++ GCC_except_table1017
++ GCC_except_table1020
++ GCC_except_table1022
++ GCC_except_table1030
++ GCC_except_table1033
++ GCC_except_table1036
++ GCC_except_table1039
++ GCC_except_table1053
++ GCC_except_table1057
++ GCC_except_table1061
++ GCC_except_table1064
++ GCC_except_table1067
++ GCC_except_table1070
++ GCC_except_table1073
++ GCC_except_table1076
++ GCC_except_table1078
++ GCC_except_table1080
++ GCC_except_table1144
++ GCC_except_table1180
++ GCC_except_table1474
++ GCC_except_table1599
++ GCC_except_table1632
++ GCC_except_table1639
++ GCC_except_table1675
++ GCC_except_table1690
++ GCC_except_table1716
++ GCC_except_table1742
++ GCC_except_table1745
++ GCC_except_table1748
++ GCC_except_table1750
++ GCC_except_table1758
++ GCC_except_table176
++ GCC_except_table1761
++ GCC_except_table1764
++ GCC_except_table1787
++ GCC_except_table1790
++ GCC_except_table1793
++ GCC_except_table1797
++ GCC_except_table180
++ GCC_except_table1807
++ GCC_except_table1810
++ GCC_except_table1813
++ GCC_except_table1818
++ GCC_except_table1821
++ GCC_except_table1824
++ GCC_except_table1834
++ GCC_except_table1842
++ GCC_except_table1850
++ GCC_except_table1944
++ GCC_except_table1963
++ GCC_except_table2114
++ GCC_except_table215
++ GCC_except_table2164
++ GCC_except_table2169
++ GCC_except_table2170
++ GCC_except_table2172
++ GCC_except_table2175
++ GCC_except_table218
++ GCC_except_table219
++ GCC_except_table220
++ GCC_except_table221
++ GCC_except_table222
++ GCC_except_table223
++ GCC_except_table224
++ GCC_except_table2310
++ GCC_except_table2385
++ GCC_except_table2425
++ GCC_except_table2457
++ GCC_except_table2462
++ GCC_except_table2465
++ GCC_except_table2468
++ GCC_except_table2473
++ GCC_except_table2476
++ GCC_except_table2479
++ GCC_except_table2482
++ GCC_except_table2485
++ GCC_except_table2488
++ GCC_except_table2491
++ GCC_except_table2494
++ GCC_except_table251
++ GCC_except_table2518
++ GCC_except_table2556
++ GCC_except_table2559
++ GCC_except_table2564
++ GCC_except_table257
++ GCC_except_table2570
++ GCC_except_table2573
++ GCC_except_table2577
++ GCC_except_table2581
++ GCC_except_table2585
++ GCC_except_table2590
++ GCC_except_table2594
++ GCC_except_table2598
++ GCC_except_table260
++ GCC_except_table2602
++ GCC_except_table2606
++ GCC_except_table2610
++ GCC_except_table2614
++ GCC_except_table2618
++ GCC_except_table262
++ GCC_except_table2622
++ GCC_except_table2626
++ GCC_except_table2629
++ GCC_except_table2633
++ GCC_except_table2637
++ GCC_except_table264
++ GCC_except_table2641
++ GCC_except_table2645
++ GCC_except_table2649
++ GCC_except_table2653
++ GCC_except_table2657
++ GCC_except_table2661
++ GCC_except_table2670
++ GCC_except_table2675
++ GCC_except_table2683
++ GCC_except_table2686
++ GCC_except_table2688
++ GCC_except_table2691
++ GCC_except_table2694
++ GCC_except_table2697
++ GCC_except_table2700
++ GCC_except_table2703
++ GCC_except_table2706
++ GCC_except_table2709
++ GCC_except_table2712
++ GCC_except_table2715
++ GCC_except_table2718
++ GCC_except_table2721
++ GCC_except_table2724
++ GCC_except_table2727
++ GCC_except_table2729
++ GCC_except_table275
++ GCC_except_table278
++ GCC_except_table283
++ GCC_except_table2846
++ GCC_except_table2849
++ GCC_except_table286
++ GCC_except_table2905
++ GCC_except_table291
++ GCC_except_table294
++ GCC_except_table2959
++ GCC_except_table2971
++ GCC_except_table2973
++ GCC_except_table2977
++ GCC_except_table2979
++ GCC_except_table2997
++ GCC_except_table3006
++ GCC_except_table3010
++ GCC_except_table306
++ GCC_except_table314
++ GCC_except_table3158
++ GCC_except_table3160
++ GCC_except_table3162
++ GCC_except_table3166
++ GCC_except_table3171
++ GCC_except_table3174
++ GCC_except_table3177
++ GCC_except_table3180
++ GCC_except_table3183
++ GCC_except_table322
++ GCC_except_table325
++ GCC_except_table3264
++ GCC_except_table328
++ GCC_except_table331
++ GCC_except_table334
++ GCC_except_table3434
++ GCC_except_table3444
++ GCC_except_table3449
++ GCC_except_table3453
++ GCC_except_table3460
++ GCC_except_table3513
++ GCC_except_table3516
++ GCC_except_table3529
++ GCC_except_table3533
++ GCC_except_table3537
++ GCC_except_table3541
++ GCC_except_table3545
++ GCC_except_table3569
++ GCC_except_table3578
++ GCC_except_table3591
++ GCC_except_table3609
++ GCC_except_table3617
++ GCC_except_table3619
++ GCC_except_table3624
++ GCC_except_table3634
++ GCC_except_table3639
++ GCC_except_table3642
++ GCC_except_table3645
++ GCC_except_table3658
++ GCC_except_table3663
++ GCC_except_table3666
++ GCC_except_table3670
++ GCC_except_table3673
++ GCC_except_table3679
++ GCC_except_table3682
++ GCC_except_table3686
++ GCC_except_table3690
++ GCC_except_table3703
++ GCC_except_table3706
++ GCC_except_table3749
++ GCC_except_table3766
++ GCC_except_table3767
++ GCC_except_table3768
++ GCC_except_table3770
++ GCC_except_table3774
++ GCC_except_table3775
++ GCC_except_table3777
++ GCC_except_table3786
++ GCC_except_table3799
++ GCC_except_table3804
++ GCC_except_table3811
++ GCC_except_table3816
++ GCC_except_table390
++ GCC_except_table391
++ GCC_except_table411
++ GCC_except_table417
++ GCC_except_table424
++ GCC_except_table437
++ GCC_except_table491
++ GCC_except_table494
++ GCC_except_table506
++ GCC_except_table511
++ GCC_except_table524
++ GCC_except_table528
++ GCC_except_table535
++ GCC_except_table539
++ GCC_except_table545
++ GCC_except_table548
++ GCC_except_table554
++ GCC_except_table558
++ GCC_except_table569
++ GCC_except_table627
++ GCC_except_table687
++ GCC_except_table726
++ GCC_except_table729
++ GCC_except_table732
++ GCC_except_table738
++ GCC_except_table742
++ GCC_except_table745
++ GCC_except_table748
++ GCC_except_table751
++ GCC_except_table752
++ GCC_except_table914
++ GCC_except_table917
++ GCC_except_table920
++ GCC_except_table923
++ GCC_except_table926
++ GCC_except_table929
++ GCC_except_table932
++ GCC_except_table935
++ GCC_except_table938
++ GCC_except_table944
++ GCC_except_table947
++ GCC_except_table972
++ GCC_except_table976
++ GCC_except_table979
++ GCC_except_table982
++ GCC_except_table985
++ GCC_except_table988
++ GCC_except_table997
++ PL_gKTXFileIdentifier.11697
++ _OBJC_$_PROP_LIST_PLPhotoLibraryPathManagerCore.648
++ _PLCoreAnalyticsAddedToLibraryToProcessingDurationKey
++ _PLCoreAnalyticsBackgroundResourceUploadEvent
++ _PLCoreAnalyticsBackgroundResourceUploadEventBundleIdentifiersKey
++ _PLCoreAnalyticsBackgroundResourceUploadEventCPLEnabledKey
++ _PLCoreAnalyticsBackgroundResourceUploadEventTotalAssetCountKey
++ _PLCoreAnalyticsBackgroundResourceUploadTotalConfigurationAttemptCountKey
++ _PLCoreAnalyticsBackgroundResourceUploadTotalEventConfigurationEnabledCountKey
++ _PLCoreAnalyticsBackgroundResourceUploadTotalJobCancelledCountCountKey
++ _PLCoreAnalyticsBackgroundResourceUploadTotalJobCompletedCountKey
++ _PLCoreAnalyticsBackgroundResourceUploadTotalJobCountCountKey
++ _PLCoreAnalyticsBackgroundResourceUploadTotalJobFailedCountCountKey
++ _PLCoreAnalyticsDeferredMediadProcessingClientBundleIdentifier
++ _PLCoreAnalyticsProcessingDurationKey
++ _PLDeviceSupportsEnhancedVisualSearch
++ _PLiOSPlatformLibraryServicesOperationNameVerifyBackgroundUploadJobConsistency
++ __57-[PLAssetsdDebugClient verifyAssetResourceJobConsistency]_block_invoke.205
++ __70-[PLAssetsdLibraryInternalClient signalAvailabilityWithChanges:error:]_block_invoke.124
++ __81-[PLAssetsdCloudInternalClient getCPLConfigurationValueForKey:completionHandler:]_block_invoke.168
++ __82-[PLAssetsdDebugClient backgroundAssetResourceNetworkStatusForBundleID:withLevel:]_block_invoke.202
++ __97-[PLAssetsdDebugClient insertBackgroundResourceJobConfigurationWithBundleIdentifier:state:error:]_block_invoke.210
++ __Block_byref_object_copy_.11219
++ __Block_byref_object_copy_.11765
++ __Block_byref_object_copy_.11924
++ __Block_byref_object_copy_.11980
++ __Block_byref_object_copy_.12027
++ __Block_byref_object_copy_.12080
++ __Block_byref_object_copy_.12312
++ __Block_byref_object_copy_.13005
++ __Block_byref_object_copy_.13057
++ __Block_byref_object_copy_.1568
++ __Block_byref_object_copy_.1682
++ __Block_byref_object_copy_.2268
++ __Block_byref_object_copy_.3294
++ __Block_byref_object_copy_.3488
++ __Block_byref_object_copy_.3647
++ __Block_byref_object_copy_.3853
++ __Block_byref_object_copy_.4970
++ __Block_byref_object_copy_.5544
++ __Block_byref_object_copy_.5792
++ __Block_byref_object_copy_.6124
++ __Block_byref_object_copy_.6452
++ __Block_byref_object_copy_.6636
++ __Block_byref_object_copy_.7181
++ __Block_byref_object_copy_.8168
++ __Block_byref_object_copy_.9198
++ __Block_byref_object_copy_.996
++ __Block_byref_object_dispose_.11220
++ __Block_byref_object_dispose_.11766
++ __Block_byref_object_dispose_.11925
++ __Block_byref_object_dispose_.11981
++ __Block_byref_object_dispose_.12028
++ __Block_byref_object_dispose_.12081
++ __Block_byref_object_dispose_.12313
++ __Block_byref_object_dispose_.13006
++ __Block_byref_object_dispose_.13058
++ __Block_byref_object_dispose_.1569
++ __Block_byref_object_dispose_.1683
++ __Block_byref_object_dispose_.2269
++ __Block_byref_object_dispose_.3295
++ __Block_byref_object_dispose_.3489
++ __Block_byref_object_dispose_.3648
++ __Block_byref_object_dispose_.3854
++ __Block_byref_object_dispose_.4971
++ __Block_byref_object_dispose_.5545
++ __Block_byref_object_dispose_.5793
++ __Block_byref_object_dispose_.6125
++ __Block_byref_object_dispose_.6453
++ __Block_byref_object_dispose_.6637
++ __Block_byref_object_dispose_.7182
++ __Block_byref_object_dispose_.8169
++ __Block_byref_object_dispose_.9199
++ __Block_byref_object_dispose_.997
++ ___57-[PLAssetsdDebugClient verifyAssetResourceJobConsistency]_block_invoke
++ ___81-[PLAssetsdCloudInternalClient getCPLConfigurationValueForKey:completionHandler:]_block_invoke
++ ___82-[PLAssetsdDebugClient backgroundAssetResourceNetworkStatusForBundleID:withLevel:]_block_invoke
++ ___97-[PLAssetsdDebugClient insertBackgroundResourceJobConfigurationWithBundleIdentifier:state:error:]_block_invoke
++ __block_literal_global.107.3673
++ __block_literal_global.109.3669
++ __block_literal_global.10916
++ __block_literal_global.1097
++ __block_literal_global.1113
++ __block_literal_global.112.3663
++ __block_literal_global.11225
++ __block_literal_global.114.2661
++ __block_literal_global.11463
++ __block_literal_global.11563
++ __block_literal_global.11677
++ __block_literal_global.12082
++ __block_literal_global.12291
++ __block_literal_global.123.2666
++ __block_literal_global.126.2669
++ __block_literal_global.1264
++ __block_literal_global.12679
++ __block_literal_global.1279
++ __block_literal_global.129.2672
++ __block_literal_global.132.2675
++ __block_literal_global.132.4034
++ __block_literal_global.135.2680
++ __block_literal_global.138.2683
++ __block_literal_global.141.2686
++ __block_literal_global.1450
++ __block_literal_global.147.2690
++ __block_literal_global.150.6147
++ __block_literal_global.156.4057
++ __block_literal_global.171.4063
++ __block_literal_global.1734
++ __block_literal_global.178.6126
++ __block_literal_global.180.2703
++ __block_literal_global.181.6119
++ __block_literal_global.183.2706
++ __block_literal_global.183.4071
++ __block_literal_global.186.2709
++ __block_literal_global.189.2712
++ __block_literal_global.189.6531
++ __block_literal_global.192.2272
++ __block_literal_global.192.2715
++ __block_literal_global.195.2718
++ __block_literal_global.195.6532
++ __block_literal_global.198.2721
++ __block_literal_global.2.6319
++ __block_literal_global.201.2724
++ __block_literal_global.204.2727
++ __block_literal_global.207.2730
++ __block_literal_global.209
++ __block_literal_global.216.4090
++ __block_literal_global.219.4094
++ __block_literal_global.2353
++ __block_literal_global.2372
++ __block_literal_global.24.2607
++ __block_literal_global.240.4109
++ __block_literal_global.2593
++ __block_literal_global.261.4117
++ __block_literal_global.27.6284
++ __block_literal_global.275
++ __block_literal_global.293
++ __block_literal_global.30.2613
++ __block_literal_global.309.2767
++ __block_literal_global.31.9169
++ __block_literal_global.33.6279
++ __block_literal_global.33.9161
++ __block_literal_global.3315
++ __block_literal_global.3422
++ __block_literal_global.3504
++ __block_literal_global.3560
++ __block_literal_global.36.6274
++ __block_literal_global.369.5141
++ __block_literal_global.3784
++ __block_literal_global.381.2792
++ __block_literal_global.39.2618
++ __block_literal_global.39.6268
++ __block_literal_global.4027
++ __block_literal_global.4263
++ __block_literal_global.44.662
++ __block_literal_global.46.663
++ __block_literal_global.48.2623
++ __block_literal_global.48.6258
++ __block_literal_global.5136
++ __block_literal_global.54.2626
++ __block_literal_global.56.7915
++ __block_literal_global.57.2629
++ __block_literal_global.5737
++ __block_literal_global.5784
++ __block_literal_global.6.1085
++ __block_literal_global.6.2597
++ __block_literal_global.6.6694
++ __block_literal_global.61.2298
++ __block_literal_global.615
++ __block_literal_global.6330
++ __block_literal_global.6447
++ __block_literal_global.65.12677
++ __block_literal_global.6566
++ __block_literal_global.66.2635
++ __block_literal_global.6704
++ __block_literal_global.675
++ __block_literal_global.6793
++ __block_literal_global.7188
++ __block_literal_global.72.2637
++ __block_literal_global.747
++ __block_literal_global.75.2639
++ __block_literal_global.78.2642
++ __block_literal_global.7953
++ __block_literal_global.81.2645
++ __block_literal_global.8187
++ __block_literal_global.87.2648
++ __block_literal_global.8811
++ __block_literal_global.9.6695
++ __block_literal_global.9123
++ __block_literal_global.9200
++ __block_literal_global.9834
++ _objc_msgSend$backgroundAssetResourceNetworkStatusForBundleID:withLevel:reply:
++ _objc_msgSend$cloudRestoreInfoDirectoryPath
++ _objc_msgSend$getCPLConfigurationValueForKey:reply:
++ _objc_msgSend$insertBackgroundResourceJobConfigurationWithBundleIdentifier:state:reply:
++ _objc_msgSend$purgeableSubdirectoryNamesWithType:
++ _objc_msgSend$verifyAssetResourceJobConsistencyWithReply:
++ sharedInstance.onceToken.9122
+- -[PLAssetsdCloudInternalClient getCPLConfigrationValueForKey:completionHandler:]
+- -[PLAssetsdLibraryInternalClient signalAvailabilityStateDidChangeWithError:]
+- GCC_except_table1001
+- GCC_except_table1004
+- GCC_except_table1007
+- GCC_except_table1010
+- GCC_except_table1013
+- GCC_except_table1015
+- GCC_except_table1018
+- GCC_except_table1021
+- GCC_except_table1031
+- GCC_except_table1035
+- GCC_except_table1038
+- GCC_except_table1052
+- GCC_except_table1054
+- GCC_except_table1084
+- GCC_except_table1086
+- GCC_except_table1132
+- GCC_except_table1168
+- GCC_except_table1462
+- GCC_except_table1587
+- GCC_except_table1620
+- GCC_except_table1627
+- GCC_except_table1663
+- GCC_except_table1678
+- GCC_except_table1704
+- GCC_except_table1709
+- GCC_except_table1712
+- GCC_except_table1715
+- GCC_except_table1718
+- GCC_except_table1741
+- GCC_except_table1743
+- GCC_except_table1746
+- GCC_except_table1749
+- GCC_except_table1757
+- GCC_except_table1760
+- GCC_except_table1763
+- GCC_except_table1788
+- GCC_except_table1792
+- GCC_except_table1795
+- GCC_except_table1798
+- GCC_except_table1806
+- GCC_except_table1809
+- GCC_except_table1812
+- GCC_except_table1825
+- GCC_except_table1833
+- GCC_except_table1841
+- GCC_except_table1935
+- GCC_except_table195
+- GCC_except_table1954
+- GCC_except_table198
+- GCC_except_table199
+- GCC_except_table200
+- GCC_except_table201
+- GCC_except_table202
+- GCC_except_table203
+- GCC_except_table204
+- GCC_except_table2104
+- GCC_except_table2154
+- GCC_except_table2159
+- GCC_except_table2160
+- GCC_except_table2162
+- GCC_except_table2165
+- GCC_except_table2300
+- GCC_except_table231
+- GCC_except_table2375
+- GCC_except_table240
+- GCC_except_table2415
+- GCC_except_table243
+- GCC_except_table2447
+- GCC_except_table245
+- GCC_except_table2452
+- GCC_except_table2455
+- GCC_except_table2458
+- GCC_except_table2463
+- GCC_except_table2466
+- GCC_except_table2469
+- GCC_except_table247
+- GCC_except_table2472
+- GCC_except_table2475
+- GCC_except_table2478
+- GCC_except_table2481
+- GCC_except_table2484
+- GCC_except_table2508
+- GCC_except_table252
+- GCC_except_table2546
+- GCC_except_table2549
+- GCC_except_table2554
+- GCC_except_table2557
+- GCC_except_table2560
+- GCC_except_table2563
+- GCC_except_table2571
+- GCC_except_table2575
+- GCC_except_table2578
+- GCC_except_table258
+- GCC_except_table2580
+- GCC_except_table2584
+- GCC_except_table2592
+- GCC_except_table2596
+- GCC_except_table2600
+- GCC_except_table2604
+- GCC_except_table2608
+- GCC_except_table261
+- GCC_except_table2612
+- GCC_except_table2616
+- GCC_except_table2619
+- GCC_except_table2623
+- GCC_except_table2627
+- GCC_except_table2631
+- GCC_except_table2635
+- GCC_except_table2639
+- GCC_except_table2643
+- GCC_except_table2647
+- GCC_except_table2651
+- GCC_except_table2655
+- GCC_except_table2658
+- GCC_except_table266
+- GCC_except_table2660
+- GCC_except_table2663
+- GCC_except_table2666
+- GCC_except_table2671
+- GCC_except_table2684
+- GCC_except_table2687
+- GCC_except_table2690
+- GCC_except_table2693
+- GCC_except_table2696
+- GCC_except_table2699
+- GCC_except_table2702
+- GCC_except_table2705
+- GCC_except_table2708
+- GCC_except_table2711
+- GCC_except_table2714
+- GCC_except_table2717
+- GCC_except_table2719
+- GCC_except_table274
+- GCC_except_table277
+- GCC_except_table280
+- GCC_except_table2836
+- GCC_except_table2839
+- GCC_except_table289
+- GCC_except_table2895
+- GCC_except_table2949
+- GCC_except_table2961
+- GCC_except_table2963
+- GCC_except_table2967
+- GCC_except_table2969
+- GCC_except_table2987
+- GCC_except_table2996
+- GCC_except_table3000
+- GCC_except_table305
+- GCC_except_table308
+- GCC_except_table311
+- GCC_except_table3148
+- GCC_except_table3150
+- GCC_except_table3152
+- GCC_except_table3156
+- GCC_except_table316
+- GCC_except_table3161
+- GCC_except_table3164
+- GCC_except_table3167
+- GCC_except_table3170
+- GCC_except_table3173
+- GCC_except_table319
+- GCC_except_table3254
+- GCC_except_table3420
+- GCC_except_table3430
+- GCC_except_table3435
+- GCC_except_table3439
+- GCC_except_table3446
+- GCC_except_table3499
+- GCC_except_table3502
+- GCC_except_table3509
+- GCC_except_table3515
+- GCC_except_table3519
+- GCC_except_table3527
+- GCC_except_table3531
+- GCC_except_table3550
+- GCC_except_table3555
+- GCC_except_table3577
+- GCC_except_table3595
+- GCC_except_table3603
+- GCC_except_table3605
+- GCC_except_table3610
+- GCC_except_table3614
+- GCC_except_table3620
+- GCC_except_table3625
+- GCC_except_table3631
+- GCC_except_table3635
+- GCC_except_table3638
+- GCC_except_table3644
+- GCC_except_table3656
+- GCC_except_table3659
+- GCC_except_table3662
+- GCC_except_table3665
+- GCC_except_table3668
+- GCC_except_table3672
+- GCC_except_table3689
+- GCC_except_table3692
+- GCC_except_table3735
+- GCC_except_table375
+- GCC_except_table3752
+- GCC_except_table3753
+- GCC_except_table3754
+- GCC_except_table3756
+- GCC_except_table3758
+- GCC_except_table376
+- GCC_except_table3760
+- GCC_except_table3761
+- GCC_except_table3763
+- GCC_except_table3785
+- GCC_except_table3790
+- GCC_except_table3797
+- GCC_except_table3802
+- GCC_except_table397
+- GCC_except_table403
+- GCC_except_table410
+- GCC_except_table423
+- GCC_except_table472
+- GCC_except_table477
+- GCC_except_table480
+- GCC_except_table483
+- GCC_except_table489
+- GCC_except_table492
+- GCC_except_table510
+- GCC_except_table521
+- GCC_except_table525
+- GCC_except_table534
+- GCC_except_table540
+- GCC_except_table544
+- GCC_except_table555
+- GCC_except_table611
+- GCC_except_table670
+- GCC_except_table704
+- GCC_except_table709
+- GCC_except_table712
+- GCC_except_table715
+- GCC_except_table725
+- GCC_except_table728
+- GCC_except_table731
+- GCC_except_table734
+- GCC_except_table735
+- GCC_except_table892
+- GCC_except_table897
+- GCC_except_table900
+- GCC_except_table903
+- GCC_except_table906
+- GCC_except_table912
+- GCC_except_table918
+- GCC_except_table921
+- GCC_except_table924
+- GCC_except_table927
+- GCC_except_table930
+- GCC_except_table933
+- GCC_except_table936
+- GCC_except_table939
+- GCC_except_table942
+- GCC_except_table946
+- GCC_except_table971
+- GCC_except_table974
+- GCC_except_table977
+- GCC_except_table980
+- GCC_except_table983
+- GCC_except_table986
+- GCC_except_table996
+- GCC_except_table998
+- PL_gKTXFileIdentifier.11593
+- _OBJC_$_PROP_LIST_PLPhotoLibraryPathManagerCore.642
+- _PLCoreAnalyticsDeferredMediadProcessingDurationKey
+- __70-[PLAssetsdLibraryInternalClient signalAvailabilityWithChanges:error:]_block_invoke.125
+- __76-[PLAssetsdLibraryInternalClient signalAvailabilityStateDidChangeWithError:]_block_invoke.124
+- __80-[PLAssetsdCloudInternalClient getCPLConfigrationValueForKey:completionHandler:]_block_invoke.168
+- __Block_byref_object_copy_.11115
+- __Block_byref_object_copy_.11661
+- __Block_byref_object_copy_.11820
+- __Block_byref_object_copy_.11876
+- __Block_byref_object_copy_.11923
+- __Block_byref_object_copy_.11976
+- __Block_byref_object_copy_.12207
+- __Block_byref_object_copy_.12899
+- __Block_byref_object_copy_.12951
+- __Block_byref_object_copy_.1461
+- __Block_byref_object_copy_.1575
+- __Block_byref_object_copy_.2146
+- __Block_byref_object_copy_.3227
+- __Block_byref_object_copy_.3421
+- __Block_byref_object_copy_.3582
+- __Block_byref_object_copy_.3787
+- __Block_byref_object_copy_.4908
+- __Block_byref_object_copy_.5484
+- __Block_byref_object_copy_.5729
+- __Block_byref_object_copy_.6059
+- __Block_byref_object_copy_.6376
+- __Block_byref_object_copy_.6562
+- __Block_byref_object_copy_.7107
+- __Block_byref_object_copy_.8062
+- __Block_byref_object_copy_.9096
+- __Block_byref_object_copy_.911
+- __Block_byref_object_dispose_.11116
+- __Block_byref_object_dispose_.11662
+- __Block_byref_object_dispose_.11821
+- __Block_byref_object_dispose_.11877
+- __Block_byref_object_dispose_.11924
+- __Block_byref_object_dispose_.11977
+- __Block_byref_object_dispose_.12208
+- __Block_byref_object_dispose_.12900
+- __Block_byref_object_dispose_.12952
+- __Block_byref_object_dispose_.1462
+- __Block_byref_object_dispose_.1576
+- __Block_byref_object_dispose_.2147
+- __Block_byref_object_dispose_.3228
+- __Block_byref_object_dispose_.3422
+- __Block_byref_object_dispose_.3583
+- __Block_byref_object_dispose_.3788
+- __Block_byref_object_dispose_.4909
+- __Block_byref_object_dispose_.5485
+- __Block_byref_object_dispose_.5730
+- __Block_byref_object_dispose_.6060
+- __Block_byref_object_dispose_.6377
+- __Block_byref_object_dispose_.6563
+- __Block_byref_object_dispose_.7108
+- __Block_byref_object_dispose_.8063
+- __Block_byref_object_dispose_.9097
+- __Block_byref_object_dispose_.912
+- ___76-[PLAssetsdLibraryInternalClient signalAvailabilityStateDidChangeWithError:]_block_invoke
+- ___80-[PLAssetsdCloudInternalClient getCPLConfigrationValueForKey:completionHandler:]_block_invoke
+- __block_literal_global.1012
+- __block_literal_global.1028
+- __block_literal_global.107.3609
+- __block_literal_global.10818
+- __block_literal_global.109.3605
+- __block_literal_global.11121
+- __block_literal_global.112.3599
+- __block_literal_global.11359
+- __block_literal_global.114.2597
+- __block_literal_global.11459
+- __block_literal_global.11573
+- __block_literal_global.1179
+- __block_literal_global.1194
+- __block_literal_global.11978
+- __block_literal_global.12186
+- __block_literal_global.123.2602
+- __block_literal_global.12573
+- __block_literal_global.126.2605
+- __block_literal_global.129.2608
+- __block_literal_global.132.2611
+- __block_literal_global.132.3972
+- __block_literal_global.1343
+- __block_literal_global.135.2616
+- __block_literal_global.138.2619
+- __block_literal_global.141.2622
+- __block_literal_global.147.2626
+- __block_literal_global.150.6075
+- __block_literal_global.156.3995
+- __block_literal_global.1627
+- __block_literal_global.171.4005
+- __block_literal_global.178.6061
+- __block_literal_global.180.2639
+- __block_literal_global.181.6054
+- __block_literal_global.183.2642
+- __block_literal_global.183.4013
+- __block_literal_global.185
+- __block_literal_global.186.2645
+- __block_literal_global.189.2648
+- __block_literal_global.189.6457
+- __block_literal_global.192.2651
+- __block_literal_global.195.2654
+- __block_literal_global.195.6458
+- __block_literal_global.198.2657
+- __block_literal_global.2.6247
+- __block_literal_global.214
+- __block_literal_global.216.4032
+- __block_literal_global.219.4036
+- __block_literal_global.2229
+- __block_literal_global.2248
+- __block_literal_global.24.2543
+- __block_literal_global.240.4042
+- __block_literal_global.244
+- __block_literal_global.2529
+- __block_literal_global.261.4050
+- __block_literal_global.27.6212
+- __block_literal_global.292
+- __block_literal_global.30.2549
+- __block_literal_global.31.9067
+- __block_literal_global.311
+- __block_literal_global.3248
+- __block_literal_global.33.6207
+- __block_literal_global.33.9059
+- __block_literal_global.3355
+- __block_literal_global.3437
+- __block_literal_global.3493
+- __block_literal_global.36.6202
+- __block_literal_global.369.5081
+- __block_literal_global.3718
+- __block_literal_global.39.2554
+- __block_literal_global.39.6196
+- __block_literal_global.3965
+- __block_literal_global.4203
+- __block_literal_global.44.581
+- __block_literal_global.46.582
+- __block_literal_global.48.2559
+- __block_literal_global.48.6186
+- __block_literal_global.5076
+- __block_literal_global.54.2562
+- __block_literal_global.56.7823
+- __block_literal_global.5674
+- __block_literal_global.57.2565
+- __block_literal_global.5721
+- __block_literal_global.592
+- __block_literal_global.6.1000
+- __block_literal_global.6.2533
+- __block_literal_global.6.6620
+- __block_literal_global.606
+- __block_literal_global.61.2174
+- __block_literal_global.6258
+- __block_literal_global.6371
+- __block_literal_global.6492
+- __block_literal_global.65.12571
+- __block_literal_global.66.2571
+- __block_literal_global.663
+- __block_literal_global.6630
+- __block_literal_global.6718
+- __block_literal_global.7114
+- __block_literal_global.72.2573
+- __block_literal_global.75.2575
+- __block_literal_global.78.2578
+- __block_literal_global.7861
+- __block_literal_global.8081
+- __block_literal_global.81.2581
+- __block_literal_global.87.2584
+- __block_literal_global.8709
+- __block_literal_global.9.6621
+- __block_literal_global.9024
+- __block_literal_global.9098
+- __block_literal_global.9731
+- _objc_msgSend$getCPLConfigrationValueForKey:reply:
+- _objc_msgSend$signalAvailabilityStateDidChangeWithReply:
+- sharedInstance.onceToken.9023
+
+```

@@ -1,0 +1,148 @@
+## com.apple.SharePlay.NearbyInvitationsService
+
+> `/System/Library/PrivateFrameworks/NearbySessions.framework/XPCServices/com.apple.SharePlay.NearbyInvitationsService.xpc/Contents/MacOS/com.apple.SharePlay.NearbyInvitationsService`
+
+```diff
+
+-267.100.2.0.0
+-  __TEXT.__text: 0x1fe78
++267.200.31.0.0
++  __TEXT.__text: 0x20890
+   __TEXT.__auth_stubs: 0x8f0
+-  __TEXT.__const: 0x2162
++  __TEXT.__const: 0x2232
+   __TEXT.__swift5_entry: 0x8
+   __TEXT.__constg_swiftt: 0x5c0
+   __TEXT.__swift5_typeref: 0x54a
+
+   __TEXT.__oslogstring: 0x6f
+   __TEXT.__swift_as_entry: 0x24
+   __TEXT.__swift_as_ret: 0x28
+-  __TEXT.__unwind_info: 0xd70
+-  __TEXT.__eh_frame: 0xec0
++  __TEXT.__unwind_info: 0xd60
++  __TEXT.__eh_frame: 0xec8
+   __DATA_CONST.__auth_got: 0x478
+   __DATA_CONST.__got: 0xc8
+   __DATA_CONST.__auth_ptr: 0x290
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: EA729E94-63AD-3F40-B345-A6C9B1FCDC1C
+-  Functions: 1135
+-  Symbols:   7821
++  UUID: 50C40491-1F7E-31F3-9E2C-E17307862780
++  Functions: 1136
++  Symbols:   7876
+   CStrings:  0
+ 
+Symbols:
++ $s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV8approvedAE08ApprovalK0VvM.resume.0Tm
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/DerivedSources/
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/AssertionManager.o
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/NearbyGroup.pb.o
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/NearbyGroupHost.o
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/NearbyInvitationServiceHost.o
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/NearbyInvitationsAdvertiser.o
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/Publisher+AsyncSequence.o
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/com.apple.SharePlay.NearbyInvitationsService_vers.o
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/com_apple_SharePlay_NearbyInvitationsService.swiftmodule
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Sources/Expanse/Copresence/
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Sources/Expanse/NearbyInvitationsService/
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Sources/Expanse/NearbyInvitationsService/Group/Protobuf/
++ /AppleInternal/Library/BuildRoots/4~B_xGugBf7rPOOaWDH7VUmRGZ-VbEJNZgBY0JxHg/Library/Caches/com.apple.xbs/Sources/Expanse/NearbyInvitationsService/Protobuf/
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E12Group_MemberVSgMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E12Group_MemberVSgMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E12Group_MemberVSg_ADtMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E12Group_MemberVSg_ADtMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV06DeniedK0VSgMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV06DeniedK0VSgMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV08ApprovalK0VSgMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV08ApprovalK0VSgMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV15OneOf_OperationOSgMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV15OneOf_OperationOSgMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV15OneOf_OperationOSg_AHtMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV15OneOf_OperationOSg_AHtMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV15OneOf_OperationO_AGtMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV15OneOf_OperationO_AGtMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV06DeniedK0VSgMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV06DeniedK0VSgMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV08ApprovalK0VSgMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV08ApprovalK0VSgMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV15OneOf_OperationOSgMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV15OneOf_OperationOSgMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV15OneOf_OperationOSg_AHtMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV15OneOf_OperationOSg_AHtMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV15OneOf_OperationO_AGtMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV15OneOf_OperationO_AGtMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V10MemberLeftVSgMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V10MemberLeftVSgMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V11MemberAddedVSgMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V11MemberAddedVSgMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V11OneOf_EventOSgMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V11OneOf_EventOSgMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V11OneOf_EventOSg_AFtMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V11OneOf_EventOSg_AFtMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V11OneOf_EventO_AEtMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V11OneOf_EventO_AEtMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V13MemberRemovedVSgMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V13MemberRemovedVSgMd
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V14InitializationVSgMR
++ _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V14InitializationVSgMd
++ _$s7Combine12Subscription_pMR
++ _$s7Combine12Subscription_pMd
++ _$s7Combine12Subscription_pSgMR
++ _$s7Combine12Subscription_pSgMd
++ _$sSay44com_apple_SharePlay_NearbyInvitationsService0e5ProtoE18SessionMessageTypeOGMR
++ _$sSay44com_apple_SharePlay_NearbyInvitationsService0e5ProtoE18SessionMessageTypeOGMd
++ _$sSi_21InternalSwiftProtobuf8_NameMapV0D11DescriptionOtMR
++ _$sSi_21InternalSwiftProtobuf8_NameMapV0D11DescriptionOtMd
++ _$ss23_ContiguousArrayStorageCySi_21InternalSwiftProtobuf8_NameMapV0G11DescriptionOtGMR
++ _$ss23_ContiguousArrayStorageCySi_21InternalSwiftProtobuf8_NameMapV0G11DescriptionOtGMd
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMR
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMd
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/DerivedSources/
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/AssertionManager.o
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/NearbyGroup.pb.o
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/NearbyGroupHost.o
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/NearbyInvitationServiceHost.o
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/NearbyInvitationsAdvertiser.o
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/Publisher+AsyncSequence.o
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/com.apple.SharePlay.NearbyInvitationsService_vers.o
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Binaries/Expanse/install/TempContent/Objects/Copresence.build/NearbyInvitationsService.build/Objects-normal/arm64e/com_apple_SharePlay_NearbyInvitationsService.swiftmodule
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Sources/Expanse/Copresence/
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Sources/Expanse/NearbyInvitationsService/
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Sources/Expanse/NearbyInvitationsService/Group/Protobuf/
+- /AppleInternal/Library/BuildRoots/4~B6swugCE39sdhuR2BzrFTY17PImOuzJBKPikcaQ/Library/Caches/com.apple.xbs/Sources/Expanse/NearbyInvitationsService/Protobuf/
+- _$s44com_apple_SharePlay_NearbyInvitationsService0E12Group_MemberVSgMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0E12Group_MemberVSg_ADtMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV06DeniedK0VSgMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV08ApprovalK0VSgMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV15OneOf_OperationOSgMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV15OneOf_OperationOSg_AHtMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0E17ProtoJoinResponseV7ContentV15OneOf_OperationO_AGtMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV06DeniedK0VSgMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV08ApprovalK0VSgMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV15OneOf_OperationOSgMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV15OneOf_OperationOSg_AHtMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0E23ProtoConnectionResponseV7ContentV15OneOf_OperationO_AGtMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V10MemberLeftVSgMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V11MemberAddedVSgMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V11OneOf_EventOSgMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V11OneOf_EventOSg_AFtMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V11OneOf_EventO_AEtMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V13MemberRemovedVSgMD
+- _$s44com_apple_SharePlay_NearbyInvitationsService0e6Group_H0V14InitializationVSgMD
+- _$s7Combine12Subscription_pMD
+- _$s7Combine12Subscription_pSgMD
+- _$sSay44com_apple_SharePlay_NearbyInvitationsService0e5ProtoE18SessionMessageTypeOGMD
+- _$sSi_21InternalSwiftProtobuf8_NameMapV0D11DescriptionOtMD
+- _$ss23_ContiguousArrayStorageCySi_21InternalSwiftProtobuf8_NameMapV0G11DescriptionOtGMD
+- _$ss23_ContiguousArrayStorageCys5UInt8VGMD
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+
+```

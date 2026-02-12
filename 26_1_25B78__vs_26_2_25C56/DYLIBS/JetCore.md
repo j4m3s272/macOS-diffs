@@ -1,0 +1,278 @@
+## JetCore
+
+> `/System/Library/PrivateFrameworks/JetCore.framework/Versions/A/JetCore`
+
+```diff
+
+-9.1.18.1.3
+-  __TEXT.__text: 0x2159f4
+-  __TEXT.__auth_stubs: 0x3740
++9.2.11.0.0
++  __TEXT.__text: 0x21f2cc
++  __TEXT.__auth_stubs: 0x3760
+   __TEXT.__init_offsets: 0x4
+   __TEXT.__objc_methlist: 0x61c
+-  __TEXT.__const: 0x1b384
+-  __TEXT.__cstring: 0x9121
+-  __TEXT.__oslogstring: 0x3fc
+-  __TEXT.__constg_swiftt: 0x6f30
+-  __TEXT.__swift5_typeref: 0x766b
++  __TEXT.__const: 0x1c364
++  __TEXT.__cstring: 0x9441
++  __TEXT.__oslogstring: 0x44c
++  __TEXT.__constg_swiftt: 0x72ac
++  __TEXT.__swift5_typeref: 0x7a8f
+   __TEXT.__swift5_builtin: 0x258
+-  __TEXT.__swift5_reflstr: 0x30eb
+-  __TEXT.__swift5_fieldmd: 0x5b10
+-  __TEXT.__swift5_assocty: 0xec8
+-  __TEXT.__swift5_proto: 0x1444
+-  __TEXT.__swift5_types: 0x87c
+-  __TEXT.__swift5_capture: 0x2990
++  __TEXT.__swift5_reflstr: 0x32fa
++  __TEXT.__swift5_fieldmd: 0x5e78
++  __TEXT.__swift5_assocty: 0xf40
++  __TEXT.__swift5_proto: 0x1534
++  __TEXT.__swift5_types: 0x8cc
++  __TEXT.__swift5_capture: 0x29c0
+   __TEXT.__swift5_mpenum: 0x210
+-  __TEXT.__swift5_protos: 0x18c
+-  __TEXT.__swift_as_entry: 0x4b8
+-  __TEXT.__swift_as_ret: 0x540
+-  __TEXT.__unwind_info: 0x8fa8
+-  __TEXT.__eh_frame: 0x142e8
++  __TEXT.__swift5_protos: 0x198
++  __TEXT.__swift_as_entry: 0x4bc
++  __TEXT.__swift_as_ret: 0x544
++  __TEXT.__unwind_info: 0x91d8
++  __TEXT.__eh_frame: 0x14338
+   __TEXT.__objc_classname: 0xa7
+-  __TEXT.__objc_methname: 0x1540
++  __TEXT.__objc_methname: 0x1562
+   __TEXT.__objc_methtype: 0x1f3
+   __TEXT.__objc_stubs: 0x1e0
+-  __DATA_CONST.__got: 0xa00
++  __DATA_CONST.__got: 0xa10
+   __DATA_CONST.__const: 0x4a0
+-  __DATA_CONST.__objc_classlist: 0x120
++  __DATA_CONST.__objc_classlist: 0x128
+   __DATA_CONST.__objc_catlist: 0x10
+   __DATA_CONST.__objc_protolist: 0x68
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x810
++  __DATA_CONST.__objc_selrefs: 0x818
+   __DATA_CONST.__objc_protorefs: 0x38
+   __DATA_CONST.__objc_superrefs: 0x18
+-  __AUTH_CONST.__auth_got: 0x1ba8
+-  __AUTH_CONST.__auth_ptr: 0x16d8
+-  __AUTH_CONST.__const: 0x15c28
++  __AUTH_CONST.__auth_got: 0x1bb8
++  __AUTH_CONST.__auth_ptr: 0x1738
++  __AUTH_CONST.__const: 0x16600
+   __AUTH_CONST.__cfstring: 0x280
+-  __AUTH_CONST.__objc_const: 0x25f8
++  __AUTH_CONST.__objc_const: 0x2730
+   __AUTH_CONST.__objc_intobj: 0x30
+   __AUTH.__objc_data: 0x5e0
+-  __AUTH.__data: 0x2250
++  __AUTH.__data: 0x2470
+   __DATA.__objc_ivar: 0xc
+-  __DATA.__data: 0x6428
+-  __DATA.__bss: 0x1f510
+-  __DATA.__common: 0x450
++  __DATA.__data: 0x67b0
++  __DATA.__bss: 0x21190
++  __DATA.__common: 0x458
+   __DATA_DIRTY.__objc_data: 0x1a8
+-  __DATA_DIRTY.__data: 0x2650
++  __DATA_DIRTY.__data: 0x2690
+   __DATA_DIRTY.__bss: 0x3f90
+-  __DATA_DIRTY.__common: 0x80
++  __DATA_DIRTY.__common: 0x68
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+
+   - /usr/lib/swift/libswift_DarwinFoundation1.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 27A05AD3-C1C1-3F0D-BDDB-E53743BB0306
+-  Functions: 11256
+-  Symbols:   3795
++  UUID: 90576E92-1DCB-3239-923E-D9CF13A9BFFC
++  Functions: 11506
++  Symbols:   3910
+   CStrings:  0
+ 
+Symbols:
++ _NSFileProtectionCompleteUntilFirstUserAuthentication
++ __DATA__TtC7JetCore17DiskPropertyCache
++ __DATA__TtC7JetCore18DefaultTTLRecorder
++ __IVARS__TtC7JetCore17DiskPropertyCache
++ __IVARS__TtC7JetCore18DefaultTTLRecorder
++ __METACLASS_DATA__TtC7JetCore17DiskPropertyCache
++ __METACLASS_DATA__TtC7JetCore18DefaultTTLRecorder
++ ___swift_memcpy120_8
++ ___swift_memcpy5_4
++ __swift_get_extra_inhabitant_index.173Tm
++ __swift_store_extra_inhabitant_index.174Tm
++ _associated conformance 7JetCore0A22PackAssetDaemonMessageO05StaleD15CheckCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOSHAASQ
++ _associated conformance 7JetCore0A22PackAssetDaemonMessageO05StaleD15CheckCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 7JetCore0A22PackAssetDaemonMessageO05StaleD15CheckCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7JetCore0A22PackAssetDaemonMessageO23CacheOverrideCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOSHAASQ
++ _associated conformance 7JetCore0A22PackAssetDaemonMessageO23CacheOverrideCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 7JetCore0A22PackAssetDaemonMessageO23CacheOverrideCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7JetCore0A22PackAssetDaemonMessageO28CacheOverrideClearCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOSHAASQ
++ _associated conformance 7JetCore0A22PackAssetDaemonMessageO28CacheOverrideClearCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0J3KeyAAs23CustomStringConvertible
++ _associated conformance 7JetCore0A22PackAssetDaemonMessageO28CacheOverrideClearCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0J3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7JetCore10PageFilterOSHAASQ
++ _associated conformance 7JetCore12DiskPropertyOSHAASQ
++ _associated conformance 7JetCore14WrappedDecoderV10CodingKeys33_BC5A2424AA9AFEFB88479DBDD557ADE8LLOyx_GSHAASQ
++ _associated conformance 7JetCore14WrappedDecoderV10CodingKeys33_BC5A2424AA9AFEFB88479DBDD557ADE8LLOyx_Gs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 7JetCore14WrappedDecoderV10CodingKeys33_BC5A2424AA9AFEFB88479DBDD557ADE8LLOyx_Gs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7JetCore16DynamicCodingKeyVs0dE0AAs23CustomStringConvertible
++ _associated conformance 7JetCore16DynamicCodingKeyVs0dE0AAs28CustomDebugStringConvertible
++ _associated conformance 7JetCore18DefaultTTLRecorderC6TTLKey33_F0F78D88AC9866052171C4F22CC55D36LLVSHAASQ
++ _associated conformance 7JetCore26DaemonCacheOverrideRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOSHAASQ
++ _associated conformance 7JetCore26DaemonCacheOverrideRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 7JetCore26DaemonCacheOverrideRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7JetCore26DaemonCacheOverrideRequestVAA0cF4TypeAA07MessageG0AaDP_SE
++ _associated conformance 7JetCore26DaemonCacheOverrideRequestVAA0cF4TypeAA07MessageG0AaDP_Se
++ _associated conformance 7JetCore26DaemonCacheOverrideRequestVAA0cF4TypeAA08ResponseG0AaDP_SE
++ _associated conformance 7JetCore26DaemonCacheOverrideRequestVAA0cF4TypeAA08ResponseG0AaDP_Se
++ _associated conformance 7JetCore27DaemonCacheOverrideResponseV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOSHAASQ
++ _associated conformance 7JetCore27DaemonCacheOverrideResponseV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 7JetCore27DaemonCacheOverrideResponseV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7JetCore28DaemonStaleAssetCheckRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 7JetCore28DaemonStaleAssetCheckRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7JetCore28DaemonStaleAssetCheckRequestVAA0cG4TypeAA07MessageH0AaDP_SE
++ _associated conformance 7JetCore28DaemonStaleAssetCheckRequestVAA0cG4TypeAA07MessageH0AaDP_Se
++ _associated conformance 7JetCore28DaemonStaleAssetCheckRequestVAA0cG4TypeAA08ResponseH0AaDP_SE
++ _associated conformance 7JetCore28DaemonStaleAssetCheckRequestVAA0cG4TypeAA08ResponseH0AaDP_Se
++ _associated conformance 7JetCore31DaemonCacheOverrideClearRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 7JetCore31DaemonCacheOverrideClearRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7JetCore31DaemonCacheOverrideClearRequestVAA0cG4TypeAA07MessageH0AaDP_SE
++ _associated conformance 7JetCore31DaemonCacheOverrideClearRequestVAA0cG4TypeAA07MessageH0AaDP_Se
++ _associated conformance 7JetCore31DaemonCacheOverrideClearRequestVAA0cG4TypeAA08ResponseH0AaDP_SE
++ _associated conformance 7JetCore31DaemonCacheOverrideClearRequestVAA0cG4TypeAA08ResponseH0AaDP_Se
++ _get_enum_tag_for_layout_string 7JetCore11_LRUCaching_pAA14LRUIntentCacheC06IntentE3KeyV0G0AaBPRts_AA7PromiseCyAD0E4ItemVG5ValueAHRtsXPSg
++ _get_enum_tag_for_layout_string s8Sendable_pSg
++ _swift_runtimeSupportsNoncopyableTypes
++ _symbolic $s7JetCore11TTLProviderP
++ _symbolic $s7JetCore11TTLRecorderP
++ _symbolic $s7JetCore14LRUIntentCacheC12TimeProviderP
++ _symbolic SDy__________G 7JetCore12DiskPropertyO AA06CachedcD033_AFE4BF2935A20D1EF71D00885BED2A8FLLV
++ _symbolic ScCy_____ySSG______pG 7JetCore14DaemonResponseO s5ErrorP
++ _symbolic _____ 7JetCore0A22PackAssetDaemonMessageO05StaleD15CheckCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____ 7JetCore0A22PackAssetDaemonMessageO23CacheOverrideCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____ 7JetCore0A22PackAssetDaemonMessageO28CacheOverrideClearCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____ 7JetCore10PageFilterO
++ _symbolic _____ 7JetCore12DiskPropertyO
++ _symbolic _____ 7JetCore14LRUIntentCacheC0D4ItemV
++ _symbolic _____ 7JetCore14LRUIntentCacheC19DefaultTimeProvider33_C39F36E3260405B06F7EB1B5E9C08D4FLLV
++ _symbolic _____ 7JetCore14WrappedDecoderV
++ _symbolic _____ 7JetCore14WrappedDecoderV10CodingKeys33_BC5A2424AA9AFEFB88479DBDD557ADE8LLO
++ _symbolic _____ 7JetCore16DynamicCodingKeyV
++ _symbolic _____ 7JetCore17DiskPropertyCacheC
++ _symbolic _____ 7JetCore18CachedDiskProperty33_AFE4BF2935A20D1EF71D00885BED2A8FLLV
++ _symbolic _____ 7JetCore18DefaultTTLRecorderC
++ _symbolic _____ 7JetCore18DefaultTTLRecorderC6TTLKey33_F0F78D88AC9866052171C4F22CC55D36LLV
++ _symbolic _____ 7JetCore26DaemonCacheOverrideRequestV
++ _symbolic _____ 7JetCore26DaemonCacheOverrideRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____ 7JetCore27DaemonCacheOverrideResponseV
++ _symbolic _____ 7JetCore27DaemonCacheOverrideResponseV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____ 7JetCore28DaemonStaleAssetCheckRequestV
++ _symbolic _____ 7JetCore28DaemonStaleAssetCheckRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____ 7JetCore31DaemonCacheOverrideClearRequestV
++ _symbolic _____ 7JetCore31DaemonCacheOverrideClearRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____3for______2at_____5label_____5valuet 7JetCore11OperationIDV AA13MonotonicTimeV s12StaticStringV AA10PageFilterO
++ _symbolic _____Iegn_ 7JetCore14LRUIntentCacheC0D4ItemV
++ _symbolic _____Sg 7JetCore13MonotonicTimeV
++ _symbolic _____SgXw 7JetCore18DefaultTTLRecorderC
++ _symbolic ______Sdt 7JetCore18DefaultTTLRecorderC6TTLKey33_F0F78D88AC9866052171C4F22CC55D36LLV
++ _symbolic _______________y_____GXjSg r0_l7JetCore11_LRUCaching_px3KeyRts_q_5ValueRtsXPXG AA14LRUIntentCacheC06IntentgD0V AA7PromiseC AH0G4ItemV
++ _symbolic ______p 7JetCore11TTLProviderP
++ _symbolic ______p 7JetCore14LRUIntentCacheC12TimeProviderP
++ _symbolic ______p 7JetCore19SQLiteBindParameterP
++ _symbolic ______pSg 7JetCore11TTLProviderP
++ _symbolic ______pSg 7JetCore11TTLRecorderP
++ _symbolic ______ypt So18NSFileAttributeKeya
++ _symbolic _____ySDy_____SdGG 2os21OSAllocatedUnfairLockV 7JetCore18DefaultTTLRecorderC6TTLKey33_F0F78D88AC9866052171C4F22CC55D36LLV
++ _symbolic _____ySDy_____SdG_____G s13ManagedBufferCsRi__rlE 7JetCore18DefaultTTLRecorderC6TTLKey33_F0F78D88AC9866052171C4F22CC55D36LLV So16os_unfair_lock_sV
++ _symbolic _____ySDy__________GG 15Synchronization5MutexVAARi_zrlE 7JetCore12DiskPropertyO AD06CachedeF033_AFE4BF2935A20D1EF71D00885BED2A8FLLV
++ _symbolic _____ySSG 7JetCore14DaemonResponseO
++ _symbolic _____y_____G 7JetCore7PromiseC AA14LRUIntentCacheC0E4ItemV
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7JetCore0D22PackAssetDaemonMessageO05StaleG15CheckCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7JetCore0D22PackAssetDaemonMessageO23CacheOverrideCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7JetCore0D22PackAssetDaemonMessageO28CacheOverrideClearCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7JetCore16DynamicCodingKeyV
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7JetCore26DaemonCacheOverrideRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7JetCore27DaemonCacheOverrideResponseV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7JetCore0D22PackAssetDaemonMessageO05StaleG15CheckCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7JetCore0D22PackAssetDaemonMessageO23CacheOverrideCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7JetCore0D22PackAssetDaemonMessageO28CacheOverrideClearCodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7JetCore26DaemonCacheOverrideRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7JetCore27DaemonCacheOverrideResponseV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7JetCore28DaemonStaleAssetCheckRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7JetCore31DaemonCacheOverrideClearRequestV10CodingKeys33_4F160A4B6FE1732B2ECDFBD3F8D8317DLLO
++ _symbolic _____y_____SdG s17_NativeDictionaryV 7JetCore18DefaultTTLRecorderC6TTLKey33_F0F78D88AC9866052171C4F22CC55D36LLV
++ _symbolic _____y_____SdG s18_DictionaryStorageC 7JetCore18DefaultTTLRecorderC6TTLKey33_F0F78D88AC9866052171C4F22CC55D36LLV
++ _symbolic _____y______G 7JetCore7PromiseC5State33_2CDAE8717C90438AABCABC417ECE9689LLO AA14LRUIntentCacheC0J4ItemV
++ _symbolic _____y______G 7JetCore7PromiseC8Observer33_2CDAE8717C90438AABCABC417ECE9689LLO AA14LRUIntentCacheC0J4ItemV
++ _symbolic _____y__________G s18_DictionaryStorageC 7JetCore12DiskPropertyO AC06CachedeF033_AFE4BF2935A20D1EF71D00885BED2A8FLLV
++ _symbolic _____y_______________y_____GXjG 2os21OSAllocatedUnfairLockV r0_l7JetCore11_LRUCaching_px3KeyRts_q_5ValueRtsXPXG AD14LRUIntentCacheC06IntentkH0V AD7PromiseC AK0K4ItemV
++ _symbolic _____y_______________y_____GXj_____G s13ManagedBufferCsRi__rlE r0_l7JetCore11_LRUCaching_px3KeyRts_q_5ValueRtsXPXG AC14LRUIntentCacheC06IntentiF0V AC7PromiseC AJ0I4ItemV So16os_unfair_lock_sV
++ _symbolic _____y__________y_____GG 7JetCore9_LRUCacheV AA14LRUIntentCacheC06IntentE3KeyV AA7PromiseC AE0E4ItemV
++ _symbolic _____y______pG s23_ContiguousArrayStorageC 7JetCore19SQLiteBindParameterP
++ _symbolic _____y______yptG s23_ContiguousArrayStorageC So18NSFileAttributeKeya
++ _symbolic _____y_____y______GG s23_ContiguousArrayStorageC 7JetCore7PromiseC8Observer33_2CDAE8717C90438AABCABC417ECE9689LLO AC14LRUIntentCacheC0M4ItemV
++ _symbolic _____y_____ypG s18_DictionaryStorageC So18NSFileAttributeKeya
++ _type_layout_string 7JetCore14LRUIntentCacheC0D4ItemV
++ _type_layout_string 7JetCore16DynamicCodingKeyV
++ _type_layout_string 7JetCore18CachedDiskProperty33_AFE4BF2935A20D1EF71D00885BED2A8FLLV
++ _type_layout_string 7JetCore18DefaultTTLRecorderC6TTLKey33_F0F78D88AC9866052171C4F22CC55D36LLV
++ _type_layout_string 7JetCore26DaemonCacheOverrideRequestV
++ _type_layout_string 7JetCore27DaemonCacheOverrideResponseV
++ _type_layout_string 7JetCore6DeviceV
++ get_type_metadata 15Synchronization5MutexVySDy7JetCore12DiskPropertyOAD06CachedeF033_AFE4BF2935A20D1EF71D00885BED2A8FLLVGG.2
++ objectdestroy.109Tm
++ objectdestroy.116Tm
++ objectdestroy.137Tm
++ objectdestroy.158Tm
++ objectdestroy.185Tm
++ objectdestroy.18Tm
++ objectdestroy.202Tm
++ objectdestroy.35Tm
++ objectdestroy.38Tm
++ objectdestroy.67Tm
++ objectdestroy.74Tm
+- __DATA__TtC7JetCoreP33_C39F36E3260405B06F7EB1B5E9C08D4F35DispatchSourceMemoryPressureWrapper
+- __IVARS__TtC7JetCoreP33_C39F36E3260405B06F7EB1B5E9C08D4F35DispatchSourceMemoryPressureWrapper
+- __METACLASS_DATA__TtC7JetCoreP33_C39F36E3260405B06F7EB1B5E9C08D4F35DispatchSourceMemoryPressureWrapper
+- __swift_get_extra_inhabitant_index.151Tm
+- __swift_store_extra_inhabitant_index.152Tm
+- _associated conformance 7JetCore24DaemonCacheEvictResponseOSHAASQ
+- _symbolic ScCy_____y_____G______pG 7JetCore14DaemonResponseO AA0c10CacheEvictD0O s5ErrorP
+- _symbolic _____ 7JetCore24DaemonCacheEvictResponseO
+- _symbolic _____ 7JetCore35DispatchSourceMemoryPressureWrapper33_C39F36E3260405B06F7EB1B5E9C08D4FLLC
+- _symbolic _____y_____G 7JetCore14DaemonResponseO AA0c10CacheEvictD0O
+- _symbolic _____y_______________yypGXjG 2os21OSAllocatedUnfairLockV r0_l7JetCore11_LRUCaching_px3KeyRts_q_5ValueRtsXPXG AD14LRUIntentCacheC06IntentkH0V AD7PromiseC
+- _symbolic _____y_______________yypGXj_____G s13ManagedBufferCsRi__rlE r0_l7JetCore11_LRUCaching_px3KeyRts_q_5ValueRtsXPXG AC14LRUIntentCacheC06IntentiF0V AC7PromiseC So16os_unfair_lock_sV
+- _symbolic _____y__________yypGG 7JetCore9_LRUCacheV AA14LRUIntentCacheC06IntentE3KeyV AA7PromiseC
+- _symbolic _____y_____yyp_GG s23_ContiguousArrayStorageC 7JetCore7PromiseC8Observer33_2CDAE8717C90438AABCABC417ECE9689LLO
+- _symbolic _____yypG 7JetCore7PromiseC
+- _symbolic _____yyp_G 7JetCore7PromiseC5State33_2CDAE8717C90438AABCABC417ECE9689LLO
+- _symbolic _____yyp_G 7JetCore7PromiseC8Observer33_2CDAE8717C90438AABCABC417ECE9689LLO
+- _symbolic ypIegn_
+- objectdestroy.104Tm
+- objectdestroy.111Tm
+- objectdestroy.132Tm
+- objectdestroy.153Tm
+- objectdestroy.180Tm
+- objectdestroy.197Tm
+- objectdestroy.30Tm
+- objectdestroy.33Tm
+- objectdestroy.62Tm
+- objectdestroy.69Tm
+
+```

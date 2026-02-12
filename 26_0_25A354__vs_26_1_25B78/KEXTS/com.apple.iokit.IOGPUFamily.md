@@ -1,0 +1,114 @@
+## com.apple.iokit.IOGPUFamily
+
+> `com.apple.iokit.IOGPUFamily`
+
+```diff
+
+-128.3.0.0.0
+-  __TEXT.__cstring: 0x64c5
+-  __TEXT.__os_log: 0x4c8b
++129.2.10.0.0
++  __TEXT.__cstring: 0x6538
++  __TEXT.__os_log: 0x4f2a
+   __TEXT.__const: 0xcc
+-  __TEXT_EXEC.__text: 0x48e7c
++  __TEXT_EXEC.__text: 0x496a8
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0x460
+   __DATA.__common: 0x8e8
+   __DATA.__bss: 0x9
+-  __DATA_CONST.__auth_got: 0x6e0
++  __DATA_CONST.__auth_got: 0x6e8
+   __DATA_CONST.__got: 0x128
+   __DATA_CONST.__auth_ptr: 0x8
+   __DATA_CONST.__mod_init_func: 0x110
+   __DATA_CONST.__mod_term_func: 0x110
+-  __DATA_CONST.__const: 0xd250
++  __DATA_CONST.__const: 0xd280
+   __DATA_CONST.__kalloc_type: 0x1240
+   __DATA_CONST.__kalloc_var: 0x1090
+   __DATA_CONST.__assert: 0xa0
+-  UUID: 12EE4863-9362-3680-B665-C43932E78BD5
+-  Functions: 2133
+-  Symbols:   3681
++  UUID: 5717E1CD-7D4C-32AA-B40D-D7E92D063CD9
++  Functions: 2143
++  Symbols:   3705
+   CStrings:  0
+ 
+Symbols:
++ _ZL12bitmap_allocj.cold.1
++ __ZL12bitmap_allocj
++ __ZN11IOGPUMemory13prepareMemoryEjby
++ __ZN11IOGPUMemory15commit_mappingsEy
++ __ZN11IOGPUMemory16release_mappingsEy
++ __ZN11IOGPUMemory18prepareMemoryQuickEy
++ __ZN11IOGPUMemory19prepare_memory_slowEjby
++ __ZN13IOSurfaceRoot32sanitizeContentProtectionOptionsEy
++ __ZN14IOGPUMemoryMap10commit_pteEy
++ __ZN14IOGPUMemoryMap11release_pteEy
++ __ZN14IOGPUMemoryMap22commitIntoGPUPageTableEy
++ __ZN14IOGPUMemoryMap23releaseFromGPUPageTableEy
++ __ZNK11IOGPUMemory20getWiredMemoryLengthEv
++ __ZNK11IOGPUMemory25getProtectionLevelMapMaskEv
++ __ZNK16IOGPUGroupMemory20getWiredMemoryLengthEv
++ __ZNK18IOGPUVirtualMemory20getWiredMemoryLengthEv
++ __ZZN11IOGPUMemory11add_mappingEP14IOGPUMemoryMapE20kalloc_type_view_225
++ __ZZN11IOGPUMemory11add_mappingEP14IOGPUMemoryMapE20kalloc_type_view_231
++ __ZZN11IOGPUMemory19prepare_memory_slowEjbyE11_os_log_fmt
++ __ZZN13IOGPUResource10initializeEP11IOGPUDeviceP20IOGPUNewResourceArgsyE21kalloc_type_view_1275
++ __ZZN13IOGPUResource18newVirtualResourceEP5IOGPUP11IOGPUDeviceP20IOGPUNewResourceArgsE11_os_log_fmt_5
++ __ZZN13IOGPUResource19add_group_resourcesEPPS_jE21kalloc_type_view_2103
++ __ZZN13IOGPUResource19add_group_resourcesEPPS_jE21kalloc_type_view_2151
++ __ZZN13IOGPUResource22newResourceWithOptionsEP5IOGPUP11IOGPUDevice13eIOGPUResTypeyyjPyP20IOGPUNewResourceArgsRyS8_E11_os_log_fmt_4
++ __ZZN13IOGPUResource31newResourceWithParentResourceIDEP5IOGPUP11IOGPUDevice13eIOGPUResTypeyyyyPyjE11_os_log_fmt_7
++ __ZZN14IOGPUScheduler20registerCommandQueueEPK17IOGPUCommandQueueE21kalloc_type_view_2080
++ __ZZN14IOGPUScheduler20registerCommandQueueEPK17IOGPUCommandQueueE21kalloc_type_view_2088
++ __ZZN17IOGPUCommandQueue20processKernelCommandEPK18IOGPUKernelCommandS2_E11_os_log_fmt__38_
++ __ZZN17IOMallocTypeMixinI13sIOGPUIOFenceEdlEPvmE20kalloc_type_view_257
++ __ZZN17IOMallocTypeMixinI13sIOGPUIOFenceEnwEmE20kalloc_type_view_249
++ __ZZN18IOGPUVirtualMemory19updateResidencyDataEjhE11_os_log_fmt
++ __ZZN18IOGPUVirtualMemory4freeEvE20kalloc_type_view_223
++ __ZZN18IOGPUVirtualMemory4initEP5IOGPUyjbyyP4taskE11_os_log_fmt_5
++ __ZZN18IOGPUVirtualMemory4initEP5IOGPUyjbyyP4taskE11_os_log_fmt_6
++ __ZZN18IOGPUVirtualMemory4initEP5IOGPUyjbyyP4taskE11_os_log_fmt_7
++ __ZZN18IOGPUVirtualMemory4initEP5IOGPUyjbyyP4taskE11_os_log_fmt_8
++ __ZZN18IOGPUVirtualMemory4initEP5IOGPUyjbyyP4taskE11_os_log_fmt_9
++ __ZZN18IOGPUVirtualMemory4initEP5IOGPUyjbyyP4taskE11_os_log_fmt__10_
++ __ZZN18IOGPUVirtualMemory4initEP5IOGPUyjbyyP4taskE11_os_log_fmt__11_
++ __ZZN18IOGPUVirtualMemory4initEP5IOGPUyjbyyP4taskE11_os_log_fmt__12_
++ __ZZN18IOGPUVirtualMemory4initEP5IOGPUyjbyyP4taskE19kalloc_type_view_91
++ __ZZN22IOGPUCommandDescriptor12retainObjectEPK8OSObjectE20kalloc_type_view_130
++ __ZZN22IOGPUCommandDescriptor12retainObjectEPK8OSObjectE20kalloc_type_view_139
++ __ZZN22IOGPUCommandDescriptor4freeEvE19kalloc_type_view_89
++ __ZZN22IOGPUCommandDescriptor4freeEvE19kalloc_type_view_94
++ __ZZN22IOGPUCommandDescriptor9addMemoryEP11IOGPUMemoryE20kalloc_type_view_165
++ __ZZN22IOGPUCommandDescriptor9addMemoryEP11IOGPUMemoryE20kalloc_type_view_174
++ __ZZN5IOGPU4freeEvE20kalloc_type_view_898
+- _ZN18IOGPUVirtualMemory4initEP5IOGPUyjbyyP4task.cold.1
+- __ZN11IOGPUMemory15commit_mappingsEv
+- __ZN11IOGPUMemory16release_mappingsEv
+- __ZN11IOGPUMemory19prepare_memory_slowEjb
+- __ZN14IOGPUMemoryMap10commit_pteEv
+- __ZN14IOGPUMemoryMap11release_pteEv
+- __ZZN11IOGPUMemory11add_mappingEP14IOGPUMemoryMapE20kalloc_type_view_223
+- __ZZN11IOGPUMemory11add_mappingEP14IOGPUMemoryMapE20kalloc_type_view_229
+- __ZZN11IOGPUMemory19prepare_memory_slowEjbE11_os_log_fmt
+- __ZZN13IOGPUResource10initializeEP11IOGPUDeviceP20IOGPUNewResourceArgsyE21kalloc_type_view_1210
+- __ZZN13IOGPUResource19add_group_resourcesEPPS_jE21kalloc_type_view_2038
+- __ZZN13IOGPUResource19add_group_resourcesEPPS_jE21kalloc_type_view_2086
+- __ZZN14IOGPUScheduler20registerCommandQueueEPK17IOGPUCommandQueueE21kalloc_type_view_2073
+- __ZZN14IOGPUScheduler20registerCommandQueueEPK17IOGPUCommandQueueE21kalloc_type_view_2081
+- __ZZN17IOMallocTypeMixinI13sIOGPUIOFenceEdlEPvmE20kalloc_type_view_254
+- __ZZN17IOMallocTypeMixinI13sIOGPUIOFenceEnwEmE20kalloc_type_view_246
+- __ZZN18IOGPUVirtualMemory4freeEvE20kalloc_type_view_172
+- __ZZN18IOGPUVirtualMemory4initEP5IOGPUyjbyyP4taskE19kalloc_type_view_69
+- __ZZN22IOGPUCommandDescriptor12retainObjectEPK8OSObjectE20kalloc_type_view_117
+- __ZZN22IOGPUCommandDescriptor12retainObjectEPK8OSObjectE20kalloc_type_view_126
+- __ZZN22IOGPUCommandDescriptor4freeEvE19kalloc_type_view_76
+- __ZZN22IOGPUCommandDescriptor4freeEvE19kalloc_type_view_81
+- __ZZN22IOGPUCommandDescriptor9addMemoryEP11IOGPUMemoryE20kalloc_type_view_152
+- __ZZN22IOGPUCommandDescriptor9addMemoryEP11IOGPUMemoryE20kalloc_type_view_161
+- __ZZN5IOGPU4freeEvE20kalloc_type_view_888
+
+```

@@ -1,0 +1,187 @@
+## CommunicationDetails
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/CommunicationDetails.framework/Versions/A/CommunicationDetails`
+
+```diff
+
+-1450.300.41.1.4
+-  __TEXT.__text: 0xc67b4
++1450.400.42.1.1
++  __TEXT.__text: 0xc6fe0
+   __TEXT.__auth_stubs: 0x2c90
+-  __TEXT.__objc_methlist: 0x13d0
+-  __TEXT.__const: 0x7546
+-  __TEXT.__swift5_typeref: 0x5c10
+-  __TEXT.__swift5_capture: 0xd64
+-  __TEXT.__swift5_reflstr: 0x2efb
+-  __TEXT.__swift5_assocty: 0x708
+-  __TEXT.__constg_swiftt: 0x4128
+-  __TEXT.__swift5_fieldmd: 0x256c
++  __TEXT.__objc_methlist: 0x13b8
++  __TEXT.__const: 0x7696
++  __TEXT.__swift5_typeref: 0x5c3a
++  __TEXT.__swift5_capture: 0xd98
++  __TEXT.__swift5_reflstr: 0x2f5b
++  __TEXT.__swift5_assocty: 0x720
++  __TEXT.__constg_swiftt: 0x4144
++  __TEXT.__swift5_fieldmd: 0x25b8
+   __TEXT.__cstring: 0x45ff
+-  __TEXT.__swift5_proto: 0x2d0
+-  __TEXT.__swift5_types: 0x2d8
+-  __TEXT.__swift_as_entry: 0x74
+-  __TEXT.__swift_as_ret: 0x5c
+-  __TEXT.__oslogstring: 0xe87
++  __TEXT.__swift5_proto: 0x2e0
++  __TEXT.__swift5_types: 0x2dc
++  __TEXT.__swift_as_entry: 0x7c
++  __TEXT.__swift_as_ret: 0x60
++  __TEXT.__oslogstring: 0xeb7
+   __TEXT.__swift5_protos: 0x34
+   __TEXT.__swift5_builtin: 0x1b8
+   __TEXT.__swift5_mpenum: 0x50
+-  __TEXT.__unwind_info: 0x3868
+-  __TEXT.__eh_frame: 0x20f8
+-  __TEXT.__objc_classname: 0x2c3
+-  __TEXT.__objc_methname: 0x3df8
++  __TEXT.__unwind_info: 0x3888
++  __TEXT.__eh_frame: 0x2120
++  __TEXT.__objc_classname: 0x2a4
++  __TEXT.__objc_methname: 0x3d7a
+   __TEXT.__objc_methtype: 0x1579
+-  __TEXT.__objc_stubs: 0x100
+-  __DATA_CONST.__got: 0xa70
++  __TEXT.__objc_stubs: 0x80
++  __DATA_CONST.__got: 0xa58
+   __DATA_CONST.__const: 0xa30
+-  __DATA_CONST.__objc_classlist: 0x198
++  __DATA_CONST.__objc_classlist: 0x190
+   __DATA_CONST.__objc_protolist: 0x190
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x1268
++  __DATA_CONST.__objc_selrefs: 0x1250
+   __DATA_CONST.__objc_protorefs: 0xc8
+   __AUTH_CONST.__auth_got: 0x1650
+   __AUTH_CONST.__auth_ptr: 0xee0
+-  __AUTH_CONST.__const: 0x4d30
++  __AUTH_CONST.__const: 0x4df0
+   __AUTH_CONST.__cfstring: 0x60
+-  __AUTH_CONST.__objc_const: 0x3a08
+-  __AUTH.__objc_data: 0x2a68
++  __AUTH_CONST.__objc_const: 0x3978
++  __AUTH.__objc_data: 0x2a18
+   __AUTH.__data: 0x20f8
+-  __DATA.__data: 0x24a8
+-  __DATA.__bss: 0x5d59
++  __DATA.__data: 0x24b8
++  __DATA.__bss: 0x5f59
+   __DATA.__common: 0x168
+   __DATA_DIRTY.__objc_data: 0x528
+   __DATA_DIRTY.__data: 0x468
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: B9BF100F-F6EC-3CCE-955F-3029FA4458D5
+-  Functions: 6057
+-  Symbols:   12591
++  UUID: D5537883-6727-3F6C-914F-B1D1F6F1D8AB
++  Functions: 6087
++  Symbols:   12635
+   CStrings:  0
+ 
+Symbols:
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRSo14PHPhotoLibraryCSg_TG5TA.31
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRSo14PHPhotoLibraryCSg_TG5TA.31TQ0_
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRSo14PHPhotoLibraryCSg_TG5TA.31Tu
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.14
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.14TQ0_
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.14Tu
++ _$s20CommunicationDetails0aB7ContactV12sortPriorityAA0c4SortE0Ovg
++ _$s20CommunicationDetails0aB7ContactV12sortPriorityAA0c4SortE0OvpMV
++ _$s20CommunicationDetails0aB7ContactV22hasDisplayNameOverrideSbvg
++ _$s20CommunicationDetails0aB7ContactV22hasDisplayNameOverrideSbvpMV
++ _$s20CommunicationDetails19ContactSortPriorityO1loiySbAC_ACtFZ
++ _$s20CommunicationDetails19ContactSortPriorityO8rawValueACSgSi_tcfC
++ _$s20CommunicationDetails19ContactSortPriorityO8rawValueSivg
++ _$s20CommunicationDetails19ContactSortPriorityO8rawValueSivpMV
++ _$s20CommunicationDetails19ContactSortPriorityOACSQAAWL
++ _$s20CommunicationDetails19ContactSortPriorityOACSQAAWl
++ _$s20CommunicationDetails19ContactSortPriorityOACSYAAWL
++ _$s20CommunicationDetails19ContactSortPriorityOACSYAAWl
++ _$s20CommunicationDetails19ContactSortPriorityOMF
++ _$s20CommunicationDetails19ContactSortPriorityOMa
++ _$s20CommunicationDetails19ContactSortPriorityOMf
++ _$s20CommunicationDetails19ContactSortPriorityOMn
++ _$s20CommunicationDetails19ContactSortPriorityON
++ _$s20CommunicationDetails19ContactSortPriorityOSHAAMc
++ _$s20CommunicationDetails19ContactSortPriorityOSHAAMcMK
++ _$s20CommunicationDetails19ContactSortPriorityOSHAASH13_rawHashValue4seedS2i_tFTW
++ _$s20CommunicationDetails19ContactSortPriorityOSHAASH4hash4intoys6HasherVz_tFTW
++ _$s20CommunicationDetails19ContactSortPriorityOSHAASH9hashValueSivgTW
++ _$s20CommunicationDetails19ContactSortPriorityOSHAASQWb
++ _$s20CommunicationDetails19ContactSortPriorityOSLAAMc
++ _$s20CommunicationDetails19ContactSortPriorityOSLAAMcMK
++ _$s20CommunicationDetails19ContactSortPriorityOSLAASL1goiySbx_xtFZTW
++ _$s20CommunicationDetails19ContactSortPriorityOSLAASL1loiySbx_xtFZTW
++ _$s20CommunicationDetails19ContactSortPriorityOSLAASL2geoiySbx_xtFZTW
++ _$s20CommunicationDetails19ContactSortPriorityOSLAASL2leoiySbx_xtFZTW
++ _$s20CommunicationDetails19ContactSortPriorityOSLAASQWb
++ _$s20CommunicationDetails19ContactSortPriorityOSQAAMc
++ _$s20CommunicationDetails19ContactSortPriorityOSQAAMcMK
++ _$s20CommunicationDetails19ContactSortPriorityOSQAASQ2eeoiySbx_xtFZTW
++ _$s20CommunicationDetails19ContactSortPriorityOSYAAMA
++ _$s20CommunicationDetails19ContactSortPriorityOSYAAMc
++ _$s20CommunicationDetails19ContactSortPriorityOSYAAMcMK
++ _$s20CommunicationDetails19ContactSortPriorityOSYAASY8rawValue03RawG0QzvgTW
++ _$s20CommunicationDetails19ContactSortPriorityOSYAASY8rawValuexSg03RawG0Qz_tcfCTW
++ _$s20CommunicationDetails19ContactSortPriorityOWV
++ _$s20CommunicationDetails19ContactSortPriorityOwet
++ _$s20CommunicationDetails19ContactSortPriorityOwst
++ _$s20CommunicationDetails19ContactSortPriorityOwug
++ _$s20CommunicationDetails19ContactSortPriorityOwui
++ _$s20CommunicationDetails19ContactSortPriorityOwup
++ _$sSY8rawValue03RawB0QzvgTj
++ _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZySo09PXMutableg10DataSourceW0_pcfU0_
++ _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZyyYacfU_
++ _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZyyYacfU_TA
++ _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZyyYacfU_TATQ0_
++ _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZyyYacfU_TATu
++ _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZyyYacfU_TQ1_
++ _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZyyYacfU_TY0_
++ _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZyyYacfU_TY2_
++ _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZyyYacfU_TY3_
++ _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZyyYacfU_Tu
++ _associated conformance 20CommunicationDetails19ContactSortPriorityOSHAASQ
++ _associated conformance 20CommunicationDetails19ContactSortPriorityOSLAASQ
++ _symbolic So14PHPhotoLibraryC
++ _symbolic _____ 20CommunicationDetails19ContactSortPriorityO
++ block_copy_helper.21
++ block_descriptor.23
++ block_destroy_helper.22
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRSo14PHPhotoLibraryCSg_TG5TA.17
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRSo14PHPhotoLibraryCSg_TG5TA.17TQ0_
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRSo14PHPhotoLibraryCSg_TG5TA.17Tu
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.48
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.48TQ0_
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.48Tu
+- +[PhotosForwardDeclarationHelper fetchAssetsWithConversationIDs:library:]
+- _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZTQ3_
+- _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZTY4_
+- _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZTY5_
+- _$sSo25PXPhotosViewConfigurationC20CommunicationDetailsE016syndicatedAssetsC015conversationIDs27shouldShowAvatarAttribution19skipAssetCountFetch25configureActionPerformersABSgShySSG_S2bySo010PXPhotoKitoS7ManagerCcSgtYaFZySo09PXMutableg10DataSourceW0_pcfU_
+- _OBJC_CLASS_$_PHConversation
+- _OBJC_CLASS_$_PhotosForwardDeclarationHelper
+- _OBJC_METACLASS_$_PhotosForwardDeclarationHelper
+- __OBJC_$_CLASS_METHODS_PhotosForwardDeclarationHelper
+- __OBJC_CLASS_RO_$_PhotosForwardDeclarationHelper
+- __OBJC_METACLASS_RO_$_PhotosForwardDeclarationHelper
+- _objc_msgSend$fetchAssetsInAssetCollections:options:
+- _objc_msgSend$fetchAssetsWithConversationGroupIDs:options:
+- _objc_msgSend$fetchConversationsWithConversationIDs:options:
+- _objc_msgSend$librarySpecificFetchOptions
+- _objc_opt_respondsToSelector
+- block_copy_helper.7
+- block_descriptor.9
+- block_destroy_helper.8
+
+```

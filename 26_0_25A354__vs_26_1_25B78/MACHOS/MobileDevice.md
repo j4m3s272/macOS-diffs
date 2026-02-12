@@ -1,0 +1,163 @@
+## MobileDevice
+
+> `/System/Library/Templates/Data/Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice`
+
+```diff
+
+-1818.1.2.0.0
+-  __TEXT.__text: 0x29148c
+-  __TEXT.__auth_stubs: 0x40a0
++1818.40.8.0.0
++  __TEXT.__text: 0x291eac
++  __TEXT.__auth_stubs: 0x40c0
+   __TEXT.__objc_methlist: 0x3e44
+-  __TEXT.__const: 0x10680c
+-  __TEXT.__cstring: 0x76ebc
+-  __TEXT.__gcc_except_tab: 0x3dbc
++  __TEXT.__const: 0x106bfc
++  __TEXT.__cstring: 0x76f75
++  __TEXT.__gcc_except_tab: 0x3e14
+   __TEXT.__oslogstring: 0x99e
+   __TEXT.__ustring: 0x15e
+   __TEXT.__dof_MobileDev: 0x1ac1
+   __TEXT.__dof_afc: 0x6d7
+-  __TEXT.__unwind_info: 0x6a80
++  __TEXT.__unwind_info: 0x6ad0
+   __TEXT.__eh_frame: 0x6f4
+   __TEXT.__objc_classname: 0xe13
+-  __TEXT.__objc_methname: 0x71e7
+-  __TEXT.__objc_methtype: 0x25f1
++  __TEXT.__objc_methname: 0x71e8
++  __TEXT.__objc_methtype: 0x25e6
+   __TEXT.__objc_stubs: 0x5940
+-  __DATA_CONST.__got: 0x3b0
++  __DATA_CONST.__got: 0x3b8
+   __DATA_CONST.__const: 0x9a18
+   __DATA_CONST.__objc_classlist: 0x298
+   __DATA_CONST.__objc_catlist: 0x30
+   __DATA_CONST.__objc_protolist: 0x98
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x1bc0
+-  __AUTH_CONST.__auth_got: 0x2068
++  __AUTH_CONST.__auth_got: 0x2078
+   __AUTH_CONST.__auth_ptr: 0x1b8
+-  __AUTH_CONST.__const: 0x8a40
+-  __AUTH_CONST.__cfstring: 0x3d480
++  __AUTH_CONST.__const: 0x8b68
++  __AUTH_CONST.__cfstring: 0x3d520
+   __AUTH_CONST.__objc_const: 0x7200
+   __AUTH.__objc_data: 0x19f0
+   __AUTH.__data: 0x338
+
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libssl.35.dylib
+   - /usr/lib/libz.1.dylib
+-  UUID: 4808A233-AFDB-3E4A-AC95-7974880E97BD
+-  Functions: 9747
+-  Symbols:   16320
++  UUID: 8110A2E5-6AAC-3097-8536-FAF67F49A3AC
++  Functions: 9775
++  Symbols:   16365
+   CStrings:  0
+ 
+Symbols:
++ -[RamrodHostMessagePlist appendToArray:]
++ GCC_except_table128
++ GCC_except_table140
++ GCC_except_table156
++ GCC_except_table167
++ GCC_except_table168
++ GCC_except_table173
++ GCC_except_table181
++ GCC_except_table188
++ GCC_except_table191
++ GCC_except_table202
++ GCC_except_table203
++ GCC_except_table206
++ GCC_except_table207
++ GCC_except_table293
++ GCC_except_table69
++ _AMAuthInstallUpdaterSetInfoWithUARPCallbacks
++ _AMAuthInstallUpdaterSetInfoWithUARPCallbacks.cold.1
++ _AMAuthInstallUpdaterSetInfoWithUARPCallbacks.cold.2
++ _AMAuthInstallUpdaterSetInfoWithUARPCallbacks.cold.3
++ _AMAuthInstallUpdaterSetInfoWithUARPCallbacks.cold.4
++ _AMAuthInstallUpdaterSetInfoWithUARPCallbacks.cold.5
++ _AMAuthInstallUpdaterSetInfoWithUARPCallbacks.cold.6
++ _AMAuthInstallUpdaterSetInfoWithUARPCallbacks.cold.7
++ _CCMLDSA_FAULT_CANARY
++ _CFWriteStreamCopyError
++ __AMAuthInstallUpdaterSetInfoWithUARPCallbacks
++ __ZN27AMRestoreMuxedDeviceChannel16WithBulkTransferENSt3__18functionIFvvEEE
++ __ZN33AMRestoreMuxedDeviceRamrodChannel16WithBulkTransferENSt3__18functionIFvvEEE
++ __ZNKSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEE11target_typeEv
++ __ZNKSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEE6targetERKSt9type_info
++ __ZNKSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEE7__cloneEPNS0_6__baseISA_EE
++ __ZNKSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEE7__cloneEv
++ __ZNKSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEE11target_typeEv
++ __ZNKSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEE6targetERKSt9type_info
++ __ZNKSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEE7__cloneEPNS0_6__baseISE_EE
++ __ZNKSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEE7__cloneEv
++ __ZNSt3__110__function12__value_funcIFvvEEC2B8ne200100ERKS3_
++ __ZNSt3__110__function12__value_funcIFvvEED2B8ne200100Ev
++ __ZNSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEE18destroy_deallocateEv
++ __ZNSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEE7destroyEv
++ __ZNSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEED0Ev
++ __ZNSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEED1Ev
++ __ZNSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEEclEv
++ __ZNSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEE18destroy_deallocateEv
++ __ZNSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEE7destroyEv
++ __ZNSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEED0Ev
++ __ZNSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEED1Ev
++ __ZNSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEEclEv
++ __ZTINSt3__110__function6__baseIFvvEEE
++ __ZTINSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEEE
++ __ZTINSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEEE
++ __ZTIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0
++ __ZTIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0
++ __ZTSNSt3__110__function6__baseIFvvEEE
++ __ZTSNSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEEE
++ __ZTSNSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEEE
++ __ZTSZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0
++ __ZTSZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0
++ __ZTVNSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEEE
++ __ZTVNSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEEE
++ __write_buffers
++ _ccmldsa_sample_rej_uniform_eta2
++ _environ
++ _objc_msgSend$appendToArray:
++ _ramrod_message_plist_append
++ _ramrod_send_data_array
++ _ramrod_socket_send_buffers
++ _ramrod_socket_set_nopush
++ _sendmsg
++ _taDFU_osSupportsLibrary
+- -[RamrodHostMessagePlist sendToSocket:]
+- GCC_except_table138
+- GCC_except_table154
+- GCC_except_table163
+- GCC_except_table164
+- GCC_except_table171
+- GCC_except_table174
+- GCC_except_table175
+- GCC_except_table183
+- GCC_except_table196
+- GCC_except_table197
+- GCC_except_table204
+- GCC_except_table205
+- GCC_except_table67
+- _AMAuthInstallUpdaterSetInfoWithCallbacks.cold.1
+- _AMAuthInstallUpdaterSetInfoWithCallbacks.cold.2
+- _AMAuthInstallUpdaterSetInfoWithCallbacks.cold.3
+- _AMAuthInstallUpdaterSetInfoWithCallbacks.cold.4
+- _AMAuthInstallUpdaterSetInfoWithCallbacks.cold.5
+- _AMAuthInstallUpdaterSetInfoWithCallbacks.cold.6
+- _AMAuthInstallUpdaterSetInfoWithCallbacks.cold.7
+- __AMAuthInstallUpdaterSetInfoWithCallbacks
+- __write_buffer
+- _ccmldsa_sample_rej_coeffs_eta2
+- _objc_msgSend$sendToSocket:
+- _ramrod_message_plist_send
+- _ramrod_send_bytes
+
+```

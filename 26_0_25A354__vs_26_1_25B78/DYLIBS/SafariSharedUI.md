@@ -1,0 +1,190 @@
+## SafariSharedUI
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/SafariSharedUI.framework/Versions/A/SafariSharedUI`
+
+```diff
+
+-622.1.22.11.14
+-  __TEXT.__text: 0xc013c
+-  __TEXT.__auth_stubs: 0x1e50
+-  __TEXT.__objc_methlist: 0x8a94
+-  __TEXT.__const: 0x3038
+-  __TEXT.__oslogstring: 0x5e3d
+-  __TEXT.__cstring: 0xd832
+-  __TEXT.__gcc_except_tab: 0x8af0
++622.2.11.11.9
++  __TEXT.__text: 0xc0df4
++  __TEXT.__auth_stubs: 0x1e90
++  __TEXT.__objc_methlist: 0x8af4
++  __TEXT.__const: 0x3278
++  __TEXT.__oslogstring: 0x5e2d
++  __TEXT.__cstring: 0xd842
++  __TEXT.__gcc_except_tab: 0x8b1c
+   __TEXT.__ustring: 0x1a82
+   __TEXT.__dlopen_cstrs: 0x30e
+   __TEXT.__constg_swiftt: 0x24c
+-  __TEXT.__swift5_typeref: 0xeaa
++  __TEXT.__swift5_typeref: 0xfa8
+   __TEXT.__swift5_builtin: 0x3c
+-  __TEXT.__swift5_reflstr: 0xe5
+-  __TEXT.__swift5_fieldmd: 0xd0
++  __TEXT.__swift5_reflstr: 0x105
++  __TEXT.__swift5_fieldmd: 0xdc
+   __TEXT.__swift5_assocty: 0x78
+   __TEXT.__swift5_proto: 0x2c
+   __TEXT.__swift5_types: 0x1c
+   __TEXT.__swift5_capture: 0x238
+   __TEXT.__swift_as_entry: 0x3c
+   __TEXT.__swift_as_ret: 0x4c
+-  __TEXT.__unwind_info: 0x4e30
++  __TEXT.__unwind_info: 0x4e38
+   __TEXT.__eh_frame: 0xac0
+-  __TEXT.__objc_classname: 0x18f4
+-  __TEXT.__objc_methname: 0x1e88d
++  __TEXT.__objc_classname: 0x1910
++  __TEXT.__objc_methname: 0x1e901
+   __TEXT.__objc_methtype: 0x478c
+-  __TEXT.__objc_stubs: 0x12180
+-  __DATA_CONST.__got: 0xf00
+-  __DATA_CONST.__const: 0x5170
+-  __DATA_CONST.__objc_classlist: 0x510
++  __TEXT.__objc_stubs: 0x12200
++  __DATA_CONST.__got: 0xf10
++  __DATA_CONST.__const: 0x5198
++  __DATA_CONST.__objc_classlist: 0x518
+   __DATA_CONST.__objc_catlist: 0x100
+   __DATA_CONST.__objc_protolist: 0x1b0
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x5fd0
++  __DATA_CONST.__objc_selrefs: 0x5ff8
+   __DATA_CONST.__objc_protorefs: 0x28
+-  __DATA_CONST.__objc_superrefs: 0x388
++  __DATA_CONST.__objc_superrefs: 0x390
+   __DATA_CONST.__objc_arraydata: 0x18f8
+-  __AUTH_CONST.__auth_got: 0xf40
+-  __AUTH_CONST.__auth_ptr: 0x2b0
+-  __AUTH_CONST.__const: 0x1978
+-  __AUTH_CONST.__cfstring: 0xcbe0
+-  __AUTH_CONST.__objc_const: 0x108b0
++  __AUTH_CONST.__auth_got: 0xf60
++  __AUTH_CONST.__auth_ptr: 0x2c0
++  __AUTH_CONST.__const: 0x19a0
++  __AUTH_CONST.__cfstring: 0xcc00
++  __AUTH_CONST.__objc_const: 0x10928
+   __AUTH_CONST.__objc_intobj: 0x558
+   __AUTH_CONST.__objc_doubleobj: 0x40
+   __AUTH_CONST.__objc_arrayobj: 0x678
+   __AUTH_CONST.__objc_dictobj: 0x1e0
+-  __AUTH.__objc_data: 0x1200
++  __AUTH.__objc_data: 0x1250
+   __AUTH.__data: 0x328
+-  __DATA.__objc_ivar: 0xb48
+-  __DATA.__data: 0x1820
+-  __DATA.__bss: 0x8b8
++  __DATA.__objc_ivar: 0xb44
++  __DATA.__data: 0x1840
++  __DATA.__bss: 0x8c8
+   __DATA.__common: 0x50
+   __DATA_DIRTY.__objc_data: 0x2080
+   __DATA_DIRTY.__data: 0x10
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 4A175008-A8FB-3C69-8B9D-0C3BA0EAAB34
+-  Functions: 4550
+-  Symbols:   11469
++  UUID: 0229FE22-F146-3BE4-A49D-EBA8F1ABAEE5
++  Functions: 4562
++  Symbols:   11499
+   CStrings:  0
+ 
+Symbols:
++ +[WBSAppLinkEphemeralDisabler defaultDisabler]
++ +[WBSAppLinkEphemeralDisabler defaultDisabler].cold.1
++ -[WBSAppLink disableTemporarily]
++ -[WBSAppLinkEphemeralDisabler .cxx_destruct]
++ -[WBSAppLinkEphemeralDisabler disableAppLink:]
++ -[WBSAppLinkEphemeralDisabler init]
++ -[WBSAppLinkEphemeralDisabler shouldDisableAppLink:]
++ -[WBSPrivacyReportData _getRecentFirstPartiesFromThirdParty:fromStartDate:toEndDate:]
++ -[WBSPrivacyReportData _ingestPreventedThirdParties:blockedThirdParties:fromStartDate:toEndDate:completionHandler:]
++ OBJC_IVAR_$_WBSAppLinkEphemeralDisabler._appLinks
++ _CGRectGetMaxX
++ _CGRectGetMaxY
++ _OBJC_CLASS_$_WBSAppLinkEphemeralDisabler
++ _OBJC_METACLASS_$_WBSAppLinkEphemeralDisabler
++ _WBSUIStringFromRectHorizontalBounds
++ _WBSUIStringFromRectVerticalBounds
++ __115-[WBSPrivacyReportData _ingestPreventedThirdParties:blockedThirdParties:fromStartDate:toEndDate:completionHandler:]_block_invoke.70
++ __115-[WBSPrivacyReportData _ingestPreventedThirdParties:blockedThirdParties:fromStartDate:toEndDate:completionHandler:]_block_invoke.76
++ __OBJC_$_CLASS_METHODS_WBSAppLinkEphemeralDisabler
++ __OBJC_$_INSTANCE_METHODS_WBSAppLinkEphemeralDisabler
++ __OBJC_$_INSTANCE_VARIABLES_WBSAppLinkEphemeralDisabler
++ __OBJC_CLASS_RO_$_WBSAppLinkEphemeralDisabler
++ __OBJC_METACLASS_RO_$_WBSAppLinkEphemeralDisabler
++ ___115-[WBSPrivacyReportData _ingestPreventedThirdParties:blockedThirdParties:fromStartDate:toEndDate:completionHandler:]_block_invoke
++ ___115-[WBSPrivacyReportData _ingestPreventedThirdParties:blockedThirdParties:fromStartDate:toEndDate:completionHandler:]_block_invoke_2
++ ___46+[WBSAppLinkEphemeralDisabler defaultDisabler]_block_invoke
++ ___85-[WBSPrivacyReportData _getRecentFirstPartiesFromThirdParty:fromStartDate:toEndDate:]_block_invoke
++ ___85-[WBSPrivacyReportData _getRecentFirstPartiesFromThirdParty:fromStartDate:toEndDate:]_block_invoke_2
++ ___block_descriptor_48_e8_32s40r_e47_16?0"WBSContentBlockerStatisticsFirstParty"8lr40l8s32l8
++ ___block_descriptor_72_e8_32s40s48s56bs64r_e17_v16?0"NSArray"8ls32l8s40l8s48l8r64l8s56l8
++ ___block_descriptor_88_e8_32s40s48s56s64s72bs80r_e5_v8?0lr80l8s32l8s40l8s48l8s56l8s64l8s72l8
++ ___block_descriptor_88_e8_32s40s48s56s64s72s80bs_e22_v16?0"NSDictionary"8ls32l8s40l8s48l8s56l8s64l8s72l8s80l8
++ ___block_descriptor_96_e8_32s40s48s56s64s72bs80r88r_e22_v16?0"NSDictionary"8ls32l8s40l8r80l8s48l8s56l8s64l8r88l8s72l8
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ ___swift_memcpy96_8
++ __block_literal_global.84
++ _objc_msgSend$_getRecentFirstPartiesFromThirdParty:fromStartDate:toEndDate:
++ _objc_msgSend$_ingestPreventedThirdParties:blockedThirdParties:fromStartDate:toEndDate:completionHandler:
++ _objc_msgSend$defaultDisabler
++ _objc_msgSend$disableAppLink:
++ _objc_msgSend$shouldDisableAppLink:
++ _objc_msgSend$targetApplicationRecord
++ _symbolic _____ 7SwiftUI5ColorV
++ _symbolic ___________y_____y_____ySnySiGSiAByAByAByAByAByAByAByAByABy__________G_____G_____GAKG_____y_____GG_____G_____G_____ySbGG_____y_____GGGG_____GAAt 7SwiftUI6SpacerV AA15ModifiedContentV AA6HStackV AA7ForEachV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameL0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexP3KeyV AA07_OffsetO0V AA07_ShadowO0V AA010_AnimationR0V AA016_ForegroundStyleR0V AA5ColorV AA08_PaddingL0V
++ _symbolic _____yAAyAAyAAyAAyAAyAAyAAyAAy__________G_____G_____GAGG_____y_____GG_____G_____G_____ySbGG_____y_____GG 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameH0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexL3KeyV AA07_OffsetK0V AA07_ShadowK0V AA010_AnimationN0V AA016_ForegroundStyleN0V AA5ColorV
++ _symbolic _____y_____G 7SwiftUI24_ForegroundStyleModifierV AA5ColorV
++ _symbolic _____y___________ySnySiGSi_____yAEyAEyAEyAEyAEyAEyAEyAEy__________G_____G_____GAKG_____y_____GG_____G_____G_____ySbGG_____y_____GGGG 7SwiftUI13_VariadicViewO4TreeV AA13_HStackLayoutV AA7ForEachV AA15ModifiedContentV AA5ImageV AA012_AspectRatioG0V AA06_FrameG0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexR3KeyV AA07_OffsetQ0V AA07_ShadowQ0V AA010_AnimationT0V AA016_ForegroundStyleT0V AA5ColorV
++ _symbolic _____y___________y___________y_____y_____ySnySiGSiAEyAEyAEyAEyAEyAEyAEyAEyAEy__________G_____G_____GANG_____y_____GG_____G_____G_____ySbGG_____y_____GGGG_____GADtGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV AA05TupleD0V AA6SpacerV AA15ModifiedContentV AA6HStackV AA7ForEachV AA5ImageV AA012_AspectRatioG0V AA06_FrameG0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexU3KeyV AA07_OffsetT0V AA07_ShadowT0V AA010_AnimationW0V AA016_ForegroundStyleW0V AA5ColorV AA08_PaddingG0V
++ _symbolic _____y_____yAAy_____y_____y______AAy_____y_____ySnySiGSiAAyAAyAAyAAyAAyAAyAAyAAyAAy__________G_____G_____GANG_____y_____GG_____G_____G_____ySbGG_____y_____GGGG_____GAEtGGALGG_____G 7SwiftUI15ModifiedContentV AA14GeometryReaderV AA6VStackV AA9TupleViewV AA6SpacerV AA6HStackV AA7ForEachV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameQ0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexU3KeyV AA07_OffsetT0V AA07_ShadowT0V AA010_AnimationW0V AA016_ForegroundStyleW0V AA5ColorV AA08_PaddingQ0V AA05_TaskW0V
++ _symbolic _____y_____ySnySiGSi_____yADyADyADyADyADyADyADyADy__________G_____G_____GAJG_____y_____GG_____G_____G_____ySbGG_____y_____GGGG 7SwiftUI6HStackV AA7ForEachV AA15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameK0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexO3KeyV AA07_OffsetN0V AA07_ShadowN0V AA010_AnimationQ0V AA016_ForegroundStyleQ0V AA5ColorV
++ _symbolic _____y_____y_____ySnySiGSiAAyAAyAAyAAyAAyAAyAAyAAyAAy__________G_____G_____GAJG_____y_____GG_____G_____G_____ySbGG_____y_____GGGG_____G 7SwiftUI15ModifiedContentV AA6HStackV AA7ForEachV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameK0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexO3KeyV AA07_OffsetN0V AA07_ShadowN0V AA010_AnimationQ0V AA016_ForegroundStyleQ0V AA5ColorV AA08_PaddingK0V
++ _symbolic _____y_____y_____y______AAy_____y_____ySnySiGSiAAyAAyAAyAAyAAyAAyAAyAAyAAy__________G_____G_____GAMG_____y_____GG_____G_____G_____ySbGG_____y_____GGGG_____GADtGGAKG 7SwiftUI15ModifiedContentV AA6VStackV AA9TupleViewV AA6SpacerV AA6HStackV AA7ForEachV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameO0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexS3KeyV AA07_OffsetR0V AA07_ShadowR0V AA010_AnimationU0V AA016_ForegroundStyleU0V AA5ColorV AA08_PaddingO0V
++ _symbolic _____y_____y_____y_____y______ABy_____y_____ySnySiGSiAByAByAByAByAByAByAByAByABy__________G_____G_____GANG_____y_____GG_____G_____G_____ySbGG_____y_____GGGG_____GAEtGGALGG 7SwiftUI14GeometryReaderV AA15ModifiedContentV AA6VStackV AA9TupleViewV AA6SpacerV AA6HStackV AA7ForEachV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameQ0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexU3KeyV AA07_OffsetT0V AA07_ShadowT0V AA010_AnimationW0V AA016_ForegroundStyleW0V AA5ColorV AA08_PaddingQ0V
++ defaultDisabler.defaultDisabler
++ defaultDisabler.onceToken
++ get_witness_table 7SwiftUI15ModifiedContentVyAA14GeometryReaderVyACyAA6VStackVyAA9TupleViewVyAA6SpacerV_ACyAA6HStackVyAA7ForEachVySnySiGSiACyACyACyACyACyACyACyACyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameQ0VGAA12_ScaleEffectVGAZGAA21_TraitWritingModifierVyAA06ZIndexU3KeyVGGAA07_OffsetT0VGAA07_ShadowT0VGAA010_AnimationW0VySbGGAA016_ForegroundStyleW0VyAA5ColorVGGGGAA08_PaddingQ0VGAKtGGAWGGAA05_TaskW0VGAA0I0HPA31_AAA35_HPyHC_A33_AA0iW0HPyHCHC.6
+- -[WBSPrivacyReportData _ingestPreventedThirdParties:blockedThirdParties:completionHandler:]
+- -[WBSPrivacyReportData getRecentFirstPartiesFromThirdParty:]
+- OBJC_IVAR_$_WBSPrivacyReportData._dataWindowEndDate
+- OBJC_IVAR_$_WBSPrivacyReportData._dataWindowStartDate
+- __91-[WBSPrivacyReportData _ingestPreventedThirdParties:blockedThirdParties:completionHandler:]_block_invoke.70
+- __91-[WBSPrivacyReportData _ingestPreventedThirdParties:blockedThirdParties:completionHandler:]_block_invoke.76
+- ___60-[WBSPrivacyReportData getRecentFirstPartiesFromThirdParty:]_block_invoke
+- ___60-[WBSPrivacyReportData getRecentFirstPartiesFromThirdParty:]_block_invoke_2
+- ___91-[WBSPrivacyReportData _ingestPreventedThirdParties:blockedThirdParties:completionHandler:]_block_invoke
+- ___91-[WBSPrivacyReportData _ingestPreventedThirdParties:blockedThirdParties:completionHandler:]_block_invoke_2
+- ___block_descriptor_40_e8_32s_e47_16?0"WBSContentBlockerStatisticsFirstParty"8ls32l8
+- ___block_descriptor_72_e8_32s40s48s56bs64r_e5_v8?0lr64l8s32l8s40l8s48l8s56l8
+- ___block_descriptor_72_e8_32s40s48s56s64bs_e22_v16?0"NSDictionary"8ls32l8s40l8s48l8s56l8s64l8
+- ___block_descriptor_80_e8_32s40s48s56s64bs72r_e22_v16?0"NSDictionary"8ls32l8s40l8s48l8s56l8r72l8s64l8
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- ___swift_memcpy88_8
+- __block_literal_global.65
+- _objc_msgSend$_ingestPreventedThirdParties:blockedThirdParties:completionHandler:
+- _objc_msgSend$getRecentFirstPartiesFromThirdParty:
+- _symbolic ___________y_____y_____ySnySiGSiAByAByAByAByAByAByAByABy__________G_____G_____GAKG_____y_____GG_____G_____G_____ySbGGGG_____GAAt 7SwiftUI6SpacerV AA15ModifiedContentV AA6HStackV AA7ForEachV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameL0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexP3KeyV AA07_OffsetO0V AA07_ShadowO0V AA010_AnimationR0V AA08_PaddingL0V
+- _symbolic _____y___________ySnySiGSi_____yAEyAEyAEyAEyAEyAEyAEy__________G_____G_____GAKG_____y_____GG_____G_____G_____ySbGGGG 7SwiftUI13_VariadicViewO4TreeV AA13_HStackLayoutV AA7ForEachV AA15ModifiedContentV AA5ImageV AA012_AspectRatioG0V AA06_FrameG0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexR3KeyV AA07_OffsetQ0V AA07_ShadowQ0V AA010_AnimationT0V
+- _symbolic _____y___________y___________y_____y_____ySnySiGSiAEyAEyAEyAEyAEyAEyAEyAEy__________G_____G_____GANG_____y_____GG_____G_____G_____ySbGGGG_____GADtGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV AA05TupleD0V AA6SpacerV AA15ModifiedContentV AA6HStackV AA7ForEachV AA5ImageV AA012_AspectRatioG0V AA06_FrameG0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexU3KeyV AA07_OffsetT0V AA07_ShadowT0V AA010_AnimationW0V AA08_PaddingG0V
+- _symbolic _____y_____yAAy_____y_____y______AAy_____y_____ySnySiGSiAAyAAyAAyAAyAAyAAyAAyAAy__________G_____G_____GANG_____y_____GG_____G_____G_____ySbGGGG_____GAEtGGALGG_____G 7SwiftUI15ModifiedContentV AA14GeometryReaderV AA6VStackV AA9TupleViewV AA6SpacerV AA6HStackV AA7ForEachV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameQ0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexU3KeyV AA07_OffsetT0V AA07_ShadowT0V AA010_AnimationW0V AA08_PaddingQ0V AA05_TaskW0V
+- _symbolic _____y_____ySnySiGSi_____yADyADyADyADyADyADyADy__________G_____G_____GAJG_____y_____GG_____G_____G_____ySbGGGG 7SwiftUI6HStackV AA7ForEachV AA15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameK0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexO3KeyV AA07_OffsetN0V AA07_ShadowN0V AA010_AnimationQ0V
+- _symbolic _____y_____y_____ySnySiGSiAAyAAyAAyAAyAAyAAyAAyAAy__________G_____G_____GAJG_____y_____GG_____G_____G_____ySbGGGG_____G 7SwiftUI15ModifiedContentV AA6HStackV AA7ForEachV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameK0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexO3KeyV AA07_OffsetN0V AA07_ShadowN0V AA010_AnimationQ0V AA08_PaddingK0V
+- _symbolic _____y_____y_____y______AAy_____y_____ySnySiGSiAAyAAyAAyAAyAAyAAyAAyAAy__________G_____G_____GAMG_____y_____GG_____G_____G_____ySbGGGG_____GADtGGAKG 7SwiftUI15ModifiedContentV AA6VStackV AA9TupleViewV AA6SpacerV AA6HStackV AA7ForEachV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameO0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexS3KeyV AA07_OffsetR0V AA07_ShadowR0V AA010_AnimationU0V AA08_PaddingO0V
+- _symbolic _____y_____y_____y_____y______ABy_____y_____ySnySiGSiAByAByAByAByAByAByAByABy__________G_____G_____GANG_____y_____GG_____G_____G_____ySbGGGG_____GAEtGGALGG 7SwiftUI14GeometryReaderV AA15ModifiedContentV AA6VStackV AA9TupleViewV AA6SpacerV AA6HStackV AA7ForEachV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameQ0V AA12_ScaleEffectV AA21_TraitWritingModifierV AA06ZIndexU3KeyV AA07_OffsetT0V AA07_ShadowT0V AA010_AnimationW0V AA08_PaddingQ0V
+- get_witness_table 7SwiftUI15ModifiedContentVyAA14GeometryReaderVyACyAA6VStackVyAA9TupleViewVyAA6SpacerV_ACyAA6HStackVyAA7ForEachVySnySiGSiACyACyACyACyACyACyACyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameQ0VGAA12_ScaleEffectVGAZGAA21_TraitWritingModifierVyAA06ZIndexU3KeyVGGAA07_OffsetT0VGAA07_ShadowT0VGAA010_AnimationW0VySbGGGGAA08_PaddingQ0VGAKtGGAWGGAA05_TaskW0VGAA0I0HPA25_AAA29_HPyHC_A27_AA0iW0HPyHCHC.6
+
+```

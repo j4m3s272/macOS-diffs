@@ -1,0 +1,54 @@
+## SafetyMonitor
+
+> `/System/Library/PrivateFrameworks/SafetyMonitor.framework/Versions/A/SafetyMonitor`
+
+```diff
+
+-1069.0.3.0.0
++1070.0.3.0.0
+   __TEXT.__text: 0x7ae30
+   __TEXT.__auth_stubs: 0xeb0
+-  __TEXT.__objc_methlist: 0x4d84
++  __TEXT.__objc_methlist: 0x4da4
+   __TEXT.__const: 0x10b8
+   __TEXT.__dlopen_cstrs: 0x60
+   __TEXT.__cstring: 0xc0a1
+
+   __TEXT.__unwind_info: 0x1758
+   __TEXT.__eh_frame: 0x834
+   __TEXT.__objc_classname: 0x9f3
+-  __TEXT.__objc_methname: 0xc7d2
+-  __TEXT.__objc_methtype: 0x21ef
++  __TEXT.__objc_methname: 0xc831
++  __TEXT.__objc_methtype: 0x2247
+   __TEXT.__objc_stubs: 0x5820
+   __DATA_CONST.__got: 0x4a0
+   __DATA_CONST.__const: 0x9a0
+
+   __DATA_CONST.__objc_catlist: 0x10
+   __DATA_CONST.__objc_protolist: 0x120
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x22e0
++  __DATA_CONST.__objc_selrefs: 0x22f0
+   __DATA_CONST.__objc_protorefs: 0x38
+   __DATA_CONST.__objc_superrefs: 0x1b0
+   __AUTH_CONST.__auth_got: 0x768
+   __AUTH_CONST.__auth_ptr: 0x208
+   __AUTH_CONST.__const: 0x16c8
+   __AUTH_CONST.__cfstring: 0x50c0
+-  __AUTH_CONST.__objc_const: 0x8320
++  __AUTH_CONST.__objc_const: 0x8330
+   __AUTH_CONST.__objc_intobj: 0x18
+   __AUTH.__objc_data: 0x11c8
+   __AUTH.__data: 0x2d8
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 9BB1610A-ED16-32CF-B324-BF51C346A0FC
++  UUID: 9CC3209A-221F-3295-96C2-8780D737C83D
+   Functions: 2152
+   Symbols:   4059
+   CStrings:  0
+
+```

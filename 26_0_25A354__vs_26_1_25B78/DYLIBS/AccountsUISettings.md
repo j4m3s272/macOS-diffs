@@ -1,0 +1,115 @@
+## AccountsUISettings
+
+> `/System/Library/PrivateFrameworks/AccountsUISettings.framework/Versions/A/AccountsUISettings`
+
+```diff
+
+-92.0.0.0.0
+-  __TEXT.__text: 0x6dfac
+-  __TEXT.__auth_stubs: 0x1e10
++95.0.0.0.0
++  __TEXT.__text: 0x71f68
++  __TEXT.__auth_stubs: 0x1e20
+   __TEXT.__objc_methlist: 0x44c
+-  __TEXT.__const: 0x4224
++  __TEXT.__const: 0x5174
+   __TEXT.__gcc_except_tab: 0x50
+-  __TEXT.__cstring: 0x2822
++  __TEXT.__cstring: 0x2832
+   __TEXT.__dlopen_cstrs: 0x6c
+-  __TEXT.__swift5_typeref: 0x5caa
++  __TEXT.__swift5_typeref: 0x5cba
+   __TEXT.__swift5_capture: 0x938
+-  __TEXT.__oslogstring: 0x1161
+-  __TEXT.__swift5_reflstr: 0xc71
++  __TEXT.__oslogstring: 0x1171
++  __TEXT.__swift5_reflstr: 0xc81
+   __TEXT.__swift5_assocty: 0x560
+-  __TEXT.__constg_swiftt: 0x1d50
+-  __TEXT.__swift5_fieldmd: 0xf54
++  __TEXT.__constg_swiftt: 0x1d68
++  __TEXT.__swift5_fieldmd: 0xf60
+   __TEXT.__swift5_builtin: 0x3c
+   __TEXT.__swift5_proto: 0x148
+   __TEXT.__swift5_types: 0x114
+
+   __TEXT.__swift_as_ret: 0x28
+   __TEXT.__swift5_mpenum: 0x8
+   __TEXT.__swift5_protos: 0x4
+-  __TEXT.__unwind_info: 0x1480
++  __TEXT.__unwind_info: 0x14a8
+   __TEXT.__eh_frame: 0xb40
+   __TEXT.__objc_classname: 0x57
+   __TEXT.__objc_methname: 0xe29
+
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x560
+   __DATA_CONST.__objc_protorefs: 0x40
+-  __AUTH_CONST.__auth_got: 0xf18
++  __AUTH_CONST.__auth_got: 0xf20
+   __AUTH_CONST.__auth_ptr: 0x848
+   __AUTH_CONST.__const: 0x31c8
+   __AUTH_CONST.__cfstring: 0x40
+-  __AUTH_CONST.__objc_const: 0x1320
++  __AUTH_CONST.__objc_const: 0x1340
+   __AUTH.__objc_data: 0x258
+-  __AUTH.__data: 0x9e8
+-  __DATA.__data: 0x1840
+-  __DATA.__common: 0x68
+-  __DATA.__bss: 0x2ce0
++  __AUTH.__data: 0xa08
++  __DATA.__data: 0x1970
++  __DATA.__common: 0x70
++  __DATA.__bss: 0x2cf0
+   __DATA_DIRTY.__objc_data: 0xdc0
+-  __DATA_DIRTY.__data: 0x878
++  __DATA_DIRTY.__data: 0x718
+   __DATA_DIRTY.__bss: 0x110
+   __DATA_DIRTY.__common: 0x58
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 4B29F467-FA29-345C-9356-F03CA06749E5
+-  Functions: 2340
++  UUID: C4D5739D-47E8-3EEC-AB31-FC107F058011
++  Functions: 2361
+   Symbols:   1227
+   CStrings:  0
+ 
+Symbols:
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ _symbolic _____y_____y_____y___________tGG_Qo_ 7SwiftUI4ViewPAAE15navigationTitleyQrAA18LocalizedStringKeyVFQO AA4FormV AA05TupleC0V 18AccountsUISettings24AccountSuggestionSectionV AK0m4TypeO0V
++ _symbolic _____y_____y_____y_____y___________tGG_Qo_______y_____yyt_____y_____GG_AIyyt_____GtGQo_ 7SwiftUI4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AcAE15navigationTitleyQrAA18LocalizedStringKeyVFQO AA4FormV AA05TupleC0V 18AccountsUISettings24AccountSuggestionSectionV AN0q4TypeS0V AA0nfG0V AA0F4ItemV AA6ButtonV AA4TextV AA8HelpLinkV
++ get_witness_table 7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAA6HStackVyAA9TupleViewVyAEyAA03AnyH0VAA18_AspectRatioLayoutVG_AA4TextVAA6SpacerVtGGAA08_PaddingL0VGAGyAIyAR_AA0H0P8SettingsE16settingsIconSizeyQrAZ0prH0V5StyleOFQOyAK_Qo_ApRtGGGAaXHPAwaXHPAtaXHPyHC_AvA0H8ModifierHPyHCHC_A6_AaXHPyHCHC.653
++ get_witness_table 7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAA6HStackVyAA9TupleViewVyAEyAEyAA03AnyH0VAA18_AspectRatioLayoutVGAA31AccessibilityAttachmentModifierVG_AA6SpacerVtGGAA08_PaddingL0VGAGyAIyAS_AEyAkPGAStGGGAA0H0HPAxAA1_HPAuAA1_HPyHC_AwA0hO0HPyHCHC_A_AAA1_HPyHCHC.654
++ get_witness_table 7SwiftUI19_ConditionalContentVyAA6HStackVyAA9TupleViewVyAA03AnyG0V_AA4TextVAA6SpacerVtGG18AccountsUISettings020AccountIconAddButtonG0VGAA0G0HPAoaTHPyHC_AraTHPyHCHC.652
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE11contextMenu9menuItemsQrqd__yXE_tAaBRd__lFQOy18AccountsUISettings13ShowAddButtonV_AA0L0VyAA4TextVGQo_HO.650
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAcAE15navigationTitleyQrAA18LocalizedStringKeyVFQOyAA4FormVyAA05TupleC0Vy18AccountsUISettings24AccountSuggestionSectionV_AN0q4TypeS0VtGG_Qo__AA0nfG0VyAA0F4ItemVyytAA6ButtonVyAA4TextVGG_AYyytAA8HelpLinkVGtGQo_HO.349
++ get_witness_table qd0__7SwiftUI4ViewHD5_AaBPAAE5alert_11isPresented7actions7messageQrqd___AA7BindingVySbGqd_0_yXEqd_1_yXEtSyRd__AaBRd_0_AaBRd_1_r1_lFQOyAcAE11buttonStyleyQrqd__AA015PrimitiveButtonK0Rd__lFQOyAA15ModifiedContentVyANyAA0M0VyAA012_ConditionalO0Vy18AccountsUISettings019AccountTypeIconNamemC5SmallVARyAS0su3AddmC0VARyAS08BigImagexmC0VAWGGGSgGAA16_FlexFrameLayoutVGAA30_EnvironmentKeyWritingModifierVyAA10VisibilityOGG_AA025GroupedFormNavigationLinkmK0VQo__SSAA05TupleC0VyAPyAA4TextVG_A19_tGARyA18_A18_GQo_HO.651
++ get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE19textInputCompletionyQrSSFQOyAA5LabelVyAcAE19hyphenationDisabledyQrSbFQOyAA4TextV_Qo_AC8SettingsE16settingsIconSizeyQrAK0kmC0V5StyleOFQOyAA03AnyC0V_Qo_G_Qo_HO.649
++ objectdestroy.518Tm
++ objectdestroy.526Tm
++ objectdestroy.530Tm
++ objectdestroy.536Tm
++ objectdestroy.567Tm
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- _symbolic _____y_____y_____y___________tGG_SSQo_ 7SwiftUI4ViewPAAE15navigationTitleyQrqd__SyRd__lFQO AA4FormV AA05TupleC0V 18AccountsUISettings24AccountSuggestionSectionV AI0j4TypeL0V
+- _symbolic _____y_____y_____y_____y___________tGG_SSQo_______y_____yyt_____y_____GG_AIyyt_____GtGQo_ 7SwiftUI4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AcAE15navigationTitleyQrqd__SyRd__lFQO AA4FormV AA05TupleC0V 18AccountsUISettings24AccountSuggestionSectionV AL0n4TypeP0V AA0kfG0V AA0F4ItemV AA6ButtonV AA4TextV AA8HelpLinkV
+- get_witness_table 7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAA6HStackVyAA9TupleViewVyAEyAA03AnyH0VAA18_AspectRatioLayoutVG_AA4TextVAA6SpacerVtGGAA08_PaddingL0VGAGyAIyAR_AA0H0P8SettingsE16settingsIconSizeyQrAZ0prH0V5StyleOFQOyAK_Qo_ApRtGGGAaXHPAwaXHPAtaXHPyHC_AvA0H8ModifierHPyHCHC_A6_AaXHPyHCHC.652
+- get_witness_table 7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAA6HStackVyAA9TupleViewVyAEyAEyAA03AnyH0VAA18_AspectRatioLayoutVGAA31AccessibilityAttachmentModifierVG_AA6SpacerVtGGAA08_PaddingL0VGAGyAIyAS_AEyAkPGAStGGGAA0H0HPAxAA1_HPAuAA1_HPyHC_AwA0hO0HPyHCHC_A_AAA1_HPyHCHC.653
+- get_witness_table 7SwiftUI19_ConditionalContentVyAA6HStackVyAA9TupleViewVyAA03AnyG0V_AA4TextVAA6SpacerVtGG18AccountsUISettings020AccountIconAddButtonG0VGAA0G0HPAoaTHPyHC_AraTHPyHCHC.651
+- get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE11contextMenu9menuItemsQrqd__yXE_tAaBRd__lFQOy18AccountsUISettings13ShowAddButtonV_AA0L0VyAA4TextVGQo_HO.649
+- get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAcAE15navigationTitleyQrqd__SyRd__lFQOyAA4FormVyAA05TupleC0Vy18AccountsUISettings24AccountSuggestionSectionV_AL0n4TypeP0VtGG_SSQo__AA0kfG0VyAA0F4ItemVyytAA6ButtonVyAA4TextVGG_AWyytAA8HelpLinkVGtGQo_HO.349
+- get_witness_table qd0__7SwiftUI4ViewHD5_AaBPAAE5alert_11isPresented7actions7messageQrqd___AA7BindingVySbGqd_0_yXEqd_1_yXEtSyRd__AaBRd_0_AaBRd_1_r1_lFQOyAcAE11buttonStyleyQrqd__AA015PrimitiveButtonK0Rd__lFQOyAA15ModifiedContentVyANyAA0M0VyAA012_ConditionalO0Vy18AccountsUISettings019AccountTypeIconNamemC5SmallVARyAS0su3AddmC0VARyAS08BigImagexmC0VAWGGGSgGAA16_FlexFrameLayoutVGAA30_EnvironmentKeyWritingModifierVyAA10VisibilityOGG_AA025GroupedFormNavigationLinkmK0VQo__SSAA05TupleC0VyAPyAA4TextVG_A19_tGARyA18_A18_GQo_HO.650
+- get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE19textInputCompletionyQrSSFQOyAA5LabelVyAcAE19hyphenationDisabledyQrSbFQOyAA4TextV_Qo_AC8SettingsE16settingsIconSizeyQrAK0kmC0V5StyleOFQOyAA03AnyC0V_Qo_G_Qo_HO.648
+- objectdestroy.517Tm
+- objectdestroy.525Tm
+- objectdestroy.529Tm
+- objectdestroy.535Tm
+- objectdestroy.566Tm
+
+```

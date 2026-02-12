@@ -1,0 +1,995 @@
+## MapKit
+
+> `/System/iOSSupport/System/Library/Frameworks/MapKit.framework/Versions/A/MapKit`
+
+```diff
+
+-2504.21.8.4.20
+-  __TEXT.__text: 0x1f7178
++2504.22.10.2.7
++  __TEXT.__text: 0x1f7f78
+   __TEXT.__auth_stubs: 0x1db0
+-  __TEXT.__objc_methlist: 0x262bc
++  __TEXT.__objc_methlist: 0x2637c
+   __TEXT.__const: 0x1ce0
+   __TEXT.__dlopen_cstrs: 0x62
+   __TEXT.__gcc_except_tab: 0x6400
+   __TEXT.__oslogstring: 0x657a
+   __TEXT.__cstring: 0xfb28
+   __TEXT.__ustring: 0x19c
+-  __TEXT.__unwind_info: 0x8888
+-  __TEXT.__objc_classname: 0x5202
+-  __TEXT.__objc_methname: 0x61ed7
+-  __TEXT.__objc_methtype: 0x17872
+-  __TEXT.__objc_stubs: 0x3eae0
++  __TEXT.__unwind_info: 0x8898
++  __TEXT.__objc_classname: 0x521c
++  __TEXT.__objc_methname: 0x624f3
++  __TEXT.__objc_methtype: 0x179fd
++  __TEXT.__objc_stubs: 0x3ecc0
+   __DATA_CONST.__got: 0x1ba8
+-  __DATA_CONST.__const: 0x7778
++  __DATA_CONST.__const: 0x77a0
+   __DATA_CONST.__objc_classlist: 0x1098
+   __DATA_CONST.__objc_catlist: 0x1e8
+   __DATA_CONST.__objc_protolist: 0x638
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x14450
++  __DATA_CONST.__objc_selrefs: 0x144d0
+   __DATA_CONST.__objc_protorefs: 0xd8
+   __DATA_CONST.__objc_superrefs: 0xd88
+   __DATA_CONST.__objc_arraydata: 0x6a0
+   __AUTH_CONST.__auth_got: 0xef0
+   __AUTH_CONST.__const: 0x2960
+   __AUTH_CONST.__cfstring: 0x10960
+-  __AUTH_CONST.__objc_const: 0x43090
++  __AUTH_CONST.__objc_const: 0x433d0
+   __AUTH_CONST.__objc_doubleobj: 0x240
+   __AUTH_CONST.__objc_intobj: 0xf00
+   __AUTH_CONST.__objc_dictobj: 0x190
+   __AUTH_CONST.__objc_arrayobj: 0x480
+   __AUTH_CONST.__objc_floatobj: 0x70
+   __AUTH.__objc_data: 0x64f0
+-  __DATA.__objc_ivar: 0x318c
++  __DATA.__objc_ivar: 0x31e0
+   __DATA.__data: 0x4b68
+   __DATA.__bss: 0x8a0
+   __DATA.__common: 0x10
+
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libicucore.A.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: B483005A-F6AB-3796-A21A-C3D333825164
+-  Functions: 12730
+-  Symbols:   32490
++  UUID: D4751764-DE2B-34DA-B62B-FE74007A9753
++  Functions: 12746
++  Symbols:   32543
+   CStrings:  0
+ 
+Symbols:
++ +[_MKURLBuilder URLForDirectionsToMapItems:transport:]
++ -[MKAutocompleteAnalyticsProvider updateStateWithQuery:queryTokens:visibleSuggestionEntries:responseStatus:modelVersion:rolloutId:rolloutDeploymentId:rolloutFactorpackId:rolloutRampId:experimentId:deploymentId:treatmentId:experimentDescription:]
++ -[MKAutocompleteAnalyticsState deploymentId]
++ -[MKAutocompleteAnalyticsState experimentDescription]
++ -[MKAutocompleteAnalyticsState experimentId]
++ -[MKAutocompleteAnalyticsState initWithQuery:queryTokens:suggestionEntries:responseStatus:modelVersion:rolloutId:rolloutDeploymentId:rolloutFactorpackId:rolloutRampId:experimentId:deploymentId:treatmentId:experimentDescription:]
++ -[MKAutocompleteAnalyticsState modelVersion]
++ -[MKAutocompleteAnalyticsState responseStatus]
++ -[MKAutocompleteAnalyticsState rolloutDeploymentId]
++ -[MKAutocompleteAnalyticsState rolloutFactorpackId]
++ -[MKAutocompleteAnalyticsState rolloutId]
++ -[MKAutocompleteAnalyticsState rolloutRampId]
++ -[MKAutocompleteAnalyticsState treatmentId]
++ -[MKCompassButton _isListeningForYawUpdateNotifications]
++ -[MKCompassButton _setListeningForYawUpdateNotifications:]
++ -[MKCompassButton _updateListeningForYawNotifications]
++ -[MKCompassButton setAlpha:]
++ -[MKCompassButton setHidden:]
++ -[MKLocalSearchKeypressMetrics initWithQuery:queryTokens:suggestionEntries:responseStatus:modelVersion:rolloutId:rolloutDeploymentId:rolloutFactorpackId:rolloutRampId:experimentId:deploymentId:treatmentId:experimentDescription:]
++ -[MKMapItem(GEOURLLocationQueryItem) _locationQueryItem]
++ -[MKMapView(Gestures) gestureController:gestureRecognizer:shouldReceiveTouch:]
++ CreatePathForPolygon.40180
++ GCC_except_table10150
++ GCC_except_table10215
++ GCC_except_table10218
++ GCC_except_table10281
++ GCC_except_table10283
++ GCC_except_table10302
++ GCC_except_table10509
++ GCC_except_table10510
++ GCC_except_table10511
++ GCC_except_table10565
++ GCC_except_table10589
++ GCC_except_table10604
++ GCC_except_table10629
++ GCC_except_table10688
++ GCC_except_table10692
++ GCC_except_table10695
++ GCC_except_table10705
++ GCC_except_table10713
++ GCC_except_table10716
++ GCC_except_table10725
++ GCC_except_table10727
++ GCC_except_table10728
++ GCC_except_table10731
++ GCC_except_table10734
++ GCC_except_table10754
++ GCC_except_table10755
++ GCC_except_table10937
++ GCC_except_table11020
++ GCC_except_table11024
++ GCC_except_table11028
++ GCC_except_table11030
++ GCC_except_table11032
++ GCC_except_table11034
++ GCC_except_table11036
++ GCC_except_table11038
++ GCC_except_table11040
++ GCC_except_table11044
++ GCC_except_table11068
++ GCC_except_table11070
++ GCC_except_table11094
++ GCC_except_table11169
++ GCC_except_table11172
++ GCC_except_table11173
++ GCC_except_table11175
++ GCC_except_table11176
++ GCC_except_table11184
++ GCC_except_table11186
++ GCC_except_table11188
++ GCC_except_table11192
++ GCC_except_table11287
++ GCC_except_table11288
++ GCC_except_table11295
++ GCC_except_table11395
++ GCC_except_table11425
++ GCC_except_table11427
++ GCC_except_table11462
++ GCC_except_table11466
++ GCC_except_table11747
++ GCC_except_table11786
++ GCC_except_table11813
++ GCC_except_table11854
++ GCC_except_table11858
++ GCC_except_table11859
++ GCC_except_table11862
++ GCC_except_table11863
++ GCC_except_table11865
++ GCC_except_table11866
++ GCC_except_table11867
++ GCC_except_table11868
++ GCC_except_table11871
++ GCC_except_table11872
++ GCC_except_table11873
++ GCC_except_table11900
++ GCC_except_table11934
++ GCC_except_table11935
++ GCC_except_table11940
++ GCC_except_table11943
++ GCC_except_table11945
++ GCC_except_table11946
++ GCC_except_table11947
++ GCC_except_table11979
++ GCC_except_table12246
++ GCC_except_table12247
++ GCC_except_table12248
++ GCC_except_table12249
++ GCC_except_table12383
++ GCC_except_table12384
++ GCC_except_table12493
++ GCC_except_table12513
++ GCC_except_table12515
++ GCC_except_table12537
++ GCC_except_table12541
++ GCC_except_table12542
++ GCC_except_table12548
++ GCC_except_table12549
++ GCC_except_table12550
++ GCC_except_table12551
++ GCC_except_table12576
++ GCC_except_table12587
++ GCC_except_table12590
++ GCC_except_table1319
++ GCC_except_table1351
++ GCC_except_table1391
++ GCC_except_table1643
++ GCC_except_table1694
++ GCC_except_table1725
++ GCC_except_table1728
++ GCC_except_table1732
++ GCC_except_table1734
++ GCC_except_table1737
++ GCC_except_table1739
++ GCC_except_table1742
++ GCC_except_table1744
++ GCC_except_table1747
++ GCC_except_table1771
++ GCC_except_table1776
++ GCC_except_table1781
++ GCC_except_table1860
++ GCC_except_table1902
++ GCC_except_table1924
++ GCC_except_table1928
++ GCC_except_table1953
++ GCC_except_table2037
++ GCC_except_table2251
++ GCC_except_table2253
++ GCC_except_table2255
++ GCC_except_table2258
++ GCC_except_table2269
++ GCC_except_table2287
++ GCC_except_table2549
++ GCC_except_table2600
++ GCC_except_table2963
++ GCC_except_table2968
++ GCC_except_table2971
++ GCC_except_table2976
++ GCC_except_table2978
++ GCC_except_table2980
++ GCC_except_table2982
++ GCC_except_table2984
++ GCC_except_table2986
++ GCC_except_table2988
++ GCC_except_table3034
++ GCC_except_table3036
++ GCC_except_table3154
++ GCC_except_table3159
++ GCC_except_table3163
++ GCC_except_table3169
++ GCC_except_table3174
++ GCC_except_table3282
++ GCC_except_table3286
++ GCC_except_table3294
++ GCC_except_table3302
++ GCC_except_table3308
++ GCC_except_table3314
++ GCC_except_table3319
++ GCC_except_table3375
++ GCC_except_table3673
++ GCC_except_table3719
++ GCC_except_table3723
++ GCC_except_table3732
++ GCC_except_table3772
++ GCC_except_table3775
++ GCC_except_table3778
++ GCC_except_table3819
++ GCC_except_table3834
++ GCC_except_table3839
++ GCC_except_table3842
++ GCC_except_table3845
++ GCC_except_table3867
++ GCC_except_table3871
++ GCC_except_table3873
++ GCC_except_table3877
++ GCC_except_table3880
++ GCC_except_table3922
++ GCC_except_table3940
++ GCC_except_table3947
++ GCC_except_table3959
++ GCC_except_table3962
++ GCC_except_table3982
++ GCC_except_table3984
++ GCC_except_table3990
++ GCC_except_table3993
++ GCC_except_table4002
++ GCC_except_table4010
++ GCC_except_table4017
++ GCC_except_table4020
++ GCC_except_table4025
++ GCC_except_table4059
++ GCC_except_table4067
++ GCC_except_table4070
++ GCC_except_table4342
++ GCC_except_table4373
++ GCC_except_table4396
++ GCC_except_table4523
++ GCC_except_table4531
++ GCC_except_table4600
++ GCC_except_table5145
++ GCC_except_table5334
++ GCC_except_table5342
++ GCC_except_table5610
++ GCC_except_table5665
++ GCC_except_table5671
++ GCC_except_table5673
++ GCC_except_table5678
++ GCC_except_table5681
++ GCC_except_table5692
++ GCC_except_table5695
++ GCC_except_table5787
++ GCC_except_table5870
++ GCC_except_table5962
++ GCC_except_table5998
++ GCC_except_table6030
++ GCC_except_table6034
++ GCC_except_table6108
++ GCC_except_table6162
++ GCC_except_table6165
++ GCC_except_table6167
++ GCC_except_table6192
++ GCC_except_table6196
++ GCC_except_table6211
++ GCC_except_table6213
++ GCC_except_table6254
++ GCC_except_table6425
++ GCC_except_table6502
++ GCC_except_table6518
++ GCC_except_table6551
++ GCC_except_table6554
++ GCC_except_table6570
++ GCC_except_table6576
++ GCC_except_table6588
++ GCC_except_table6612
++ GCC_except_table6687
++ GCC_except_table6730
++ GCC_except_table6785
++ GCC_except_table6990
++ GCC_except_table6993
++ GCC_except_table7002
++ GCC_except_table7003
++ GCC_except_table7188
++ GCC_except_table7195
++ GCC_except_table7223
++ GCC_except_table7226
++ GCC_except_table7337
++ GCC_except_table7378
++ GCC_except_table7379
++ GCC_except_table7380
++ GCC_except_table7381
++ GCC_except_table7391
++ GCC_except_table7392
++ GCC_except_table7393
++ GCC_except_table7394
++ GCC_except_table7574
++ GCC_except_table7628
++ GCC_except_table7649
++ GCC_except_table7655
++ GCC_except_table8044
++ GCC_except_table8140
++ GCC_except_table8154
++ GCC_except_table8159
++ GCC_except_table8400
++ GCC_except_table8455
++ GCC_except_table8596
++ GCC_except_table8702
++ GCC_except_table8705
++ GCC_except_table8856
++ GCC_except_table8989
++ GCC_except_table9007
++ GCC_except_table9010
++ GCC_except_table9204
++ GCC_except_table9223
++ GCC_except_table9225
++ GCC_except_table9325
++ GCC_except_table9326
++ GCC_except_table9329
++ GCC_except_table9365
++ GCC_except_table9380
++ GCC_except_table9432
++ GCC_except_table9539
++ GCC_except_table9541
++ GCC_except_table9543
++ GCC_except_table9560
++ GCC_except_table9562
++ GCC_except_table9563
++ GCC_except_table9635
++ GCC_except_table9740
++ GCC_except_table9742
++ GCC_except_table9743
++ GCC_except_table9746
++ GCC_except_table9749
++ GCC_except_table9752
++ GCC_except_table9753
++ GCC_except_table9755
++ GCC_except_table9776
++ GCC_except_table9777
++ GCC_except_table9780
++ GCC_except_table9802
++ GCC_except_table9815
++ GCC_except_table9838
++ GCC_except_table9844
++ MKGetMKRemoteUILog.23362
++ MKGetMKRemoteUILog.log.23365
++ MKGetMKRemoteUILog.onceToken.23364
++ MKMapConfigurationKVOContext.29765
++ OBJC_IVAR_$_MKAutocompleteAnalyticsState._deploymentId
++ OBJC_IVAR_$_MKAutocompleteAnalyticsState._experimentDescription
++ OBJC_IVAR_$_MKAutocompleteAnalyticsState._experimentId
++ OBJC_IVAR_$_MKAutocompleteAnalyticsState._modelVersion
++ OBJC_IVAR_$_MKAutocompleteAnalyticsState._responseStatus
++ OBJC_IVAR_$_MKAutocompleteAnalyticsState._rolloutDeploymentId
++ OBJC_IVAR_$_MKAutocompleteAnalyticsState._rolloutFactorpackId
++ OBJC_IVAR_$_MKAutocompleteAnalyticsState._rolloutId
++ OBJC_IVAR_$_MKAutocompleteAnalyticsState._rolloutRampId
++ OBJC_IVAR_$_MKAutocompleteAnalyticsState._treatmentId
++ OBJC_IVAR_$_MKCompassButton._listeningForYawUpdateNotifications
++ OBJC_IVAR_$_MKLocalSearchKeypressMetrics._deploymentId
++ OBJC_IVAR_$_MKLocalSearchKeypressMetrics._experimentDescription
++ OBJC_IVAR_$_MKLocalSearchKeypressMetrics._experimentId
++ OBJC_IVAR_$_MKLocalSearchKeypressMetrics._modelVersion
++ OBJC_IVAR_$_MKLocalSearchKeypressMetrics._responseStatus
++ OBJC_IVAR_$_MKLocalSearchKeypressMetrics._rolloutDeploymentId
++ OBJC_IVAR_$_MKLocalSearchKeypressMetrics._rolloutFactorpackId
++ OBJC_IVAR_$_MKLocalSearchKeypressMetrics._rolloutId
++ OBJC_IVAR_$_MKLocalSearchKeypressMetrics._rolloutRampId
++ OBJC_IVAR_$_MKLocalSearchKeypressMetrics._treatmentId
++ _MKMapViewShouldUseUnsafeDelegate.onceToken.22190
++ _MKMapViewShouldUseUnsafeDelegate.onceToken.36175
++ _MKMapViewShouldUseUnsafeDelegate.onceToken.44398
++ _MKMapViewShouldUseUnsafeDelegate.useUnsafeDelegate.22192
++ _MKMapViewShouldUseUnsafeDelegate.useUnsafeDelegate.36176
++ _MKMapViewShouldUseUnsafeDelegate.useUnsafeDelegate.44400
++ _ZL12fillTemplateP15NSMutableStringP8NSStringl.44195
++ __Block_byref_object_copy_.22546
++ __Block_byref_object_copy_.23912
++ __Block_byref_object_copy_.32686
++ __Block_byref_object_copy_.37277
++ __Block_byref_object_copy_.39300
++ __Block_byref_object_copy_.39455
++ __Block_byref_object_copy_.39650
++ __Block_byref_object_copy_.40588
++ __Block_byref_object_copy_.40937
++ __Block_byref_object_copy_.42009
++ __Block_byref_object_copy_.46003
++ __Block_byref_object_dispose_.22547
++ __Block_byref_object_dispose_.23913
++ __Block_byref_object_dispose_.32687
++ __Block_byref_object_dispose_.37278
++ __Block_byref_object_dispose_.39301
++ __Block_byref_object_dispose_.39456
++ __Block_byref_object_dispose_.39651
++ __Block_byref_object_dispose_.40589
++ __Block_byref_object_dispose_.40938
++ __Block_byref_object_dispose_.42010
++ __Block_byref_object_dispose_.46004
++ __MKGetMKRemoteUILog_block_invoke.23367
++ __OBJC_$_CLASS_METHODS_MKMapItem(WalletSPI|PunchInHintsSPI|BrowseCategory|NSUserActivity_BrandStores|GEOPlaceCard|Localization|AssistantUI|Internal|MKMapItemSerialization|MKMapItemDragAndDropSupport|GEOQuickLinkHelper|MUPlacePhotoHelpers|MXExtensionHelper|MKMapItemExtras|MKMapItemVCardHelpers|GEOURLLocationQueryItem)
++ __OBJC_$_INSTANCE_METHODS_MKMapItem(WalletSPI|PunchInHintsSPI|BrowseCategory|NSUserActivity_BrandStores|GEOPlaceCard|Localization|AssistantUI|Internal|MKMapItemSerialization|MKMapItemDragAndDropSupport|GEOQuickLinkHelper|MUPlacePhotoHelpers|MXExtensionHelper|MKMapItemExtras|MKMapItemVCardHelpers|GEOURLLocationQueryItem)
++ __OBJC_CLASS_PROTOCOLS_$_MKMapItem(WalletSPI|PunchInHintsSPI|BrowseCategory|NSUserActivity_BrandStores|GEOPlaceCard|Localization|AssistantUI|Internal|MKMapItemSerialization|MKMapItemDragAndDropSupport|GEOQuickLinkHelper|MUPlacePhotoHelpers|MXExtensionHelper|MKMapItemExtras|MKMapItemVCardHelpers|GEOURLLocationQueryItem)
++ ___245-[MKAutocompleteAnalyticsProvider updateStateWithQuery:queryTokens:visibleSuggestionEntries:responseStatus:modelVersion:rolloutId:rolloutDeploymentId:rolloutFactorpackId:rolloutRampId:experimentId:deploymentId:treatmentId:experimentDescription:]_block_invoke
++ ___MKMapViewShouldUseUnsafeDelegate_block_invoke.22195
++ ___MKMapViewShouldUseUnsafeDelegate_block_invoke.36182
++ ___MKMapViewShouldUseUnsafeDelegate_block_invoke.44403
++ ___block_descriptor_140_e8_32s40s48s56s64s72s80s88s96s104s112s120s128s_e5_v8?0ls32l8s40l8s48l8s56l8s64l8s72l8s80l8s88l8s96l8s104l8s112l8s120l8s128l8
++ ___initMetrics_block_invoke.36212
++ ___initMetrics_block_invoke.46791
++ __block_literal_global.104.33792
++ __block_literal_global.107.36392
++ __block_literal_global.12.37057
++ __block_literal_global.13.36299
++ __block_literal_global.131.36412
++ __block_literal_global.143.36420
++ __block_literal_global.16.29983
++ __block_literal_global.182.36452
++ __block_literal_global.19.35709
++ __block_literal_global.20.44399
++ __block_literal_global.22.26771
++ __block_literal_global.22191
++ __block_literal_global.22544
++ __block_literal_global.23035
++ __block_literal_global.23259
++ __block_literal_global.23389
++ __block_literal_global.23897
++ __block_literal_global.24479
++ __block_literal_global.25.26671
++ __block_literal_global.25449
++ __block_literal_global.25957
++ __block_literal_global.26768
++ __block_literal_global.268.36515
++ __block_literal_global.28.26673
++ __block_literal_global.28083
++ __block_literal_global.28558
++ __block_literal_global.28928
++ __block_literal_global.29096
++ __block_literal_global.29503
++ __block_literal_global.29735
++ __block_literal_global.29976
++ __block_literal_global.3.40597
++ __block_literal_global.30173
++ __block_literal_global.30345
++ __block_literal_global.30813
++ __block_literal_global.31116
++ __block_literal_global.33809
++ __block_literal_global.33972
++ __block_literal_global.34791
++ __block_literal_global.353.36570
++ __block_literal_global.35707
++ __block_literal_global.36192
++ __block_literal_global.36280
++ __block_literal_global.37065
++ __block_literal_global.37581
++ __block_literal_global.37786
++ __block_literal_global.38.36325
++ __block_literal_global.38016
++ __block_literal_global.39297
++ __block_literal_global.39463
++ __block_literal_global.40.34025
++ __block_literal_global.40600
++ __block_literal_global.41347
++ __block_literal_global.41727
++ __block_literal_global.42972
++ __block_literal_global.43203
++ __block_literal_global.43474
++ __block_literal_global.43901
++ __block_literal_global.44394
++ __block_literal_global.444.36608
++ __block_literal_global.44999
++ __block_literal_global.45229
++ __block_literal_global.45654
++ __block_literal_global.45911
++ __block_literal_global.46359
++ __block_literal_global.46745
++ __block_literal_global.475.36622
++ __block_literal_global.5.36281
++ __block_literal_global.52.36337
++ __block_literal_global.54.30168
++ __block_literal_global.67.36350
++ __block_literal_global.83.37783
++ __block_literal_global.85.37802
++ __block_literal_global.87.36372
++ __block_literal_global.87.37792
++ __block_literal_global.97.36380
++ _initMetrics.onceToken.36191
++ _initMetrics.onceToken.38015
++ _initMetrics.onceToken.46744
++ _mayExtendOutsideBounds.once.39296
++ _mayExtendOutsideBounds.tiboOrLater.39298
++ _objc_msgSend$_isListeningForYawUpdateNotifications
++ _objc_msgSend$_locationQueryItem
++ _objc_msgSend$_setListeningForYawUpdateNotifications:
++ _objc_msgSend$_updateListeningForYawNotifications
++ _objc_msgSend$captureClientACKeypressWithQuery:queryTokens:entries:keypressStatus:responseStatus:GEOModelMetadata_modelVersion:GEOModelMetadata_rolloutId:GEOModelMetadata_rolloutDeploymentId:GEOModelMetadata_rolloutFactorpackId:GEOModelMetadata_rolloutRampId:GEOExperimentMetadata_experimentId:GEOExperimentMetadata_deploymentId:GEOExperimentMetadata_treatmentId:GEOExperimentMetadata_experimentDescription:
++ _objc_msgSend$deploymentId
++ _objc_msgSend$experimentDescription
++ _objc_msgSend$experimentId
++ _objc_msgSend$gestureController:gestureRecognizer:shouldReceiveTouch:
++ _objc_msgSend$initWithQuery:queryTokens:suggestionEntries:responseStatus:modelVersion:rolloutId:rolloutDeploymentId:rolloutFactorpackId:rolloutRampId:experimentId:deploymentId:treatmentId:experimentDescription:
++ _objc_msgSend$mapView:gestureRecognizer:shouldReceiveTouch:
++ _objc_msgSend$modelVersion
++ _objc_msgSend$responseStatus
++ _objc_msgSend$rolloutDeploymentId
++ _objc_msgSend$rolloutFactorpackId
++ _objc_msgSend$rolloutId
++ _objc_msgSend$rolloutRampId
++ _objc_msgSend$treatmentId
++ sharedInstance.once.37056
++ sharedInstance.onceToken.23258
++ sharedInstance.onceToken.39462
+- -[MKAutocompleteAnalyticsProvider updateStateWithQuery:queryTokens:visibleSuggestionEntries:]
+- -[MKAutocompleteAnalyticsState initWithQuery:queryTokens:suggestionEntries:]
+- -[MKLocalSearchKeypressMetrics initWithQuery:queryTokens:suggestionEntries:]
+- -[MKMapView _stopPostingCompassUpdateNotifications]
+- -[MKMapView(Gestures) gestureController:shouldReceiveTouch:]
+- CreatePathForPolygon.40166
+- GCC_except_table10145
+- GCC_except_table10210
+- GCC_except_table10213
+- GCC_except_table10276
+- GCC_except_table10278
+- GCC_except_table10297
+- GCC_except_table10504
+- GCC_except_table10505
+- GCC_except_table10506
+- GCC_except_table10560
+- GCC_except_table10584
+- GCC_except_table10599
+- GCC_except_table10624
+- GCC_except_table10683
+- GCC_except_table10685
+- GCC_except_table10687
+- GCC_except_table10700
+- GCC_except_table10708
+- GCC_except_table10709
+- GCC_except_table10711
+- GCC_except_table10718
+- GCC_except_table10720
+- GCC_except_table10721
+- GCC_except_table10722
+- GCC_except_table10749
+- GCC_except_table10750
+- GCC_except_table10932
+- GCC_except_table11010
+- GCC_except_table11018
+- GCC_except_table11019
+- GCC_except_table11025
+- GCC_except_table11027
+- GCC_except_table11029
+- GCC_except_table11031
+- GCC_except_table11033
+- GCC_except_table11035
+- GCC_except_table11039
+- GCC_except_table11063
+- GCC_except_table11065
+- GCC_except_table11089
+- GCC_except_table11158
+- GCC_except_table11159
+- GCC_except_table11160
+- GCC_except_table11166
+- GCC_except_table11167
+- GCC_except_table11174
+- GCC_except_table11178
+- GCC_except_table11181
+- GCC_except_table11182
+- GCC_except_table11282
+- GCC_except_table11283
+- GCC_except_table11290
+- GCC_except_table11390
+- GCC_except_table11420
+- GCC_except_table11422
+- GCC_except_table11457
+- GCC_except_table11461
+- GCC_except_table11741
+- GCC_except_table11770
+- GCC_except_table11797
+- GCC_except_table11825
+- GCC_except_table11826
+- GCC_except_table11836
+- GCC_except_table11838
+- GCC_except_table11843
+- GCC_except_table11846
+- GCC_except_table11847
+- GCC_except_table11849
+- GCC_except_table11850
+- GCC_except_table11851
+- GCC_except_table11855
+- GCC_except_table11856
+- GCC_except_table11884
+- GCC_except_table11913
+- GCC_except_table11918
+- GCC_except_table11919
+- GCC_except_table11924
+- GCC_except_table11927
+- GCC_except_table11930
+- GCC_except_table11931
+- GCC_except_table11963
+- GCC_except_table12230
+- GCC_except_table12231
+- GCC_except_table12232
+- GCC_except_table12233
+- GCC_except_table12367
+- GCC_except_table12368
+- GCC_except_table12477
+- GCC_except_table12497
+- GCC_except_table12499
+- GCC_except_table12521
+- GCC_except_table12525
+- GCC_except_table12526
+- GCC_except_table12532
+- GCC_except_table12533
+- GCC_except_table12534
+- GCC_except_table12535
+- GCC_except_table12560
+- GCC_except_table12571
+- GCC_except_table12574
+- GCC_except_table1320
+- GCC_except_table1352
+- GCC_except_table1392
+- GCC_except_table1644
+- GCC_except_table1695
+- GCC_except_table1726
+- GCC_except_table1729
+- GCC_except_table1733
+- GCC_except_table1735
+- GCC_except_table1738
+- GCC_except_table1740
+- GCC_except_table1743
+- GCC_except_table1745
+- GCC_except_table1748
+- GCC_except_table1772
+- GCC_except_table1777
+- GCC_except_table1782
+- GCC_except_table1861
+- GCC_except_table1903
+- GCC_except_table1925
+- GCC_except_table1929
+- GCC_except_table1954
+- GCC_except_table2038
+- GCC_except_table2252
+- GCC_except_table2254
+- GCC_except_table2256
+- GCC_except_table2264
+- GCC_except_table2270
+- GCC_except_table2288
+- GCC_except_table2550
+- GCC_except_table2601
+- GCC_except_table2964
+- GCC_except_table2969
+- GCC_except_table2973
+- GCC_except_table2977
+- GCC_except_table2979
+- GCC_except_table2981
+- GCC_except_table2983
+- GCC_except_table2985
+- GCC_except_table2987
+- GCC_except_table2989
+- GCC_except_table3035
+- GCC_except_table3037
+- GCC_except_table3155
+- GCC_except_table3160
+- GCC_except_table3165
+- GCC_except_table3170
+- GCC_except_table3175
+- GCC_except_table3283
+- GCC_except_table3287
+- GCC_except_table3295
+- GCC_except_table3303
+- GCC_except_table3309
+- GCC_except_table3315
+- GCC_except_table3320
+- GCC_except_table3376
+- GCC_except_table3674
+- GCC_except_table3720
+- GCC_except_table3727
+- GCC_except_table3733
+- GCC_except_table3774
+- GCC_except_table3776
+- GCC_except_table3779
+- GCC_except_table3825
+- GCC_except_table3837
+- GCC_except_table3841
+- GCC_except_table3844
+- GCC_except_table3846
+- GCC_except_table3868
+- GCC_except_table3872
+- GCC_except_table3874
+- GCC_except_table3878
+- GCC_except_table3883
+- GCC_except_table3938
+- GCC_except_table3944
+- GCC_except_table3955
+- GCC_except_table3960
+- GCC_except_table3981
+- GCC_except_table3983
+- GCC_except_table3989
+- GCC_except_table3991
+- GCC_except_table3998
+- GCC_except_table4003
+- GCC_except_table4011
+- GCC_except_table4019
+- GCC_except_table4022
+- GCC_except_table4028
+- GCC_except_table4060
+- GCC_except_table4068
+- GCC_except_table4071
+- GCC_except_table4343
+- GCC_except_table4374
+- GCC_except_table4397
+- GCC_except_table4526
+- GCC_except_table4532
+- GCC_except_table4601
+- GCC_except_table5146
+- GCC_except_table5335
+- GCC_except_table5343
+- GCC_except_table5611
+- GCC_except_table5670
+- GCC_except_table5672
+- GCC_except_table5676
+- GCC_except_table5680
+- GCC_except_table5691
+- GCC_except_table5694
+- GCC_except_table5697
+- GCC_except_table5788
+- GCC_except_table5872
+- GCC_except_table5963
+- GCC_except_table5999
+- GCC_except_table6031
+- GCC_except_table6035
+- GCC_except_table6109
+- GCC_except_table6163
+- GCC_except_table6166
+- GCC_except_table6168
+- GCC_except_table6193
+- GCC_except_table6197
+- GCC_except_table6212
+- GCC_except_table6214
+- GCC_except_table6255
+- GCC_except_table6426
+- GCC_except_table6503
+- GCC_except_table6519
+- GCC_except_table6553
+- GCC_except_table6555
+- GCC_except_table6575
+- GCC_except_table6578
+- GCC_except_table6590
+- GCC_except_table6613
+- GCC_except_table6688
+- GCC_except_table6731
+- GCC_except_table6786
+- GCC_except_table6986
+- GCC_except_table6989
+- GCC_except_table6998
+- GCC_except_table6999
+- GCC_except_table7184
+- GCC_except_table7191
+- GCC_except_table7219
+- GCC_except_table7222
+- GCC_except_table7333
+- GCC_except_table7369
+- GCC_except_table7370
+- GCC_except_table7371
+- GCC_except_table7372
+- GCC_except_table7386
+- GCC_except_table7387
+- GCC_except_table7388
+- GCC_except_table7389
+- GCC_except_table7570
+- GCC_except_table7624
+- GCC_except_table7641
+- GCC_except_table7651
+- GCC_except_table8040
+- GCC_except_table8136
+- GCC_except_table8150
+- GCC_except_table8155
+- GCC_except_table8395
+- GCC_except_table8450
+- GCC_except_table8591
+- GCC_except_table8695
+- GCC_except_table8697
+- GCC_except_table8851
+- GCC_except_table8984
+- GCC_except_table9002
+- GCC_except_table9005
+- GCC_except_table9199
+- GCC_except_table9218
+- GCC_except_table9220
+- GCC_except_table9320
+- GCC_except_table9321
+- GCC_except_table9324
+- GCC_except_table9360
+- GCC_except_table9375
+- GCC_except_table9427
+- GCC_except_table9534
+- GCC_except_table9536
+- GCC_except_table9538
+- GCC_except_table9553
+- GCC_except_table9555
+- GCC_except_table9557
+- GCC_except_table9630
+- GCC_except_table9733
+- GCC_except_table9734
+- GCC_except_table9735
+- GCC_except_table9737
+- GCC_except_table9741
+- GCC_except_table9747
+- GCC_except_table9748
+- GCC_except_table9750
+- GCC_except_table9771
+- GCC_except_table9772
+- GCC_except_table9775
+- GCC_except_table9797
+- GCC_except_table9810
+- GCC_except_table9833
+- GCC_except_table9839
+- MKGetMKRemoteUILog.23350
+- MKGetMKRemoteUILog.log.23353
+- MKGetMKRemoteUILog.onceToken.23352
+- MKMapConfigurationKVOContext.29751
+- _MKMapViewShouldUseUnsafeDelegate.onceToken.22178
+- _MKMapViewShouldUseUnsafeDelegate.onceToken.36161
+- _MKMapViewShouldUseUnsafeDelegate.onceToken.44324
+- _MKMapViewShouldUseUnsafeDelegate.useUnsafeDelegate.22180
+- _MKMapViewShouldUseUnsafeDelegate.useUnsafeDelegate.36162
+- _MKMapViewShouldUseUnsafeDelegate.useUnsafeDelegate.44326
+- _ZL12fillTemplateP15NSMutableStringP8NSStringl.44135
+- __Block_byref_object_copy_.22534
+- __Block_byref_object_copy_.23900
+- __Block_byref_object_copy_.32672
+- __Block_byref_object_copy_.37263
+- __Block_byref_object_copy_.39286
+- __Block_byref_object_copy_.39441
+- __Block_byref_object_copy_.39636
+- __Block_byref_object_copy_.40574
+- __Block_byref_object_copy_.40920
+- __Block_byref_object_copy_.41992
+- __Block_byref_object_copy_.45929
+- __Block_byref_object_dispose_.22535
+- __Block_byref_object_dispose_.23901
+- __Block_byref_object_dispose_.32673
+- __Block_byref_object_dispose_.37264
+- __Block_byref_object_dispose_.39287
+- __Block_byref_object_dispose_.39442
+- __Block_byref_object_dispose_.39637
+- __Block_byref_object_dispose_.40575
+- __Block_byref_object_dispose_.40921
+- __Block_byref_object_dispose_.41993
+- __Block_byref_object_dispose_.45930
+- __MKGetMKRemoteUILog_block_invoke.23355
+- __OBJC_$_CLASS_METHODS_MKMapItem(WalletSPI|PunchInHintsSPI|BrowseCategory|NSUserActivity_BrandStores|GEOPlaceCard|Localization|AssistantUI|Internal|MKMapItemSerialization|MKMapItemDragAndDropSupport|GEOQuickLinkHelper|MUPlacePhotoHelpers|MXExtensionHelper|MKMapItemExtras|MKMapItemVCardHelpers)
+- __OBJC_$_INSTANCE_METHODS_MKMapItem(WalletSPI|PunchInHintsSPI|BrowseCategory|NSUserActivity_BrandStores|GEOPlaceCard|Localization|AssistantUI|Internal|MKMapItemSerialization|MKMapItemDragAndDropSupport|GEOQuickLinkHelper|MUPlacePhotoHelpers|MXExtensionHelper|MKMapItemExtras|MKMapItemVCardHelpers)
+- __OBJC_CLASS_PROTOCOLS_$_MKMapItem(WalletSPI|PunchInHintsSPI|BrowseCategory|NSUserActivity_BrandStores|GEOPlaceCard|Localization|AssistantUI|Internal|MKMapItemSerialization|MKMapItemDragAndDropSupport|GEOQuickLinkHelper|MUPlacePhotoHelpers|MXExtensionHelper|MKMapItemExtras|MKMapItemVCardHelpers)
+- ___93-[MKAutocompleteAnalyticsProvider updateStateWithQuery:queryTokens:visibleSuggestionEntries:]_block_invoke
+- ___MKMapViewShouldUseUnsafeDelegate_block_invoke.22183
+- ___MKMapViewShouldUseUnsafeDelegate_block_invoke.36168
+- ___MKMapViewShouldUseUnsafeDelegate_block_invoke.44329
+- ___initMetrics_block_invoke.36198
+- ___initMetrics_block_invoke.46717
+- __block_literal_global.104.33778
+- __block_literal_global.107.36378
+- __block_literal_global.12.37043
+- __block_literal_global.13.36285
+- __block_literal_global.131.36398
+- __block_literal_global.143.36406
+- __block_literal_global.16.29969
+- __block_literal_global.18.44325
+- __block_literal_global.182.36438
+- __block_literal_global.19.35695
+- __block_literal_global.22.26759
+- __block_literal_global.22179
+- __block_literal_global.22532
+- __block_literal_global.23023
+- __block_literal_global.23247
+- __block_literal_global.23377
+- __block_literal_global.23885
+- __block_literal_global.24467
+- __block_literal_global.25.26659
+- __block_literal_global.25437
+- __block_literal_global.25945
+- __block_literal_global.26756
+- __block_literal_global.268.36501
+- __block_literal_global.28.26661
+- __block_literal_global.28069
+- __block_literal_global.28544
+- __block_literal_global.28914
+- __block_literal_global.29082
+- __block_literal_global.29489
+- __block_literal_global.29721
+- __block_literal_global.29962
+- __block_literal_global.3.40583
+- __block_literal_global.30159
+- __block_literal_global.30331
+- __block_literal_global.30799
+- __block_literal_global.31102
+- __block_literal_global.33795
+- __block_literal_global.33958
+- __block_literal_global.34777
+- __block_literal_global.353.36556
+- __block_literal_global.35693
+- __block_literal_global.36178
+- __block_literal_global.36266
+- __block_literal_global.37051
+- __block_literal_global.37567
+- __block_literal_global.37772
+- __block_literal_global.38.36311
+- __block_literal_global.38002
+- __block_literal_global.39283
+- __block_literal_global.39449
+- __block_literal_global.40.34011
+- __block_literal_global.40586
+- __block_literal_global.41330
+- __block_literal_global.41710
+- __block_literal_global.42912
+- __block_literal_global.43143
+- __block_literal_global.43414
+- __block_literal_global.43841
+- __block_literal_global.44320
+- __block_literal_global.444.36594
+- __block_literal_global.44925
+- __block_literal_global.45155
+- __block_literal_global.45580
+- __block_literal_global.45837
+- __block_literal_global.46285
+- __block_literal_global.46671
+- __block_literal_global.475.36608
+- __block_literal_global.5.36267
+- __block_literal_global.52.36323
+- __block_literal_global.54.30154
+- __block_literal_global.67.36336
+- __block_literal_global.83.37769
+- __block_literal_global.85.37788
+- __block_literal_global.87.36358
+- __block_literal_global.87.37778
+- __block_literal_global.97.36366
+- _initMetrics.onceToken.36177
+- _initMetrics.onceToken.38001
+- _initMetrics.onceToken.46670
+- _mayExtendOutsideBounds.once.39282
+- _mayExtendOutsideBounds.tiboOrLater.39284
+- _objc_msgSend$captureClientACKeypressWithQuery:queryTokens:entries:keypressStatus:
+- _objc_msgSend$gestureController:shouldReceiveTouch:
+- _objc_msgSend$initWithQuery:queryTokens:suggestionEntries:
+- sharedInstance.once.37042
+- sharedInstance.onceToken.23246
+- sharedInstance.onceToken.39448
+
+```

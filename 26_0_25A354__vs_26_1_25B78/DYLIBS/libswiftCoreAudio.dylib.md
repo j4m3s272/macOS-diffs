@@ -1,0 +1,148 @@
+## libswiftCoreAudio.dylib
+
+> `/usr/lib/swift/libswiftCoreAudio.dylib`
+
+```diff
+
+-411.106.0.0.0
+-  __TEXT.__text: 0x18334
++411.207.10.0.0
++  __TEXT.__text: 0x188a0
+   __TEXT.__auth_stubs: 0x840
+-  __TEXT.__const: 0x127e
++  __TEXT.__const: 0x134e
+   __TEXT.__swift5_typeref: 0x4fc
+   __TEXT.__cstring: 0x813
+   __TEXT.__constg_swiftt: 0xc28
+
+   __TEXT.__swift5_capture: 0x20
+   __TEXT.__swift_as_entry: 0x4
+   __TEXT.__swift_as_ret: 0x4
+-  __TEXT.__unwind_info: 0x888
++  __TEXT.__unwind_info: 0x8f8
+   __TEXT.__eh_frame: 0x14e4
+   __TEXT.__objc_methname: 0x138
+   __DATA_CONST.__got: 0x120
+
+   __AUTH_CONST.__auth_ptr: 0x368
+   __AUTH_CONST.__const: 0x928
+   __AUTH_CONST.__objc_const: 0x800
+-  __DATA.__data: 0x2a0
++  __DATA.__data: 0x2b0
+   __DATA.__bss: 0xe80
+   __DATA.__common: 0x1
+   __DATA_DIRTY.__objc_data: 0x50
+-  __DATA_DIRTY.__data: 0x1d78
++  __DATA_DIRTY.__data: 0x1d68
+   - /System/Library/Frameworks/CoreAudio.framework/Versions/A/CoreAudio
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_Concurrency.dylib
+-  UUID: 57AFEAFA-0C0C-37C2-8A94-1D45B7E1781A
+-  Functions: 986
+-  Symbols:   2200
++  UUID: 57822BB6-63B1-3170-92AD-0BE16007216B
++  Functions: 996
++  Symbols:   2236
+   CStrings:  0
+ 
+Symbols:
++ _$s15Synchronization5MutexVySDySo26AudioObjectPropertyAddressVys6UInt32V_SPyAEGtcGGMR
++ _$s15Synchronization5MutexVySDySo26AudioObjectPropertyAddressVys6UInt32V_SPyAEGtcGGMd
++ _$s15Synchronization5MutexVySay9CoreAudio24PropertyListenerDelegate_pGGMR
++ _$s15Synchronization5MutexVySay9CoreAudio24PropertyListenerDelegate_pGGMd
++ _$s15Synchronization5MutexVyScCySaySo26AudioObjectPropertyAddressVGs5Error_pGSgGMR
++ _$s15Synchronization5MutexVyScCySaySo26AudioObjectPropertyAddressVGs5Error_pGSgGMd
++ _$s15Synchronization5_CellVyScCySaySo26AudioObjectPropertyAddressVGs5Error_pGSgGMR
++ _$s15Synchronization5_CellVyScCySaySo26AudioObjectPropertyAddressVGs5Error_pGSgGMd
++ _$sSDySo26AudioObjectPropertyAddressVys6UInt32V_SPyABGtcGMR
++ _$sSDySo26AudioObjectPropertyAddressVys6UInt32V_SPyABGtcGMd
++ _$sSS_yptMR
++ _$sSS_yptMd
++ _$sSay9CoreAudio24PropertyListenerDelegate_pGMR
++ _$sSay9CoreAudio24PropertyListenerDelegate_pGMd
++ _$sSaySo26AudioObjectPropertyAddressVGMR
++ _$sSaySo26AudioObjectPropertyAddressVGMd
++ _$sScCySaySo26AudioObjectPropertyAddressVGs5Error_pGMR
++ _$sScCySaySo26AudioObjectPropertyAddressVGs5Error_pGMd
++ _$sScCySaySo26AudioObjectPropertyAddressVGs5Error_pGSgMR
++ _$sScCySaySo26AudioObjectPropertyAddressVGs5Error_pGSgMd
++ _$sSnySiGMR
++ _$sSnySiGMd
++ _$ss16IndexingIteratorVy9CoreAudio013UnsafeMutableD17BufferListPointerVGMR
++ _$ss16IndexingIteratorVy9CoreAudio013UnsafeMutableD17BufferListPointerVGMd
++ _$ss16IndexingIteratorVy9CoreAudio07ManagedD13ChannelLayoutV0F12DescriptionsVGMR
++ _$ss16IndexingIteratorVy9CoreAudio07ManagedD13ChannelLayoutV0F12DescriptionsVGMd
++ _$ss16IndexingIteratorVySo18AudioChannelLayoutV04CoreC0E13UnsafePointerVGMR
++ _$ss16IndexingIteratorVySo18AudioChannelLayoutV04CoreC0E13UnsafePointerVGMd
++ _$ss16IndexingIteratorVySo18AudioChannelLayoutV04CoreC0E20UnsafeMutablePointerVGMR
++ _$ss16IndexingIteratorVySo18AudioChannelLayoutV04CoreC0E20UnsafeMutablePointerVGMd
++ _$ss18_DictionaryStorageCySSypGMR
++ _$ss18_DictionaryStorageCySSypGMd
++ _$ss18_DictionaryStorageCySo26AudioObjectPropertyAddressVys6UInt32V_SPyADGtcGMR
++ _$ss18_DictionaryStorageCySo26AudioObjectPropertyAddressVys6UInt32V_SPyADGtcGMd
++ _$ss23_ContiguousArrayStorageCySo11AudioBufferVGMR
++ _$ss23_ContiguousArrayStorageCySo11AudioBufferVGMd
++ _$ss23_ContiguousArrayStorageCySo23AudioChannelDescriptionVGMR
++ _$ss23_ContiguousArrayStorageCySo23AudioChannelDescriptionVGMd
++ _$ss23_ContiguousArrayStorageCySo26AudioObjectPropertyAddressVGMR
++ _$ss23_ContiguousArrayStorageCySo26AudioObjectPropertyAddressVGMd
++ _$ss23_ContiguousArrayStorageCys6UInt32VGMR
++ _$ss23_ContiguousArrayStorageCys6UInt32VGMd
++ _$ss5Error_pMR
++ _$ss5Error_pMd
++ _$ss5SliceVy9CoreAudio013UnsafeMutableC17BufferListPointerVGAByxGSKsSKRzrlWl
++ _$ss5SliceVy9CoreAudio013UnsafeMutableC17BufferListPointerVGAByxGSMsSMRzrlWl
++ _$ss5SliceVy9CoreAudio013UnsafeMutableC17BufferListPointerVGAByxGSksSkRzrlWl
++ _$ss5SliceVy9CoreAudio013UnsafeMutableC17BufferListPointerVGMR
++ _$ss5SliceVy9CoreAudio013UnsafeMutableC17BufferListPointerVGMd
++ _$ss5SliceVy9CoreAudio07ManagedC13ChannelLayoutV0E12DescriptionsVGAByxGSKsSKRzrlWl
++ _$ss5SliceVy9CoreAudio07ManagedC13ChannelLayoutV0E12DescriptionsVGAByxGSMsSMRzrlWl
++ _$ss5SliceVy9CoreAudio07ManagedC13ChannelLayoutV0E12DescriptionsVGAByxGSksSkRzrlWl
++ _$ss5SliceVy9CoreAudio07ManagedC13ChannelLayoutV0E12DescriptionsVGMR
++ _$ss5SliceVy9CoreAudio07ManagedC13ChannelLayoutV0E12DescriptionsVGMd
++ _$ss5SliceVySo18AudioChannelLayoutV04CoreB0E13UnsafePointerVGAByxGSKsSKRzrlWl
++ _$ss5SliceVySo18AudioChannelLayoutV04CoreB0E13UnsafePointerVGAByxGSksSkRzrlWl
++ _$ss5SliceVySo18AudioChannelLayoutV04CoreB0E13UnsafePointerVGMR
++ _$ss5SliceVySo18AudioChannelLayoutV04CoreB0E13UnsafePointerVGMd
++ _$ss5SliceVySo18AudioChannelLayoutV04CoreB0E20UnsafeMutablePointerVGAByxGSKsSKRzrlWl
++ _$ss5SliceVySo18AudioChannelLayoutV04CoreB0E20UnsafeMutablePointerVGAByxGSMsSMRzrlWl
++ _$ss5SliceVySo18AudioChannelLayoutV04CoreB0E20UnsafeMutablePointerVGAByxGSksSkRzrlWl
++ _$ss5SliceVySo18AudioChannelLayoutV04CoreB0E20UnsafeMutablePointerVGMR
++ _$ss5SliceVySo18AudioChannelLayoutV04CoreB0E20UnsafeMutablePointerVGMd
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
+- _$s15Synchronization5MutexVySDySo26AudioObjectPropertyAddressVys6UInt32V_SPyAEGtcGGMD
+- _$s15Synchronization5MutexVySay9CoreAudio24PropertyListenerDelegate_pGGMD
+- _$s15Synchronization5MutexVyScCySaySo26AudioObjectPropertyAddressVGs5Error_pGSgGMD
+- _$s15Synchronization5_CellVyScCySaySo26AudioObjectPropertyAddressVGs5Error_pGSgGMD
+- _$sSDySo26AudioObjectPropertyAddressVys6UInt32V_SPyABGtcGMD
+- _$sSS_yptMD
+- _$sSay9CoreAudio24PropertyListenerDelegate_pGMD
+- _$sSaySo26AudioObjectPropertyAddressVGMD
+- _$sScCySaySo26AudioObjectPropertyAddressVGs5Error_pGMD
+- _$sScCySaySo26AudioObjectPropertyAddressVGs5Error_pGSgMD
+- _$sSnySiGMD
+- _$ss16IndexingIteratorVy9CoreAudio013UnsafeMutableD17BufferListPointerVGMD
+- _$ss16IndexingIteratorVy9CoreAudio07ManagedD13ChannelLayoutV0F12DescriptionsVGMD
+- _$ss16IndexingIteratorVySo18AudioChannelLayoutV04CoreC0E13UnsafePointerVGMD
+- _$ss16IndexingIteratorVySo18AudioChannelLayoutV04CoreC0E20UnsafeMutablePointerVGMD
+- _$ss18_DictionaryStorageCySSypGMD
+- _$ss18_DictionaryStorageCySo26AudioObjectPropertyAddressVys6UInt32V_SPyADGtcGMD
+- _$ss23_ContiguousArrayStorageCySo11AudioBufferVGMD
+- _$ss23_ContiguousArrayStorageCySo23AudioChannelDescriptionVGMD
+- _$ss23_ContiguousArrayStorageCySo26AudioObjectPropertyAddressVGMD
+- _$ss23_ContiguousArrayStorageCys6UInt32VGMD
+- _$ss5Error_pMD
+- _$ss5SliceVy9CoreAudio013UnsafeMutableC17BufferListPointerVGAByxGSMsSMRzrlWlTm
+- _$ss5SliceVy9CoreAudio013UnsafeMutableC17BufferListPointerVGMD
+- _$ss5SliceVy9CoreAudio07ManagedC13ChannelLayoutV0E12DescriptionsVGMD
+- _$ss5SliceVySo18AudioChannelLayoutV04CoreB0E13UnsafePointerVGMD
+- _$ss5SliceVySo18AudioChannelLayoutV04CoreB0E20UnsafeMutablePointerVGMD
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+
+```

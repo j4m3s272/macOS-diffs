@@ -1,0 +1,488 @@
+## InferenceExtension
+
+> `/System/Library/ExtensionKit/Extensions/InferenceExtension.appex/Contents/MacOS/InferenceExtension`
+
+```diff
+
+-3505.10.1.0.0
+-  __TEXT.__text: 0x1e79c
+-  __TEXT.__auth_stubs: 0xdb0
++3510.5.1.0.0
++  __TEXT.__text: 0x20810
++  __TEXT.__auth_stubs: 0xdd0
+   __TEXT.__objc_methlist: 0x1ac
+-  __TEXT.__const: 0x124e
+-  __TEXT.__cstring: 0x23b5
+-  __TEXT.__swift5_typeref: 0x6de
+-  __TEXT.__swift5_fieldmd: 0x5d4
+-  __TEXT.__constg_swiftt: 0x4c0
+-  __TEXT.__swift5_builtin: 0x14
+-  __TEXT.__swift5_reflstr: 0x5c2
+-  __TEXT.__swift5_assocty: 0xf0
++  __TEXT.__const: 0x16b2
++  __TEXT.__cstring: 0x2d5b
++  __TEXT.__swift5_typeref: 0x770
++  __TEXT.__swift5_fieldmd: 0x8fc
++  __TEXT.__constg_swiftt: 0x578
++  __TEXT.__swift5_builtin: 0x28
++  __TEXT.__swift5_reflstr: 0xd02
++  __TEXT.__swift5_assocty: 0x168
+   __TEXT.__swift5_protos: 0xc
+-  __TEXT.__swift5_proto: 0x9c
+-  __TEXT.__swift5_types: 0x64
++  __TEXT.__swift5_proto: 0xd8
++  __TEXT.__swift5_types: 0x80
+   __TEXT.__objc_classname: 0x38
+   __TEXT.__objc_methname: 0x476
+   __TEXT.__objc_methtype: 0x13d
+-  __TEXT.__oslogstring: 0xa95
++  __TEXT.__swift5_capture: 0x110
++  __TEXT.__swift5_mpenum: 0x10
++  __TEXT.__oslogstring: 0x935
+   __TEXT.__swift_as_entry: 0x7c
+   __TEXT.__swift_as_ret: 0x64
+-  __TEXT.__swift5_capture: 0xf8
+   __TEXT.__swift5_entry: 0x8
+-  __TEXT.__unwind_info: 0x958
+-  __TEXT.__eh_frame: 0x13c8
+-  __DATA_CONST.__auth_got: 0x6d8
+-  __DATA_CONST.__got: 0x1e0
++  __TEXT.__unwind_info: 0x9b0
++  __TEXT.__eh_frame: 0x1250
++  __DATA_CONST.__auth_got: 0x6e8
++  __DATA_CONST.__got: 0x1e8
+   __DATA_CONST.__auth_ptr: 0x2b0
+-  __DATA_CONST.__const: 0xef8
++  __DATA_CONST.__const: 0x18e8
+   __DATA_CONST.__objc_classlist: 0x18
+   __DATA_CONST.__objc_protolist: 0x50
+   __DATA_CONST.__objc_imageinfo: 0x8
+
+   __DATA.__objc_const: 0x470
+   __DATA.__objc_selrefs: 0x210
+   __DATA.__objc_data: 0x50
+-  __DATA.__data: 0xa28
+-  __DATA.__bss: 0x1300
++  __DATA.__data: 0x9c0
++  __DATA.__bss: 0x1a80
+   __DATA.__common: 0x20
+   - /System/Library/Frameworks/ExtensionFoundation.framework/Versions/A/ExtensionFoundation
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+   - /System/Library/PrivateFrameworks/BiomePubSub.framework/Versions/A/BiomePubSub
+   - /System/Library/PrivateFrameworks/BiomeStorage.framework/Versions/A/BiomeStorage
+   - /System/Library/PrivateFrameworks/BiomeStreams.framework/Versions/A/BiomeStreams
+-  - /System/Library/PrivateFrameworks/CollectionsInternal.framework/Versions/A/CollectionsInternal
++  - /System/Library/PrivateFrameworks/CoreAnalytics.framework/Versions/A/CoreAnalytics
+   - /System/Library/PrivateFrameworks/LighthouseBackground.framework/Versions/A/LighthouseBackground
+   - /System/Library/PrivateFrameworks/PostSiriEngagement.framework/Versions/A/PostSiriEngagement
+   - /System/Library/PrivateFrameworks/SiriAnalytics.framework/Versions/A/SiriAnalytics
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 9C26B9FC-B949-3C5D-A4ED-7FE57FB34940
+-  Functions: 676
+-  Symbols:   5306
++  UUID: 605B4103-9048-35C7-A74D-4CEB2A8EEE19
++  Functions: 770
++  Symbols:   6027
+   CStrings:  0
+ 
+Symbols:
++ $s18InferenceExtension014UserEngagementaB6ConfigV10maxRecordsSiSgvM.resume.0
++ $s18InferenceExtension014UserEngagementaB6ConfigV12systemPromptSSSgvM.resume.0
++ $s18InferenceExtension014UserEngagementaB6ConfigV15dynamicTaskNameSSSgvM.resume.0
++ $s18InferenceExtension014UserEngagementaB6ConfigV7disableSbSgvM.resume.0
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/DerivedSources/
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/BiomeStreaming.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/ConversationLoader.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/ConversationTrajectoryBuilder.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/FeatureUtil.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/InferenceCoreAnalyticsService.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/InferenceExtension.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/InferenceExtension.swiftmodule
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/InferenceExtension_vers.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/InferenceReliabilityCategory.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/InferenceUtils.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/ModelResponse.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/OSLog+Inference.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/ObservabilityConfig.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/ObservabilityManager.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/PSEFeature.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/PSETrajectoryBuilder.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/SELFReporter.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/UserAlignmentScore_Prompt.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/UserEngagementFeature.o
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Evaluators/Reporter/
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Inference/Prompts/
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Inference/ResponseTemplate/
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Monitors/
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Observability/
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Observability/Features/
++ /AppleInternal/Library/BuildRoots/4~CB30ugALKQ45AkhnP_sQveE80XgxGztweDBoIFQ/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Observability/SiriConversation/
++ InferenceCoreAnalyticsService.swift
++ InferenceReliabilityCategory.swift
++ _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecords12systemPrompt15dynamicTaskName7disableACSiSg_SSSgAISbSgtcfC
++ _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecordsSiSgvM
++ _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecordsSiSgvg
++ _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecordsSiSgvpMV
++ _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecordsSiSgvs
++ _$s18InferenceExtension014UserEngagementaB6ConfigV12systemPromptSSSgvM
++ _$s18InferenceExtension014UserEngagementaB6ConfigV12systemPromptSSSgvg
++ _$s18InferenceExtension014UserEngagementaB6ConfigV12systemPromptSSSgvpMV
++ _$s18InferenceExtension014UserEngagementaB6ConfigV12systemPromptSSSgvs
++ _$s18InferenceExtension014UserEngagementaB6ConfigV15dynamicTaskNameSSSgvM
++ _$s18InferenceExtension014UserEngagementaB6ConfigV15dynamicTaskNameSSSgvg
++ _$s18InferenceExtension014UserEngagementaB6ConfigV15dynamicTaskNameSSSgvpMV
++ _$s18InferenceExtension014UserEngagementaB6ConfigV15dynamicTaskNameSSSgvs
++ _$s18InferenceExtension014UserEngagementaB6ConfigV4fromACs7Decoder_p_tKcfCTf4nd_n
++ _$s18InferenceExtension014UserEngagementaB6ConfigV7disableSbSgvM
++ _$s18InferenceExtension014UserEngagementaB6ConfigV7disableSbSgvg
++ _$s18InferenceExtension014UserEngagementaB6ConfigV7disableSbSgvpMV
++ _$s18InferenceExtension014UserEngagementaB6ConfigV7disableSbSgvs
++ _$s18InferenceExtension014UserEngagementaB6ConfigVACSEAAWl
++ _$s18InferenceExtension014UserEngagementaB6ConfigVACSeAAWl
++ _$s18InferenceExtension0A19ReliabilityCategoryO4nameSSvg
++ _$s18InferenceExtension0A19ReliabilityCategoryO4nameSSvpMV
++ _$s18InferenceExtension0A19ReliabilityCategoryOMB
++ _$s18InferenceExtension0A19ReliabilityCategoryOMF
++ _$s18InferenceExtension0A19ReliabilityCategoryOMa
++ _$s18InferenceExtension0A19ReliabilityCategoryOMf
++ _$s18InferenceExtension0A19ReliabilityCategoryOMn
++ _$s18InferenceExtension0A19ReliabilityCategoryON
++ _$s18InferenceExtension0A19ReliabilityCategoryOWV
++ _$s18InferenceExtension0A19ReliabilityCategoryOwet
++ _$s18InferenceExtension0A19ReliabilityCategoryOwst
++ _$s18InferenceExtension0A19ReliabilityCategoryOwug
++ _$s18InferenceExtension0A19ReliabilityCategoryOwui
++ _$s18InferenceExtension0A19ReliabilityCategoryOwup
++ _$s18InferenceExtension0A20CoreAnalyticsServiceO06submita11ReliabilityD08category6reasonyAA0aG8CategoryO_SStFZ
++ _$s18InferenceExtension0A20CoreAnalyticsServiceO06submita11ReliabilityD08category6reasonyAA0aG8CategoryO_SStFZSDySSSo8NSObjectCGSgycfU_
++ _$s18InferenceExtension0A20CoreAnalyticsServiceO06submita11ReliabilityD08category6reasonyAA0aG8CategoryO_SStFZSDySSSo8NSObjectCGSgycfU_TA
++ _$s18InferenceExtension0A20CoreAnalyticsServiceO06submita11ReliabilityD08category6reasonyAA0aG8CategoryO_SStFZTf4nnd_n
++ _$s18InferenceExtension0A20CoreAnalyticsServiceOMF
++ _$s18InferenceExtension0A20CoreAnalyticsServiceOMa
++ _$s18InferenceExtension0A20CoreAnalyticsServiceOMf
++ _$s18InferenceExtension0A20CoreAnalyticsServiceOMn
++ _$s18InferenceExtension0A20CoreAnalyticsServiceON
++ _$s18InferenceExtension0A5UtilsO21defaultMaxRecordCountSivau
++ _$s18InferenceExtension0A5UtilsO21defaultMaxRecordCountSivgZ
++ _$s18InferenceExtension0A5UtilsO21defaultMaxRecordCountSivpZ
++ _$s18InferenceExtension0A5UtilsO21defaultMaxRecordCountSivpZMV
++ _$s18InferenceExtension0A7OutcomeO8rawValueACSgSS_tcfC
++ _$s18InferenceExtension0A7OutcomeO8rawValueACSgSS_tcfCTf4nd_n
++ _$s18InferenceExtension0A7OutcomeO8rawValueACSgSS_tcfCTv_r
++ _$s18InferenceExtension0A7OutcomeO8rawValueSSvg
++ _$s18InferenceExtension0A7OutcomeO8rawValueSSvpMV
++ _$s18InferenceExtension0A7OutcomeOACSQAAWL
++ _$s18InferenceExtension0A7OutcomeOACSQAAWl
++ _$s18InferenceExtension0A7OutcomeOMF
++ _$s18InferenceExtension0A7OutcomeOMa
++ _$s18InferenceExtension0A7OutcomeOMf
++ _$s18InferenceExtension0A7OutcomeOMn
++ _$s18InferenceExtension0A7OutcomeON
++ _$s18InferenceExtension0A7OutcomeOSHAAMc
++ _$s18InferenceExtension0A7OutcomeOSHAAMcMK
++ _$s18InferenceExtension0A7OutcomeOSHAASH13_rawHashValue4seedS2i_tFTW
++ _$s18InferenceExtension0A7OutcomeOSHAASH4hash4intoys6HasherVz_tFTW
++ _$s18InferenceExtension0A7OutcomeOSHAASH9hashValueSivgTW
++ _$s18InferenceExtension0A7OutcomeOSHAASQWb
++ _$s18InferenceExtension0A7OutcomeOSQAAMc
++ _$s18InferenceExtension0A7OutcomeOSQAAMcMK
++ _$s18InferenceExtension0A7OutcomeOSQAASQ2eeoiySbx_xtFZTW
++ _$s18InferenceExtension0A7OutcomeOSYAAMA
++ _$s18InferenceExtension0A7OutcomeOSYAAMc
++ _$s18InferenceExtension0A7OutcomeOSYAAMcMK
++ _$s18InferenceExtension0A7OutcomeOSYAASY8rawValue03RawE0QzvgTW
++ _$s18InferenceExtension0A7OutcomeOSYAASY8rawValuexSg03RawE0Qz_tcfCTW
++ _$s18InferenceExtension0A7OutcomeOWV
++ _$s18InferenceExtension0A7OutcomeOwet
++ _$s18InferenceExtension0A7OutcomeOwst
++ _$s18InferenceExtension0A7OutcomeOwug
++ _$s18InferenceExtension0A7OutcomeOwui
++ _$s18InferenceExtension0A7OutcomeOwup
++ _$s18InferenceExtension0aB10SelfLoggedO8rawValueACSgSS_tcfC
++ _$s18InferenceExtension0aB10SelfLoggedO8rawValueACSgSS_tcfCTf4nd_n
++ _$s18InferenceExtension0aB10SelfLoggedO8rawValueACSgSS_tcfCTv_r
++ _$s18InferenceExtension0aB10SelfLoggedO8rawValueSSvg
++ _$s18InferenceExtension0aB10SelfLoggedO8rawValueSSvpMV
++ _$s18InferenceExtension0aB10SelfLoggedOACSQAAWL
++ _$s18InferenceExtension0aB10SelfLoggedOACSQAAWl
++ _$s18InferenceExtension0aB10SelfLoggedOMF
++ _$s18InferenceExtension0aB10SelfLoggedOMa
++ _$s18InferenceExtension0aB10SelfLoggedOMf
++ _$s18InferenceExtension0aB10SelfLoggedOMn
++ _$s18InferenceExtension0aB10SelfLoggedON
++ _$s18InferenceExtension0aB10SelfLoggedOSHAAMc
++ _$s18InferenceExtension0aB10SelfLoggedOSHAAMcMK
++ _$s18InferenceExtension0aB10SelfLoggedOSHAASH13_rawHashValue4seedS2i_tFTW
++ _$s18InferenceExtension0aB10SelfLoggedOSHAASH4hash4intoys6HasherVz_tFTW
++ _$s18InferenceExtension0aB10SelfLoggedOSHAASH9hashValueSivgTW
++ _$s18InferenceExtension0aB10SelfLoggedOSHAASQWb
++ _$s18InferenceExtension0aB10SelfLoggedOSQAAMc
++ _$s18InferenceExtension0aB10SelfLoggedOSQAAMcMK
++ _$s18InferenceExtension0aB10SelfLoggedOSQAASQ2eeoiySbx_xtFZTW
++ _$s18InferenceExtension0aB10SelfLoggedOSYAAMA
++ _$s18InferenceExtension0aB10SelfLoggedOSYAAMc
++ _$s18InferenceExtension0aB10SelfLoggedOSYAAMcMK
++ _$s18InferenceExtension0aB10SelfLoggedOSYAASY8rawValue03RawF0QzvgTW
++ _$s18InferenceExtension0aB10SelfLoggedOSYAASY8rawValuexSg03RawF0Qz_tcfCTW
++ _$s18InferenceExtension0aB10SelfLoggedOWV
++ _$s18InferenceExtension0aB10SelfLoggedOwet
++ _$s18InferenceExtension0aB10SelfLoggedOwst
++ _$s18InferenceExtension0aB10SelfLoggedOwug
++ _$s18InferenceExtension0aB10SelfLoggedOwui
++ _$s18InferenceExtension0aB10SelfLoggedOwup
++ _$s18InferenceExtension0aB11UserJourneyO8rawValueACSgSS_tcfC
++ _$s18InferenceExtension0aB11UserJourneyO8rawValueACSgSS_tcfCTf4nd_n
++ _$s18InferenceExtension0aB11UserJourneyO8rawValueACSgSS_tcfCTv_r
++ _$s18InferenceExtension0aB11UserJourneyO8rawValueSSvg
++ _$s18InferenceExtension0aB11UserJourneyO8rawValueSSvpMV
++ _$s18InferenceExtension0aB11UserJourneyOACSQAAWL
++ _$s18InferenceExtension0aB11UserJourneyOACSQAAWl
++ _$s18InferenceExtension0aB11UserJourneyOMF
++ _$s18InferenceExtension0aB11UserJourneyOMa
++ _$s18InferenceExtension0aB11UserJourneyOMf
++ _$s18InferenceExtension0aB11UserJourneyOMn
++ _$s18InferenceExtension0aB11UserJourneyON
++ _$s18InferenceExtension0aB11UserJourneyOSHAAMc
++ _$s18InferenceExtension0aB11UserJourneyOSHAAMcMK
++ _$s18InferenceExtension0aB11UserJourneyOSHAASH13_rawHashValue4seedS2i_tFTW
++ _$s18InferenceExtension0aB11UserJourneyOSHAASH4hash4intoys6HasherVz_tFTW
++ _$s18InferenceExtension0aB11UserJourneyOSHAASH9hashValueSivgTW
++ _$s18InferenceExtension0aB11UserJourneyOSHAASQWb
++ _$s18InferenceExtension0aB11UserJourneyOSQAAMc
++ _$s18InferenceExtension0aB11UserJourneyOSQAAMcMK
++ _$s18InferenceExtension0aB11UserJourneyOSQAASQ2eeoiySbx_xtFZTW
++ _$s18InferenceExtension0aB11UserJourneyOSYAAMA
++ _$s18InferenceExtension0aB11UserJourneyOSYAAMc
++ _$s18InferenceExtension0aB11UserJourneyOSYAAMcMK
++ _$s18InferenceExtension0aB11UserJourneyOSYAASY8rawValue03RawF0QzvgTW
++ _$s18InferenceExtension0aB11UserJourneyOSYAASY8rawValuexSg03RawF0Qz_tcfCTW
++ _$s18InferenceExtension0aB11UserJourneyOWV
++ _$s18InferenceExtension0aB11UserJourneyOwet
++ _$s18InferenceExtension0aB11UserJourneyOwst
++ _$s18InferenceExtension0aB11UserJourneyOwug
++ _$s18InferenceExtension0aB11UserJourneyOwui
++ _$s18InferenceExtension0aB11UserJourneyOwup
++ _$s18InferenceExtension0aB13LanguageModelO8rawValueACSgSS_tcfC
++ _$s18InferenceExtension0aB13LanguageModelO8rawValueACSgSS_tcfCTf4nd_n
++ _$s18InferenceExtension0aB13LanguageModelO8rawValueACSgSS_tcfCTv_r
++ _$s18InferenceExtension0aB13LanguageModelO8rawValueSSvg
++ _$s18InferenceExtension0aB13LanguageModelO8rawValueSSvpMV
++ _$s18InferenceExtension0aB13LanguageModelOACSQAAWL
++ _$s18InferenceExtension0aB13LanguageModelOACSQAAWl
++ _$s18InferenceExtension0aB13LanguageModelOMF
++ _$s18InferenceExtension0aB13LanguageModelOMa
++ _$s18InferenceExtension0aB13LanguageModelOMf
++ _$s18InferenceExtension0aB13LanguageModelOMn
++ _$s18InferenceExtension0aB13LanguageModelON
++ _$s18InferenceExtension0aB13LanguageModelOSHAAMc
++ _$s18InferenceExtension0aB13LanguageModelOSHAAMcMK
++ _$s18InferenceExtension0aB13LanguageModelOSHAASH13_rawHashValue4seedS2i_tFTW
++ _$s18InferenceExtension0aB13LanguageModelOSHAASH4hash4intoys6HasherVz_tFTW
++ _$s18InferenceExtension0aB13LanguageModelOSHAASH9hashValueSivgTW
++ _$s18InferenceExtension0aB13LanguageModelOSHAASQWb
++ _$s18InferenceExtension0aB13LanguageModelOSQAAMc
++ _$s18InferenceExtension0aB13LanguageModelOSQAAMcMK
++ _$s18InferenceExtension0aB13LanguageModelOSQAASQ2eeoiySbx_xtFZTW
++ _$s18InferenceExtension0aB13LanguageModelOSYAAMA
++ _$s18InferenceExtension0aB13LanguageModelOSYAAMc
++ _$s18InferenceExtension0aB13LanguageModelOSYAAMcMK
++ _$s18InferenceExtension0aB13LanguageModelOSYAASY8rawValue03RawF0QzvgTW
++ _$s18InferenceExtension0aB13LanguageModelOSYAASY8rawValuexSg03RawF0Qz_tcfCTW
++ _$s18InferenceExtension0aB13LanguageModelOWV
++ _$s18InferenceExtension0aB13LanguageModelOwet
++ _$s18InferenceExtension0aB13LanguageModelOwst
++ _$s18InferenceExtension0aB13LanguageModelOwug
++ _$s18InferenceExtension0aB13LanguageModelOwui
++ _$s18InferenceExtension0aB13LanguageModelOwup
++ _$s18InferenceExtension0aB6MLHostO8rawValueACSgSS_tcfC
++ _$s18InferenceExtension0aB6MLHostO8rawValueACSgSS_tcfCTf4nd_n
++ _$s18InferenceExtension0aB6MLHostO8rawValueACSgSS_tcfCTv_r
++ _$s18InferenceExtension0aB6MLHostO8rawValueSSvg
++ _$s18InferenceExtension0aB6MLHostO8rawValueSSvpMV
++ _$s18InferenceExtension0aB6MLHostOACSQAAWL
++ _$s18InferenceExtension0aB6MLHostOACSQAAWl
++ _$s18InferenceExtension0aB6MLHostOMF
++ _$s18InferenceExtension0aB6MLHostOMa
++ _$s18InferenceExtension0aB6MLHostOMf
++ _$s18InferenceExtension0aB6MLHostOMn
++ _$s18InferenceExtension0aB6MLHostON
++ _$s18InferenceExtension0aB6MLHostOSHAAMc
++ _$s18InferenceExtension0aB6MLHostOSHAAMcMK
++ _$s18InferenceExtension0aB6MLHostOSHAASH13_rawHashValue4seedS2i_tFTW
++ _$s18InferenceExtension0aB6MLHostOSHAASH13_rawHashValue4seedS2i_tFTWTm
++ _$s18InferenceExtension0aB6MLHostOSHAASH4hash4intoys6HasherVz_tFTW
++ _$s18InferenceExtension0aB6MLHostOSHAASH4hash4intoys6HasherVz_tFTWTm
++ _$s18InferenceExtension0aB6MLHostOSHAASH9hashValueSivgTW
++ _$s18InferenceExtension0aB6MLHostOSHAASH9hashValueSivgTWTm
++ _$s18InferenceExtension0aB6MLHostOSHAASQWb
++ _$s18InferenceExtension0aB6MLHostOSQAAMc
++ _$s18InferenceExtension0aB6MLHostOSQAAMcMK
++ _$s18InferenceExtension0aB6MLHostOSQAASQ2eeoiySbx_xtFZTW
++ _$s18InferenceExtension0aB6MLHostOSQAASQ2eeoiySbx_xtFZTWTm
++ _$s18InferenceExtension0aB6MLHostOSYAAMA
++ _$s18InferenceExtension0aB6MLHostOSYAAMc
++ _$s18InferenceExtension0aB6MLHostOSYAAMcMK
++ _$s18InferenceExtension0aB6MLHostOSYAASY8rawValue03RawE0QzvgTW
++ _$s18InferenceExtension0aB6MLHostOSYAASY8rawValuexSg03RawE0Qz_tcfCTW
++ _$s18InferenceExtension0aB6MLHostOWV
++ _$s18InferenceExtension0aB6MLHostOwet
++ _$s18InferenceExtension0aB6MLHostOwst
++ _$s18InferenceExtension0aB6MLHostOwug
++ _$s18InferenceExtension0aB6MLHostOwui
++ _$s18InferenceExtension0aB6MLHostOwup
++ _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu3_
++ _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu3_TA
++ _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu3_TATQ0_
++ _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu3_TATu
++ _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu3_TQ0_
++ _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu3_TY1_
++ _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu3_Tu
++ _$s18InferenceExtension3LogO09inferenceC0So9OS_os_logCvau
++ _$s18InferenceExtension3LogO09inferenceC0So9OS_os_logCvgZ
++ _$s18InferenceExtension3LogO09inferenceC0So9OS_os_logCvpZ
++ _$s18InferenceExtension3LogO09inferenceC0So9OS_os_logCvpZMV
++ _$s18InferenceExtension3LogO09inferenceC0_WZ
++ _$s18InferenceExtension3LogO09inferenceC0_Wz
++ _$s18InferenceExtensionAAC0B10Foundation03AppB0AacDP14extensionPointAC0dbF0VvgTW
++ _$s18InferenceExtensionAACAB20LighthouseBackground06MLHostB0AAWlTm
++ _$s19ExtensionFoundation03AppA0P14extensionPointAA0caE0VvgTq
++ _$s19ExtensionFoundation03AppA0PAAE14extensionPointAA0caE0Vvg
++ _$s20LighthouseBackground16MLHostParametersVy18InferenceExtension014UserEngagementeF6ConfigVGACyxGs23CustomStringConvertibleAAWL
++ _$s20LighthouseBackground16MLHostParametersVy18InferenceExtension014UserEngagementeF6ConfigVGACyxGs23CustomStringConvertibleAAWl
++ _$s20LighthouseBackground16MLHostParametersVyxGs23CustomStringConvertibleAAMc
++ _$s2os6LoggerV18InferenceExtensionE5debugyySS_AD0C19ReliabilityCategoryOtF
++ _$s2os6LoggerV18InferenceExtensionE5erroryySS_AD0C19ReliabilityCategoryOtF
++ _$s2os6LoggerV18InferenceExtensionE5erroryySS_AD0C19ReliabilityCategoryOtFTm
++ _$sSD10FoundationE19_bridgeToObjectiveCSo12NSDictionaryCyF
++ _$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCSS_So8NSObjectCTt0g5Tf4g_n
++ _$sSDySSSo8NSObjectCGSgIego_So12NSDictionaryCSgIeyBa_TR
++ _$sSS_So8NSObjectCtMR
++ _$sSS_So8NSObjectCtMd
++ _$sSo8NSObjectCML
++ _$sSo8NSObjectCMa
++ _$ss11_StringGutsV4growyySiF
++ _$ss18_DictionaryStorageCySSSo8NSObjectCGMR
++ _$ss18_DictionaryStorageCySSSo8NSObjectCGMd
++ _$ss22KeyedDecodingContainerV15decodeIfPresent_6forKeySSSgSSm_xtKF
++ _$ss22KeyedDecodingContainerV15decodeIfPresent_6forKeySbSgSbm_xtKF
++ _$ss22KeyedDecodingContainerV15decodeIfPresent_6forKeySiSgSim_xtKF
++ _$ss22KeyedEncodingContainerV15encodeIfPresent_6forKeyySSSg_xtKF
++ _$ss22KeyedEncodingContainerV15encodeIfPresent_6forKeyySbSg_xtKF
++ _$ss22KeyedEncodingContainerV15encodeIfPresent_6forKeyySiSg_xtKF
++ _$ss23_ContiguousArrayStorageCySS_So8NSObjectCtGMR
++ _$ss23_ContiguousArrayStorageCySS_So8NSObjectCtGMd
++ _AnalyticsSendEventLazy
++ _OBJC_CLASS_$_NSObject
++ __swift_implicitisolationactor_to_executor_cast
++ _associated conformance 18InferenceExtension0A7OutcomeOSHAASQ
++ _associated conformance 18InferenceExtension0aB10SelfLoggedOSHAASQ
++ _associated conformance 18InferenceExtension0aB11UserJourneyOSHAASQ
++ _associated conformance 18InferenceExtension0aB13LanguageModelOSHAASQ
++ _associated conformance 18InferenceExtension0aB6MLHostOSHAASQ
++ _objc_autoreleaseReturnValue
++ _symbolic SS_So8NSObjectCt
++ _symbolic SiSg
++ _symbolic _____ 18InferenceExtension0A19ReliabilityCategoryO
++ _symbolic _____ 18InferenceExtension0A20CoreAnalyticsServiceO
++ _symbolic _____ 18InferenceExtension0A7OutcomeO
++ _symbolic _____ 18InferenceExtension0aB10SelfLoggedO
++ _symbolic _____ 18InferenceExtension0aB11UserJourneyO
++ _symbolic _____ 18InferenceExtension0aB13LanguageModelO
++ _symbolic _____ 18InferenceExtension0aB6MLHostO
++ _symbolic _____ySSSo8NSObjectCG s18_DictionaryStorageC
++ _symbolic _____ySS_So8NSObjectCtG s23_ContiguousArrayStorageC
++ _type_layout_string 18InferenceExtension014UserEngagementaB6ConfigV
+- $s18InferenceExtension014UserEngagementaB6ConfigV10maxRecordsSivM.resume.0
+- $s18InferenceExtension014UserEngagementaB6ConfigV12systemPromptSSvM.resume.0
+- $s18InferenceExtension014UserEngagementaB6ConfigV14systemPromptID10Foundation4UUIDVvM.resume.0
+- $s18InferenceExtension014UserEngagementaB6ConfigV7disableSbvM.resume.0
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/DerivedSources/
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/BiomeStreaming.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/ConversationLoader.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/ConversationTrajectoryBuilder.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/FeatureUtil.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/InferenceExtension.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/InferenceExtension.swiftmodule
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/InferenceExtension_vers.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/InferenceUtils.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/ModelResponse.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/OSLog+Inference.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/ObservabilityConfig.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/ObservabilityManager.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/PSEFeature.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/PSETrajectoryBuilder.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/SELFReporter.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/UserAlignmentScore_Prompt.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Binaries/PostSiriEngagement/install/TempContent/Objects/PostSiriEngagement.build/InferenceExtension.build/Objects-normal/arm64e/UserEngagementFeature.o
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Evaluators/Reporter/
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Inference/Prompts/
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Inference/ResponseTemplate/
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Observability/
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Observability/Features/
+- /AppleInternal/Library/BuildRoots/4~B_wuugCOCLz2YoPKNWXUswB40SHa5_CwfyVjwaY/Library/Caches/com.apple.xbs/Sources/PostSiriEngagement/InferenceExtension/Observability/SiriConversation/
+- _$s10Foundation4UUIDVACSEAAWL
+- _$s10Foundation4UUIDVACSEAAWlTm
+- _$s10Foundation4UUIDVACSeAAWL
+- _$s10Foundation4UUIDVACycfC
+- _$s10Foundation4UUIDVMn
+- _$s10Foundation4UUIDVSEAAMc
+- _$s10Foundation4UUIDVSeAAMc
+- _$s18InferenceExtension014UserEngagementA5ErrorOwetTm
+- _$s18InferenceExtension014UserEngagementA5ErrorOwstTm
+- _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecords12systemPrompt0hI2ID7disableACSi_SS10Foundation4UUIDVSbtcfC
+- _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecords12systemPrompt0hI2ID7disableACSi_SS10Foundation4UUIDVSbtcfcfA0_
+- _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecords12systemPrompt0hI2ID7disableACSi_SS10Foundation4UUIDVSbtcfcfA1_
+- _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecords12systemPrompt0hI2ID7disableACSi_SS10Foundation4UUIDVSbtcfcfA2_
+- _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecords12systemPrompt0hI2ID7disableACSi_SS10Foundation4UUIDVSbtcfcfA_
+- _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecordsSivM
+- _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecordsSivg
+- _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecordsSivpMV
+- _$s18InferenceExtension014UserEngagementaB6ConfigV10maxRecordsSivs
+- _$s18InferenceExtension014UserEngagementaB6ConfigV12systemPromptSSvM
+- _$s18InferenceExtension014UserEngagementaB6ConfigV12systemPromptSSvg
+- _$s18InferenceExtension014UserEngagementaB6ConfigV12systemPromptSSvpMV
+- _$s18InferenceExtension014UserEngagementaB6ConfigV12systemPromptSSvs
+- _$s18InferenceExtension014UserEngagementaB6ConfigV14systemPromptID10Foundation4UUIDVvM
+- _$s18InferenceExtension014UserEngagementaB6ConfigV14systemPromptID10Foundation4UUIDVvg
+- _$s18InferenceExtension014UserEngagementaB6ConfigV14systemPromptID10Foundation4UUIDVvpMV
+- _$s18InferenceExtension014UserEngagementaB6ConfigV14systemPromptID10Foundation4UUIDVvs
+- _$s18InferenceExtension014UserEngagementaB6ConfigV7disableSbvM
+- _$s18InferenceExtension014UserEngagementaB6ConfigV7disableSbvg
+- _$s18InferenceExtension014UserEngagementaB6ConfigV7disableSbvpMV
+- _$s18InferenceExtension014UserEngagementaB6ConfigV7disableSbvs
+- _$s18InferenceExtension014UserEngagementaB6ConfigVMaTm
+- _$s18InferenceExtension014UserEngagementaB6ConfigVMl
+- _$s18InferenceExtension014UserEngagementaB6ConfigVMr
+- _$s18InferenceExtension014UserEngagementaB6ConfigVWOc
+- _$s18InferenceExtension014UserEngagementaB6ConfigVWOh
+- _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu5_
+- _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu5_TA
+- _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu5_TATQ0_
+- _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu5_TATu
+- _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu5_TQ0_
+- _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu5_TY1_
+- _$s18InferenceExtension18ConversationLoaderV08retrieveC3For3idsAA21UserEngagementFeatureCSgSaySSG_tYaKFSSyYaYbcfu5_Tu
+- _$s18InferenceExtension3LogO03pseC0So9OS_os_logCvau
+- _$s18InferenceExtension3LogO03pseC0So9OS_os_logCvgZ
+- _$s18InferenceExtension3LogO03pseC0So9OS_os_logCvpZ
+- _$s18InferenceExtension3LogO03pseC0So9OS_os_logCvpZMV
+- _$s18InferenceExtension3LogO03pseC0_WZ
+- _$s18InferenceExtension3LogO03pseC0_Wz
+- _$ss22KeyedDecodingContainerV6decode_6forKeyS2Sm_xtKF
+- _$ss22KeyedDecodingContainerV6decode_6forKeyS2bm_xtKF
+- _$ss22KeyedDecodingContainerV6decode_6forKeyS2im_xtKF
+- _$ss22KeyedDecodingContainerV6decode_6forKeyqd__qd__m_xtKSeRd__lF
+- _$ss22KeyedEncodingContainerV6encode_6forKeyySS_xtKF
+- _$ss22KeyedEncodingContainerV6encode_6forKeyySb_xtKF
+- _$ss22KeyedEncodingContainerV6encode_6forKeyySi_xtKF
+- _$ss22KeyedEncodingContainerV6encode_6forKeyyqd___xtKSERd__lF
+- ___swift_destroy_boxed_opaque_existential_1
+- _symbolic _____ 10Foundation4UUIDV
+
+```

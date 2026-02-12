@@ -1,0 +1,234 @@
+## ManagedBackgroundAssetsHelper
+
+> `/System/Library/PrivateFrameworks/ManagedBackgroundAssetsHelper.framework/Versions/A/ManagedBackgroundAssetsHelper`
+
+```diff
+
+-1.0.56.0.0
+-  __TEXT.__text: 0xf42f4
+-  __TEXT.__auth_stubs: 0x1cb0
+-  __TEXT.__objc_methlist: 0xc8
+-  __TEXT.__cstring: 0x40ec
+-  __TEXT.__const: 0xd6c8
+-  __TEXT.__constg_swiftt: 0x249c
+-  __TEXT.__swift5_typeref: 0x3641
++1.1.3.0.0
++  __TEXT.__text: 0x10b3bc
++  __TEXT.__auth_stubs: 0x1db0
++  __TEXT.__objc_methlist: 0xe0
++  __TEXT.__cstring: 0x433c
++  __TEXT.__const: 0xeb94
++  __TEXT.__constg_swiftt: 0x2588
++  __TEXT.__swift5_typeref: 0x376f
+   __TEXT.__swift5_builtin: 0x8c
+-  __TEXT.__swift5_reflstr: 0x1848
+-  __TEXT.__swift5_fieldmd: 0x2b7c
++  __TEXT.__swift5_reflstr: 0x1958
++  __TEXT.__swift5_fieldmd: 0x2cbc
+   __TEXT.__swift5_assocty: 0x240
+-  __TEXT.__swift5_proto: 0xd30
+-  __TEXT.__swift5_types: 0x384
++  __TEXT.__swift5_proto: 0xd7c
++  __TEXT.__swift5_types: 0x398
+   __TEXT.__swift5_types2: 0x18
+-  __TEXT.__oslogstring: 0x61e5
++  __TEXT.__oslogstring: 0x6a95
+   __TEXT.__swift5_capture: 0xf8
+-  __TEXT.__swift_as_entry: 0x1b0
+-  __TEXT.__swift_as_ret: 0x20c
++  __TEXT.__swift_as_entry: 0x1bc
++  __TEXT.__swift_as_ret: 0x220
+   __TEXT.__swift5_mpenum: 0x30
+   __TEXT.__swift5_protos: 0x8
+-  __TEXT.__unwind_info: 0x3978
+-  __TEXT.__eh_frame: 0x8e48
+-  __TEXT.__objc_classname: 0x18
+-  __TEXT.__objc_methname: 0x75e
++  __TEXT.__unwind_info: 0x3a40
++  __TEXT.__eh_frame: 0x91c8
++  __TEXT.__objc_classname: 0x27
++  __TEXT.__objc_methname: 0x837
+   __TEXT.__objc_methtype: 0x46
+-  __DATA_CONST.__got: 0x5c0
+-  __DATA_CONST.__const: 0xb0
+-  __DATA_CONST.__objc_classlist: 0x80
++  __TEXT.__objc_stubs: 0x20
++  __DATA_CONST.__got: 0x610
++  __DATA_CONST.__const: 0xa8
++  __DATA_CONST.__objc_classlist: 0x88
+   __DATA_CONST.__objc_protolist: 0x20
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x290
++  __DATA_CONST.__objc_selrefs: 0x2e0
+   __DATA_CONST.__objc_protorefs: 0x10
+-  __AUTH_CONST.__auth_got: 0xe58
+-  __AUTH_CONST.__auth_ptr: 0x5e8
+-  __AUTH_CONST.__const: 0x5a00
+-  __AUTH_CONST.__objc_const: 0xed0
+-  __AUTH.__objc_data: 0x170
+-  __AUTH.__data: 0x520
+-  __DATA.__data: 0x1a88
+-  __DATA.__bss: 0xf9e0
+-  __DATA.__common: 0x38
++  __AUTH_CONST.__auth_got: 0xee0
++  __AUTH_CONST.__auth_ptr: 0x628
++  __AUTH_CONST.__const: 0x5c90
++  __AUTH_CONST.__objc_const: 0xf80
++  __AUTH.__objc_data: 0x1c0
++  __AUTH.__data: 0x3e8
++  __DATA.__data: 0x20f0
++  __DATA.__bss: 0xf7e0
++  __DATA.__common: 0x20
+   __DATA_DIRTY.__objc_data: 0x1e0
+-  __DATA_DIRTY.__data: 0x2678
+-  __DATA_DIRTY.__common: 0x70
+-  __DATA_DIRTY.__bss: 0xab80
++  __DATA_DIRTY.__data: 0x2278
++  __DATA_DIRTY.__common: 0x88
++  __DATA_DIRTY.__bss: 0xb700
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+
+   - /System/Library/PrivateFrameworks/CoreALD.framework/CoreALD
+   - /System/Library/PrivateFrameworks/CoreAnalytics.framework/Versions/A/CoreAnalytics
+   - /System/Library/PrivateFrameworks/ManagedBackgroundAssetsHelperFetching.framework/Versions/A/ManagedBackgroundAssetsHelperFetching
++  - /System/Library/PrivateFrameworks/RunningBoardServices.framework/Versions/A/RunningBoardServices
+   - /System/Library/PrivateFrameworks/StorageContainersPrivate.framework/Versions/A/StorageContainersPrivate
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+
+   - /usr/lib/swift/libswiftCompression.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+-  - /usr/lib/swift/libswiftCoreImage.dylib
+   - /usr/lib/swift/libswiftDispatch.dylib
+   - /usr/lib/swift/libswiftIOKit.dylib
+   - /usr/lib/swift/libswiftMetal.dylib
+
+   - /usr/lib/swift/libswift_DarwinFoundation1.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 86409BB6-C7E7-3F58-88C1-351ABC3B37F9
+-  Functions: 3932
+-  Symbols:   1621
++  UUID: 643BB735-6353-3089-93C7-0F1380017A3B
++  Functions: 4031
++  Symbols:   1668
+   CStrings:  0
+ 
+Symbols:
++ +[MBAErrorCoding launderError:]
++ _NSLocalizedDescriptionKey
++ _OBJC_CLASS_$_MBAErrorCoding
++ _OBJC_CLASS_$_NSError
++ _OBJC_CLASS_$_NSPropertyListSerialization
++ _OBJC_CLASS_$_RBSProcessHandle
++ _OBJC_CLASS_$_RBSProcessPredicate
++ _OBJC_METACLASS_$_MBAErrorCoding
++ _RBSRequestErrorDomain
++ __OBJC_$_CLASS_METHODS_MBAErrorCoding
++ __OBJC_CLASS_RO_$_MBAErrorCoding
++ __OBJC_METACLASS_RO_$_MBAErrorCoding
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
++ ___swift_memcpy136_8
++ ___swift_memcpy24_8
++ ___swift_mutable_project_boxed_opaque_existential_0
++ ___unnamed_13
++ ___unnamed_3
++ __swift_get_extra_inhabitant_index.165Tm
++ __swift_store_extra_inhabitant_index.166Tm
++ _associated conformance 29ManagedBackgroundAssetsHelper011ErrorCodingE033_2C8B19F64FA66920F5B93A6DCF147067LLO10Foundation09LocalizedE0AAs0E0
++ _associated conformance 29ManagedBackgroundAssetsHelper011ErrorCodingE033_2C8B19F64FA66920F5B93A6DCF147067LLOSHAASQ
++ _associated conformance 29ManagedBackgroundAssetsHelper0D0C5ReplyO017ReportErrorCodingH4Keys33_ED623D7967CBC4B05F3678C49B776590LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 29ManagedBackgroundAssetsHelper0D0C5ReplyO017ReportErrorCodingH4Keys33_ED623D7967CBC4B05F3678C49B776590LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 29ManagedBackgroundAssetsHelper0D0C5ReplyO32ReportFinishedDownloadCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 29ManagedBackgroundAssetsHelper0D0C5ReplyO32ReportFinishedDownloadCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 29ManagedBackgroundAssetsHelper0D0C7MessageO017ReportErrorCodingH4Keys33_ED623D7967CBC4B05F3678C49B776590LLOSHAASQ
++ _associated conformance 29ManagedBackgroundAssetsHelper0D0C7MessageO017ReportErrorCodingH4Keys33_ED623D7967CBC4B05F3678C49B776590LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 29ManagedBackgroundAssetsHelper0D0C7MessageO017ReportErrorCodingH4Keys33_ED623D7967CBC4B05F3678C49B776590LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 29ManagedBackgroundAssetsHelper0D0C7MessageO32ReportFinishedDownloadCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOSHAASQ
++ _associated conformance 29ManagedBackgroundAssetsHelper0D0C7MessageO32ReportFinishedDownloadCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 29ManagedBackgroundAssetsHelper0D0C7MessageO32ReportFinishedDownloadCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 29ManagedBackgroundAssetsHelper11ErrorCodingV05SwiftE10Projection33_2C8B19F64FA66920F5B93A6DCF147067LLV10Foundation09LocalizedE0AAs0E0
++ _associated conformance 29ManagedBackgroundAssetsHelper11ErrorCodingV05SwiftE10Projection33_2C8B19F64FA66920F5B93A6DCF147067LLV10Foundation13CustomNSErrorAAs0E0
++ _associated conformance 29ManagedBackgroundAssetsHelper11ErrorCodingV0F4Keys33_2C8B19F64FA66920F5B93A6DCF147067LLOSHAASQ
++ _associated conformance 29ManagedBackgroundAssetsHelper11ErrorCodingV0F4Keys33_2C8B19F64FA66920F5B93A6DCF147067LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 29ManagedBackgroundAssetsHelper11ErrorCodingV0F4Keys33_2C8B19F64FA66920F5B93A6DCF147067LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 29ManagedBackgroundAssetsHelper11ErrorCodingV17NSErrorProjection33_2C8B19F64FA66920F5B93A6DCF147067LLVy_xG10Foundation06CustomG0AAs0E0
++ _associated conformance 29ManagedBackgroundAssetsHelper11ErrorCodingV17NSErrorProjection33_2C8B19F64FA66920F5B93A6DCF147067LLVy_xG10Foundation09LocalizedE0AAs0E0
++ _dynamic_cast_existential_2_conditional
++ _objc_autoreleaseReturnValue
++ _objc_msgSend$copy
++ _objc_opt_class
++ _object_setClass
++ _swift_getDynamicType
++ _symbolic SDySSypG
++ _symbolic _____ 29ManagedBackgroundAssetsHelper011ErrorCodingE033_2C8B19F64FA66920F5B93A6DCF147067LLO
++ _symbolic _____ 29ManagedBackgroundAssetsHelper0D0C5ReplyO017ReportErrorCodingH4Keys33_ED623D7967CBC4B05F3678C49B776590LLO
++ _symbolic _____ 29ManagedBackgroundAssetsHelper0D0C5ReplyO32ReportFinishedDownloadCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
++ _symbolic _____ 29ManagedBackgroundAssetsHelper0D0C7MessageO017ReportErrorCodingH4Keys33_ED623D7967CBC4B05F3678C49B776590LLO
++ _symbolic _____ 29ManagedBackgroundAssetsHelper0D0C7MessageO32ReportFinishedDownloadCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
++ _symbolic _____ 29ManagedBackgroundAssetsHelper11ErrorCodingV
++ _symbolic _____ 29ManagedBackgroundAssetsHelper11ErrorCodingV05SwiftE10Projection33_2C8B19F64FA66920F5B93A6DCF147067LLV
++ _symbolic _____ 29ManagedBackgroundAssetsHelper11ErrorCodingV0F4Keys33_2C8B19F64FA66920F5B93A6DCF147067LLO
++ _symbolic _____ 29ManagedBackgroundAssetsHelper11ErrorCodingV17NSErrorProjection33_2C8B19F64FA66920F5B93A6DCF147067LLV
++ _symbolic _____23ofAssetPackWithGlobalID_Su7version_____Sg15withErrorCodingt 29ManagedBackgroundAssetsHelper15AssetPackRecordC8GlobalIDV AA11ErrorCodingV
++ _symbolic _____Sg 29ManagedBackgroundAssetsHelper11ErrorCodingV
++ _symbolic ___________16forLicenseWithIDt 29ManagedBackgroundAssetsHelper11ErrorCodingV s6UInt64V
++ _symbolic ______pXp s5ErrorP
++ _symbolic _____y_____G s22KeyedDecodingContainerV 29ManagedBackgroundAssetsHelper0G0C5ReplyO017ReportErrorCodingK4Keys33_ED623D7967CBC4B05F3678C49B776590LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 29ManagedBackgroundAssetsHelper0G0C5ReplyO32ReportFinishedDownloadCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 29ManagedBackgroundAssetsHelper0G0C7MessageO017ReportErrorCodingK4Keys33_ED623D7967CBC4B05F3678C49B776590LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 29ManagedBackgroundAssetsHelper0G0C7MessageO32ReportFinishedDownloadCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 29ManagedBackgroundAssetsHelper11ErrorCodingV0I4Keys33_2C8B19F64FA66920F5B93A6DCF147067LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 29ManagedBackgroundAssetsHelper0G0C5ReplyO017ReportErrorCodingK4Keys33_ED623D7967CBC4B05F3678C49B776590LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 29ManagedBackgroundAssetsHelper0G0C5ReplyO32ReportFinishedDownloadCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 29ManagedBackgroundAssetsHelper0G0C7MessageO017ReportErrorCodingK4Keys33_ED623D7967CBC4B05F3678C49B776590LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 29ManagedBackgroundAssetsHelper0G0C7MessageO32ReportFinishedDownloadCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 29ManagedBackgroundAssetsHelper11ErrorCodingV0I4Keys33_2C8B19F64FA66920F5B93A6DCF147067LLO
++ _symbolic ySS_SuSS___________pSg_____tYaYbKc s6UInt64V s5ErrorP So16MIBetaTesterTypeV
++ _symbolic yp
++ _type_layout_string 10Foundation13CustomNSErrorRzl29ManagedBackgroundAssetsHelper11ErrorCodingV0C10Projection33_2C8B19F64FA66920F5B93A6DCF147067LLVy_xG
++ _type_layout_string 29ManagedBackgroundAssetsHelper11ErrorCodingV
++ _type_layout_string 29ManagedBackgroundAssetsHelper11ErrorCodingV05SwiftE10Projection33_2C8B19F64FA66920F5B93A6DCF147067LLV
++ get_type_metadata 15Synchronization5MutexVy29ManagedBackgroundAssetsHelper0F0C5ProxyC23SandboxExtensionHandles33_ED623D7967CBC4B05F3678C49B776590LLVG.212
++ get_type_metadata 15Synchronization5MutexVy3XPC10XPCSessionCG.210
++ get_type_metadata 15Synchronization6AtomicVySbG.211
++ get_type_metadata 29ManagedBackgroundAssetsHelper11NoCopyArrayVyAA7SandboxO15ExtensionHandleVSgG.702
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+- ___swift_memcpy128_8
+- ___unnamed_1
+- __swift_FORCE_LOAD_$_swiftCoreImage
+- __swift_FORCE_LOAD_$_swiftCoreImage_$_ManagedBackgroundAssetsHelper
+- __swift_get_extra_inhabitant_index.159Tm
+- __swift_store_extra_inhabitant_index.160Tm
+- _associated conformance 29ManagedBackgroundAssetsHelper0D0C19LicenseRequestErrorV10CodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOSHAASQ
+- _associated conformance 29ManagedBackgroundAssetsHelper0D0C19LicenseRequestErrorV10CodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOs0H3KeyAAs23CustomStringConvertible
+- _associated conformance 29ManagedBackgroundAssetsHelper0D0C19LicenseRequestErrorV10CodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOs0H3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 29ManagedBackgroundAssetsHelper0D0C19LicenseRequestErrorV10Foundation09LocalizedG0AAs0G0
+- _associated conformance 29ManagedBackgroundAssetsHelper0D0C5ReplyO21ReportErrorCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOs0H3KeyAAs23CustomStringConvertible
+- _associated conformance 29ManagedBackgroundAssetsHelper0D0C5ReplyO21ReportErrorCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOs0H3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 29ManagedBackgroundAssetsHelper0D0C7MessageO21ReportErrorCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOSHAASQ
+- _associated conformance 29ManagedBackgroundAssetsHelper0D0C7MessageO21ReportErrorCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOs0H3KeyAAs23CustomStringConvertible
+- _associated conformance 29ManagedBackgroundAssetsHelper0D0C7MessageO21ReportErrorCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLOs0H3KeyAAs28CustomDebugStringConvertible
+- _symbolic _____ 29ManagedBackgroundAssetsHelper0D0C19LicenseRequestErrorV
+- _symbolic _____ 29ManagedBackgroundAssetsHelper0D0C19LicenseRequestErrorV10CodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
+- _symbolic _____ 29ManagedBackgroundAssetsHelper0D0C5ReplyO21ReportErrorCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
+- _symbolic _____ 29ManagedBackgroundAssetsHelper0D0C7MessageO21ReportErrorCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
+- _symbolic ___________16forLicenseWithIDt 29ManagedBackgroundAssetsHelper0D0C19LicenseRequestErrorV s6UInt64V
+- _symbolic _____y_____G s22KeyedDecodingContainerV 29ManagedBackgroundAssetsHelper0G0C19LicenseRequestErrorV10CodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 29ManagedBackgroundAssetsHelper0G0C5ReplyO21ReportErrorCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 29ManagedBackgroundAssetsHelper0G0C7MessageO21ReportErrorCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 29ManagedBackgroundAssetsHelper0G0C19LicenseRequestErrorV10CodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 29ManagedBackgroundAssetsHelper0G0C5ReplyO21ReportErrorCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 29ManagedBackgroundAssetsHelper0G0C7MessageO21ReportErrorCodingKeys33_ED623D7967CBC4B05F3678C49B776590LLO
+- _type_layout_string SSSg18forAppWithBundleID_t
+- get_type_metadata 15Synchronization5MutexVy29ManagedBackgroundAssetsHelper0F0C5ProxyC23SandboxExtensionHandles33_ED623D7967CBC4B05F3678C49B776590LLVG.211
+- get_type_metadata 15Synchronization5MutexVy3XPC10XPCSessionCG.209
+- get_type_metadata 15Synchronization6AtomicVySbG.210
+- get_type_metadata 29ManagedBackgroundAssetsHelper11NoCopyArrayVyAA7SandboxO15ExtensionHandleVSgG.700
+
+```

@@ -1,0 +1,55 @@
+## com.apple.driver.AppleMobileFileIntegrity
+
+> `com.apple.driver.AppleMobileFileIntegrity`
+
+```diff
+
+-1045.60.11.0.0
+-  __TEXT.__cstring: 0x1c02b
++1045.81.1.0.0
++  __TEXT.__cstring: 0x1c111
+   __TEXT.__const: 0x1b80
+   __TEXT.__os_log: 0x47a
+-  __TEXT_EXEC.__text: 0x35424
++  __TEXT_EXEC.__text: 0x35530
+   __TEXT_EXEC.__auth_stubs: 0x0
+-  __DATA.__data: 0xb92
++  __DATA.__data: 0xbda
+   __DATA.__common: 0xb0
+   __DATA.__bss: 0x121
+   __DATA_CONST.__auth_got: 0x938
+
+   __DATA_CONST.__auth_ptr: 0x28
+   __DATA_CONST.__mod_init_func: 0x20
+   __DATA_CONST.__mod_term_func: 0x18
+-  __DATA_CONST.__const: 0xbf00
++  __DATA_CONST.__const: 0xbf20
+   __DATA_CONST.__kalloc_type: 0x12c0
+   __DATA_CONST.__kalloc_var: 0x1310
+   __DATA_CONST.__assert: 0xdc
+-  UUID: B820F578-0C4B-38E6-868B-174645984262
++  UUID: F0659996-14A2-3812-AA53-E897062ECC9D
+   Functions: 1026
+   Symbols:   2182
+   CStrings:  0
+Symbols:
++ __ZZL27_process_matches_constraintP4procyE21kalloc_type_view_5239
++ __ZZL27_process_matches_constraintP4procyE21kalloc_type_view_5262
++ __ZZN20StaticPlatformPolicyILb1ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELb1ELb0ELb1ELb0ELb0ELb1ELb0ELj2ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_2998
++ __ZZN20StaticPlatformPolicyILb1ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELb1ELb0ELb1ELb0ELb0ELb1ELb0ELj2ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_3238
++ __ZZN20StaticPlatformPolicyILb1ELb1ELb1ELb1ELb1ELb1ELb1ELb0ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELj1ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_2998
++ __ZZN20StaticPlatformPolicyILb1ELb1ELb1ELb1ELb1ELb1ELb1ELb0ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELj1ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_3238
++ __block_descriptor_tmp.406
++ __block_descriptor_tmp.449
++ __block_descriptor_tmp.466
+- __ZZL27_process_matches_constraintP4procyE21kalloc_type_view_5219
+- __ZZL27_process_matches_constraintP4procyE21kalloc_type_view_5242
+- __ZZN20StaticPlatformPolicyILb1ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELb1ELb0ELb1ELb0ELb0ELb1ELb0ELj2ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_2984
+- __ZZN20StaticPlatformPolicyILb1ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELb1ELb0ELb1ELb0ELb0ELb1ELb0ELj2ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_3218
+- __ZZN20StaticPlatformPolicyILb1ELb1ELb1ELb1ELb1ELb1ELb1ELb0ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELj1ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_2984
+- __ZZN20StaticPlatformPolicyILb1ELb1ELb1ELb1ELb1ELb1ELb1ELb0ELb1ELb0ELb1ELb0ELb1ELb1ELb0ELb0ELj1ELb1ELb0EE15check_signatureEP13VnodeLazyPathiP7cs_blobPjS5_ibbbjPPcPmE21kalloc_type_view_3218
+- __block_descriptor_tmp.404
+- __block_descriptor_tmp.445
+- __block_descriptor_tmp.462
+
+```

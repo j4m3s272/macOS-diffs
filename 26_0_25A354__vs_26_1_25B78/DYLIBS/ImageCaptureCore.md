@@ -1,0 +1,905 @@
+## ImageCaptureCore
+
+> `/System/Library/Frameworks/ImageCaptureCore.framework/Versions/A/ImageCaptureCore`
+
+```diff
+
+-2019.0.0.0.0
+-  __TEXT.__text: 0x686b8
+-  __TEXT.__auth_stubs: 0xb80
+-  __TEXT.__objc_methlist: 0x5a3c
+-  __TEXT.__cstring: 0x9bf1
+-  __TEXT.__const: 0x1f0
+-  __TEXT.__gcc_except_tab: 0x150c
+-  __TEXT.__oslogstring: 0x80
+-  __TEXT.__ustring: 0x48e
+-  __TEXT.__unwind_info: 0x1320
+-  __TEXT.__objc_classname: 0x61d
+-  __TEXT.__objc_methname: 0xd603
+-  __TEXT.__objc_methtype: 0x1243
+-  __TEXT.__objc_stubs: 0x8ec0
+-  __DATA_CONST.__got: 0x3c8
+-  __DATA_CONST.__const: 0x590
+-  __DATA_CONST.__objc_classlist: 0x198
++2020.1.6.0.0
++  __TEXT.__text: 0x56b10
++  __TEXT.__auth_stubs: 0x920
++  __TEXT.__objc_methlist: 0x4acc
++  __TEXT.__cstring: 0x6336
++  __TEXT.__const: 0x1dc
++  __TEXT.__oslogstring: 0x3f
++  __TEXT.__ustring: 0x480
++  __TEXT.__gcc_except_tab: 0x103c
++  __TEXT.__unwind_info: 0xff0
++  __TEXT.__objc_classname: 0x4de
++  __TEXT.__objc_methname: 0xb6ed
++  __TEXT.__objc_methtype: 0xeff
++  __TEXT.__objc_stubs: 0x8000
++  __DATA_CONST.__got: 0x370
++  __DATA_CONST.__const: 0x3f0
++  __DATA_CONST.__objc_classlist: 0x138
+   __DATA_CONST.__objc_catlist: 0x18
+-  __DATA_CONST.__objc_protolist: 0x60
++  __DATA_CONST.__objc_protolist: 0x40
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x32a0
++  __DATA_CONST.__objc_selrefs: 0x2bc0
+   __DATA_CONST.__objc_protorefs: 0x18
+-  __DATA_CONST.__objc_superrefs: 0x150
+-  __DATA_CONST.__objc_arraydata: 0x2bf8
+-  __AUTH_CONST.__auth_got: 0x5d0
+-  __AUTH_CONST.__const: 0x1318
+-  __AUTH_CONST.__cfstring: 0xd080
+-  __AUTH_CONST.__objc_const: 0x7fc0
+-  __AUTH_CONST.__objc_intobj: 0x8d0
+-  __AUTH_CONST.__objc_dictobj: 0x2440
++  __DATA_CONST.__objc_superrefs: 0xf0
++  __DATA_CONST.__objc_arraydata: 0x378
++  __AUTH_CONST.__auth_got: 0x4a0
++  __AUTH_CONST.__const: 0x1058
++  __AUTH_CONST.__cfstring: 0x9280
++  __AUTH_CONST.__objc_const: 0x6a08
++  __AUTH_CONST.__objc_intobj: 0x210
++  __AUTH_CONST.__objc_dictobj: 0x280
+   __AUTH_CONST.__objc_arrayobj: 0x108
+   __AUTH_CONST.__objc_doubleobj: 0x30
+-  __AUTH.__objc_data: 0xd20
+-  __DATA.__objc_ivar: 0x6c4
+-  __DATA.__data: 0xe88
++  __AUTH.__objc_data: 0xa00
++  __DATA.__objc_ivar: 0x5a4
++  __DATA.__data: 0xcf4
+   __DATA.__common: 0x30
+-  __DATA.__bss: 0xa8
+-  __DATA_DIRTY.__objc_data: 0x2d0
++  __DATA.__bss: 0x70
++  __DATA_DIRTY.__objc_data: 0x230
+   __DATA_DIRTY.__data: 0x8
+-  __DATA_DIRTY.__bss: 0x88
+-  __DATA_DIRTY.__common: 0x20
++  __DATA_DIRTY.__bss: 0x60
++  __DATA_DIRTY.__common: 0x10
+   - /System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices
+   - /System/Library/Frameworks/ColorSync.framework/Versions/A/ColorSync
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+   - /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+   - /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+-  - /System/Library/Frameworks/Security.framework/Versions/A/Security
+   - /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+   - /System/Library/PrivateFrameworks/AppSupport.framework/Versions/A/AppSupport
+   - /System/Library/PrivateFrameworks/IconFoundation.framework/Versions/A/IconFoundation
+   - /System/Library/PrivateFrameworks/IconServices.framework/Versions/A/IconServices
++  - /System/Library/PrivateFrameworks/ImageCaptureDevices.framework/Versions/A/ImageCaptureDevices
+   - /System/Library/PrivateFrameworks/MMCS.framework/Versions/A/MMCS
+   - /System/Library/PrivateFrameworks/TCC.framework/Versions/A/TCC
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+-  - /usr/lib/libsqlite3.dylib
+-  UUID: F1E95805-85A7-3460-8656-219ED733FB25
+-  Functions: 2195
+-  Symbols:   4840
++  UUID: 988072A8-F51D-3DFA-A65C-BF9B6F9AE850
++  Functions: 1815
++  Symbols:   4050
+   CStrings:  0
+ 
+Symbols:
++ GCC_except_table12
++ GCC_except_table14
++ GCC_except_table53
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_ICRemoteCameraDeviceManagerProtocol
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_ICRemoteCameraDeviceProtocol
++ __OBJC_$_PROTOCOL_METHOD_TYPES_ICRemoteCameraDeviceManagerProtocol
++ __OBJC_$_PROTOCOL_METHOD_TYPES_ICRemoteCameraDeviceProtocol
++ __OBJC_LABEL_PROTOCOL_$_ICRemoteCameraDeviceManagerProtocol
++ __OBJC_LABEL_PROTOCOL_$_ICRemoteCameraDeviceProtocol
++ __OBJC_PROTOCOL_$_ICRemoteCameraDeviceManagerProtocol
++ __OBJC_PROTOCOL_$_ICRemoteCameraDeviceProtocol
++ __OBJC_PROTOCOL_REFERENCE_$_ICRemoteCameraDeviceManagerProtocol
++ __OBJC_PROTOCOL_REFERENCE_$_ICRemoteCameraDeviceProtocol
+- +[ICCameraItemProxy supportsSecureCoding]
+- +[ICDeviceAccessManager sharedAccessManager]
+- +[ICDeviceAccessManager sharedAccessManager].cold.1
+- +[PTPWrappedBytes wrappedBytesWithBytes:capacity:]
+- +[PTPWrappedBytes wrappedBytesWithCapacity:]
+- -[ICCameraFileFingerprint .cxx_destruct]
+- -[ICCameraFileFingerprint _createSignatureGenerator]
+- -[ICCameraFileFingerprint fingerprintForData:error:]
+- -[ICCameraFileFingerprint fingerprintForFD:error:]
+- -[ICCameraFileFingerprint fingerprintForFileAtURL:error:]
+- -[ICCameraFileFingerprint fixupFileHandleError:]
+- -[ICCameraFileFingerprint init]
+- -[ICCameraFileFingerprint zeroByteFileFingerprint]
+- -[ICCameraItemProxy .cxx_destruct]
+- -[ICCameraItemProxy captureDate]
+- -[ICCameraItemProxy encodeWithCoder:]
+- -[ICCameraItemProxy hasThumbnail]
+- -[ICCameraItemProxy height]
+- -[ICCameraItemProxy initWithCoder:]
+- -[ICCameraItemProxy init]
+- -[ICCameraItemProxy keywords]
+- -[ICCameraItemProxy modificationDate]
+- -[ICCameraItemProxy name]
+- -[ICCameraItemProxy objectHandle]
+- -[ICCameraItemProxy orientation]
+- -[ICCameraItemProxy parentObjectHandle]
+- -[ICCameraItemProxy readOnly]
+- -[ICCameraItemProxy sequenceNumber]
+- -[ICCameraItemProxy setCaptureDate:]
+- -[ICCameraItemProxy setHasThumbnail:]
+- -[ICCameraItemProxy setHeight:]
+- -[ICCameraItemProxy setKeywords:]
+- -[ICCameraItemProxy setModificationDate:]
+- -[ICCameraItemProxy setName:]
+- -[ICCameraItemProxy setObjectHandle:]
+- -[ICCameraItemProxy setOrientation:]
+- -[ICCameraItemProxy setParentObjectHandle:]
+- -[ICCameraItemProxy setReadOnly:]
+- -[ICCameraItemProxy setSequenceNumber:]
+- -[ICCameraItemProxy setSize:]
+- -[ICCameraItemProxy setStorageID:]
+- -[ICCameraItemProxy setTopLevel:]
+- -[ICCameraItemProxy setType:]
+- -[ICCameraItemProxy setWidth:]
+- -[ICCameraItemProxy size]
+- -[ICCameraItemProxy storageID]
+- -[ICCameraItemProxy topLevel]
+- -[ICCameraItemProxy type]
+- -[ICCameraItemProxy width]
+- -[ICDeviceAccessManager .cxx_destruct]
+- -[ICDeviceAccessManager addBundleIdentifier:]
+- -[ICDeviceAccessManager addBundleIdentifier:].cold.1
+- -[ICDeviceAccessManager allBundleIdentifiers]
+- -[ICDeviceAccessManager bundleIdentifier:stateForAccessType:]
+- -[ICDeviceAccessManager bundleIdentifiersAccessingExternalCamerasWithStatus]
+- -[ICDeviceAccessManager bundleIdentifiersAccessingExternalCameras]
+- -[ICDeviceAccessManager bundleIdentifiersWithAccessType:]
+- -[ICDeviceAccessManager captureUserIntentForBundleIdentifier:withNotification:]
+- -[ICDeviceAccessManager captureUserIntentForControlWithBundleIdentifier:withNotification:]
+- -[ICDeviceAccessManager connection:stateForAccessType:]
+- -[ICDeviceAccessManager dealloc]
+- -[ICDeviceAccessManager dealloc].cold.1
+- -[ICDeviceAccessManager deviceAccessQueue]
+- -[ICDeviceAccessManager displayAlertForApplication:withNotification:completionBlock:]
+- -[ICDeviceAccessManager displayAlertForControlWithNotification:completionBlock:]
+- -[ICDeviceAccessManager externalMediaAccessDB]
+- -[ICDeviceAccessManager init]
+- -[ICDeviceAccessManager openDB:]
+- -[ICDeviceAccessManager revokeBundleIdentifier:]
+- -[ICDeviceAccessManager revokeBundleIdentifier:].cold.1
+- -[ICDeviceAccessManager setDeviceAccessQueue:]
+- -[ICDeviceAccessManager setExternalMediaAccessDB:]
+- -[ICDeviceAccessManager updateApplicationWithBundleIdentifier:withStatus:]
+- -[ICDeviceAccessManager updateBundleIdentifier:accessType:withState:]
+- -[ICDeviceAccessManager validateBundleIdentifierInstalled:]
+- -[ICOrderedMediaSet .cxx_destruct]
+- -[ICOrderedMediaSet addMediaItemToIndex:]
+- -[ICOrderedMediaSet arrayForType:]
+- -[ICOrderedMediaSet initWithTypes:]
+- -[ICOrderedMediaSet mediaItemCount]
+- -[ICOrderedMediaSet mediaItemWithHandle:inTypes:]
+- -[ICOrderedMediaSet mediaItems]
+- -[ICOrderedMediaSet mediaLock]
+- -[ICOrderedMediaSet orderedSetForType:]
+- -[ICOrderedMediaSet performSelector:onTypes:]
+- -[ICOrderedMediaSet removeAllItems]
+- -[ICOrderedMediaSet removeMediaItemFromIndex:]
+- -[ICOrderedMediaSet removeMediaItemWithHandleFromIndex:]
+- -[ICOrderedMediaSet removeMediaItemsFromIndex:]
+- -[ICOrderedMediaSet setMediaItems:]
+- -[ICOrderedMediaSet setMediaLock:]
+- -[ICRemoteCameraDevice .cxx_destruct]
+- -[ICRemoteCameraDevice acceptConnection:]
+- -[ICRemoteCameraDevice addInitiatedOperation:]
+- -[ICRemoteCameraDevice addInteractiveOperation:]
+- -[ICRemoteCameraDevice addSelectorToInterface:selectorString:origin:]
+- -[ICRemoteCameraDevice addSelectorToInterface:selectorString:origin:].cold.1
+- -[ICRemoteCameraDevice addedBundles]
+- -[ICRemoteCameraDevice additionalProperties]
+- -[ICRemoteCameraDevice allConnections]
+- -[ICRemoteCameraDevice cameraDictionary]
+- -[ICRemoteCameraDevice closeDevice]
+- -[ICRemoteCameraDevice cpPowerAssertion]
+- -[ICRemoteCameraDevice dealloc]
+- -[ICRemoteCameraDevice delegate]
+- -[ICRemoteCameraDevice deniedBundles]
+- -[ICRemoteCameraDevice deviceOperationQueue]
+- -[ICRemoteCameraDevice deviceOperationUnderlyingQueue]
+- -[ICRemoteCameraDevice endpoint]
+- -[ICRemoteCameraDevice evaulateCommonTCC:]
+- -[ICRemoteCameraDevice holdPowerAssertion]
+- -[ICRemoteCameraDevice initWithDeviceContext:]
+- -[ICRemoteCameraDevice internalUUID]
+- -[ICRemoteCameraDevice listener:shouldAcceptNewConnection:]
+- -[ICRemoteCameraDevice listener]
+- -[ICRemoteCameraDevice registerInterestedEventNotifications:]
+- -[ICRemoteCameraDevice releasePowerAssertion]
+- -[ICRemoteCameraDevice removeAllSessions]
+- -[ICRemoteCameraDevice removeSessionsWithProcessIdentifier:]
+- -[ICRemoteCameraDevice sendAddedItemsNotification:toConnections:]
+- -[ICRemoteCameraDevice sendNotification:toConnections:selector:]
+- -[ICRemoteCameraDevice sendPTPEventNotification:]
+- -[ICRemoteCameraDevice sendRemovedItemsNotification:toConnections:]
+- -[ICRemoteCameraDevice sendStatusNotification:toConnections:]
+- -[ICRemoteCameraDevice sendUpdatedItemsNotification:toConnections:]
+- -[ICRemoteCameraDevice sessionManagerDidCloseAllSessions:]
+- -[ICRemoteCameraDevice sessionManager]
+- -[ICRemoteCameraDevice setAddedBundles:]
+- -[ICRemoteCameraDevice setCameraDictionary:]
+- -[ICRemoteCameraDevice setCpPowerAssertion:]
+- -[ICRemoteCameraDevice setDelegate:]
+- -[ICRemoteCameraDevice setDeniedBundles:]
+- -[ICRemoteCameraDevice setDeviceOperationQueue:]
+- -[ICRemoteCameraDevice setDeviceOperationUnderlyingQueue:]
+- -[ICRemoteCameraDevice setListener:]
+- -[ICRemoteCameraDevice setSessionManager:]
+- -[ICRemoteCameraDevice startListening]
+- -[ICRemoteCameraDevice unregisterInterestedEventNotifications:]
+- -[ICRemoteCameraDeviceManager .cxx_destruct]
+- -[ICRemoteCameraDeviceManager addRemoteCameraDevice:uuidString:deviceName:]
+- -[ICRemoteCameraDeviceManager addRemoteManagerConnection:]
+- -[ICRemoteCameraDeviceManager addSelectorToInterface:selectorString:origin:]
+- -[ICRemoteCameraDeviceManager addSelectorToInterface:selectorString:origin:].cold.1
+- -[ICRemoteCameraDeviceManager closeDevice:]
+- -[ICRemoteCameraDeviceManager dealloc]
+- -[ICRemoteCameraDeviceManager ejectDevice:withReply:]
+- -[ICRemoteCameraDeviceManager initManaging:systemDaemon:]
+- -[ICRemoteCameraDeviceManager listener:shouldAcceptNewConnection:]
+- -[ICRemoteCameraDeviceManager managedObjectName]
+- -[ICRemoteCameraDeviceManager notifyClientDeviceAdded:uuidString:deviceName:]
+- -[ICRemoteCameraDeviceManager notifyClientDeviceRemoved:]
+- -[ICRemoteCameraDeviceManager openDevice:withReply:]
+- -[ICRemoteCameraDeviceManager osTransactions]
+- -[ICRemoteCameraDeviceManager remoteCameraDevicesLock]
+- -[ICRemoteCameraDeviceManager remoteCameraDevices]
+- -[ICRemoteCameraDeviceManager remoteDeviceForPrimaryIdentifier:]
+- -[ICRemoteCameraDeviceManager remoteDeviceForUUID:]
+- -[ICRemoteCameraDeviceManager remoteManagerConnectionWithProcessIdentifierAuthorized:]
+- -[ICRemoteCameraDeviceManager remoteManagerConnectionsLock]
+- -[ICRemoteCameraDeviceManager remoteManagerConnections]
+- -[ICRemoteCameraDeviceManager removeRemoteCameraDevice:]
+- -[ICRemoteCameraDeviceManager removeRemoteManagerConnectionWithProcessIdentifier:]
+- -[ICRemoteCameraDeviceManager requestDeviceListWithOptions:reply:]
+- -[ICRemoteCameraDeviceManager requestDeviceListWithOptions:reply:].cold.1
+- -[ICRemoteCameraDeviceManager requestDeviceListWithOptions:reply:].cold.2
+- -[ICRemoteCameraDeviceManager setManagedObjectName:]
+- -[ICRemoteCameraDeviceManager setOsTransactions:]
+- -[ICRemoteCameraDeviceManager setRemoteCameraDevices:]
+- -[ICRemoteCameraDeviceManager setRemoteCameraDevicesLock:]
+- -[ICRemoteCameraDeviceManager setRemoteManagerConnections:]
+- -[ICRemoteCameraDeviceManager setRemoteManagerConnectionsLock:]
+- -[ICRemoteCameraDeviceManager setSystemDaemon:]
+- -[ICRemoteCameraDeviceManager startDeviceNotifications]
+- -[ICRemoteCameraDeviceManager systemDaemon]
+- -[ICRemoteCameraDeviceManager updateRemoteManagerConnectionWithProcessIdentifier:authorized:]
+- -[ICRemoteCameraDeviceProxy .cxx_destruct]
+- -[ICRemoteCameraDeviceProxy camera]
+- -[ICRemoteCameraDeviceProxy dealloc]
+- -[ICRemoteCameraDeviceProxy deviceContext]
+- -[ICRemoteCameraDeviceProxy initWithPrimaryIdentifierString:uuidString:localizedName:]
+- -[ICRemoteCameraDeviceProxy localizedName]
+- -[ICRemoteCameraDeviceProxy primaryIdentifierString]
+- -[ICRemoteCameraDeviceProxy setCamera:]
+- -[ICRemoteCameraDeviceProxy setLocalizedName:]
+- -[ICRemoteCameraDeviceProxy setPrimaryIdentifierString:]
+- -[ICRemoteCameraDeviceProxy setUuidString:]
+- -[ICRemoteCameraDeviceProxy uuidString]
+- -[ICSession .cxx_destruct]
+- -[ICSession addNotifications:]
+- -[ICSession connection]
+- -[ICSession dealloc]
+- -[ICSession forwardPTPEvents]
+- -[ICSession initWithConnection:]
+- -[ICSession interestedInNotification:]
+- -[ICSession notifications]
+- -[ICSession objectHandle]
+- -[ICSession openSession]
+- -[ICSession pid]
+- -[ICSession remNotifications:]
+- -[ICSession setConnection:]
+- -[ICSession setForwardPTPEvents:]
+- -[ICSession setObjectHandle:]
+- -[ICSession setOpenSession:]
+- -[ICSessionManager .cxx_destruct]
+- -[ICSessionManager addNotifications:toSessionWithConnection:]
+- -[ICSessionManager connectionsMonitoringNotification:]
+- -[ICSessionManager connectionsMonitoringObjectID:]
+- -[ICSessionManager connections]
+- -[ICSessionManager createSessionWithConnection:]
+- -[ICSessionManager currentSessionCount]
+- -[ICSessionManager delegate]
+- -[ICSessionManager initWithDelegate:]
+- -[ICSessionManager remNotifications:fromSessionWithConnection:]
+- -[ICSessionManager removeAllSessions]
+- -[ICSessionManager removeSessionWithConnection:]
+- -[ICSessionManager removeSessionsWithProcessIdentifier:]
+- -[ICSessionManager sessionCount]
+- -[ICSessionManager sessionWithConnection:]
+- -[ICSessionManager sessions]
+- -[ICSessionManager setDelegate:]
+- -[PTPOperationRequestPacket contentForTCP]
+- -[PTPOperationRequestPacket contentForUSBUsingBuffer:capacity:]
+- -[PTPOperationRequestPacket contentForUSB]
+- -[PTPOperationRequestPacket dataPhaseInfo]
+- -[PTPOperationRequestPacket description]
+- -[PTPOperationRequestPacket initWithOperationCode:transactionID:dataPhaseInfo:]
+- -[PTPOperationRequestPacket initWithOperationCode:transactionID:dataPhaseInfo:numParameters:parameters:]
+- -[PTPOperationRequestPacket initWithOperationCode:transactionID:dataPhaseInfo:parameter1:]
+- -[PTPOperationRequestPacket initWithOperationCode:transactionID:dataPhaseInfo:parameter1:parameter2:]
+- -[PTPOperationRequestPacket initWithOperationCode:transactionID:dataPhaseInfo:parameter1:parameter2:parameter3:]
+- -[PTPOperationRequestPacket initWithOperationCode:transactionID:dataPhaseInfo:parameter1:parameter2:parameter3:parameter4:]
+- -[PTPOperationRequestPacket initWithOperationCode:transactionID:dataPhaseInfo:parameter1:parameter2:parameter3:parameter4:parameter5:]
+- -[PTPOperationRequestPacket initWithTCPBuffer:]
+- -[PTPOperationRequestPacket initWithUSBBuffer:]
+- -[PTPOperationRequestPacket numParameters]
+- -[PTPOperationRequestPacket operationCode]
+- -[PTPOperationRequestPacket parameter1]
+- -[PTPOperationRequestPacket parameter2]
+- -[PTPOperationRequestPacket parameter3]
+- -[PTPOperationRequestPacket parameter4]
+- -[PTPOperationRequestPacket parameter5]
+- -[PTPOperationRequestPacket parameterAtIndex:]
+- -[PTPOperationRequestPacket setDataPhaseInfo:]
+- -[PTPOperationRequestPacket setOperationCode:]
+- -[PTPOperationRequestPacket setParameter1:]
+- -[PTPOperationRequestPacket setParameter2:]
+- -[PTPOperationRequestPacket setParameter3:]
+- -[PTPOperationRequestPacket setParameter4:]
+- -[PTPOperationRequestPacket setParameter5:]
+- -[PTPOperationRequestPacket setPparameter:atIndex:]
+- -[PTPOperationRequestPacket setTransactionID:]
+- -[PTPOperationRequestPacket transactionID]
+- -[PTPOperationResponsePacket contentForTCP]
+- -[PTPOperationResponsePacket contentForUSBUsingBuffer:capacity:]
+- -[PTPOperationResponsePacket contentForUSB]
+- -[PTPOperationResponsePacket copyWithZone:]
+- -[PTPOperationResponsePacket description]
+- -[PTPOperationResponsePacket initWithResponseCode:transactionID:]
+- -[PTPOperationResponsePacket initWithResponseCode:transactionID:numParameters:parameters:]
+- -[PTPOperationResponsePacket initWithResponseCode:transactionID:parameter1:]
+- -[PTPOperationResponsePacket initWithResponseCode:transactionID:parameter1:parameter2:]
+- -[PTPOperationResponsePacket initWithResponseCode:transactionID:parameter1:parameter2:parameter3:]
+- -[PTPOperationResponsePacket initWithResponseCode:transactionID:parameter1:parameter2:parameter3:parameter4:]
+- -[PTPOperationResponsePacket initWithResponseCode:transactionID:parameter1:parameter2:parameter3:parameter4:parameter5:]
+- -[PTPOperationResponsePacket initWithTCPBuffer:]
+- -[PTPOperationResponsePacket initWithUSBBuffer:]
+- -[PTPOperationResponsePacket numParameters]
+- -[PTPOperationResponsePacket parameter1]
+- -[PTPOperationResponsePacket parameter2]
+- -[PTPOperationResponsePacket parameter3]
+- -[PTPOperationResponsePacket parameter4]
+- -[PTPOperationResponsePacket parameter5]
+- -[PTPOperationResponsePacket parameterAtIndex:]
+- -[PTPOperationResponsePacket responseCode]
+- -[PTPOperationResponsePacket setNumParameters:]
+- -[PTPOperationResponsePacket setParameter1:]
+- -[PTPOperationResponsePacket setParameter2:]
+- -[PTPOperationResponsePacket setParameter3:]
+- -[PTPOperationResponsePacket setParameter4:]
+- -[PTPOperationResponsePacket setParameter5:]
+- -[PTPOperationResponsePacket setPparameter:atIndex:]
+- -[PTPOperationResponsePacket setResponseCode:]
+- -[PTPOperationResponsePacket setTransactionID:]
+- -[PTPOperationResponsePacket transactionID]
+- -[PTPWrappedBytes allocatedBytes]
+- -[PTPWrappedBytes appendBytes:length:]
+- -[PTPWrappedBytes appendData:]
+- -[PTPWrappedBytes bytes]
+- -[PTPWrappedBytes capacity]
+- -[PTPWrappedBytes data]
+- -[PTPWrappedBytes dealloc]
+- -[PTPWrappedBytes description]
+- -[PTPWrappedBytes excessDataLength]
+- -[PTPWrappedBytes headerOffsetBytes]
+- -[PTPWrappedBytes headerOffset]
+- -[PTPWrappedBytes initWithBytes:capacity:]
+- -[PTPWrappedBytes initWithCapacity:]
+- -[PTPWrappedBytes initWithFileDescriptor:capacity:]
+- -[PTPWrappedBytes init]
+- -[PTPWrappedBytes length]
+- -[PTPWrappedBytes mutableBytes]
+- -[PTPWrappedBytes mutableData]
+- -[PTPWrappedBytes offset]
+- -[PTPWrappedBytes percentFull]
+- -[PTPWrappedBytes replaceBytesInRange:withBytes:]
+- -[PTPWrappedBytes rewindBytesToPosition64:]
+- -[PTPWrappedBytes setAllocatedBytes:]
+- -[PTPWrappedBytes setBytes:]
+- -[PTPWrappedBytes setCapacity:]
+- -[PTPWrappedBytes setExcessDataLength:]
+- -[PTPWrappedBytes setHeaderOffset:]
+- -[PTPWrappedBytes setLength:]
+- -[PTPWrappedBytes setOffset:]
+- -[PTPWrappedBytes setUseByteBuffer:]
+- -[PTPWrappedBytes updateCapacity:]
+- -[PTPWrappedBytes useByteBuffer]
+- -[PTPWrappedBytes wasInitWithFD]
+- GCC_except_table1
+- GCC_except_table16
+- GCC_except_table28
+- GCC_except_table29
+- GCC_except_table34
+- GCC_except_table36
+- GCC_except_table45
+- GCC_except_table46
+- GCC_except_table55
+- GCC_except_table59
+- ICLocalizedString.bundle
+- ICLocalizedString.cold.1
+- ICLocalizedString.once
+- OBJC_IVAR_$_ICCameraFileFingerprint._lock
+- OBJC_IVAR_$_ICCameraFileFingerprint._zeroByteFileFingerprint
+- OBJC_IVAR_$_ICCameraFileFingerprint._zeroByteFileFingerprintOnce
+- OBJC_IVAR_$_ICCameraItemProxy._captureDate
+- OBJC_IVAR_$_ICCameraItemProxy._hasThumbnail
+- OBJC_IVAR_$_ICCameraItemProxy._height
+- OBJC_IVAR_$_ICCameraItemProxy._keywords
+- OBJC_IVAR_$_ICCameraItemProxy._modificationDate
+- OBJC_IVAR_$_ICCameraItemProxy._name
+- OBJC_IVAR_$_ICCameraItemProxy._objectHandle
+- OBJC_IVAR_$_ICCameraItemProxy._orientation
+- OBJC_IVAR_$_ICCameraItemProxy._parentObjectHandle
+- OBJC_IVAR_$_ICCameraItemProxy._readOnly
+- OBJC_IVAR_$_ICCameraItemProxy._sequenceNumber
+- OBJC_IVAR_$_ICCameraItemProxy._size
+- OBJC_IVAR_$_ICCameraItemProxy._storageID
+- OBJC_IVAR_$_ICCameraItemProxy._topLevel
+- OBJC_IVAR_$_ICCameraItemProxy._type
+- OBJC_IVAR_$_ICCameraItemProxy._width
+- OBJC_IVAR_$_ICDeviceAccessManager._deviceAccessQueue
+- OBJC_IVAR_$_ICDeviceAccessManager._externalMediaAccessDB
+- OBJC_IVAR_$_ICOrderedMediaSet._mediaItems
+- OBJC_IVAR_$_ICOrderedMediaSet._mediaLock
+- OBJC_IVAR_$_ICRemoteCameraDevice._addedBundles
+- OBJC_IVAR_$_ICRemoteCameraDevice._cameraDictionary
+- OBJC_IVAR_$_ICRemoteCameraDevice._cpPowerAssertion
+- OBJC_IVAR_$_ICRemoteCameraDevice._delegate
+- OBJC_IVAR_$_ICRemoteCameraDevice._deniedBundles
+- OBJC_IVAR_$_ICRemoteCameraDevice._deviceOperationQueue
+- OBJC_IVAR_$_ICRemoteCameraDevice._deviceOperationUnderlyingQueue
+- OBJC_IVAR_$_ICRemoteCameraDevice._listener
+- OBJC_IVAR_$_ICRemoteCameraDevice._sessionManager
+- OBJC_IVAR_$_ICRemoteCameraDeviceManager._managedObjectName
+- OBJC_IVAR_$_ICRemoteCameraDeviceManager._osTransactions
+- OBJC_IVAR_$_ICRemoteCameraDeviceManager._remoteCameraDevices
+- OBJC_IVAR_$_ICRemoteCameraDeviceManager._remoteCameraDevicesLock
+- OBJC_IVAR_$_ICRemoteCameraDeviceManager._remoteManagerConnections
+- OBJC_IVAR_$_ICRemoteCameraDeviceManager._remoteManagerConnectionsLock
+- OBJC_IVAR_$_ICRemoteCameraDeviceManager._startDeviceNotifications
+- OBJC_IVAR_$_ICRemoteCameraDeviceManager._systemDaemon
+- OBJC_IVAR_$_ICRemoteCameraDeviceProxy._camera
+- OBJC_IVAR_$_ICRemoteCameraDeviceProxy._localizedName
+- OBJC_IVAR_$_ICRemoteCameraDeviceProxy._primaryIdentifierString
+- OBJC_IVAR_$_ICRemoteCameraDeviceProxy._uuidString
+- OBJC_IVAR_$_ICSession._connection
+- OBJC_IVAR_$_ICSession._forwardPTPEvents
+- OBJC_IVAR_$_ICSession._notifications
+- OBJC_IVAR_$_ICSession._objectHandle
+- OBJC_IVAR_$_ICSession._openSession
+- OBJC_IVAR_$_ICSession._resourceLock
+- OBJC_IVAR_$_ICSessionManager._delegate
+- OBJC_IVAR_$_ICSessionManager._sessionConnectionAdded
+- OBJC_IVAR_$_ICSessionManager._sessionCount
+- OBJC_IVAR_$_ICSessionManager._sessions
+- OBJC_IVAR_$_ICSessionManager._sessionsLock
+- OBJC_IVAR_$_PTPOperationRequestPacket._dataPhaseInfo
+- OBJC_IVAR_$_PTPOperationRequestPacket._numParameters
+- OBJC_IVAR_$_PTPOperationRequestPacket._operationCode
+- OBJC_IVAR_$_PTPOperationRequestPacket._parameters
+- OBJC_IVAR_$_PTPOperationRequestPacket._transactionID
+- OBJC_IVAR_$_PTPOperationResponsePacket._numParameters
+- OBJC_IVAR_$_PTPOperationResponsePacket._parameters
+- OBJC_IVAR_$_PTPOperationResponsePacket._responseCode
+- OBJC_IVAR_$_PTPOperationResponsePacket._transactionID
+- OBJC_IVAR_$_PTPWrappedBytes._allocatedBytes
+- OBJC_IVAR_$_PTPWrappedBytes._bytes
+- OBJC_IVAR_$_PTPWrappedBytes._capacity
+- OBJC_IVAR_$_PTPWrappedBytes._excessDataLength
+- OBJC_IVAR_$_PTPWrappedBytes._fd
+- OBJC_IVAR_$_PTPWrappedBytes._headerOffset
+- OBJC_IVAR_$_PTPWrappedBytes._offset
+- OBJC_IVAR_$_PTPWrappedBytes._useByteBuffer
+- _CFErrorCopyDescription
+- _CFUserNotificationCreate
+- _CFUserNotificationReceiveResponse
+- _CPPowerAssertionCreate
+- _ICAccessTypeControlInformed
+- _ICAcessQuery
+- _ICAcessStatusQuery
+- _ICCameraItemProxyTypeFile
+- _ICCameraItemProxyTypeStorage
+- _ICEvaluatePrivateEntitlement
+- _ICLoggingDomain
+- _ICPreferencesDomain
+- _MMCSSignatureAndSchemeSize
+- _MMCSSignatureGeneratorCreateWithBoundaryKey
+- _MMCSSignatureGeneratorFinish
+- _MMCSSignatureGeneratorUpdate
+- _NSClassFromString
+- _NSCocoaErrorDomain
+- _NSPOSIXErrorDomain
+- _NSUnderlyingErrorKey
+- _OBJC_CLASS_$_ICRemoteCameraDevice
+- _OBJC_CLASS_$_ICRemoteCameraDeviceManager
+- _OBJC_CLASS_$_ICRemoteCameraDeviceProxy
+- _OBJC_CLASS_$_ICSession
+- _OBJC_CLASS_$_ICSessionManager
+- _OBJC_CLASS_$_NSCalendar
+- _OBJC_CLASS_$_NSFileHandle
+- _OBJC_CLASS_$_NSMutableOrderedSet
+- _OBJC_CLASS_$_NSProcessInfo
+- _OBJC_CLASS_$_NSXPCListener
+- _OBJC_CLASS_$_PTPWrappedBytes
+- _OBJC_METACLASS_$_ICCameraFileFingerprint
+- _OBJC_METACLASS_$_ICCameraItemProxy
+- _OBJC_METACLASS_$_ICDeviceAccessManager
+- _OBJC_METACLASS_$_ICOrderedMediaSet
+- _OBJC_METACLASS_$_ICRemoteCameraDevice
+- _OBJC_METACLASS_$_ICRemoteCameraDeviceManager
+- _OBJC_METACLASS_$_ICRemoteCameraDeviceProxy
+- _OBJC_METACLASS_$_ICSession
+- _OBJC_METACLASS_$_ICSessionManager
+- _OBJC_METACLASS_$_PTPOperationRequestPacket
+- _OBJC_METACLASS_$_PTPOperationResponsePacket
+- _OBJC_METACLASS_$_PTPWrappedBytes
+- _ReadUInt16
+- _ReadUInt32
+- _SecTaskCopySigningIdentifier
+- _SecTaskCreateWithAuditToken
+- _TCCAccessCheckAuditToken
+- _TCCAccessPreflightWithAuditToken
+- _WriteUInt16
+- _WriteUInt32
+- __29-[ICDeviceAccessManager init]_block_invoke.cold.1
+- __29-[ICDeviceAccessManager init]_block_invoke.cold.2
+- __45-[ICDeviceAccessManager allBundleIdentifiers]_block_invoke.cold.1
+- __48-[ICDeviceAccessManager revokeBundleIdentifier:]_block_invoke.cold.1
+- __57-[ICDeviceAccessManager bundleIdentifiersWithAccessType:]_block_invoke.cold.1
+- __59-[ICDeviceAccessManager validateBundleIdentifierInstalled:]_block_invoke.cold.1
+- __66-[ICDeviceAccessManager bundleIdentifiersAccessingExternalCameras]_block_invoke.cold.1
+- __69-[ICDeviceAccessManager updateBundleIdentifier:accessType:withState:]_block_invoke.130
+- __69-[ICDeviceAccessManager updateBundleIdentifier:accessType:withState:]_block_invoke.cold.1
+- __69-[ICDeviceAccessManager updateBundleIdentifier:accessType:withState:]_block_invoke_2.cold.1
+- __74-[ICDeviceAccessManager updateApplicationWithBundleIdentifier:withStatus:]_block_invoke.72
+- __74-[ICDeviceAccessManager updateApplicationWithBundleIdentifier:withStatus:]_block_invoke.cold.1
+- __76-[ICDeviceAccessManager bundleIdentifiersAccessingExternalCamerasWithStatus]_block_invoke.cold.1
+- __ICLogDateString.cold.1
+- __ICLogDateString.currentCalendar
+- __ICLogDateString.onceToken
+- __ICLogDateString.unitFlags
+- __ICOSLogCreate.cold.1
+- __ICOSLogCreate.onceToken
+- __OBJC_$_CLASS_METHODS_ICCameraItemProxy
+- __OBJC_$_CLASS_METHODS_ICDeviceAccessManager
+- __OBJC_$_CLASS_METHODS_PTPWrappedBytes
+- __OBJC_$_CLASS_PROP_LIST_ICCameraItemProxy
+- __OBJC_$_CLASS_PROP_LIST_NSSecureCoding
+- __OBJC_$_INSTANCE_METHODS_ICCameraFileFingerprint
+- __OBJC_$_INSTANCE_METHODS_ICCameraItemProxy
+- __OBJC_$_INSTANCE_METHODS_ICDeviceAccessManager
+- __OBJC_$_INSTANCE_METHODS_ICOrderedMediaSet
+- __OBJC_$_INSTANCE_METHODS_ICRemoteCameraDevice
+- __OBJC_$_INSTANCE_METHODS_ICRemoteCameraDeviceManager
+- __OBJC_$_INSTANCE_METHODS_ICRemoteCameraDeviceProxy
+- __OBJC_$_INSTANCE_METHODS_ICSession
+- __OBJC_$_INSTANCE_METHODS_ICSessionManager
+- __OBJC_$_INSTANCE_METHODS_PTPOperationRequestPacket
+- __OBJC_$_INSTANCE_METHODS_PTPOperationResponsePacket
+- __OBJC_$_INSTANCE_METHODS_PTPWrappedBytes
+- __OBJC_$_INSTANCE_VARIABLES_ICCameraFileFingerprint
+- __OBJC_$_INSTANCE_VARIABLES_ICCameraItemProxy
+- __OBJC_$_INSTANCE_VARIABLES_ICDeviceAccessManager
+- __OBJC_$_INSTANCE_VARIABLES_ICOrderedMediaSet
+- __OBJC_$_INSTANCE_VARIABLES_ICRemoteCameraDevice
+- __OBJC_$_INSTANCE_VARIABLES_ICRemoteCameraDeviceManager
+- __OBJC_$_INSTANCE_VARIABLES_ICRemoteCameraDeviceProxy
+- __OBJC_$_INSTANCE_VARIABLES_ICSession
+- __OBJC_$_INSTANCE_VARIABLES_ICSessionManager
+- __OBJC_$_INSTANCE_VARIABLES_PTPOperationRequestPacket
+- __OBJC_$_INSTANCE_VARIABLES_PTPOperationResponsePacket
+- __OBJC_$_INSTANCE_VARIABLES_PTPWrappedBytes
+- __OBJC_$_PROP_LIST_ICCameraFileFingerprint
+- __OBJC_$_PROP_LIST_ICCameraItemProxy
+- __OBJC_$_PROP_LIST_ICDeviceAccessManager
+- __OBJC_$_PROP_LIST_ICOrderedMediaSet
+- __OBJC_$_PROP_LIST_ICRemoteCameraDevice
+- __OBJC_$_PROP_LIST_ICRemoteCameraDeviceManager
+- __OBJC_$_PROP_LIST_ICRemoteCameraDeviceProxy
+- __OBJC_$_PROP_LIST_ICSession
+- __OBJC_$_PROP_LIST_ICSessionManager
+- __OBJC_$_PROP_LIST_PTPWrappedBytes
+- __OBJC_$_PROTOCOL_CLASS_METHODS_NSSecureCoding
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_ICCameraDeviceProtocol
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_ICSessionManagerProtocol
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_ICXPCDeviceManagerProtocol
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_NSCoding
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSXPCListenerDelegate
+- __OBJC_$_PROTOCOL_METHOD_TYPES_ICCameraDeviceProtocol
+- __OBJC_$_PROTOCOL_METHOD_TYPES_ICSessionManagerProtocol
+- __OBJC_$_PROTOCOL_METHOD_TYPES_ICXPCDeviceManagerProtocol
+- __OBJC_$_PROTOCOL_METHOD_TYPES_NSCoding
+- __OBJC_$_PROTOCOL_METHOD_TYPES_NSSecureCoding
+- __OBJC_$_PROTOCOL_METHOD_TYPES_NSXPCListenerDelegate
+- __OBJC_$_PROTOCOL_REFS_ICSessionManagerProtocol
+- __OBJC_$_PROTOCOL_REFS_NSSecureCoding
+- __OBJC_$_PROTOCOL_REFS_NSXPCListenerDelegate
+- __OBJC_CLASS_PROTOCOLS_$_ICCameraItemProxy
+- __OBJC_CLASS_PROTOCOLS_$_ICRemoteCameraDevice
+- __OBJC_CLASS_RO_$_ICCameraFileFingerprint
+- __OBJC_CLASS_RO_$_ICCameraItemProxy
+- __OBJC_CLASS_RO_$_ICDeviceAccessManager
+- __OBJC_CLASS_RO_$_ICOrderedMediaSet
+- __OBJC_CLASS_RO_$_ICRemoteCameraDevice
+- __OBJC_CLASS_RO_$_ICRemoteCameraDeviceManager
+- __OBJC_CLASS_RO_$_ICRemoteCameraDeviceProxy
+- __OBJC_CLASS_RO_$_ICSession
+- __OBJC_CLASS_RO_$_ICSessionManager
+- __OBJC_CLASS_RO_$_PTPOperationRequestPacket
+- __OBJC_CLASS_RO_$_PTPOperationResponsePacket
+- __OBJC_CLASS_RO_$_PTPWrappedBytes
+- __OBJC_LABEL_PROTOCOL_$_ICCameraDeviceProtocol
+- __OBJC_LABEL_PROTOCOL_$_ICSessionManagerProtocol
+- __OBJC_LABEL_PROTOCOL_$_ICXPCDeviceManagerProtocol
+- __OBJC_LABEL_PROTOCOL_$_NSCoding
+- __OBJC_LABEL_PROTOCOL_$_NSSecureCoding
+- __OBJC_LABEL_PROTOCOL_$_NSXPCListenerDelegate
+- __OBJC_METACLASS_RO_$_ICCameraFileFingerprint
+- __OBJC_METACLASS_RO_$_ICCameraItemProxy
+- __OBJC_METACLASS_RO_$_ICDeviceAccessManager
+- __OBJC_METACLASS_RO_$_ICOrderedMediaSet
+- __OBJC_METACLASS_RO_$_ICRemoteCameraDevice
+- __OBJC_METACLASS_RO_$_ICRemoteCameraDeviceManager
+- __OBJC_METACLASS_RO_$_ICRemoteCameraDeviceProxy
+- __OBJC_METACLASS_RO_$_ICSession
+- __OBJC_METACLASS_RO_$_ICSessionManager
+- __OBJC_METACLASS_RO_$_PTPOperationRequestPacket
+- __OBJC_METACLASS_RO_$_PTPOperationResponsePacket
+- __OBJC_METACLASS_RO_$_PTPWrappedBytes
+- __OBJC_PROTOCOL_$_ICCameraDeviceProtocol
+- __OBJC_PROTOCOL_$_ICSessionManagerProtocol
+- __OBJC_PROTOCOL_$_ICXPCDeviceManagerProtocol
+- __OBJC_PROTOCOL_$_NSCoding
+- __OBJC_PROTOCOL_$_NSSecureCoding
+- __OBJC_PROTOCOL_$_NSXPCListenerDelegate
+- __OBJC_PROTOCOL_REFERENCE_$_ICCameraDeviceProtocol
+- __OBJC_PROTOCOL_REFERENCE_$_ICXPCDeviceManagerProtocol
+- ___29-[ICDeviceAccessManager init]_block_invoke
+- ___41-[ICOrderedMediaSet addMediaItemToIndex:]_block_invoke
+- ___44+[ICDeviceAccessManager sharedAccessManager]_block_invoke
+- ___45-[ICDeviceAccessManager addBundleIdentifier:]_block_invoke
+- ___45-[ICDeviceAccessManager allBundleIdentifiers]_block_invoke
+- ___48-[ICDeviceAccessManager revokeBundleIdentifier:]_block_invoke
+- ___48-[ICSessionManager createSessionWithConnection:]_block_invoke
+- ___49-[ICOrderedMediaSet mediaItemWithHandle:inTypes:]_block_invoke
+- ___52-[ICRemoteCameraDeviceManager openDevice:withReply:]_block_invoke
+- ___57-[ICDeviceAccessManager bundleIdentifiersWithAccessType:]_block_invoke
+- ___57-[ICRemoteCameraDeviceManager notifyClientDeviceRemoved:]_block_invoke
+- ___58-[ICRemoteCameraDeviceManager addRemoteManagerConnection:]_block_invoke
+- ___59-[ICDeviceAccessManager validateBundleIdentifierInstalled:]_block_invoke
+- ___61-[ICRemoteCameraDevice registerInterestedEventNotifications:]_block_invoke
+- ___63-[ICRemoteCameraDevice unregisterInterestedEventNotifications:]_block_invoke
+- ___64-[ICRemoteCameraDevice sendNotification:toConnections:selector:]_block_invoke
+- ___66-[ICDeviceAccessManager bundleIdentifiersAccessingExternalCameras]_block_invoke
+- ___66-[ICRemoteCameraDeviceManager requestDeviceListWithOptions:reply:]_block_invoke
+- ___69-[ICDeviceAccessManager updateBundleIdentifier:accessType:withState:]_block_invoke
+- ___69-[ICDeviceAccessManager updateBundleIdentifier:accessType:withState:]_block_invoke_2
+- ___69-[ICRemoteCameraDevice addSelectorToInterface:selectorString:origin:]_block_invoke
+- ___74-[ICDeviceAccessManager updateApplicationWithBundleIdentifier:withStatus:]_block_invoke
+- ___76-[ICDeviceAccessManager bundleIdentifiersAccessingExternalCamerasWithStatus]_block_invoke
+- ___76-[ICRemoteCameraDeviceManager addSelectorToInterface:selectorString:origin:]_block_invoke
+- ___77-[ICRemoteCameraDeviceManager notifyClientDeviceAdded:uuidString:deviceName:]_block_invoke
+- ___79-[ICDeviceAccessManager captureUserIntentForBundleIdentifier:withNotification:]_block_invoke
+- ___90-[ICDeviceAccessManager captureUserIntentForControlWithBundleIdentifier:withNotification:]_block_invoke
+- ___ICAddDecodedErrorToDict
+- ___ICLocalizedString_block_invoke
+- ___ICLogDateString
+- ___ICLongValueToErrorString
+- ___ICValueToErrorString
+- _____ICLogDateString_block_invoke
+- _____ICOSLogCreate_block_invoke
+- ___block_descriptor_32_e17_v16?0"NSError"8l
+- ___block_descriptor_32_e20_v16?0^{__CFError=}8l
+- ___block_descriptor_32_e31_q24?0"NSNumber"8"NSNumber"16l
+- ___block_descriptor_32_e57_q24?0"<ICMediaItemProtocol>"8"<ICMediaItemProtocol>"16l
+- ___block_descriptor_48_e8_32s40r_e11_v20?0B8Q12l
+- ___block_descriptor_48_e8_32s40r_e62_v24?0"NSObject<OS_tcc_authorization_record>"8^{__CFError=}16l
+- ___block_descriptor_48_e8_32s40w_e5_v8?0l
+- ___block_descriptor_56_e8_32s40s48r_e5_v8?0l
+- ___block_descriptor_64_e8_32s40s48s56r_e5_v8?0l
+- ___block_descriptor_72_e8_32s40s48s56s_e5_v8?0l
+- ___copy_helper_block_e8_32s40s48r
+- ___copy_helper_block_e8_32s40s48s56r
+- ___copy_helper_block_e8_32s40w
+- ___destroy_helper_block_e8_32s40s48r
+- ___destroy_helper_block_e8_32s40w
+- ___kCFBooleanFalse
+- __block_literal_global.118
+- __block_literal_global.132
+- __block_literal_global.165
+- __block_literal_global.42
+- __block_literal_global.5
+- __block_literal_global.69
+- __block_literal_global.75
+- __block_literal_global.8
+- __os_feature_enabled_impl
+- __os_log_default
+- _exit
+- _kCFPreferencesAnyHost
+- _kTCCAccessCheckOptionPrompt
+- _kTCCAccessCheckOptionPurposeRequired
+- _kTCCServiceExternalCameraMedia
+- _kTCCServiceSystemPolicyRemovableVolumes
+- _lseek
+- _malloc_type_realloc
+- _objc_autorelease
+- _objc_copyWeak
+- _objc_initWeak
+- _objc_msgSend$_createSignatureGenerator
+- _objc_msgSend$acceptConnection:
+- _objc_msgSend$addNotifications:
+- _objc_msgSend$addNotifications:toSessionWithConnection:
+- _objc_msgSend$addRemoteCameraDevice:uuidString:deviceName:
+- _objc_msgSend$addRemoteManagerConnection:
+- _objc_msgSend$additionalProperties
+- _objc_msgSend$allBundleIdentifiers
+- _objc_msgSend$allocWithZone:
+- _objc_msgSend$anonymousListener
+- _objc_msgSend$appendBytes:length:
+- _objc_msgSend$base64EncodedStringWithOptions:
+- _objc_msgSend$bundleIdentifiersWithAccessType:
+- _objc_msgSend$camera
+- _objc_msgSend$cameraDictionary
+- _objc_msgSend$closeDevice
+- _objc_msgSend$closeDevice:
+- _objc_msgSend$closeFile
+- _objc_msgSend$components:fromDate:
+- _objc_msgSend$connections
+- _objc_msgSend$connectionsMonitoringNotification:
+- _objc_msgSend$createDirectoryAtPath:withIntermediateDirectories:attributes:error:
+- _objc_msgSend$createSessionWithConnection:
+- _objc_msgSend$currentCalendar
+- _objc_msgSend$currentSessionCount
+- _objc_msgSend$dataUsingEncoding:
+- _objc_msgSend$decodeBoolForKey:
+- _objc_msgSend$decodeDictionaryWithKeysOfClasses:objectsOfClasses:forKey:
+- _objc_msgSend$decodeInt32ForKey:
+- _objc_msgSend$decodeInt64ForKey:
+- _objc_msgSend$decodeObjectOfClass:forKey:
+- _objc_msgSend$deviceAccessQueue
+- _objc_msgSend$deviceContext
+- _objc_msgSend$deviceOperationQueue
+- _objc_msgSend$displayAlertForApplication:withNotification:completionBlock:
+- _objc_msgSend$displayAlertForControlWithNotification:completionBlock:
+- _objc_msgSend$domain
+- _objc_msgSend$encodeBool:forKey:
+- _objc_msgSend$encodeInt32:forKey:
+- _objc_msgSend$encodeInt64:forKey:
+- _objc_msgSend$encodeObject:forKey:
+- _objc_msgSend$externalMediaAccessDB
+- _objc_msgSend$fileDescriptor
+- _objc_msgSend$fileHandleForReadingFromURL:error:
+- _objc_msgSend$fingerprintForData:error:
+- _objc_msgSend$fingerprintForFD:error:
+- _objc_msgSend$fixupFileHandleError:
+- _objc_msgSend$hour
+- _objc_msgSend$indexOfObject:inSortedRange:options:usingComparator:
+- _objc_msgSend$initWithBytes:capacity:
+- _objc_msgSend$initWithBytesNoCopy:length:freeWhenDone:
+- _objc_msgSend$initWithConnection:
+- _objc_msgSend$initWithDelegate:
+- _objc_msgSend$initWithDeviceContext:
+- _objc_msgSend$initWithPrimaryIdentifierString:uuidString:localizedName:
+- _objc_msgSend$initWithResponseCode:transactionID:parameter1:parameter2:parameter3:parameter4:parameter5:
+- _objc_msgSend$interestedInNotification:
+- _objc_msgSend$listener
+- _objc_msgSend$localizedName
+- _objc_msgSend$managedObjectName
+- _objc_msgSend$mediaItemType
+- _objc_msgSend$minute
+- _objc_msgSend$mutableBytes
+- _objc_msgSend$nanosecond
+- _objc_msgSend$numParameters
+- _objc_msgSend$openDB:
+- _objc_msgSend$orderedSet
+- _objc_msgSend$osTransactions
+- _objc_msgSend$parameter1
+- _objc_msgSend$parameter2
+- _objc_msgSend$parameter3
+- _objc_msgSend$parameter4
+- _objc_msgSend$parameter5
+- _objc_msgSend$performSelector:
+- _objc_msgSend$pid
+- _objc_msgSend$primaryIdentifierString
+- _objc_msgSend$processIdentifier
+- _objc_msgSend$processInfo
+- _objc_msgSend$processName
+- _objc_msgSend$remNotifications:
+- _objc_msgSend$remNotifications:fromSessionWithConnection:
+- _objc_msgSend$remoteCameraDevices
+- _objc_msgSend$remoteDeviceForPrimaryIdentifier:
+- _objc_msgSend$remoteDeviceForUUID:
+- _objc_msgSend$remoteManagerConnectionWithProcessIdentifierAuthorized:
+- _objc_msgSend$removeAllSessions
+- _objc_msgSend$removeObjectsInArray:
+- _objc_msgSend$removeRemoteCameraDevice:
+- _objc_msgSend$removeRemoteManagerConnectionWithProcessIdentifier:
+- _objc_msgSend$removeSessionWithConnection:
+- _objc_msgSend$removeSessionsWithProcessIdentifier:
+- _objc_msgSend$second
+- _objc_msgSend$sendNotification:toConnections:selector:
+- _objc_msgSend$sessionManager
+- _objc_msgSend$sessionManagerDidCloseAllSessions:
+- _objc_msgSend$sessionWithConnection:
+- _objc_msgSend$sessions
+- _objc_msgSend$setCamera:
+- _objc_msgSend$setDelegate:
+- _objc_msgSend$setLength:
+- _objc_msgSend$setListener:
+- _objc_msgSend$setLocalizedName:
+- _objc_msgSend$setManagedObjectName:
+- _objc_msgSend$setNumParameters:
+- _objc_msgSend$setObject:forKey:
+- _objc_msgSend$setOpenSession:
+- _objc_msgSend$setSystemDaemon:
+- _objc_msgSend$setUnderlyingQueue:
+- _objc_msgSend$setUuidString:
+- _objc_msgSend$setWithObjects:
+- _objc_msgSend$startListening
+- _objc_msgSend$transactionID
+- _objc_msgSend$updateRemoteManagerConnectionWithProcessIdentifier:authorized:
+- _objc_msgSend$uuidString
+- _objc_msgSend$validateBundleIdentifierInstalled:
+- _objc_msgSend$valueForEntitlement:
+- _objc_msgSend$wrappedBytesWithBytes:capacity:
+- _objc_msgSend$wrappedBytesWithCapacity:
+- _objc_opt_new
+- _os_log_create
+- _os_transaction_create
+- _sqlite3_close
+- _sqlite3_exec
+- _sqlite3_open
+- _stringForOperationCode
+- _stringForResponseCode
+- _syslog$DARWIN_EXTSN
+- _tcc_attributed_entity_get_path
+- _tcc_authorization_record_get_authorization_value
+- _tcc_authorization_record_get_service
+- _tcc_authorization_record_get_subject_attributed_entity
+- _tcc_authorization_record_get_subject_identity
+- _tcc_identity_create
+- _tcc_identity_get_identifier
+- _tcc_server_create
+- _tcc_server_message_get_authorization_records_by_identity
+- _tcc_server_message_get_authorization_records_by_service
+- _tcc_server_message_set_authorization_value
+- _tcc_service_get_name
+- _tcc_service_singleton_for_CF_name
+- _xpc_bool_get_value
+- _xpc_connection_copy_entitlement_value
+- _xpc_connection_get_audit_token
+- sharedAccessManager.mgr
+- sharedAccessManager.onceToken
+
+```

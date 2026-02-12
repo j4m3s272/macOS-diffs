@@ -1,0 +1,69 @@
+## WeatherWidget
+
+> `/System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget`
+
+```diff
+
+-948.0.1.0.0
+-  __TEXT.__text: 0xcf7fc
+-  __TEXT.__auth_stubs: 0x4b40
++982.0.0.0.0
++  __TEXT.__text: 0xd57b0
++  __TEXT.__auth_stubs: 0x4b80
+   __TEXT.__objc_stubs: 0x1c0
+   __TEXT.__objc_methlist: 0x5d8
+   __TEXT.__objc_classname: 0x7f
+   __TEXT.__objc_methname: 0xf8f
+   __TEXT.__objc_methtype: 0x3ee
+-  __TEXT.__const: 0x7f24
+-  __TEXT.__cstring: 0x435d
+-  __TEXT.__swift5_typeref: 0xc0ae
++  __TEXT.__const: 0x9cb4
++  __TEXT.__cstring: 0x43ed
++  __TEXT.__swift5_typeref: 0xc104
+   __TEXT.__swift5_reflstr: 0x1f01
+   __TEXT.__swift5_assocty: 0x770
+   __TEXT.__constg_swiftt: 0x291c
+
+   __TEXT.__swift5_proto: 0x5d8
+   __TEXT.__swift5_types: 0x2f4
+   __TEXT.__swift5_capture: 0x6e4
+-  __TEXT.__oslogstring: 0x3c0c
++  __TEXT.__oslogstring: 0x3c4c
+   __TEXT.__swift_as_entry: 0x3c
+   __TEXT.__swift_as_ret: 0x48
+   __TEXT.__swift5_protos: 0xc
+   __TEXT.__swift5_entry: 0x8
+-  __TEXT.__unwind_info: 0x2740
+-  __TEXT.__eh_frame: 0x1c28
+-  __DATA_CONST.__auth_got: 0x25a8
+-  __DATA_CONST.__got: 0xe20
++  __TEXT.__unwind_info: 0x2718
++  __TEXT.__eh_frame: 0x1c48
++  __DATA_CONST.__auth_got: 0x25c8
++  __DATA_CONST.__got: 0xdf0
+   __DATA_CONST.__auth_ptr: 0x1130
+   __DATA_CONST.__const: 0x3818
+   __DATA_CONST.__cfstring: 0x40
+
+   __DATA.__objc_const: 0x1c18
+   __DATA.__objc_selrefs: 0x4f0
+   __DATA.__objc_data: 0x9e0
+-  __DATA.__data: 0x6a78
++  __DATA.__data: 0x6a88
+   __DATA.__objc_stublist: 0x8
+   __DATA.__bss: 0xbc90
+   __DATA.__common: 0x100
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: B3138D2C-60A2-341B-B29C-E932698809C1
+-  Functions: 4005
++  UUID: 8E314CC7-0754-3E02-9341-1C9567F1CEF9
++  Functions: 4021
+   Symbols:   230
+   CStrings:  0
+ 
+
+```

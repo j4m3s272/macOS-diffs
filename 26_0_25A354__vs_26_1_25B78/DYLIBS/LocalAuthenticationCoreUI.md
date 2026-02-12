@@ -1,0 +1,168 @@
+## LocalAuthenticationCoreUI
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/LocalAuthenticationCoreUI.framework/Versions/A/LocalAuthenticationCoreUI`
+
+```diff
+
+-2005.0.61.0.0
+-  __TEXT.__text: 0x2337c
++2005.40.35.0.0
++  __TEXT.__text: 0x2376c
+   __TEXT.__auth_stubs: 0x1040
+-  __TEXT.__objc_methlist: 0x2484
+-  __TEXT.__const: 0x11e4
+-  __TEXT.__cstring: 0x1cd9
++  __TEXT.__objc_methlist: 0x249c
++  __TEXT.__const: 0x12c4
++  __TEXT.__cstring: 0x1d09
+   __TEXT.__oslogstring: 0xe3d
+-  __TEXT.__gcc_except_tab: 0x3f8
++  __TEXT.__gcc_except_tab: 0x434
+   __TEXT.__ustring: 0x92
+   __TEXT.__dlopen_cstrs: 0x4c
+   __TEXT.__swift5_typeref: 0x59e
+
+   __TEXT.__unwind_info: 0xc20
+   __TEXT.__eh_frame: 0x1e0
+   __TEXT.__objc_classname: 0x550
+-  __TEXT.__objc_methname: 0x4ee5
++  __TEXT.__objc_methname: 0x4f17
+   __TEXT.__objc_methtype: 0x10b1
+   __TEXT.__objc_stubs: 0x39e0
+   __DATA_CONST.__got: 0x580
+-  __DATA_CONST.__const: 0x8c0
++  __DATA_CONST.__const: 0x8c8
+   __DATA_CONST.__objc_classlist: 0x130
+   __DATA_CONST.__objc_catlist: 0x8
+   __DATA_CONST.__objc_protolist: 0x98
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x1478
++  __DATA_CONST.__objc_selrefs: 0x1488
+   __DATA_CONST.__objc_protorefs: 0x10
+   __DATA_CONST.__objc_superrefs: 0xc0
+   __DATA_CONST.__objc_arraydata: 0x50
+   __AUTH_CONST.__auth_got: 0x830
+   __AUTH_CONST.__auth_ptr: 0x360
+   __AUTH_CONST.__const: 0xc30
+-  __AUTH_CONST.__cfstring: 0xba0
+-  __AUTH_CONST.__objc_const: 0x5eb0
++  __AUTH_CONST.__cfstring: 0xbc0
++  __AUTH_CONST.__objc_const: 0x5ed0
+   __AUTH_CONST.__objc_intobj: 0x90
+   __AUTH_CONST.__objc_doubleobj: 0x10
+   __AUTH_CONST.__objc_arrayobj: 0x18
+   __AUTH.__objc_data: 0xae0
+   __AUTH.__data: 0x568
+-  __DATA.__objc_ivar: 0x294
++  __DATA.__objc_ivar: 0x298
+   __DATA.__data: 0xa68
+   __DATA.__bss: 0xbc0
+   __DATA.__common: 0x8
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 66A78B0D-9C4A-38FC-8A50-9F36EC8B9AD0
+-  Functions: 1245
+-  Symbols:   3488
++  UUID: F52AD203-13EA-3E94-8E45-BEC0A2F5F4B8
++  Functions: 1246
++  Symbols:   3518
+   CStrings:  0
+ 
+Symbols:
++ -[LACUIAuthenticationSheetHelperAHP isRunningTests]
++ -[LACUIAuthenticationSheetHelperAHP setIsRunningTests:]
++ GCC_except_table25
++ OBJC_IVAR_$_LACUIAuthenticationSheetHelperAHP._isRunningTests
++ _$s10Foundation3URLVSgMR
++ _$s10Foundation3URLVSgMd
++ _$s22UniformTypeIdentifiers6UTTypeVSgMR
++ _$s22UniformTypeIdentifiers6UTTypeVSgMd
++ _$s7Combine9PublishedV9PublisherVy25LocalAuthenticationCoreUI14LACUIAuthStateO_GMR
++ _$s7Combine9PublishedV9PublisherVy25LocalAuthenticationCoreUI14LACUIAuthStateO_GMd
++ _$s7Combine9PublishedV9PublisherVySo18LACUILockViewStateV_GMR
++ _$s7Combine9PublishedV9PublisherVySo18LACUILockViewStateV_GMd
++ _$s7Combine9PublishedV9PublisherVySo7UIColorC_GMR
++ _$s7Combine9PublishedV9PublisherVySo7UIColorC_GMd
++ _$s7Combine9PublishedVy25LocalAuthenticationCoreUI14LACUIAuthStateOGMR
++ _$s7Combine9PublishedVy25LocalAuthenticationCoreUI14LACUIAuthStateOGMd
++ _$s7Combine9PublishedVySo18LACUILockViewStateVGMR
++ _$s7Combine9PublishedVySo18LACUILockViewStateVGMd
++ _$s7Combine9PublishedVySo7UIColorCGMR
++ _$s7Combine9PublishedVySo7UIColorCGMd
++ _$s7SwiftUI10ScrollViewVyAA19_ConditionalContentVyAA08ModifiedF0VyAA01_d9Modifier_F0Vy023LocalAuthenticationCoreB007EmbedIncd8IfNeededH0VGAA16_FlexFrameLayoutVGAMGGMR
++ _$s7SwiftUI10ScrollViewVyAA19_ConditionalContentVyAA08ModifiedF0VyAA01_d9Modifier_F0Vy023LocalAuthenticationCoreB007EmbedIncd8IfNeededH0VGAA16_FlexFrameLayoutVGAMGGMd
++ _$s7SwiftUI11EnvironmentV7ContentOyAA15DynamicTypeSizeO_GMR
++ _$s7SwiftUI11EnvironmentV7ContentOyAA15DynamicTypeSizeO_GMd
++ _$s7SwiftUI11EnvironmentVyAA15DynamicTypeSizeOGMR
++ _$s7SwiftUI11EnvironmentVyAA15DynamicTypeSizeOGMd
++ _$s7SwiftUI14GeometryReaderVyAA4ViewPAAE20scrollBounceBehavior_4axesQrAA06ScrollgH0V_AA4AxisO3SetVtFQOyAA0jE0VyAA19_ConditionalContentVyAA08ModifiedN0VyAA01_e9Modifier_N0Vy023LocalAuthenticationCoreB007EmbedInje8IfNeededP0VGAA16_FlexFrameLayoutVGAYGG_Qo_GMR
++ _$s7SwiftUI14GeometryReaderVyAA4ViewPAAE20scrollBounceBehavior_4axesQrAA06ScrollgH0V_AA4AxisO3SetVtFQOyAA0jE0VyAA19_ConditionalContentVyAA08ModifiedN0VyAA01_e9Modifier_N0Vy023LocalAuthenticationCoreB007EmbedInje8IfNeededP0VGAA16_FlexFrameLayoutVGAYGG_Qo_GMd
++ _$s7SwiftUI15ModifiedContentVyAA014_ViewModifier_D0Vy023LocalAuthenticationCoreB0013EmbedInScrolle8IfNeededF0VGAA16_FlexFrameLayoutVGMR
++ _$s7SwiftUI15ModifiedContentVyAA014_ViewModifier_D0Vy023LocalAuthenticationCoreB0013EmbedInScrolle8IfNeededF0VGAA16_FlexFrameLayoutVGMd
++ _$s7SwiftUI15ModifiedContentVyAA5ImageVAA18_AspectRatioLayoutVGMR
++ _$s7SwiftUI15ModifiedContentVyAA5ImageVAA18_AspectRatioLayoutVGMd
++ _$s7SwiftUI15ModifiedContentVyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGMR
++ _$s7SwiftUI15ModifiedContentVyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGMd
++ _$s7SwiftUI15ModifiedContentVyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameH0VGMR
++ _$s7SwiftUI15ModifiedContentVyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameH0VGMd
++ _$s7SwiftUI19_ConditionalContentV7StorageOyAA08ModifiedD0VyAA014_ViewModifier_D0Vy023LocalAuthenticationCoreB0013EmbedInScrollg8IfNeededH0VGAA16_FlexFrameLayoutVGAM_GMR
++ _$s7SwiftUI19_ConditionalContentV7StorageOyAA08ModifiedD0VyAA014_ViewModifier_D0Vy023LocalAuthenticationCoreB0013EmbedInScrollg8IfNeededH0VGAA16_FlexFrameLayoutVGAM_GMd
++ _$s7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAA014_ViewModifier_D0Vy023LocalAuthenticationCoreB0013EmbedInScrollf8IfNeededG0VGAA16_FlexFrameLayoutVGAKGMR
++ _$s7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAA014_ViewModifier_D0Vy023LocalAuthenticationCoreB0013EmbedInScrollf8IfNeededG0VGAA16_FlexFrameLayoutVGAKGMd
++ _$s7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAEyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameI0VGAEyAgA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGGMR
++ _$s7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAEyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameI0VGAEyAgA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGGMd
++ _$s7SwiftUI21_ViewModifier_ContentVy023LocalAuthenticationCoreB0013EmbedInScrollc8IfNeededD0VGMR
++ _$s7SwiftUI21_ViewModifier_ContentVy023LocalAuthenticationCoreB0013EmbedInScrollc8IfNeededD0VGMd
++ _$s7SwiftUI30_EnvironmentKeyWritingModifierVyAA4FontVSgGMR
++ _$s7SwiftUI30_EnvironmentKeyWritingModifierVyAA4FontVSgGMd
++ _$s7SwiftUI4FontV6DesignOSgMR
++ _$s7SwiftUI4FontV6DesignOSgMd
++ _$sSS4name_SS7versionSS2idtSgMR
++ _$sSS4name_SS7versionSS2idtSgMd
++ _$sScPSgMR
++ _$sScPSgMd
++ _$ss23_ContiguousArrayStorageCy10Foundation12URLQueryItemVGMR
++ _$ss23_ContiguousArrayStorageCy10Foundation12URLQueryItemVGMd
++ _$ss23_ContiguousArrayStorageCys7CVarArg_pGMR
++ _$ss23_ContiguousArrayStorageCys7CVarArg_pGMd
++ _LACUIAxIdentifierAuthenticationSheet
++ ___block_descriptor_56_e8_32bs40w_e11_v20?0Q8B16lw40l8s32l8
++ ___block_descriptor_65_e8_32bs40w_e5_v8?0lw40l8s32l8
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_instantiateConcreteTypeFromMangledNameV2
+- GCC_except_table23
+- _$s10Foundation3URLVSgMD
+- _$s22UniformTypeIdentifiers6UTTypeVSgMD
+- _$s25LocalAuthenticationCoreUI18LACUILockViewModelC6$state7Combine9PublishedV9PublisherVySo0eF5StateV_GvsTm
+- _$s7Combine9PublishedV9PublisherVy25LocalAuthenticationCoreUI14LACUIAuthStateO_GMD
+- _$s7Combine9PublishedV9PublisherVySo18LACUILockViewStateV_GMD
+- _$s7Combine9PublishedV9PublisherVySo7UIColorC_GMD
+- _$s7Combine9PublishedVy25LocalAuthenticationCoreUI14LACUIAuthStateOGMD
+- _$s7Combine9PublishedVySo18LACUILockViewStateVGMD
+- _$s7Combine9PublishedVySo7UIColorCGMD
+- _$s7SwiftUI10ScrollViewVyAA19_ConditionalContentVyAA08ModifiedF0VyAA01_d9Modifier_F0Vy023LocalAuthenticationCoreB007EmbedIncd8IfNeededH0VGAA16_FlexFrameLayoutVGAMGGMD
+- _$s7SwiftUI11EnvironmentV7ContentOyAA15DynamicTypeSizeO_GMD
+- _$s7SwiftUI11EnvironmentVyAA15DynamicTypeSizeOGMD
+- _$s7SwiftUI14GeometryReaderVyAA4ViewPAAE20scrollBounceBehavior_4axesQrAA06ScrollgH0V_AA4AxisO3SetVtFQOyAA0jE0VyAA19_ConditionalContentVyAA08ModifiedN0VyAA01_e9Modifier_N0Vy023LocalAuthenticationCoreB007EmbedInje8IfNeededP0VGAA16_FlexFrameLayoutVGAYGG_Qo_GMD
+- _$s7SwiftUI15ModifiedContentVyAA014_ViewModifier_D0Vy023LocalAuthenticationCoreB0013EmbedInScrolle8IfNeededF0VGAA16_FlexFrameLayoutVGMD
+- _$s7SwiftUI15ModifiedContentVyAA5ImageVAA18_AspectRatioLayoutVGMD
+- _$s7SwiftUI15ModifiedContentVyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGMD
+- _$s7SwiftUI15ModifiedContentVyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameH0VGMD
+- _$s7SwiftUI19_ConditionalContentV7StorageOyAA08ModifiedD0VyAA014_ViewModifier_D0Vy023LocalAuthenticationCoreB0013EmbedInScrollg8IfNeededH0VGAA16_FlexFrameLayoutVGAM_GMD
+- _$s7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAA014_ViewModifier_D0Vy023LocalAuthenticationCoreB0013EmbedInScrollf8IfNeededG0VGAA16_FlexFrameLayoutVGAKGMD
+- _$s7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAEyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameI0VGAEyAgA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGGMD
+- _$s7SwiftUI21_ViewModifier_ContentVy023LocalAuthenticationCoreB0013EmbedInScrollc8IfNeededD0VGMD
+- _$s7SwiftUI30_EnvironmentKeyWritingModifierVyAA4FontVSgGMD
+- _$s7SwiftUI4FontV6DesignOSgMD
+- _$sSS4name_SS7versionSS2idtSgMD
+- _$sScPSgMD
+- _$ss23_ContiguousArrayStorageCy10Foundation12URLQueryItemVGMD
+- _$ss23_ContiguousArrayStorageCys7CVarArg_pGMD
+- ___block_descriptor_48_e8_32bs_e11_v20?0Q8B16ls32l8
+- ___block_descriptor_57_e8_32bs_e5_v8?0ls32l8
+- ___swift_instantiateConcreteTypeFromMangledName
+- ___swift_instantiateConcreteTypeFromMangledNameAbstract
+
+```

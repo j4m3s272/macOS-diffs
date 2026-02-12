@@ -1,0 +1,44 @@
+## libANGLE-shared.dylib
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/WebCore.framework/Versions/A/Frameworks/libANGLE-shared.dylib`
+
+```diff
+
+-623.1.14.11.9
+-  __TEXT.__text: 0x25bee8
++623.2.7.11.6
++  __TEXT.__text: 0x25be58
+   __TEXT.__auth_stubs: 0xe80
+-  __TEXT.__const: 0x83080
++  __TEXT.__const: 0x82f80
+   __TEXT.__cstring: 0x4290b
+   __TEXT.__gcc_except_tab: 0x2a68
+   __TEXT.__oslogstring: 0xf
+
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libz.1.dylib
+-  UUID: B3EE1C8F-61BA-310F-A892-0427A724100C
++  UUID: E444A13A-D0B9-38C7-8223-5F18748271E1
+   Functions: 8941
+   Symbols:   16729
+   CStrings:  0
+Symbols:
++ __ZN2rx3mtl20RenderCommandEncoder15commonSetBufferEN2gl10ShaderTypeEPU19objcproto9MTLBuffer11objc_objectmj
++ __ZN2rx3mtl20RenderCommandEncoder17setBufferForWriteEN2gl10ShaderTypeERKNSt3__110shared_ptrINS0_6BufferEEEmj
++ __ZN2rx3mtl20RenderCommandEncoder9setBufferEN2gl10ShaderTypeERKNSt3__110shared_ptrINS0_6BufferEEEmj
++ __ZN2rx3mtl21ComputeCommandEncoder17setBufferForWriteERKNSt3__110shared_ptrINS0_6BufferEEEmj
++ __ZN2rx3mtl21ComputeCommandEncoder9setBufferERKNSt3__110shared_ptrINS0_6BufferEEEmj
++ __ZNSt3__16vectorINS_4pairINS_10shared_ptrIN2rx3mtl6BufferEEEmEENS_9allocatorIS7_EEE16__destroy_vectorclB8sn200100Ev
++ __ZNSt3__16vectorINS_4pairINS_10shared_ptrIN2rx3mtl6BufferEEEmEENS_9allocatorIS7_EEE20__throw_length_errorB8sn200100Ev
++ __ZNSt3__16vectorINS_4pairINS_10shared_ptrIN2rx3mtl6BufferEEEmEENS_9allocatorIS7_EEE5clearB8sn200100Ev
+- __ZN2rx3mtl20RenderCommandEncoder15commonSetBufferEN2gl10ShaderTypeEPU19objcproto9MTLBuffer11objc_objectjj
+- __ZN2rx3mtl20RenderCommandEncoder17setBufferForWriteEN2gl10ShaderTypeERKNSt3__110shared_ptrINS0_6BufferEEEjj
+- __ZN2rx3mtl20RenderCommandEncoder9setBufferEN2gl10ShaderTypeERKNSt3__110shared_ptrINS0_6BufferEEEjj
+- __ZN2rx3mtl21ComputeCommandEncoder17setBufferForWriteERKNSt3__110shared_ptrINS0_6BufferEEEjj
+- __ZN2rx3mtl21ComputeCommandEncoder9setBufferERKNSt3__110shared_ptrINS0_6BufferEEEjj
+- __ZNSt3__16vectorINS_4pairINS_10shared_ptrIN2rx3mtl6BufferEEEjEENS_9allocatorIS7_EEE16__destroy_vectorclB8sn200100Ev
+- __ZNSt3__16vectorINS_4pairINS_10shared_ptrIN2rx3mtl6BufferEEEjEENS_9allocatorIS7_EEE20__throw_length_errorB8sn200100Ev
+- __ZNSt3__16vectorINS_4pairINS_10shared_ptrIN2rx3mtl6BufferEEEjEENS_9allocatorIS7_EEE5clearB8sn200100Ev
+
+```

@@ -1,0 +1,93 @@
+## com.apple.driver.usb.AppleUSBXHCI
+
+> `com.apple.driver.usb.AppleUSBXHCI`
+
+```diff
+
+-1493.60.8.0.1
+-  __TEXT.__cstring: 0x553e
+-  __TEXT.__os_log: 0x4fc2
+-  __TEXT.__const: 0x94
+-  __TEXT_EXEC.__text: 0x503d4
++1504.81.1.0.0
++  __TEXT.__cstring: 0x5681
++  __TEXT.__os_log: 0x500b
++  __TEXT.__const: 0xa4
++  __TEXT_EXEC.__text: 0x50680
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0xc8
+   __DATA.__common: 0x3f8
+
+   __DATA_CONST.__got: 0x120
+   __DATA_CONST.__mod_init_func: 0x90
+   __DATA_CONST.__mod_term_func: 0x90
+-  __DATA_CONST.__const: 0x9348
++  __DATA_CONST.__const: 0x93b8
+   __DATA_CONST.__kalloc_type: 0x8c0
+   __DATA_CONST.__kalloc_var: 0xa0
+-  UUID: 14E8F064-99C8-36C0-AD28-A9414B85FF2E
+-  Functions: 843
+-  Symbols:   2294
++  UUID: 50BDD861-71A5-37DC-A3B0-506BDD1632EB
++  Functions: 842
++  Symbols:   2303
+   CStrings:  0
+ 
+Symbols:
++ __ZN12AppleUSBXHCI12createTDPoolEv
++ __ZN12AppleUSBXHCI12restoreStateEv
++ __ZN12AppleUSBXHCI13portInterruptEPKN15StandardUSBXHCI18StandardUSBXHCITRBE
++ __ZN12AppleUSBXHCI24cacheCapabilityRegistersEv
++ __ZN12AppleUSBXHCI9saveStateEv
++ __ZN16AppleUSBXHCIPort12getPortSpeedEv
++ __ZN22AppleUSBHostController16applyAllTunablesEv
++ __ZN22AppleUSBHostController6attachEP9IOService
++ __ZNK15OSMetaClassBase8metaCastEPKc
++ __ZNK16AppleUSBHostPort16transportMatchesEP23IOPortTransportStateUSB
++ __ZNK22AppleUSBHostController17applyTunablesDataEP18IOMemoryDescriptorP6OSData
++ __ZZN12AppleUSBXHCI11createPortsEvE21kalloc_type_view_2501
++ __ZZN12AppleUSBXHCI11createPortsEvE21kalloc_type_view_2654
++ __ZZN12AppleUSBXHCI12restoreStateEvE11_os_log_fmt
++ __ZZN12AppleUSBXHCI12restoreStateEvE11_os_log_fmt_0
++ __ZZN12AppleUSBXHCI12restoreStateEvE11_os_log_fmt_1
++ __ZZN12AppleUSBXHCI12restoreStateEvE11_os_log_fmt_2
++ __ZZN12AppleUSBXHCI12restoreStateEvE11_os_log_fmt_3
++ __ZZN12AppleUSBXHCI13portInterruptEPKN15StandardUSBXHCI18StandardUSBXHCITRBEE11_os_log_fmt
++ __ZZN12AppleUSBXHCI13portInterruptEPKN15StandardUSBXHCI18StandardUSBXHCITRBEE11_os_log_fmt_0
++ __ZZN12AppleUSBXHCI13portInterruptEPKN15StandardUSBXHCI18StandardUSBXHCITRBEE11_os_log_fmt_1
++ __ZZN12AppleUSBXHCI9saveStateEvE11_os_log_fmt
++ __ZZN12AppleUSBXHCI9saveStateEvE11_os_log_fmt_0
++ __ZZN12AppleUSBXHCI9saveStateEvE11_os_log_fmt_1
++ __ZZN12AppleUSBXHCI9saveStateEvE11_os_log_fmt_2
++ __ZZN18AppleUSB20XHCIPort13enterTestModeEN15StandardUSBXHCI13tXHCITestModeEE20kalloc_type_view_421
++ __ZZN18AppleUSB20XHCIPort13enterTestModeEN15StandardUSBXHCI13tXHCITestModeEE20kalloc_type_view_430
++ __ZZN18AppleUSB20XHCIPort13enterTestModeEN15StandardUSBXHCI13tXHCITestModeEE20kalloc_type_view_436
++ __ZZN18AppleUSB20XHCIPort18testModeThreadCallEPvS0_E20kalloc_type_view_522
++ __ZZN23AppleUSB20XHCITypeCPort5startEP9IOServiceE11_os_log_fmt
++ __block_descriptor_tmp.186
++ __block_descriptor_tmp.99
+- __ZN11StandardUSB20getEndpointBurstSizeEjPKNS_18EndpointDescriptorEPKNS_37SuperSpeedEndpointCompanionDescriptorE
+- __ZN12AppleUSBXHCI14messageClientsEjPvm
+- __ZN22AppleUSBHostController14filterOccurredEP28IOFilterInterruptEventSource_vfpthunk_
+- __ZN22AppleUSBHostController17interruptOccurredEP22IOInterruptEventSourcei_vfpthunk_
+- __ZNK16AppleUSBXHCIPort12getPortSpeedEv
+- __ZZN12AppleUSBXHCI11createPortsEvE21kalloc_type_view_2465
+- __ZZN12AppleUSBXHCI11createPortsEvE21kalloc_type_view_2607
+- __ZZN12AppleUSBXHCI16primaryInterruptEP22IOInterruptEventSourceiE11_os_log_fmt__12_
+- __ZZN12AppleUSBXHCI20lowerOnePowerStateToEmE11_os_log_fmt_5
+- __ZZN12AppleUSBXHCI20lowerOnePowerStateToEmE11_os_log_fmt_6
+- __ZZN12AppleUSBXHCI20lowerOnePowerStateToEmE11_os_log_fmt_7
+- __ZZN12AppleUSBXHCI20lowerOnePowerStateToEmE11_os_log_fmt_8
+- __ZZN12AppleUSBXHCI20raiseOnePowerStateToEmE11_os_log_fmt__11_
+- __ZZN12AppleUSBXHCI20raiseOnePowerStateToEmE11_os_log_fmt__12_
+- __ZZN12AppleUSBXHCI20raiseOnePowerStateToEmE11_os_log_fmt__13_
+- __ZZN12AppleUSBXHCI20raiseOnePowerStateToEmE11_os_log_fmt__14_
+- __ZZN12AppleUSBXHCI20raiseOnePowerStateToEmE11_os_log_fmt__15_
+- __ZZN18AppleUSB20XHCIPort13enterTestModeEN15StandardUSBXHCI13tXHCITestModeEE20kalloc_type_view_398
+- __ZZN18AppleUSB20XHCIPort13enterTestModeEN15StandardUSBXHCI13tXHCITestModeEE20kalloc_type_view_407
+- __ZZN18AppleUSB20XHCIPort13enterTestModeEN15StandardUSBXHCI13tXHCITestModeEE20kalloc_type_view_413
+- __ZZN18AppleUSB20XHCIPort18testModeThreadCallEPvS0_E20kalloc_type_view_499
+- __block_descriptor_tmp.100
+- __block_descriptor_tmp.185
+
+```

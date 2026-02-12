@@ -1,0 +1,387 @@
+## Journal
+
+> `/System/Applications/Journal.app/Contents/MacOS/Journal`
+
+```diff
+
+-49.1.3.0.0
+-  __TEXT.__text: 0x7f6150
+-  __TEXT.__auth_stubs: 0xe000
++49.40.16.0.0
++  __TEXT.__text: 0x83858c
++  __TEXT.__auth_stubs: 0xe7e0
+   __TEXT.__objc_stubs: 0x5a0
+-  __TEXT.__objc_methlist: 0x940c
+-  __TEXT.__cstring: 0x2f1c1
+-  __TEXT.__oslogstring: 0xe82a
+-  __TEXT.__objc_classname: 0x970
+-  __TEXT.__objc_methname: 0x14b70
+-  __TEXT.__objc_methtype: 0x5b1f
++  __TEXT.__objc_methlist: 0x964c
++  __TEXT.__cstring: 0x30427
++  __TEXT.__oslogstring: 0xeffa
++  __TEXT.__objc_classname: 0x98e
++  __TEXT.__objc_methname: 0x14d29
++  __TEXT.__objc_methtype: 0x5b61
+   __TEXT.__gcc_except_tab: 0xc0
+-  __TEXT.__const: 0x2da04
+-  __TEXT.__constg_swiftt: 0x1a548
+-  __TEXT.__swift5_typeref: 0x344d4
+-  __TEXT.__swift5_builtin: 0x668
+-  __TEXT.__swift5_reflstr: 0xe8f5
+-  __TEXT.__swift5_fieldmd: 0xe7ac
+-  __TEXT.__swift5_assocty: 0x22e0
+-  __TEXT.__swift5_capture: 0xa314
+-  __TEXT.__swift5_proto: 0x1cb4
+-  __TEXT.__swift5_types: 0xfe0
+-  __TEXT.__swift_as_entry: 0xae4
+-  __TEXT.__swift_as_ret: 0xfb4
+-  __TEXT.__swift5_protos: 0x190
++  __TEXT.__const: 0x36074
++  __TEXT.__constg_swiftt: 0x1ac60
++  __TEXT.__swift5_typeref: 0x35974
++  __TEXT.__swift5_builtin: 0x67c
++  __TEXT.__swift5_reflstr: 0xeee5
++  __TEXT.__swift5_fieldmd: 0xee80
++  __TEXT.__swift5_assocty: 0x2328
++  __TEXT.__swift5_capture: 0xa57c
++  __TEXT.__swift5_proto: 0x1df4
++  __TEXT.__swift5_types: 0x1060
++  __TEXT.__swift_as_entry: 0xb10
++  __TEXT.__swift_as_ret: 0xfd4
++  __TEXT.__swift5_protos: 0x194
+   __TEXT.__swift5_mpenum: 0x74
+   __TEXT.__swift5_entry: 0x8
+-  __TEXT.__unwind_info: 0x17608
+-  __TEXT.__eh_frame: 0x2d0e8
+-  __DATA_CONST.__auth_got: 0x7010
+-  __DATA_CONST.__got: 0x4518
+-  __DATA_CONST.__auth_ptr: 0x4f18
+-  __DATA_CONST.__const: 0x2c608
++  __TEXT.__unwind_info: 0x17e80
++  __TEXT.__eh_frame: 0x2e090
++  __DATA_CONST.__auth_got: 0x7400
++  __DATA_CONST.__got: 0x4740
++  __DATA_CONST.__auth_ptr: 0x51c0
++  __DATA_CONST.__const: 0x2d730
+   __DATA_CONST.__cfstring: 0xe0
+-  __DATA_CONST.__objc_classlist: 0xcc8
++  __DATA_CONST.__objc_classlist: 0xd08
+   __DATA_CONST.__objc_catlist: 0x18
+   __DATA_CONST.__objc_catlist2: 0x8
+-  __DATA_CONST.__objc_protolist: 0x600
++  __DATA_CONST.__objc_protolist: 0x610
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_protorefs: 0x338
++  __DATA_CONST.__objc_protorefs: 0x340
+   __DATA_CONST.__objc_superrefs: 0x8
+-  __DATA.__objc_const: 0x1c0d0
+-  __DATA.__objc_selrefs: 0x6070
++  __DATA.__objc_const: 0x1c7a0
++  __DATA.__objc_selrefs: 0x6100
+   __DATA.__objc_ivar: 0x34
+-  __DATA.__objc_data: 0x22918
+-  __DATA.__data: 0x25208
++  __DATA.__objc_data: 0x22cc0
++  __DATA.__data: 0x26100
+   __DATA.__objc_stublist: 0xb8
+-  __DATA.__bss: 0x33c90
+-  __DATA.__common: 0x23a0
++  __DATA.__bss: 0x36420
++  __DATA.__common: 0x2498
+   - /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+   - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+   - /System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate
+
+   - /System/Library/Frameworks/UserNotifications.framework/Versions/A/UserNotifications
+   - /System/Library/Frameworks/_GeoToolbox_AppIntents.framework/Versions/A/_GeoToolbox_AppIntents
+   - /System/Library/Frameworks/_LocationEssentials.framework/Versions/A/_LocationEssentials
++  - /System/Library/PrivateFrameworks/AppAnalytics.framework/Versions/A/AppAnalytics
+   - /System/Library/PrivateFrameworks/AsyncAlgorithmsInternal.framework/Versions/A/AsyncAlgorithmsInternal
+   - /System/Library/PrivateFrameworks/Coherence.framework/Versions/A/Coherence
+   - /System/Library/PrivateFrameworks/CollectionsInternal.framework/Versions/A/CollectionsInternal
+
+   - /System/iOSSupport/System/Library/Frameworks/PaperKit.framework/Versions/A/PaperKit
+   - /System/iOSSupport/System/Library/Frameworks/PencilKit.framework/Versions/A/PencilKit
+   - /System/iOSSupport/System/Library/Frameworks/PhotosUI.framework/Versions/A/PhotosUI
++  - /System/iOSSupport/System/Library/Frameworks/StoreKit.framework/Versions/A/StoreKit
+   - /System/iOSSupport/System/Library/Frameworks/SwiftUI.framework/Versions/A/SwiftUI
+   - /System/iOSSupport/System/Library/Frameworks/TipKit.framework/Versions/A/TipKit
+   - /System/iOSSupport/System/Library/Frameworks/UIKit.framework/Versions/A/UIKit
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 0CFDDC15-83F5-35EE-9829-40830EE223B6
+-  Functions: 28739
+-  Symbols:   6887
++  UUID: 7B0BE0E4-C065-32D5-B622-FF86B6AE6410
++  Functions: 29469
++  Symbols:   7113
+   CStrings:  0
+ 
+Symbols:
++ _$s10Foundation15AttributeScopesO5UIKitE0D10AttributesV015ForegroundColorB0OMn
++ _$s10Foundation15AttributeScopesO5UIKitE0D10AttributesV15foregroundColorAF010ForegroundgB0Ovg
++ _$s10Foundation15AttributeScopesO5UIKitE0D10AttributesV15foregroundColorAF010ForegroundgB0OvpMV
++ _$s10Foundation6LocaleV10identifierSSvg
++ _$s10Foundation8TimeZoneV14secondsFromGMT3forSiAA4DateV_tF
++ _$s10ObjectiveC8SelectorVMn
++ _$s12AppAnalytics0A14SessionManagerC03appC12DidTerminateyyF
++ _$s12AppAnalytics0A14SessionManagerC05startaC0yyF
++ _$s12AppAnalytics0A14SessionManagerC06createcD04withAA0cD0CAA0cD13ConfigurationV_tF
++ _$s12AppAnalytics0A14SessionManagerC15trackingConsent13crashDetector25summaryEventConfiguration08userDataK0011diagnosticsF8ProviderAcA08TrackingF0CSg_AA05CrashH4Type_pAA07SummaryjK0VAA04UsermK0VSgAA011DiagnosticsfO0VtcfC
++ _$s12AppAnalytics0A14SessionManagerCMa
++ _$s12AppAnalytics0A14SessionManagerCMn
++ _$s12AppAnalytics0B5ActorC6sharedACvgZ
++ _$s12AppAnalytics0B5ActorCMa
++ _$s12AppAnalytics0B5ActorCScAAAMc
++ _$s12AppAnalytics11FlushEventsV13didEndSessionACvgZ
++ _$s12AppAnalytics11FlushEventsV13didLeaveGroupACvgZ
++ _$s12AppAnalytics11FlushEventsV15didStartSessionACvgZ
++ _$s12AppAnalytics11FlushEventsVMa
++ _$s12AppAnalytics11FlushEventsVMn
++ _$s12AppAnalytics11FlushEventsVs10SetAlgebraAAMc
++ _$s12AppAnalytics11SessionDataV3key4dataACyxGSS_xtcfC
++ _$s12AppAnalytics11SessionDataVMn
++ _$s12AppAnalytics12FlushManagerC010appSessionD06client8endpoint11contentType6config0G7FactoryAcA0afD0C_AA6ClientCAA08EndpointJ0_pAA07ContentJ0OAA22UploadBatchEventConfigCAA0pmL0_ptcfC
++ _$s12AppAnalytics12FlushManagerC5flushyyyycSgFTj
++ _$s12AppAnalytics12FlushManagerCMa
++ _$s12AppAnalytics12FlushManagerCMn
++ _$s12AppAnalytics12ProcessEventV4jsonAA4JSONCvg
++ _$s12AppAnalytics12ProcessEventV4nameSSvg
++ _$s12AppAnalytics12ProcessEventVMn
++ _$s12AppAnalytics12SessionGroupO7defaultyA2CmFWC
++ _$s12AppAnalytics12SessionGroupOMa
++ _$s12AppAnalytics13AccessTrackerC29isDiagnosticSubmissionAllowedSbvg
++ _$s12AppAnalytics13AccessTrackerCMn
++ _$s12AppAnalytics13CrashDetectorC6sharedACvgZ
++ _$s12AppAnalytics13CrashDetectorCAA0cD4TypeAAWP
++ _$s12AppAnalytics13CrashDetectorCMa
++ _$s12AppAnalytics13DataEventTypeMp
++ _$s12AppAnalytics13DataEventTypeP23requiresTrackingConsentSbvgZTq
++ _$s12AppAnalytics13DataEventTypeP26requiresDiagnosticsConsentSbvgZTq
++ _$s12AppAnalytics13DataEventTypeP6toDict04dataD9FormatterSDySSypGAA0cdI0V_tKFTq
++ _$s12AppAnalytics13DataEventTypeP6toDict20timestampGranularitySDySSypGAA09TimestampI0O_tKFTq
++ _$s12AppAnalytics13DataEventTypeP6toDict22timestampConfigurationSDySSypGAA20TimestampGranularityO11granularity_Sd6jittert_tKFTq
++ _$s12AppAnalytics13DataEventTypePAAE23requiresTrackingConsentSbvgZ
++ _$s12AppAnalytics13DataEventTypePAAE6toDict04dataD9FormatterSDySSypGAA0cdI0V_tKF
++ _$s12AppAnalytics13DataEventTypePAAE6toDict20timestampGranularitySDySSypGAA09TimestampI0O_tKF
++ _$s12AppAnalytics13DataEventTypePAAE6toDict22timestampConfigurationSDySSypGAA20TimestampGranularityO11granularity_Sd6jittert_tKF
++ _$s12AppAnalytics13DataEventTypePSETb
++ _$s12AppAnalytics13DataEventTypePSeTb
++ _$s12AppAnalytics13EventPropertyO8requiredyACyxGAEmSeRzSERzlFWC
++ _$s12AppAnalytics13EventPropertyOMa
++ _$s12AppAnalytics13EventPropertyOMn
++ _$s12AppAnalytics14DataEventTraitO6uniqueyA2CmFWC
++ _$s12AppAnalytics14DataEventTraitOMa
++ _$s12AppAnalytics14DataEventTraitOMn
++ _$s12AppAnalytics14FlushProcessorC11flushEvents0E8IntervalAcA0cF0V_Sdtcfc
++ _$s12AppAnalytics14FlushProcessorCMa
++ _$s12AppAnalytics14SessionManagerC09processorD0AA09ProcessorD0Cvg
++ _$s12AppAnalytics14SessionManagerC3end0E4Date10completiony10Foundation0F0V_yycSgtF
++ _$s12AppAnalytics14SessionManagerC4push_6traits4file4lineyAA0C4DataVyxG_SayAA0I10EventTraitOGSSSitAA0iJ4TypeRzlF
++ _$s12AppAnalytics14SessionManagerC5start3for10identifier0E4DateyAA0C0V4KindO_SS10Foundation0H0VtF
++ _$s12AppAnalytics14SessionManagerC7OptionsVMa
++ _$s12AppAnalytics14SessionManagerC7OptionsVMn
++ _$s12AppAnalytics14SessionManagerC7OptionsVs10SetAlgebraAAMc
++ _$s12AppAnalytics14SessionManagerC7trackerAA7TrackerCvg
++ _$s12AppAnalytics14SessionManagerCMn
++ _$s12AppAnalytics15TimestampJitterO8disabledyA2CmFWC
++ _$s12AppAnalytics15TimestampJitterOAA0C25ConfigurationProviderTypeAAWP
++ _$s12AppAnalytics15TimestampJitterOMa
++ _$s12AppAnalytics15TrackingConsentC19keychainAccessGroupACSS_tcfC
++ _$s12AppAnalytics15TrackingConsentC5allowyyF
++ _$s12AppAnalytics15TrackingConsentCMa
++ _$s12AppAnalytics15TrackingConsentCMn
++ _$s12AppAnalytics15UserIDResetFlagV9suiteName19userDataIDsResetKeyACSSSg_SStcfC
++ _$s12AppAnalytics15UserIDResetFlagVMa
++ _$s12AppAnalytics16ProcessorManagerC3add05eventC0yAA05EventC4Type_p_tF
++ _$s12AppAnalytics17EventSubmitResultO6failedyACyxGs5Error_pcAEmAA0C4TypeRzlFWC
++ _$s12AppAnalytics17EventSubmitResultO7successyACyxGAA07ProcessC0VyxGcAEmAA0C4TypeRzlFWC
++ _$s12AppAnalytics17EventSubmitResultOMn
++ _$s12AppAnalytics17PrivacyValidationO7enabledyACShyAA18DenylistDescriptorVG_tcACmFWC
++ _$s12AppAnalytics17PrivacyValidationOMa
++ _$s12AppAnalytics17PrivacyValidationOMn
++ _$s12AppAnalytics18DenylistDescriptorV5valueACSS_tcfC
++ _$s12AppAnalytics18DenylistDescriptorVMa
++ _$s12AppAnalytics18DenylistDescriptorVMn
++ _$s12AppAnalytics18DenylistDescriptorVSHAAMc
++ _$s12AppAnalytics18DenylistDescriptorVSQAAMc
++ _$s12AppAnalytics19UserIDConfigurationV14rotationPeriod7storageACSi_AA0C13IDStorageType_ptcfC
++ _$s12AppAnalytics19UserIDConfigurationVMa
++ _$s12AppAnalytics19UserIDConfigurationVMn
++ _$s12AppAnalytics20DefaultUserIDStorageV11accessGroupACSS_tcfC
++ _$s12AppAnalytics20DefaultUserIDStorageVAA0dE4TypeAAWP
++ _$s12AppAnalytics20DefaultUserIDStorageVMa
++ _$s12AppAnalytics20TimestampGranularityO4houryA2CmFWC
++ _$s12AppAnalytics20TimestampGranularityOMa
++ _$s12AppAnalytics21LoggingEventProcessorC9logFormatAcA0cdeG0O_tcfC
++ _$s12AppAnalytics21LoggingEventProcessorCAA0dE4TypeAAWP
++ _$s12AppAnalytics21LoggingEventProcessorCMa
++ _$s12AppAnalytics21UserDataConfigurationV26userIDConfigurationsByKind16startDateStorage23globalSamplingThreshold0F11IDResetFlag18storefrontProvider3nowACSDyAA7SessionV0I0OAA0C15IDConfigurationVG_AA0c5StartkL4Type_pSgSiAA0cpQ0VAA010StorefrontsX0_pSg10Foundation0K0VyYbcSgtcfC
++ _$s12AppAnalytics21UserDataConfigurationVMa
++ _$s12AppAnalytics21UserDataConfigurationVMn
++ _$s12AppAnalytics22StorefrontProviderTypeMp
++ _$s12AppAnalytics22StorefrontProviderTypeP12storefrontIDSSSgyYaFTq
++ _$s12AppAnalytics22UploadBatchEventConfigC4with16debuggingEnabledACSb_tF
++ _$s12AppAnalytics22UploadBatchEventConfigC7defaultACvgZ
++ _$s12AppAnalytics22UploadBatchEventConfigCMa
++ _$s12AppAnalytics23TimeDurationGranularityV12millisecondsACvgZ
++ _$s12AppAnalytics23TimeDurationGranularityV7secondsACvgZ
++ _$s12AppAnalytics23TimeDurationGranularityVMa
++ _$s12AppAnalytics25SummaryEventConfigurationV14defaultCadenceACvgZ
++ _$s12AppAnalytics25SummaryEventConfigurationVMa
++ _$s12AppAnalytics25UploadBatchEventProcessorC6client8endpoint11contentType6configAcA6ClientC_AA08EndpointJ0_pAA07ContentJ0OAA0cdE6ConfigCtcfC
++ _$s12AppAnalytics25UploadBatchEventProcessorCAA0eF4TypeAAWP
++ _$s12AppAnalytics25UploadBatchEventProcessorCMa
++ _$s12AppAnalytics26DiagnosticsConsentProviderV7defaultACvgZ
++ _$s12AppAnalytics26DiagnosticsConsentProviderVMa
++ _$s12AppAnalytics27LoggingEventProcessorFormatO4jsonyACSo20NSJSONWritingOptionsV_tcACmFWC
++ _$s12AppAnalytics27LoggingEventProcessorFormatOMa
++ _$s12AppAnalytics27SessionManagerConfigurationV7options14flushProcessor09timestampE8Provider017privacyValidationJ023timeDurationGranularityAcA0cD0C7OptionsV_AA05FlushH0CAA09TimestampeJ4Type_pAA07PrivacyljS0_pAA04TimenO0VtcfC
++ _$s12AppAnalytics27SessionManagerConfigurationVMa
++ _$s12AppAnalytics29PrivacyValidationProviderTypeMp
++ _$s12AppAnalytics29PrivacyValidationProviderTypeP07privacyD0AA0cD0OvgTq
++ _$s12AppAnalytics29URLSessionUploadClientFactoryCAA0deF0AAWP
++ _$s12AppAnalytics29URLSessionUploadClientFactoryCACycfc
++ _$s12AppAnalytics29URLSessionUploadClientFactoryCMa
++ _$s12AppAnalytics6ClientC10identifier4name7version11buildNumberACSS_S3Stcfc
++ _$s12AppAnalytics6ClientC6bundleACSo8NSBundleC_tcfC
++ _$s12AppAnalytics6ClientCMa
++ _$s12AppAnalytics7SessionV4KindO10userEventsyA2EmFWC
++ _$s12AppAnalytics7SessionV4KindOMa
++ _$s12AppAnalytics7SessionV4KindOMn
++ _$s12AppAnalytics7SessionV4KindOSHAAMc
++ _$s12AppAnalytics7SessionV4KindOSQAAMc
++ _$s12AppAnalytics7TrackerC4time_27submitAndRestartWithSessionyxm_SbtAA9EventTypeRzlF
++ _$s12AppAnalytics7TrackerC6submit_11onlyIfTimed10completionyxm_SbyAA17EventSubmitResultOyxGcSgtAA0I4TypeRzlF
++ _$s12AppAnalytics7TrackerC9ifSession5blockyyAA06AccessC0Cc_tF
++ _$s12AppAnalytics8EndpointC3url4name25sharedContainerIdentifierAC10Foundation3URLV_S2SSgtcfc
++ _$s12AppAnalytics8EndpointCMa
++ _$s12AppAnalytics9EventDataVMa
++ _$s12AppAnalytics9EventDataVMn
++ _$s12AppAnalytics9EventDataVSEAAMc
++ _$s12AppAnalytics9EventDataVSeAAMc
++ _$s12AppAnalytics9EventTypeMp
++ _$s12AppAnalytics9EventTypeP12sessionGroupAA07SessionF0OvgZTq
++ _$s12AppAnalytics9EventTypeP17samplingThresholdSiSgvgZTq
++ _$s12AppAnalytics9EventTypeP20timestampGranularityAA09TimestampF0OvgZTq
++ _$s12AppAnalytics9EventTypeP23requiresTrackingConsentSbvgZTq
++ _$s12AppAnalytics9EventTypeP23timeDurationGranularityAA04TimefG0VvgZTq
++ _$s12AppAnalytics9EventTypeP26requiresDiagnosticsConsentSbvgZTq
++ _$s12AppAnalytics9EventTypePAAE23requiresTrackingConsentSbvgZ
++ _$s12AppAnalytics9EventTypePxycfCTq
++ _$s12AppAnalytics9TimedDataVMa
++ _$s12AppAnalytics9TimedDataVMn
++ _$s12AppAnalytics9TimedDataVSEAAMc
++ _$s12AppAnalytics9TimedDataVSeAAMc
++ _$s13JournalShared11SettingsKeyO16debugSessionNameyA2CmFWC
++ _$s13JournalShared11SettingsKeyO16resetAnalyticsIDyA2CmFWC
++ _$s13JournalShared11SettingsKeyO17analyticsEndpointyA2CmFWC
++ _$s13JournalShared21AnalyticsEndpointNameO10productionyA2CmFWC
++ _$s13JournalShared21AnalyticsEndpointNameO11developmentyA2CmFWC
++ _$s13JournalShared21AnalyticsEndpointNameO2qayA2CmFWC
++ _$s13JournalShared21AnalyticsEndpointNameO4testyA2CmFWC
++ _$s13JournalShared21AnalyticsEndpointNameO7stagingyA2CmFWC
++ _$s13JournalShared21AnalyticsEndpointNameO8allCasesSayACGvgZ
++ _$s13JournalShared21AnalyticsEndpointNameO8rawValueACSgSS_tcfC
++ _$s13JournalShared21AnalyticsEndpointNameO8rawValueSSvg
++ _$s13JournalShared21AnalyticsEndpointNameOMa
++ _$s13JournalShared21AnalyticsEndpointNameOMn
++ _$s13JournalShared21AnalyticsEndpointNameOs12IdentifiableAAMc
++ _$s13JournalShared7AppInfoO15groupIdentifierSSvgZ
++ _$s13JournalShared7RuntimeO11EnvironmentO2eeoiySbAE_AEtFZ
++ _$s2os12OSSignposterVACycfC
++ _$s2os23OSSignpostIntervalStateCMn
++ _$s5UIKit24UICellConfigurationStateV12isReorderingSbvg
++ _$s5UIKit25UIBackgroundConfigurationV15backgroundColorSo7UIColorCSgvg
++ _$s5UIKit26UIListContentConfigurationV14TextPropertiesV5colorSo7UIColorCvg
++ _$s5UIKit26UIListContentConfigurationV15ImagePropertiesV20tintColorTransformerAA015UIConfigurationhI0VSgvg
++ _$s5UIKit26UIListContentConfigurationV15ImagePropertiesV20tintColorTransformerAA015UIConfigurationhI0VSgvs
++ _$s5UIKit26UIListContentConfigurationV15ImagePropertiesV9tintColorSo7UIColorCSgvg
++ _$s5UIKit26UIListContentConfigurationV15ImagePropertiesVMa
++ _$s5UIKit26UIListContentConfigurationV15imagePropertiesAC05ImageF0Vvg
++ _$s5UIKit26UIListContentConfigurationV23secondaryTextPropertiesAC0fG0Vvg
++ _$s5UIKit28NSDiffableDataSourceSnapshotV17sectionIdentifier14containingItemxSgq__tF
++ _$s5UIKit28UIListSeparatorConfigurationV5colorSo7UIColorCvs
++ _$s7Combine14AnyCancellableCMa
++ _$s7Network11NWInterfaceV13InterfaceTypeO13wiredEthernetyA2EmFWC
++ _$s7Network11NWInterfaceV13InterfaceTypeO4wifiyA2EmFWC
++ _$s7Network11NWInterfaceV13InterfaceTypeO8cellularyA2EmFWC
++ _$s7Network11NWInterfaceV13InterfaceTypeOMa
++ _$s7Network13NWPathMonitorC17makeAsyncIteratorAC0F0VyF
++ _$s7Network6NWPathV17usesInterfaceTypeySbAA11NWInterfaceV0dE0OF
++ _$s7Network6NWPathV6StatusO2eeoiySbAE_AEtFZ
++ _$s7Network6NWPathV6StatusO9satisfiedyA2EmFWC
++ _$s7SwiftUI14_TaskModifier2V4name18executorPreference8priority6actionACSS_Sch_pSgScPyyYaYAcntcfC
++ _$s7SwiftUI14_TaskModifier2VAA12ViewModifierAAMc
++ _$s7SwiftUI14_TaskModifier2VMa
++ _$s7SwiftUI14_TaskModifier2VMn
++ _$s7SwiftUI17_SaturationEffectVMn
++ _$s7SwiftUI20DefaultGroupBoxStyleVAA0deF0AAMc
++ _$s7SwiftUI20DefaultGroupBoxStyleVACycfC
++ _$s7SwiftUI20DefaultGroupBoxStyleVMa
++ _$s7SwiftUI20DefaultGroupBoxStyleVMn
++ _$s7SwiftUI20RectangleCornerRadiiV7topLeft0F5Right06bottomH00iG0AC12CoreGraphics7CGFloatV_A3JtcfC
++ _$s7SwiftUI22UnevenRoundedRectangleVMa
++ _$s7SwiftUI22UnevenRoundedRectangleVMn
++ _$s7SwiftUI4ViewPAAE38accessibilityRespondsToUserInteractionyAA15ModifiedContentVyxAA31AccessibilityAttachmentModifierVGSbF
++ _$s7SwiftUI8MaterialV4thinACvgZ
++ _$s7SwiftUI9AnimationV6easeInACvgZ
++ _$s7SwiftUI9TextFieldVA2A0C0VRszrlE_4text16onEditingChanged0F6CommitACyAEGAA18LocalizedStringKeyV_AA7BindingVySSGySbcyyctcfC
++ _$s8PaperKit0A20MarkupViewControllerC08selectedC0AA0aC0VvsTj
++ _$s8PaperKit0A20MarkupViewControllerC10isEditableSbvsTj
++ _$s8PaperKit0A20MarkupViewControllerC19contentVisibleFrameSo6CGRectVvgTj
++ _$s8PaperKit0A6MarkupV16transformContentyySo17CGAffineTransformVF
++ _$s8StoreKit10StorefrontV2idSSvg
++ _$s8StoreKit10StorefrontV7currentACSgvgZ
++ _$s8StoreKit10StorefrontV7currentACSgvgZTu
++ _$s8StoreKit10StorefrontVMa
++ _$s8StoreKit10StorefrontVMn
++ _$sScTss5NeverORszABRs_rlE5yieldyyYaFZ
++ _$sScTss5NeverORszABRs_rlE5yieldyyYaFZTu
++ _$sSo14NSItemProviderC22UniformTypeIdentifiersE10contentsOf07contentD011openInPlace11coordinated10visibilityAB10Foundation3URLV_AC6UTTypeVSgS2bSo0aB24RepresentationVisibilityVtcfC
++ _$sSo20NSNotificationCenterC10FoundationE9PublisherV7CombineAdCMc
++ _$sSo20NSNotificationCenterC10FoundationE9PublisherVMa
++ _$sSo20NSNotificationCenterC10FoundationE9publisher3for6objectAbCE9PublisherVSo0A4Namea_yXlSgtF
++ _$sSo20UICollectionViewCellC5UIKitE30defaultBackgroundConfigurationAC012UIBackgroundG0VyF
++ _$ss22KeyedDecodingContainerV6decode_6forKeys5Int32VAFm_xtKF
++ _$ss22KeyedEncodingContainerV6encode_6forKeyys5Int32V_xtKF
++ _$ss33_stdlib_isVariantOSVersionAtLeastyBi1_Bw_BwBwtF
++ _$ss4Int8VN
++ _CADynamicRangeConstrainedHigh
++ _CADynamicRangeHigh
++ _OBJC_CLASS_$_CLLocationManager
++ _OBJC_CLASS_$_MKPlacemark
++ _OBJC_CLASS_$_NSMenuToolbarItem
++ _OBJC_METACLASS_$_UICollectionViewCompositionalLayout
++ _UIAccessibilityAnnouncementNotification
++ _UICollectionLayoutSectionOrthogonalScrollingDecelerationRateFast
++ __CFCopySupplementalVersionDictionary
++ __kCFSystemVersionBuildVersionKey
++ _class_getInstanceMethod
++ _imp_implementationWithBlock
++ _method_getImplementation
++ _method_setImplementation
++ _sysctlbyname
+- _$s5UIKit25UIBackgroundConfigurationV7updated3forAcA20UIConfigurationState_p_tF
+- _$s7SwiftUI11EnvironmentV7ContentOMa
+- _$s7SwiftUI11_MaskEffectVMn
+- _$s7SwiftUI12SpacerSizingV8flexibleACvgZ
+- _$s7SwiftUI12SpacerSizingVMa
+- _$s7SwiftUI13ToolbarSpacerVMa
+- _$s7SwiftUI13ToolbarSpacerVMn
+- _$s7SwiftUI13ToolbarSpacerV_9placementAcA0D6SizingV_AA0C13ItemPlacementVtcfC
+- _$s7SwiftUI15BackgroundStyleVAA05ShapeD0AAWP
+- _$s7SwiftUI15BackgroundStyleVN
+- _$s7SwiftUI19TupleToolbarContentVMn
+- _$s7SwiftUI19TupleToolbarContentVyACyxGxcfC
+- _$s7SwiftUI19TupleToolbarContentVyxGAA0dE0AAMc
+- _$s8PaperKit0A20MarkupViewControllerC6markupAA0aC0VSgvsTj
+- _CGContextDrawLinearGradient
+- _CGGradientCreateWithColors
+- _OBJC_METACLASS_$_UICollectionViewLayoutInvalidationContext
+- _UIFontDescriptorTextStyleAttribute
+
+```
