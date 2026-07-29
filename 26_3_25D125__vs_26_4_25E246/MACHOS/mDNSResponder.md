@@ -1,0 +1,696 @@
+## mDNSResponder
+
+> `/usr/sbin/mDNSResponder`
+
+```diff
+
+-2881.80.4.0.1
+-  __TEXT.__text: 0x104108
+-  __TEXT.__auth_stubs: 0x2f60
+-  __TEXT.__objc_stubs: 0xd80
++2881.100.56.0.1
++  __TEXT.__text: 0x1030ac
++  __TEXT.__auth_stubs: 0x2f20
++  __TEXT.__objc_stubs: 0xe60
+   __TEXT.__objc_methlist: 0x2a4
+-  __TEXT.__const: 0x1270
+-  __TEXT.__cstring: 0x187bf
++  __TEXT.__const: 0x1220
++  __TEXT.__cstring: 0x188fd
+   __TEXT.__gcc_except_tab: 0x370
+-  __TEXT.__oslogstring: 0x1e45e
++  __TEXT.__oslogstring: 0x1e454
+   __TEXT.__objc_classname: 0x5ff
+-  __TEXT.__objc_methname: 0xd1e
++  __TEXT.__objc_methname: 0xdcb
+   __TEXT.__objc_methtype: 0x4ea
+-  __TEXT.__unwind_info: 0x15b8
++  __TEXT.__unwind_info: 0x15d0
+   __TEXT.__eh_frame: 0xb4
+-  __DATA_CONST.__auth_got: 0x17c0
+-  __DATA_CONST.__got: 0x390
++  __DATA_CONST.__auth_got: 0x17a0
++  __DATA_CONST.__got: 0x360
+   __DATA_CONST.__auth_ptr: 0xa0
+-  __DATA_CONST.__const: 0x64f8
++  __DATA_CONST.__const: 0x6488
+   __DATA_CONST.__cfstring: 0x1200
+   __DATA_CONST.__objc_classlist: 0x1c0
+   __DATA_CONST.__objc_protolist: 0x1e8
+
+   __DATA_CONST.__objc_superrefs: 0x10
+   __DATA_CONST.__objc_intobj: 0x18
+   __DATA.__objc_const: 0x3b20
+-  __DATA.__objc_selrefs: 0x490
++  __DATA.__objc_selrefs: 0x4c8
+   __DATA.__objc_data: 0x1180
+   __DATA.__data: 0x42c0
+-  __DATA.__bss: 0x16d88
++  __DATA.__bss: 0x16d98
+   - /System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+
+   - /System/Library/Frameworks/Security.framework/Versions/A/Security
+   - /System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration
+   - /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
++  - /System/Library/PrivateFrameworks/BackgroundSystemTasks.framework/Versions/A/BackgroundSystemTasks
+   - /System/Library/PrivateFrameworks/CoreAnalytics.framework/Versions/A/CoreAnalytics
+   - /System/Library/PrivateFrameworks/CoreWiFi.framework/Versions/A/CoreWiFi
+   - /System/Library/PrivateFrameworks/DeviceToDeviceManager.framework/Versions/A/DeviceToDeviceManager
+
+   - /usr/lib/libnetworkextension.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libxml2.2.dylib
+-  UUID: C8719279-AB63-38AA-944A-58D86D8D385B
+-  Functions: 1772
+-  Symbols:   4306
++  UUID: 5049C367-C88F-3820-81AC-D48D2569EDF9
++  Functions: 1774
++  Symbols:   4299
+   CStrings:  0
+ 
+Symbols:
++ FreeARElemCallback.2655
++ GCC_except_table1738
++ _OBJC_CLASS_$_BGRepeatingSystemTaskRequest
++ _OBJC_CLASS_$_BGSystemTaskScheduler
++ __Block_byref_object_copy_.935
++ __Block_byref_object_dispose_.936
++ ____mdns_dns_service_manager_update_config_snapshots_block_invoke
++ ____task_log_block_invoke
++ ___background_task_repeating_daily_register_block_invoke
++ ___block_descriptor_40_e8_32bs_e22_v16?0"BGSystemTask"8l
++ ___mdns_create_dns_over_bytestream_framer_block_invoke.6303
++ ___mdns_dns_service_create_push_service_from_definition_block_invoke.220
++ ___mdns_dns_service_manager_probe_discovered_service_block_invoke.321
++ ___mdns_dns_service_manager_probe_discovered_service_block_invoke_2.322
++ ___mdns_dns_service_manager_process_ddr_response_block_invoke.304
++ ___mdns_server_log_block_invoke.4388
++ __block_descriptor_tmp.1.6623
++ __block_descriptor_tmp.10.4371
++ __block_descriptor_tmp.10.6101
++ __block_descriptor_tmp.10.6274
++ __block_descriptor_tmp.1004
++ __block_descriptor_tmp.101.4803
++ __block_descriptor_tmp.11.6297
++ __block_descriptor_tmp.11.6600
++ __block_descriptor_tmp.11.872
++ __block_descriptor_tmp.113.4816
++ __block_descriptor_tmp.12.6108
++ __block_descriptor_tmp.12.873
++ __block_descriptor_tmp.128.4793
++ __block_descriptor_tmp.13.4387
++ __block_descriptor_tmp.13.4666
++ __block_descriptor_tmp.14.1081
++ __block_descriptor_tmp.14.3289
++ __block_descriptor_tmp.14.6109
++ __block_descriptor_tmp.14.6612
++ __block_descriptor_tmp.14.886
++ __block_descriptor_tmp.145.897
++ __block_descriptor_tmp.146.3675
++ __block_descriptor_tmp.146.4749
++ __block_descriptor_tmp.1463
++ __block_descriptor_tmp.15.6609
++ __block_descriptor_tmp.150.910
++ __block_descriptor_tmp.1548
++ __block_descriptor_tmp.16.6061
++ __block_descriptor_tmp.16.6278
++ __block_descriptor_tmp.16.6308
++ __block_descriptor_tmp.17.1082
++ __block_descriptor_tmp.17.4169
++ __block_descriptor_tmp.17.4670
++ __block_descriptor_tmp.17.6281
++ __block_descriptor_tmp.179
++ __block_descriptor_tmp.18.3296
++ __block_descriptor_tmp.18.4311
++ __block_descriptor_tmp.18.4359
++ __block_descriptor_tmp.18.6062
++ __block_descriptor_tmp.180
++ __block_descriptor_tmp.181.972
++ __block_descriptor_tmp.19.6068
++ __block_descriptor_tmp.19.918
++ __block_descriptor_tmp.190
++ __block_descriptor_tmp.191
++ __block_descriptor_tmp.195
++ __block_descriptor_tmp.196.854
++ __block_descriptor_tmp.199
++ __block_descriptor_tmp.2.4245
++ __block_descriptor_tmp.2.6629
++ __block_descriptor_tmp.2.6925
++ __block_descriptor_tmp.20.1008
++ __block_descriptor_tmp.20.6055
++ __block_descriptor_tmp.20.6892
++ __block_descriptor_tmp.201
++ __block_descriptor_tmp.21.6103
++ __block_descriptor_tmp.214
++ __block_descriptor_tmp.215
++ __block_descriptor_tmp.219
++ __block_descriptor_tmp.22.1558
++ __block_descriptor_tmp.22.3298
++ __block_descriptor_tmp.22.4374
++ __block_descriptor_tmp.22.6604
++ __block_descriptor_tmp.226
++ __block_descriptor_tmp.23.1565
++ __block_descriptor_tmp.23.6104
++ __block_descriptor_tmp.23.6910
++ __block_descriptor_tmp.2318
++ __block_descriptor_tmp.24.3329
++ __block_descriptor_tmp.24.4314
++ __block_descriptor_tmp.241.5740
++ __block_descriptor_tmp.2417
++ __block_descriptor_tmp.25.3353
++ __block_descriptor_tmp.25.6099
++ __block_descriptor_tmp.25.6618
++ __block_descriptor_tmp.25.6894
++ __block_descriptor_tmp.250
++ __block_descriptor_tmp.255.5823
++ __block_descriptor_tmp.26.1566
++ __block_descriptor_tmp.26.4661
++ __block_descriptor_tmp.27.6096
++ __block_descriptor_tmp.28.6093
++ __block_descriptor_tmp.28.6895
++ __block_descriptor_tmp.285
++ __block_descriptor_tmp.29.1568
++ __block_descriptor_tmp.29.3358
++ __block_descriptor_tmp.29.6091
++ __block_descriptor_tmp.298
++ __block_descriptor_tmp.3.1014
++ __block_descriptor_tmp.3.1552
++ __block_descriptor_tmp.3.2319
++ __block_descriptor_tmp.3.4248
++ __block_descriptor_tmp.3.6119
++ __block_descriptor_tmp.3.6267
++ __block_descriptor_tmp.3.6301
++ __block_descriptor_tmp.3.7317
++ __block_descriptor_tmp.3.7477
++ __block_descriptor_tmp.30.6900
++ __block_descriptor_tmp.3012
++ __block_descriptor_tmp.305
++ __block_descriptor_tmp.307
++ __block_descriptor_tmp.31.3371
++ __block_descriptor_tmp.310.2842
++ __block_descriptor_tmp.314
++ __block_descriptor_tmp.32.4375
++ __block_descriptor_tmp.32.6051
++ __block_descriptor_tmp.32.6901
++ __block_descriptor_tmp.3215
++ __block_descriptor_tmp.324
++ __block_descriptor_tmp.326
++ __block_descriptor_tmp.33.6082
++ __block_descriptor_tmp.33.6902
++ __block_descriptor_tmp.337
++ __block_descriptor_tmp.34.1579
++ __block_descriptor_tmp.34.3240
++ __block_descriptor_tmp.34.6885
++ __block_descriptor_tmp.340
++ __block_descriptor_tmp.346
++ __block_descriptor_tmp.35.1576
++ __block_descriptor_tmp.35.6084
++ __block_descriptor_tmp.35.973
++ __block_descriptor_tmp.351
++ __block_descriptor_tmp.3529
++ __block_descriptor_tmp.3609
++ __block_descriptor_tmp.38.1057
++ __block_descriptor_tmp.38.3241
++ __block_descriptor_tmp.38.4674
++ __block_descriptor_tmp.39.6891
++ __block_descriptor_tmp.393
++ __block_descriptor_tmp.4.4249
++ __block_descriptor_tmp.4.4361
++ __block_descriptor_tmp.4.4877
++ __block_descriptor_tmp.4.6120
++ __block_descriptor_tmp.4.6605
++ __block_descriptor_tmp.4171
++ __block_descriptor_tmp.42.3238
++ __block_descriptor_tmp.42.6028
++ __block_descriptor_tmp.42.6879
++ __block_descriptor_tmp.4209
++ __block_descriptor_tmp.4240
++ __block_descriptor_tmp.43.1572
++ __block_descriptor_tmp.43.4641
++ __block_descriptor_tmp.43.6912
++ __block_descriptor_tmp.4356
++ __block_descriptor_tmp.47.1570
++ __block_descriptor_tmp.47.3222
++ __block_descriptor_tmp.47.4634
++ __block_descriptor_tmp.4718
++ __block_descriptor_tmp.5.2330
++ __block_descriptor_tmp.5.4250
++ __block_descriptor_tmp.5.4362
++ __block_descriptor_tmp.5.4883
++ __block_descriptor_tmp.5.6121
++ __block_descriptor_tmp.50.4878
++ __block_descriptor_tmp.51.4746
++ __block_descriptor_tmp.51.5415
++ __block_descriptor_tmp.5155
++ __block_descriptor_tmp.538
++ __block_descriptor_tmp.54.3233
++ __block_descriptor_tmp.54.4745
++ __block_descriptor_tmp.5401
++ __block_descriptor_tmp.55.4652
++ __block_descriptor_tmp.56.7377
++ __block_descriptor_tmp.5849
++ __block_descriptor_tmp.6.1011
++ __block_descriptor_tmp.6.1586
++ __block_descriptor_tmp.6.4222
++ __block_descriptor_tmp.6.4363
++ __block_descriptor_tmp.60.7370
++ __block_descriptor_tmp.61.3359
++ __block_descriptor_tmp.617
++ __block_descriptor_tmp.6261
++ __block_descriptor_tmp.6293
++ __block_descriptor_tmp.63.1063
++ __block_descriptor_tmp.6356
++ __block_descriptor_tmp.6543
++ __block_descriptor_tmp.6599
++ __block_descriptor_tmp.66.1062
++ __block_descriptor_tmp.67.3362
++ __block_descriptor_tmp.67.4619
++ __block_descriptor_tmp.67.6078
++ __block_descriptor_tmp.6826
++ __block_descriptor_tmp.69.1053
++ __block_descriptor_tmp.6926
++ __block_descriptor_tmp.6962
++ __block_descriptor_tmp.7.4207
++ __block_descriptor_tmp.7.4366
++ __block_descriptor_tmp.7.6123
++ __block_descriptor_tmp.7.6270
++ __block_descriptor_tmp.7.6306
++ __block_descriptor_tmp.7.6855
++ __block_descriptor_tmp.7.858
++ __block_descriptor_tmp.70.6059
++ __block_descriptor_tmp.710
++ __block_descriptor_tmp.7116
++ __block_descriptor_tmp.72.1022
++ __block_descriptor_tmp.72.4721
++ __block_descriptor_tmp.73.4758
++ __block_descriptor_tmp.7311
++ __block_descriptor_tmp.74.4754
++ __block_descriptor_tmp.7473
++ __block_descriptor_tmp.75.4748
++ __block_descriptor_tmp.76
++ __block_descriptor_tmp.7697
++ __block_descriptor_tmp.78.1027
++ __block_descriptor_tmp.78.7349
++ __block_descriptor_tmp.8.159
++ __block_descriptor_tmp.8.4205
++ __block_descriptor_tmp.8.867
++ __block_descriptor_tmp.82.4855
++ __block_descriptor_tmp.84.7332
++ __block_descriptor_tmp.9.4212
++ __block_descriptor_tmp.9.4659
++ __block_literal_global.1002
++ __block_literal_global.11.4657
++ __block_literal_global.1450
++ __block_literal_global.148.903
++ __block_literal_global.15.4368
++ __block_literal_global.15.4663
++ __block_literal_global.15.7598
++ __block_literal_global.1543
++ __block_literal_global.178
++ __block_literal_global.19.4668
++ __block_literal_global.20.4355
++ __block_literal_global.203
++ __block_literal_global.213
++ __block_literal_global.2246
++ __block_literal_global.2317
++ __block_literal_global.2414
++ __block_literal_global.243.5738
++ __block_literal_global.257.5755
++ __block_literal_global.3007
++ __block_literal_global.33.4557
++ __block_literal_global.33.6171
++ __block_literal_global.3351
++ __block_literal_global.3527
++ __block_literal_global.353
++ __block_literal_global.36.4556
++ __block_literal_global.3639
++ __block_literal_global.39.4547
++ __block_literal_global.391
++ __block_literal_global.428
++ __block_literal_global.4364
++ __block_literal_global.45.6893
++ __block_literal_global.4552
++ __block_literal_global.4881
++ __block_literal_global.5.6296
++ __block_literal_global.5.7315
++ __block_literal_global.5400
++ __block_literal_global.5668
++ __block_literal_global.57.4644
++ __block_literal_global.6053
++ __block_literal_global.613
++ __block_literal_global.6153
++ __block_literal_global.6291
++ __block_literal_global.6352
++ __block_literal_global.651
++ __block_literal_global.6536
++ __block_literal_global.6621
++ __block_literal_global.6824
++ __block_literal_global.6881
++ __block_literal_global.706
++ __block_literal_global.7113
++ __block_literal_global.7309
++ __block_literal_global.7471
++ __block_literal_global.7589
++ __block_literal_global.7682
++ __block_literal_global.7694
++ __block_literal_global.8.1557
++ __block_literal_global.8.2240
++ __block_literal_global.80
++ __block_literal_global.86
++ __block_literal_global.9.6304
++ __mdns_dns_service_set_config_and_snapshot
++ __mdns_odoh_config_hash
++ __task_log
++ _dns_record_type_value_to_string
++ _mdns_server_log.s_log.4369
++ _mdns_server_log.s_once.4367
++ _nw_resolver_config_copy_dictionary
++ _objc_msgSend$initWithIdentifier:
++ _objc_msgSend$registerForTaskWithIdentifier:usingQueue:launchHandler:
++ _objc_msgSend$setInterval:
++ _objc_msgSend$setTaskCompleted
++ _objc_msgSend$sharedScheduler
++ _objc_msgSend$submitTaskRequest:error:
++ _objc_msgSend$taskRequestForIdentifier:
++ _task_log.s_log
++ _task_log.s_once
++ g_nwi_state.4554
++ g_session_list.4373
+- FreeARElemCallback.2640
+- GCC_except_table1740
+- _XPC_ACTIVITY_ALLOW_BATTERY
+- _XPC_ACTIVITY_DELAY
+- _XPC_ACTIVITY_GRACE_PERIOD
+- _XPC_ACTIVITY_INTERVAL_1_DAY
+- _XPC_ACTIVITY_INTERVAL_5_MIN
+- _XPC_ACTIVITY_PRIORITY
+- _XPC_ACTIVITY_PRIORITY_MAINTENANCE
+- _XPC_ACTIVITY_REPEATING
+- __Block_byref_object_copy_.919
+- __Block_byref_object_dispose_.920
+- ____mdns_dns_service_manager_finalize_block_invoke
+- ___mdns_create_dns_over_bytestream_framer_block_invoke.6280
+- ___mdns_dns_service_create_push_service_from_definition_block_invoke.217
+- ___mdns_dns_service_manager_create_block_invoke
+- ___mdns_dns_service_manager_probe_discovered_service_block_invoke.317
+- ___mdns_dns_service_manager_probe_discovered_service_block_invoke_2.318
+- ___mdns_dns_service_manager_process_ddr_response_block_invoke.300
+- ___mdns_server_log_block_invoke.4369
+- __block_descriptor_tmp.1.6600
+- __block_descriptor_tmp.10.4352
+- __block_descriptor_tmp.10.6079
+- __block_descriptor_tmp.10.6251
+- __block_descriptor_tmp.101.4784
+- __block_descriptor_tmp.11.6274
+- __block_descriptor_tmp.11.6577
+- __block_descriptor_tmp.11.856
+- __block_descriptor_tmp.113.4796
+- __block_descriptor_tmp.12.6086
+- __block_descriptor_tmp.12.857
+- __block_descriptor_tmp.128.4774
+- __block_descriptor_tmp.13.4368
+- __block_descriptor_tmp.13.4647
+- __block_descriptor_tmp.14.1065
+- __block_descriptor_tmp.14.3275
+- __block_descriptor_tmp.14.6087
+- __block_descriptor_tmp.14.6589
+- __block_descriptor_tmp.14.870
+- __block_descriptor_tmp.1449
+- __block_descriptor_tmp.145.881
+- __block_descriptor_tmp.146.3660
+- __block_descriptor_tmp.146.4730
+- __block_descriptor_tmp.15.6586
+- __block_descriptor_tmp.150.894
+- __block_descriptor_tmp.1534
+- __block_descriptor_tmp.16.6039
+- __block_descriptor_tmp.16.6255
+- __block_descriptor_tmp.16.6285
+- __block_descriptor_tmp.17.1066
+- __block_descriptor_tmp.17.4150
+- __block_descriptor_tmp.17.4651
+- __block_descriptor_tmp.17.6258
+- __block_descriptor_tmp.173
+- __block_descriptor_tmp.175
+- __block_descriptor_tmp.177
+- __block_descriptor_tmp.18.3282
+- __block_descriptor_tmp.18.4292
+- __block_descriptor_tmp.18.4340
+- __block_descriptor_tmp.18.6040
+- __block_descriptor_tmp.182
+- __block_descriptor_tmp.188
+- __block_descriptor_tmp.189
+- __block_descriptor_tmp.19.6046
+- __block_descriptor_tmp.19.902
+- __block_descriptor_tmp.193
+- __block_descriptor_tmp.196
+- __block_descriptor_tmp.198
+- __block_descriptor_tmp.2.4226
+- __block_descriptor_tmp.2.6606
+- __block_descriptor_tmp.2.6902
+- __block_descriptor_tmp.20.6033
+- __block_descriptor_tmp.20.6869
+- __block_descriptor_tmp.20.992
+- __block_descriptor_tmp.202
+- __block_descriptor_tmp.21.6081
+- __block_descriptor_tmp.212
+- __block_descriptor_tmp.213
+- __block_descriptor_tmp.22.1544
+- __block_descriptor_tmp.22.3284
+- __block_descriptor_tmp.22.4355
+- __block_descriptor_tmp.22.6581
+- __block_descriptor_tmp.220
+- __block_descriptor_tmp.23.1551
+- __block_descriptor_tmp.23.6082
+- __block_descriptor_tmp.23.6887
+- __block_descriptor_tmp.2303
+- __block_descriptor_tmp.24.3315
+- __block_descriptor_tmp.24.4295
+- __block_descriptor_tmp.2402
+- __block_descriptor_tmp.241.5719
+- __block_descriptor_tmp.247
+- __block_descriptor_tmp.25.3339
+- __block_descriptor_tmp.25.6077
+- __block_descriptor_tmp.25.6595
+- __block_descriptor_tmp.25.6871
+- __block_descriptor_tmp.255.5801
+- __block_descriptor_tmp.26.1552
+- __block_descriptor_tmp.26.4642
+- __block_descriptor_tmp.27.6074
+- __block_descriptor_tmp.28.6071
+- __block_descriptor_tmp.28.6872
+- __block_descriptor_tmp.281
+- __block_descriptor_tmp.29.1554
+- __block_descriptor_tmp.29.3344
+- __block_descriptor_tmp.29.6069
+- __block_descriptor_tmp.290
+- __block_descriptor_tmp.299
+- __block_descriptor_tmp.2998
+- __block_descriptor_tmp.3.1538
+- __block_descriptor_tmp.3.2304
+- __block_descriptor_tmp.3.4229
+- __block_descriptor_tmp.3.6097
+- __block_descriptor_tmp.3.6244
+- __block_descriptor_tmp.3.6278
+- __block_descriptor_tmp.3.7464
+- __block_descriptor_tmp.3.998
+- __block_descriptor_tmp.30.6877
+- __block_descriptor_tmp.301
+- __block_descriptor_tmp.306.2913
+- __block_descriptor_tmp.31.3357
+- __block_descriptor_tmp.310.2827
+- __block_descriptor_tmp.312
+- __block_descriptor_tmp.32.4356
+- __block_descriptor_tmp.32.6029
+- __block_descriptor_tmp.32.6878
+- __block_descriptor_tmp.3201
+- __block_descriptor_tmp.322
+- __block_descriptor_tmp.328
+- __block_descriptor_tmp.33.6060
+- __block_descriptor_tmp.33.6879
+- __block_descriptor_tmp.333
+- __block_descriptor_tmp.339
+- __block_descriptor_tmp.34.1565
+- __block_descriptor_tmp.34.3226
+- __block_descriptor_tmp.34.6862
+- __block_descriptor_tmp.342
+- __block_descriptor_tmp.35.1562
+- __block_descriptor_tmp.35.6062
+- __block_descriptor_tmp.35.957
+- __block_descriptor_tmp.3515
+- __block_descriptor_tmp.3594
+- __block_descriptor_tmp.38.1041
+- __block_descriptor_tmp.38.3227
+- __block_descriptor_tmp.38.4655
+- __block_descriptor_tmp.39.6868
+- __block_descriptor_tmp.394
+- __block_descriptor_tmp.4.4230
+- __block_descriptor_tmp.4.4342
+- __block_descriptor_tmp.4.4856
+- __block_descriptor_tmp.4.6098
+- __block_descriptor_tmp.4.6582
+- __block_descriptor_tmp.4.7294
+- __block_descriptor_tmp.4152
+- __block_descriptor_tmp.4190
+- __block_descriptor_tmp.42.3224
+- __block_descriptor_tmp.42.6006
+- __block_descriptor_tmp.42.6856
+- __block_descriptor_tmp.4221
+- __block_descriptor_tmp.43.1558
+- __block_descriptor_tmp.43.4622
+- __block_descriptor_tmp.43.6889
+- __block_descriptor_tmp.4337
+- __block_descriptor_tmp.4699
+- __block_descriptor_tmp.47.1556
+- __block_descriptor_tmp.47.3208
+- __block_descriptor_tmp.47.4615
+- __block_descriptor_tmp.5.2315
+- __block_descriptor_tmp.5.4231
+- __block_descriptor_tmp.5.4343
+- __block_descriptor_tmp.5.4862
+- __block_descriptor_tmp.5.6099
+- __block_descriptor_tmp.50.4857
+- __block_descriptor_tmp.51.4727
+- __block_descriptor_tmp.51.5394
+- __block_descriptor_tmp.5134
+- __block_descriptor_tmp.5380
+- __block_descriptor_tmp.54.3219
+- __block_descriptor_tmp.54.4726
+- __block_descriptor_tmp.540
+- __block_descriptor_tmp.55.4633
+- __block_descriptor_tmp.5827
+- __block_descriptor_tmp.6.1572
+- __block_descriptor_tmp.6.4203
+- __block_descriptor_tmp.6.4344
+- __block_descriptor_tmp.6.995
+- __block_descriptor_tmp.60.7364
+- __block_descriptor_tmp.61.3345
+- __block_descriptor_tmp.618
+- __block_descriptor_tmp.6238
+- __block_descriptor_tmp.6270
+- __block_descriptor_tmp.63.1047
+- __block_descriptor_tmp.6333
+- __block_descriptor_tmp.64.7357
+- __block_descriptor_tmp.6520
+- __block_descriptor_tmp.6576
+- __block_descriptor_tmp.66.1046
+- __block_descriptor_tmp.67.3348
+- __block_descriptor_tmp.67.4600
+- __block_descriptor_tmp.67.6056
+- __block_descriptor_tmp.6803
+- __block_descriptor_tmp.69.1037
+- __block_descriptor_tmp.6903
+- __block_descriptor_tmp.6939
+- __block_descriptor_tmp.697
+- __block_descriptor_tmp.7.4188
+- __block_descriptor_tmp.7.4347
+- __block_descriptor_tmp.7.6101
+- __block_descriptor_tmp.7.6247
+- __block_descriptor_tmp.7.6283
+- __block_descriptor_tmp.7.6832
+- __block_descriptor_tmp.7.841
+- __block_descriptor_tmp.70.6037
+- __block_descriptor_tmp.7093
+- __block_descriptor_tmp.72.1006
+- __block_descriptor_tmp.72.4702
+- __block_descriptor_tmp.7288
+- __block_descriptor_tmp.73.4739
+- __block_descriptor_tmp.74.4735
+- __block_descriptor_tmp.7460
+- __block_descriptor_tmp.75.4729
+- __block_descriptor_tmp.7671
+- __block_descriptor_tmp.78.1011
+- __block_descriptor_tmp.8.160
+- __block_descriptor_tmp.8.4186
+- __block_descriptor_tmp.8.7304
+- __block_descriptor_tmp.8.851
+- __block_descriptor_tmp.80.7307
+- __block_descriptor_tmp.82.4834
+- __block_descriptor_tmp.82.7336
+- __block_descriptor_tmp.837
+- __block_descriptor_tmp.88
+- __block_descriptor_tmp.9.4193
+- __block_descriptor_tmp.9.4640
+- __block_descriptor_tmp.988
+- __block_literal_global.10.7300
+- __block_literal_global.11.4638
+- __block_literal_global.1436
+- __block_literal_global.148.887
+- __block_literal_global.15.4349
+- __block_literal_global.15.4644
+- __block_literal_global.15.7585
+- __block_literal_global.1529
+- __block_literal_global.179
+- __block_literal_global.19.4649
+- __block_literal_global.20.4336
+- __block_literal_global.200
+- __block_literal_global.204
+- __block_literal_global.2231
+- __block_literal_global.2302
+- __block_literal_global.2399
+- __block_literal_global.243.5717
+- __block_literal_global.257.5734
+- __block_literal_global.2993
+- __block_literal_global.33.4538
+- __block_literal_global.33.6148
+- __block_literal_global.3337
+- __block_literal_global.345
+- __block_literal_global.3513
+- __block_literal_global.36.4537
+- __block_literal_global.3624
+- __block_literal_global.39.4528
+- __block_literal_global.392
+- __block_literal_global.429
+- __block_literal_global.4345
+- __block_literal_global.45.6870
+- __block_literal_global.4533
+- __block_literal_global.4860
+- __block_literal_global.5.6273
+- __block_literal_global.5379
+- __block_literal_global.5647
+- __block_literal_global.57.4625
+- __block_literal_global.6.7292
+- __block_literal_global.6031
+- __block_literal_global.6131
+- __block_literal_global.614
+- __block_literal_global.6268
+- __block_literal_global.6329
+- __block_literal_global.6513
+- __block_literal_global.6598
+- __block_literal_global.6801
+- __block_literal_global.6858
+- __block_literal_global.693
+- __block_literal_global.7090
+- __block_literal_global.7286
+- __block_literal_global.7458
+- __block_literal_global.7576
+- __block_literal_global.7669
+- __block_literal_global.7681
+- __block_literal_global.8.1543
+- __block_literal_global.8.2225
+- __block_literal_global.835
+- __block_literal_global.84
+- __block_literal_global.9.6281
+- __block_literal_global.90
+- __block_literal_global.986
+- __dnssd_analytics_init_block_invoke.7
+- __mdns_dns_service_get_provider_name_cstr
+- __mdns_dns_service_manager_enumerate_all_service_array_pointers
+- __mdns_dns_service_update_nw_config_data
+- _dnssd_svcb_service_name_is_empty
+- _dnssec_obj_rrset_get_time_received
+- _mDNSInterface_BLE
+- _mDNSInterface_P2P
+- _mdns_dso_message_is_unidirectional
+- _mdns_server_log.s_log.4350
+- _mdns_server_log.s_once.4348
+- _objc_retainAutoreleaseReturnValue
+- _objc_storeStrong
+- _xpc_activity_register
+- _xpc_activity_set_state
+- _xpc_activity_should_defer
+- g_nwi_state.4535
+- g_session_list.4354
+
+```

@@ -1,0 +1,769 @@
+## Apple Diagnostics
+
+> `/System/Library/CoreServices/Apple Diagnostics.app/Contents/MacOS/Apple Diagnostics`
+
+```diff
+
+-1066.80.3.0.0
+-  __TEXT.__text: 0x1320c
+-  __TEXT.__auth_stubs: 0xb10
+-  __TEXT.__objc_methlist: 0x9b4
+-  __TEXT.__const: 0xe74
+-  __TEXT.__constg_swiftt: 0x540
+-  __TEXT.__swift5_typeref: 0xc10
+-  __TEXT.__swift5_builtin: 0x14
+-  __TEXT.__swift5_reflstr: 0x201
+-  __TEXT.__swift5_fieldmd: 0x248
+-  __TEXT.__swift5_assocty: 0xc0
+-  __TEXT.__swift5_proto: 0x4c
+-  __TEXT.__swift5_types: 0x4c
+-  __TEXT.__cstring: 0x1381
+-  __TEXT.__objc_methname: 0x19ad
+-  __TEXT.__swift5_capture: 0x280
+-  __TEXT.__oslogstring: 0x2c6
+-  __TEXT.__swift_as_entry: 0x18
++1066.100.31.0.0
++  __TEXT.__text: 0x1951c
++  __TEXT.__auth_stubs: 0xdf0
++  __TEXT.__objc_stubs: 0xd20
++  __TEXT.__objc_methlist: 0xa94
++  __TEXT.__const: 0x1324
++  __TEXT.__constg_swiftt: 0x704
++  __TEXT.__swift5_typeref: 0xd58
++  __TEXT.__swift5_builtin: 0x28
++  __TEXT.__swift5_reflstr: 0x471
++  __TEXT.__swift5_fieldmd: 0x3e8
++  __TEXT.__swift5_assocty: 0xf0
++  __TEXT.__swift5_proto: 0x70
++  __TEXT.__swift5_types: 0x68
++  __TEXT.__objc_classname: 0x481
++  __TEXT.__objc_methname: 0x21fd
++  __TEXT.__objc_methtype: 0xb4b
++  __TEXT.__cstring: 0x1023
++  __TEXT.__swift5_capture: 0x2e0
++  __TEXT.__oslogstring: 0x3a6
++  __TEXT.__swift_as_entry: 0x1c
+   __TEXT.__swift_as_ret: 0x10
++  __TEXT.__swift5_mpenum: 0x8
+   __TEXT.__swift5_entry: 0x8
+-  __TEXT.__objc_classname: 0x30
+-  __TEXT.__objc_methtype: 0x888
+   __TEXT.__swift5_protos: 0x4
+-  __TEXT.__unwind_info: 0x558
+-  __TEXT.__eh_frame: 0x3e8
+-  __DATA_CONST.__auth_got: 0x588
+-  __DATA_CONST.__got: 0x248
+-  __DATA_CONST.__auth_ptr: 0x348
+-  __DATA_CONST.__const: 0x9f8
+-  __DATA_CONST.__objc_classlist: 0x80
++  __TEXT.__unwind_info: 0x658
++  __TEXT.__eh_frame: 0x4f0
++  __DATA_CONST.__auth_got: 0x700
++  __DATA_CONST.__got: 0x2d0
++  __DATA_CONST.__auth_ptr: 0x3d8
++  __DATA_CONST.__const: 0xd58
++  __DATA_CONST.__objc_classlist: 0x98
+   __DATA_CONST.__objc_catlist: 0x8
+-  __DATA_CONST.__objc_protolist: 0x30
++  __DATA_CONST.__objc_protolist: 0x40
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_protorefs: 0x18
+-  __DATA.__objc_const: 0xe28
+-  __DATA.__objc_selrefs: 0x7e8
+-  __DATA.__objc_data: 0xb00
+-  __DATA.__data: 0x8c0
+-  __DATA.__bss: 0x858
+-  __DATA.__common: 0x80
++  __DATA_CONST.__objc_protorefs: 0x20
++  __DATA.__objc_const: 0x14b0
++  __DATA.__objc_selrefs: 0x850
++  __DATA.__objc_data: 0xd90
++  __DATA.__data: 0xbc8
++  __DATA.__bss: 0xc98
++  __DATA.__common: 0xc8
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+   - /System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore
+   - /System/Library/Frameworks/SwiftUI.framework/Versions/A/SwiftUI
++  - /System/Library/Frameworks/UserNotifications.framework/Versions/A/UserNotifications
+   - /System/Library/PrivateFrameworks/AppleServiceToolkit.framework/Versions/A/AppleServiceToolkit
+   - /System/Library/PrivateFrameworks/CoreAnalytics.framework/Versions/A/CoreAnalytics
+   - /System/Library/PrivateFrameworks/DiagnosticsKit.framework/Versions/A/DiagnosticsKit
+
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/swift/libswiftAccelerate.dylib
+   - /usr/lib/swift/libswiftCore.dylib
++  - /usr/lib/swift/libswiftCoreAudio.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+   - /usr/lib/swift/libswiftCoreImage.dylib
++  - /usr/lib/swift/libswiftCoreMIDI.dylib
+   - /usr/lib/swift/libswiftDispatch.dylib
+   - /usr/lib/swift/libswiftIOKit.dylib
+   - /usr/lib/swift/libswiftMetal.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: AC9779A4-F6B3-30C6-9BD3-D99C48C90BF4
+-  Functions: 476
+-  Symbols:   3710
++  UUID: CB476B15-8EFD-3D25-8DDA-D74A140FD872
++  Functions: 603
++  Symbols:   4853
+   CStrings:  0
+ 
+Symbols:
++ $sIg_Ieg_TRTA.29
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.24
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.24TQ0_
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.24Tu
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/DerivedSources/
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/ASTLocalization+DiagnosticsModeAssistant.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/Analytic+Assessment.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/AnalyticsManager+Assessment.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/AnalyticsManager+Diagnostic.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/AnalyticsManager+RecordAssessment.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/AnalyticsManager.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/AngleCheckViewController.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/AppDelegate.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/Apple_Diagnostics.swiftmodule
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/BatteryManager.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/DebugPanel.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/DebugPanelView.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/EnvironmentManager.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/ErrorViewController.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/GeneratedAssetSymbols.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/LidAngleManager.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/LoadingViewController.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/LocalizedString.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/Logger+DiagnosticsModeAssistant.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/MainWindow.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/NSAlert+DiagnosticsModeAssistant.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/NoSessionErrorViewController.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/Page.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/PageManager.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/RestartConsentViewController.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/RestartErrorViewController.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/String+Localization.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/TermsAndConditionsViewController.o
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Sources/Diagnostics/Diagnostics/Canary/Extensions/
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/App/
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/Extensions/
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/Internal Debug/
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/Managers/
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/Pages/
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/Pages/Errors/
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/Utilities/
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Sources/Diagnostics/Diagnostics/Shared/Analytics/
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Sources/Diagnostics/Diagnostics/Shared/Analytics/Assessment/
++ /AppleInternal/Library/BuildRoots/4~CJvhugCjXvQFMlF6RCaK_sCZww8bT3fmiEaz8OI/Library/Caches/com.apple.xbs/TemporaryDirectory.5r4BnG/Sources/Diagnostics/Diagnostics/Shared/Analytics/DK/
++ ASTLocalization+DiagnosticsModeAssistant.swift
++ AngleCheckViewController.swift
++ EnvironmentManager.swift
++ LidAngleManager.swift
++ _$s14CoreFoundation9_CFObjectMp
++ _$s14CoreFoundation9_CFObjectPAAE2eeoiySbx_xtFZ
++ _$s14CoreFoundation9_CFObjectPAAE4hash4intoys6HasherVz_tF
++ _$s14CoreFoundation9_CFObjectPAAE9hashValueSivg
++ _$s14CoreFoundation9_CFObjectPSHTb
++ _$s17Apple_Diagnostics15LidAngleManagerC03getcD033_CC37EE3E5A6D230F4F6F30B28E25BFF8LLs6UInt16VyKF
++ _$s17Apple_Diagnostics15LidAngleManagerC03hidE033_CC37EE3E5A6D230F4F6F30B28E25BFF8LLSo15IOHIDManagerRefavpWvd
++ _$s17Apple_Diagnostics15LidAngleManagerC03lidD15RefreshInterval33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLSdvpWvd
++ _$s17Apple_Diagnostics15LidAngleManagerC07currentcD0s6UInt16VSgvg
++ _$s17Apple_Diagnostics15LidAngleManagerC07currentcD0s6UInt16VSgvpACTK
++ _$s17Apple_Diagnostics15LidAngleManagerC07currentcD0s6UInt16VSgvpACTk
++ _$s17Apple_Diagnostics15LidAngleManagerC08_currentcD033_CC37EE3E5A6D230F4F6F30B28E25BFF8LL7Combine9PublishedVys6UInt16VSgGvpWvd
++ _$s17Apple_Diagnostics15LidAngleManagerC4stopyyF
++ _$s17Apple_Diagnostics15LidAngleManagerC5startyyF
++ _$s17Apple_Diagnostics15LidAngleManagerC5startyyFySo7NSTimerCYbcfU_
++ _$s17Apple_Diagnostics15LidAngleManagerC5startyyFySo7NSTimerCYbcfU_TA
++ _$s17Apple_Diagnostics15LidAngleManagerC5timer33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLSo7NSTimerCSgvpWvd
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOAFs5ErrorAAWL
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOAFs5ErrorAAWl
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOMB
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOMF
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOMXX
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOMa
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOMf
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOMn
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOWV
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOs5ErrorAAMc
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOs5ErrorAAMcMK
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOs5ErrorAAsAGP19_getEmbeddedNSErroryXlSgyFTW
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOs5ErrorAAsAGP5_codeSivgTW
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOs5ErrorAAsAGP7_domainSSvgTW
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOs5ErrorAAsAGP9_userInfoyXlSgvgTW
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOwet
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOwst
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOwug
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOwui
++ _$s17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLOwup
++ _$s17Apple_Diagnostics15LidAngleManagerC6sharedACSgvpZ
++ _$s17Apple_Diagnostics15LidAngleManagerC6shared_WZ
++ _$s17Apple_Diagnostics15LidAngleManagerC6shared_Wz
++ _$s17Apple_Diagnostics15LidAngleManagerC7Combine16ObservableObjectAA0H19WillChangePublisherAdEP_AD0K0PWT
++ _$s17Apple_Diagnostics15LidAngleManagerC7Combine16ObservableObjectAAMA
++ _$s17Apple_Diagnostics15LidAngleManagerC7Combine16ObservableObjectAAMc
++ _$s17Apple_Diagnostics15LidAngleManagerC7Combine16ObservableObjectAAMcMK
++ _$s17Apple_Diagnostics15LidAngleManagerC7Combine16ObservableObjectAadEP16objectWillChange0hjK9PublisherQzvgTW
++ _$s17Apple_Diagnostics15LidAngleManagerC9hidDevice33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLSo14IOHIDDeviceRefavpWvd
++ _$s17Apple_Diagnostics15LidAngleManagerCACyKc33_CC37EE3E5A6D230F4F6F30B28E25BFF8Llfc
++ _$s17Apple_Diagnostics15LidAngleManagerCMF
++ _$s17Apple_Diagnostics15LidAngleManagerCMU
++ _$s17Apple_Diagnostics15LidAngleManagerCMa
++ _$s17Apple_Diagnostics15LidAngleManagerCMf
++ _$s17Apple_Diagnostics15LidAngleManagerCMl
++ _$s17Apple_Diagnostics15LidAngleManagerCMm
++ _$s17Apple_Diagnostics15LidAngleManagerCMn
++ _$s17Apple_Diagnostics15LidAngleManagerCMr
++ _$s17Apple_Diagnostics15LidAngleManagerCN
++ _$s17Apple_Diagnostics15LidAngleManagerCfD
++ _$s17Apple_Diagnostics18EnvironmentManagerC11countryCodeSSSgvWTf4d_n
++ _$s17Apple_Diagnostics18EnvironmentManagerC11countryCodeSSSgvgTq
++ _$s17Apple_Diagnostics18EnvironmentManagerC11countryCodeSSSgvpWvd
++ _$s17Apple_Diagnostics18EnvironmentManagerC11countryCodeSSSgvpfi
++ _$s17Apple_Diagnostics18EnvironmentManagerC11flowTypeKey33_15F5E3E03C1671DA2C748E0272DACAB3LLSSvpWvd
++ _$s17Apple_Diagnostics18EnvironmentManagerC11flowTypeKey33_15F5E3E03C1671DA2C748E0272DACAB3LLSSvpfi
++ _$s17Apple_Diagnostics18EnvironmentManagerC12sessionIDKey33_15F5E3E03C1671DA2C748E0272DACAB3LLSSvpWvd
++ _$s17Apple_Diagnostics18EnvironmentManagerC12sessionIDKey33_15F5E3E03C1671DA2C748E0272DACAB3LLSSvpfi
++ _$s17Apple_Diagnostics18EnvironmentManagerC14countryCodeKey33_15F5E3E03C1671DA2C748E0272DACAB3LLSSvpWvd
++ _$s17Apple_Diagnostics18EnvironmentManagerC14countryCodeKey33_15F5E3E03C1671DA2C748E0272DACAB3LLSSvpfi
++ _$s17Apple_Diagnostics18EnvironmentManagerC14d2dPasscodeKey33_15F5E3E03C1671DA2C748E0272DACAB3LLSSvpWvd
++ _$s17Apple_Diagnostics18EnvironmentManagerC14d2dPasscodeKey33_15F5E3E03C1671DA2C748E0272DACAB3LLSSvpfi
++ _$s17Apple_Diagnostics18EnvironmentManagerC22userNotificationCenter_10didReceive21withCompletionHandlerySo06UNUserfG0C_So22UNNotificationResponseCyyctF
++ _$s17Apple_Diagnostics18EnvironmentManagerC22userNotificationCenter_10didReceive21withCompletionHandlerySo06UNUserfG0C_So22UNNotificationResponseCyyctF13$sIeyB_Ieg_TRIeyB_Tf1nncn_nTf4dnng_n
++ _$s17Apple_Diagnostics18EnvironmentManagerC22userNotificationCenter_10didReceive21withCompletionHandlerySo06UNUserfG0C_So22UNNotificationResponseCyyctFTo
++ _$s17Apple_Diagnostics18EnvironmentManagerC6sharedACvpZ
++ _$s17Apple_Diagnostics18EnvironmentManagerC6shared_WZ
++ _$s17Apple_Diagnostics18EnvironmentManagerC6shared_Wz
++ _$s17Apple_Diagnostics18EnvironmentManagerC8flowTypeAA04FlowF0OSgvgTq
++ _$s17Apple_Diagnostics18EnvironmentManagerC8flowTypeAA04FlowF0OSgvpWvd
++ _$s17Apple_Diagnostics18EnvironmentManagerC8flowTypeAA04FlowF0OSgvpfi
++ _$s17Apple_Diagnostics18EnvironmentManagerC8passcodeSSSgvgTq
++ _$s17Apple_Diagnostics18EnvironmentManagerC8passcodeSSSgvpWvd
++ _$s17Apple_Diagnostics18EnvironmentManagerC8passcodeSSSgvpfi
++ _$s17Apple_Diagnostics18EnvironmentManagerC9sessionIdSSSgvgTq
++ _$s17Apple_Diagnostics18EnvironmentManagerC9sessionIdSSSgvpWvd
++ _$s17Apple_Diagnostics18EnvironmentManagerC9sessionIdSSSgvpfi
++ _$s17Apple_Diagnostics18EnvironmentManagerCACyc33_15F5E3E03C1671DA2C748E0272DACAB3Llfc
++ _$s17Apple_Diagnostics18EnvironmentManagerCACyc33_15F5E3E03C1671DA2C748E0272DACAB3LlfcTo
++ _$s17Apple_Diagnostics18EnvironmentManagerCMF
++ _$s17Apple_Diagnostics18EnvironmentManagerCMa
++ _$s17Apple_Diagnostics18EnvironmentManagerCMf
++ _$s17Apple_Diagnostics18EnvironmentManagerCMn
++ _$s17Apple_Diagnostics18EnvironmentManagerCN
++ _$s17Apple_Diagnostics18EnvironmentManagerCfD
++ _$s17Apple_Diagnostics18EnvironmentManagerCfETo
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC017minimalAllowedLidC033_A68841ACD6C7F7678E18E57FF473966BLLSivpWvd
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC03lidC18ManagerCancellable33_A68841ACD6C7F7678E18E57FF473966BLL7Combine03AnyI0CSgvpWvd
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC08templateE016firstButtonTitle06secondiJ004linkiJ0ACSo010OBTemplateE0CSg_S2SSgAKtcfcTo
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC08templateE018primaryButtonTitle09secondaryiJ006canceliJ0ACSo010OBTemplateE0CSg_S2SSgAKtcfcTo
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC11viewDidLoadyyF
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC11viewDidLoadyyFTo
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC11viewDidLoadyyFys6UInt16VSgcfU_
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC11viewDidLoadyyFys6UInt16VSgcfU_TA
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC11viewDidLoadyyFys6UInt16VSgcfU_yyScMYccfU_
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC11viewDidLoadyyFys6UInt16VSgcfU_yyScMYccfU_TA
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC13viewDidAppearyyFTo
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC16firstButtonTitle06secondhI004linkhI0ACSS_SSSgAGtcfcTo
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC18primaryButtonTitle09secondaryhI006cancelhI0ACSS_SSSgAGtcfcTo
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC19cancelButtonClickedyyypSgFTo
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC21continueButtonClickedyyypSgFTo
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC21continueButtonClickedyyypSgFyyYaScMYccfU_
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC21continueButtonClickedyyypSgFyyYaScMYccfU_TA
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC21continueButtonClickedyyypSgFyyYaScMYccfU_TATQ0_
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC21continueButtonClickedyyypSgFyyYaScMYccfU_TATu
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC21continueButtonClickedyyypSgFyyYaScMYccfU_TY0_
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC21continueButtonClickedyyypSgFyyYaScMYccfU_Tu
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC6window33_A68841ACD6C7F7678E18E57FF473966BLLAA10MainWindowCvpWvd
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC6windowAcA10MainWindowC_tcfCTq
++ _$s17Apple_Diagnostics24AngleCheckViewControllerC6windowAcA10MainWindowC_tcfc
++ _$s17Apple_Diagnostics24AngleCheckViewControllerCAA17MainWindowContentAAMc
++ _$s17Apple_Diagnostics24AngleCheckViewControllerCAA17MainWindowContentAAWP
++ _$s17Apple_Diagnostics24AngleCheckViewControllerCMF
++ _$s17Apple_Diagnostics24AngleCheckViewControllerCMa
++ _$s17Apple_Diagnostics24AngleCheckViewControllerCMf
++ _$s17Apple_Diagnostics24AngleCheckViewControllerCMn
++ _$s17Apple_Diagnostics24AngleCheckViewControllerCN
++ _$s17Apple_Diagnostics24AngleCheckViewControllerCfD
++ _$s17Apple_Diagnostics24AngleCheckViewControllerCfDTo
++ _$s17Apple_Diagnostics24AngleCheckViewControllerCfETo
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC11contentAreaSo6NSViewCvgTf4d_n
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC16NVRAMKeyFlowTypeSSvpWvd
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC17NVRAMKeySessionIdSSvpWvd
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC19NVRAMKeyCountryCodeSSvpWvd
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC19NVRAMKeyD2DPasscodeSSvpWvd
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFySbXEfU_
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFySbXEfU_ySo15NSModalResponseacfU0_
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFySbXEfU_ys5Error_pSgYbcfU_
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFySbXEfU_ys5Error_pSgYbcfU_yyYaScMYccfU_
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFySbXEfU_ys5Error_pSgYbcfU_yyYaScMYccfU_TA
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFySbXEfU_ys5Error_pSgYbcfU_yyYaScMYccfU_TATQ0_
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFySbXEfU_ys5Error_pSgYbcfU_yyYaScMYccfU_TATu
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFySbXEfU_ys5Error_pSgYbcfU_yyYaScMYccfU_TY0_
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFySbXEfU_ys5Error_pSgYbcfU_yyYaScMYccfU_Tu
++ _$s17Apple_Diagnostics28RestartConsentViewControllerC23NVRAMKeyTurnVoiceOverOnSSvpWvd
++ _$s17Apple_Diagnostics32TermsAndConditionsViewControllerC11viewDidLoadyyFTv_r
++ _$s17Apple_Diagnostics4PageO11descriptionSSvpACTK
++ _$s17Apple_Diagnostics4PageO8allCasesSayACGvgZTv_r
++ _$s17Apple_Diagnostics8FlowTypeO8rawValueACSgSS_tcfCTv_r
++ _$s17Apple_Diagnostics8FlowTypeOACSQAAWL
++ _$s17Apple_Diagnostics8FlowTypeOACSQAAWl
++ _$s17Apple_Diagnostics8FlowTypeOMF
++ _$s17Apple_Diagnostics8FlowTypeOMa
++ _$s17Apple_Diagnostics8FlowTypeOMf
++ _$s17Apple_Diagnostics8FlowTypeOMn
++ _$s17Apple_Diagnostics8FlowTypeON
++ _$s17Apple_Diagnostics8FlowTypeOSHAAMc
++ _$s17Apple_Diagnostics8FlowTypeOSHAAMcMK
++ _$s17Apple_Diagnostics8FlowTypeOSHAASH13_rawHashValue4seedS2i_tFTW
++ _$s17Apple_Diagnostics8FlowTypeOSHAASH4hash4intoys6HasherVz_tFTW
++ _$s17Apple_Diagnostics8FlowTypeOSHAASH9hashValueSivgTW
++ _$s17Apple_Diagnostics8FlowTypeOSHAASQWb
++ _$s17Apple_Diagnostics8FlowTypeOSQAAMc
++ _$s17Apple_Diagnostics8FlowTypeOSQAAMcMK
++ _$s17Apple_Diagnostics8FlowTypeOSQAASQ2eeoiySbx_xtFZTW
++ _$s17Apple_Diagnostics8FlowTypeOSYAAMA
++ _$s17Apple_Diagnostics8FlowTypeOSYAAMc
++ _$s17Apple_Diagnostics8FlowTypeOSYAAMcMK
++ _$s17Apple_Diagnostics8FlowTypeOSYAASY8rawValue03RawF0QzvgTW
++ _$s17Apple_Diagnostics8FlowTypeOSYAASY8rawValuexSg03RawF0Qz_tcfCTW
++ _$s17Apple_Diagnostics8FlowTypeOWV
++ _$s17Apple_Diagnostics8FlowTypeOwet
++ _$s17Apple_Diagnostics8FlowTypeOwst
++ _$s17Apple_Diagnostics8FlowTypeOwug
++ _$s17Apple_Diagnostics8FlowTypeOwui
++ _$s17Apple_Diagnostics8FlowTypeOwup
++ _$s2os6LoggerV17Apple_DiagnosticsE15astLocalizationACvpZ
++ _$s2os6LoggerV17Apple_DiagnosticsE15astLocalization_WZ
++ _$s2os6LoggerV17Apple_DiagnosticsE15astLocalization_Wz
++ _$s2os6LoggerV17Apple_DiagnosticsE18environmentManagerACvpZ
++ _$s2os6LoggerV17Apple_DiagnosticsE18environmentManager_WZ
++ _$s2os6LoggerV17Apple_DiagnosticsE18environmentManager_Wz
++ _$s5IOKitMXM
++ _$s7Combine14AnyCancellableC6cancelyyF
++ _$s7Combine9PublishedV9PublisherVys6UInt16VSg_GAEyx_GAadAWL
++ _$s7Combine9PublishedV9PublisherVys6UInt16VSg_GAEyx_GAadAWlTm
++ _$s7Combine9PublishedV9PublisherVys6UInt16VSg_GMR
++ _$s7Combine9PublishedV9PublisherVys6UInt16VSg_GMd
++ _$s7Combine9PublishedVys6UInt16VSgGML
++ _$s7Combine9PublishedVys6UInt16VSgGMR
++ _$s7Combine9PublishedVys6UInt16VSgGMa
++ _$s7Combine9PublishedVys6UInt16VSgGMd
++ _$s8Dispatch0A13WorkItemFlagsVACs10SetAlgebraAAWl
++ _$s8Dispatch0A13WorkItemFlagsVACs10SetAlgebraAAWlTm
++ _$s8Dispatch0A3QoSV0B6SClassO7defaultyA2EmFWC
++ _$s8Dispatch0A3QoSV0B6SClassOMa
++ _$s8Dispatch0A4TimeV3nowACyFZ
++ _$s8Dispatch0A4TimeVMa
++ _$s8Dispatch1poiyAA0A4TimeVAD_SdtF
++ _$sBi64_WV
++ _$sIegh_IeyBh_TR
++ _$sIg_Ieg_TR
++ _$sSD10FoundationE36_unconditionallyBridgeFromObjectiveCySDyxq_GSo12NSDictionaryCSgFZ
++ _$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCSS_SSTt0g5Tf4g_n
++ _$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCSS_ypTt0g5Tf4g_n
++ _$sSDyq_SgxcisSS_SSTg5
++ _$sSS_SStMR
++ _$sSS_SStMd
++ _$sSS_yptMR
++ _$sSS_yptMd
++ _$sSS_yptWOcTm
++ _$sSa28_allocateBufferUninitialized15minimumCapacitys06_ArrayB0VyxGSi_tFZ
++ _$sSay8Dispatch0A13WorkItemFlagsVGSayxGSTsWlTm
++ _$sSaySo17OS_dispatch_queueC8DispatchE10AttributesVGMR
++ _$sSaySo17OS_dispatch_queueC8DispatchE10AttributesVGMd
++ _$sSaySo17OS_dispatch_queueC8DispatchE10AttributesVGSayxGSTsWL
++ _$sScPSgWOc
++ _$sScPSgWOh
++ _$sSh10FoundationE34_conditionallyBridgeFromObjectiveC_6resultSbSo5NSSetC_ShyxGSgztFZ
++ _$sSh5IndexV8_VariantOySo14IOHIDDeviceRefa__GWOe
++ _$sShyxSh5IndexVyx_GcigSo14IOHIDDeviceRefa_Tg5
++ _$sSlsE5first7ElementQzSgvgShySo14IOHIDDeviceRefaG_Tg5
++ _$sSo11ASTIdentityCMa
++ _$sSo13os_log_type_ta0A0E4infoABvgZ
++ _$sSo14IOHIDDeviceRefa14CoreFoundation9_CFObjectSCMc
++ _$sSo14IOHIDDeviceRefa14CoreFoundation9_CFObjectSCMcMK
++ _$sSo14IOHIDDeviceRefa14CoreFoundation9_CFObjectSCSHWb
++ _$sSo14IOHIDDeviceRefaAB14CoreFoundation9_CFObjectSCWL
++ _$sSo14IOHIDDeviceRefaABSHSCWL
++ _$sSo14IOHIDDeviceRefaABSHSCWlTm
++ _$sSo14IOHIDDeviceRefaABSQSCWL
++ _$sSo14IOHIDDeviceRefaABSQSCWlTm
++ _$sSo14IOHIDDeviceRefaML
++ _$sSo14IOHIDDeviceRefaMa
++ _$sSo14IOHIDDeviceRefaMaTm
++ _$sSo14IOHIDDeviceRefaMf
++ _$sSo14IOHIDDeviceRefaMn
++ _$sSo14IOHIDDeviceRefaSHSCMc
++ _$sSo14IOHIDDeviceRefaSHSCMcMK
++ _$sSo14IOHIDDeviceRefaSHSCSH13_rawHashValue4seedS2i_tFTW
++ _$sSo14IOHIDDeviceRefaSHSCSH4hash4intoys6HasherVz_tFTW
++ _$sSo14IOHIDDeviceRefaSHSCSH9hashValueSivgTW
++ _$sSo14IOHIDDeviceRefaSHSCSQWb
++ _$sSo14IOHIDDeviceRefaSQSCMc
++ _$sSo14IOHIDDeviceRefaSQSCMcMK
++ _$sSo14IOHIDDeviceRefaSQSCSQ2eeoiySbx_xtFZTW
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE11serialQueue33_734803F4CB4998C03F503CAB9D4985A5LLSo17OS_dispatch_queueCvpZ
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE11serialQueue33_734803F4CB4998C03F503CAB9D4985A5LL_WZ
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE11serialQueue33_734803F4CB4998C03F503CAB9D4985A5LL_Wz
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE23prepareLocalizedStrings5delayySd_tFZTf4nd_n
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE23prepareLocalizedStrings5delayySd_tFZyyYbcfU_
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE23prepareLocalizedStrings5delayySd_tFZyyYbcfU_ySb_s5Error_pSgtcfU_
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE23prepareLocalizedStrings5delayySd_tFZyyYbcfU_ySb_s5Error_pSgtcfU_yyYaScMYccfU_
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE23prepareLocalizedStrings5delayySd_tFZyyYbcfU_ySb_s5Error_pSgtcfU_yyYaScMYccfU_TA
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE23prepareLocalizedStrings5delayySd_tFZyyYbcfU_ySb_s5Error_pSgtcfU_yyYaScMYccfU_TATQ0_
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE23prepareLocalizedStrings5delayySd_tFZyyYbcfU_ySb_s5Error_pSgtcfU_yyYaScMYccfU_TATu
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE23prepareLocalizedStrings5delayySd_tFZyyYbcfU_ySb_s5Error_pSgtcfU_yyYaScMYccfU_TY0_
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE23prepareLocalizedStrings5delayySd_tFZyyYbcfU_ySb_s5Error_pSgtcfU_yyYaScMYccfU_Tu
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE24preparedLocalizedStrings33_734803F4CB4998C03F503CAB9D4985A5LLSbvpZ
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE27prepareLocalizedStringsOnce33_734803F4CB4998C03F503CAB9D4985A5LL3for17completionHandlerySSSg_ySb_s5Error_pSgtctFZyyXEfU_
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE27prepareLocalizedStringsOnce33_734803F4CB4998C03F503CAB9D4985A5LL3for17completionHandlerySSSg_ySb_s5Error_pSgtctFZyyXEfU_TA
++ _$sSo15ASTLocalizationC17Apple_DiagnosticsE27prepareLocalizedStringsOnce33_734803F4CB4998C03F503CAB9D4985A5LL3for17completionHandlerySSSg_ySb_s5Error_pSgtctFZyyXEfU_ySb_AJtYbcfU_TA
++ _$sSo15ASTLocalizationCML
++ _$sSo15IOHIDManagerRefaML
++ _$sSo15IOHIDManagerRefaMa
++ _$sSo15IOHIDManagerRefaMf
++ _$sSo15IOHIDManagerRefaMn
++ _$sSo15NSModalResponseaSQSCSQ2eeoiySbx_xtFZTW
++ _$sSo17OS_dispatch_queueC8DispatchE10AttributesVAEs10SetAlgebraACWL
++ _$sSo17OS_dispatch_queueC8DispatchE10AttributesVMa
++ _$sSo17OS_dispatch_queueC8DispatchE10AttributesVMn
++ _$sSo17OS_dispatch_queueC8DispatchE10AttributesVs10SetAlgebraACMc
++ _$sSo17OS_dispatch_queueC8DispatchE10asyncAfter8deadline3qos5flags7executeyAC0D4TimeV_AC0D3QoSVAC0D13WorkItemFlagsVyyXBtF
++ _$sSo17OS_dispatch_queueC8DispatchE20AutoreleaseFrequencyO7inherityA2EmFWC
++ _$sSo17OS_dispatch_queueC8DispatchE20AutoreleaseFrequencyOMa
++ _$sSo17OS_dispatch_queueC8DispatchE5label3qos10attributes20autoreleaseFrequency6targetABSS_AC0D3QoSVAbCE10AttributesVAbCE011AutoreleaseI0OABSgtcfC
++ _$sSo17OS_dispatch_queueC8DispatchE6global3qosAbC0D3QoSV0G6SClassO_tFZ
++ _$sSo17OS_dispatch_queueCMaTm
++ _$sSo21OS_dispatch_semaphoreC8DispatchE4wait7timeoutAC0D13TimeoutResultOAC0D4TimeV_tF
++ _$sSo21OS_dispatch_semaphoreC8DispatchE6signalSiyF
++ _$sSo7NSAlertC17Apple_DiagnosticsE40connectToPowerSourceUserInformativeAlertABvpZ
++ _$sSo7NSAlertC17Apple_DiagnosticsE40connectToPowerSourceUserInformativeAlertABvpZfiAByXEfU_
++ _$sSo7NSAlertC17Apple_DiagnosticsE40connectToPowerSourceUserInformativeAlert_WZ
++ _$sSo7NSAlertC17Apple_DiagnosticsE40connectToPowerSourceUserInformativeAlert_Wz
++ _$sSo7NSTimerCIeghg_ABIeyBhy_TR
++ _$ss10_HashTableV11startBucketAB0D0Vvg
++ _$ss10_HashTableV12previousHole6beforeAB6BucketVAF_tF
++ _$ss10__CocoaSetV10startIndexAB0D0Vvg
++ _$ss10__CocoaSetV5IndexV2eeoiySbAD_ADtFZ
++ _$ss10__CocoaSetV5IndexV3ages5Int32Vvg
++ _$ss10__CocoaSetV5IndexV7elementyXlvg
++ _$ss10__CocoaSetV7element2atyXlAB5IndexV_tF
++ _$ss10__CocoaSetV8endIndexAB0D0Vvg
++ _$ss11AnyHashableV13_rawHashValue4seedS2i_tF
++ _$ss11AnyHashableV2eeoiySbAB_ABtFZ
++ _$ss11AnyHashableVN
++ _$ss11AnyHashableVSHsWP
++ _$ss11AnyHashableVWOc
++ _$ss11AnyHashableVWOh
++ _$ss11AnyHashableVyABxcSHRzlufC
++ _$ss17_NativeDictionaryV20_copyOrMoveAndResize8capacity12moveElementsySi_SbtFSS_SSTg5
++ _$ss17_NativeDictionaryV4copyyyFSS_SSTg5
++ _$ss17_NativeDictionaryV7_delete2atys10_HashTableV6BucketV_tFSS_SSTg5
++ _$ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
++ _$ss18_DictionaryStorageCyS2SGMR
++ _$ss18_DictionaryStorageCyS2SGMd
++ _$ss18_DictionaryStorageCySSypGMR
++ _$ss18_DictionaryStorageCySSypGMd
++ _$ss21_findStringSwitchCase5cases6stringSiSays06StaticB0VG_SStF
++ _$ss22__RawDictionaryStorageC4find_9hashValues10_HashTableV6BucketV6bucket_Sb5foundtx_SitSHRzlFs11AnyHashableV_Tg5
++ _$ss22__RawDictionaryStorageC4findys10_HashTableV6BucketV6bucket_Sb5foundtxSHRzlFs11AnyHashableV_Tg5
++ _$ss23_ContiguousArrayStorageCySS_SStGMR
++ _$ss23_ContiguousArrayStorageCySS_SStGMd
++ _$ss23_ContiguousArrayStorageCySS_yptGMR
++ _$ss23_ContiguousArrayStorageCySS_yptGMd
++ _$ss5ErrorP19_getEmbeddedNSErroryXlSgyFTq
++ _$ss5ErrorP5_codeSivgTq
++ _$ss5ErrorP7_domainSSvgTq
++ _$ss5ErrorP9_userInfoyXlSgvgTq
++ _$ss5ErrorPsE19_getEmbeddedNSErroryXlSgyF
++ _$ss5ErrorPsE5_codeSivg
++ _$ss5ErrorPsE7_domainSSvg
++ _$ss5ErrorPsE9_userInfoyXlSgvg
++ _$ss5Int32VMn
++ _$ss5UInt8VN
++ _$ss6UInt16VMn
++ _$ss6UInt16VSgMR
++ _$ss6UInt16VSgMd
++ _$syXlN
++ _IOHIDDeviceClose
++ _IOHIDDeviceGetReport
++ _IOHIDDeviceOpen
++ _IOHIDManagerClose
++ _IOHIDManagerCopyDevices
++ _IOHIDManagerCreate
++ _IOHIDManagerOpen
++ _IOHIDManagerSetDeviceMatching
++ _OBJC_CLASS_$_NSImage
++ _OBJC_CLASS_$_NSImageView
++ _OBJC_CLASS_$_NSSet
++ _OBJC_CLASS_$_NSTimer
++ _OBJC_CLASS_$_OBTemplatePartBulletList
++ _OBJC_CLASS_$_UNUserNotificationCenter
++ _OBJC_CLASS_$__TtC17Apple_Diagnostics18EnvironmentManager
++ _OBJC_CLASS_$__TtC17Apple_Diagnostics24AngleCheckViewController
++ _OBJC_METACLASS_$__TtC17Apple_Diagnostics18EnvironmentManager
++ _OBJC_METACLASS_$__TtC17Apple_Diagnostics24AngleCheckViewController
++ __DATA__TtC17Apple_Diagnostics15LidAngleManager
++ __DATA__TtC17Apple_Diagnostics18EnvironmentManager
++ __DATA__TtC17Apple_Diagnostics24AngleCheckViewController
++ __INSTANCE_METHODS__TtC17Apple_Diagnostics24AngleCheckViewController
++ __IVARS__TtC17Apple_Diagnostics15LidAngleManager
++ __IVARS__TtC17Apple_Diagnostics18EnvironmentManager
++ __IVARS__TtC17Apple_Diagnostics24AngleCheckViewController
++ __METACLASS_DATA__TtC17Apple_Diagnostics15LidAngleManager
++ __METACLASS_DATA__TtC17Apple_Diagnostics18EnvironmentManager
++ __METACLASS_DATA__TtC17Apple_Diagnostics24AngleCheckViewController
++ __OBJC_$_INSTANCE_METHODS__TtC17Apple_Diagnostics18EnvironmentManager(Apple_Diagnostics)
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_UNUserNotificationCenterDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_UNUserNotificationCenterDelegate
++ __OBJC_$_PROTOCOL_REFS_UNUserNotificationCenterDelegate
++ __OBJC_CLASS_PROTOCOLS_$__TtC17Apple_Diagnostics18EnvironmentManager(Apple_Diagnostics)
++ __OBJC_LABEL_PROTOCOL_$_UNUserNotificationCenterDelegate
++ __OBJC_PROTOCOL_$_UNUserNotificationCenterDelegate
++ ___swift_memcpy17_8
++ __swift_FORCE_LOAD_$_swiftCoreAudio
++ __swift_FORCE_LOAD_$_swiftCoreAudio_$_Apple_Diagnostics
++ __swift_FORCE_LOAD_$_swiftCoreMIDI
++ __swift_FORCE_LOAD_$_swiftCoreMIDI_$_Apple_Diagnostics
++ _associated conformance 17Apple_Diagnostics15LidAngleManagerC7Combine16ObservableObjectAA0H19WillChangePublisherAdEP_AD0K0
++ _associated conformance 17Apple_Diagnostics8FlowTypeOSHAASQ
++ _associated conformance So14IOHIDDeviceRefa14CoreFoundation9_CFObjectSCSH
++ _associated conformance So14IOHIDDeviceRefaSHSCSQ
++ _dispatch_semaphore_create
++ _dispatch_sync
++ _kCFAllocatorDefault
++ _objc_msgSend$CGColor
++ _objc_msgSend$addArrangedSubview:
++ _objc_msgSend$addAttribute:value:range:
++ _objc_msgSend$addButtonWithTitle:
++ _objc_msgSend$addItem:
++ _objc_msgSend$addItemWithDescription:image:imageTintColor:
++ _objc_msgSend$addSubview:
++ _objc_msgSend$beginEditing
++ _objc_msgSend$beginSheetModalForWindow:completionHandler:
++ _objc_msgSend$center
++ _objc_msgSend$centerXAnchor
++ _objc_msgSend$centerYAnchor
++ _objc_msgSend$clearColor
++ _objc_msgSend$code
++ _objc_msgSend$constraintEqualToAnchor:
++ _objc_msgSend$content
++ _objc_msgSend$contentView
++ _objc_msgSend$currentNotificationCenter
++ _objc_msgSend$disableControlsWithStatus:showingSpinnerAfter:
++ _objc_msgSend$disableRelaunchOnLogin
++ _objc_msgSend$domain
++ _objc_msgSend$effectiveAppearance
++ _objc_msgSend$endEditing
++ _objc_msgSend$firstButton
++ _objc_msgSend$frame
++ _objc_msgSend$identityWithSerialNumber:
++ _objc_msgSend$imageNamed:
++ _objc_msgSend$imageViewWithImage:
++ _objc_msgSend$imageWithSystemSymbolName:accessibilityDescription:
++ _objc_msgSend$init
++ _objc_msgSend$initWithContentRect:styleMask:backing:defer:
++ _objc_msgSend$initWithString:
++ _objc_msgSend$initWithTitle:action:keyEquivalent:
++ _objc_msgSend$initWithTitle:bodyText:icon:contentLayoutStyle:
++ _objc_msgSend$initWithTitle:bodyText:symbol:contentLayoutStyle:
++ _objc_msgSend$intrinsicContentSize
++ _objc_msgSend$invalidate
++ _objc_msgSend$labelColor
++ _objc_msgSend$labelWithAttributedString:
++ _objc_msgSend$labelWithString:
++ _objc_msgSend$layer
++ _objc_msgSend$length
++ _objc_msgSend$localizedStringForKey:
++ _objc_msgSend$mainBundle
++ _objc_msgSend$mainMenu
++ _objc_msgSend$notification
++ _objc_msgSend$performAsCurrentDrawingAppearance:
++ _objc_msgSend$preferredFontForTextStyle:options:
++ _objc_msgSend$prepareDeviceWithIdentities:completionHandler:
++ _objc_msgSend$prepareLocalizedStringsForCountryCode:withCompletionHandler:
++ _objc_msgSend$replyToApplicationShouldTerminate:
++ _objc_msgSend$request
++ _objc_msgSend$restartToDiagnosticsModeForAssistantWithParameters:completionHandler:
++ _objc_msgSend$scheduledTimerWithTimeInterval:repeats:block:
++ _objc_msgSend$secondButton
++ _objc_msgSend$secondaryLabelColor
++ _objc_msgSend$sessionStatusForIdentities:ticketNumber:completionHandler:
++ _objc_msgSend$setAction:
++ _objc_msgSend$setActivationPolicy:
++ _objc_msgSend$setActive:
++ _objc_msgSend$setAllowsEditingTextAttributes:
++ _objc_msgSend$setBackgroundColor:
++ _objc_msgSend$setContentArea:
++ _objc_msgSend$setContentView:
++ _objc_msgSend$setCornerCurve:
++ _objc_msgSend$setCornerRadius:
++ _objc_msgSend$setDelegate:
++ _objc_msgSend$setDistribution:
++ _objc_msgSend$setEnabled:
++ _objc_msgSend$setFrame:
++ _objc_msgSend$setFrameAutosaveName:
++ _objc_msgSend$setHasDestructiveAction:
++ _objc_msgSend$setHasShadow:
++ _objc_msgSend$setInformativeText:
++ _objc_msgSend$setItemArray:
++ _objc_msgSend$setKeyEquivalent:
++ _objc_msgSend$setMasksToBounds:
++ _objc_msgSend$setMessageText:
++ _objc_msgSend$setOpaque:
++ _objc_msgSend$setOrientation:
++ _objc_msgSend$setPrivacyLinkForBundles:
++ _objc_msgSend$setSelectable:
++ _objc_msgSend$setSpacing:
++ _objc_msgSend$setStyle:
++ _objc_msgSend$setSubmenu:
++ _objc_msgSend$setTarget:
++ _objc_msgSend$setTemplateView:
++ _objc_msgSend$setTitle:
++ _objc_msgSend$setTopContent:
++ _objc_msgSend$setTopImageTintColor:
++ _objc_msgSend$setTranslatesAutoresizingMaskIntoConstraints:
++ _objc_msgSend$setValue:forKey:
++ _objc_msgSend$setWantsLayer:
++ _objc_msgSend$sharedApplication
++ _objc_msgSend$sharedInstance
++ _objc_msgSend$showWindow:
++ _objc_msgSend$standardUserDefaults
++ _objc_msgSend$startAnimation:
++ _objc_msgSend$systemBlueColor
++ _objc_msgSend$templateView
++ _objc_msgSend$terminate:
++ _objc_msgSend$userInfo
++ _objc_msgSend$view
++ _objc_msgSend$window
++ _objc_msgSend$windowBackgroundColor
++ _swift_deallocPartialClassInstance
++ _swift_dynamicCastObjCClass
++ _swift_release_n
++ _symbolic SS_SSt
++ _symbolic SS_ypt
++ _symbolic Say_____G So17OS_dispatch_queueC8DispatchE10AttributesV
++ _symbolic Sb______pSgIegyg_ s5ErrorP
++ _symbolic Sd
++ _symbolic Si8expected_Si6actualt
++ _symbolic So15ASTLocalizationCXMT
++ _symbolic So21OS_dispatch_semaphoreC
++ _symbolic So7NSTimerCSg
++ _symbolic _____ 17Apple_Diagnostics15LidAngleManagerC
++ _symbolic _____ 17Apple_Diagnostics15LidAngleManagerC6Errors33_CC37EE3E5A6D230F4F6F30B28E25BFF8LLO
++ _symbolic _____ 17Apple_Diagnostics18EnvironmentManagerC
++ _symbolic _____ 17Apple_Diagnostics24AngleCheckViewControllerC
++ _symbolic _____ 17Apple_Diagnostics8FlowTypeO
++ _symbolic _____ So14IOHIDDeviceRefa
++ _symbolic _____ So15IOHIDManagerRefa
++ _symbolic _____ s5Int32V
++ _symbolic _____Sg 17Apple_Diagnostics8FlowTypeO
++ _symbolic _____Sg s6UInt16V
++ _symbolic _____SgXw 17Apple_Diagnostics15LidAngleManagerC
++ _symbolic _____SgXw 17Apple_Diagnostics24AngleCheckViewControllerC
++ _symbolic _____yS2SG s18_DictionaryStorageC
++ _symbolic _____ySS_SStG s23_ContiguousArrayStorageC
++ _symbolic _____ySS_yptG s23_ContiguousArrayStorageC
++ _symbolic _____ySSypG s18_DictionaryStorageC
++ _symbolic _____y_____SgG 7Combine9PublishedV s6UInt16V
++ _symbolic _____y_____Sg_G 7Combine9PublishedV9PublisherV s6UInt16V
++ block_copy_helper.10
++ block_copy_helper.24
++ block_copy_helper.4
++ block_descriptor.12
++ block_descriptor.26
++ block_descriptor.6
++ block_destroy_helper.11
++ block_destroy_helper.25
++ block_destroy_helper.5
+- $sIg_Ieg_TRTA.28
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.17
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.17TQ0_
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.17Tu
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/DerivedSources/
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/Analytic+Assessment.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/AnalyticsManager+Assessment.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/AnalyticsManager+Diagnostic.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/AnalyticsManager+RecordAssessment.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/AnalyticsManager.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/AppDelegate.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/Apple_Diagnostics.swiftmodule
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/BatteryManager.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/DebugPanel.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/DebugPanelView.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/ErrorViewController.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/GeneratedAssetSymbols.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/LoadingViewController.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/LocalizedString.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/Logger+DiagnosticsModeAssistant.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/MainWindow.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/NSAlert+DiagnosticsModeAssistant.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/NoSessionErrorViewController.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/Page.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/PageManager.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/RestartConsentViewController.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/RestartErrorViewController.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/String+Localization.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Binaries/Diagnostics/install/TempContent/Objects/Diagnostics.build/DiagnosticsModeAssistant.build/Objects-normal/arm64e/TermsAndConditionsViewController.o
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Sources/Diagnostics/Diagnostics/Canary/Extensions/
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/App/
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/Extensions/
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/Internal Debug/
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/Managers/
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/Pages/
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/Pages/Errors/
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Sources/Diagnostics/Diagnostics/DiagnosticsModeAssistant/Utilities/
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Sources/Diagnostics/Diagnostics/Shared/Analytics/
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Sources/Diagnostics/Diagnostics/Shared/Analytics/Assessment/
+- /AppleInternal/Library/BuildRoots/4~CG4-ugCEt2KP1cIih7nbs8kqRT7V6vbozHA_hrM/Library/Caches/com.apple.xbs/Sources/Diagnostics/Diagnostics/Shared/Analytics/DK/
+- _$s10Foundation16AttributedStringV22MarkdownParsingOptionsV17InterpretedSyntaxO4fullyA2GmFWC
+- _$s17Apple_Diagnostics11AppDelegateC29applicationDidFinishLaunchingyy10Foundation12NotificationVFySb_s5Error_pSgtYbcfU_
+- _$s17Apple_Diagnostics11AppDelegateC29applicationDidFinishLaunchingyy10Foundation12NotificationVFySb_s5Error_pSgtYbcfU_yyYaScMYccfU_
+- _$s17Apple_Diagnostics11AppDelegateC29applicationDidFinishLaunchingyy10Foundation12NotificationVFySb_s5Error_pSgtYbcfU_yyYaScMYccfU_TA
+- _$s17Apple_Diagnostics11AppDelegateC29applicationDidFinishLaunchingyy10Foundation12NotificationVFySb_s5Error_pSgtYbcfU_yyYaScMYccfU_TATQ0_
+- _$s17Apple_Diagnostics11AppDelegateC29applicationDidFinishLaunchingyy10Foundation12NotificationVFySb_s5Error_pSgtYbcfU_yyYaScMYccfU_TATu
+- _$s17Apple_Diagnostics11AppDelegateC29applicationDidFinishLaunchingyy10Foundation12NotificationVFySb_s5Error_pSgtYbcfU_yyYaScMYccfU_TY0_
+- _$s17Apple_Diagnostics11AppDelegateC29applicationDidFinishLaunchingyy10Foundation12NotificationVFySb_s5Error_pSgtYbcfU_yyYaScMYccfU_Tu
+- _$s17Apple_Diagnostics14BatteryManagerCAC7Combine16ObservableObjectAAWlTm
+- _$s17Apple_Diagnostics14DebugPanelViewV05tableE0QrvgTv_r
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC11viewDidLoadyyFyyt_tcfU_
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC11viewDidLoadyyFyyt_tcfU_TA
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC11viewDidLoadyyFyyt_tcfU_yyScMYccfU_
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC11viewDidLoadyyFyyt_tcfU_yyScMYccfU_TA
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFys5Error_pSgYbcfU_
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFys5Error_pSgYbcfU_yyYaScMYccfU_
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFys5Error_pSgYbcfU_yyYaScMYccfU_TA
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFys5Error_pSgYbcfU_yyYaScMYccfU_TATQ0_
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFys5Error_pSgYbcfU_yyYaScMYccfU_TATu
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFys5Error_pSgYbcfU_yyYaScMYccfU_TY0_
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC20restartButtonClickedyyypSgFys5Error_pSgYbcfU_yyYaScMYccfU_Tu
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC23batteryManagerPublisher33_3D23473571A3F440EAF778DC1438CF13LL7Combine14AnyCancellableCSgvpWvd
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC23updateBatteryLevelError3for4withySi_SbtF
+- _$s17Apple_Diagnostics28RestartConsentViewControllerC38batteryPercentageErrorAttributedStringSo012NSAttributedK0CvgTf4d_n
+- _$s17Apple_Diagnostics4PageOs12CaseIterableAAsADP8allCases03AllG0QzvgZTWTv_r
+- _$s7Combine25ObservableObjectPublisherCMa
+- _$sSay8Dispatch0A13WorkItemFlagsVGSayxGSTsWl
+- _$sSo15NSModalResponseaSYSCSY8rawValue03RawD0QzvgTW
+- _$sSo17NSWindowStyleMaskVs10SetAlgebraSCsACP12intersectionyxxFTW
+- _$sSo17NSWindowStyleMaskVs10SetAlgebraSCsACP16formIntersectionyyxFTW
+- _$sSo17NSWindowStyleMaskVs10SetAlgebraSCsACP9formUnionyyxnFTW
+- _$sSo24NSFontTextStyleOptionKeyaABSYSCWlTm
+- _$sSo24NSFontTextStyleOptionKeya_yptWOc
+- _$sypSgWOcTm
+- _symbolic _____SgXw 17Apple_Diagnostics28RestartConsentViewControllerC
+- block_copy_helper.22
+- block_copy_helper.29
+- block_copy_helper.9
+- block_descriptor.11
+- block_descriptor.24
+- block_descriptor.31
+- block_destroy_helper.10
+- block_destroy_helper.23
+- block_destroy_helper.30
+
+```

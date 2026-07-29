@@ -1,0 +1,2457 @@
+## ShazamKitUI
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/ShazamKitUI.framework/Versions/A/ShazamKitUI`
+
+```diff
+
+-426.1.3.0.0
+-  __TEXT.__text: 0x1b7a4
+-  __TEXT.__auth_stubs: 0x1290
+-  __TEXT.__objc_methlist: 0xa70
+-  __TEXT.__const: 0x1f14
+-  __TEXT.__cstring: 0x84b
+-  __TEXT.__swift5_typeref: 0x1fec
+-  __TEXT.__constg_swiftt: 0x880
+-  __TEXT.__swift5_builtin: 0x64
+-  __TEXT.__swift5_reflstr: 0x3aa
+-  __TEXT.__swift5_fieldmd: 0x4d0
+-  __TEXT.__swift5_assocty: 0x278
+-  __TEXT.__swift5_proto: 0xa4
+-  __TEXT.__swift5_types: 0x8c
+-  __TEXT.__swift_as_entry: 0x2c
+-  __TEXT.__swift_as_ret: 0x28
+-  __TEXT.__swift5_capture: 0x148
+-  __TEXT.__swift5_protos: 0x8
+-  __TEXT.__swift5_mpenum: 0x8
+-  __TEXT.__unwind_info: 0x8e0
+-  __TEXT.__eh_frame: 0x79c
+-  __TEXT.__objc_classname: 0x1a6
+-  __TEXT.__objc_methname: 0x1da1
+-  __TEXT.__objc_methtype: 0x385
+-  __TEXT.__objc_stubs: 0x1920
+-  __DATA_CONST.__got: 0x408
+-  __DATA_CONST.__const: 0x198
+-  __DATA_CONST.__objc_classlist: 0xa8
++426.4.38.0.0
++  __TEXT.__text: 0x12ac10
++  __TEXT.__auth_stubs: 0x3ff0
++  __TEXT.__objc_methlist: 0xdf8
++  __TEXT.__const: 0xd7f4
++  __TEXT.__cstring: 0x3cc9
++  __TEXT.__swift5_typeref: 0xd808
++  __TEXT.__swift5_capture: 0x16a8
++  __TEXT.__constg_swiftt: 0x5374
++  __TEXT.__swift5_reflstr: 0x2e8a
++  __TEXT.__swift5_fieldmd: 0x33b0
++  __TEXT.__swift5_builtin: 0x12c
++  __TEXT.__swift5_assocty: 0x1120
++  __TEXT.__swift5_proto: 0x500
++  __TEXT.__swift5_types: 0x3b4
++  __TEXT.__swift5_protos: 0x5c
++  __TEXT.__swift_as_entry: 0xe4
++  __TEXT.__swift_as_ret: 0x74
++  __TEXT.__oslogstring: 0x21b
++  __TEXT.__swift5_mpenum: 0x30
++  __TEXT.__unwind_info: 0x3d68
++  __TEXT.__eh_frame: 0x20f4
++  __TEXT.__objc_classname: 0x5ab
++  __TEXT.__objc_methname: 0x32ec
++  __TEXT.__objc_methtype: 0xd12
++  __TEXT.__objc_stubs: 0x2960
++  __DATA_CONST.__got: 0x10c0
++  __DATA_CONST.__const: 0x1f8
++  __DATA_CONST.__objc_classlist: 0xe8
+   __DATA_CONST.__objc_catlist: 0x8
+-  __DATA_CONST.__objc_protolist: 0x18
++  __DATA_CONST.__objc_protolist: 0x60
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x878
+-  __DATA_CONST.__objc_superrefs: 0x48
++  __DATA_CONST.__objc_selrefs: 0xcc8
++  __DATA_CONST.__objc_protorefs: 0x28
++  __DATA_CONST.__objc_superrefs: 0x50
+   __DATA_CONST.__objc_arraydata: 0x230
+-  __AUTH_CONST.__auth_got: 0x950
+-  __AUTH_CONST.__auth_ptr: 0x658
+-  __AUTH_CONST.__const: 0xc28
+-  __AUTH_CONST.__cfstring: 0x280
+-  __AUTH_CONST.__objc_const: 0x1588
++  __AUTH_CONST.__auth_got: 0x2000
++  __AUTH_CONST.__auth_ptr: 0x1640
++  __AUTH_CONST.__const: 0x7a58
++  __AUTH_CONST.__cfstring: 0x2c0
++  __AUTH_CONST.__objc_const: 0x1f40
+   __AUTH_CONST.__objc_doubleobj: 0x190
+-  __AUTH_CONST.__objc_intobj: 0x30
+   __AUTH_CONST.__objc_arrayobj: 0x210
+   __AUTH_CONST.__objc_floatobj: 0x190
+-  __AUTH.__objc_data: 0x610
+-  __AUTH.__data: 0x578
+-  __DATA.__objc_ivar: 0x88
+-  __DATA.__data: 0x950
+-  __DATA.__bss: 0x14c0
+-  __DATA.__common: 0x58
++  __AUTH_CONST.__objc_intobj: 0x30
++  __AUTH.__objc_data: 0xa60
++  __AUTH.__data: 0x2348
++  __DATA.__objc_ivar: 0xa0
++  __DATA.__data: 0x5c68
++  __DATA.__bss: 0xa218
++  __DATA.__common: 0x178
++  - /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
++  - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
++  - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
++  - /System/Library/Frameworks/DeveloperToolsSupport.framework/Versions/A/DeveloperToolsSupport
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
++  - /System/Library/Frameworks/MusicKit.framework/Versions/A/MusicKit
+   - /System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore
+   - /System/Library/Frameworks/ShazamKit.framework/Versions/A/ShazamKit
++  - /System/Library/Frameworks/Symbols.framework/Versions/A/Symbols
++  - /System/Library/Frameworks/_LocationEssentials.framework/Versions/A/_LocationEssentials
+   - /System/Library/PrivateFrameworks/ShazamCore.framework/Versions/A/ShazamCore
+   - /System/iOSSupport/System/Library/Frameworks/MapKit.framework/Versions/A/MapKit
+   - /System/iOSSupport/System/Library/Frameworks/SwiftUI.framework/Versions/A/SwiftUI
+   - /System/iOSSupport/System/Library/Frameworks/UIKit.framework/Versions/A/UIKit
++  - /System/iOSSupport/System/Library/Frameworks/WebKit.framework/Versions/A/WebKit
++  - /System/iOSSupport/System/Library/Frameworks/_MapKit_SwiftUI.framework/Versions/A/_MapKit_SwiftUI
++  - /System/iOSSupport/System/Library/Frameworks/_MusicKit_SwiftUI.framework/Versions/A/_MusicKit_SwiftUI
++  - /System/iOSSupport/System/Library/PrivateFrameworks/AppStoreComponents.framework/Versions/A/AppStoreComponents
++  - /System/iOSSupport/System/Library/PrivateFrameworks/_MusicKitInternal_SwiftUI.framework/Versions/A/_MusicKitInternal_SwiftUI
+   - /System/iOSSupport/usr/lib/swift/libswiftMapKit.dylib
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+
+   - /usr/lib/swift/libswiftCoreMedia.dylib
+   - /usr/lib/swift/libswiftDispatch.dylib
+   - /usr/lib/swift/libswiftIOKit.dylib
++  - /usr/lib/swift/libswiftIntents.dylib
+   - /usr/lib/swift/libswiftMetal.dylib
+   - /usr/lib/swift/libswiftOSLog.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 17E40EAC-903F-3028-887E-A7410FA2E329
+-  Functions: 806
+-  Symbols:   1112
++  UUID: C820916A-AD63-3780-960F-F716DCB7C32B
++  Functions: 5908
++  Symbols:   3157
+   CStrings:  0
+ 
+Symbols:
++ +[SHPalette R:G:B:A:]
++ +[SHPalette blackColor]
++ +[SHPalette classic]
++ +[SHPalette clearColor]
++ -[SHListeningLayer animateDirectlyToState:]
++ -[SHListeningLayer initWithIntroAnimation:]
++ -[SHListeningLayer initWithIntroAnimation:palette:]
++ -[SHListeningLayer moveToState:]
++ -[SHListeningLayer startShazamButtonActiveListeningAnimation]
++ -[SHListeningLayer startShazamButtonPassiveListeningAnimation]
++ -[SHListeningLayer startStoppedAnimation]
++ -[SHPalette dealloc]
++ -[SHPalette listeningActiveCirclesColor]
++ -[SHPalette listeningPassiveBackgroundColor]
++ -[SHPalette listeningPassiveInnerShadowColor]
++ -[SHPalette setColorProperty:toColor:]
++ -[SHPalette setListeningActiveCirclesColor:]
++ -[SHPalette setListeningButtonBackgroundColor:]
++ -[SHPalette setListeningButtonShazamShapeColor:]
++ -[SHPalette setListeningButtonTopBorderColor:]
++ -[SHPalette setListeningPassiveBackgroundColor:]
++ -[SHPalette setListeningPassiveInnerShadowColor:]
++ OBJC_IVAR_$_SHPalette._listeningActiveCirclesColor
++ OBJC_IVAR_$_SHPalette._listeningButtonBackgroundColor
++ OBJC_IVAR_$_SHPalette._listeningButtonShazamShapeColor
++ OBJC_IVAR_$_SHPalette._listeningButtonTopBorderColor
++ OBJC_IVAR_$_SHPalette._listeningPassiveBackgroundColor
++ OBJC_IVAR_$_SHPalette._listeningPassiveInnerShadowColor
++ _ASCAppStateInstalling
++ _ASCAppStateOpenable
++ _ASCAppStatePurchased
++ _ASCLockupContextStandard
++ _ASCLockupKindApp
++ _ASCMetricsActivityKeyRedirectURLParameters
++ _AVAudioSessionCategoryAmbient
++ _AVAudioSessionModeDefault
++ _AVLayerVideoGravityResizeAspect
++ _CGColorCreateGenericGray
++ _CGColorCreateGenericRGB
++ _CGColorRelease
++ _CGColorRetain
++ _CLLocationCoordinate2DIsValid
++ _NSCharacterEncodingDocumentOption
++ _NSDocumentTypeDocumentOption
++ _NSHTMLTextDocumentType
++ _OBJC_CLASS_$_ASCAdamID
++ _OBJC_CLASS_$_ASCLocalOffer
++ _OBJC_CLASS_$_ASCLockup
++ _OBJC_CLASS_$_ASCLockupProductDetailsPresentationContext
++ _OBJC_CLASS_$_ASCLockupRequest
++ _OBJC_CLASS_$_ASCLockupView
++ _OBJC_CLASS_$_ASCMetricsActivity
++ _OBJC_CLASS_$_ASCOfferMetadata
++ _OBJC_CLASS_$_AVAudioSession
++ _OBJC_CLASS_$_AVPlayerItem
++ _OBJC_CLASS_$_AVPlayerLayer
++ _OBJC_CLASS_$_AVPlayerLooper
++ _OBJC_CLASS_$_AVQueuePlayer
++ _OBJC_CLASS_$_CLLocation
++ _OBJC_CLASS_$_NSAttributedString
++ _OBJC_CLASS_$_NSCachedURLResponse
++ _OBJC_CLASS_$_NSKeyedArchiver
++ _OBJC_CLASS_$_NSKeyedUnarchiver
++ _OBJC_CLASS_$_NSNotificationCenter
++ _OBJC_CLASS_$_NSURLCache
++ _OBJC_CLASS_$_NSURLSessionConfiguration
++ _OBJC_CLASS_$_OS_dispatch_queue
++ _OBJC_CLASS_$_SHAttribution
++ _OBJC_CLASS_$_SHRange
++ _OBJC_CLASS_$_UIDevice
++ _OBJC_CLASS_$_UIFont
++ _OBJC_CLASS_$_WKPreferences
++ _OBJC_CLASS_$_WKUserContentController
++ _OBJC_CLASS_$_WKWebView
++ _OBJC_CLASS_$_WKWebViewConfiguration
++ _OBJC_CLASS_$__TtC11ShazamKitUI13ShazamPalette
++ _OBJC_CLASS_$__TtC11ShazamKitUI19DesignTimeMediaItem
++ _OBJC_CLASS_$__TtC11ShazamKitUI21AnimatedArtworkPlayer
++ _OBJC_CLASS_$__TtCV11ShazamKitUI13ShazamWebView11Coordinator
++ _OBJC_CLASS_$__TtCV11ShazamKitUI25ClassicListeningStyleView21PlatformListeningView
++ _OBJC_METACLASS_$_SHMediaItem
++ _OBJC_METACLASS_$__TtC11ShazamKitUI13ShazamPalette
++ _OBJC_METACLASS_$__TtC11ShazamKitUI19DesignTimeMediaItem
++ _OBJC_METACLASS_$__TtC11ShazamKitUI21AnimatedArtworkPlayer
++ _OBJC_METACLASS_$__TtCV11ShazamKitUI13ShazamWebView11Coordinator
++ _OBJC_METACLASS_$__TtCV11ShazamKitUI25ClassicListeningStyleView21PlatformListeningView
++ _OBJC_METACLASS_$__TtCV11ShazamKitUIP33_57A0D73B7BDF7FF3A91BAB66BB84975431AppStoreBannerViewRepresentable27PlatformAppStoreCoordinator
++ _OUTLINED_FUNCTION_0
++ _OUTLINED_FUNCTION_1
++ _PROTOCOLS__TtCV11ShazamKitUI13ShazamWebView11Coordinator.10
++ _PROTOCOLS__TtCV11ShazamKitUIP33_57A0D73B7BDF7FF3A91BAB66BB84975431AppStoreBannerViewRepresentable27PlatformAppStoreCoordinator.2
++ _SHMediaItemAlbumName
++ _SHMediaItemAppleMusicID
++ _SHMediaItemAppleMusicURL
++ _SHMediaItemArtist
++ _SHMediaItemArtworkURL
++ _SHMediaItemCreationDate
++ _SHMediaItemExplicitContent
++ _SHMediaItemFrequencySkewRanges
++ _SHMediaItemGenres
++ _SHMediaItemShazamCount
++ _SHMediaItemShazamID
++ _SHMediaItemSubtitle
++ _SHMediaItemTimeRanges
++ _SHMediaItemTitle
++ _SHMediaItemWebURL
++ _UIAccessibilityIsVideoAutoplayEnabled
++ _UIFontTextStyleBody
++ _UIFontTextStyleCallout
++ _UIFontTextStyleCaption1
++ _UIFontTextStyleCaption2
++ _UIFontTextStyleFootnote
++ _UIFontTextStyleHeadline
++ _UIFontTextStyleSubheadline
++ _UIFontTextStyleTitle1
++ _UIFontTextStyleTitle2
++ _UIFontTextStyleTitle3
++ __Block_copy
++ __Block_release
++ __DATA__TtC11ShazamKitUI11ShazamToast
++ __DATA__TtC11ShazamKitUI12TrackPalette
++ __DATA__TtC11ShazamKitUI13ShazamPalette
++ __DATA__TtC11ShazamKitUI19DesignTimeMediaItem
++ __DATA__TtC11ShazamKitUI21AnimatedArtworkPlayer
++ __DATA__TtC11ShazamKitUI25RecognitionLabelViewModel
++ __DATA__TtC11ShazamKitUI26AnimatedArtworkPlayerModel
++ __DATA__TtC11ShazamKitUI28DesignTimePlaybackController
++ __DATA__TtC11ShazamKitUI32DesignTimeSubscriptionController
++ __DATA__TtC11ShazamKitUIP33_4022EA66B9D85EEDBA1E9DA6BF526CC219ResourceBundleClass
++ __DATA__TtCV11ShazamKitUI13ShazamWebView11Coordinator
++ __DATA__TtCV11ShazamKitUI25ClassicListeningStyleView21PlatformListeningView
++ __DATA__TtCV11ShazamKitUIP33_57A0D73B7BDF7FF3A91BAB66BB84975431AppStoreBannerViewRepresentable27PlatformAppStoreCoordinator
++ __INSTANCE_METHODS__TtC11ShazamKitUI13ShazamPalette
++ __INSTANCE_METHODS__TtC11ShazamKitUI19DesignTimeMediaItem
++ __INSTANCE_METHODS__TtC11ShazamKitUI21AnimatedArtworkPlayer
++ __INSTANCE_METHODS__TtCV11ShazamKitUI13ShazamWebView11Coordinator
++ __INSTANCE_METHODS__TtCV11ShazamKitUI25ClassicListeningStyleView21PlatformListeningView
++ __INSTANCE_METHODS__TtCV11ShazamKitUIP33_57A0D73B7BDF7FF3A91BAB66BB84975431AppStoreBannerViewRepresentable27PlatformAppStoreCoordinator
++ __IVARS__TtC11ShazamKitUI11ShazamToast
++ __IVARS__TtC11ShazamKitUI12TrackPalette
++ __IVARS__TtC11ShazamKitUI13ShazamPalette
++ __IVARS__TtC11ShazamKitUI21AnimatedArtworkPlayer
++ __IVARS__TtC11ShazamKitUI25RecognitionLabelViewModel
++ __IVARS__TtC11ShazamKitUI26AnimatedArtworkPlayerModel
++ __IVARS__TtC11ShazamKitUI26NanoTrackPlaybackViewModel
++ __IVARS__TtC11ShazamKitUI28DesignTimePlaybackController
++ __IVARS__TtC11ShazamKitUI32DesignTimeSubscriptionController
++ __IVARS__TtCV11ShazamKitUI13ShazamWebView11Coordinator
++ __IVARS__TtCV11ShazamKitUI25ClassicListeningStyleView21PlatformListeningView
++ __IVARS__TtCV11ShazamKitUIP33_57A0D73B7BDF7FF3A91BAB66BB84975431AppStoreBannerViewRepresentable27PlatformAppStoreCoordinator
++ __METACLASS_DATA__TtC11ShazamKitUI11ShazamToast
++ __METACLASS_DATA__TtC11ShazamKitUI12TrackPalette
++ __METACLASS_DATA__TtC11ShazamKitUI13ShazamPalette
++ __METACLASS_DATA__TtC11ShazamKitUI19DesignTimeMediaItem
++ __METACLASS_DATA__TtC11ShazamKitUI21AnimatedArtworkPlayer
++ __METACLASS_DATA__TtC11ShazamKitUI25RecognitionLabelViewModel
++ __METACLASS_DATA__TtC11ShazamKitUI26AnimatedArtworkPlayerModel
++ __METACLASS_DATA__TtC11ShazamKitUI28DesignTimePlaybackController
++ __METACLASS_DATA__TtC11ShazamKitUI32DesignTimeSubscriptionController
++ __METACLASS_DATA__TtC11ShazamKitUIP33_4022EA66B9D85EEDBA1E9DA6BF526CC219ResourceBundleClass
++ __METACLASS_DATA__TtCV11ShazamKitUI13ShazamWebView11Coordinator
++ __METACLASS_DATA__TtCV11ShazamKitUI25ClassicListeningStyleView21PlatformListeningView
++ __METACLASS_DATA__TtCV11ShazamKitUIP33_57A0D73B7BDF7FF3A91BAB66BB84975431AppStoreBannerViewRepresentable27PlatformAppStoreCoordinator
++ __MergedGlobals
++ __OBJC_$_INSTANCE_VARIABLES_SHPalette
++ __OBJC_$_PROP_LIST_SHPalette
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_ASCLockupViewDelegate
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_ASCLockupViewDelegate
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_ASCLockupViewDelegate_ProductDetails
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_WKNavigationDelegate
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_WKUIDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_ASCLockupViewDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_ASCLockupViewDelegate_ProductDetails
++ __OBJC_$_PROTOCOL_METHOD_TYPES_WKNavigationDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_WKUIDelegate
++ __OBJC_$_PROTOCOL_REFS_ASCLockupViewDelegate
++ __OBJC_$_PROTOCOL_REFS_ASCLockupViewDelegate_ProductDetails
++ __OBJC_$_PROTOCOL_REFS_WKNavigationDelegate
++ __OBJC_$_PROTOCOL_REFS_WKUIDelegate
++ __OBJC_LABEL_PROTOCOL_$_ASCLockupViewDelegate
++ __OBJC_LABEL_PROTOCOL_$_ASCLockupViewDelegate_ProductDetails
++ __OBJC_LABEL_PROTOCOL_$_WKNavigationDelegate
++ __OBJC_LABEL_PROTOCOL_$_WKUIDelegate
++ __OBJC_PROTOCOL_$_ASCLockupViewDelegate
++ __OBJC_PROTOCOL_$_ASCLockupViewDelegate_ProductDetails
++ __OBJC_PROTOCOL_$_WKNavigationDelegate
++ __OBJC_PROTOCOL_$_WKUIDelegate
++ __PROTOCOLS__TtCV11ShazamKitUI13ShazamWebView11Coordinator
++ __PROTOCOLS__TtCV11ShazamKitUIP33_57A0D73B7BDF7FF3A91BAB66BB84975431AppStoreBannerViewRepresentable27PlatformAppStoreCoordinator
++ ___32-[SHListeningLayer moveToState:]_block_invoke
++ ___41-[SHListeningLayer startStoppedAnimation]_block_invoke
++ ___block_descriptor_56_e8_32s40s_e5_v8?0ls32l8s40l8
++ ___isPlatformVersionAtLeast
++ ___swift_allocate_boxed_opaque_existential_0
++ ___swift_allocate_boxed_opaque_existential_1
++ ___swift_allocate_value_buffer
++ ___swift_instantiateGenericMetadata
++ ___swift_memcpy0_1
++ ___swift_memcpy104_8
++ ___swift_memcpy120_8
++ ___swift_memcpy1_1
++ ___swift_memcpy25_8
++ ___swift_memcpy33_8
++ ___swift_memcpy3_1
++ ___swift_memcpy41_8
++ ___swift_memcpy48_8
++ ___swift_memcpy49_8
++ ___swift_memcpy4_4
++ ___swift_memcpy56_8
++ ___swift_memcpy64_8
++ ___swift_memcpy72_8
++ ___swift_memcpy80_8
++ ___swift_memcpy8_8
++ ___swift_memcpy96_8
++ ___swift_memcpy9_8
++ ___swift_project_value_buffer
++ ___unnamed_1
++ ___unnamed_2
++ ___unnamed_3
++ ___unnamed_5
++ __availability_version_check
++ __initializeAvailabilityCheck
++ __isPlatformVersionAtLeast.cold.1
++ __isPlatformVersionAtLeast.cold.2
++ __os_log_impl
++ __swiftEmptySetSingleton
++ __swiftImmortalRefCount
++ __swift_FORCE_LOAD_$_swiftIntents
++ __swift_FORCE_LOAD_$_swiftIntents_$_ShazamKitUI
++ __swift_stdlib_bridgeErrorToNSError
++ __swift_stdlib_malloc_size
++ _associated conformance 11ShazamKitUI0A10ExperienceOSHAASQ
++ _associated conformance 11ShazamKitUI0A14AppStoreBannerV0adeF15BackgroundStyleOyxq__GSHAASQ
++ _associated conformance 11ShazamKitUI0A14AppStoreBannerV0adeF18BackgroundModifier33_676D130147FB3ECD9461848F7B3B03D1LLVyxq__G05SwiftC004ViewH0AA4BodyAhIP_AH0Q0
++ _associated conformance 11ShazamKitUI0A14AppStoreBannerVyxq_G05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI0A15PaletteModifier33_6FF019020AE37C17ED628DE91767A8AELLV05SwiftC004ViewE0AA4BodyAeFP_AE0N0
++ _associated conformance 11ShazamKitUI0A17ToastViewModifierV05SwiftC00eF0AA4BodyAdEP_AD0E0
++ _associated conformance 11ShazamKitUI0A22ExperienceViewModifier33_3F860C3ECD5393F98BE1134EC08226FDLLV05SwiftC00eF0AA4BodyAeFP_AE0E0
++ _associated conformance 11ShazamKitUI0A29AppStoreBannerOverlayModifierV05SwiftC004ViewH0AA4BodyAdEP_AD0J0
++ _associated conformance 11ShazamKitUI0A7WebViewV05SwiftC00E0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI0A7WebViewV05SwiftC019UIViewRepresentableAaD0E0
++ _associated conformance 11ShazamKitUI0A7WebViewV4KindOSHAASQ
++ _associated conformance 11ShazamKitUI11ArtworkViewVyxq_G05SwiftC00E0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI11NoMatchViewV05SwiftC00F0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI12ArtworkStyleOSHAASQ
++ _associated conformance 11ShazamKitUI12OpenURLLabelVyxq_G05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI12TrackSectionVyxq_G05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI13HomeViewStateOyxGSHAASQ
++ _associated conformance 11ShazamKitUI13NoMatchResultOSHAASQ
++ _associated conformance 11ShazamKitUI13OpenURLButtonVyxq_G05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI13RematchBannerVyxG05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI13TextPresenterVyxq_G05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI13TruncatedTextV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI14AppStoreBannerV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI14DesignTimeSongVAA0F8ProtocolAA11ArtworkTypeAaDP_AA0hG0
++ _associated conformance 11ShazamKitUI14DesignTimeSongVSHAASQ
++ _associated conformance 11ShazamKitUI14DesignTimeSongVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 11ShazamKitUI14ITunesCampaignVSHAASQ
++ _associated conformance 11ShazamKitUI14PlaybackStatusOSHAASQ
++ _associated conformance 11ShazamKitUI15DesignTimeAlbumVAA0F8ProtocolAA11ArtworkTypeAaDP_AA0hG0
++ _associated conformance 11ShazamKitUI15DesignTimeAlbumVSHAASQ
++ _associated conformance 11ShazamKitUI15DesignTimeAlbumVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVAA0F8ProtocolAA0F11ActionsTypeAaDP_AA0fhG0
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVAA0F8ProtocolAA0F16AnnouncementTypeAaDP_AA0fhG0
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVAA0F8ProtocolAA12CampaignTypeAaDP_AA0hG0
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVAA0F8ProtocolAA13AnalyticsTypeAaDP_AA0hG0
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVAA0F8ProtocolAA17PreviewUpsellTypeAaDP_AA0hiG0
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVAA0F8ProtocolAA21LibraryControllerTypeAaDP_AA0hI0
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVAA0F8ProtocolAA22PlaybackControllerTypeAaDP_AA0hI0
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVAA0F8ProtocolAA27MusicMetadataControllerTypeAaDP_AA0hiJ0
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVAA0F8ProtocolAA31StreamingServicesControllerTypeAaDP_AA0hijG0
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVAA0F8ProtocolAA5AlbumAaDP_AA0hG0
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVAA0F8ProtocolAA6ArtistAaDP_AA0hG0
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVAA0F8ProtocolAA7ArtworkAaDP_AA0hG0
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVSHAASQ
++ _associated conformance 11ShazamKitUI15DesignTimeTrackVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 11ShazamKitUI15LocationUtilityV5Error33_465B634B3408ADF85D41D126756F466ELLOSHAASQ
++ _associated conformance 11ShazamKitUI15MusicExperienceV6StatusOSHAASQ
++ _associated conformance 11ShazamKitUI15RecognitionViewV0D7Subview33_36A4E50B88DA213E2F850863D344CC97LLOyxq__GSHAASQ
++ _associated conformance 11ShazamKitUI15RecognitionViewVyxq_G05SwiftC00E0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI15RematchedResultO10CodingKeys33_0ACC62D301E450AA29FD4FFFA8AA9303LLOSHAASQ
++ _associated conformance 11ShazamKitUI15RematchedResultO10CodingKeys33_0ACC62D301E450AA29FD4FFFA8AA9303LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 11ShazamKitUI15RematchedResultO10CodingKeys33_0ACC62D301E450AA29FD4FFFA8AA9303LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 11ShazamKitUI15RematchedResultOSHAASQ
++ _associated conformance 11ShazamKitUI15RematchedResultOs12IdentifiableAA2IDsADP_SH
++ _associated conformance 11ShazamKitUI15TrackActionItemOyxGs12IdentifiableAA2IDsAEP_SH
++ _associated conformance 11ShazamKitUI15TrackHeaderViewVyxq_G05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI15TrackUpsellViewV05SwiftC00F0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI16AppStoreCampaignVSHAASQ
++ _associated conformance 11ShazamKitUI16ArtworkCropStyleOSHAASQ
++ _associated conformance 11ShazamKitUI16CachedAsyncImageVyxG05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI16DesignTimeArtistVAA0F8ProtocolAA11ArtworkTypeAaDP_AA0hG0
++ _associated conformance 11ShazamKitUI16DesignTimeArtistVSHAASQ
++ _associated conformance 11ShazamKitUI16DesignTimeArtistVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 11ShazamKitUI16NavigationButtonV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI16NavigationButtonV5StyleOSHAASQ
++ _associated conformance 11ShazamKitUI16RecognitionLabelV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI16RecognitionStateOSHAASQ
++ _associated conformance 11ShazamKitUI16SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV05SwiftC012ViewModifierAA4BodyAeFP_AE0R0
++ _associated conformance 11ShazamKitUI16StreamingServiceVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 11ShazamKitUI16TrackActionToastOSHAASQ
++ _associated conformance 11ShazamKitUI16TrackArtworkViewVyxG05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI16TrackDetailsViewVyxq_G05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI16TrackToolbarViewVyxG05SwiftC00E7ContentAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI17ArtistProfileViewVyxq_q0_G05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI17DesignTimeArtworkVSHAASQ
++ _associated conformance 11ShazamKitUI17PreviewUpsellView33_564DD8EC8C20C27E4930C8D68F6A215FLLV05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI17RecognitionButtonV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI17TrackActionButtonVyxq_G05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI17TrackLocationViewVyxG05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI17TrackMetadataViewVyxG05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI17TrackPlaybackViewVyxG05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI17TrackSectionTitleV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI18ArtistArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV05SwiftC012ViewModifierAA4BodyAeFP_AE0R0
++ _associated conformance 11ShazamKitUI18DesignTimeCampaignVSHAASQ
++ _associated conformance 11ShazamKitUI18DesignTimePlaylistVAA0F8ProtocolAA11ArtworkTypeAaDP_AA0hG0
++ _associated conformance 11ShazamKitUI18DesignTimePlaylistVSHAASQ
++ _associated conformance 11ShazamKitUI18DesignTimePlaylistVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 11ShazamKitUI18DestinationURLItem33_BE2C47A1C92387F9A819DE6DC3DC9254LLVs12IdentifiableAA2IDsAEP_SH
++ _associated conformance 11ShazamKitUI18ListeningViewStyleOSHAASQ
++ _associated conformance 11ShazamKitUI18ObservedScrollViewVyxG05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI18SHArtworkViewErrorOSHAASQ
++ _associated conformance 11ShazamKitUI18SubscriptionStatusOSHAASQ
++ _associated conformance 11ShazamKitUI18TrackActionHandler33_E2DC1EDD1BCE284E4C55EAE389018733LLVyxG05SwiftC012ViewModifierAA4BodyAfGP_AF0O0
++ _associated conformance 11ShazamKitUI18TrackMetadataFieldOSHAASQ
++ _associated conformance 11ShazamKitUI18TrackMetadataFieldOs12IdentifiableAA2IDsADP_SH
++ _associated conformance 11ShazamKitUI19AnimatedArtworkViewVyxG05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI19NoMatchActionButton33_6561A5CBF7DC6BD195431B6114BF7F9DLLV05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI19PlaybackButtonLabelV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI19PlaylistLibraryViewVyxG05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI19ToastViewLabelStyleV05SwiftC00fG0AA4BodyAdEP_AD0E0
++ _associated conformance 11ShazamKitUI19TrackPlaybackButtonVyxG05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI20CircularProgressViewVyxG05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI20LocationAddressLabelV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI20PlaylistLibraryLabelVyxG05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI20RecognitionDateLabelV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI20TrackActionItemsViewVyxG05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI20TrackPaletteModifier33_32E67F6C263E3FE7620F70395A8B28FELLV05SwiftC004ViewF0AA4BodyAeFP_AE0Q0
++ _associated conformance 11ShazamKitUI21AnalyticsActionOriginOSHAASQ
++ _associated conformance 11ShazamKitUI21AnalyticsModuleActionOSHAASQ
++ _associated conformance 11ShazamKitUI21DesignTimeButtonStyleV05SwiftC00fG0AA4BodyAdEP_AD4View
++ _associated conformance 11ShazamKitUI21NanoTrackPlaybackViewVyxG05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI21RecognitionCountLabelV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI21TrackActionButtonViewVyxq_G05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI21TrackAnnouncementViewVyxG05SwiftC00F0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI21TrackMusicButtonsViewVyxG05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI22ArtistProfileTitleViewV05SwiftC00G0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI22ArtworkPlaceholderTypeOSHAASQ
++ _associated conformance 11ShazamKitUI22ArtworkPlaceholderViewV05SwiftC00F0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI22BackgroundArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV05SwiftC012ViewModifierAA4BodyAeFP_AE0R0
++ _associated conformance 11ShazamKitUI22DesignTimeTrackActionsVAA0fG8ProtocolAA0F4TypeAaDP_AA0fH0
++ _associated conformance 11ShazamKitUI22DynamicHeightSheetView33_3D0A66EB200C5583450D12203FEE7C9ELLVyxq_G05SwiftC00G0AA4BodyAfGP_AfG
++ _associated conformance 11ShazamKitUI22MatchResultBannerStyle33_54CCC5E8AABF8E5AB7731DD474B7956BLLV05SwiftC012ViewModifierAA4BodyAeFP_AE0P0
++ _associated conformance 11ShazamKitUI22PlaylistLibrarySectionVyxG05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI22RecognitionButtonStyle33_40E509DF5024AAABD0931DE9899D0D38LLV05SwiftC00eF0AA4BodyAeFP_AE4View
++ _associated conformance 11ShazamKitUI22ToastViewConfigurationOSHAASQ
++ _associated conformance 11ShazamKitUI22TrackActionButtonLabelVyxG05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI22TrackActionButtonStyleVyxG05SwiftC00fG0AA4BodyAeFP_AE4View
++ _associated conformance 11ShazamKitUI22TrackActionItemSectionVyxGs12IdentifiableAA2IDsAEP_SH
++ _associated conformance 11ShazamKitUI22TrackArtistProfileViewVyxG05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI22TrackMetadataFieldViewVyxG05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI22TrackToolbarActionMenuVyxG05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI22TrailingIconLabelStyleV05SwiftC00fG0AA4BodyAdEP_AD4View
++ _associated conformance 11ShazamKitUI23CenterAlignedLabelStyleV05SwiftC00fG0AA4BodyAdEP_AD4View
++ _associated conformance 11ShazamKitUI23DesignTimePreviewUpsellVSHAASQ
++ _associated conformance 11ShazamKitUI23MatchResultBannerHeaderV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI23NanoTrackPlaybackButtonVyxG05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI23StatusBadgedArtworkViewV10ResultTypeOyx_GSHAASQ
++ _associated conformance 11ShazamKitUI23StatusBadgedArtworkViewVyxG05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI23TrackSectionModuleStyleV05SwiftC012ViewModifierAA4BodyAdEP_AD0I0
++ _associated conformance 11ShazamKitUI24AnalyticsRecognitionTypeOSHAASQ
++ _associated conformance 11ShazamKitUI24ArtistProfileArtworkViewVyxG05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI24MatchResultRematchBannerV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI24MatchResultSuccessBannerV8TrackRow33_4E3338193380B9CB65F6EEB959DA15BALLVyx_G05SwiftC04ViewAA4BodyAhIP_AhI
++ _associated conformance 11ShazamKitUI24MatchResultSuccessBannerVyxG05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI24MusicalFeaturesBadgeViewV05SwiftC00G0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI24PlaylistLibraryEmptyViewV05SwiftC00G0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI24PlaylistLibraryErrorViewV05SwiftC00G0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI24RecognitionDateLabelViewVyxq_G05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI24TrackAnnouncementWebViewV05SwiftC00G0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI24TrackLocationArtworkViewVyxG05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI24TrackPlaybackButtonStyleV05SwiftC00fG0AA4BodyAdEP_AD4View
++ _associated conformance 11ShazamKitUI24TrackPlaylistLibraryViewVyxG05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI24TrackRecognitionDateViewV05SwiftC00G0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI25AnimatedArtworkPlayerViewV05SwiftC00G0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI25AnimatedArtworkPlayerViewV05SwiftC019UIViewRepresentableAaD0G0
++ _associated conformance 11ShazamKitUI25CircularProgressViewStyleVyxG05SwiftC00efG0AA4BodyAeFP_AE0F0
++ _associated conformance 11ShazamKitUI25ClassicListeningStyleViewV05SwiftC00G0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI25ClassicListeningStyleViewV05SwiftC019UIViewRepresentableAaD0G0
++ _associated conformance 11ShazamKitUI25MatchResultNotFoundBannerV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI25PreviewUpsellActionButton33_564DD8EC8C20C27E4930C8D68F6A215FLLV05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI25RecognitionBackgroundViewV05SwiftC00F0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI25TextPresenterViewModifierVyxG05SwiftC00fG0AA4BodyAeFP_AE0F0
++ _associated conformance 11ShazamKitUI25TrackRecognitionLabelViewVyxq_q0_G05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI26AnalyticsRecognitionOriginOSHAASQ
++ _associated conformance 11ShazamKitUI26DesignTimeStreamingServiceVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 11ShazamKitUI26DynamicHeightSheetModifierVyxq_G05SwiftC004ViewG0AA4BodyAeFP_AE0I0
++ _associated conformance 11ShazamKitUI26ListeningStyleViewModifier33_11EDDD40B5FC0FC3F974EEACF119EFA3LLV05SwiftC00fG0AA4BodyAeFP_AE0F0
++ _associated conformance 11ShazamKitUI26PlaylistLibraryContentViewVyxq_q0_q1_G05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI26TrackArtworkBackgroundMask33_588A9C1FBB67E7B4AEA815D3C7D54041LLV05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI26TrackArtworkBackgroundView33_588A9C1FBB67E7B4AEA815D3C7D54041LLVyxG05SwiftC00G8ModifierAA4BodyAfGP_AF0G0
++ _associated conformance 11ShazamKitUI26TrackRecognitionCountLabelV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI27DesignTimeTrackAnnouncementVSHAASQ
++ _associated conformance 11ShazamKitUI27DesignTimeTrackAnnouncementVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 11ShazamKitUI27PercentDrivenFrameAnimationV05SwiftC012ViewModifierAA4BodyAdEP_AD0I0
++ _associated conformance 11ShazamKitUI27PlaylistLibraryProgressViewV05SwiftC00G0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI27TrackMetadataFieldValueViewV05SwiftC00H0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI28DesignTimePlaybackControllerCAA0fG0AA0F10StatusTypeAaDP_AA0fH8Protocol
++ _associated conformance 11ShazamKitUI28DesignTimePlaybackControllerCAA0fG0AA9TrackTypeAaDP_AA0H8Protocol
++ _associated conformance 11ShazamKitUI28NanoTrackPlaybackButtonLabelVyxG05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI30TrackPreviewUpsellViewModifierV05SwiftC00gH0AA4BodyAdEP_AD0G0
++ _associated conformance 11ShazamKitUI30TrackPreviewUpsellViewModifierV34CampaignOfferSheetPresentationItem33_035C5616A50B13550EC42A921883DBFCLLVs12IdentifiableAA2IDsAGP_SH
++ _associated conformance 11ShazamKitUI31AppStoreBannerViewRepresentable33_57A0D73B7BDF7FF3A91BAB66BB849754LLV05SwiftC006UIViewH0AaE0G0
++ _associated conformance 11ShazamKitUI31AppStoreBannerViewRepresentable33_57A0D73B7BDF7FF3A91BAB66BB849754LLV05SwiftC00G0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI32DesignTimeMusicLibraryControllerVAA0gH0AA12PlaylistTypeAaDP_AA0I8Protocol
++ _associated conformance 11ShazamKitUI32DesignTimeMusicLibraryControllerVAA0gH0AA8SongTypeAaDP_AA0I8Protocol
++ _associated conformance 11ShazamKitUI32DesignTimeMusicLibraryControllerVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 11ShazamKitUI33DesignTimeMusicMetadataControllerVAA0fgH0AA9TrackTypeAaDP_AA0I8Protocol
++ _associated conformance 11ShazamKitUI37DesignTimeStreamingServicesControllerVAA0fgH8ProtocolAA0F11ServiceTypeAaDP_AA0fjI0
++ _associated conformance 11ShazamKitUI5OfferVSHAASQ
++ _associated conformance 11ShazamKitUI8HomeViewVyxG05SwiftC00E0AA4BodyAeFP_AeF
++ _associated conformance 11ShazamKitUI9ToastViewV05SwiftC00E0AA4BodyAdEP_AdE
++ _associated conformance 11ShazamKitUI9TrackViewVyxG05SwiftC00E0AA4BodyAeFP_AeF
++ _associated conformance So10CGColorRefa14CoreFoundation9_CFObjectSCSH
++ _associated conformance So10CGColorRefaSHSCSQ
++ _associated conformance So11ASCAppStateaSHSCSQ
++ _associated conformance So11ASCAppStateas20_SwiftNewtypeWrapperSCSY
++ _associated conformance So11ASCAppStateas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
++ _associated conformance So19SHMediaItemPropertyaSHSCSQ
++ _associated conformance So19SHMediaItemPropertyas20_SwiftNewtypeWrapperSCSY
++ _associated conformance So19SHMediaItemPropertyas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
++ _associated conformance So30NSAttributedStringDocumentTypeaSHSCSQ
++ _associated conformance So30NSAttributedStringDocumentTypeas20_SwiftNewtypeWrapperSCSY
++ _associated conformance So30NSAttributedStringDocumentTypeas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
++ _associated conformance So42NSAttributedStringDocumentReadingOptionKeyaSHSCSQ
++ _associated conformance So42NSAttributedStringDocumentReadingOptionKeyas20_SwiftNewtypeWrapperSCSY
++ _associated conformance So42NSAttributedStringDocumentReadingOptionKeyas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
++ _compatibilityInitializeAvailabilityCheck
++ _default assoc type ______p 11ShazamKitUI15ArtworkProtocolP
++ _dispatch_once_f
++ _dlsym
++ _fclose
++ _fopen
++ _fread
++ _fseek
++ _ftell
++ _generic environment 11ShazamKitUI13TrackProtocolRzl
++ _generic environment 11ShazamKitUI16PlaylistProtocolRzl
++ _generic environment 7SwiftUI4ViewRzAaBR_r0_l
++ _get_enum_tag_for_layout_string 11ShazamKitUI12LoadingStateO
++ _get_enum_tag_for_layout_string 11ShazamKitUI13RematchBannerV6ActionOyx_GAA13TrackProtocolRzlyxIsegn_Sg
++ _get_enum_tag_for_layout_string 11ShazamKitUI17DesignTimeArtworkVSg
++ _get_enum_tag_for_layout_string 11ShazamKitUI21CachedAsyncImagePhaseO
++ _get_enum_tag_for_layout_string 11ShazamKitUI23SHArtworkViewImagePhaseO
++ _get_enum_tag_for_layout_string 11ShazamKitUI25TrackPaletteArtworkColors_pSg
++ _get_enum_tag_for_layout_string 11ShazamKitUI30LibraryControllerPlaylistStateOyxG
++ _get_enum_tag_for_layout_string 7SwiftUI11EnvironmentV7ContentOy09ShazamKitB00E10ExperienceO_G
++ _get_enum_tag_for_layout_string 7SwiftUI11EnvironmentV7ContentOy09ShazamKitB00E7PaletteC_G
++ _get_enum_tag_for_layout_string 7SwiftUI11EnvironmentV7ContentOy09ShazamKitB018ListeningViewStyleO_G
++ _get_enum_tag_for_layout_string 7SwiftUI11EnvironmentV7ContentOy12CoreGraphics7CGFloatV_G
++ _get_enum_tag_for_layout_string 7SwiftUI11EnvironmentV7ContentOySb_G
++ _get_enum_tag_for_layout_string Ieg_Sg
++ _get_enum_tag_for_layout_string Iegh_Sg
++ _get_enum_tag_for_layout_string SbIegy_Sg
++ _get_enum_tag_for_layout_string So11ASCAppStateaIeghg_Sg
++ _get_enum_tag_for_layout_string xRi_zRi0_zlyxIsegn_Sg
++ _initializeAvailabilityCheck
++ _kCLLocationCoordinate2DInvalid
++ _keypath_get_selector_isReadyForDisplay
++ _malloc_size
++ _memcpy
++ _objc_msgSend$URL
++ _objc_msgSend$URLCache
++ _objc_msgSend$_presentMediaLibraryWithCompletionHandler:
++ _objc_msgSend$_requestWithID:kind:context:productVariantID:
++ _objc_msgSend$address
++ _objc_msgSend$ageRating
++ _objc_msgSend$albumName
++ _objc_msgSend$animateDirectlyToState:
++ _objc_msgSend$appleMusicID
++ _objc_msgSend$appleMusicURL
++ _objc_msgSend$archivedDataWithRootObject:requiringSecureCoding:error:
++ _objc_msgSend$artist
++ _objc_msgSend$artworkURL
++ _objc_msgSend$bundleIdentifier
++ _objc_msgSend$bundleURL
++ _objc_msgSend$cachedResponseForRequest:
++ _objc_msgSend$classic
++ _objc_msgSend$configuration
++ _objc_msgSend$coordinate
++ _objc_msgSend$creationDate
++ _objc_msgSend$currentDevice
++ _objc_msgSend$data
++ _objc_msgSend$defaultCenter
++ _objc_msgSend$defaultSessionConfiguration
++ _objc_msgSend$explicitContent
++ _objc_msgSend$fontDescriptor
++ _objc_msgSend$fontDescriptorWithSymbolicTraits:
++ _objc_msgSend$fontWithDescriptor:size:
++ _objc_msgSend$genres
++ _objc_msgSend$getMapItemsWithCompletionHandler:
++ _objc_msgSend$getRed:green:blue:alpha:
++ _objc_msgSend$heading
++ _objc_msgSend$icon
++ _objc_msgSend$id
++ _objc_msgSend$init
++ _objc_msgSend$initWithCoder:
++ _objc_msgSend$initWithData:
++ _objc_msgSend$initWithData:options:documentAttributes:error:
++ _objc_msgSend$initWithFields:
++ _objc_msgSend$initWithFrame:
++ _objc_msgSend$initWithFrame:configuration:
++ _objc_msgSend$initWithID:kind:metrics:icon:heading:title:subtitle:ageRating:offer:
++ _objc_msgSend$initWithIntroAnimation:
++ _objc_msgSend$initWithIntroAnimation:palette:
++ _objc_msgSend$initWithItems:
++ _objc_msgSend$initWithLatitude:longitude:
++ _objc_msgSend$initWithLocation:
++ _objc_msgSend$initWithLowerBound:upperBound:
++ _objc_msgSend$initWithMetadata:action:
++ _objc_msgSend$initWithPresentationStyle:
++ _objc_msgSend$initWithResponse:data:
++ _objc_msgSend$initWithStringValue:
++ _objc_msgSend$initWithURL:
++ _objc_msgSend$isReadyForDisplay
++ _objc_msgSend$kind
++ _objc_msgSend$layer
++ _objc_msgSend$listeningActiveCirclesColor
++ _objc_msgSend$listeningPassiveBackgroundColor
++ _objc_msgSend$listeningPassiveInnerShadowColor
++ _objc_msgSend$loadRequest:
++ _objc_msgSend$lockup
++ _objc_msgSend$lockupWithOffer:
++ _objc_msgSend$mainBundle
++ _objc_msgSend$matchLocation
++ _objc_msgSend$mediaItemWithProperties:
++ _objc_msgSend$metrics
++ _objc_msgSend$moveToState:
++ _objc_msgSend$offer
++ _objc_msgSend$pause
++ _objc_msgSend$play
++ _objc_msgSend$playerLayerWithPlayer:
++ _objc_msgSend$playerLooperWithPlayer:templateItem:
++ _objc_msgSend$pointSize
++ _objc_msgSend$preferredFontForTextStyle:
++ _objc_msgSend$productNameForBundleIdentifier:
++ _objc_msgSend$quaternarySystemFillColor
++ _objc_msgSend$releaseDate
++ _objc_msgSend$request
++ _objc_msgSend$requiresMediaLibraryAttributionForBundleIdentifier:
++ _objc_msgSend$screen
++ _objc_msgSend$scrollView
++ _objc_msgSend$secondarySystemFillColor
++ _objc_msgSend$sendEvent:withPayload:
++ _objc_msgSend$sessionWithConfiguration:
++ _objc_msgSend$setActive:withOptions:error:
++ _objc_msgSend$setAllowsBackForwardNavigationGestures:
++ _objc_msgSend$setAllowsInlineMediaPlayback:
++ _objc_msgSend$setBass:
++ _objc_msgSend$setBounces:
++ _objc_msgSend$setCategory:mode:options:error:
++ _objc_msgSend$setColorProperty:toColor:
++ _objc_msgSend$setContentInsetAdjustmentBehavior:
++ _objc_msgSend$setDelegate:
++ _objc_msgSend$setListeningActiveCirclesColor:
++ _objc_msgSend$setListeningButtonBackgroundColor:
++ _objc_msgSend$setListeningButtonShazamShapeColor:
++ _objc_msgSend$setListeningButtonTopBorderColor:
++ _objc_msgSend$setListeningPassiveBackgroundColor:
++ _objc_msgSend$setListeningPassiveInnerShadowColor:
++ _objc_msgSend$setLockup:
++ _objc_msgSend$setMediaTypesRequiringUserActionForPlayback:
++ _objc_msgSend$setMuted:
++ _objc_msgSend$setNavigationDelegate:
++ _objc_msgSend$setOpaque:
++ _objc_msgSend$setPreferences:
++ _objc_msgSend$setPreferredForwardBufferDuration:
++ _objc_msgSend$setRequest:
++ _objc_msgSend$setTextInteractionEnabled:
++ _objc_msgSend$setTranslatesAutoresizingMaskIntoConstraints:
++ _objc_msgSend$setTreble:
++ _objc_msgSend$setUIDelegate:
++ _objc_msgSend$setURLCache:
++ _objc_msgSend$setUserContentController:
++ _objc_msgSend$setVideoGravity:
++ _objc_msgSend$sharedInstance
++ _objc_msgSend$sharedURLCache
++ _objc_msgSend$shazamCount
++ _objc_msgSend$shazamID
++ _objc_msgSend$shortAddress
++ _objc_msgSend$startShazamButtonActiveListeningAnimation
++ _objc_msgSend$startShazamButtonPassiveListeningAnimation
++ _objc_msgSend$stopAllAnimations
++ _objc_msgSend$storeCachedResponse:forRequest:
++ _objc_msgSend$subtitle
++ _objc_msgSend$symbolicTraits
++ _objc_msgSend$systemBackgroundColor
++ _objc_msgSend$systemFillColor
++ _objc_msgSend$systemGray2Color
++ _objc_msgSend$systemGray5Color
++ _objc_msgSend$systemGray6Color
++ _objc_msgSend$targetFrame
++ _objc_msgSend$tertiaryLabelColor
++ _objc_msgSend$textMetadataWithTitle:subtitle:
++ _objc_msgSend$title
++ _objc_msgSend$userInterfaceIdiom
++ _objc_msgSend$webURL
++ _objc_msgSend$window
++ _objc_retain_x10
++ _objc_retain_x25
++ _objc_retain_x27
++ _objc_retain_x28
++ _os_log_type_enabled
++ _os_unfair_lock_lock
++ _os_unfair_lock_unlock
++ _pow
++ _rewind
++ _sscanf
++ _swift_allocBox
++ _swift_allocateGenericClassMetadata
++ _swift_arrayDestroy
++ _swift_arrayInitWithCopy
++ _swift_arrayInitWithTakeBackToFront
++ _swift_arrayInitWithTakeFrontToBack
++ _swift_bridgeObjectRelease_n
++ _swift_bridgeObjectRetain_n
++ _swift_checkMetadataState
++ _swift_cvw_allocateGenericValueMetadataWithLayoutString
++ _swift_cvw_initEnumMetadataMultiPayloadWithLayoutString
++ _swift_cvw_initEnumMetadataSinglePayloadWithLayoutString
++ _swift_cvw_instantiateLayoutString
++ _swift_cvw_multiPayloadEnumGeneric_destructiveInjectEnumTag
++ _swift_cvw_multiPayloadEnumGeneric_getEnumTag
++ _swift_cvw_singlePayloadEnumGeneric_destructiveInjectEnumTag
++ _swift_cvw_singlePayloadEnumGeneric_getEnumTag
++ _swift_dynamicCast
++ _swift_errorRetain
++ _swift_getAssociatedConformanceWitness
++ _swift_getAssociatedTypeWitness
++ _swift_getAtKeyPath
++ _swift_getEnumCaseMultiPayload
++ _swift_getFunctionTypeMetadata0
++ _swift_getGenericMetadata
++ _swift_getOpaqueTypeMetadata2
++ _swift_getTupleTypeMetadata
++ _swift_getTupleTypeMetadata2
++ _swift_getTupleTypeMetadata3
++ _swift_initClassMetadata2
++ _swift_release_n
++ _swift_retain_n
++ _swift_slowAlloc
++ _swift_slowDealloc
++ _swift_task_isCurrentExecutor
++ _swift_task_reportUnexpectedExecutor
++ _swift_unknownObjectWeakAssign
++ _swift_unknownObjectWeakDestroy
++ _swift_unknownObjectWeakInit
++ _swift_unknownObjectWeakLoadStrong
++ _swift_weakDestroy
++ _swift_weakInit
++ _swift_weakLoadStrong
++ _swift_willThrowTypedImpl
++ _symbolic $s11ShazamKitUI0A13PaletteColorsP
++ _symbolic $s11ShazamKitUI12SongProtocolP
++ _symbolic $s11ShazamKitUI13AlbumProtocolP
++ _symbolic $s11ShazamKitUI13TrackProtocolP
++ _symbolic $s11ShazamKitUI14ArtistProtocolP
++ _symbolic $s11ShazamKitUI15ArtworkProtocolP
++ _symbolic $s11ShazamKitUI16CampaignProtocolP
++ _symbolic $s11ShazamKitUI16PlaylistProtocolP
++ _symbolic $s11ShazamKitUI17AnalyticsProtocolP
++ _symbolic $s11ShazamKitUI17LibraryControllerP
++ _symbolic $s11ShazamKitUI18PlaybackControllerP
++ _symbolic $s11ShazamKitUI18TrackPaletteColorsP
++ _symbolic $s11ShazamKitUI20TrackActionsProtocolP
++ _symbolic $s11ShazamKitUI21ListeningButtonColorsP
++ _symbolic $s11ShazamKitUI21PreviewUpsellProtocolP
++ _symbolic $s11ShazamKitUI22PlaybackStatusProtocolP
++ _symbolic $s11ShazamKitUI22SubscriptionControllerP
++ _symbolic $s11ShazamKitUI23MusicMetadataControllerP
++ _symbolic $s11ShazamKitUI24StreamingServiceProtocolP
++ _symbolic $s11ShazamKitUI25ListeningBackgroundColorsP
++ _symbolic $s11ShazamKitUI25TrackAnnouncementProtocolP
++ _symbolic $s11ShazamKitUI25TrackPaletteArtworkColorsP
++ _symbolic $s11ShazamKitUI35StreamingServicesControllerProtocolP
++ _symbolic $s7SwiftUI10LabelStyleP
++ _symbolic $s7SwiftUI11ButtonStyleP
++ _symbolic $s7SwiftUI14EnvironmentKeyP
++ _symbolic $s7SwiftUI14ToolbarContentP
++ _symbolic $s7SwiftUI17ProgressViewStyleP
++ _symbolic $ss12IdentifiableP
++ _symbolic 11ArtworkType_____Qz 11ShazamKitUI12SongProtocolP
++ _symbolic 11ArtworkType_____Qz 11ShazamKitUI13AlbumProtocolP
++ _symbolic 11ArtworkType_____Qz 11ShazamKitUI14ArtistProtocolP
++ _symbolic 11ArtworkType_____Qz 11ShazamKitUI16PlaylistProtocolP
++ _symbolic 12CampaignType_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 12CampaignType_____QzSg 11ShazamKitUI13TrackProtocolP
++ _symbolic 12PlaylistType_____Qz 11ShazamKitUI17LibraryControllerP
++ _symbolic 12PlaylistType_____QzIegn_Sg 11ShazamKitUI17LibraryControllerP
++ _symbolic 13AnalyticsType_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 16TrackActionsType_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 16TrackActionsType______0aC0_____QZ 11ShazamKitUI13TrackProtocolP AA0d7ActionsE0P
++ _symbolic 17PreviewUpsellType_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 17PreviewUpsellType_____QzSg 11ShazamKitUI13TrackProtocolP
++ _symbolic 18PlaybackStatusType_____Qz 11ShazamKitUI18PlaybackControllerP
++ _symbolic 20StreamingServiceType_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 20StreamingServiceType_____Qz 11ShazamKitUI35StreamingServicesControllerProtocolP
++ _symbolic 21LibraryControllerType_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 21LibraryControllerType______04SongC0_____QZ 11ShazamKitUI13TrackProtocolP AA17LibraryControllerP
++ _symbolic 21LibraryControllerType______08PlaylistC0_____QZ 11ShazamKitUI13TrackProtocolP AA17LibraryControllerP
++ _symbolic 21TrackAnnouncementType_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 21TrackAnnouncementType______0aC0_____QZ 11ShazamKitUI13TrackProtocolP AA0d12AnnouncementE0P
++ _symbolic 21TrackAnnouncementType______7Artwork_____QZ 11ShazamKitUI13TrackProtocolP AA0d12AnnouncementE0P
++ _symbolic 22PlaybackControllerType_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 22PlaybackControllerType______05TrackC0_____QZ 11ShazamKitUI13TrackProtocolP AA18PlaybackControllerP
++ _symbolic 27MusicMetadataControllerType_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 27MusicMetadataControllerType______05TrackD0_____QZ 11ShazamKitUI13TrackProtocolP AA23MusicMetadataControllerP
++ _symbolic 31StreamingServicesControllerType_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 31StreamingServicesControllerType______0a7ServiceD0_____QZ 11ShazamKitUI13TrackProtocolP AA027StreamingServicesControllerE0P
++ _symbolic 4Song_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 5Album_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 6Artist_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 7Artwork_____Qz 11ShazamKitUI13TrackProtocolP
++ _symbolic 8SongType_____Qz 11ShazamKitUI17LibraryControllerP
++ _symbolic 9TrackType_____Qz 11ShazamKitUI18PlaybackControllerP
++ _symbolic 9TrackType_____Qz 11ShazamKitUI20TrackActionsProtocolP
++ _symbolic 9TrackType_____Qz 11ShazamKitUI23MusicMetadataControllerP
++ _symbolic B0
++ _symbolic B1
++ _symbolic B2
++ _symbolic B3
++ _symbolic Ieg_Sg
++ _symbolic Iegh_
++ _symbolic SNy_____G 7SwiftUI15DynamicTypeSizeO
++ _symbolic SS13campaignToken_SS0A5GroupSSSg6songIDt
++ _symbolic SS4name______Sg4linkt 10Foundation3URLV
++ _symbolic SS_SSt
++ _symbolic SaySSG
++ _symbolic SaySnySdGG
++ _symbolic SaySnySfGG
++ _symbolic SaySo7SHRangeCG
++ _symbolic SaySo9MKMapItemCG
++ _symbolic Say_____G 10Foundation12URLQueryItemV
++ _symbolic Say_____G 11ShazamKitUI15RematchedResultO
++ _symbolic Say_____G 11ShazamKitUI18DesignTimePlaylistV
++ _symbolic Say_____G 11ShazamKitUI18TrackMetadataFieldO
++ _symbolic Say_____G 11ShazamKitUI26DesignTimeStreamingServiceV
++ _symbolic Say_____G 11ShazamKitUI27DesignTimeTrackAnnouncementV
++ _symbolic Say_____G 15_MapKit_SwiftUI0A16InteractionModesV
++ _symbolic Say_____G 7SwiftUI16RedactionReasonsV
++ _symbolic Say_____G 7SwiftUI19AccessibilityTraitsV
++ _symbolic Say_____GSg 11ShazamKitUI18DesignTimePlaylistV
++ _symbolic Say_____yxGG 11ShazamKitUI15TrackActionItemO
++ _symbolic Say_____yxGG 11ShazamKitUI22TrackActionItemSectionV
++ _symbolic SayxG
++ _symbolic Sb20notificationsEnabled_t
++ _symbolic SbIegd_
++ _symbolic SbIeghy_
++ _symbolic SbSg
++ _symbolic Sbyc
++ _symbolic ScCySaySo9MKMapItemCG______pG s5ErrorP
++ _symbolic ScCyyt______pG s5ErrorP
++ _symbolic ScTyyt______pGSg s5ErrorP
++ _symbolic SdIegd_
++ _symbolic SdSg
++ _symbolic Sdyc
++ _symbolic Shy_____G 7Combine14AnyCancellableC
++ _symbolic Si______yxq__Gt 11ShazamKitUI15RecognitionViewV0D7Subview33_36A4E50B88DA213E2F850863D344CC97LLO
++ _symbolic Si_____yxq__G_____y_____y_____yq__Qo______GADyADyADyx_____G_____y_____GGAFGGIegyyr_ 11ShazamKitUI15RecognitionViewV0D7Subview33_36A4E50B88DA213E2F850863D344CC97LLO 05SwiftC019_ConditionalContentV AG08ModifiedQ0V AG0E0PAGE22containerRelativeFrame_9alignment_QrAG4AxisO3SetV_AG9AlignmentV12CoreGraphics7CGFloatVAX_AQtctFQO AG31AccessibilityAttachmentModifierV AG14_PaddingLayoutV AG21_TraitWritingModifierV AG14ZIndexTraitKeyV
++ _symbolic SnySiG
++ _symbolic Sny_____G 10Foundation16AttributedStringV5IndexV
++ _symbolic So10CLLocationCSg
++ _symbolic So10NSURLCacheCSg
++ _symbolic So11SHMediaItemCSg
++ _symbolic So11SHMediaItemC______11signatureIDt 10Foundation4UUIDV
++ _symbolic So12NSURLSessionC
++ _symbolic So13ASCLockupViewC
++ _symbolic So13AVPlayerLayerC
++ _symbolic So13AVQueuePlayerCSg
++ _symbolic So14AVPlayerLooperCSg
++ _symbolic So16ASCOfferMetadataC
++ _symbolic So8AVPlayerC
++ _symbolic So8NSObjectC
++ _symbolic So8NSObjectCSg
++ _symbolic So9WKWebViewC
++ _symbolic So9WKWebViewCSgXw
++ _symbolic _____ 10Foundation15AttributeScopesO
++ _symbolic _____ 10Foundation15AttributeScopesO5UIKitE0D10AttributesV
++ _symbolic _____ 10Foundation15AttributeScopesO5UIKitE0D10AttributesV04FontB0O
++ _symbolic _____ 10Foundation16AttributedStringV
++ _symbolic _____ 10Foundation4DateV
++ _symbolic _____ 10Foundation4UUIDV
++ _symbolic _____ 11ShazamKitUI0A10ExperienceO
++ _symbolic _____ 11ShazamKitUI0A14AppStoreBannerV
++ _symbolic _____ 11ShazamKitUI0A14AppStoreBannerV0adeF15BackgroundStyleO
++ _symbolic _____ 11ShazamKitUI0A14AppStoreBannerV0adeF18BackgroundModifier33_676D130147FB3ECD9461848F7B3B03D1LLV
++ _symbolic _____ 11ShazamKitUI0A15PaletteModifier33_6FF019020AE37C17ED628DE91767A8AELLV
++ _symbolic _____ 11ShazamKitUI0A17ToastViewModifierV
++ _symbolic _____ 11ShazamKitUI0A22ExperienceViewModifier33_3F860C3ECD5393F98BE1134EC08226FDLLV
++ _symbolic _____ 11ShazamKitUI0A29AppStoreBannerOverlayModifierV
++ _symbolic _____ 11ShazamKitUI0A5ToastC
++ _symbolic _____ 11ShazamKitUI0A7PaletteC
++ _symbolic _____ 11ShazamKitUI0A7WebViewV
++ _symbolic _____ 11ShazamKitUI0A7WebViewV11CoordinatorC
++ _symbolic _____ 11ShazamKitUI0A7WebViewV4KindO
++ _symbolic _____ 11ShazamKitUI10ScrollData33_588A9C1FBB67E7B4AEA815D3C7D54041LLV
++ _symbolic _____ 11ShazamKitUI11ArtworkViewV
++ _symbolic _____ 11ShazamKitUI11EmptyColors33_AE1FCB430A3CE51BB47CB8F6FAF5FEADLLV
++ _symbolic _____ 11ShazamKitUI11NoMatchViewV
++ _symbolic _____ 11ShazamKitUI11TrackColors33_9C593E8820A32A78E9AEABFD5E1C17B1LLV
++ _symbolic _____ 11ShazamKitUI12ArtworkStyleO
++ _symbolic _____ 11ShazamKitUI12LoadingStateO
++ _symbolic _____ 11ShazamKitUI12OpenURLLabelV
++ _symbolic _____ 11ShazamKitUI12TrackPaletteC
++ _symbolic _____ 11ShazamKitUI12TrackSectionV
++ _symbolic _____ 11ShazamKitUI13ClassicColors33_FB213785121884FABA024A42A6E35A56LLV
++ _symbolic _____ 11ShazamKitUI13HomeViewStateO
++ _symbolic _____ 11ShazamKitUI13NoMatchResultO
++ _symbolic _____ 11ShazamKitUI13OpenURLButtonV
++ _symbolic _____ 11ShazamKitUI13RematchBannerV
++ _symbolic _____ 11ShazamKitUI13RematchBannerV6ActionO
++ _symbolic _____ 11ShazamKitUI13TextPresenterV
++ _symbolic _____ 11ShazamKitUI13TruncatedTextV
++ _symbolic _____ 11ShazamKitUI14AppStoreBannerV
++ _symbolic _____ 11ShazamKitUI14DesignTimeSongV
++ _symbolic _____ 11ShazamKitUI14ITunesCampaignV
++ _symbolic _____ 11ShazamKitUI14PlaybackStatusO
++ _symbolic _____ 11ShazamKitUI15DesignTimeAlbumV
++ _symbolic _____ 11ShazamKitUI15DesignTimeTrackV
++ _symbolic _____ 11ShazamKitUI15LocationUtilityV
++ _symbolic _____ 11ShazamKitUI15LocationUtilityV5Error33_465B634B3408ADF85D41D126756F466ELLO
++ _symbolic _____ 11ShazamKitUI15MusicExperienceV
++ _symbolic _____ 11ShazamKitUI15MusicExperienceV6StatusO
++ _symbolic _____ 11ShazamKitUI15RecognitionViewV
++ _symbolic _____ 11ShazamKitUI15RecognitionViewV0D7Subview33_36A4E50B88DA213E2F850863D344CC97LLO
++ _symbolic _____ 11ShazamKitUI15RematchedResultO
++ _symbolic _____ 11ShazamKitUI15RematchedResultO10CodingKeys33_0ACC62D301E450AA29FD4FFFA8AA9303LLO
++ _symbolic _____ 11ShazamKitUI15TrackActionItemO
++ _symbolic _____ 11ShazamKitUI15TrackHeaderViewV
++ _symbolic _____ 11ShazamKitUI15TrackUpsellViewV
++ _symbolic _____ 11ShazamKitUI15ViewIdentifiersO
++ _symbolic _____ 11ShazamKitUI16AppStoreCampaignV
++ _symbolic _____ 11ShazamKitUI16ArtworkCropStyleO
++ _symbolic _____ 11ShazamKitUI16CachedAsyncImageV
++ _symbolic _____ 11ShazamKitUI16DesignTimeArtistV
++ _symbolic _____ 11ShazamKitUI16NavigationButtonV
++ _symbolic _____ 11ShazamKitUI16NavigationButtonV5StyleO
++ _symbolic _____ 11ShazamKitUI16RecognitionLabelV
++ _symbolic _____ 11ShazamKitUI16RecognitionStateO
++ _symbolic _____ 11ShazamKitUI16SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____ 11ShazamKitUI16StreamingServiceV
++ _symbolic _____ 11ShazamKitUI16TrackActionToastO
++ _symbolic _____ 11ShazamKitUI16TrackArtworkViewV
++ _symbolic _____ 11ShazamKitUI16TrackDetailsViewV
++ _symbolic _____ 11ShazamKitUI16TrackToolbarViewV
++ _symbolic _____ 11ShazamKitUI16TrackTransitionsV
++ _symbolic _____ 11ShazamKitUI17ArtistProfileViewV
++ _symbolic _____ 11ShazamKitUI17DesignTimeArtworkV
++ _symbolic _____ 11ShazamKitUI17PreviewUpsellView33_564DD8EC8C20C27E4930C8D68F6A215FLLV
++ _symbolic _____ 11ShazamKitUI17RecognitionButtonV
++ _symbolic _____ 11ShazamKitUI17RecognitionLoggerV
++ _symbolic _____ 11ShazamKitUI17SecondPartyColors33_8C6B09A8B792B91251D0BE71E54EE880LLV
++ _symbolic _____ 11ShazamKitUI17TrackActionButtonV
++ _symbolic _____ 11ShazamKitUI17TrackLocationViewV
++ _symbolic _____ 11ShazamKitUI17TrackMetadataViewV
++ _symbolic _____ 11ShazamKitUI17TrackPlaybackViewV
++ _symbolic _____ 11ShazamKitUI17TrackSectionTitleV
++ _symbolic _____ 11ShazamKitUI18ArtistArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____ 11ShazamKitUI18DesignTimeCampaignV
++ _symbolic _____ 11ShazamKitUI18DesignTimeLocationV
++ _symbolic _____ 11ShazamKitUI18DesignTimePlaylistV
++ _symbolic _____ 11ShazamKitUI18DestinationURLItem33_BE2C47A1C92387F9A819DE6DC3DC9254LLV
++ _symbolic _____ 11ShazamKitUI18ListeningViewStyleO
++ _symbolic _____ 11ShazamKitUI18ObservedScrollViewV
++ _symbolic _____ 11ShazamKitUI18SHArtworkViewErrorO
++ _symbolic _____ 11ShazamKitUI18SubscriptionStatusO
++ _symbolic _____ 11ShazamKitUI18TrackActionHandler33_E2DC1EDD1BCE284E4C55EAE389018733LLV
++ _symbolic _____ 11ShazamKitUI18TrackArtworkColors33_9C593E8820A32A78E9AEABFD5E1C17B1LLV
++ _symbolic _____ 11ShazamKitUI18TrackMetadataFieldO
++ _symbolic _____ 11ShazamKitUI19AnimatedArtworkViewV
++ _symbolic _____ 11ShazamKitUI19DesignTimeAnalyticsV
++ _symbolic _____ 11ShazamKitUI19DesignTimeMediaItemC
++ _symbolic _____ 11ShazamKitUI19NoMatchActionButton33_6561A5CBF7DC6BD195431B6114BF7F9DLLV
++ _symbolic _____ 11ShazamKitUI19PlaybackButtonLabelV
++ _symbolic _____ 11ShazamKitUI19PlaylistLibraryViewV
++ _symbolic _____ 11ShazamKitUI19ResourceBundleClass33_4022EA66B9D85EEDBA1E9DA6BF526CC2LLC
++ _symbolic _____ 11ShazamKitUI19ToastViewLabelStyleV
++ _symbolic _____ 11ShazamKitUI19TrackPlaybackButtonV
++ _symbolic _____ 11ShazamKitUI20CircularProgressViewV
++ _symbolic _____ 11ShazamKitUI20LocationAddressLabelV
++ _symbolic _____ 11ShazamKitUI20PlaylistLibraryLabelV
++ _symbolic _____ 11ShazamKitUI20RecognitionDateLabelV
++ _symbolic _____ 11ShazamKitUI20TrackActionItemsViewV
++ _symbolic _____ 11ShazamKitUI20TrackPaletteModifier33_32E67F6C263E3FE7620F70395A8B28FELLV
++ _symbolic _____ 11ShazamKitUI21AnalyticsActionOriginO
++ _symbolic _____ 11ShazamKitUI21AnalyticsModuleActionO
++ _symbolic _____ 11ShazamKitUI21AnimatedArtworkPlayerC
++ _symbolic _____ 11ShazamKitUI21CachedAsyncImagePhaseO
++ _symbolic _____ 11ShazamKitUI21DesignTimeButtonStyleV
++ _symbolic _____ 11ShazamKitUI21NanoTrackPlaybackViewV
++ _symbolic _____ 11ShazamKitUI21RecognitionCountLabelV
++ _symbolic _____ 11ShazamKitUI21TrackActionButtonViewV
++ _symbolic _____ 11ShazamKitUI21TrackAnnouncementViewV
++ _symbolic _____ 11ShazamKitUI21TrackMusicButtonsViewV
++ _symbolic _____ 11ShazamKitUI22ArtistProfileTitleViewV
++ _symbolic _____ 11ShazamKitUI22ArtworkPlaceholderTypeO
++ _symbolic _____ 11ShazamKitUI22ArtworkPlaceholderViewV
++ _symbolic _____ 11ShazamKitUI22BackgroundArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____ 11ShazamKitUI22ClassicListeningButton33_FB213785121884FABA024A42A6E35A56LLV
++ _symbolic _____ 11ShazamKitUI22DesignTimeSongMetadataV
++ _symbolic _____ 11ShazamKitUI22DesignTimeTrackActionsV
++ _symbolic _____ 11ShazamKitUI22DynamicHeightSheetView33_3D0A66EB200C5583450D12203FEE7C9ELLV
++ _symbolic _____ 11ShazamKitUI22MatchResultBannerStyle33_54CCC5E8AABF8E5AB7731DD474B7956BLLV
++ _symbolic _____ 11ShazamKitUI22OpenAnnouncementActionV
++ _symbolic _____ 11ShazamKitUI22PlaylistLibrarySectionV
++ _symbolic _____ 11ShazamKitUI22RecognitionButtonStyle33_40E509DF5024AAABD0931DE9899D0D38LLV
++ _symbolic _____ 11ShazamKitUI22ToastViewConfigurationO
++ _symbolic _____ 11ShazamKitUI22TrackActionButtonLabelV
++ _symbolic _____ 11ShazamKitUI22TrackActionButtonStyleV
++ _symbolic _____ 11ShazamKitUI22TrackActionItemDetailsV
++ _symbolic _____ 11ShazamKitUI22TrackActionItemSectionV
++ _symbolic _____ 11ShazamKitUI22TrackArtistProfileViewV
++ _symbolic _____ 11ShazamKitUI22TrackMetadataFieldViewV
++ _symbolic _____ 11ShazamKitUI22TrackToolbarActionMenuV
++ _symbolic _____ 11ShazamKitUI22TrailingIconLabelStyleV
++ _symbolic _____ 11ShazamKitUI23CenterAlignedLabelStyleV
++ _symbolic _____ 11ShazamKitUI23DesignTimePreviewUpsellV
++ _symbolic _____ 11ShazamKitUI23MatchResultBannerHeaderV
++ _symbolic _____ 11ShazamKitUI23NanoTrackPlaybackButtonV
++ _symbolic _____ 11ShazamKitUI23SHArtworkViewImagePhaseO
++ _symbolic _____ 11ShazamKitUI23StatusBadgedArtworkViewV
++ _symbolic _____ 11ShazamKitUI23StatusBadgedArtworkViewV10ResultTypeO
++ _symbolic _____ 11ShazamKitUI23TrackSectionModuleStyleV
++ _symbolic _____ 11ShazamKitUI24AnalyticsRecognitionTypeO
++ _symbolic _____ 11ShazamKitUI24ArtistProfileArtworkViewV
++ _symbolic _____ 11ShazamKitUI24MatchResultRematchBannerV
++ _symbolic _____ 11ShazamKitUI24MatchResultSuccessBannerV
++ _symbolic _____ 11ShazamKitUI24MatchResultSuccessBannerV8TrackRow33_4E3338193380B9CB65F6EEB959DA15BALLV
++ _symbolic _____ 11ShazamKitUI24MusicalFeaturesBadgeViewV
++ _symbolic _____ 11ShazamKitUI24PlaylistLibraryEmptyViewV
++ _symbolic _____ 11ShazamKitUI24PlaylistLibraryErrorViewV
++ _symbolic _____ 11ShazamKitUI24RecognitionDateLabelViewV
++ _symbolic _____ 11ShazamKitUI24TrackAnnouncementWebViewV
++ _symbolic _____ 11ShazamKitUI24TrackLocationArtworkViewV
++ _symbolic _____ 11ShazamKitUI24TrackPlaybackButtonStyleV
++ _symbolic _____ 11ShazamKitUI24TrackPlaylistLibraryViewV
++ _symbolic _____ 11ShazamKitUI24TrackRecognitionDateViewV
++ _symbolic _____ 11ShazamKitUI25AnimatedArtworkPlayerViewV
++ _symbolic _____ 11ShazamKitUI25CircularProgressViewStyleV
++ _symbolic _____ 11ShazamKitUI25ClassicListeningStyleViewV
++ _symbolic _____ 11ShazamKitUI25ClassicListeningStyleViewV08PlatformeG0C
++ _symbolic _____ 11ShazamKitUI25MatchResultNotFoundBannerV
++ _symbolic _____ 11ShazamKitUI25PreviewUpsellActionButton33_564DD8EC8C20C27E4930C8D68F6A215FLLV
++ _symbolic _____ 11ShazamKitUI25RecognitionBackgroundViewV
++ _symbolic _____ 11ShazamKitUI25RecognitionLabelViewModelC
++ _symbolic _____ 11ShazamKitUI25TextPresenterViewModifierV
++ _symbolic _____ 11ShazamKitUI25TrackRecognitionLabelViewV
++ _symbolic _____ 11ShazamKitUI26AnalyticsRecognitionOriginO
++ _symbolic _____ 11ShazamKitUI26AnimatedArtworkPlayerModelC
++ _symbolic _____ 11ShazamKitUI26ClassicListeningBackground33_FB213785121884FABA024A42A6E35A56LLV
++ _symbolic _____ 11ShazamKitUI26DesignTimeStreamingServiceV
++ _symbolic _____ 11ShazamKitUI26DynamicHeightSheetModifierV
++ _symbolic _____ 11ShazamKitUI26ListeningStyleViewModifier33_11EDDD40B5FC0FC3F974EEACF119EFA3LLV
++ _symbolic _____ 11ShazamKitUI26NanoTrackPlaybackViewModelC
++ _symbolic _____ 11ShazamKitUI26PlaylistLibraryContentViewV
++ _symbolic _____ 11ShazamKitUI26RecognitionDateLabelFormatO
++ _symbolic _____ 11ShazamKitUI26SecondPartyListeningButton33_8C6B09A8B792B91251D0BE71E54EE880LLV
++ _symbolic _____ 11ShazamKitUI26TrackArtworkBackgroundMask33_588A9C1FBB67E7B4AEA815D3C7D54041LLV
++ _symbolic _____ 11ShazamKitUI26TrackArtworkBackgroundView33_588A9C1FBB67E7B4AEA815D3C7D54041LLV
++ _symbolic _____ 11ShazamKitUI26TrackRecognitionCountLabelV
++ _symbolic _____ 11ShazamKitUI27DesignTimeTrackAnnouncementV
++ _symbolic _____ 11ShazamKitUI27PercentDrivenFrameAnimationV
++ _symbolic _____ 11ShazamKitUI27PlaylistLibraryProgressViewV
++ _symbolic _____ 11ShazamKitUI27TrackMetadataFieldValueViewV
++ _symbolic _____ 11ShazamKitUI28DesignTimePlaybackControllerC
++ _symbolic _____ 11ShazamKitUI28NanoTrackPlaybackButtonLabelV
++ _symbolic _____ 11ShazamKitUI30LibraryControllerPlaylistStateO
++ _symbolic _____ 11ShazamKitUI30SecondPartyListeningBackground33_8C6B09A8B792B91251D0BE71E54EE880LLV
++ _symbolic _____ 11ShazamKitUI30TrackPreviewUpsellViewModifierV
++ _symbolic _____ 11ShazamKitUI30TrackPreviewUpsellViewModifierV34CampaignOfferSheetPresentationItem33_035C5616A50B13550EC42A921883DBFCLLV
++ _symbolic _____ 11ShazamKitUI31AppStoreBannerViewRepresentable33_57A0D73B7BDF7FF3A91BAB66BB849754LLV
++ _symbolic _____ 11ShazamKitUI31AppStoreBannerViewRepresentable33_57A0D73B7BDF7FF3A91BAB66BB849754LLV08PlatformdE11CoordinatorC
++ _symbolic _____ 11ShazamKitUI32DesignTimeMusicLibraryControllerV
++ _symbolic _____ 11ShazamKitUI32DesignTimeSubscriptionControllerC
++ _symbolic _____ 11ShazamKitUI32PercentDrivenFrameAnimationProxyV
++ _symbolic _____ 11ShazamKitUI33DesignTimeMusicMetadataControllerV
++ _symbolic _____ 11ShazamKitUI33TrackActionItemOpenInMusicOptionsO
++ _symbolic _____ 11ShazamKitUI37DesignTimeStreamingServicesControllerV
++ _symbolic _____ 11ShazamKitUI5OfferV
++ _symbolic _____ 11ShazamKitUI8HomeViewV
++ _symbolic _____ 11ShazamKitUI9ToastViewV
++ _symbolic _____ 11ShazamKitUI9TrackViewV
++ _symbolic _____ 17_MusicKit_SwiftUI0A17SubscriptionOfferV7OptionsV
++ _symbolic _____ 7SwiftUI10ScenePhaseO
++ _symbolic _____ 7SwiftUI11ColorSchemeO
++ _symbolic _____ 7SwiftUI11ControlSizeO
++ _symbolic _____ 7SwiftUI11TransactionV
++ _symbolic _____ 7SwiftUI13AnyTransitionV
++ _symbolic _____ 7SwiftUI13DismissActionV
++ _symbolic _____ 7SwiftUI13OpenURLActionV
++ _symbolic _____ 7SwiftUI13TextAlignmentO
++ _symbolic _____ 7SwiftUI14LinearGradientV
++ _symbolic _____ 7SwiftUI15DynamicTypeSizeO
++ _symbolic _____ 7SwiftUI15LayoutDirectionO
++ _symbolic _____ 7SwiftUI17ButtonBorderShapeV
++ _symbolic _____ 7SwiftUI17ContentTransitionV
++ _symbolic _____ 7SwiftUI17EnvironmentValuesV09ShazamKitB0E17__Key_shazamToast33_41C8885491D02FB495D8D981CAD22626LLV
++ _symbolic _____ 7SwiftUI17EnvironmentValuesV09ShazamKitB0E18__Key_trackPalette33_3F860C3ECD5393F98BE1134EC08226FDLLV
++ _symbolic _____ 7SwiftUI17EnvironmentValuesV09ShazamKitB0E19__Key_shazamPalette33_3F860C3ECD5393F98BE1134EC08226FDLLV
++ _symbolic _____ 7SwiftUI17EnvironmentValuesV09ShazamKitB0E21__Key_musicExperience33_A456F9BD8BED9750C5E45FBB62AA9A7FLLV
++ _symbolic _____ 7SwiftUI17EnvironmentValuesV09ShazamKitB0E22__Key_shazamExperience33_3F860C3ECD5393F98BE1134EC08226FDLLV
++ _symbolic _____ 7SwiftUI17EnvironmentValuesV09ShazamKitB0E25__Key_openAnnouncementURL33_0B874BCB281F04FDD7D042BF1BFA471ALLV
++ _symbolic _____ 7SwiftUI17EnvironmentValuesV09ShazamKitB0E27__Key_isNowPlayingPresented33_FCA340C696BB671889C2A4639F0E8E9ELLV
++ _symbolic _____ 7SwiftUI17EnvironmentValuesV09ShazamKitB0E30__Key_shazamListeningViewStyle33_3F860C3ECD5393F98BE1134EC08226FDLLV
++ _symbolic _____ 7SwiftUI18LocalizedStringKeyV
++ _symbolic _____ 7SwiftUI19HorizontalAlignmentV
++ _symbolic _____ 7SwiftUI4TextV
++ _symbolic _____ 7SwiftUI4TextV14TruncationModeO
++ _symbolic _____ 7SwiftUI5AngleV
++ _symbolic _____ 7SwiftUI5ImageV
++ _symbolic _____ So11ASCAppStatea
++ _symbolic _____ So16os_unfair_lock_sV
++ _symbolic _____ So19SHMediaItemPropertya
++ _symbolic _____ So22CLLocationCoordinate2DV
++ _symbolic _____ So30NSAttributedStringDocumentTypea
++ _symbolic _____ So42NSAttributedStringDocumentReadingOptionKeya
++ _symbolic _____ So6CGRectV
++ _symbolic _____ So7CGPointV
++ _symbolic _____ s5Int64V
++ _symbolic _____ s6UInt32V
++ _symbolic _____11signatureID_t 10Foundation4UUIDV
++ _symbolic _____15recognitionDate_SSSg18providerIdentifierSo10CLLocationCSg8locationt 10Foundation4DateV
++ _symbolic _____5lower_AA5uppert 7SwiftUI15DynamicTypeSizeO
++ _symbolic _____Iego_ 7SwiftUI4TextV
++ _symbolic _____Iegr_ 11ShazamKitUI22ArtworkPlaceholderViewV
++ _symbolic _____Sg 10Foundation10URLRequestV
++ _symbolic _____Sg 10Foundation12NotificationV
++ _symbolic _____Sg 10Foundation16AttributedStringV
++ _symbolic _____Sg 10Foundation4DateV
++ _symbolic _____Sg 11ShazamKitUI0A5ToastC
++ _symbolic _____Sg 11ShazamKitUI14DesignTimeSongV
++ _symbolic _____Sg 11ShazamKitUI14ITunesCampaignV
++ _symbolic _____Sg 11ShazamKitUI15DesignTimeAlbumV
++ _symbolic _____Sg 11ShazamKitUI15MusicExperienceV6StatusO
++ _symbolic _____Sg 11ShazamKitUI16DesignTimeArtistV
++ _symbolic _____Sg 11ShazamKitUI16TrackActionToastO
++ _symbolic _____Sg 11ShazamKitUI17DesignTimeArtworkV
++ _symbolic _____Sg 11ShazamKitUI18DesignTimeCampaignV
++ _symbolic _____Sg 11ShazamKitUI18DestinationURLItem33_BE2C47A1C92387F9A819DE6DC3DC9254LLV
++ _symbolic _____Sg 11ShazamKitUI18SubscriptionStatusO
++ _symbolic _____Sg 11ShazamKitUI18TrackMetadataFieldO
++ _symbolic _____Sg 11ShazamKitUI22ToastViewConfigurationO
++ _symbolic _____Sg 11ShazamKitUI23DesignTimePreviewUpsellV
++ _symbolic _____Sg 11ShazamKitUI26TrackRecognitionCountLabelV
++ _symbolic _____Sg 11ShazamKitUI30TrackPreviewUpsellViewModifierV34CampaignOfferSheetPresentationItem33_035C5616A50B13550EC42A921883DBFCLLV
++ _symbolic _____Sg 11ShazamKitUI5OfferV
++ _symbolic _____Sg 12CoreGraphics7CGFloatV
++ _symbolic _____Sg 15_MapKit_SwiftUI0A12CameraBoundsV
++ _symbolic _____Sg 17_MusicKit_SwiftUI0A17SubscriptionOfferV7OptionsV
++ _symbolic _____Sg 7SwiftUI10ButtonRoleV
++ _symbolic _____Sg 7SwiftUI13AnyShapeStyleV
++ _symbolic _____Sg 7SwiftUI18LocalizedStringKeyV
++ _symbolic _____Sg 7SwiftUI19SymbolRenderingModeV
++ _symbolic _____Sg 7SwiftUI22UserInterfaceSizeClassO
++ _symbolic _____Sg 7SwiftUI4TextV
++ _symbolic _____Sg 7SwiftUI4TextV4CaseO
++ _symbolic _____Sg 7SwiftUI5ImageV
++ _symbolic _____Sg 7SwiftUI7DividerV
++ _symbolic _____Sg 8MusicKit7ArtworkV
++ _symbolic _____Sg So10CGColorRefa
++ _symbolic _____Sg So17OS_dispatch_queueC8DispatchE16SchedulerOptionsV
++ _symbolic _____Sg So6CGRectV
++ _symbolic _____Sg So6CGSizeV
++ _symbolic _____Sg s5Int64V
++ _symbolic _____SgXw 11ShazamKitUI21AnimatedArtworkPlayerC
++ _symbolic _____Sg_ABt 10Foundation3URLV
++ _symbolic _____Sg_ABt 10Foundation4DateV
++ _symbolic _____Sg_ABt 11ShazamKitUI14DesignTimeSongV
++ _symbolic _____Sg_ABt 11ShazamKitUI17DesignTimeArtworkV
++ _symbolic _____Sg_ABt 11ShazamKitUI18DesignTimeCampaignV
++ _symbolic _____Sg_ABt 11ShazamKitUI18TrackMetadataFieldO
++ _symbolic _____Sg_ABt 11ShazamKitUI5OfferV
++ _symbolic _____Sg_ABt 17_MusicKit_SwiftUI0A17SubscriptionOfferV7OptionsV
++ _symbolic _____Sg_ABt 7SwiftUI22UserInterfaceSizeClassO
++ _symbolic ______AAt 11ShazamKitUI18TrackMetadataFieldO
++ _symbolic ______AAt 11ShazamKitUI33TrackActionItemOpenInMusicOptionsO
++ _symbolic ______AAt So19SHMediaItemPropertya
++ _symbolic __________Iegnr_ 11ShazamKitUI20RecognitionDateLabelV 05SwiftC04TextV
++ _symbolic ________________y_____Gtc 11ShazamKitUI11NoMatchViewV AA0dE6ResultO 05SwiftC07BindingV AA16RecognitionStateO
++ _symbolic ________________y__________Gt 11ShazamKitUI23MatchResultBannerHeaderV 05SwiftC07DividerV AD15ModifiedContentV AD4TextV AD31AccessibilityAttachmentModifierV
++ _symbolic ___________t 11ShazamKitUI23MatchResultBannerHeaderV 05SwiftC07DividerV
++ _symbolic ___________t 7SwiftUI23LabelStyleConfigurationV4IconV AC5TitleV
++ _symbolic ___________t 7SwiftUI23LabelStyleConfigurationV5TitleV AC4IconV
++ _symbolic ___________yAByABy_____yABy_____y_____y__________G______Qo______y_____GGSgG_____G_____G_____yAByAByABy_____y__________G_____y_____GG_____G_____GGGt 7SwiftUI6SpacerV AA15ModifiedContentV AA6ZStackV AA4ViewPAAE10labelStyleyQrqd__AA05LabelI0Rd__lFQO AA0J0V AA4TextV AA5ImageV 09ShazamKitB005ToastgjI0V AA21_TraitWritingModifierV AA010TransitionP3KeyV AA14_PaddingLayoutV AA010_FlexFrameV0V AA011_BackgroundR0V AA06_ShapeG0V AA017ContainerRelativeZ0V AA8MaterialV AA11_MaskEffectV AA14LinearGradientV AA024_SafeAreaRegionsIgnoringV0V AA14_OpacityEffectV
++ _symbolic ___________yABy_____yABy_____y_____G_____G______Qo______y_____SgGG_____Gt 7SwiftUI7DividerV AA15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonH0Rd__lFQO AA0J0V AA4TextV AA14_PaddingLayoutV AA010BorderlessjH0V AA30_EnvironmentKeyWritingModifierV AA08AnyShapeH0V AA023AccessibilityAttachmentR0V
++ _symbolic ___________y_____yACy__________y_____SgGG_____y_____GGGt 7SwiftUI4TextV AA22PlaceholderContentViewV AA08ModifiedE0V 09ShazamKitB021RecognitionCountLabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA016_ForegroundStyleP0V AA017HierarchicalShapeS0V
++ _symbolic ______p 11ShazamKitUI0A13PaletteColorsP
++ _symbolic ______p 11ShazamKitUI18TrackPaletteColorsP
++ _symbolic ______p 11ShazamKitUI21ListeningButtonColorsP
++ _symbolic ______p 11ShazamKitUI21PreviewUpsellProtocolP
++ _symbolic ______p 11ShazamKitUI25ListeningBackgroundColorsP
++ _symbolic ______pSg 11ShazamKitUI21PreviewUpsellProtocolP
++ _symbolic ______pSg 11ShazamKitUI25TrackPaletteArtworkColorsP
++ _symbolic ______ypt So19SHMediaItemPropertya
++ _symbolic ______ypt So42NSAttributedStringDocumentReadingOptionKeya
++ _symbolic _____m 10Foundation15AttributeScopesO5UIKitE0D10AttributesV
++ _symbolic _____q_Iegnr_ 11ShazamKitUI20RecognitionDateLabelV
++ _symbolic _____q_Iegnr_ 11ShazamKitUI22ArtistProfileTitleViewV
++ _symbolic _____qd__Ieggr_ 7SwiftUI5ImageV
++ _symbolic _____y21LibraryControllerType_____QzSgG 7SwiftUI5StateV 09ShazamKitB013TrackProtocolP
++ _symbolic _____yAAyAAyAAyAAyAAyAAyAAyAAyAAy_____yAAyAAy__________y_____SgGGACySiSgGG_SNy_____GQo______GANG_____G_____y_____GG_____yATGG_____y_____GG_____yA_GG_____G_____ySbGGA8_G 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AH AA14_PaddingLayoutV AA010_FlexFrameU0V AA011_ForegroundlR0V AA5ColorV AA011_BackgroundlR0V AA01_d9ShapeKindR0V AA7CapsuleV AA11_ClipEffectV AA14_OpacityEffectV AA010_AnimationR0V
++ _symbolic _____yAAyAAyAAyAAyAAyAAyAAyAAy_____yAAyAAy__________y_____SgGGACySiSgGG_SNy_____GQo______GANG_____G_____y_____GG_____yATGG_____y_____GG_____yA_GG_____G_____ySbGG 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AH AA14_PaddingLayoutV AA010_FlexFrameU0V AA011_ForegroundlR0V AA5ColorV AA011_BackgroundlR0V AA01_d9ShapeKindR0V AA7CapsuleV AA11_ClipEffectV AA14_OpacityEffectV AA010_AnimationR0V
++ _symbolic _____yAAyAAyAAyAAyAAyAAyAAy_____yAAyAAyAAyAAy__________y_____SgGGACy_____SgGG_____G_____yAAy_____y__________y_____GG_____y_____GGSgGG_SNy_____GQo______yARGG_____yARGG_____y_____GG_____yA10_GG_____G_____ySbGGA19_GA19_G 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA08AnyShapeL0V AA14_PaddingLayoutV AA08_OverlayR0V AA08TimelineE0V AA09AnimationY8ScheduleV 09ShazamKitB0016CircularProgressE0V AA5ColorV AA06_TraitqR0V AA015TransitionTraitP0V AH AA011_ForegroundlR0V AA011_BackgroundlR0V AA01_duR0V AA6CircleV AA11_ClipEffectV AA14_OpacityEffectV AA01_zR0V
++ _symbolic _____yAAyAAyAAyAAyAAyAAyAAy_____yAAyAAy__________y_____SgGGACySiSgGG_SNy_____GQo______GANG_____G_____y_____GG_____yATGG_____y_____GG_____yA_GG_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AH AA14_PaddingLayoutV AA010_FlexFrameU0V AA011_ForegroundlR0V AA5ColorV AA011_BackgroundlR0V AA01_d9ShapeKindR0V AA7CapsuleV AA11_ClipEffectV AA14_OpacityEffectV
++ _symbolic _____yAAyAAyAAyAAyAAyAAy_____yAAyAAyAAyAAy__________y_____SgGGACy_____SgGG_____G_____yAAy_____y__________y_____GG_____y_____GGSgGG_SNy_____GQo______yARGG_____yARGG_____y_____GG_____yA10_GG_____G_____ySbGGA19_G 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA08AnyShapeL0V AA14_PaddingLayoutV AA08_OverlayR0V AA08TimelineE0V AA09AnimationY8ScheduleV 09ShazamKitB0016CircularProgressE0V AA5ColorV AA06_TraitqR0V AA015TransitionTraitP0V AH AA011_ForegroundlR0V AA011_BackgroundlR0V AA01_duR0V AA6CircleV AA11_ClipEffectV AA14_OpacityEffectV AA01_zR0V
++ _symbolic _____yAAyAAyAAyAAyAAyAAy_____yAAyAAy__________y_____SgGGACySiSgGG_SNy_____GQo______GANG_____G_____y_____GG_____yATGG_____y_____GG_____yA_GG 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AH AA14_PaddingLayoutV AA010_FlexFrameU0V AA011_ForegroundlR0V AA5ColorV AA011_BackgroundlR0V AA01_d9ShapeKindR0V AA7CapsuleV AA11_ClipEffectV
++ _symbolic _____yAAyAAyAAyAAyAAy__________y_____SgGG_____yADGG_____G_____G_____y_____y_____ADGGG_____G 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA011_ForegroundfL0V AA12_FrameLayoutV AA08_PaddingP0V AA011_BackgroundL0V AA10_ShapeViewV AA6CircleV AA14_OpacityEffectV
++ _symbolic _____yAAyAAyAAyAAyAAy_____yAAyAAyAAyAAy__________y_____SgGGACy_____SgGG_____G_____yAAy_____y__________y_____GG_____y_____GGSgGG_SNy_____GQo______yARGG_____yARGG_____y_____GG_____yA10_GG_____G_____ySbGG 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA08AnyShapeL0V AA14_PaddingLayoutV AA08_OverlayR0V AA08TimelineE0V AA09AnimationY8ScheduleV 09ShazamKitB0016CircularProgressE0V AA5ColorV AA06_TraitqR0V AA015TransitionTraitP0V AH AA011_ForegroundlR0V AA011_BackgroundlR0V AA01_duR0V AA6CircleV AA11_ClipEffectV AA14_OpacityEffectV AA01_zR0V
++ _symbolic _____yAAyAAyAAyAAyAAy_____yAAyAAy__________y_____SgGGACySiSgGG_SNy_____GQo______GANG_____G_____y_____GG_____yATGG_____y_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AH AA14_PaddingLayoutV AA010_FlexFrameU0V AA011_ForegroundlR0V AA5ColorV AA011_BackgroundlR0V AA01_d9ShapeKindR0V AA7CapsuleV
++ _symbolic _____yAAyAAyAAyAAy__________ySiSgGG_____y_____GG_____G_____G_____yAH_____GG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA016_ForegroundStyleI0V AA5ColorV AA14_PaddingLayoutV AA010_FlexFrameN0V AA026_InsettableBackgroundShapeI0V AA7CapsuleV
++ _symbolic _____yAAyAAyAAyAAy__________y_____SgGG_____yADGG_____G_____G_____y_____y_____ADGGG 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA011_ForegroundfL0V AA12_FrameLayoutV AA08_PaddingP0V AA011_BackgroundL0V AA10_ShapeViewV AA6CircleV
++ _symbolic _____yAAyAAyAAyAAy_____yAAyAAyAAyAAy__________y_____SgGGACy_____SgGG_____G_____yAAy_____y__________y_____GG_____y_____GGSgGG_SNy_____GQo______yARGG_____yARGG_____y_____GG_____yA10_GG_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA08AnyShapeL0V AA14_PaddingLayoutV AA08_OverlayR0V AA08TimelineE0V AA09AnimationY8ScheduleV 09ShazamKitB0016CircularProgressE0V AA5ColorV AA06_TraitqR0V AA015TransitionTraitP0V AH AA011_ForegroundlR0V AA011_BackgroundlR0V AA01_duR0V AA6CircleV AA11_ClipEffectV AA14_OpacityEffectV
++ _symbolic _____yAAyAAyAAyAAy_____yAAyAAy__________y_____SgGGACySiSgGG_SNy_____GQo______GANG_____G_____y_____GG_____yATGG 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AH AA14_PaddingLayoutV AA010_FlexFrameU0V AA011_ForegroundlR0V AA5ColorV AA011_BackgroundlR0V
++ _symbolic _____yAAyAAyAAyAAy_____y_____ACG_____G_____y_____GG_____G_____G_____ySbGG 7SwiftUI15ModifiedContentV AA12ProgressViewV AA05EmptyF0V AA16_FixedSizeLayoutV AA30_EnvironmentKeyWritingModifierV AA07ControlI0O AA14_OpacityEffectV AA06_ScaleQ0V AA010_AnimationN0V
++ _symbolic _____yAAyAAyAAyAAy_____y_____G_____G_____G_____G_____y_____GG_____y_____GG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB022BackgroundArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AA12_ScaleEffectV AA011_SaturationW0V AA05_BlurW0V AA01_ikF0V AA8MaterialV AA08_OverlayF0V AA5ColorV
++ _symbolic _____yAAyAAyAAyAAyx_____y_____GG_____y_____y_______________GGG_____yAAy_____AFyAAyAAyAAyAAy__________G_____G_____GAUGGGGGAQGAFyAAyAAyAAyAAy_____y_____yAAy__________G_Qo__Qo_AQG_____yAIGGAUGAUGGG 7SwiftUI15ModifiedContentV AA11_ClipEffectV AA16RoundedRectangleV AA16_OverlayModifierV AA15StrokeShapeViewV AG6_InsetV AA5ColorV AA05EmptyM0V AA014_MaskAlignmentF0V AA0H0V AA6CircleV AA12_FrameLayoutV AA010_BlendModeF0V AA01_r7WritingJ0V AA0M0PAAE10fontWeightyQrAA4FontV0Z0VSgFQO A3_AAE13symbolVariantyQrAA14SymbolVariantsVFQO AA5ImageV AA012_AspectRatioU0V AA016_ForegroundStyleJ0V
++ _symbolic _____yAAyAAyAAy__________G_____G_____GAGG 7SwiftUI15ModifiedContentV AA6CircleV AA12_FrameLayoutV AA16_BlendModeEffectV AA25_AlignmentWritingModifierV
++ _symbolic _____yAAyAAyAAy__________G_____G_____y_____y__________GGG_____G 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA08_PaddingH0V AA19_BackgroundModifierV AA10_ShapeViewV AA6CircleV AA012HierarchicalL5StyleV AA06_FrameH0V
++ _symbolic _____yAAyAAyAAy__________G_____G_____y_____y__________GGG_____GSg 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA08_PaddingH0V AA19_BackgroundModifierV AA10_ShapeViewV AA6CircleV AA012HierarchicalL5StyleV AA06_FrameH0V
++ _symbolic _____yAAyAAyAAy__________G_____G_____y_____y__________GGG_____GSg_AAyAAy__________G_____y_____GGAAyAqVGSgt 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA08_PaddingH0V AA19_BackgroundModifierV AA10_ShapeViewV AA6CircleV AA012HierarchicalL5StyleV AA06_FrameH0V AA4TextV AA023AccessibilityAttachmentK0V AA022_EnvironmentKeyWritingK0V AA0R9AlignmentO
++ _symbolic _____yAAyAAyAAy__________G_____y_____GGAEySiSgGG_____G 7SwiftUI15ModifiedContentV AA4TextV AA14_OpacityEffectV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO AA023AccessibilityAttachmentK0V
++ _symbolic _____yAAyAAyAAy__________G_____y_____GG_____G_____G 7SwiftUI15ModifiedContentV AA4TextV AA16_FlexFrameLayoutV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO AA08_PaddingH0V AA08SafeAreanL0V
++ _symbolic _____yAAyAAyAAy__________ySiSgGGACy_____GGACy_____SgGG_____y_____GG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO AA4FontV AA016_ForegroundStyleI0V AA5ColorV
++ _symbolic _____yAAyAAyAAy__________ySiSgGG_____y_____GG_____G_____G 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA016_ForegroundStyleI0V AA5ColorV AA14_PaddingLayoutV AA010_FlexFrameN0V
++ _symbolic _____yAAyAAyAAy__________y_____GG_____G_____GACySiSgGG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO AA14_PaddingLayoutV AA023AccessibilityAttachmentI0V
++ _symbolic _____yAAyAAyAAy__________y_____SgGGACy_____SgGG_____G_____yAAy_____y__________y_____GG_____y_____GGSgGG 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA08AnyShapeF0V AA14_PaddingLayoutV AA08_OverlayL0V AA12TimelineViewV AA09AnimationS8ScheduleV 09ShazamKitB0016CircularProgressT0V AA5ColorV AA06_TraitkL0V AA015TransitionTraitJ0V
++ _symbolic _____yAAyAAyAAy__________y_____SgGG_____yADGG_____G_____G 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA011_ForegroundfL0V AA12_FrameLayoutV AA08_PaddingP0V
++ _symbolic _____yAAyAAyAAy_____yAAyAAyAAyAAy__________y_____SgGGACy_____SgGG_____G_____yAAy_____y__________y_____GG_____y_____GGSgGG_SNy_____GQo______yARGG_____yARGG_____y_____GG_____yA10_GG 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA08AnyShapeL0V AA14_PaddingLayoutV AA08_OverlayR0V AA08TimelineE0V AA09AnimationY8ScheduleV 09ShazamKitB0016CircularProgressE0V AA5ColorV AA06_TraitqR0V AA015TransitionTraitP0V AH AA011_ForegroundlR0V AA011_BackgroundlR0V AA01_duR0V AA6CircleV AA11_ClipEffectV
++ _symbolic _____yAAyAAyAAy_____yAAyAAy__________y_____SgGGACySiSgGG_SNy_____GQo______GANG_____G_____y_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AH AA14_PaddingLayoutV AA010_FlexFrameU0V AA011_ForegroundlR0V AA5ColorV
++ _symbolic _____yAAyAAyAAy_____y_____ACG_____G_____y_____GG_____G_____G 7SwiftUI15ModifiedContentV AA12ProgressViewV AA05EmptyF0V AA16_FixedSizeLayoutV AA30_EnvironmentKeyWritingModifierV AA07ControlI0O AA14_OpacityEffectV AA06_ScaleQ0V
++ _symbolic _____yAAyAAyAAy_____y_____G_____G_____G_____G_____y_____GG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB022BackgroundArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AA12_ScaleEffectV AA011_SaturationW0V AA05_BlurW0V AA01_ikF0V AA8MaterialV
++ _symbolic _____yAAyAAyAAy_____y_____G_____y_____GG_____y_____yAF__________GGG_____GAPG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AA11_ClipEffectV AA16RoundedRectangleV AA08_OverlayF0V AA011StrokeShapeE0V AA5ColorV AA05EmptyE0V AA07_ShadowW0V
++ _symbolic _____yAAyAAyAAy_____y_____yAAyAAy__________y_____SgGG_____G_AAyAAyAAy_____AHGAEySiSgGGAEySbGGtGG_____G_____G_____y__________GG_____G 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA23LabelStyleConfigurationV4IconV AA30_EnvironmentKeyWritingModifierV AA4FontV AA12_FrameLayoutV AI5TitleV AA08_PaddingR0V AA05_FlexqR0V AA026_InsettableBackgroundShapeO0V AA8MaterialV AA16RoundedRectangleV AA13_ShadowEffectV
++ _symbolic _____yAAyAAyAAy_____y_____yAAy__________G_Qo__Qo______G_____y_____GG_____GAMG 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AeAE13symbolVariantyQrAA14SymbolVariantsVFQO AA5ImageV AA18_AspectRatioLayoutV AA06_FrameP0V AA24_ForegroundStyleModifierV AA5ColorV AA017_AlignmentWritingT0V
++ _symbolic _____yAAyAAyAAy_____y_____y__________GG_____G_____yAAy_____yxGAHGGG_____G_____y_____GG 7SwiftUI15ModifiedContentV 08_MapKit_aB00E0V AD0eD4ViewV s5NeverO AD05EmptyeD0V AA31AccessibilityAttachmentModifierV AA08_OverlayL0V 06ShazamfB0020TrackLocationArtworkG0V AA12_FrameLayoutV AA11_ClipEffectV AA16RoundedRectangleV
++ _symbolic _____yAAyAAyAAy_____y_____y_____y_____G_AAy__________ySiSgGGtGG_____G_____GAPG_____G 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV 09ShazamKitB0019StatusBadgedArtworkG0V AH0l11PlaceholderG0V AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FlexFrameLayoutV AA08_PaddingU0V AH22MatchResultBannerStyle33_54CCC5E8AABF8E5AB7731DD474B7956BLLV
++ _symbolic _____yAAyAAy__________G_____G_____G 7SwiftUI15ModifiedContentV AA6CircleV AA12_FrameLayoutV AA16_BlendModeEffectV AA25_AlignmentWritingModifierV
++ _symbolic _____yAAyAAy__________G_____G_____ySbGG 7SwiftUI15ModifiedContentV AA5ImageV AA14_OpacityEffectV AA06_ScaleG0V AA18_AnimationModifierV
++ _symbolic _____yAAyAAy__________G_____G_____y_____GG 7SwiftUI15ModifiedContentV AA4TextV AA14_PaddingLayoutV AA31AccessibilityAttachmentModifierV AA013_TraitWritingJ0V AA010TransitionK3KeyV
++ _symbolic _____yAAyAAy__________G_____G_____y_____GGSg 7SwiftUI15ModifiedContentV AA4TextV AA14_PaddingLayoutV AA31AccessibilityAttachmentModifierV AA013_TraitWritingJ0V AA010TransitionK3KeyV
++ _symbolic _____yAAyAAy__________G_____G_____y_____y__________GGG 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA08_PaddingH0V AA19_BackgroundModifierV AA10_ShapeViewV AA6CircleV AA012HierarchicalL5StyleV
++ _symbolic _____yAAyAAy__________G_____y_____GGAEySiSgGG 7SwiftUI15ModifiedContentV AA4TextV AA14_OpacityEffectV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO
++ _symbolic _____yAAyAAy__________G_____y_____GG_____G 7SwiftUI15ModifiedContentV AA4TextV AA16_FlexFrameLayoutV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO AA08_PaddingH0V
++ _symbolic _____yAAyAAy__________G_____y_____SgGG_____G 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA06_FrameH0V
++ _symbolic _____yAAyAAy__________yAAyAAyAAy__________G_____yABSgGG_____GSgGG_____y_____AQSQ12CoreGraphicsyHCg_GG_____G 7SwiftUI15ModifiedContentV AA5ColorV AA16_OverlayModifierV AA5ImageV AA18_AspectRatioLayoutV AA022_EnvironmentKeyWritingG0V AA06_FrameK0V AA015_GeometryActionG0V So6CGSizeV AA023AccessibilityAttachmentG0V
++ _symbolic _____yAAyAAy__________ySSGG_____y_____SgGG_____y_____GG 7SwiftUI15ModifiedContentV AA4TextV AA22_MatchedGeometryEffectV AA30_EnvironmentKeyWritingModifierV AA4FontV AA016_ForegroundStyleL0V AA5ColorV
++ _symbolic _____yAAyAAy__________ySiSgGGACy_____GGACy_____SgGG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO AA4FontV
++ _symbolic _____yAAyAAy__________ySiSgGG_____G_____G 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FixedSizeLayoutV AA023AccessibilityAttachmentI0V
++ _symbolic _____yAAyAAy__________ySiSgGG_____G_____G_AAyAbIGSgt 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FixedSizeLayoutV AA023AccessibilityAttachmentI0V
++ _symbolic _____yAAyAAy__________ySiSgGG_____y_____GG_____G 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA016_ForegroundStyleI0V AA5ColorV AA14_PaddingLayoutV
++ _symbolic _____yAAyAAy__________y_____GG_____G_____G 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO AA14_PaddingLayoutV AA023AccessibilityAttachmentI0V
++ _symbolic _____yAAyAAy__________y_____GG_____G_____y_____GG 7SwiftUI15ModifiedContentV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA023_IndefiniteSymbolEffectH0V AA022_EnvironmentKeyWritingH0V AA0D10TransitionV
++ _symbolic _____yAAyAAy__________y_____GG_____y_____SgGG_____G 7SwiftUI15ModifiedContentV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA022_EnvironmentKeyWritingH0V AA4FontV AA023AccessibilityAttachmentH0V
++ _symbolic _____yAAyAAy__________y_____GG_____y_____SgGG_____G_AAyAAy__________GALGAAy_____y_____yAAyAAyAbJGALGG______Qo_ACy_____GGSgt 7SwiftUI15ModifiedContentV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA022_EnvironmentKeyWritingH0V AA4FontV AA023AccessibilityAttachmentH0V AA4TextV AA16_FlexFrameLayoutV AA4ViewPAAE06buttonG0yQrqd__AA015PrimitiveButtonG0Rd__lFQO AA0W0V AA010BorderlesswG0V AA017HierarchicalShapeG0V
++ _symbolic _____yAAyAAy__________y_____SgGGACySiSgGGACySbGG 7SwiftUI15ModifiedContentV AA23LabelStyleConfigurationV5TitleV AA30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____yAAyAAy__________y_____SgGGACySiSgGGACy_____GG 7SwiftUI15ModifiedContentV 09ShazamKitB020RecognitionDateLabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA4TextV14TruncationModeO
++ _symbolic _____yAAyAAy__________y_____SgGGACy_____SgGG_____G 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA08AnyShapeF0V AA14_PaddingLayoutV
++ _symbolic _____yAAyAAy__________y_____SgGGACy_____SgGG_____G 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA4FontV AA023AccessibilityAttachmentI0V
++ _symbolic _____yAAyAAy__________y_____SgGGACy_____SgGG_____GSg 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA4FontV AA023AccessibilityAttachmentI0V
++ _symbolic _____yAAyAAy__________y_____SgGGACy_____SgGG_____y_____GG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AE4CaseO AA4FontV AA016_ForegroundStyleI0V AA5ColorV
++ _symbolic _____yAAyAAy__________y_____SgGGACy_____SgGG_____y_____GGSg 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AE4CaseO AA4FontV AA016_ForegroundStyleI0V AA5ColorV
++ _symbolic _____yAAyAAy__________y_____SgGG_____yADGG_____G 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA011_ForegroundfL0V AA12_FrameLayoutV
++ _symbolic _____yAAyAAy__________y_____SgGG_____y_____GGACy_____GG 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA016_ForegroundStyleI0V AA5ColorV AA13TextAlignmentO
++ _symbolic _____yAAyAAy__________y_____SgGG_____y_____GGACy_____GGSg 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA016_ForegroundStyleI0V AA5ColorV AA13TextAlignmentO
++ _symbolic _____yAAyAAy_____yAAyAAyAAyAAy__________y_____SgGGACy_____SgGG_____G_____yAAy_____y__________y_____GG_____y_____GGSgGG_SNy_____GQo______yARGG_____yARGG_____y_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA08AnyShapeL0V AA14_PaddingLayoutV AA08_OverlayR0V AA08TimelineE0V AA09AnimationY8ScheduleV 09ShazamKitB0016CircularProgressE0V AA5ColorV AA06_TraitqR0V AA015TransitionTraitP0V AH AA011_ForegroundlR0V AA011_BackgroundlR0V AA01_duR0V AA6CircleV
++ _symbolic _____yAAyAAy_____yAAyAAyABy_____y______ACQo______GAByAD_____GGAByAD_____GG_____y_____GGAByAAyAAyABy_____yADGAEGAByArGGGAByArJGGAOGGAByAAyAAyABy_____AEGAByAzGGGAByAzJGGAOGGABy__________y_____GGG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AQ06ArtistqR0ASLLV AQ010BackgroundqR0ASLLV AA21_TraitWritingModifierV AA18TransitionTraitKeyV AQ08AnimatedqF0V AQ0q11PlaceholderF0V AA9RectangleV AA011_ForegroundR8ModifierV AA5ColorV
++ _symbolic _____yAAyAAy_____yAAyAAy__________y_____SgGGACySiSgGG_SNy_____GQo______GANG_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AH AA14_PaddingLayoutV AA010_FlexFrameU0V
++ _symbolic _____yAAyAAy_____yAAy__________y_____SgGG_Qo______y_____GGACySiSgGGACy_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO 09ShazamKitB020RecognitionDateLabelV AA30_EnvironmentKeyWritingModifierV AH AA016_ForegroundStyleQ0V AA017HierarchicalShapeS0V AA4TextV14TruncationModeO
++ _symbolic _____yAAyAAy_____yAAy_____y_____y__________G______Qo______y_____GGSgG_____G_____G_____yAAyAAyAAy_____y__________G_____y_____GG_____G_____GGG 7SwiftUI15ModifiedContentV AA6ZStackV AA4ViewPAAE10labelStyleyQrqd__AA05LabelH0Rd__lFQO AA0I0V AA4TextV AA5ImageV 09ShazamKitB005ToastfiH0V AA21_TraitWritingModifierV AA010TransitionO3KeyV AA14_PaddingLayoutV AA010_FlexFrameU0V AA011_BackgroundQ0V AA06_ShapeF0V AA017ContainerRelativeY0V AA8MaterialV AA11_MaskEffectV AA14LinearGradientV AA024_SafeAreaRegionsIgnoringU0V AA14_OpacityEffectV
++ _symbolic _____yAAyAAy_____y_____ACG_____G_____y_____GG_____G 7SwiftUI15ModifiedContentV AA12ProgressViewV AA05EmptyF0V AA16_FixedSizeLayoutV AA30_EnvironmentKeyWritingModifierV AA07ControlI0O AA14_OpacityEffectV
++ _symbolic _____yAAyAAy_____y_____G_____G_____G_____G 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB022BackgroundArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AA12_ScaleEffectV AA011_SaturationW0V AA05_BlurW0V
++ _symbolic _____yAAyAAy_____y_____G_____G_____G_____y_____AJSQ12CoreGraphicsyHCg_GG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB027PercentDrivenFrameAnimationV AA12_ScaleEffectV AA07_OffsetN0V AA015_GeometryActionF0V So6CGRectV
++ _symbolic _____yAAyAAy_____y_____G_____y_____GG_____y_____yAF__________GGG_____G 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AA11_ClipEffectV AA16RoundedRectangleV AA08_OverlayF0V AA011StrokeShapeE0V AA5ColorV AA05EmptyE0V AA07_ShadowW0V
++ _symbolic _____yAAyAAy_____y__________G_____G_____y_____GG_____G 7SwiftUI15ModifiedContentV AA12ProgressViewV AA4TextV AA05EmptyF0V AA16_FixedSizeLayoutV AA30_EnvironmentKeyWritingModifierV AA07ControlJ0O AA023AccessibilityAttachmentO0V
++ _symbolic _____yAAyAAy_____y__________G_____y_____GG_____G_____G 7SwiftUI15ModifiedContentV AA10_ShapeViewV AA017ContainerRelativeE0V AA8MaterialV AA11_MaskEffectV AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV AA08_OpacityK0V
++ _symbolic _____yAAyAAy_____y_____yAAyAAy__________y_____SgGG_____G_AAyAAyAAy_____AHGAEySiSgGGAEySbGGtGG_____G_____G_____y__________GG 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA23LabelStyleConfigurationV4IconV AA30_EnvironmentKeyWritingModifierV AA4FontV AA12_FrameLayoutV AI5TitleV AA08_PaddingR0V AA05_FlexqR0V AA026_InsettableBackgroundShapeO0V AA8MaterialV AA16RoundedRectangleV
++ _symbolic _____yAAyAAy_____y_____yAAy__________G_Qo__Qo______G_____y_____GG_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AeAE13symbolVariantyQrAA14SymbolVariantsVFQO AA5ImageV AA18_AspectRatioLayoutV AA06_FrameP0V AA24_ForegroundStyleModifierV AA5ColorV AA017_AlignmentWritingT0V
++ _symbolic _____yAAyAAy_____y_____yAAy_____y_____y_____G_Qo______G______yACyAAyAAyAAy__________ySiSgGG_____GAHG_AAyAkHGSgtGGtGG_____G_____GA_G 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA0G0PAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO 09ShazamKitB0019StatusBadgedArtworkG0V AN0r11PlaceholderG0V AA0K18AttachmentModifierV AA6VStackV AA4TextV AA022_EnvironmentKeyWritingU0V AA16_FixedSizeLayoutV AA16_FlexFrameLayoutV AA14_PaddingLayoutV
++ _symbolic _____yAAyAAy_____y_____yAAy_____y_____y_____G_Qo______G______yACyAAyAAyAAy__________ySiSgGG_____GAHG_AAyAkHGSgtGGtGG_____G_____GA_G_ACy______AAyAAy_____yAAy_____yAKGA_G______Qo_ALy_____SgGGAHGtGSgt 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA0G0PAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO 09ShazamKitB0019StatusBadgedArtworkG0V AN0r11PlaceholderG0V AA0K18AttachmentModifierV AA6VStackV AA4TextV AA022_EnvironmentKeyWritingU0V AA16_FixedSizeLayoutV AA16_FlexFrameLayoutV AA14_PaddingLayoutV AA7DividerV AiAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO AA6ButtonV AA21BorderlessButtonStyleV AA13AnyShapeStyleV
++ _symbolic _____yAAyAAy_____y_____yACy__________y_____y__________G_x_____y__________y_____yxG______y______yyt_____GQo_Qo_GQo_GACy_____AHGGG_____y_____GG_____G_____y_____GG 7SwiftUI15ModifiedContentV AA6VStackV AA012_ConditionalD0V 09ShazamKitB011NoMatchViewV AA0K0PAAE15fullScreenCover4item9onDismiss7contentQrAA7BindingVyqd__SgG_yycSgqd_0_qd__cts12IdentifiableRd__AaKRd_0_r0_lFQO AH011RecognitionK0V AH0U5LabelV AH0U6ButtonV AA15NavigationStackV AA0X4PathV AlAE7toolbarAPQrqd__yXE_tAA07ToolbarD0Rd__lFQO AH05TrackK0V AA07ToolbarD7BuilderV10buildBlockyQrxAAA6_RzlFZQO AA11ToolbarItemV AH0xW0V AA05EmptyK0V AA30_EnvironmentKeyWritingModifierV AA0D10TransitionV AA16_FlexFrameLayoutV AA19_BackgroundModifierV AH0u10BackgroundK0V
++ _symbolic _____yAAyAAy_____y_____y_____ySaySi______yxq__GtGSi_____yAAy_____yq__Qo______GAAyAAyAAyx_____G_____y_____GGAIGGGG_Qo_AIG_____G_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA6VStackV AA7ForEachV 09ShazamKitB0011RecognitionE0V0Q7Subview33_36A4E50B88DA213E2F850863D344CC97LLO AA012_ConditionalD0V AeAE22containerRelativeFrame_9alignment_QrAA4AxisO3SetV_AA9AlignmentV12CoreGraphics7CGFloatVA4__AYtctFQO AA0I18AttachmentModifierV AA14_PaddingLayoutV AA21_TraitWritingModifierV AA14ZIndexTraitKeyV AA13_OffsetEffectV AA16_FlexFrameLayoutV
++ _symbolic _____yAAyAAy_____y_____y_____y_____G_AAy__________ySiSgGGtGG_____G_____GAPG 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV 09ShazamKitB0019StatusBadgedArtworkG0V AH0l11PlaceholderG0V AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FlexFrameLayoutV AA08_PaddingU0V
++ _symbolic _____yAAyAAy_____y_____y_____y_____yAAyAAy_____y_____yAAy__________G_____G_Qo______y_____GG_____G______y_____GQo_______Qo_G______Qo_AJy_____SgGG_____GAEG 7SwiftUI15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonG0Rd__lFQO AA0I0V AeAE05labelG0yQrqd__AA05LabelG0Rd__lFQO AeAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicmN0O5BoundRtd__lFQO AeAE10fontWeightyQrAA4FontV0R0VSgFQO AA0K0V AA4TextV AA31AccessibilityAttachmentModifierV AA5ImageV AA022_EnvironmentKeyWritingW0V AA0T9AlignmentO AA14_PaddingLayoutV s19PartialRangeThroughV AN 09ShazamKitB0013CenterAlignedkG0V AA017BorderedProminentiG0V AA5ColorV AA015SafeAreaPaddingW0V
++ _symbolic _____yAAyAAy_____y_____y_____y_____y______AAyAAyAAy_____yAAy_____y_____y__________G______Qo______y_____GGSgG_____G_____G_____yAAyAAyAAy_____y__________G_____y_____GG_____G_____GGGtGG_SbQo__Qo_A3_G_____G_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE12scenePaddingyQrAA4EdgeO3SetVFQO AeAE15sensoryFeedback7trigger_Qrqd___AA07SensoryK0VSgqd___qd__tctSQRd__lFQO AA6VStackV AA05TupleE0V AA6SpacerV AA6ZStackV AeAE10labelStyleyQrqd__AA05LabelS0Rd__lFQO AA0T0V AA4TextV AA5ImageV 09ShazamKitB005ToastetS0V AA21_TraitWritingModifierV AA010TransitionZ3KeyV AA01_G6LayoutV AA16_FlexFrameLayoutV AA19_BackgroundModifierV AA06_ShapeE0V AA22ContainerRelativeShapeV AA8MaterialV AA11_MaskEffectV AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV AA14_OpacityEffectV AA25_AllowsHitTestingModifierV AA14_TaskModifier2V
++ _symbolic _____yAAyAAy_____y_____yxq_G______yxGQo______ySbGG_____y_____yxGSgGG_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA06ButtonG0Rd__lFQO 09ShazamKitB0011TrackActionH0V AH0klhG0V AA32_EnvironmentKeyTransformModifierV AA010_AnimationP0V AH0kL4ItemO AA023AccessibilityAttachmentP0V
++ _symbolic _____yAAyAAy_____yx_____y__________GG_____G_____y_____GG_____y_____yAK__________GGG 7SwiftUI15ModifiedContentV 09ShazamKitB011ArtworkViewV AA012_ConditionalD0V AA5ImageV AD0g11PlaceholderH0V AA12_FrameLayoutV AA11_ClipEffectV AA16RoundedRectangleV AA16_OverlayModifierV AA011StrokeShapeH0V AA5ColorV AA05EmptyH0V
++ _symbolic _____yAAy__________G_____G 7SwiftUI15ModifiedContentV AA4TextV AA14_PaddingLayoutV AA31AccessibilityAttachmentModifierV
++ _symbolic _____yAAy__________G_____G 7SwiftUI15ModifiedContentV AA4TextV AA16_FlexFrameLayoutV AA31AccessibilityAttachmentModifierV
++ _symbolic _____yAAy__________G_____G 7SwiftUI15ModifiedContentV AA5ImageV AA14_OpacityEffectV AA06_ScaleG0V
++ _symbolic _____yAAy__________G_____G 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA08_PaddingH0V
++ _symbolic _____yAAy__________G_____G 7SwiftUI15ModifiedContentV AA6CircleV AA12_FrameLayoutV AA16_BlendModeEffectV
++ _symbolic _____yAAy__________G_____G_A2fAy_____ACGt 7SwiftUI15ModifiedContentV AA4TextV AA14_PaddingLayoutV AA31AccessibilityAttachmentModifierV AA7DividerV
++ _symbolic _____yAAy__________G_____ySiSgGG 7SwiftUI15ModifiedContentV AA4TextV AA12_FrameLayoutV AA30_EnvironmentKeyWritingModifierV
++ _symbolic _____yAAy__________G_____y_____GG 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA12_ScaleEffectV AA18_AnimationModifierV 12CoreGraphics7CGFloatV
++ _symbolic _____yAAy__________G_____y_____GG 7SwiftUI15ModifiedContentV AA4TextV AA14_OpacityEffectV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO
++ _symbolic _____yAAy__________G_____y_____GG 7SwiftUI15ModifiedContentV AA4TextV AA16_FlexFrameLayoutV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO
++ _symbolic _____yAAy__________G_____y_____GG 7SwiftUI15ModifiedContentV AA4TextV AA31AccessibilityAttachmentModifierV AA022_EnvironmentKeyWritingH0V AA0E9AlignmentO
++ _symbolic _____yAAy__________yAAyAAyAAy__________G_____yABSgGG_____GSgGG_____y_____AQSQ12CoreGraphicsyHCg_GG 7SwiftUI15ModifiedContentV AA5ColorV AA16_OverlayModifierV AA5ImageV AA18_AspectRatioLayoutV AA022_EnvironmentKeyWritingG0V AA06_FrameK0V AA015_GeometryActionG0V So6CGSizeV
++ _symbolic _____yAAy__________ySSGG_____y_____SgGG 7SwiftUI15ModifiedContentV AA4TextV AA22_MatchedGeometryEffectV AA30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____yAAy__________ySiSgGGACy_____GG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO
++ _symbolic _____yAAy__________ySiSgGG_____G 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA023AccessibilityAttachmentI0V
++ _symbolic _____yAAy__________ySiSgGG_____G 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FixedSizeLayoutV
++ _symbolic _____yAAy__________ySiSgGG_____GSg 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA023AccessibilityAttachmentI0V
++ _symbolic _____yAAy__________ySiSgGG_____y_____GG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA016_ForegroundStyleI0V AA5ColorV
++ _symbolic _____yAAy__________y_____ADGG_____yADSgGG 7SwiftUI15ModifiedContentV AA5ImageV AA25_ForegroundStyleModifier2V AA5ColorV AA30_EnvironmentKeyWritingModifierV
++ _symbolic _____yAAy__________y_____GG_____G 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO AA14_PaddingLayoutV
++ _symbolic _____yAAy__________y_____GG_____G 7SwiftUI15ModifiedContentV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA023_IndefiniteSymbolEffectH0V
++ _symbolic _____yAAy__________y_____GG_____y_____SgGG 7SwiftUI15ModifiedContentV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA022_EnvironmentKeyWritingH0V AA4FontV
++ _symbolic _____yAAy__________y_____SgGGACySiSgGG 7SwiftUI15ModifiedContentV 09ShazamKitB020RecognitionDateLabelV AA30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____yAAy__________y_____SgGGACySiSgGG 7SwiftUI15ModifiedContentV AA23LabelStyleConfigurationV5TitleV AA30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____yAAy__________y_____SgGGACySiSgGG 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____yAAy__________y_____SgGGACySiSgGG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA5ColorV
++ _symbolic _____yAAy__________y_____SgGGACy_____SgGG 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA08AnyShapeF0V
++ _symbolic _____yAAy__________y_____SgGGACy_____SgGG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AE4CaseO AA4FontV
++ _symbolic _____yAAy__________y_____SgGGACy_____SgGG 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA4FontV
++ _symbolic _____yAAy__________y_____SgGG_____G 7SwiftUI15ModifiedContentV AA23LabelStyleConfigurationV4IconV AA30_EnvironmentKeyWritingModifierV AA4FontV AA12_FrameLayoutV
++ _symbolic _____yAAy__________y_____SgGG_____G 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA023AccessibilityAttachmentI0V
++ _symbolic _____yAAy__________y_____SgGG_____G_AAyAAyAAy_____AFGACySiSgGGACySbGGt 7SwiftUI15ModifiedContentV AA23LabelStyleConfigurationV4IconV AA30_EnvironmentKeyWritingModifierV AA4FontV AA12_FrameLayoutV AE5TitleV
++ _symbolic _____yAAy__________y_____SgGG_____yADGG 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA011_ForegroundfL0V
++ _symbolic _____yAAy__________y_____SgGG_____y_____GG 7SwiftUI15ModifiedContentV 09ShazamKitB021RecognitionCountLabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA016_ForegroundStyleM0V AA017HierarchicalShapeP0V
++ _symbolic _____yAAy__________y_____SgGG_____y_____GG 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA016_ForegroundStyleI0V AA5ColorV
++ _symbolic _____yAAy_____yAAyAAyAAyAAyAAy__________ySiSgGG_____y_____GG_____G_____G_____yAI_____GGGANGALG 7SwiftUI15ModifiedContentV AA6ButtonV AA4TextV AA30_EnvironmentKeyWritingModifierV AA016_ForegroundStyleJ0V AA5ColorV AA14_PaddingLayoutV AA010_FlexFrameO0V AA026_InsettableBackgroundShapeJ0V AA7CapsuleV
++ _symbolic _____yAAy_____yAAyAAyAAyAAy__________y_____SgGGACy_____SgGG_____G_____yAAy_____y__________y_____GG_____y_____GGSgGG_SNy_____GQo______yARGG_____yARGG 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA08AnyShapeL0V AA14_PaddingLayoutV AA08_OverlayR0V AA08TimelineE0V AA09AnimationY8ScheduleV 09ShazamKitB0016CircularProgressE0V AA5ColorV AA06_TraitqR0V AA015TransitionTraitP0V AH AA011_ForegroundlR0V AA011_BackgroundlR0V
++ _symbolic _____yAAy_____yAAyAAyABy_____y______ACQo______GAByAD_____GGAByAD_____GG_____y_____GGAByAAyAAyABy_____yADGAEGAByArGGGAByArJGGAOGGAByAAyAAyABy_____AEGAByAzGGGAByAzJGGAOGG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AQ06ArtistqR0ASLLV AQ010BackgroundqR0ASLLV AA21_TraitWritingModifierV AA18TransitionTraitKeyV AQ08AnimatedqF0V AQ0q11PlaceholderF0V
++ _symbolic _____yAAy_____yAAyAAy__________y_____SgGGACySiSgGG_SNy_____GQo______GANG 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AH AA14_PaddingLayoutV
++ _symbolic _____yAAy_____yAAy__________ySiSgGG_Qo______y_____y_____yAAyAAyAAyAAy__________GACy_____GG_____G_____G_SSQo__Qo_GG_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE12onTapGesture5count7performQrSi_yyctFQO 09ShazamKitB013TruncatedTextV AA30_EnvironmentKeyWritingModifierV AI0n9PresentereR0V AeAE29navigationBarTitleDisplayModeyQrAA010NavigationU4ItemV0vwX0OFQO AeAE0tV0yQrqd__SyRd__lFQO AA0N0V AA16_FlexFrameLayoutV AA0N9AlignmentO AA14_PaddingLayoutV AA015SafeAreaPaddingR0V AA023AccessibilityAttachmentR0V
++ _symbolic _____yAAy_____yAAy__________ySiSgGG_Qo______y_____y_____yAAyAAyAAyAAy__________GACy_____GG_____G_____G_SSQo__Qo_GG_____GSg 7SwiftUI15ModifiedContentV AA4ViewPAAE12onTapGesture5count7performQrSi_yyctFQO 09ShazamKitB013TruncatedTextV AA30_EnvironmentKeyWritingModifierV AI0n9PresentereR0V AeAE29navigationBarTitleDisplayModeyQrAA010NavigationU4ItemV0vwX0OFQO AeAE0tV0yQrqd__SyRd__lFQO AA0N0V AA16_FlexFrameLayoutV AA0N9AlignmentO AA14_PaddingLayoutV AA015SafeAreaPaddingR0V AA023AccessibilityAttachmentR0V
++ _symbolic _____yAAy_____yAAy__________y_____SgGG_Qo______y_____GGACySiSgGG 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO 09ShazamKitB020RecognitionDateLabelV AA30_EnvironmentKeyWritingModifierV AH AA016_ForegroundStyleQ0V AA017HierarchicalShapeS0V
++ _symbolic _____yAAy_____yAAy_____y_____G_____G______Qo______y_____SgGG_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonG0Rd__lFQO AA0I0V AA4TextV AA14_PaddingLayoutV AA010BorderlessiG0V AA30_EnvironmentKeyWritingModifierV AA08AnyShapeG0V AA023AccessibilityAttachmentQ0V
++ _symbolic _____yAAy_____yAAy_____y__________G_____yAcD_GG______y_____GQo______G_____yAAy__________GSgGG 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO 09ShazamKitB00K14AppStoreBannerV AK0mnO0V AA05EmptyE0V AM0kmnO18BackgroundModifier33_676D130147FB3ECD9461848F7B3B03D1LLV s19PartialRangeThroughV AH AA12_FrameLayoutV AA01_qR0V AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV
++ _symbolic _____yAAy_____yAAy_____y_____y__________G______Qo______y_____GGSgG_____G_____G 7SwiftUI15ModifiedContentV AA6ZStackV AA4ViewPAAE10labelStyleyQrqd__AA05LabelH0Rd__lFQO AA0I0V AA4TextV AA5ImageV 09ShazamKitB005ToastfiH0V AA21_TraitWritingModifierV AA010TransitionO3KeyV AA14_PaddingLayoutV AA010_FlexFrameU0V
++ _symbolic _____yAAy_____yABy_____yAAyABy__________y_____GGABy_____AGGGG_____G_____GAByAN_____GGAByAN_____GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA5GroupV AA5ImageV AA21_TraitWritingModifierV AA010TransitionH3KeyV 09ShazamKitB022ArtworkPlaceholderViewV AA18_AspectRatioLayoutV AN04SongO5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AN06ArtistoV0ATLLV AN010BackgroundoV0ATLLV
++ _symbolic _____yAAy_____y_____ACG_____G_____y_____GG 7SwiftUI15ModifiedContentV AA12ProgressViewV AA05EmptyF0V AA16_FixedSizeLayoutV AA30_EnvironmentKeyWritingModifierV AA07ControlI0O
++ _symbolic _____yAAy_____y_____G_____G_____G 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB022BackgroundArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AA12_ScaleEffectV AA011_SaturationW0V
++ _symbolic _____yAAy_____y_____G_____G_____G 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB027PercentDrivenFrameAnimationV AA12_ScaleEffectV AA07_OffsetN0V
++ _symbolic _____yAAy_____y_____G_____ySbGG_____G 7SwiftUI15ModifiedContentV 09ShazamKitB019TrackPlaybackButtonV AD0hI5LabelV AA32_EnvironmentKeyTransformModifierV AD0g17PreviewUpsellViewN0V
++ _symbolic _____yAAy_____y_____G_____y_____GG_____G 7SwiftUI15ModifiedContentV AA6ButtonV 09ShazamKitB013ListeningViewV AA01_D13ShapeModifierV AA6CircleV AA023AccessibilityAttachmentK0V
++ _symbolic _____yAAy_____y_____G_____y_____GG_____y_____GG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB023TrackSectionModuleStyleV AA011_BackgroundlF0V AA5ColorV AA11_ClipEffectV AA16RoundedRectangleV
++ _symbolic _____yAAy_____y_____G_____y_____GG_____y_____yAF__________GGG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AA11_ClipEffectV AA16RoundedRectangleV AA08_OverlayF0V AA011StrokeShapeE0V AA5ColorV AA05EmptyE0V
++ _symbolic _____yAAy_____y_____G_____y_____GG_____y_____yAF__________GGG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB018ArtistArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AA11_ClipEffectV AA6CircleV AA08_OverlayF0V AA017StrokeBorderShapeE0V AA15AngularGradientV AA05EmptyE0V
++ _symbolic _____yAAy_____y_____G_____y_____SgGG_____yAAy__________GSgGG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB00g5ToasteF0V AA022_EnvironmentKeyWritingF0V AF0gI0C AA08_OverlayF0V AF0iE0V AA017_AppearanceActionF0V
++ _symbolic _____yAAy_____y__________GAByAC_____GGAByAC_____GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V 09ShazamKitB022ArtworkPlaceholderViewV AF04SongH5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AF06ArtisthL0AJLLV AF010BackgroundhL0AJLLV
++ _symbolic _____yAAy_____y__________G_____G_____y_____GG 7SwiftUI15ModifiedContentV AA12ProgressViewV AA4TextV AA05EmptyF0V AA16_FixedSizeLayoutV AA30_EnvironmentKeyWritingModifierV AA07ControlJ0O
++ _symbolic _____yAAy_____y__________G_____y_____GG_____G 7SwiftUI15ModifiedContentV AA10_ShapeViewV AA017ContainerRelativeE0V AA8MaterialV AA11_MaskEffectV AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV
++ _symbolic _____yAAy_____y_______________G_____GAAyAAy_____y_____yAIyAD_____y_____GGG_____GADGADGG 7SwiftUI19_ConditionalContentV 09ShazamKitB025TrackRecognitionLabelViewV AD0h4DateI0V AA4TextV AD015LocationAddressI0V AD0h5CountI0V AA08ModifiedD0V AA6ButtonV AA30_EnvironmentKeyWritingModifierV AA0L9AlignmentO AA023AccessibilityAttachmentU0V
++ _symbolic _____yAAy_____y___________y______yytAAy__________GGQo_Qo______GAEG 7SwiftUI15ModifiedContentV AA4ViewPAAE7toolbar7contentQrqd__yXE_tAA07ToolbarD0Rd__lFQO 09ShazamKitB00i3WebE0V AA0hD7BuilderV10buildBlockyQrxAaHRzlFZQO AA0H4ItemV AI16NavigationButtonV AA31AccessibilityAttachmentModifierV AA30_SafeAreaRegionsIgnoringLayoutV
++ _symbolic _____yAAy_____y_____yAAyAAyAAyAAy__________G_____G_____y_____y__________GGG_____GSg_AAyAAy__________G_____y_____GGAAyAsXGSgtGG_____G_____G 7SwiftUI15ModifiedContentV AA6VStackV AA9TupleViewV AA5ImageV AA18_AspectRatioLayoutV AA08_PaddingK0V AA19_BackgroundModifierV AA06_ShapeG0V AA6CircleV AA012HierarchicalO5StyleV AA06_FrameK0V AA4TextV AA023AccessibilityAttachmentN0V AA022_EnvironmentKeyWritingN0V AA0T9AlignmentO AA05_FlexsK0V AA024_SafeAreaRegionsIgnoringK0V
++ _symbolic _____yAAy_____y_____yAAyAAyAAyAAy__________ySiSgGGAEy_____GGAEy_____SgGG_____y_____GG_AStGG_____G_____G 7SwiftUI15ModifiedContentV AA6VStackV AA9TupleViewV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0H9AlignmentO AA4FontV AA016_ForegroundStyleL0V AA5ColorV AA16_FixedSizeLayoutV AA08_PaddingT0V
++ _symbolic _____yAAy_____y_____yAAyAAy__________y_____SgGG_____G_AAyAAyAAy_____AHGAEySiSgGGAEySbGGtGG_____G_____G 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA23LabelStyleConfigurationV4IconV AA30_EnvironmentKeyWritingModifierV AA4FontV AA12_FrameLayoutV AI5TitleV AA08_PaddingR0V AA05_FlexqR0V
++ _symbolic _____yAAy_____y_____yAAyAAy_____y_____y_____y_____x_____G_AAy_____y_____yAGGG_____GtGG_____G_____GAHGG_____y_____GG_____y_____GG 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V AA6ZStackV AA9TupleViewV AA011StrokeShapeI0V AA017ContainerRelativeK0V AA05EmptyI0V AA08_StrokedK0V AA08_TrimmedK0V AA20_TransactionModifierV AA14_PaddingLayoutV AA15_RotationEffectV AA01_l18RoundedRectangularkR0V AA6CircleV AA022_EnvironmentKeyWritingR0V AA0T9DirectionO
++ _symbolic _____yAAy_____y_____yAAy__________G_AAy_____AEGAGtGG_____y_____GGAEG 7SwiftUI15ModifiedContentV AA6VStackV AA9TupleViewV AA5ImageV AA14_PaddingLayoutV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0K9AlignmentO
++ _symbolic _____yAAy_____y_____yAAy__________G_Qo__Qo______G_____y_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AeAE13symbolVariantyQrAA14SymbolVariantsVFQO AA5ImageV AA18_AspectRatioLayoutV AA06_FrameP0V AA24_ForegroundStyleModifierV AA5ColorV
++ _symbolic _____yAAy_____y_____yAAy__________G_____G_Qo______y_____GG_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AA5LabelV AA4TextV AA31AccessibilityAttachmentModifierV AA5ImageV AA022_EnvironmentKeyWritingM0V AA0J9AlignmentO AA14_PaddingLayoutV
++ _symbolic _____yAAy_____y_____yAAy__________y_____GGAAy_____AGGGG_____G_____G 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V AA5ImageV AA21_TraitWritingModifierV AA010TransitionH3KeyV 09ShazamKitB022ArtworkPlaceholderViewV AA18_AspectRatioLayoutV AN010BackgroundO5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____yAAy_____y_____yAAy__________y_____GGAAy_____AGGGG_____G_____G 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V AA5ImageV AA21_TraitWritingModifierV AA010TransitionH3KeyV 09ShazamKitB022ArtworkPlaceholderViewV AA18_AspectRatioLayoutV AN04SongO5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____yAAy_____y_____yAAy__________y_____GGAAy_____AGGGG_____G_____G 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V AA5ImageV AA21_TraitWritingModifierV AA010TransitionH3KeyV 09ShazamKitB022ArtworkPlaceholderViewV AA18_AspectRatioLayoutV AN06ArtistO5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____yAAy_____y_____yAAy_____y_____y_____G_Qo______G______yACyAAyAAyAAy__________ySiSgGG_____GAHG_AAyAkHGSgtGGtGG_____G_____G 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA0G0PAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO 09ShazamKitB0019StatusBadgedArtworkG0V AN0r11PlaceholderG0V AA0K18AttachmentModifierV AA6VStackV AA4TextV AA022_EnvironmentKeyWritingU0V AA16_FixedSizeLayoutV AA16_FlexFrameLayoutV AA14_PaddingLayoutV
++ _symbolic _____yAAy_____y_____yABy__________y_____GGG_____GADGADG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA6ButtonV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0G9AlignmentO AA023AccessibilityAttachmentK0V
++ _symbolic _____yAAy_____y_____yABy_____y_____yxq__GG_____G______Qo_AGGAByAByAhGG_____y_____GGGAByAByAByAByAByAlGGAMy_____GG_____yAIGGAGGAGGG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA4ViewPAAE11glassEffect_2inQrAA5GlassV_qd__tAA5ShapeRd__lFQO AA01_f9Modifier_D0V 09ShazamKitB00M14AppStoreBannerV0mopq10BackgroundL033_676D130147FB3ECD9461848F7B3B03D1LLV AA14_PaddingLayoutV AA16RoundedRectangleV AA01_r5StyleL0V AA14LinearGradientV AA5ColorV AA05_ClipH0V
++ _symbolic _____yAAy_____y_____y______ACQo______GAByAD_____GGAByAD_____GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AQ06ArtistqR0ASLLV AQ010BackgroundqR0ASLLV
++ _symbolic _____yAAy_____y_____y______Qo__Qo______ySiSgGG_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AeAE10textSuffixyQrAA4TextV0J0VFQO AN AA30_EnvironmentKeyWritingModifierV AA023AccessibilityAttachmentO0V
++ _symbolic _____yAAy_____y_____y______Qo__Qo______ySiSgGG_____GSg 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AeAE10textSuffixyQrAA4TextV0J0VFQO AN AA30_EnvironmentKeyWritingModifierV AA023AccessibilityAttachmentO0V
++ _symbolic _____yAAy_____y_____y__________G_Qo______y_____SgGG_____y_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AA5LabelV AA4TextV AA5ImageV AA30_EnvironmentKeyWritingModifierV AH AA016_ForegroundStyleO0V AA5ColorV
++ _symbolic _____yAAy_____y_____y_____y_____G_AAy__________ySiSgGGtGG_____G_____G 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV 09ShazamKitB0019StatusBadgedArtworkG0V AH0l11PlaceholderG0V AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FlexFrameLayoutV AA08_PaddingU0V
++ _symbolic _____yAAy_____y_____y_____y______ADQo_G_____GAByAF_____GGAByAF_____GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V 09ShazamKitB019AnimatedArtworkViewV AA0J0PAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV AF04SongI5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AF06ArtistiS0AULLV AF010BackgroundiS0AULLV
++ _symbolic _____yAAy_____y_____y_____y_____yAAyAAy_____y_____yAAy__________G_____G_Qo______y_____GG_____G______y_____GQo_______Qo_G______Qo_AJy_____SgGG_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonG0Rd__lFQO AA0I0V AeAE05labelG0yQrqd__AA05LabelG0Rd__lFQO AeAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicmN0O5BoundRtd__lFQO AeAE10fontWeightyQrAA4FontV0R0VSgFQO AA0K0V AA4TextV AA31AccessibilityAttachmentModifierV AA5ImageV AA022_EnvironmentKeyWritingW0V AA0T9AlignmentO AA14_PaddingLayoutV s19PartialRangeThroughV AN 09ShazamKitB0013CenterAlignedkG0V AA017BorderedProminentiG0V AA5ColorV AA015SafeAreaPaddingW0V
++ _symbolic _____yAAy_____y_____y_____y_____y______AAyAAyAAy_____yAAy_____y_____y__________G______Qo______y_____GGSgG_____G_____G_____yAAyAAyAAy_____y__________G_____y_____GG_____G_____GGGtGG_SbQo__Qo_A3_G_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE12scenePaddingyQrAA4EdgeO3SetVFQO AeAE15sensoryFeedback7trigger_Qrqd___AA07SensoryK0VSgqd___qd__tctSQRd__lFQO AA6VStackV AA05TupleE0V AA6SpacerV AA6ZStackV AeAE10labelStyleyQrqd__AA05LabelS0Rd__lFQO AA0T0V AA4TextV AA5ImageV 09ShazamKitB005ToastetS0V AA21_TraitWritingModifierV AA010TransitionZ3KeyV AA01_G6LayoutV AA16_FlexFrameLayoutV AA19_BackgroundModifierV AA06_ShapeE0V AA22ContainerRelativeShapeV AA8MaterialV AA11_MaskEffectV AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV AA14_OpacityEffectV AA25_AllowsHitTestingModifierV
++ _symbolic _____yAAy_____yx_____GAByx_____GGAByx_____GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AF06ArtistiJ0AHLLV AF010BackgroundiJ0AHLLV
++ _symbolic _____yAAyq______y_____yq0__Qo__Qo_Gq1_G 7SwiftUI19_ConditionalContentV AA4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AeAEAfghiJ_QrAK_ScPSSSiyyYaYAcntFQO
++ _symbolic _____yS2SG s18_DictionaryStorageC
++ _symbolic _____ySSSgG 2os21OSAllocatedUnfairLockV
++ _symbolic _____ySSSgG 7SwiftUI5StateV
++ _symbolic _____ySSSgG 7SwiftUI7BindingV
++ _symbolic _____ySSSg_____G s13ManagedBufferCsRi__rlE So16os_unfair_lock_sV
++ _symbolic _____ySS_SStG s23_ContiguousArrayStorageC
++ _symbolic _____ySay_____yxGG__________y_____SgAAySay_____yxGGSS_____y_____y_____y_____y_____y_____G_____AS_____G_____y_____yAG_____GGGG_____GG_____GG 7SwiftUI7ForEachV 09ShazamKitB022TrackActionItemSectionV 10Foundation4UUIDV AA0J0V AA4TextV AD0ghI0O AA15ModifiedContentV AA5GroupV AA012_ConditionalO0V AA9ShareLinkV s15CollectionOfOneV AG3URLV s5NeverO AA07DefaultrS5LabelV AA6ButtonV AA0Z0V AA5ImageV AA31AccessibilityAttachmentModifierV AA9EmptyViewV
++ _symbolic _____ySbG 7SwiftUI11EnvironmentV
++ _symbolic _____ySbG 7SwiftUI18_AnimationModifierV
++ _symbolic _____ySbG 7SwiftUI32_EnvironmentKeyTransformModifierV
++ _symbolic _____ySbG 7SwiftUI5StateV
++ _symbolic _____ySbG 7SwiftUI7BindingV
++ _symbolic _____ySdG 7SwiftUI12ScaledMetricV
++ _symbolic _____ySiSgG 7SwiftUI30_EnvironmentKeyWritingModifierV
++ _symbolic _____y_So13AVPlayerLayerCSbG So8NSObjectC10FoundationE26KeyValueObservingPublisherV
++ _symbolic _____y_____ABG 11ShazamKitUI24RecognitionDateLabelViewV AA0deF0V
++ _symbolic _____y_____ABG 7SwiftUI19_ConditionalContentV AA4TextV
++ _symbolic _____y_____ABG 7SwiftUI25_ForegroundStyleModifier2V AA5ColorV
++ _symbolic _____y_____ABG s18_DictionaryStorageC So19SHMediaItemPropertya
++ _symbolic _____y_____ABSQ12CoreGraphicsyHCg_G 7SwiftUI23_GeometryActionModifierV So6CGRectV
++ _symbolic _____y_____ABSQ12CoreGraphicsyHCg_G 7SwiftUI23_GeometryActionModifierV So6CGSizeV
++ _symbolic _____y_____ABSg_____G 7SwiftUI22ContentUnavailableViewV AA4TextV AA05EmptyE0V
++ _symbolic _____y_____AB_G 7SwiftUI19_ConditionalContentV7StorageO 09ShazamKitB027TrackMetadataFieldValueViewV
++ _symbolic _____y_____AB_____G 11ShazamKitUI25TrackRecognitionLabelViewV AA0e4DateF0V AA015LocationAddressF0V
++ _symbolic _____y_____AB_____y_____yABG______Qo_G 7SwiftUI22ContentUnavailableViewV AA4TextV AA0E0PAAE11buttonStyleyQrqd__AA015PrimitiveButtonH0Rd__lFQO AA0J0V AA08BorderedjH0V
++ _symbolic _____y_____G 10Foundation18IntegerFormatStyleV s5Int64V
++ _symbolic _____y_____G 10Foundation24ScopedAttributeContainerV AA0C6ScopesO5UIKitE0F10AttributesV
++ _symbolic _____y_____G 11ShazamKitUI15TrackActionItemO AA010DesignTimeD0V
++ _symbolic _____y_____G 11ShazamKitUI19TrackPlaybackButtonV AA0eF5LabelV
++ _symbolic _____y_____G 11ShazamKitUI20CircularProgressViewV 05SwiftC05ColorV
++ _symbolic _____y_____G 11ShazamKitUI22TrackActionItemSectionV AA010DesignTimeD0V
++ _symbolic _____y_____G 11ShazamKitUI23NanoTrackPlaybackButtonV AA0F6StatusO
++ _symbolic _____y_____G 11ShazamKitUI23StatusBadgedArtworkViewV AA0f11PlaceholderG0V
++ _symbolic _____y_____G 11ShazamKitUI25CircularProgressViewStyleV 05SwiftC008AnyShapeG0V
++ _symbolic _____y_____G 11ShazamKitUI26TrackArtworkBackgroundView33_588A9C1FBB67E7B4AEA815D3C7D54041LLV AA0deF4MaskACLLV
++ _symbolic _____y_____G 11ShazamKitUI30LibraryControllerPlaylistStateO AA010DesignTimeF0V
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV 09ShazamKitB00D10ExperienceO
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV 09ShazamKitB00D7PaletteC
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV 09ShazamKitB012TrackPaletteC
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV 09ShazamKitB015MusicExperienceV
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV 09ShazamKitB018ListeningViewStyleO
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV 09ShazamKitB022OpenAnnouncementActionV
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV 12CoreGraphics7CGFloatV
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV AA10ScenePhaseO
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV AA11ColorSchemeO
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV AA13DismissActionV
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV AA13OpenURLActionV
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV AA15DynamicTypeSizeO
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV AA15LayoutDirectionO
++ _symbolic _____y_____G 7SwiftUI11_ClipEffectV AA6CircleV
++ _symbolic _____y_____G 7SwiftUI11_ClipEffectV AA7CapsuleV
++ _symbolic _____y_____G 7SwiftUI11_LayoutRootV AA03AnyC0V
++ _symbolic _____y_____G 7SwiftUI12ScaledMetricV 12CoreGraphics7CGFloatV
++ _symbolic _____y_____G 7SwiftUI13_StrokedShapeV AA16RoundedRectangleV6_InsetV
++ _symbolic _____y_____G 7SwiftUI16_OverlayModifierV AA5ColorV
++ _symbolic _____y_____G 7SwiftUI18_AnimationModifierV 12CoreGraphics7CGFloatV
++ _symbolic _____y_____G 7SwiftUI18_OpacityShapeStyleV AA09_ImplicitdE0V
++ _symbolic _____y_____G 7SwiftUI19_BackgroundModifierV 09ShazamKitB0011RecognitionC4ViewV
++ _symbolic _____y_____G 7SwiftUI19_TaskValueModifier2V AA5ImageV
++ _symbolic _____y_____G 7SwiftUI21_ContentShapeModifierV AA6CircleV
++ _symbolic _____y_____G 7SwiftUI21_TraitWritingModifierV AA010TransitionC3KeyV
++ _symbolic _____y_____G 7SwiftUI21_TraitWritingModifierV AA06ZIndexC3KeyV
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB0012TrackPaletteD033_32E67F6C263E3FE7620F70395A8B28FELLV
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB0014ListeningStylecD033_11EDDD40B5FC0FC3F974EEACF119EFA3LLV
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB0018TrackPreviewUpsellcD0V
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB00f10ExperiencecD033_3F860C3ECD5393F98BE1134EC08226FDLLV
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB00f21AppStoreBannerOverlayD0V
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB00f5ToastcD0V
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB00f7PaletteD033_6FF019020AE37C17ED628DE91767A8AELLV
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB018ArtistArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB022BackgroundArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB022MatchResultBannerStyle33_54CCC5E8AABF8E5AB7731DD474B7956BLLV
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB023TrackSectionModuleStyleV
++ _symbolic _____y_____G 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB027PercentDrivenFrameAnimationV
++ _symbolic _____y_____G 7SwiftUI22PlaceholderContentViewV 09ShazamKitB0018ArtistProfileTitleE0V
++ _symbolic _____y_____G 7SwiftUI23_GeometryActionModifierV 12CoreGraphics7CGFloatV
++ _symbolic _____y_____G 7SwiftUI23_GeometryActionModifierV AA10EdgeInsetsV
++ _symbolic _____y_____G 7SwiftUI24_BackgroundStyleModifierV AA14LinearGradientV
++ _symbolic _____y_____G 7SwiftUI24_BackgroundStyleModifierV AA5ColorV
++ _symbolic _____y_____G 7SwiftUI24_BackgroundStyleModifierV AA8MaterialV
++ _symbolic _____y_____G 7SwiftUI24_ForegroundStyleModifierV AA5ColorV
++ _symbolic _____y_____G 7SwiftUI25_ContentShapeKindModifierV AA7CapsuleV
++ _symbolic _____y_____G 7SwiftUI26UIViewRepresentableContextV 09ShazamKitB0018AppStoreBannerViewD033_57A0D73B7BDF7FF3A91BAB66BB849754LLV
++ _symbolic _____y_____G 7SwiftUI26UIViewRepresentableContextV 09ShazamKitB00F7WebViewV
++ _symbolic _____y_____G 7SwiftUI30_EnvironmentKeyWritingModifierV 09ShazamKitB00G10ExperienceO
++ _symbolic _____y_____G 7SwiftUI30_EnvironmentKeyWritingModifierV 09ShazamKitB00G7PaletteC
++ _symbolic _____y_____G 7SwiftUI30_EnvironmentKeyWritingModifierV 09ShazamKitB012TrackPaletteC
++ _symbolic _____y_____G 7SwiftUI30_EnvironmentKeyWritingModifierV 09ShazamKitB018ListeningViewStyleO
++ _symbolic _____y_____G 7SwiftUI30_EnvironmentKeyWritingModifierV AA11ControlSizeO
++ _symbolic _____y_____G 7SwiftUI30_EnvironmentKeyWritingModifierV AA13TextAlignmentO
++ _symbolic _____y_____G 7SwiftUI30_EnvironmentKeyWritingModifierV AA15LayoutDirectionO
++ _symbolic _____y_____G 7SwiftUI30_EnvironmentKeyWritingModifierV AA17ButtonBorderShapeV
++ _symbolic _____y_____G 7SwiftUI30_EnvironmentKeyWritingModifierV AA17ContentTransitionV
++ _symbolic _____y_____G 7SwiftUI30_EnvironmentKeyWritingModifierV AA4TextV14TruncationModeO
++ _symbolic _____y_____G 7SwiftUI41_ContainerRoundedRectangularShapeModifierV AA6CircleV
++ _symbolic _____y_____G 7SwiftUI5StateV 09ShazamKitB00D5ToastC
++ _symbolic _____y_____G 7SwiftUI5StateV 09ShazamKitB021CachedAsyncImagePhaseO
++ _symbolic _____y_____G 7SwiftUI5StateV 09ShazamKitB025RecognitionLabelViewModelC
++ _symbolic _____y_____G 7SwiftUI5StateV 09ShazamKitB026AnimatedArtworkPlayerModelC
++ _symbolic _____y_____G 7SwiftUI5StateV 12CoreGraphics7CGFloatV
++ _symbolic _____y_____G 7SwiftUI5StateV AA10EdgeInsetsV
++ _symbolic _____y_____G 7SwiftUI5StateV AA14ScrollPositionV
++ _symbolic _____y_____G 7SwiftUI5StateV So6CGSizeV
++ _symbolic _____y_____G 7SwiftUI6ButtonV 09ShazamKitB013ListeningViewV
++ _symbolic _____y_____G 7SwiftUI6ButtonV AA07DefaultC5LabelV
++ _symbolic _____y_____G 7SwiftUI6ButtonV AA4TextV
++ _symbolic _____y_____G 7SwiftUI6ZStackV AA14LinearGradientV
++ _symbolic _____y_____G 7SwiftUI7BindingV 09ShazamKitB016RecognitionStateO
++ _symbolic _____y_____G 7SwiftUI7BindingV AA14ScrollPositionV
++ _symbolic _____y_____G s11_SetStorageC 7Combine14AnyCancellableC
++ _symbolic _____y_____G s11_SetStorageC 7SwiftUI18PresentationDetentV
++ _symbolic _____y_____G s16IndexingIteratorV 10Foundation16AttributedStringV4RunsV
++ _symbolic _____y_____G s19PartialRangeThroughV 7SwiftUI15DynamicTypeSizeO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 11ShazamKitUI15RematchedResultO10CodingKeys33_0ACC62D301E450AA29FD4FFFA8AA9303LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 11ShazamKitUI15RematchedResultO10CodingKeys33_0ACC62D301E450AA29FD4FFFA8AA9303LLO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 11ShazamKitUI15DesignTimeTrackV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 11ShazamKitUI18DesignTimePlaylistV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 11ShazamKitUI18TrackMetadataFieldO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 11ShazamKitUI26DesignTimeStreamingServiceV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI18PresentationDetentV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI19AccessibilityTraitsV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI5ColorV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI8GradientV4StopV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC s5UInt8V
++ _symbolic _____y_____GSg 11ShazamKitUI15TrackActionItemO AA010DesignTimeD0V
++ _symbolic _____y_____G______Sgt 7SwiftUI22PlaceholderContentViewV 09ShazamKitB0018ArtistProfileTitleE0V AA4TextV
++ _symbolic _____y_____SgG 7SwiftUI11EnvironmentV AA22UserInterfaceSizeClassO
++ _symbolic _____y_____SgG 7SwiftUI30_EnvironmentKeyWritingModifierV 09ShazamKitB00G5ToastC
++ _symbolic _____y_____SgG 7SwiftUI30_EnvironmentKeyWritingModifierV AA13AnyShapeStyleV
++ _symbolic _____y_____SgG 7SwiftUI30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____y_____SgG 7SwiftUI30_EnvironmentKeyWritingModifierV AA4TextV4CaseO
++ _symbolic _____y_____SgG 7SwiftUI5StateV 010_MusicKit_aB00D17SubscriptionOfferV7OptionsV
++ _symbolic _____y_____SgG 7SwiftUI5StateV 09ShazamKitB016TrackActionToastO
++ _symbolic _____y_____SgG 7SwiftUI5StateV 09ShazamKitB018DestinationURLItem33_BE2C47A1C92387F9A819DE6DC3DC9254LLV
++ _symbolic _____y_____SgG 7SwiftUI5StateV 09ShazamKitB030TrackPreviewUpsellViewModifierV34CampaignOfferSheetPresentationItem33_035C5616A50B13550EC42A921883DBFCLLV
++ _symbolic _____y_____SgG 7SwiftUI5StateV 10Foundation16AttributedStringV
++ _symbolic _____y_____SgG 7SwiftUI5StateV 10Foundation3URLV
++ _symbolic _____y_____SgG 7SwiftUI5StateV 10Foundation4DateV
++ _symbolic _____y_____SgG 7SwiftUI5StateV AA5ImageV
++ _symbolic _____y_____SgG 7SwiftUI5StateV So6CGRectV
++ _symbolic _____y_____SgG 7SwiftUI5StateV So6CGSizeV
++ _symbolic _____y_____SgG 7SwiftUI7BindingV 09ShazamKitB016TrackActionToastO
++ _symbolic _____y_____SgG 7SwiftUI7BindingV 09ShazamKitB018DestinationURLItem33_BE2C47A1C92387F9A819DE6DC3DC9254LLV
++ _symbolic _____y_____SgG 7SwiftUI7BindingV 10Foundation4DateV
++ _symbolic _____y_____SgG 7SwiftUI7BindingV AA5ImageV
++ _symbolic _____y_____Sg_G 7SwiftUI11EnvironmentV7ContentO AA22UserInterfaceSizeClassO
++ _symbolic _____y______AAQo_ 7SwiftUI4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV
++ _symbolic _____y______ABtG s23_ContiguousArrayStorageC So19SHMediaItemPropertya
++ _symbolic _____y______G 7SwiftUI11EnvironmentV7ContentO AA10ScenePhaseO
++ _symbolic _____y______G 7SwiftUI11EnvironmentV7ContentO AA11ColorSchemeO
++ _symbolic _____y______G 7SwiftUI11EnvironmentV7ContentO AA13DismissActionV
++ _symbolic _____y______G 7SwiftUI11EnvironmentV7ContentO AA13OpenURLActionV
++ _symbolic _____y______G 7SwiftUI11EnvironmentV7ContentO AA15DynamicTypeSizeO
++ _symbolic _____y______G 7SwiftUI11EnvironmentV7ContentO AA15LayoutDirectionO
++ _symbolic _____y______Qo_ 7SwiftUI12VisualEffectPAAE7opacityyQrSdFQO AA05EmptycD0V
++ _symbolic _____y______Qo_ 7SwiftUI4ViewPAAE10fontWeightyQrAA4FontV0E0VSgFQO AA5ImageV
++ _symbolic _____y______Qo_ 7SwiftUI4ViewPAAE10textSuffixyQrAA4TextV0E0VFQO AF
++ _symbolic _____y______Qo_ 7SwiftUI4ViewPAAE15navigationTitleyQrAA4TextVFQO 09ShazamKitB00g3WebC0V
++ _symbolic _____y______Qo_ 7SwiftUI4ViewPAAE8redacted6reasonQrAA16RedactionReasonsV_tFQO AA4TextV
++ _symbolic _____y__________G 11ShazamKitUI0A14AppStoreBannerV AA0deF0V 05SwiftC09EmptyViewV
++ _symbolic _____y__________G 11ShazamKitUI13OpenURLButtonV 05SwiftC04TextV AD5ImageV
++ _symbolic _____y__________G 11ShazamKitUI15RecognitionViewV AA0D5LabelV AA0D6ButtonV
++ _symbolic _____y__________G 11ShazamKitUI26DynamicHeightSheetModifierV AA17PreviewUpsellView33_564DD8EC8C20C27E4930C8D68F6A215FLLV AA0hI12ActionButtonAELLV
++ _symbolic _____y__________G 7SwiftUI10_ShapeViewV AA017ContainerRelativeC0V AA8MaterialV
++ _symbolic _____y__________G 7SwiftUI12ProgressViewV AA4TextV AA05EmptyD0V
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 09ShazamKitB013ListeningViewV AD0g5StyleH8Modifier33_11EDDD40B5FC0FC3F974EEACF119EFA3LLV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 09ShazamKitB016NavigationButtonV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 09ShazamKitB017MatchResultTitlesV AA16_FlexFrameLayoutV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 09ShazamKitB022ArtworkPlaceholderViewV AD010BackgroundG5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 09ShazamKitB022ArtworkPlaceholderViewV AD04SongG5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 09ShazamKitB022ArtworkPlaceholderViewV AD06ArtistG5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 09ShazamKitB024MusicalFeaturesBadgeViewV AA16_FlexFrameLayoutV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 09ShazamKitB025AnimatedArtworkPlayerViewV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 09ShazamKitB025ClassicListeningStyleViewV AA18_AspectRatioLayoutV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 09ShazamKitB09ToastViewV AA25_AppearanceActionModifierV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA12_ScaleEffectV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA4TextV AA12_FrameLayoutV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA4TextV AA14_OpacityEffectV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA4TextV AA14_PaddingLayoutV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA4TextV AA16_FlexFrameLayoutV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA4TextV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA5ImageV AA14_OpacityEffectV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA7DividerV AA14_PaddingLayoutV
++ _symbolic _____y__________G 7SwiftUI19_ConditionalContentV 09ShazamKitB017TrackSectionTitleV AA9EmptyViewV
++ _symbolic _____y__________G 7SwiftUI19_ConditionalContentV AA4TextV AA5ImageV
++ _symbolic _____y__________G 7SwiftUI19_ConditionalContentV AA5ImageV 09ShazamKitB022ArtworkPlaceholderViewV
++ _symbolic _____y__________G 7SwiftUI34_InsettableBackgroundShapeModifierV AA5ColorV AA7CapsuleV
++ _symbolic _____y__________G 7SwiftUI34_InsettableBackgroundShapeModifierV AA8MaterialV AA16RoundedRectangleV
++ _symbolic _____y__________G 7SwiftUI5LabelV AA4TextV AA5ImageV
++ _symbolic _____y__________GSg 7SwiftUI15ModifiedContentV 09ShazamKitB024MusicalFeaturesBadgeViewV AA16_FlexFrameLayoutV
++ _symbolic _____y__________GSg 7SwiftUI15ModifiedContentV 09ShazamKitB025AnimatedArtworkPlayerViewV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y__________GSg 7SwiftUI15ModifiedContentV AA4TextV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y__________GSg 7SwiftUI15ModifiedContentV AA7DividerV AA14_PaddingLayoutV
++ _symbolic _____y__________G_ADt 7SwiftUI15ModifiedContentV AA4TextV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y___________G 11ShazamKitUI0A14AppStoreBannerV0adeF18BackgroundModifier33_676D130147FB3ECD9461848F7B3B03D1LLV AA0deF0V 05SwiftC09EmptyViewV
++ _symbolic _____y___________G 7SwiftUI12TimelineViewV7ContextV AA011EveryMinuteC8ScheduleV s5NeverO
++ _symbolic _____y___________G_____y_____GIegnr_ 7SwiftUI12TimelineViewV7ContextV AA011EveryMinuteC8ScheduleV s5NeverO 09ShazamKitB0016CircularProgressD0V AA5ColorV
++ _symbolic _____y_______________G 11ShazamKitUI25TrackRecognitionLabelViewV AA0e4DateF0V 05SwiftC04TextV AA015LocationAddressF0V
++ _symbolic _____y_______________G 7SwiftUI15StrokeShapeViewV AA16RoundedRectangleV AA5ColorV AA05EmptyE0V
++ _symbolic _____y_______________G 7SwiftUI15StrokeShapeViewV AA16RoundedRectangleV6_InsetV AA5ColorV AA05EmptyE0V
++ _symbolic _____y_______________G 7SwiftUI21StrokeBorderShapeViewV AA6CircleV AA15AngularGradientV AA05EmptyF0V
++ _symbolic _____y___________tG 7SwiftUI9TupleViewV AA23LabelStyleConfigurationV4IconV AE5TitleV
++ _symbolic _____y___________tG 7SwiftUI9TupleViewV AA23LabelStyleConfigurationV5TitleV AE4IconV
++ _symbolic _____y___________yACy_____yACy_____y_____G_____G______Qo______y_____SgGG_____GtG 7SwiftUI9TupleViewV AA7DividerV AA15ModifiedContentV AA0D0PAAE11buttonStyleyQrqd__AA015PrimitiveButtonI0Rd__lFQO AA0K0V AA4TextV AA14_PaddingLayoutV AA010BorderlesskI0V AA30_EnvironmentKeyWritingModifierV AA08AnyShapeI0V AA023AccessibilityAttachmentS0V
++ _symbolic _____y___________yACy_____yACy_____y_____G_____G______Qo______y_____SgGG_____GtGSg 7SwiftUI9TupleViewV AA7DividerV AA15ModifiedContentV AA0D0PAAE11buttonStyleyQrqd__AA015PrimitiveButtonI0Rd__lFQO AA0K0V AA4TextV AA14_PaddingLayoutV AA010BorderlesskI0V AA30_EnvironmentKeyWritingModifierV AA08AnyShapeI0V AA023AccessibilityAttachmentS0V
++ _symbolic _____y___________y________________y__________GtGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV AA05TupleD0V 09ShazamKitB023MatchResultBannerHeaderV AA7DividerV AA15ModifiedContentV AA4TextV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y___________y___________tGG 7SwiftUI13_VariadicViewO4TreeV AA13_HStackLayoutV AA05TupleD0V AA23LabelStyleConfigurationV5TitleV AK4IconV
++ _symbolic _____y___________y___________tGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV AA05TupleD0V 09ShazamKitB023MatchResultBannerHeaderV AA7DividerV
++ _symbolic _____y___________y___________yAEyAEy_____yAEy_____y_____y__________G______Qo______y_____GGSgG_____G_____G_____yAEyAEyAEy_____y__________G_____y_____GG_____G_____GGGtGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV AA05TupleD0V AA6SpacerV AA15ModifiedContentV AA6ZStackV AA0D0PAAE10labelStyleyQrqd__AA05LabelN0Rd__lFQO AA0O0V AA4TextV AA5ImageV 09ShazamKitB005ToastdoN0V AA21_TraitWritingModifierV AA010TransitionU3KeyV AA08_PaddingG0V AA010_FlexFrameG0V AA011_BackgroundW0V AA06_ShapeD0V AA22ContainerRelativeShapeV AA8MaterialV AA11_MaskEffectV AA14LinearGradientV AA024_SafeAreaRegionsIgnoringG0V AA14_OpacityEffectV
++ _symbolic _____y___________y_____yAAG______SgtGQo_ 7SwiftUI4ViewPAAE18accessibilityLabel7contentQrqd__AA018PlaceholderContentC0VyxGXE_tAaBRd__lFQO 09ShazamKitB0018ArtistProfileTitleC0V AA05TupleC0V AG AA4TextV
++ _symbolic _____y___________y_____yADyADyADy__________G_____G_____y_____y__________GGG_____GSg_ADyADy__________G_____y_____GGADyAtYGSgtGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV AA05TupleD0V AA15ModifiedContentV AA5ImageV AA012_AspectRatioG0V AA08_PaddingG0V AA19_BackgroundModifierV AA06_ShapeD0V AA6CircleV AA012HierarchicalQ5StyleV AA06_FrameG0V AA4TextV AA023AccessibilityAttachmentP0V AA022_EnvironmentKeyWritingP0V AA0V9AlignmentO
++ _symbolic _____y___________y_____yADyADy__________ySiSgGG_____G_____G_ADyAeLGSgtGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV AA05TupleD0V AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA010_FixedSizeG0V AA023AccessibilityAttachmentO0V
++ _symbolic _____y___________y_____yADyADy__________y_____GG_____y_____SgGG_____G_ADyADy__________GAOGADy_____y_____yADyADyAeMGAOGG______Qo_AFy_____GGSgtGG 7SwiftUI13_VariadicViewO4TreeV AA13_HStackLayoutV AA05TupleD0V AA15ModifiedContentV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA022_EnvironmentKeyWritingN0V AA4FontV AA023AccessibilityAttachmentN0V AA4TextV AA010_FlexFrameG0V AA0D0PAAE06buttonM0yQrqd__AA015PrimitiveButtonM0Rd__lFQO AA6ButtonV AA016BorderlessButtonM0V AA017HierarchicalShapeM0V
++ _symbolic _____y___________y_____yADyADy_____yACyADy_____y_____y_____G_Qo______G______yACyADyADyADy__________ySiSgGG_____GAJG_ADyAmJGSgtGGtGG_____G_____GA1_G_ACy______ADyADy_____yADy_____yAMGA1_G______Qo_ANy_____SgGGAJGtGSgtGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV AA05TupleD0V AA15ModifiedContentV AA6HStackV AA0D0PAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO 09ShazamKitB0019StatusBadgedArtworkD0V AT0v11PlaceholderD0V AA0O18AttachmentModifierV AA0F0V AA4TextV AA022_EnvironmentKeyWritingY0V AA010_FixedSizeG0V AA010_FlexFrameG0V AA08_PaddingG0V AA7DividerV AoAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO AA6ButtonV AA21BorderlessButtonStyleV AA13AnyShapeStyleV
++ _symbolic _____y___________y_____yADy__________G_____G_A2iDy_____AFGtGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV AA05TupleD0V AA15ModifiedContentV AA4TextV AA08_PaddingG0V AA31AccessibilityAttachmentModifierV AA7DividerV
++ _symbolic _____y___________y_____yADy__________y_____SgGG_____G_ADyADyADy_____AIGAFySiSgGGAFySbGGtGG 7SwiftUI13_VariadicViewO4TreeV AA13_HStackLayoutV AA05TupleD0V AA15ModifiedContentV AA23LabelStyleConfigurationV4IconV AA30_EnvironmentKeyWritingModifierV AA4FontV AA06_FrameG0V AM5TitleV
++ _symbolic _____y___________y_____yADy__________y_____SgGG_____y_____GGGtG 7SwiftUI9TupleViewV AA4TextV AA018PlaceholderContentD0V AA08ModifiedG0V 09ShazamKitB021RecognitionCountLabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA016_ForegroundStyleQ0V AA017HierarchicalShapeT0V
++ _symbolic _____y___________y_____y__________G_AGtGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV AA05TupleD0V AA15ModifiedContentV AA4TextV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y___________y_____y___________tGADyAF_AEtGGG 7SwiftUI13_VariadicViewO4TreeV AA13_HStackLayoutV AA19_ConditionalContentV AA05TupleD0V AA23LabelStyleConfigurationV4IconV AM5TitleV
++ _symbolic _____y___________y_____y_____yADyADyADy_____yADy__________y_____SgGG_Qo______y_____GGAFySiSgGGAFy_____GG______y_____GQo______GADy_____yADyADyAjQGATG_AXQo_AZGGG 7SwiftUI13_VariadicViewO4TreeV AA13_VStackLayoutV 09ShazamKitB0020RecognitionDateLabelD0V AA15ModifiedContentV AA0D0PAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicpQ0O5BoundRtd__lFQO AnAE10fontWeightyQrAA4FontV0U0VSgFQO AH0jkL0V AA30_EnvironmentKeyWritingModifierV AV AA016_ForegroundStyleZ0V AA22HierarchicalShapeStyleV AA4TextV14TruncationModeO s19PartialRangeThroughV AQ AA023AccessibilityAttachmentZ0V AnAEAOyQrqd__SXRd__AqSRSlFQO
++ _symbolic _____y___________y_____y_____yADyADy__________G_____G_____ySbGG_Qo__ADyADyADyADyADy_____y_____AOG_____G_____y_____GGAFGAHGAKGAMtGG 7SwiftUI13_VariadicViewO4TreeV AA13_ZStackLayoutV AA05TupleD0V AA0D0PAAE15dynamicTypeSizeyQrAA07DynamicjK0OFQO AA15ModifiedContentV AA5ImageV AA14_OpacityEffectV AA06_ScaleQ0V AA18_AnimationModifierV AA08ProgressD0V AA05EmptyD0V AA06_FixedkG0V AA022_EnvironmentKeyWritingT0V AA07ControlK0O
++ _symbolic _____y___________y_____y_____y__________G______Qo______y_____GGSgG 7SwiftUI13_VariadicViewO4TreeV AA13_ZStackLayoutV AA15ModifiedContentV AA0D0PAAE10labelStyleyQrqd__AA05LabelK0Rd__lFQO AA0L0V AA4TextV AA5ImageV 09ShazamKitB005ToastdlK0V AA21_TraitWritingModifierV AA010TransitionR3KeyV
++ _symbolic _____y___________y_____y_____y_____y_____G_Qo______G______yACyADyADyADy__________ySiSgGG_____GAIG_ADyAlIGSgtGGtGG 7SwiftUI13_VariadicViewO4TreeV AA13_HStackLayoutV AA05TupleD0V AA15ModifiedContentV AA0D0PAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO 09ShazamKitB0019StatusBadgedArtworkD0V AR0u11PlaceholderD0V AA0N18AttachmentModifierV AA6VStackV AA4TextV AA022_EnvironmentKeyWritingX0V AA010_FixedSizeG0V
++ _symbolic _____y__________yAAyAAyAAyAAy__________G_____G_____GAIGGG 7SwiftUI15ModifiedContentV AA9RectangleV AA16_OverlayModifierV AA6CircleV AA12_FrameLayoutV AA16_BlendModeEffectV AA017_AlignmentWritingG0V
++ _symbolic _____y__________yAAyAAyAAy__________G_____yABSgGG_____GSgGG 7SwiftUI15ModifiedContentV AA5ColorV AA16_OverlayModifierV AA5ImageV AA18_AspectRatioLayoutV AA022_EnvironmentKeyWritingG0V AA06_FrameK0V
++ _symbolic _____y__________yABGG 7SwiftUI15ModifiedContentV AA5ImageV AA19_TaskValueModifier2V
++ _symbolic _____y__________ySSGG 7SwiftUI15ModifiedContentV AA4TextV AA22_MatchedGeometryEffectV
++ _symbolic _____y__________ySiSgGG 7SwiftUI15ModifiedContentV 09ShazamKitB013TruncatedTextV AA30_EnvironmentKeyWritingModifierV
++ _symbolic _____y__________ySiSgGG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV
++ _symbolic _____y__________y_____ADGG 7SwiftUI15ModifiedContentV AA5ImageV AA25_ForegroundStyleModifier2V AA5ColorV
++ _symbolic _____y__________y_____GG 7SwiftUI15ModifiedContentV 09ShazamKitB022ArtworkPlaceholderViewV AA21_TraitWritingModifierV AA010TransitionJ3KeyV
++ _symbolic _____y__________y_____GG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO
++ _symbolic _____y__________y_____GG 7SwiftUI15ModifiedContentV AA5ImageV AA21_TraitWritingModifierV AA010TransitionF3KeyV
++ _symbolic _____y__________y_____GG 7SwiftUI15ModifiedContentV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV
++ _symbolic _____y__________y_____GG 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA0D10TransitionV
++ _symbolic _____y__________y_____GG 7SwiftUI15ModifiedContentV AA9RectangleV AA24_ForegroundStyleModifierV AA5ColorV
++ _symbolic _____y__________y_____G_G 7SwiftUI12TimelineViewV7ContextV AA09AnimationC8ScheduleV 09ShazamKitB0016CircularProgressD0V AA5ColorV
++ _symbolic _____y__________y_____SgGG 7SwiftUI15ModifiedContentV 09ShazamKitB020RecognitionDateLabelV AA30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____y__________y_____SgGG 7SwiftUI15ModifiedContentV 09ShazamKitB021RecognitionCountLabelV AA30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____y__________y_____SgGG 7SwiftUI15ModifiedContentV AA23LabelStyleConfigurationV4IconV AA30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____y__________y_____SgGG 7SwiftUI15ModifiedContentV AA23LabelStyleConfigurationV5TitleV AA30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____y__________y_____SgGG 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____y__________y_____SgGG 7SwiftUI15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA5ColorV
++ _symbolic _____y__________y_____SgGG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AE4CaseO
++ _symbolic _____y__________y_____SgGG 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____y__________y_____SgGG 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA5ColorV
++ _symbolic _____y__________y__________GG 7SwiftUI19_ConditionalContentV AA9EmptyViewV 09ShazamKitB0011RecognitionF0V AF0I5LabelV AF0I6ButtonV
++ _symbolic _____y__________y__________GSgG 11ShazamKitUI12OpenURLLabelV 05SwiftC04TextV AD19_ConditionalContentV AD5ImageV AD9EmptyViewV
++ _symbolic _____y__________y_____yADyADy__________y_____SgGGAFy_____SgGG_____y_____y_____GAPy_____GGGGG 7SwiftUI19_ConditionalContentV AA7AnyViewV AA6ButtonV AA08ModifiedD0V AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA017HierarchicalShapesM0V AA0rS0V AA04FillvS0V
++ _symbolic _____y__________y_____yADyADy__________y_____SgGGAFy_____SgGG_____y_____y_____GAPy_____GGGG_G 7SwiftUI19_ConditionalContentV7StorageO AA7AnyViewV AA6ButtonV AA08ModifiedD0V AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA017HierarchicalShapetN0V AA0sT0V AA04FillwT0V
++ _symbolic _____y__________y_____y______Qo_______y______y______yyt_____GQo_Qo_Qo_G 7SwiftUI15NavigationStackV AA0C4PathV AA4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AgAE15navigationTitleyQrAA4TextVFQO 09ShazamKitB00n3WebF0V AA0iJ7BuilderV10buildBlockyQrxAaJRzlFZQO ArSyQrxAaJRzlFZQO AA0I4ItemV AN0C6ButtonV
++ _symbolic _____y__________y_____y__________y_____yxGSg_AGtGG______Qo_G 7SwiftUI19_ConditionalContentV 09ShazamKitB024PlaylistLibraryEmptyViewV AA0J0PAAE9listStyleyQrqd__AA04ListL0Rd__lFQO AA0M0V s5NeverO AA05TupleJ0V AD0gH7SectionV AA05PlainmL0V
++ _symbolic _____y__________y_____y_____y_____y_____y_____yACyACyACyACy_____y_____yxG_Qo______yACyACyACyq______G_____y_____GG_____y_____GGGG_____GANy_____GGAHGALG______y______yyt_____y__________yACyACyACy__________y_____SgGGA4_y_____SgGG_____y_____y_____GA14_y_____GGGGGGQo_Qo__Qo__AOQo__AOQo__AVQo_G 7SwiftUI15NavigationStackV AA0C4PathV AA4ViewPAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQO AgAEAhiJ_Qrqd___SbyyctSQRd__lFQO AgAEAhiJ_Qrqd___SbyyctSQRd__lFQO AgAE19presentationDetentsyQrShyAA18PresentationDetentVGFQO AgAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AA08ModifiedR0V AgAE20scrollBounceBehavior_4axesQrAA06ScrolluV0V_AA4AxisO3SetVtFQO 09ShazamKitB008ObservedxF0V AA06_InsetF8ModifierV AA16_FlexFrameLayoutV AA24_BackgroundStyleModifierV AA5ColorV AA23_GeometryActionModifierV 12CoreGraphics7CGFloatV AA30_SafeAreaRegionsIgnoringLayoutV AA10EdgeInsetsV AA0qR7BuilderV10buildBlockyQrxAaQRzlFZQO AA0Q4ItemV AA012_ConditionalR0V AA03AnyF0V AA6ButtonV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA30HierarchicalShapeStyleModifierV AA15ForegroundStyleV AA14FillShapeStyleV
++ _symbolic _____y______pG s23_ContiguousArrayStorageC s7CVarArgP
++ _symbolic _____y______y_So13AVPlayerLayerCSbGSo17OS_dispatch_queueCG 7Combine10PublishersO9ReceiveOnV So8NSObjectC10FoundationE26KeyValueObservingPublisherV
++ _symbolic _____y______y______y_So13AVPlayerLayerCSbGSo17OS_dispatch_queueCGG 7Combine10PublishersO6FilterV AC9ReceiveOnV So8NSObjectC10FoundationE26KeyValueObservingPublisherV
++ _symbolic _____y______y______y______y_So13AVPlayerLayerCSbGSo17OS_dispatch_queueCGGG 7Combine10PublishersO5FirstV AC6FilterV AC9ReceiveOnV So8NSObjectC10FoundationE26KeyValueObservingPublisherV
++ _symbolic _____y______y______yyt_____GQo_Qo_ 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AcDyQrxAaERzlFZQO AA0C4ItemV 09ShazamKitB016NavigationButtonV
++ _symbolic _____y______y______yyt_____yAByAByABy__________G_____y_____GGAFySiSgGG_____GGQo_SgQo_ 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AcDyQrxAaERzlFZQO AA0C4ItemV AA08ModifiedD0V AA4TextV AA14_OpacityEffectV AA30_EnvironmentKeyWritingModifierV AA0J9AlignmentO AA023AccessibilityAttachmentP0V
++ _symbolic _____y______y______yyt_____y_____y_____y_____y__________GG______Qo______GGQo_SgQo_ 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AcDyQrxAaERzlFZQO AA0C4ItemV AA08ModifiedD0V AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonL0Rd__lFQO AA0N0V AA012_ConditionalD0V AA4TextV AA5ImageV AA017BorderedProminentnL0V AA31AccessibilityAttachmentModifierV
++ _symbolic _____y______y_____y_____y_____y_____y_____G_____AH_____G_____GSg______yxGtGGQo_ 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C9ItemGroupV AA9TupleViewV AA08ModifiedD0V AA9ShareLinkV s15CollectionOfOneV 10Foundation3URLV s5NeverO AA07DefaultmN5LabelV AA31AccessibilityAttachmentModifierV 09ShazamKitB005TrackC10ActionMenuV
++ _symbolic _____y______yptG s23_ContiguousArrayStorageC So19SHMediaItemPropertya
++ _symbolic _____y______yptG s23_ContiguousArrayStorageC So42NSAttributedStringDocumentReadingOptionKeya
++ _symbolic _____y______yyt_____GQo_ 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C4ItemV 09ShazamKitB016NavigationButtonV
++ _symbolic _____y______yyt_____GQo_ 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C4ItemV 09ShazamKitB019NoMatchActionButton33_6561A5CBF7DC6BD195431B6114BF7F9DLLV
++ _symbolic _____y______yyt_____GQo_Sg 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C4ItemV 09ShazamKitB019NoMatchActionButton33_6561A5CBF7DC6BD195431B6114BF7F9DLLV
++ _symbolic _____y______yyt_____GQo_Sg_AAyyt_____Gt 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C4ItemV 09ShazamKitB019NoMatchActionButton33_6561A5CBF7DC6BD195431B6114BF7F9DLLV AH010NavigationN0V
++ _symbolic _____y______yyt_____yAByAByABy__________G_____y_____GGAFySiSgGG_____GGQo_ 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C4ItemV AA08ModifiedD0V AA4TextV AA14_OpacityEffectV AA30_EnvironmentKeyWritingModifierV AA0J9AlignmentO AA023AccessibilityAttachmentP0V
++ _symbolic _____y______yyt_____yAByAByABy__________G_____y_____GGAFySiSgGG_____GGQo_Sg 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C4ItemV AA08ModifiedD0V AA4TextV AA14_OpacityEffectV AA30_EnvironmentKeyWritingModifierV AA0J9AlignmentO AA023AccessibilityAttachmentP0V
++ _symbolic _____y______yyt_____y__________GGQo_ 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C4ItemV AA08ModifiedD0V 09ShazamKitB016NavigationButtonV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y______yyt_____y__________y_____yAEyAEy__________y_____SgGGAGy_____SgGG_____y_____y_____GAQy_____GGGGGGQo_ 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C4ItemV AA012_ConditionalD0V AA7AnyViewV AA6ButtonV AA08ModifiedD0V AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA017HierarchicalShapexR0V AA0wX0V AA09FillShapeX0V
++ _symbolic _____y______yyt_____y_____y_____y_____y__________GG______Qo______GGQo_ 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C4ItemV AA08ModifiedD0V AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonL0Rd__lFQO AA0N0V AA012_ConditionalD0V AA4TextV AA5ImageV AA017BorderedProminentnL0V AA31AccessibilityAttachmentModifierV
++ _symbolic _____y______yyt_____y_____y_____y_____y__________GG______Qo______GGQo_Sg 7SwiftUI21ToolbarContentBuilderV10buildBlockyQrxAA0cD0RzlFZQO AA0C4ItemV AA08ModifiedD0V AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonL0Rd__lFQO AA0N0V AA012_ConditionalD0V AA4TextV AA5ImageV AA017BorderedProminentnL0V AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____yAAyAAyAAyAAyAAy__________ySiSgGG_____y_____GG_____G_____G_____yAI_____GGGANG 7SwiftUI15ModifiedContentV AA6ButtonV AA4TextV AA30_EnvironmentKeyWritingModifierV AA016_ForegroundStyleJ0V AA5ColorV AA14_PaddingLayoutV AA010_FlexFrameO0V AA026_InsettableBackgroundShapeJ0V AA7CapsuleV
++ _symbolic _____y_____yAAyAAyAAyAAy__________y_____SgGGACy_____SgGG_____G_____yAAy_____y__________y_____GG_____y_____GGSgGG_SNy_____GQo______yARGG 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA08AnyShapeL0V AA14_PaddingLayoutV AA08_OverlayR0V AA08TimelineE0V AA09AnimationY8ScheduleV 09ShazamKitB0016CircularProgressE0V AA5ColorV AA06_TraitqR0V AA015TransitionTraitP0V AH AA011_ForegroundlR0V
++ _symbolic _____y_____yAAyAAyAAy__________G_____y_____GG_____G_____G_SSQo_ 7SwiftUI4ViewPAAE15navigationTitleyQrqd__SyRd__lFQO AA15ModifiedContentV AA4TextV AA16_FlexFrameLayoutV AA30_EnvironmentKeyWritingModifierV AA0H9AlignmentO AA08_PaddingK0V AA08SafeAreaqO0V
++ _symbolic _____y_____yAAyAAyABy_____y______ACQo______GAByAD_____GGAByAD_____GG_____y_____GGAByAAyAAyABy_____yADGAEGAByArGGGAByArJGGAOGG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AQ06ArtistqR0ASLLV AQ010BackgroundqR0ASLLV AA21_TraitWritingModifierV AA18TransitionTraitKeyV AQ08AnimatedqF0V
++ _symbolic _____y_____yAAyAAy__________G_____G_____ySbGG_Qo_ 7SwiftUI4ViewPAAE15dynamicTypeSizeyQrAA07DynamiceF0OFQO AA15ModifiedContentV AA5ImageV AA14_OpacityEffectV AA06_ScaleL0V AA18_AnimationModifierV
++ _symbolic _____y_____yAAyAAy__________G_____G_____ySbGG_Qo__AAyAAyAAyAAyAAy_____y_____ALG_____G_____y_____GGACGAEGAHGAJt 7SwiftUI4ViewPAAE15dynamicTypeSizeyQrAA07DynamiceF0OFQO AA15ModifiedContentV AA5ImageV AA14_OpacityEffectV AA06_ScaleL0V AA18_AnimationModifierV AA08ProgressC0V AA05EmptyC0V AA06_FixedF6LayoutV AA022_EnvironmentKeyWritingO0V AA07ControlF0O
++ _symbolic _____y_____yAAyAAy__________y_____AEGG_____yAESgGGG_____G 7SwiftUI15ModifiedContentV AA6ButtonV AA5ImageV AA25_ForegroundStyleModifier2V AA5ColorV AA30_EnvironmentKeyWritingModifierV AA023AccessibilityAttachmentN0V
++ _symbolic _____y_____yAAyAAy__________y_____SgGGACySiSgGGACy_____GG______y_____GQo_ 7SwiftUI4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamiceF0O5BoundRtd__lFQO AA15ModifiedContentV 09ShazamKitB020RecognitionDateLabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA4TextV14TruncationModeO s19PartialRangeThroughV AF
++ _symbolic _____y_____yAAyAAy__________y_____SgGGACySiSgGG_SNy_____GQo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AH AA14_PaddingLayoutV
++ _symbolic _____y_____yAAyAAy_____yAAy__________y_____SgGG_Qo______y_____GGACySiSgGGACy_____GG______y_____GQo_ 7SwiftUI4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamiceF0O5BoundRtd__lFQO AA15ModifiedContentV AcAE10fontWeightyQrAA4FontV0L0VSgFQO 09ShazamKitB020RecognitionDateLabelV AA30_EnvironmentKeyWritingModifierV AM AA016_ForegroundStyleV0V AA017HierarchicalShapeX0V AA4TextV14TruncationModeO s19PartialRangeThroughV AF
++ _symbolic _____y_____yAAyAAy_____y_____y__________G_Qo______y_____SgGG_____y_____GGGAHy_____SgGG 7SwiftUI15ModifiedContentV AA6ButtonV AA4ViewPAAE10fontWeightyQrAA4FontV0H0VSgFQO AA5LabelV AA4TextV AA5ImageV AA30_EnvironmentKeyWritingModifierV AJ AA016_ForegroundStyleP0V AA5ColorV AA08AnyShapeR0V
++ _symbolic _____y_____yAAy__________GAAy_____y_____yAAyAAy__________GADG_A2kAy_____AIGtGG_____GG_____yAeQ_GG 7SwiftUI15ModifiedContentV 09ShazamKitB00E14AppStoreBannerV AD0ghI0V AA31AccessibilityAttachmentModifierV AA6VStackV AA9TupleViewV AA4TextV AA14_PaddingLayoutV AA7DividerV AA010_FlexFrameR0V AF0eghi10BackgroundL033_676D130147FB3ECD9461848F7B3B03D1LLV
++ _symbolic _____y_____yAAy__________G_____y_____GG_SbQo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA12_ScaleEffectV AA18_AnimationModifierV 12CoreGraphics7CGFloatV
++ _symbolic _____y_____yAAy__________ySiSgGG_Qo______y_____y_____yAAyAAyAAyAAy__________GACy_____GG_____G_____G_SSQo__Qo_GG 7SwiftUI15ModifiedContentV AA4ViewPAAE12onTapGesture5count7performQrSi_yyctFQO 09ShazamKitB013TruncatedTextV AA30_EnvironmentKeyWritingModifierV AI0n9PresentereR0V AeAE29navigationBarTitleDisplayModeyQrAA010NavigationU4ItemV0vwX0OFQO AeAE0tV0yQrqd__SyRd__lFQO AA0N0V AA16_FlexFrameLayoutV AA0N9AlignmentO AA14_PaddingLayoutV AA015SafeAreaPaddingR0V
++ _symbolic _____y_____yAAy__________y_____GGG_____G 7SwiftUI15ModifiedContentV AA6ButtonV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0F9AlignmentO AA023AccessibilityAttachmentJ0V
++ _symbolic _____y_____yAAy__________y_____GG_Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AA0D10TransitionV AA0i10AttachmentP0V
++ _symbolic _____y_____yAAy__________y_____SgGG_Qo______y_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO 09ShazamKitB020RecognitionDateLabelV AA30_EnvironmentKeyWritingModifierV AH AA016_ForegroundStyleQ0V AA017HierarchicalShapeS0V
++ _symbolic _____y_____yAAy__________y_____SgGG_____y_____GG______y___________yAKGtGQo_ 7SwiftUI4ViewPAAE18accessibilityLabel7contentQrqd__AA018PlaceholderContentC0VyxGXE_tAaBRd__lFQO AA08ModifiedH0V 09ShazamKitB0016RecognitionCountE0V AA30_EnvironmentKeyWritingModifierV AA4FontV AA016_ForegroundStyleQ0V AA017HierarchicalShapeT0V AA05TupleC0V AA4TextV AG
++ _symbolic _____y_____yAAy_____yAAyAAy_____y_____y__________G_Qo______y_____SgGG_____y_____GGGAHy_____SgGG______Qo_AHy_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonG0Rd__lFQO AA0I0V AeAE10fontWeightyQrAA4FontV0K0VSgFQO AA5LabelV AA4TextV AA5ImageV AA30_EnvironmentKeyWritingModifierV AL AA011_ForegroundgS0V AA5ColorV AA08AnyShapeG0V AA017BorderedProminentiG0V AA0i6BorderW0V
++ _symbolic _____y_____yAAy_____yAAy_____yAAyAAy_____y_____y__________G_Qo______y_____SgGG_____y_____GGGAHy_____SgGG______Qo_AHy_____GG_SSAByADGADQo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE5alert_11isPresented7actions7messageQrqd___AA7BindingVySbGqd_0_yXEqd_1_yXEtSyRd__AaDRd_0_AaDRd_1_r1_lFQO AeAE11buttonStyleyQrqd__AA015PrimitiveButtonM0Rd__lFQO AA0O0V AeAE10fontWeightyQrAA4FontV0Q0VSgFQO AA5LabelV AA4TextV AA5ImageV AA30_EnvironmentKeyWritingModifierV AS AA011_ForegroundmY0V AA5ColorV AA08AnyShapeM0V AA017BorderedProminentoM0V AA0O11BorderShapeV AA023AccessibilityAttachmentY0V
++ _symbolic _____y_____yAAy_____y_____G_____G______Qo______y_____SgGG 7SwiftUI15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonG0Rd__lFQO AA0I0V AA4TextV AA14_PaddingLayoutV AA010BorderlessiG0V AA30_EnvironmentKeyWritingModifierV AA08AnyShapeG0V
++ _symbolic _____y_____yAAy_____y_____G_____y_____GG_____G______Qo_ 7SwiftUI4ViewPAAE11buttonStyleyQrqd__AA06ButtonE0Rd__lFQO AA15ModifiedContentV AA0F0V 09ShazamKitB009ListeningC0V AA01_H13ShapeModifierV AA6CircleV AA023AccessibilityAttachmentM0V AJ011RecognitionfE033_40E509DF5024AAABD0931DE9899D0D38LLV
++ _symbolic _____y_____yAAy_____y__________G_____yAcD_GG______y_____GQo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO 09ShazamKitB00K14AppStoreBannerV AK0mnO0V AA05EmptyE0V AM0kmnO18BackgroundModifier33_676D130147FB3ECD9461848F7B3B03D1LLV s19PartialRangeThroughV AH AA12_FrameLayoutV
++ _symbolic _____y_____yAAy_____y___________y______yytAAy__________GGQo_Qo______GAEG_Qo_ 7SwiftUI4ViewPAAE29navigationBarTitleDisplayModeyQrAA010NavigationE4ItemV0fgH0OFQO AA15ModifiedContentV AcAE7toolbar7contentQrqd__yXE_tAA07ToolbarL0Rd__lFQO 09ShazamKitB00p3WebC0V AA0oL7BuilderV10buildBlockyQrxAaMRzlFZQO AA0oJ0V AN0I6ButtonV AA31AccessibilityAttachmentModifierV AA30_SafeAreaRegionsIgnoringLayoutV
++ _symbolic _____y_____yAAy_____y_____yAAyAAyAAyAAy__________G_____G_____y_____y__________GGG_____GSg_AAyAAy__________G_____y_____GGAAyAsXGSgtGG_____G_____G______y_____y______yyt_____GQo_Sg_A7_yyt_____GtGQo_ 7SwiftUI4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AA08ModifiedG0V AA6VStackV AA05TupleC0V AA5ImageV AA18_AspectRatioLayoutV AA08_PaddingN0V AA19_BackgroundModifierV AA06_ShapeC0V AA6CircleV AA012HierarchicalR5StyleV AA06_FrameN0V AA4TextV AA023AccessibilityAttachmentQ0V AA022_EnvironmentKeyWritingQ0V AA0W9AlignmentO AA05_FlexvN0V AA024_SafeAreaRegionsIgnoringN0V AA0jfG0V AA0fG7BuilderV10buildBlockyQrxAaFRzlFZQO AA0F4ItemV 09ShazamKitB019NoMatchActionButton33_6561A5CBF7DC6BD195431B6114BF7F9DLLV A20_16NavigationButtonV
++ _symbolic _____y_____yAAy_____y_____yAAy__________G_____G_Qo______y_____GG_____G______y_____GQo_ 7SwiftUI4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamiceF0O5BoundRtd__lFQO AA15ModifiedContentV AcAE10fontWeightyQrAA4FontV0L0VSgFQO AA5LabelV AA4TextV AA31AccessibilityAttachmentModifierV AA5ImageV AA022_EnvironmentKeyWritingR0V AA0O9AlignmentO AA14_PaddingLayoutV s19PartialRangeThroughV AF
++ _symbolic _____y_____yAAy_____y_____y__________G______Qo______y_____GGSgG_____G 7SwiftUI15ModifiedContentV AA6ZStackV AA4ViewPAAE10labelStyleyQrqd__AA05LabelH0Rd__lFQO AA0I0V AA4TextV AA5ImageV 09ShazamKitB005ToastfiH0V AA21_TraitWritingModifierV AA010TransitionO3KeyV AA14_PaddingLayoutV
++ _symbolic _____y_____yAAy_____y_____y_____y_____y______AAyAAyAAy_____yAAy_____y_____y__________G______Qo______y_____GGSgG_____G_____G_____yAAyAAyAAy_____y__________G_____y_____GG_____G_____GGGtGG_SbQo__Qo_A3_G_____G_Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA15ModifiedContentV AcAE12scenePaddingyQrAA4EdgeO3SetVFQO AcAE15sensoryFeedback7trigger_Qrqd___AA07SensoryP0VSgqd___qd__tctSQRd__lFQO AA6VStackV AA05TupleC0V AA6SpacerV AA6ZStackV AcAE10labelStyleyQrqd__AA05LabelX0Rd__lFQO AA0Y0V AA4TextV AA5ImageV 09ShazamKitB005ToastcyX0V AA21_TraitWritingModifierV AA18TransitionTraitKeyV AA01_L6LayoutV AA16_FlexFrameLayoutV AA19_BackgroundModifierV AA06_ShapeC0V AA22ContainerRelativeShapeV AA8MaterialV AA11_MaskEffectV AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV AA14_OpacityEffectV AA25_AllowsHitTestingModifierV
++ _symbolic _____y_____yAAy_____yxG_____G_____y___________y_____yAGG______SgtGQo_xG_____G 7SwiftUI15ModifiedContentV 09ShazamKitB017ArtistProfileViewV AD0gh7ArtworkI0V AA31AccessibilityAttachmentModifierV AA0I0PAAE18accessibilityLabel7contentQrqd__AA011PlaceholderdI0VyxGXE_tAaKRd__lFQO AD0gh5TitleI0V AA05TupleI0V AP AA4TextV AA16_FlexFrameLayoutV
++ _symbolic _____y_____yAAy_____yx_____yACyACyAAyACyACyAAy_____y______ADQo______GAAyAE_____GGAAyAE_____GG_____y_____GGAAyACyACyAAy_____yAEGAFGAAyAsHGGAAyAsKGGAPGGAAyACyACyAAy_____AFGAAyA_AHGGAAyA_AKGGAPGGAAy__________y_____GGGG_____G_Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO 09ShazamKitB007ArtworkE0V AA012_ConditionalD0V AeAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV AJ04SongN5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AJ06ArtistnX0AYLLV AJ010BackgroundnX0AYLLV AA21_TraitWritingModifierV AA18TransitionTraitKeyV AJ08AnimatednE0V AJ0n11PlaceholderE0V AA9RectangleV AA011_ForegroundX8ModifierV AA5ColorV AA18_AspectRatioLayoutV AA0I18AttachmentModifierV
++ _symbolic _____y_____yAByAAy__________GAAyAC_____GGAAyAC_____GG_____y_____GG 7SwiftUI15ModifiedContentV AA012_ConditionalD0V 09ShazamKitB022ArtworkPlaceholderViewV AF04SongH5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AF06ArtisthL0AJLLV AF010BackgroundhL0AJLLV AA21_TraitWritingModifierV AA010TransitionY3KeyV
++ _symbolic _____y_____yAByAAy_____y______ACQo______GAAyAD_____GGAAyAD_____GG_____y_____GG 7SwiftUI15ModifiedContentV AA012_ConditionalD0V AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AQ06ArtistqR0ASLLV AQ010BackgroundqR0ASLLV AA21_TraitWritingModifierV AA18TransitionTraitKeyV
++ _symbolic _____y_____yAByAAy_____y_____y______ADQo_G_____GAAyAF_____GGAAyAF_____GG_____y_____GG 7SwiftUI15ModifiedContentV AA012_ConditionalD0V 09ShazamKitB019AnimatedArtworkViewV AA0J0PAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV AF04SongI5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AF06ArtistiS0AULLV AF010BackgroundiS0AULLV AA21_TraitWritingModifierV AA18TransitionTraitKeyV
++ _symbolic _____y_____yAByAAy_____yxABy__________GG_____GAAyAG_____GGAAyAG_____GG_____G 7SwiftUI15ModifiedContentV AA012_ConditionalD0V 09ShazamKitB011ArtworkViewV AA5ImageV AF0h11PlaceholderI0V AF04SongH5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AF06ArtisthM0ANLLV AF010BackgroundhM0ANLLV AA12_FrameLayoutV
++ _symbolic _____y_____yAByAByAByABy__________ySiSgGG_____y_____GG_____G_____G_____yAI_____GGG 7SwiftUI6ButtonV AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA016_ForegroundStyleJ0V AA5ColorV AA14_PaddingLayoutV AA010_FlexFrameO0V AA026_InsettableBackgroundShapeJ0V AA7CapsuleV
++ _symbolic _____y_____yAByAByABy__________G_____G_____GAHGG 7SwiftUI16_OverlayModifierV AA15ModifiedContentV AA6CircleV AA12_FrameLayoutV AA16_BlendModeEffectV AA017_AlignmentWritingD0V
++ _symbolic _____y_____yAByAByABy__________ySiSgGGADy_____GGADy_____SgGG_____y_____GG_ARtG 7SwiftUI9TupleViewV AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0G9AlignmentO AA4FontV AA016_ForegroundStyleK0V AA5ColorV
++ _symbolic _____y_____yAByAByABy__________y_____GG_____G_____GADySiSgGG_____yA2C_____y_____yACG______Qo_GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA4TextV AA30_EnvironmentKeyWritingModifierV AA0F9AlignmentO AA14_PaddingLayoutV AA023AccessibilityAttachmentJ0V AA0D15UnavailableViewV AA0Q0PAAE11buttonStyleyQrqd__AA015PrimitiveButtonS0Rd__lFQO AA0U0V AA08BordereduS0V
++ _symbolic _____y_____yAByAByABy__________y_____GG_____G_____GADySiSgGG_____yA2C_____y_____yACG______Qo_GGSg 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA4TextV AA30_EnvironmentKeyWritingModifierV AA0F9AlignmentO AA14_PaddingLayoutV AA023AccessibilityAttachmentJ0V AA0D15UnavailableViewV AA0Q0PAAE11buttonStyleyQrqd__AA015PrimitiveButtonS0Rd__lFQO AA0U0V AA08BordereduS0V
++ _symbolic _____y_____yAByAByABy__________y_____GG_____G_____GADySiSgGG_____yA2C_____y_____yACG______Qo_G_G 7SwiftUI19_ConditionalContentV7StorageO AA08ModifiedD0V AA4TextV AA30_EnvironmentKeyWritingModifierV AA0G9AlignmentO AA14_PaddingLayoutV AA023AccessibilityAttachmentK0V AA0D15UnavailableViewV AA0R0PAAE11buttonStyleyQrqd__AA015PrimitiveButtonT0Rd__lFQO AA0V0V AA08BorderedvT0V
++ _symbolic _____y_____yAByAByABy_____y_____yABy__________G_Qo__Qo______G_____y_____GG_____GANGG 7SwiftUI16_OverlayModifierV AA15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0I0VSgFQO AgAE13symbolVariantyQrAA14SymbolVariantsVFQO AA5ImageV AA18_AspectRatioLayoutV AA06_FrameR0V AA016_ForegroundStyleD0V AA5ColorV AA017_AlignmentWritingD0V
++ _symbolic _____y_____yAByAByABy_____y_____y_____y_____G_ABy__________ySiSgGGtGG_____G_____GAQG_____GABy_____y_____yADy___________AByAH_____GtGG_Qo_AYGG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA6HStackV AA9TupleViewV 09ShazamKitB0019StatusBadgedArtworkH0V AJ0m11PlaceholderH0V AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FlexFrameLayoutV AA08_PaddingV0V AJ22MatchResultBannerStyle33_54CCC5E8AABF8E5AB7731DD474B7956BLLV AA0H0PAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA6VStackV AJ0xyZ6HeaderV AA7DividerV AA023AccessibilityAttachmentS0V
++ _symbolic _____y_____yAByAByABy_____y_____y_____y_____G_ABy__________ySiSgGGtGG_____G_____GAQG_____GABy_____y_____yADy___________AByAH_____GtGG_Qo_AYG_G 7SwiftUI19_ConditionalContentV7StorageO AA08ModifiedD0V AA6HStackV AA9TupleViewV 09ShazamKitB0019StatusBadgedArtworkI0V AL0n11PlaceholderI0V AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FlexFrameLayoutV AA08_PaddingW0V AL22MatchResultBannerStyle33_54CCC5E8AABF8E5AB7731DD474B7956BLLV AA0I0PAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA6VStackV AL0yZ12BannerHeaderV AA7DividerV AA023AccessibilityAttachmentT0V
++ _symbolic _____y_____yAByAByABy_____y_____y_____y_____y7Artwork_____QzAAy__________GGG______tGG_____G_____GATG_____GABy_____y_____yADyAYyADy___________tGG______ySayxG2ID_____Qz_____yx_GGtGG_Qo______GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA6HStackV AA9TupleViewV 09ShazamKitB0019StatusBadgedArtworkH0V AJ0mH0V AJ13TrackProtocolP AA5ImageV AJ0m11PlaceholderH0V AA4TextV AA16_FlexFrameLayoutV AA08_PaddingU0V AJ22MatchResultBannerStyle33_54CCC5E8AABF8E5AB7731DD474B7956BLLV AA0H0PAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA6VStackV AJ0wxY6HeaderV AA7DividerV AA7ForEachV s12IdentifiableP AJ0wx7SuccessY0V0N3Row33_4E3338193380B9CB65F6EEB959DA15BALLV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____yAByABy__________G_____y_____SgGG_____GSgG 7SwiftUI16_OverlayModifierV AA15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA022_EnvironmentKeyWritingD0V AA5ColorV AA06_FrameJ0V
++ _symbolic _____y_____yAByABy__________ySSGG_____y_____SgGG_____y_____GG_AOtG 7SwiftUI9TupleViewV AA15ModifiedContentV AA4TextV AA22_MatchedGeometryEffectV AA30_EnvironmentKeyWritingModifierV AA4FontV AA016_ForegroundStyleN0V AA5ColorV
++ _symbolic _____y_____yAByABy__________y_____SgGGADy_____SgGG_____y_____y_____GANy_____GGGG 7SwiftUI6ButtonV AA15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA017HierarchicalShapepJ0V AA0oP0V AA04FillsP0V
++ _symbolic _____y_____yAByABy__________y_____SgGG_____y_____GGADy_____GGSgG 7SwiftUI16_OverlayModifierV AA15ModifiedContentV AA5ImageV AA022_EnvironmentKeyWritingD0V AA4FontV AA016_ForegroundStyleD0V AA5ColorV AA13TextAlignmentO
++ _symbolic _____y_____yAByABy_____y__________G_____y_____GG_____G_____GG 7SwiftUI19_BackgroundModifierV AA15ModifiedContentV AA10_ShapeViewV AA017ContainerRelativeG0V AA8MaterialV AA11_MaskEffectV AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV AA08_OpacityM0V
++ _symbolic _____y_____yABy__________G_____G_____ySayxGSS_____y_____y_____yxGGAMGG_____G 7SwiftUI7SectionV AA15ModifiedContentV AA4TextV AA14_PaddingLayoutV AA31AccessibilityAttachmentModifierV AA7ForEachV AA012_ConditionalE0V AA6ButtonV 09ShazamKitB020PlaylistLibraryLabelV AA9EmptyViewV
++ _symbolic _____y_____yABy__________y_____AEGG_____yAESgGGG 7SwiftUI6ButtonV AA15ModifiedContentV AA5ImageV AA25_ForegroundStyleModifier2V AA5ColorV AA30_EnvironmentKeyWritingModifierV
++ _symbolic _____y_____yABy__________y_____SgGGADySiSgGGAByABy_____ADy_____SgGGAGGG 11ShazamKitUI13OpenURLButtonV 05SwiftC015ModifiedContentV AD4TextV AD30_EnvironmentKeyWritingModifierV AD5ColorV AD5ImageV AD4FontV
++ _symbolic _____y_____yABy__________y_____SgGG_____GG 7SwiftUI6ButtonV AA15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA023AccessibilityAttachmentJ0V
++ _symbolic _____y_____yABy__________y_____SgGG_____y_____GGG 7SwiftUI22PlaceholderContentViewV AA08ModifiedD0V 09ShazamKitB021RecognitionCountLabelV AA30_EnvironmentKeyWritingModifierV AA4FontV AA016_ForegroundStyleO0V AA017HierarchicalShapeR0V
++ _symbolic _____y_____yABy_____yAAyABy__________y_____GGABy_____AGGGG_____G_____GAByAN_____GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA5GroupV AA5ImageV AA21_TraitWritingModifierV AA010TransitionH3KeyV 09ShazamKitB022ArtworkPlaceholderViewV AA18_AspectRatioLayoutV AN04SongO5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AN06ArtistoV0ATLLV
++ _symbolic _____y_____yABy_____yAByAByACy_____y______ADQo______GACyAE_____GGACyAE_____GG_____y_____GGACyAByAByACy_____yAEGAFGACyAsHGGACyAsKGGAPGGACyAByAByACy_____AFGACyA_AHGGACyA_AKGGAPGGACy__________y_____GG_G 7SwiftUI19_ConditionalContentV7StorageO AC AA08ModifiedD0V AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AS06ArtistrS0AULLV AS010BackgroundrS0AULLV AA21_TraitWritingModifierV AA18TransitionTraitKeyV AS08AnimatedrG0V AS0r11PlaceholderG0V AA9RectangleV AA011_ForegroundS8ModifierV AA5ColorV
++ _symbolic _____y_____yABy_____yABy_____y__________G_____yAdE_GG______y_____GQo______G_____yABy__________GSgGGG 7SwiftUI18_InsetViewModifierV AA15ModifiedContentV AA0D0PAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamiciJ0O5BoundRtd__lFQO 09ShazamKitB00M14AppStoreBannerV AM0opQ0V AA05EmptyD0V AO0mopq10BackgroundE033_676D130147FB3ECD9461848F7B3B03D1LLV s19PartialRangeThroughV AJ AA12_FrameLayoutV AA01_sE0V AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV
++ _symbolic _____y_____yABy_____y_____y__________G_Qo______y_____SgGG_____y_____GGG 7SwiftUI6ButtonV AA15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0H0VSgFQO AA5LabelV AA4TextV AA5ImageV AA30_EnvironmentKeyWritingModifierV AJ AA016_ForegroundStyleP0V AA5ColorV
++ _symbolic _____y_____y_____ACGG 11ShazamKitUI17TrackMetadataViewV 05SwiftC019_ConditionalContentV AA0de10FieldValueF0V
++ _symbolic _____y_____y_____ACG_____G 7SwiftUI15ModifiedContentV AA12ProgressViewV AA05EmptyF0V AA16_FixedSizeLayoutV
++ _symbolic _____y_____y_____ACSg_____G_____G 7SwiftUI15ModifiedContentV AA0D15UnavailableViewV AA4TextV AA05EmptyF0V AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____GG 7SwiftUI13_StrokedShapeV AA08_TrimmedD0V AA017ContainerRelativeD0V
++ _symbolic _____y_____y_____GG s23_ContiguousArrayStorageC 11ShazamKitUI15TrackActionItemO AC010DesignTimeG0V
++ _symbolic _____y_____y_____GG s23_ContiguousArrayStorageC 11ShazamKitUI22TrackActionItemSectionV AC010DesignTimeG0V
++ _symbolic _____y_____y_____GSgG s23_ContiguousArrayStorageC 11ShazamKitUI15TrackActionItemO AC010DesignTimeG0V
++ _symbolic _____y_____y_____G_Qo_ 7SwiftUI4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO 09ShazamKitB0019StatusBadgedArtworkC0V AH0n11PlaceholderC0V
++ _symbolic _____y_____y_____G_____AE_____G 7SwiftUI9ShareLinkV s15CollectionOfOneV 10Foundation3URLV s5NeverO AA07DefaultcD5LabelV
++ _symbolic _____y_____y_____G_____G 7SwiftUI10_ShapeViewV AA08_StrokedC0V AA16RoundedRectangleV6_InsetV AA5ColorV
++ _symbolic _____y_____y_____G_____G 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB022BackgroundArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AA12_ScaleEffectV
++ _symbolic _____y_____y_____G_____G 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB027PercentDrivenFrameAnimationV AA12_ScaleEffectV
++ _symbolic _____y_____y_____G_____G 7SwiftUI15ModifiedContentV AA6ButtonV AA4TextV AA14_PaddingLayoutV
++ _symbolic _____y_____y_____G_____G 7SwiftUI15ModifiedContentV AA6ButtonV AA4TextV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____G_____G 7SwiftUI15ModifiedContentV AA6ZStackV AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV
++ _symbolic _____y_____y_____G______Qo_ 7SwiftUI4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonE0Rd__lFQO AA0G0V AA4TextV AA08BorderedgE0V
++ _symbolic _____y_____y_____G______SgtG 7SwiftUI9TupleViewV AA018PlaceholderContentD0V 09ShazamKitB0018ArtistProfileTitleD0V AA4TextV
++ _symbolic _____y_____y_____G______y__________ySiSgGGtG 7SwiftUI9TupleViewV 09ShazamKitB0019StatusBadgedArtworkD0V AD0i11PlaceholderD0V AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV
++ _symbolic _____y_____y_____G_____yAAyAAy_____yAAy_____y__________G_____yAgH_GG______y_____GQo______G_____yAAy__________GSgGGGG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB00g21AppStoreBannerOverlayF0V AA06_InseteF0V AA0E0PAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicoP0O5BoundRtd__lFQO AF0gijK0V AF0ijK0V AA05EmptyE0V AS0gijk10BackgroundF033_676D130147FB3ECD9461848F7B3B03D1LLV s19PartialRangeThroughV AO AA12_FrameLayoutV AA01_tF0V AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV
++ _symbolic _____y_____y_____G_____ySbGG 7SwiftUI15ModifiedContentV 09ShazamKitB019TrackPlaybackButtonV AD0hI5LabelV AA32_EnvironmentKeyTransformModifierV
++ _symbolic _____y_____y_____G_____ySbGG 7SwiftUI15ModifiedContentV 09ShazamKitB023NanoTrackPlaybackButtonV AD0I6StatusO AA32_EnvironmentKeyTransformModifierV
++ _symbolic _____y_____y_____G_____y_____GG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB0012TrackPaletteF033_32E67F6C263E3FE7620F70395A8B28FELLV AA022_EnvironmentKeyWritingF0V AF0iJ0C
++ _symbolic _____y_____y_____G_____y_____GG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB0014ListeningStyleeF033_11EDDD40B5FC0FC3F974EEACF119EFA3LLV AA022_EnvironmentKeyWritingF0V AF0ieJ0O
++ _symbolic _____y_____y_____G_____y_____GG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB00g10ExperienceeF033_3F860C3ECD5393F98BE1134EC08226FDLLV AA022_EnvironmentKeyWritingF0V AF0gI0O
++ _symbolic _____y_____y_____G_____y_____GG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB00g7PaletteF033_6FF019020AE37C17ED628DE91767A8AELLV AA022_EnvironmentKeyWritingF0V AF0gI0C
++ _symbolic _____y_____y_____G_____y_____GG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AA11_ClipEffectV AA16RoundedRectangleV
++ _symbolic _____y_____y_____G_____y_____GG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB018ArtistArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AA11_ClipEffectV AA6CircleV
++ _symbolic _____y_____y_____G_____y_____GG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB023TrackSectionModuleStyleV AA011_BackgroundlF0V AA5ColorV
++ _symbolic _____y_____y_____G_____y_____GG 7SwiftUI15ModifiedContentV AA6ButtonV 09ShazamKitB013ListeningViewV AA01_D13ShapeModifierV AA6CircleV
++ _symbolic _____y_____y_____G_____y_____SgGG 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 09ShazamKitB00g5ToasteF0V AA022_EnvironmentKeyWritingF0V AF0gI0C
++ _symbolic _____y_____y______ABQo_G 11ShazamKitUI19AnimatedArtworkViewV 05SwiftC00F0PADE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AD5ImageV
++ _symbolic _____y_____y______ABQo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____y_____y______ABQo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB018ArtistArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____y_____y______ABQo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB022BackgroundArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____y_____y______Qo__Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AcAE8redacted6reasonQrAA16RedactionReasonsV_tFQO AA4TextV
++ _symbolic _____y_____y______Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE8redacted6reasonQrAA16RedactionReasonsV_tFQO AA4TextV AA14_TaskModifier2V
++ _symbolic _____y_____y______Qo______G 7SwiftUI19_ConditionalContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AA5ImageV AA4TextV
++ _symbolic _____y_____y______Qo_______G 7SwiftUI19_ConditionalContentV7StorageO AA4ViewPAAE10fontWeightyQrAA4FontV0H0VSgFQO AA5ImageV AA4TextV
++ _symbolic _____y_____y______Qo_______y______y______yyt_____GQo_Qo_Qo_ 7SwiftUI4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AcAE15navigationTitleyQrAA4TextVFQO 09ShazamKitB00k3WebC0V AA0fG7BuilderV10buildBlockyQrxAaFRzlFZQO AnOyQrxAaFRzlFZQO AA0F4ItemV AJ16NavigationButtonV
++ _symbolic _____y_____y______Qo______ySiSgGG 7SwiftUI15ModifiedContentV AA4ViewPAAE10textSuffixyQrAA4TextV0G0VFQO AH AA30_EnvironmentKeyWritingModifierV
++ _symbolic _____y_____y__________GAByAC_____GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V 09ShazamKitB022ArtworkPlaceholderViewV AF04SongH5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AF06ArtisthL0AJLLV
++ _symbolic _____y_____y__________GABy_____y_____yAByABy__________GADG_A2kBy_____AIGtGG_____GG 11ShazamKitUI0A14AppStoreBannerV 05SwiftC015ModifiedContentV AA0deF0V AD31AccessibilityAttachmentModifierV AD6VStackV AD9TupleViewV AD4TextV AD14_PaddingLayoutV AD7DividerV AD010_FlexFrameR0V
++ _symbolic _____y_____y__________GABy_____y_____yAByABy__________GADG_A2kBy_____AIGtGG_____G_G 11ShazamKitUI0A14AppStoreBannerV0adeF18BackgroundModifier33_676D130147FB3ECD9461848F7B3B03D1LLV 05SwiftC015ModifiedContentV AA0deF0V AG023AccessibilityAttachmentH0V AG6VStackV AG9TupleViewV AG4TextV AG14_PaddingLayoutV AG7DividerV AG010_FlexFrameZ0V
++ _symbolic _____y_____y__________GG 15_MapKit_SwiftUI0A0V AA0A11ContentViewV s5NeverO AA05EmptyaE0V
++ _symbolic _____y_____y__________GG 7SwiftUI19_BackgroundModifierV AA10_ShapeViewV AA6CircleV AA5ColorV
++ _symbolic _____y_____y__________GG 7SwiftUI6ButtonV AA19_ConditionalContentV AA4TextV AA5ImageV
++ _symbolic _____y_____y__________GG 7SwiftUI6ButtonV AA5LabelV AA4TextV AA5ImageV
++ _symbolic _____y_____y__________GSgG 7SwiftUI16_OverlayModifierV AA15ModifiedContentV 09ShazamKitB09ToastViewV AA017_AppearanceActionD0V
++ _symbolic _____y_____y__________GSgG 7SwiftUI19_BackgroundModifierV AA15ModifiedContentV AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV
++ _symbolic _____y_____y__________G_ABy_____ADGAFtG 7SwiftUI9TupleViewV AA15ModifiedContentV AA5ImageV AA14_PaddingLayoutV AA4TextV
++ _symbolic _____y_____y__________G_Qo_ 7SwiftUI4ViewPAAE13symbolVariantyQrAA14SymbolVariantsVFQO AA15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV
++ _symbolic _____y_____y__________G_Qo_ 7SwiftUI4ViewPAAE23labelIconToTitleSpacingyQr12CoreGraphics7CGFloatVFQO AA5LabelV AA4TextV AA5ImageV
++ _symbolic _____y_____y__________G_____G 7SwiftUI15ModifiedContentV AA12ProgressViewV AA4TextV AA05EmptyF0V AA16_FixedSizeLayoutV
++ _symbolic _____y_____y__________G_____G 7SwiftUI5LabelV AA15ModifiedContentV AA4TextV AA31AccessibilityAttachmentModifierV AA5ImageV
++ _symbolic _____y_____y__________G_____yAcD_GG 7SwiftUI15ModifiedContentV 09ShazamKitB00E14AppStoreBannerV AD0ghI0V AA9EmptyViewV AF0eghI18BackgroundModifier33_676D130147FB3ECD9461848F7B3B03D1LLV
++ _symbolic _____y_____y__________G_____y_____GG 7SwiftUI15ModifiedContentV AA10_ShapeViewV AA017ContainerRelativeE0V AA8MaterialV AA11_MaskEffectV AA14LinearGradientV
++ _symbolic _____y_____y_______________GG 7SwiftUI16_OverlayModifierV AA15StrokeShapeViewV AA16RoundedRectangleV6_InsetV AA5ColorV AA05EmptyG0V
++ _symbolic _____y_____y_______________GG 7SwiftUI16_OverlayModifierV AA21StrokeBorderShapeViewV AA6CircleV AA15AngularGradientV AA05EmptyH0V
++ _symbolic _____y_____y_______________G_____G 7SwiftUI15ModifiedContentV AA15StrokeShapeViewV AA16RoundedRectangleV AA5ColorV AA05EmptyG0V AA14_OpacityEffectV
++ _symbolic _____y_____y_______________G_____G 7SwiftUI19_ConditionalContentV 09ShazamKitB025TrackRecognitionLabelViewV AD0h4DateI0V AA4TextV AD015LocationAddressI0V AD0h5CountI0V
++ _symbolic _____y_____y_______________G______G 7SwiftUI19_ConditionalContentV7StorageO 09ShazamKitB025TrackRecognitionLabelViewV AF0i4DateJ0V AA4TextV AF015LocationAddressJ0V AF0i5CountJ0V
++ _symbolic _____y_____y________________y__________GtGG 7SwiftUI6VStackV AA9TupleViewV 09ShazamKitB023MatchResultBannerHeaderV AA7DividerV AA15ModifiedContentV AA4TextV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y___________tGAByAD_ACtG_G 7SwiftUI19_ConditionalContentV7StorageO AA9TupleViewV AA23LabelStyleConfigurationV4IconV AI5TitleV
++ _symbolic _____y_____y___________tGG 7SwiftUI6HStackV AA9TupleViewV AA23LabelStyleConfigurationV5TitleV AG4IconV
++ _symbolic _____y_____y___________tGG 7SwiftUI6VStackV AA9TupleViewV 09ShazamKitB023MatchResultBannerHeaderV AA7DividerV
++ _symbolic _____y_____y___________yADyADy_____yADy_____y_____y__________G______Qo______y_____GGSgG_____G_____G_____yADyADyADy_____y__________G_____y_____GG_____G_____GGGtGG 7SwiftUI6VStackV AA9TupleViewV AA6SpacerV AA15ModifiedContentV AA6ZStackV AA0E0PAAE10labelStyleyQrqd__AA05LabelK0Rd__lFQO AA0L0V AA4TextV AA5ImageV 09ShazamKitB005ToastelK0V AA21_TraitWritingModifierV AA010TransitionR3KeyV AA14_PaddingLayoutV AA010_FlexFrameX0V AA011_BackgroundT0V AA06_ShapeE0V AA22ContainerRelativeShapeV AA8MaterialV AA11_MaskEffectV AA14LinearGradientV AA024_SafeAreaRegionsIgnoringX0V AA14_OpacityEffectV
++ _symbolic _____y_____y___________y__________GACtGG 7SwiftUI6HStackV AA9TupleViewV AA6SpacerV AA15ModifiedContentV 09ShazamKitB009ListeningE0V AA12_FrameLayoutV
++ _symbolic _____y_____y___________y______yytAAy__________GGQo_Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE7toolbar7contentQrqd__yXE_tAA07ToolbarD0Rd__lFQO 09ShazamKitB00i3WebE0V AA0hD7BuilderV10buildBlockyQrxAaHRzlFZQO AA0H4ItemV AI16NavigationButtonV AA31AccessibilityAttachmentModifierV AA30_SafeAreaRegionsIgnoringLayoutV
++ _symbolic _____y_____y__________yAByAByAByABy__________G_____G_____GAJGGGG 7SwiftUI20_MaskAlignmentEffectV AA15ModifiedContentV AA9RectangleV AA16_OverlayModifierV AA6CircleV AA12_FrameLayoutV AA010_BlendModeE0V AA01_d7WritingJ0V
++ _symbolic _____y_____y__________y_____GGABy_____AFGG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA5ImageV AA21_TraitWritingModifierV AA010TransitionG3KeyV 09ShazamKitB022ArtworkPlaceholderViewV
++ _symbolic _____y_____y__________y_____GGG 7SwiftUI6ButtonV AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0F9AlignmentO
++ _symbolic _____y_____y__________y_____GG_Qo_ 7SwiftUI4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA0K10TransitionV
++ _symbolic _____y_____y__________y_____GG______Qo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0J9AlignmentO 09ShazamKitB016RecognitionStateO
++ _symbolic _____y_____y__________y_____GG_____y_____GG 7SwiftUI15ModifiedContentV AA12TimelineViewV AA09AnimationE8ScheduleV 09ShazamKitB0016CircularProgressF0V AA5ColorV AA21_TraitWritingModifierV AA010TransitionN3KeyV
++ _symbolic _____y_____y__________y__________GSgG______Qo_ 7SwiftUI4ViewPAAE10labelStyleyQrqd__AA05LabelE0Rd__lFQO 09ShazamKitB012OpenURLLabelV AA4TextV AA19_ConditionalContentV AA5ImageV AA05EmptyC0V AF012TrailingIconfE0V
++ _symbolic _____y_____y__________y_____yx_____y_____GGGGG 7SwiftUI5GroupV AA19_ConditionalContentV AA7AnyViewV AA06ScrollG0V AA08ModifiedE0V AA23_GeometryActionModifierV 12CoreGraphics7CGFloatV
++ _symbolic _____y_____y______y_____G_____yAAyAAy__________G_____ySiSgGG_AAyAAyAAyxALGAJy_____SgGG_____GtGG_____G 7SwiftUI15ModifiedContentV AA13_VariadicViewO4TreeV AA11_LayoutRootV AA03AnyH0V AA05TupleF0V AA4TextV AA06_FrameH0V AA30_EnvironmentKeyWritingModifierV AA4FontV AA05_FlexmH0V AA023AccessibilityAttachmentQ0V
++ _symbolic _____y_____y______yyt_____GQo_Sg_AByyt_____GtG 7SwiftUI19TupleToolbarContentV AA0dE7BuilderV10buildBlockyQrxAA0dE0RzlFZQO AA0D4ItemV 09ShazamKitB019NoMatchActionButton33_6561A5CBF7DC6BD195431B6114BF7F9DLLV AJ010NavigationO0V
++ _symbolic _____y_____y_____yAAyAAyAAyAAy__________G_____G_____y_____y__________GGG_____GSg_AAyAAy__________G_____y_____GGAAyAsXGSgtGG_____G 7SwiftUI15ModifiedContentV AA6VStackV AA9TupleViewV AA5ImageV AA18_AspectRatioLayoutV AA08_PaddingK0V AA19_BackgroundModifierV AA06_ShapeG0V AA6CircleV AA012HierarchicalO5StyleV AA06_FrameK0V AA4TextV AA023AccessibilityAttachmentN0V AA022_EnvironmentKeyWritingN0V AA0T9AlignmentO AA05_FlexsK0V
++ _symbolic _____y_____y_____yAAyAAyAAyAAy__________ySiSgGGAEy_____GGAEy_____SgGG_____y_____GG_AStGG_____G 7SwiftUI15ModifiedContentV AA6VStackV AA9TupleViewV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0H9AlignmentO AA4FontV AA016_ForegroundStyleL0V AA5ColorV AA16_FixedSizeLayoutV
++ _symbolic _____y_____y_____yAAyAAyAAy_____y______y_____G_____yAAyAAy_____yx_____y__________GG_____G_____y_____GG_AAyAAy_____yAGyAAyAAyAAyAAy__________ySiSgGGAVy_____GGAVy_____SgGG_____y_____GG_A8_tGG_____G_____GtGG_____G_____yAAyAAyAAyAJA3_GA7_GA_GSgGGA13_GG___________Qo_A17_G 7SwiftUI15ModifiedContentV AA4ViewPAAE5sheet4item9onDismiss7contentQrAA7BindingVyqd__SgG_yycSgqd_0_qd__cts12IdentifiableRd__AaDRd_0_r0_lFQO AA6ButtonV AA09_VariadicE0O4TreeV AA11_LayoutRootV AA03AnyP0V AA05TupleE0V 09ShazamKitB007ArtworkE0V AA012_ConditionalD0V AA5ImageV A0_0v11PlaceholderE0V AA06_FrameP0V AA11_ClipEffectV AA16RoundedRectangleV AA6VStackV AA4TextV AA30_EnvironmentKeyWritingModifierV AA13TextAlignmentO AA4FontV AA24_ForegroundStyleModifierV AA5ColorV AA010_FixedSizeP0V AA08_PaddingP0V AA05_FlexzP0V AA16_OverlayModifierV A0_18DestinationURLItem33_BE2C47A1C92387F9A819DE6DC3DC9254LLV A0_020TrackAnnouncementWebE0V
++ _symbolic _____y_____y_____yAAyAAy__________G_____G_A2hAy_____AEGtGG_____G 7SwiftUI15ModifiedContentV AA6VStackV AA9TupleViewV AA4TextV AA14_PaddingLayoutV AA31AccessibilityAttachmentModifierV AA7DividerV AA010_FlexFrameJ0V
++ _symbolic _____y_____y_____yAAyAAy__________y_____SgGG_____GG______Qo______y_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonG0Rd__lFQO AA0I0V AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA023AccessibilityAttachmentN0V AA010BorderlessiG0V AA011_ForegroundgN0V AA017HierarchicalShapeG0V
++ _symbolic _____y_____y_____yAAyAAy__________y_____SgGG_____GG______Qo______y_____GGSg 7SwiftUI15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonG0Rd__lFQO AA0I0V AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA023AccessibilityAttachmentN0V AA010BorderlessiG0V AA011_ForegroundgN0V AA017HierarchicalShapeG0V
++ _symbolic _____y_____y_____yAAyAAy__________y_____SgGG_____G_AAyAAyAAy_____AHGAEySiSgGGAEySbGGtGG_____G 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA23LabelStyleConfigurationV4IconV AA30_EnvironmentKeyWritingModifierV AA4FontV AA12_FrameLayoutV AI5TitleV AA08_PaddingR0V
++ _symbolic _____y_____y_____yAAyAAy_____y_____y_____y_____y_____y_____y7Artwork_____QzG_____y_____Sg_____yxGGG______yxGAAy_____y_____y__________GAAy_____yAIG_____GG_____y_____GGSgATyAX_____yAIGGSgATyAxDy_____yAIGSg______yAUy_____A15_GGtGGSgtGGG_Qo______G_____y_____GG_____ySbGG______y______y______yxGQo_SgQo_Qo__SSQo_ 7SwiftUI4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AcAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AA08ModifiedM0V AcAE14scrollPosition_6anchorQrAA7BindingVyAA06ScrollP0VG_AA9UnitPointVSgtFQO AA0sC0V AA6VStackV AA05TupleC0V 09ShazamKitB0011TrackHeaderC0V A4_0z7ArtworkC0V A4_0Z8ProtocolP A4_0z7DetailsC0V A4_0Z21RecognitionCountLabelV A4_04Nanoz8PlaybackC0V A4_0z12MusicButtonsC0V A4_0Z7SectionV AA012_ConditionalM0V A4_0Z12SectionTitleV AA05EmptyC0V A4_0z12AnnouncementC0V AA25_AppearanceActionModifierV AA21_TraitWritingModifierV AA18TransitionTraitKeyV A4_0z13ArtistProfileC0V A4_0z8LocationC0V A4_0z8MetadataC0V A4_0z18MetadataFieldValueC0V AA23SafeAreaPaddingModifierV A4_0z17ArtworkBackgroundC033_588A9C1FBB67E7B4AEA815D3C7D54041LLV A4_0Z21ArtworkBackgroundMaskA46_LLV AA18_AnimationModifierV AA0lM7BuilderV10buildBlockyQrxAaMRzlFZQO A53_A54_yQrxAaMRzlFZQO A4_0zlC0V
++ _symbolic _____y_____y_____yAAyAByACyACyACyACy_____y11ArtworkType_____Qz_____y__________GG_____yACy_____y_______________G_____GGG_____G_____yAOGG_____G_ACy_____y______Qo______ySiSgGGtGG_____G_ACyACyACyAIA4_yAPSgGGA4_y_____SgGGA0_GSgtGG 7SwiftUI6HStackV AA9TupleViewV AA15ModifiedContentV 09ShazamKitB007ArtworkE0V AH16PlaylistProtocolP AA012_ConditionalG0V AA5ImageV AH0j11PlaceholderE0V AA16_OverlayModifierV AA011StrokeShapeE0V AA16RoundedRectangleV AA5ColorV AA05EmptyE0V AA14_OpacityEffectV AA12_FrameLayoutV AA05_ClipY0V AA023AccessibilityAttachmentQ0V AA0E0PAAE10textSuffixyQrAA4TextV6SuffixVFQO A13_ AA022_EnvironmentKeyWritingQ0V AA05_FlexZ6LayoutV AA4FontV
++ _symbolic _____y_____y_____yAAy__________G_AAy_____AEGAGtGG_____y_____GG 7SwiftUI15ModifiedContentV AA6VStackV AA9TupleViewV AA5ImageV AA14_PaddingLayoutV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0K9AlignmentO
++ _symbolic _____y_____y_____yAAy__________G_Qo__Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AeAE13symbolVariantyQrAA14SymbolVariantsVFQO AA5ImageV AA18_AspectRatioLayoutV AA06_FrameP0V
++ _symbolic _____y_____y_____yAAy__________G_____G_Qo______y_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AA5LabelV AA4TextV AA31AccessibilityAttachmentModifierV AA5ImageV AA022_EnvironmentKeyWritingM0V AA0J9AlignmentO
++ _symbolic _____y_____y_____yAAy__________y_____GGAAy_____AGGGG_____G 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V AA5ImageV AA21_TraitWritingModifierV AA010TransitionH3KeyV 09ShazamKitB022ArtworkPlaceholderViewV AA18_AspectRatioLayoutV
++ _symbolic _____y_____y_____yAAy__________y_____GG_Qo______G______y_____AKGQo_ 7SwiftUI4ViewPAAE18accessibilityLabel7contentQrqd__AA018PlaceholderContentC0VyxGXE_tAaBRd__lFQO AA08ModifiedH0V AcAE0D7Element8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AA0H10TransitionV AA0l10AttachmentS0V AA012_ConditionalH0V AA4TextV
++ _symbolic _____y_____y_____yAAy_____yAAyAAyAAy__________y_____GG_____G_____y_____GG_____yxGG_____yxGG______SgQo__xQo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AeAE15sensoryFeedback_7trigger9conditionQrAA07SensoryK0V_qd__Sbqd___qd__tctSQRd__lFQO AA4MenuV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA023_IndefiniteSymbolEffectS0V AA022_EnvironmentKeyWritingS0V AA0D10TransitionV 09ShazamKitB0016TrackActionItemsE0V A0_18TrackActionHandler33_E2DC1EDD1BCE284E4C55EAE389018733LLV A0_16TrackActionToastO AA023AccessibilityAttachmentS0V
++ _symbolic _____y_____y_____yAAy_____yAAyAAy_____y_____y__________G_Qo______y_____SgGG_____y_____GGGAHy_____SgGG______Qo_AHy_____GG_SSAByADGADQo_ 7SwiftUI4ViewPAAE5alert_11isPresented7actions7messageQrqd___AA7BindingVySbGqd_0_yXEqd_1_yXEtSyRd__AaBRd_0_AaBRd_1_r1_lFQO AA15ModifiedContentV AcAE11buttonStyleyQrqd__AA015PrimitiveButtonM0Rd__lFQO AA0O0V AcAE10fontWeightyQrAA4FontV0Q0VSgFQO AA5LabelV AA4TextV AA5ImageV AA30_EnvironmentKeyWritingModifierV AS AA011_ForegroundmY0V AA5ColorV AA08AnyShapeM0V AA017BorderedProminentoM0V AA0O11BorderShapeV
++ _symbolic _____y_____y_____yAAy_____y_____G_____ySbGG______Qo__4Song_____QzSgQo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AeAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO 09ShazamKitB023NanoTrackPlaybackButtonV AP0T6StatusO AA32_EnvironmentKeyTransformModifierV AA10ScenePhaseO AP0S8ProtocolP AP0s13PreviewUpselleZ0V
++ _symbolic _____y_____y_____yAAy_____y_____yAAyAAyAAy_____yADyAAyAAyAAyAAy_____y7Artwork_____Qz_____y__________GG_____G_____y_____GG_____y_____yAR__________GGG_____G_ACyADyAAy_____A0_G_A3_tGGtGG_____G_____GA10_G_AAy_____A10_GSgtGG_____y_____GGG______Qo_A0_G 7SwiftUI15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonG0Rd__lFQO AA0I0V AA6VStackV AA05TupleE0V AA6HStackV 09ShazamKitB007ArtworkE0V AP13TrackProtocolP AA012_ConditionalD0V AA5ImageV AP0o11PlaceholderE0V AA12_FrameLayoutV AA11_ClipEffectV AA16RoundedRectangleV AA16_OverlayModifierV AA011StrokeShapeE0V AA5ColorV AA05EmptyE0V AA31AccessibilityAttachmentModifierV AA4TextV AA05_FlexuV0V AA08_PaddingV0V AA7DividerV AA01_D13ShapeModifierV AA0Z0V AA05PlainiG0V
++ _symbolic _____y_____y_____yAAy_____y_____yAAy__________GSg_AAyAAyx_____GAEGSgtGG_____ySbGG______SgQo__SbQo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AeAEAfgH_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA6ZStackV AA05TupleE0V 09ShazamKitB0021AnimatedArtworkPlayerE0V AA31AccessibilityAttachmentModifierV AA14_OpacityEffectV AA010_AnimationS0V 10Foundation3URLV AA017_AppearanceActionS0V
++ _symbolic _____y_____y_____yAAy_____y_____yAAy__________G_____G_Qo______y_____GG_____G______y_____GQo_______Qo_ 7SwiftUI4ViewPAAE10labelStyleyQrqd__AA05LabelE0Rd__lFQO AcAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamichI0O5BoundRtd__lFQO AA15ModifiedContentV AcAE10fontWeightyQrAA4FontV0O0VSgFQO AA0F0V AA4TextV AA31AccessibilityAttachmentModifierV AA5ImageV AA022_EnvironmentKeyWritingT0V AA0Q9AlignmentO AA14_PaddingLayoutV s19PartialRangeThroughV AH 09ShazamKitB0013CenterAlignedfE0V
++ _symbolic _____y_____y_____yAAy_____y_____y_____G_Qo______G______yACyAAyAAyAAy__________ySiSgGG_____GAHG_AAyAkHGSgtGGtGG_____G 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA0G0PAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO 09ShazamKitB0019StatusBadgedArtworkG0V AN0r11PlaceholderG0V AA0K18AttachmentModifierV AA6VStackV AA4TextV AA022_EnvironmentKeyWritingU0V AA16_FixedSizeLayoutV AA16_FlexFrameLayoutV
++ _symbolic _____y_____y_____yAByAByABy_____yABy__________y_____SgGG_Qo______y_____GGADySiSgGGADy_____GG______y_____GQo______GABy_____yAByAByAhOGARG_AVQo_AXGG 11ShazamKitUI24RecognitionDateLabelViewV 05SwiftC015ModifiedContentV AD0G0PADE15dynamicTypeSizeyQrqd__SXRd__AD07DynamiclM0O5BoundRtd__lFQO AhDE10fontWeightyQrAD4FontV0Q0VSgFQO AA0deF0V AD30_EnvironmentKeyWritingModifierV AP AD016_ForegroundStyleV0V AD017HierarchicalShapeX0V AD4TextV14TruncationModeO s19PartialRangeThroughV AK AD023AccessibilityAttachmentV0V AhDEAIyQrqd__SXRd__AkMRSlFQO
++ _symbolic _____y_____y_____yAByAByACy_____y______ADQo______GACyAE_____GGACyAE_____GG_____y_____GGACyAByAByACy_____yAEGAFGACyAsHGGACyAsKGGAPGGACyAByAByACy_____AFGACyA_AHGGACyA_AKGGAPG_G 7SwiftUI19_ConditionalContentV7StorageO AC AA08ModifiedD0V AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AS06ArtistrS0AULLV AS010BackgroundrS0AULLV AA21_TraitWritingModifierV AA18TransitionTraitKeyV AS08AnimatedrG0V AS0r11PlaceholderG0V
++ _symbolic _____y_____y_____yABy__________y_____GGG_____GADG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA6ButtonV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0G9AlignmentO AA023AccessibilityAttachmentK0V
++ _symbolic _____y_____y_____yABy__________y_____GGG_____GAD_G 7SwiftUI19_ConditionalContentV7StorageO AA08ModifiedD0V AA6ButtonV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0H9AlignmentO AA023AccessibilityAttachmentL0V
++ _symbolic _____y_____y_____yABy__________y_____SgGGADySiSgGGAByABy_____ADy_____SgGGAGGG______Qo_ 7SwiftUI4ViewPAAE10labelStyleyQrqd__AA05LabelE0Rd__lFQO 09ShazamKitB013OpenURLButtonV AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA5ImageV AA4FontV AF012TrailingIconfE0V
++ _symbolic _____y_____y_____yABy_____y___________y______yytABy__________GGQo_Qo______GAFG_Qo_G 7SwiftUI14NavigationViewV AA0D0PAAE29navigationBarTitleDisplayModeyQrAA0cF4ItemV0ghI0OFQO AA15ModifiedContentV AeAE7toolbar7contentQrqd__yXE_tAA07ToolbarL0Rd__lFQO 09ShazamKitB00p3WebD0V AA0oL7BuilderV10buildBlockyQrxAaORzlFZQO AA0oJ0V AP0C6ButtonV AA31AccessibilityAttachmentModifierV AA30_SafeAreaRegionsIgnoringLayoutV
++ _symbolic _____y_____y_____yABy_____y___________y______yytABy__________GGQo_Qo______GAFG_Qo_GSg 7SwiftUI14NavigationViewV AA0D0PAAE29navigationBarTitleDisplayModeyQrAA0cF4ItemV0ghI0OFQO AA15ModifiedContentV AeAE7toolbar7contentQrqd__yXE_tAA07ToolbarL0Rd__lFQO 09ShazamKitB00p3WebD0V AA0oL7BuilderV10buildBlockyQrxAaORzlFZQO AA0oJ0V AP0C6ButtonV AA31AccessibilityAttachmentModifierV AA30_SafeAreaRegionsIgnoringLayoutV
++ _symbolic _____y_____y_____yACyABy_____y______ADQo______GAByAE_____GGAByAE_____GG_____y_____GGAByACyACyABy_____yAEGAFGAByAsHGGAByAsKGGAPG_G 7SwiftUI19_ConditionalContentV7StorageO AA08ModifiedD0V AC AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AS06ArtistrS0AULLV AS010BackgroundrS0AULLV AA21_TraitWritingModifierV AA18TransitionTraitKeyV AS08AnimatedrG0V
++ _symbolic _____y_____y_____yACyACyACy__________G_____G_____y_____y__________GGG_____GSg_ACyACy__________G_____y_____GGACyAsXGSgtGG 7SwiftUI6VStackV AA9TupleViewV AA15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA08_PaddingK0V AA19_BackgroundModifierV AA06_ShapeE0V AA6CircleV AA012HierarchicalO5StyleV AA06_FrameK0V AA4TextV AA023AccessibilityAttachmentN0V AA022_EnvironmentKeyWritingN0V AA0T9AlignmentO
++ _symbolic _____y_____y_____yACyACyACy__________ySiSgGGAEy_____GGAEy_____SgGG_____y_____GG_AStGG 7SwiftUI6VStackV AA9TupleViewV AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0H9AlignmentO AA4FontV AA016_ForegroundStyleL0V AA5ColorV
++ _symbolic _____y_____y_____yACyACy__________ySSGG_____y_____SgGG_____y_____GG_APtGG 7SwiftUI5GroupV AA9TupleViewV AA15ModifiedContentV AA4TextV AA22_MatchedGeometryEffectV AA30_EnvironmentKeyWritingModifierV AA4FontV AA016_ForegroundStyleO0V AA5ColorV
++ _symbolic _____y_____y_____yACyACy__________ySiSgGG_____G_____G_ACyAdKGSgtGG 7SwiftUI6VStackV AA9TupleViewV AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FixedSizeLayoutV AA023AccessibilityAttachmentL0V
++ _symbolic _____y_____y_____yACyACy__________y_____GG_____y_____SgGG_____G_ACyACy__________GANGACy_____y_____yACyACyAdLGANGG______Qo_AEy_____GGSgtGG 7SwiftUI6HStackV AA9TupleViewV AA15ModifiedContentV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA022_EnvironmentKeyWritingK0V AA4FontV AA023AccessibilityAttachmentK0V AA4TextV AA16_FlexFrameLayoutV AA0E0PAAE06buttonJ0yQrqd__AA015PrimitiveButtonJ0Rd__lFQO AA0Y0V AA010BorderlessyJ0V AA017HierarchicalShapeJ0V
++ _symbolic _____y_____y_____yACyACy_____yAByACy_____y_____y_____G_Qo______G_AAyAByACyACyACy__________ySiSgGG_____GAIG_ACyAkIGSgtGGtGG_____G_____GA_G_ABy______ACyACy_____yACy_____yAKGA_G______Qo_ALy_____SgGGAIGtGSgtGG 7SwiftUI6VStackV AA9TupleViewV AA15ModifiedContentV AA6HStackV AA0E0PAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO 09ShazamKitB0019StatusBadgedArtworkE0V AP0s11PlaceholderE0V AA0L18AttachmentModifierV AA4TextV AA022_EnvironmentKeyWritingV0V AA16_FixedSizeLayoutV AA16_FlexFrameLayoutV AA14_PaddingLayoutV AA7DividerV AkAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO AA6ButtonV AA21BorderlessButtonStyleV AA13AnyShapeStyleV
++ _symbolic _____y_____y_____yACy__________y_____SgGG_____G_ACyACyACy_____AHGAEySiSgGGAEySbGGtGG 7SwiftUI6HStackV AA9TupleViewV AA15ModifiedContentV AA23LabelStyleConfigurationV4IconV AA30_EnvironmentKeyWritingModifierV AA4FontV AA12_FrameLayoutV AI5TitleV
++ _symbolic _____y_____y_____yACy_____yAByACy__________y_____GGACy_____AHGGG_____G_____GACyAO_____GGACyAO_____G_G 7SwiftUI19_ConditionalContentV7StorageO AC AA08ModifiedD0V AA5GroupV AA5ImageV AA21_TraitWritingModifierV AA010TransitionI3KeyV 09ShazamKitB022ArtworkPlaceholderViewV AA18_AspectRatioLayoutV AP04SongP5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AP06ArtistpW0AVLLV AP010BackgroundpW0AVLLV
++ _symbolic _____y_____y_____yACy_____y_q_Qo______yq_GG_____yq_GGG_____y_____AMSQ12CoreGraphicsyHCg_GG 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V 010_MusicKit_aB012ArtworkImageV01_gh9Internal_aB0E18artworkPlaceholderyQrx0gH00I0VSg_So6CGSizeVAA5ColorVtcAA4ViewRzlFQO 06ShazamhB0011CachedAsyncJ0V AA0sJ0V AA23_GeometryActionModifierV AR
++ _symbolic _____y_____y_____ySay_____GSS_____yAAy_____y_____yAAyAAyAAyx_____G_____y_____GG_____GG_Qo______G______SgtGGG_____G 7SwiftUI15ModifiedContentV AA6VStackV AA7ForEachV 09ShazamKitB018TrackMetadataFieldO AA9TupleViewV AA0N0PAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AH0jklN0V AA16_FixedSizeLayoutV AA30_EnvironmentKeyWritingModifierV AA13TextAlignmentO AA010_FlexFrameW0V AA08_PaddingW0V AA7DividerV AA0R18AttachmentModifierV
++ _symbolic _____y_____y_____y_____ACG______yxGQo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE08progressE5StyleyQrqd__AA08ProgresseG0Rd__lFQO AA0hE0V AA05EmptyE0V 09ShazamKitB008CircularheG0V AA20_TransactionModifierV
++ _symbolic _____y_____y_____y_____ACSg_____G_____G______y______y______yytAAy_____y_____y_____yAC_____GG______Qo_AGGGQo_SgQo_Qo_ 7SwiftUI4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AA08ModifiedG0V AA0g11UnavailableC0V AA4TextV AA05EmptyC0V AA31AccessibilityAttachmentModifierV AA0fG7BuilderV10buildBlockyQrxAaFRzlFZQO ArSyQrxAaFRzlFZQO AA0F4ItemV AcAE11buttonStyleyQrqd__AA015PrimitiveButtonT0Rd__lFQO AA0V0V AA012_ConditionalG0V AA5ImageV AA017BorderedProminentvT0V
++ _symbolic _____y_____y_____y_____GG_____G 7SwiftUI15ModifiedContentV AA13_StrokedShapeV AA08_TrimmedF0V AA017ContainerRelativeF0V AA20_TransactionModifierV
++ _symbolic _____y_____y_____y_____G_Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO 09ShazamKitB0019StatusBadgedArtworkE0V AJ0p11PlaceholderE0V AA0I18AttachmentModifierV
++ _symbolic _____y_____y_____y_____G_Qo______G______y_____yAAyAAyAAy__________ySiSgGG_____GAFG_AAyAjFGSgtGGt 7SwiftUI15ModifiedContentV AA4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO 09ShazamKitB0019StatusBadgedArtworkE0V AJ0p11PlaceholderE0V AA0I18AttachmentModifierV AA6VStackV AA05TupleE0V AA4TextV AA022_EnvironmentKeyWritingS0V AA16_FixedSizeLayoutV
++ _symbolic _____y_____y_____y_____G_____AF_____G_____G 7SwiftUI15ModifiedContentV AA9ShareLinkV s15CollectionOfOneV 10Foundation3URLV s5NeverO AA07DefaulteF5LabelV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____y_____G_____AF_____G_____GSg 7SwiftUI15ModifiedContentV AA9ShareLinkV s15CollectionOfOneV 10Foundation3URLV s5NeverO AA07DefaulteF5LabelV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____y_____G_____AF_____G_____y_____y__________GGG 7SwiftUI19_ConditionalContentV AA9ShareLinkV s15CollectionOfOneV 10Foundation3URLV s5NeverO AA07DefaulteF5LabelV AA6ButtonV AA0N0V AA4TextV AA5ImageV
++ _symbolic _____y_____y_____y_____G_____AF_____G_____y_____y__________GG_G 7SwiftUI19_ConditionalContentV7StorageO AA9ShareLinkV s15CollectionOfOneV 10Foundation3URLV s5NeverO AA07DefaultfG5LabelV AA6ButtonV AA0O0V AA4TextV AA5ImageV
++ _symbolic _____y_____y_____y_____G_____G_____y_____GG 7SwiftUI15ModifiedContentV AA10_ShapeViewV AA08_StrokedE0V AA16RoundedRectangleV6_InsetV AA5ColorV AA19_BackgroundModifierV AA05EmptyF0V
++ _symbolic _____y_____y_____y_____G______Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE11glassEffect_2inQrAA5GlassV_qd__tAA5ShapeRd__lFQO AA01_e9Modifier_D0V 09ShazamKitB022MatchResultBannerStyle33_54CCC5E8AABF8E5AB7731DD474B7956BLLV AA16RoundedRectangleV AA07_ShadowG0V
++ _symbolic _____y_____y_____y_____G______y__________ySiSgGGtGG 7SwiftUI6HStackV AA9TupleViewV 09ShazamKitB0019StatusBadgedArtworkE0V AF0j11PlaceholderE0V AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV
++ _symbolic _____y_____y_____y_____G_____ySbGG______Qo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA15ModifiedContentV 09ShazamKitB023NanoTrackPlaybackButtonV AI0N6StatusO AA32_EnvironmentKeyTransformModifierV AA10ScenePhaseO
++ _symbolic _____y_____y_____y______ACQo_G_____G 7SwiftUI15ModifiedContentV 09ShazamKitB019AnimatedArtworkViewV AA0I0PAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV AD010BackgroundH5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____y_____y_____y______ACQo_G_____G 7SwiftUI15ModifiedContentV 09ShazamKitB019AnimatedArtworkViewV AA0I0PAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV AD04SongH5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____y_____y_____y______ACQo_G_____G 7SwiftUI15ModifiedContentV 09ShazamKitB019AnimatedArtworkViewV AA0I0PAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV AD06ArtistH5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _symbolic _____y_____y_____y______ACQo______GAByAD_____GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AQ06ArtistqR0ASLLV
++ _symbolic _____y_____y_____y______ACQo______GAByAD_____G_G 7SwiftUI19_ConditionalContentV7StorageO AA08ModifiedD0V AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AS06ArtistrS0AULLV
++ _symbolic _____y_____y_____y______Qo__Qo______ySiSgGG 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AeAE10textSuffixyQrAA4TextV0J0VFQO AN AA30_EnvironmentKeyWritingModifierV
++ _symbolic _____y_____y_____y______Qo______GG 7SwiftUI6ButtonV AA19_ConditionalContentV AA4ViewPAAE10fontWeightyQrAA4FontV0H0VSgFQO AA5ImageV AA4TextV
++ _symbolic _____y_____y_____y__________GACyAD_____GGACyAD_____G_G 7SwiftUI19_ConditionalContentV7StorageO AC AA08ModifiedD0V 09ShazamKitB022ArtworkPlaceholderViewV AH04SongI5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AH06ArtistiM0ALLLV AH010BackgroundiM0ALLLV
++ _symbolic _____y_____y_____y__________GG_____G 7SwiftUI15ModifiedContentV 08_MapKit_aB00E0V AD0eD4ViewV s5NeverO AD05EmptyeD0V AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____y__________GG______Qo_ 7SwiftUI4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonE0Rd__lFQO AA0G0V AA19_ConditionalContentV AA4TextV AA5ImageV AA017BorderedProminentgE0V
++ _symbolic _____y_____y_____y__________G_ACy_____AEGAGtGG 7SwiftUI6VStackV AA9TupleViewV AA15ModifiedContentV AA5ImageV AA14_PaddingLayoutV AA4TextV
++ _symbolic _____y_____y_____y__________G_AFtGG 7SwiftUI6VStackV AA9TupleViewV AA15ModifiedContentV AA4TextV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____y__________G_Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE23labelIconToTitleSpacingyQr12CoreGraphics7CGFloatVFQO AA5LabelV AA4TextV AA5ImageV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____y__________G_Qo______y_____SgGG 7SwiftUI15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQO AA5LabelV AA4TextV AA5ImageV AA30_EnvironmentKeyWritingModifierV AH
++ _symbolic _____y_____y_____y__________G______Qo______y_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE10labelStyleyQrqd__AA05LabelG0Rd__lFQO AA0H0V AA4TextV AA5ImageV 09ShazamKitB005ToastehG0V AA21_TraitWritingModifierV AA010TransitionN3KeyV
++ _symbolic _____y_____y_____y_______________G_____GAByABy_____y_____yAJyAE_____y_____GGG_____GAEGAEG_G 7SwiftUI19_ConditionalContentV7StorageO AC 09ShazamKitB025TrackRecognitionLabelViewV AF0i4DateJ0V AA4TextV AF015LocationAddressJ0V AF0i5CountJ0V AA08ModifiedD0V AA6ButtonV AA30_EnvironmentKeyWritingModifierV AA0M9AlignmentO AA023AccessibilityAttachmentV0V
++ _symbolic _____y_____y_____y_______________G_____GG 7SwiftUI16_OverlayModifierV AA15ModifiedContentV AA15StrokeShapeViewV AA16RoundedRectangleV AA5ColorV AA05EmptyI0V AA14_OpacityEffectV
++ _symbolic _____y_____y_____y________________y__________GtGG_Qo_ 7SwiftUI4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA6VStackV AA05TupleC0V 09ShazamKitB023MatchResultBannerHeaderV AA7DividerV AA15ModifiedContentV AA4TextV AA0G18AttachmentModifierV
++ _symbolic _____y_____y_____y___________tGACyAE_ADtGGG 7SwiftUI6HStackV AA19_ConditionalContentV AA9TupleViewV AA23LabelStyleConfigurationV4IconV AI5TitleV
++ _symbolic _____y_____y_____y___________yADyADy_____yADy_____y_____y__________G______Qo______y_____GGSgG_____G_____G_____yADyADyADy_____y__________G_____y_____GG_____G_____GGGtGG_SbQo_ 7SwiftUI4ViewPAAE15sensoryFeedback7trigger_Qrqd___AA07SensoryE0VSgqd___qd__tctSQRd__lFQO AA6VStackV AA05TupleC0V AA6SpacerV AA15ModifiedContentV AA6ZStackV AcAE10labelStyleyQrqd__AA05LabelO0Rd__lFQO AA0P0V AA4TextV AA5ImageV 09ShazamKitB005ToastcpO0V AA21_TraitWritingModifierV AA010TransitionV3KeyV AA14_PaddingLayoutV AA16_FlexFrameLayoutV AA011_BackgroundX0V AA06_ShapeC0V AA22ContainerRelativeShapeV AA8MaterialV AA11_MaskEffectV AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV AA14_OpacityEffectV
++ _symbolic _____y_____y_____y__________y_____GGACy_____AGGGG 7SwiftUI5GroupV AA19_ConditionalContentV AA08ModifiedE0V AA5ImageV AA21_TraitWritingModifierV AA010TransitionH3KeyV 09ShazamKitB022ArtworkPlaceholderViewV
++ _symbolic _____y_____y_____y__________y_____GG______Qo__SiQo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AcAEAdeF_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0J9AlignmentO 09ShazamKitB016RecognitionStateO
++ _symbolic _____y_____y_____y__________y_____GG_____y_____GGSgG 7SwiftUI16_OverlayModifierV AA15ModifiedContentV AA12TimelineViewV AA09AnimationG8ScheduleV 09ShazamKitB0016CircularProgressH0V AA5ColorV AA013_TraitWritingD0V AA010TransitionP3KeyV
++ _symbolic _____y_____y_____y_____yAAyAAyAAy__________G_____G_____ySbGG_Qo__AAyAAyAAyAAyAAy_____y_____ANG_____G_____y_____GGAEGAGGAJGALtGG_____G 7SwiftUI15ModifiedContentV AA6ZStackV AA9TupleViewV AA0G0PAAE15dynamicTypeSizeyQrAA07DynamiciJ0OFQO AA5ImageV AA14_OpacityEffectV AA06_ScaleN0V AA18_AnimationModifierV AA08ProgressG0V AA05EmptyG0V AA06_FixedJ6LayoutV AA022_EnvironmentKeyWritingQ0V AA07ControlJ0O AA023AccessibilityAttachmentQ0V
++ _symbolic _____y_____y_____y_____yAAyAAyAAy_____y_____y_____y_____yACyx_AAy_____yAByACyq__AAyAAyAAy__________y_____SgGGAFy_____SgGG_____y_____GGSgtGG_Qo_AFy_____GGtGG______Qo__AAyAAy_____yAAy_____AFySiSgGG_Qo______y_____y_____yAAyAAyAAyAAyAE_____GAXG_____G_____G_SSQo__Qo_GG_____GSgtGGA19_GA11_GA11_GA8_G_Qo__SSSgQo_______Qo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AcAEAdeF_Qrqd___Sbyqd___qd__tctSQRd__lFQO AcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA15ModifiedContentV AA6VStackV AA05TupleC0V AcAE11hoverEffect_9isEnabledQrqd___SbtAA011CustomHoverR0Rd__lFQO AA6HStackV AcAE10fontWeightyQrAA4FontV0Y0VSgFQO AA4TextV AA30_EnvironmentKeyWritingModifierV A3_4CaseO AZ AA24_ForegroundStyleModifierV AA5ColorV AA13TextAlignmentO AA09AutomaticvR0V AcAE0D10TapGesture5count7performQrSi_yyctFQO 09ShazamKitB013TruncatedTextV A19_013TextPresenterC8ModifierV AcAE29navigationBarTitleDisplayModeyQrAA17NavigationBarItemV16TitleDisplayModeOFQO AcAE15navigationTitleyQrqd__SyRd__lFQO AA16_FlexFrameLayoutV AA14_PaddingLayoutV AA23SafeAreaPaddingModifierV AA31AccessibilityAttachmentModifierV AA15DynamicTypeSizeO
++ _symbolic _____y_____y_____y_____yAByAByABy__________G_____y_____GG_____G_____G_SSQo__Qo_G 11ShazamKitUI25TextPresenterViewModifierV 05SwiftC00F0PADE29navigationBarTitleDisplayModeyQrAD010NavigationJ4ItemV0klM0OFQO AfDE0iK0yQrqd__SyRd__lFQO AD15ModifiedContentV AD0D0V AD16_FlexFrameLayoutV AD022_EnvironmentKeyWritingG0V AD0D9AlignmentO AD08_PaddingT0V AD08SafeAreayG0V
++ _symbolic _____y_____y_____y_____yABy_____y_____yABy__________G_____G_Qo______y_____GG_____G______y_____GQo_______Qo_G 7SwiftUI6ButtonV AA4ViewPAAE10labelStyleyQrqd__AA05LabelF0Rd__lFQO AeAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamiciJ0O5BoundRtd__lFQO AA15ModifiedContentV AeAE10fontWeightyQrAA4FontV0P0VSgFQO AA0G0V AA4TextV AA31AccessibilityAttachmentModifierV AA5ImageV AA022_EnvironmentKeyWritingU0V AA0R9AlignmentO AA14_PaddingLayoutV s19PartialRangeThroughV AJ 09ShazamKitB0013CenterAlignedgF0V
++ _symbolic _____y_____y_____y_____yACyACyACy_____yACy__________y_____SgGG_Qo______y_____GGAEySiSgGGAEy_____GG______y_____GQo______GACy_____yACyACyAiPGASG_AWQo_AYGGG 7SwiftUI6VStackV 09ShazamKitB024RecognitionDateLabelViewV AA15ModifiedContentV AA0I0PAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicmN0O5BoundRtd__lFQO AjAE10fontWeightyQrAA4FontV0R0VSgFQO AD0fgH0V AA30_EnvironmentKeyWritingModifierV AR AA016_ForegroundStyleW0V AA017HierarchicalShapeY0V AA4TextV14TruncationModeO s19PartialRangeThroughV AM AA023AccessibilityAttachmentW0V AjAEAKyQrqd__SXRd__AmORSlFQO
++ _symbolic _____y_____y_____y_____yACyACy__________G_____G_____ySbGG_Qo__ACyACyACyACyACy_____y_____ANG_____G_____y_____GGAEGAGGAJGALtGG 7SwiftUI6ZStackV AA9TupleViewV AA0E0PAAE15dynamicTypeSizeyQrAA07DynamicgH0OFQO AA15ModifiedContentV AA5ImageV AA14_OpacityEffectV AA06_ScaleN0V AA18_AnimationModifierV AA08ProgressE0V AA05EmptyE0V AA06_FixedH6LayoutV AA022_EnvironmentKeyWritingQ0V AA07ControlH0O
++ _symbolic _____y_____y_____y_____yACyACy_____yAByACy_____y_____y_____G_Qo______G_AAyAByACyACyACy__________ySiSgGG_____GAIG_ACyAkIGSgtGGtGG_____G_____GA_G_ABy______ACyACy_____yACy_____yAKGA_G______Qo_ALy_____SgGGAIGtGSgtGG______Qo_ 7SwiftUI4ViewPAAE11glassEffect_2inQrAA5GlassV_qd__tAA5ShapeRd__lFQO AA6VStackV AA05TupleC0V AA15ModifiedContentV AA6HStackV AcAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO 09ShazamKitB0019StatusBadgedArtworkC0V AU0x11PlaceholderC0V AA0Q18AttachmentModifierV AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FixedSizeLayoutV AA16_FlexFrameLayoutV AA14_PaddingLayoutV AA7DividerV AcAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO AA6ButtonV AA21BorderlessButtonStyleV AA03AnyH5StyleV AA16RoundedRectangleV
++ _symbolic _____y_____y_____y_____yACy__________y_____GGG_____GAEGAE_G 7SwiftUI19_ConditionalContentV7StorageO AC AA08ModifiedD0V AA6ButtonV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0H9AlignmentO AA023AccessibilityAttachmentL0V
++ _symbolic _____y_____y_____y_____y_____G_AAy__________ySiSgGGtGG_____G 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV 09ShazamKitB0019StatusBadgedArtworkG0V AH0l11PlaceholderG0V AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FlexFrameLayoutV
++ _symbolic _____y_____y_____y_____y_____G_____AG_____G_____y_____y__________GGGG 7SwiftUI5GroupV AA19_ConditionalContentV AA9ShareLinkV s15CollectionOfOneV 10Foundation3URLV s5NeverO AA07DefaultfG5LabelV AA6ButtonV AA0O0V AA4TextV AA5ImageV
++ _symbolic _____y_____y_____y_____y______ADQo_G_____GAByAF_____GG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V 09ShazamKitB019AnimatedArtworkViewV AA0J0PAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV AF04SongI5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AF06ArtistiS0AULLV
++ _symbolic _____y_____y_____y_____y______ADQo_G_____GAByAF_____G_G 7SwiftUI19_ConditionalContentV7StorageO AA08ModifiedD0V 09ShazamKitB019AnimatedArtworkViewV AA0K0PAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV AH04SongJ5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AH06ArtistjT0AWLLV
++ _symbolic _____y_____y_____y_____y______ADQo______GACyAE_____GGACyAE_____G_G 7SwiftUI19_ConditionalContentV7StorageO AC AA08ModifiedD0V AA4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV 09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AS06ArtistrS0AULLV AS010BackgroundrS0AULLV
++ _symbolic _____y_____y_____y_____y______Qo______GG___________y_____yAG_____y_____SgGG______Qo_Qo_ 7SwiftUI4ViewPAAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lFQO AA6ButtonV AA19_ConditionalContentV AcAE10fontWeightyQrAA4FontV0M0VSgFQO AA5ImageV AA4TextV AA8SolariumV AcAE11buttonStyleyQrqd__AA09PrimitiveiS0Rd__lFQO AA08ModifiedK0V AA30_EnvironmentKeyWritingModifierV AM AA05PlainiS0V
++ _symbolic _____y_____y_____y_____y______Qo______GG_____y_____SgGG 7SwiftUI15ModifiedContentV AA6ButtonV AA012_ConditionalD0V AA4ViewPAAE10fontWeightyQrAA4FontV0I0VSgFQO AA5ImageV AA4TextV AA30_EnvironmentKeyWritingModifierV AL
++ _symbolic _____y_____y_____y_____y__________GG______Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonG0Rd__lFQO AA0I0V AA012_ConditionalD0V AA4TextV AA5ImageV AA017BorderedProminentiG0V AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____y_____y___________AAy__________GtGG_Qo_AGG 7SwiftUI15ModifiedContentV AA4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA6VStackV AA05TupleE0V 09ShazamKitB023MatchResultBannerHeaderV AA7DividerV AA4TextV AA0I18AttachmentModifierV
++ _symbolic _____y_____y_____y_____y_____yAAyAAyAAy_____yACyAAy_____y_____y_____G_Qo______G_AByACyAAyAAyAAy__________ySiSgGG_____GAIG_AAyAkIGSgtGGtGG_____G_____GA_G_ACy______AAyAAy_____yAAy_____yAKGA_G______Qo_ALy_____SgGGAIGtGSgtGG______Qo__Qo_AIG 7SwiftUI15ModifiedContentV AA4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AeAE11glassEffect_2inQrAA5GlassV_qd__tAA5ShapeRd__lFQO AA6VStackV AA05TupleE0V AA6HStackV AeAEAfGQrAI_tFQO 09ShazamKitB0019StatusBadgedArtworkE0V AU0x11PlaceholderE0V AA0I18AttachmentModifierV AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FixedSizeLayoutV AA16_FlexFrameLayoutV AA14_PaddingLayoutV AA7DividerV AeAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO AA6ButtonV AA21BorderlessButtonStyleV AA03AnyP5StyleV AA16RoundedRectangleV
++ _symbolic _____y_____y_____y_____y_____yAAyAAy_____y_____yAAy__________G_____G_Qo______y_____GG_____G______y_____GQo_______Qo_G______Qo_AJy_____SgGG 7SwiftUI15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonG0Rd__lFQO AA0I0V AeAE05labelG0yQrqd__AA05LabelG0Rd__lFQO AeAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicmN0O5BoundRtd__lFQO AeAE10fontWeightyQrAA4FontV0R0VSgFQO AA0K0V AA4TextV AA31AccessibilityAttachmentModifierV AA5ImageV AA022_EnvironmentKeyWritingW0V AA0T9AlignmentO AA14_PaddingLayoutV s19PartialRangeThroughV AN 09ShazamKitB0013CenterAlignedkG0V AA017BorderedProminentiG0V AA5ColorV
++ _symbolic _____y_____y_____y_____y_____yAAyx_____G______y______Qo_Qo__q_tGGADG_Qo_ 7SwiftUI4ViewPAAE22containerRelativeFrame_9alignment_QrAA4AxisO3SetV_AA9AlignmentV12CoreGraphics7CGFloatVAN_AGtctFQO AA15ModifiedContentV AA6VStackV AA05TupleC0V AcAE16scrollTransition_4axis10transitionQrAA06ScrollS13ConfigurationV_AGSgqd__AA17EmptyVisualEffectV_AA0vS5PhaseOtYbctAA0yZ0Rd__lFQO AA14_PaddingLayoutV AAA3_PAAE7opacityyQrSdFQO A0_
++ _symbolic _____y_____y_____y_____y_____yACyACyACy_____yACy__________y_____SgGG_Qo______y_____GGAEySiSgGGAEy_____GG______y_____GQo______GACy_____yACyACyAiPGASG_AWQo_AYGGG_Qo_ 7SwiftUI4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA6VStackV 09ShazamKitB0020RecognitionDateLabelC0V AA15ModifiedContentV AcAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicsT0O5BoundRtd__lFQO AcAE10fontWeightyQrAA4FontV0X0VSgFQO AJ0mnO0V AA30_EnvironmentKeyWritingModifierV AV AA24_ForegroundStyleModifierV AA22HierarchicalShapeStyleV AA4TextV14TruncationModeO s19PartialRangeThroughV AQ AA0G18AttachmentModifierV AcAEAOyQrqd__SXRd__AqSRSlFQO
++ _symbolic _____y_____y_____y_____y_____yACyACy_____yAByACy_____y_____y_____G_Qo______G_AAyAByACyACyACy__________ySiSgGG_____GAIG_ACyAkIGSgtGGtGG_____G_____GA_G_ABy______ACyACy_____yACy_____yAKGA_G______Qo_ALy_____SgGGAIGtGSgtGG______Qo__Qo_ 7SwiftUI4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AcAE11glassEffect_2inQrAA5GlassV_qd__tAA5ShapeRd__lFQO AA6VStackV AA05TupleC0V AA15ModifiedContentV AA6HStackV AcAEAdEQrAG_tFQO 09ShazamKitB0019StatusBadgedArtworkC0V AU0x11PlaceholderC0V AA0G18AttachmentModifierV AA4TextV AA30_EnvironmentKeyWritingModifierV AA16_FixedSizeLayoutV AA16_FlexFrameLayoutV AA14_PaddingLayoutV AA7DividerV AcAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO AA6ButtonV AA21BorderlessButtonStyleV AA03AnyN5StyleV AA16RoundedRectangleV
++ _symbolic _____y_____y_____y_____y_____yADyADyx_____y_____SgGG_____y_____GG_____GSgADyq_ANGG_ADyq0_ANGSgtGG_Qo_ 7SwiftUI4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA6VStackV AA05TupleC0V 09ShazamKitB0020RecognitionDateLabelC0V AA15ModifiedContentV AA30_EnvironmentKeyWritingModifierV AA4FontV AA016_ForegroundStyleV0V AA017HierarchicalShapeY0V AA0g10AttachmentV0V
++ _symbolic _____y_____y_____y_____y_____y_____G_____AH_____G_____y_____y__________GGGG_____G 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V AA9ShareLinkV s15CollectionOfOneV 10Foundation3URLV s5NeverO AA07DefaultgH5LabelV AA6ButtonV AA0P0V AA4TextV AA5ImageV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____y_____y_____y______AAyAAyAAy_____yAAy_____y_____y__________G______Qo______y_____GGSgG_____G_____G_____yAAyAAyAAy_____y__________G_____y_____GG_____G_____GGGtGG_SbQo__Qo_A3_G 7SwiftUI15ModifiedContentV AA4ViewPAAE12scenePaddingyQrAA4EdgeO3SetVFQO AeAE15sensoryFeedback7trigger_Qrqd___AA07SensoryK0VSgqd___qd__tctSQRd__lFQO AA6VStackV AA05TupleE0V AA6SpacerV AA6ZStackV AeAE10labelStyleyQrqd__AA05LabelS0Rd__lFQO AA0T0V AA4TextV AA5ImageV 09ShazamKitB005ToastetS0V AA21_TraitWritingModifierV AA010TransitionZ3KeyV AA01_G6LayoutV AA16_FlexFrameLayoutV AA19_BackgroundModifierV AA06_ShapeE0V AA22ContainerRelativeShapeV AA8MaterialV AA11_MaskEffectV AA14LinearGradientV AA30_SafeAreaRegionsIgnoringLayoutV AA14_OpacityEffectV
++ _symbolic _____y_____y_____y_____y_____y______AEQo_G_____GACyAG_____GGACyAG_____G_G 7SwiftUI19_ConditionalContentV7StorageO AC AA08ModifiedD0V 09ShazamKitB019AnimatedArtworkViewV AA0K0PAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA5ImageV AH04SongJ5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AH06ArtistjT0AWLLV AH010BackgroundjT0AWLLV
++ _symbolic _____y_____y_____y_____y_____y______Qo______GG___________yAAyAH_____y_____SgGG______Qo_Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE8staticIf_4thenQrqd___qd_0_xXEtAA0E14InputPredicateRd__AaDRd_0_r0_lFQO AA6ButtonV AA012_ConditionalD0V AeAE10fontWeightyQrAA4FontV0N0VSgFQO AA5ImageV AA4TextV AA8SolariumV AeAE11buttonStyleyQrqd__AA09PrimitivekT0Rd__lFQO AA30_EnvironmentKeyWritingModifierV AO AA05PlainkT0V AA023AccessibilityAttachmentY0V
++ _symbolic _____y_____y_____y_____y_____y______Qo______GG_____y_____SgGG______Qo_ 7SwiftUI4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonE0Rd__lFQO AA15ModifiedContentV AA0G0V AA012_ConditionalI0V AcAE10fontWeightyQrAA4FontV0L0VSgFQO AA5ImageV AA4TextV AA30_EnvironmentKeyWritingModifierV AN AA05PlaingE0V
++ _symbolic _____y_____y_____y_____y_____y_____yACyACyACy_____yACy__________y_____SgGG_Qo______y_____GGAEySiSgGGAEy_____GG______y_____GQo______GACy_____yACyACyAiPGASG_AWQo_AYGGG_Qo_______SgQo_ 7SwiftUI4ViewPAAE18accessibilityLabel7contentQrqd__AA018PlaceholderContentC0VyxGXE_tAaBRd__lFQO AcAE0D7Element8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA6VStackV 09ShazamKitB0015RecognitionDateeC0V AA08ModifiedH0V AcAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicuV0O5BoundRtd__lFQO AcAE10fontWeightyQrAA4FontV0Z0VSgFQO AO0qrE0V AA30_EnvironmentKeyWritingModifierV A_ AA24_ForegroundStyleModifierV AA22HierarchicalShapeStyleV AA4TextV14TruncationModeO s19PartialRangeThroughV AV AA0K18AttachmentModifierV AcAEATyQrqd__SXRd__AvXRSlFQO A12_
++ _symbolic _____y_____y_____y_____y_____y_____y__________GSg______yAByACyAAyAByACyACy_____y_____y______Qo__Qo______ySiSgGG_____GSg_ACyACyAiNGAPGSgACyxAPGtGGAEG_q_tGGtGG_Qo__Qo_______y______y______yytACyACyACyACyAI_____GALy_____GGANGAPGGQo_SgQo_Qo_ 7SwiftUI4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQO AcAE29navigationBarTitleDisplayModeyQrAA010NavigationI4ItemV0jkL0OFQO AcAE24onScrollVisibilityChange9threshold_QrSd_ySbctFQO AA6VStackV AA05TupleC0V AA08ModifiedG0V 09ShazamKitB0020MusicalFeaturesBadgeC0V AA16_FlexFrameLayoutV AA6HStackV AcAE10fontWeightyQrAA4FontV6WeightVSgFQO AcAE10textSuffixyQrAA4TextV6SuffixVFQO A7_ AA30_EnvironmentKeyWritingModifierV AA31AccessibilityAttachmentModifierV AA0fG7BuilderV10buildBlockyQrxAaFRzlFZQO A15_A16_yQrxAaFRzlFZQO AA0fN0V AA14_OpacityEffectV AA13TextAlignmentO
++ _symbolic _____y_____y_____y_____y_____y_____y_____yxGG______yxGSgQo_______y_____y_____G_____GAKQo__21LibraryControllerType_____Qz_____y__________yARGGQo_______y_____yAIyAIy_____y___________y______yytAIy_____AMGGQo_Qo______GAMG_Qo_GSgQo__Qo_ 7SwiftUI4ViewP010_MusicKit_aB0E22musicSubscriptionOffer11isPresented7options16onLoadCompletionQrAA7BindingVySbG_AD0dgH0V7OptionsVys5Error_pSgctFQO AcAE5sheetAF0L7Dismiss7contentQrAK_yycSgqd__yctAaBRd__lFQO AcAEAR4itemAsTQrAJyqd__SgG_AUqd_0_qd__cts12IdentifiableRd__AaBRd_0_r0_lFQO AcAE5alert_AF7actions7messageQrAA4TextV_AKqd__yXEqd_0_yXEtAaBRd__AaBRd_0_r0_lFQO AcAE0L6Change2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA01_C16Modifier_ContentV 06ShazameB018TrackActionHandler33_E2DC1EDD1BCE284E4C55EAE389018733LLV A8_15TrackActionItemO AA15ModifiedContentV AA6ButtonV A2_ AA31AccessibilityAttachmentModifierV A8_13TrackProtocolP AA15NavigationStackV AA14NavigationPathV A8_020TrackPlaylistLibraryC0V AA010NavigationC0V AcAE29navigationBarTitleDisplayModeyQrAA17NavigationBarItemV16TitleDisplayModeOFQO AcAE7toolbarATQrqd__yXE_tAA14ToolbarContentRd__lFQO A8_09ShazamWebC0V AA21ToolbarContentBuilderV10buildBlockyQrxAAA36_RzlFZQO AA11ToolbarItemV A8_16NavigationButtonV AA30_SafeAreaRegionsIgnoringLayoutV
++ _symbolic _____y_____y_____y_____y_____yxGG______Qo______G_Qo_ 7SwiftUI4ViewPAAE19handGestureShortcut_9isEnabledQrAA04HandeF0V_SbtFQO AA15ModifiedContentV AcAE11buttonStyleyQrqd__AA06ButtonM0Rd__lFQO AA0N0V 09ShazamKitB0017NanoTrackPlaybackN5LabelV AN0rsnM0V AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____y_____yxGG______Qo______yAAyAAyAAyAAyAAyAAyAAyAAy_____yAIyAAyAAy_____yAIyAAy__________y_____GGAAy_____ANGGG_____G_____GAAyAU_____GGAAyAU_____GG_____yxGG_____G_____G_____GA9_G_____G_____ySbGG_____GGG 7SwiftUI15ModifiedContentV AA4ViewPAAE22onScrollGeometryChange3for2of6actionQrqd__m_qd__AA0gH0Vcyqd___qd__tctSQRd__lFQO AA01_e9Modifier_D0V 09ShazamKitB0022TrackArtworkBackgroundE033_588A9C1FBB67E7B4AEA815D3C7D54041LLV AN0G4DataAPLLV AA01_rM0V AA012_ConditionalD0V AA5GroupV AA5ImageV AA013_TraitWritingM0V AA18TransitionTraitKeyV AN0q11PlaceholderE0V AA18_AspectRatioLayoutV AN04SongQ5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV AN06ArtistQ5StyleA9_LLV AN0rQ5StyleA9_LLV AA20_MaskAlignmentEffectV AA13_OffsetEffectV AA12_FrameLayoutV AA16_FlexFrameLayoutV AA30_SafeAreaRegionsIgnoringLayoutV AA010_AnimationM0V AA023AccessibilityAttachmentM0V
++ _symbolic _____y_____y_____y_____yxG_____GSgG_Qo_ 7SwiftUI4ViewPAAE12onTapGesture5count7performQrSi_yyctFQO AA5GroupV AA19_ConditionalContentV 09ShazamKitB024MatchResultSuccessBannerV AK0no8NotFoundQ0V
++ _symbolic _____y_____y_____y_____yxG______Qo__SNy_____GQo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQO AeAE11buttonStyleyQrqd__AA06ButtonL0Rd__lFQO AA0M0V 09ShazamKitB0013TrackPlaybackmL0V AH AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____y_____yx_____y12PlaylistType_____QzG__________G_Qo__Qo_______y_____y_____y_____y_____y______Qo______GG___________yALyAS_____y_____SgGG______Qo_Qo______GQo_ 7SwiftUI4ViewPAAE7toolbar7contentQrqd__yXE_tAaBRd__lFQO AcAE29navigationBarTitleDisplayModeyQrAA010NavigationG4ItemV0hiJ0OFQO AcAE0fH0yQrAA4TextVFQO 09ShazamKitB0022PlaylistLibraryContentC0V AN0pqC0V AN0Q10ControllerP AN0pq8ProgressC0V AN0pq5ErrorC0V AA08ModifiedR0V AcAE8staticIf_4thenQrqd___qd_0_xXEtAA0C14InputPredicateRd__AaBRd_0_r0_lFQO AA6ButtonV AA012_ConditionalR0V AcAE10fontWeightyQrAA4FontV6WeightVSgFQO AA5ImageV AM AA8SolariumV AcAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO AA30_EnvironmentKeyWritingModifierV A8_ AA16PlainButtonStyleV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____y_____yx_____yxGG_AAyAAyAAy__________G_____G_____y_____GGSgtGG_____ySbGG 7SwiftUI15ModifiedContentV AA6VStackV AA9TupleViewV 09ShazamKitB0017TrackActionButtonG0V AH0jkL5LabelV AA4TextV AA14_PaddingLayoutV AA31AccessibilityAttachmentModifierV AA013_TraitWritingS0V AA010TransitionT3KeyV AA010_AnimationS0V
++ _symbolic _____y_____y_____y_____yxq_GGxGG 7SwiftUI5GroupV AA19_ConditionalContentV AA6ButtonV 09ShazamKitB012OpenURLLabelV
++ _symbolic _____y_____y_____yxGGxG 11ShazamKitUI13TextPresenterV 05SwiftC021_ViewModifier_ContentV AA0degH0V
++ _symbolic _____y_____y_____yx_____G_ACy_____y_____yACyq______Gq_GGADGtGG 7SwiftUI6VStackV AA9TupleViewV AA15ModifiedContentV AA31AccessibilityAttachmentModifierV AA5GroupV AA012_ConditionalG0V 09ShazamKitB023TrackSectionModuleStyleV
++ _symbolic _____y_____y_____yxq_GG______yxq_GQo_ 7SwiftUI4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQO AA01_C16Modifier_ContentV 09ShazamKitB0018DynamicHeightSheetK0V AN0opqC033_3D0A66EB200C5583450D12203FEE7C9ELLV
++ _symbolic _____y_____ypG s18_DictionaryStorageC So19SHMediaItemPropertya
++ _symbolic _____y_____ypG s18_DictionaryStorageC So42NSAttributedStringDocumentReadingOptionKeya
++ _symbolic _____y_____yq_G_____yxGG 7SwiftUI15ModifiedContentV AA6ButtonV 09ShazamKitB018TrackActionHandler33_E2DC1EDD1BCE284E4C55EAE389018733LLV
++ _symbolic _____y_____yq__xtGG 7SwiftUI6VStackV AA9TupleViewV
++ _symbolic _____y_____yxGG 7SwiftUI21_ViewModifier_ContentV 09ShazamKitB0013TextPresentercD0V
++ _symbolic _____y_____yxGG 7SwiftUI5StateV 09ShazamKitB026NanoTrackPlaybackViewModelC
++ _symbolic _____y_____yxGG 7SwiftUI7BindingV 09ShazamKitB013HomeViewStateO
++ _symbolic _____y_____yxGSgG 7SwiftUI5StateV 09ShazamKitB015TrackActionItemO
++ _symbolic _____y_____yxGSgG 7SwiftUI7BindingV 09ShazamKitB015TrackActionItemO
++ _symbolic _____y_____yx______y__________y_____y_____yq______ySiSgGGG______y______yyt_____GQo_Qo_GQo__SbQo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AcAE5sheet11isPresented0D7Dismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQO AA15NavigationStackV AA0N4PathV AcAE7toolbarAJQrqd__yXE_tAA14ToolbarContentRd__lFQO AA06ScrollC0V AA08ModifiedS0V AA30_EnvironmentKeyWritingModifierV AA0rS7BuilderV10buildBlockyQrxAaTRzlFZQO AA0R4ItemV 09ShazamKitB00N6ButtonV
++ _symbolic _____y_____yx_q_tGG 7SwiftUI6VStackV AA9TupleViewV
++ _symbolic _____y_____yxq_G_____G 7SwiftUI15ModifiedContentV 09ShazamKitB015RecognitionViewV AD014ListeningStyleH8Modifier33_11EDDD40B5FC0FC3F974EEACF119EFA3LLV
++ _symbolic _____y_____yxq_G______y_____GQo_ 7SwiftUI4ViewPAAE08progressC5StyleyQrqd__AA08ProgresscE0Rd__lFQO AA0fC0V 09ShazamKitB008CircularfcE0V AA08AnyShapeE0V
++ _symbolic _____y_____yxq_G______yqd__GQo_ 7SwiftUI4ViewPAAE08progressC5StyleyQrqd__AA08ProgresscE0Rd__lFQO AA0fC0V 09ShazamKitB008CircularfcE0V
++ _symbolic _____y_____yxq_G_____yxq__GG 7SwiftUI15ModifiedContentV 09ShazamKitB00E14AppStoreBannerV AF0eghI18BackgroundModifier33_676D130147FB3ECD9461848F7B3B03D1LLV
++ _symbolic _____yc 7SwiftUI4TextV
++ _symbolic _____yq0_GxIegnr_ 11ShazamKitUI24ArtistProfileArtworkViewV
++ _symbolic _____yxG 11ShazamKitUI13RematchBannerV
++ _symbolic _____yxG 11ShazamKitUI15TrackActionItemO
++ _symbolic _____yxG 11ShazamKitUI16CachedAsyncImageV
++ _symbolic _____yxG 11ShazamKitUI16TrackArtworkViewV
++ _symbolic _____yxG 11ShazamKitUI16TrackToolbarViewV
++ _symbolic _____yxG 11ShazamKitUI17TrackMetadataViewV
++ _symbolic _____yxG 11ShazamKitUI17TrackPlaybackViewV
++ _symbolic _____yxG 11ShazamKitUI18ObservedScrollViewV
++ _symbolic _____yxG 11ShazamKitUI18TrackActionHandler33_E2DC1EDD1BCE284E4C55EAE389018733LLV
++ _symbolic _____yxG 11ShazamKitUI19AnimatedArtworkViewV
++ _symbolic _____yxG 11ShazamKitUI19PlaylistLibraryViewV
++ _symbolic _____yxG 11ShazamKitUI19TrackPlaybackButtonV
++ _symbolic _____yxG 11ShazamKitUI20TrackActionItemsViewV
++ _symbolic _____yxG 11ShazamKitUI21NanoTrackPlaybackViewV
++ _symbolic _____yxG 11ShazamKitUI21TrackAnnouncementViewV
++ _symbolic _____yxG 11ShazamKitUI21TrackMusicButtonsViewV
++ _symbolic _____yxG 11ShazamKitUI22PlaylistLibrarySectionV
++ _symbolic _____yxG 11ShazamKitUI22TrackActionButtonLabelV
++ _symbolic _____yxG 11ShazamKitUI22TrackArtistProfileViewV
++ _symbolic _____yxG 11ShazamKitUI22TrackToolbarActionMenuV
++ _symbolic _____yxG 11ShazamKitUI23NanoTrackPlaybackButtonV
++ _symbolic _____yxG 11ShazamKitUI24MatchResultSuccessBannerV
++ _symbolic _____yxG 11ShazamKitUI24TrackPlaylistLibraryViewV
++ _symbolic _____yxG 11ShazamKitUI25TextPresenterViewModifierV
++ _symbolic _____yxG 11ShazamKitUI26NanoTrackPlaybackViewModelC
++ _symbolic _____yxG 11ShazamKitUI26TrackArtworkBackgroundView33_588A9C1FBB67E7B4AEA815D3C7D54041LLV
++ _symbolic _____yxG 11ShazamKitUI8HomeViewV
++ _symbolic _____yxG 11ShazamKitUI9TrackViewV
++ _symbolic _____yxGSg 11ShazamKitUI15TrackActionItemO
++ _symbolic _____yxGSgXw 11ShazamKitUI26NanoTrackPlaybackViewModelC
++ _symbolic _____yxGSgXwz_x______RzlXX 11ShazamKitUI26NanoTrackPlaybackViewModelC AA0E8ProtocolP
++ _symbolic _____yxGq_Iegnr_ 11ShazamKitUI22TrackActionButtonLabelV
++ _symbolic _____yx_G 11ShazamKitUI23StatusBadgedArtworkViewV10ResultTypeO
++ _symbolic _____yx_G 11ShazamKitUI24MatchResultSuccessBannerV8TrackRow33_4E3338193380B9CB65F6EEB959DA15BALLV
++ _symbolic _____yx_Qo_ 7SwiftUI4ViewPAAE8redacted6reasonQrAA16RedactionReasonsV_tFQO
++ _symbolic _____yx_____G 7SwiftUI15ModifiedContentV 09ShazamKitB00E15PaletteModifier33_6FF019020AE37C17ED628DE91767A8AELLV
++ _symbolic _____yx_____G 7SwiftUI15ModifiedContentV 09ShazamKitB00E17ToastViewModifierV
++ _symbolic _____yx_____G 7SwiftUI15ModifiedContentV 09ShazamKitB00E22ExperienceViewModifier33_3F860C3ECD5393F98BE1134EC08226FDLLV
++ _symbolic _____yx_____G 7SwiftUI15ModifiedContentV 09ShazamKitB00E29AppStoreBannerOverlayModifierV
++ _symbolic _____yx_____G 7SwiftUI15ModifiedContentV 09ShazamKitB020TrackPaletteModifier33_32E67F6C263E3FE7620F70395A8B28FELLV
++ _symbolic _____yx_____G 7SwiftUI15ModifiedContentV 09ShazamKitB027PercentDrivenFrameAnimationV
++ _symbolic _____yx______SgQo_ 7SwiftUI4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO 10Foundation3URLV
++ _symbolic _____yx_____y__________GG 7SwiftUI15ModifiedContentV 09ShazamKitB026DynamicHeightSheetModifierV AD17PreviewUpsellView33_564DD8EC8C20C27E4930C8D68F6A215FLLV AD0kL12ActionButtonAHLLV
++ _symbolic _____yx_____yqd__GG 7SwiftUI15ModifiedContentV 09ShazamKitB025TextPresenterViewModifierV
++ _symbolic _____yxq_G 11ShazamKitUI0A14AppStoreBannerV
++ _symbolic _____yxq_G 11ShazamKitUI11ArtworkViewV
++ _symbolic _____yxq_G 11ShazamKitUI13OpenURLButtonV
++ _symbolic _____yxq_G 11ShazamKitUI13TextPresenterV
++ _symbolic _____yxq_G 11ShazamKitUI15RecognitionViewV
++ _symbolic _____yxq_G 11ShazamKitUI15TrackHeaderViewV
++ _symbolic _____yxq_G 11ShazamKitUI16TrackDetailsViewV
++ _symbolic _____yxq_G 11ShazamKitUI17TrackActionButtonV
++ _symbolic _____yxq_G 11ShazamKitUI21TrackActionButtonViewV
++ _symbolic _____yxq_G 11ShazamKitUI22DynamicHeightSheetView33_3D0A66EB200C5583450D12203FEE7C9ELLV
++ _symbolic _____yxq_G 11ShazamKitUI26DynamicHeightSheetModifierV
++ _symbolic _____yxq_G 7SwiftUI12ProgressViewV
++ _symbolic _____yxq_G 7SwiftUI5LabelV
++ _symbolic _____yxq__G 11ShazamKitUI0A14AppStoreBannerV0adeF15BackgroundStyleO
++ _symbolic _____yxq_q0_G 11ShazamKitUI17ArtistProfileViewV
++ _symbolic _____yxq_q0_G 11ShazamKitUI25TrackRecognitionLabelViewV
++ _symbolic _____yxq_q0_q1_G 11ShazamKitUI26PlaylistLibraryContentViewV
++ _symbolic _____yyXlG s23_ContiguousArrayStorageC
++ _symbolic _____yyt_____G 7SwiftUI11ToolbarItemV 09ShazamKitB016NavigationButtonV
++ _symbolic _____yyt_____G 7SwiftUI11ToolbarItemV 09ShazamKitB019NoMatchActionButton33_6561A5CBF7DC6BD195431B6114BF7F9DLLV
++ _symbolic _____yyt_____yAByAByABy__________G_____y_____GGAFySiSgGG_____GG 7SwiftUI11ToolbarItemV AA15ModifiedContentV AA4TextV AA14_OpacityEffectV AA30_EnvironmentKeyWritingModifierV AA0G9AlignmentO AA023AccessibilityAttachmentM0V
++ _symbolic _____yyt_____y__________GG 7SwiftUI11ToolbarItemV AA15ModifiedContentV 09ShazamKitB016NavigationButtonV AA31AccessibilityAttachmentModifierV
++ _symbolic _____yyt_____y__________y_____yAEyAEy__________y_____SgGGAGy_____SgGG_____y_____y_____GAQy_____GGGGGG 7SwiftUI11ToolbarItemV AA19_ConditionalContentV AA7AnyViewV AA6ButtonV AA08ModifiedF0V AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA017HierarchicalShapeuO0V AA0tU0V AA04FillxU0V
++ _symbolic _____yyt_____y_____y_____y_____y__________GG______Qo______GG 7SwiftUI11ToolbarItemV AA15ModifiedContentV AA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonI0Rd__lFQO AA0K0V AA012_ConditionalF0V AA4TextV AA5ImageV AA017BorderedProminentkI0V AA31AccessibilityAttachmentModifierV
++ _symbolic _____yyyYbScMYccSgG 2os21OSAllocatedUnfairLockV
++ _symbolic _____yyyYbScMYccSg_____G s13ManagedBufferCsRi__rlE So16os_unfair_lock_sV
++ _symbolic q0_
++ _symbolic q0_Sg
++ _symbolic q0______c 11ShazamKitUI20LocationAddressLabelV
++ _symbolic q0_yc
++ _symbolic q1_
++ _symbolic q1_yc
++ _symbolic q_
++ _symbolic q_Say12PlaylistType_____QzGc 11ShazamKitUI17LibraryControllerP
++ _symbolic q______c 11ShazamKitUI20RecognitionDateLabelV
++ _symbolic q______c 11ShazamKitUI23SHArtworkViewImagePhaseO
++ _symbolic q______c 7SwiftUI5ImageV
++ _symbolic q______y_____Gc 7SwiftUI7BindingV 09ShazamKitB016RecognitionStateO
++ _symbolic q______yxGc 11ShazamKitUI22TrackActionButtonLabelV
++ _symbolic q_yc
++ _symbolic qd0__
++ _symbolic qd_0_
++ _symbolic qd_0_Iegr_
++ _symbolic qd__
++ _symbolic qd__Sg
++ _symbolic xIegn_
++ _symbolic xSg
++ _symbolic x_____c 11ShazamKitUI14AppStoreBannerV
++ _symbolic x_____c 11ShazamKitUI16RecognitionStateO
++ _symbolic x_____c 11ShazamKitUI18TrackMetadataFieldO
++ _symbolic x_____c 11ShazamKitUI20RecognitionDateLabelV
++ _symbolic x_____c 11ShazamKitUI21CachedAsyncImagePhaseO
++ _symbolic xyc
++ _symbolic y12PlaylistType_____Qzc 11ShazamKitUI17LibraryControllerP
++ _symbolic ySbcSg
++ _symbolic y_____YbScMYccSg So11ASCAppStatea
++ _symbolic y______AAtcSg 11ShazamKitUI16RecognitionStateO
++ _symbolic y______ySbYbScMYcctYbScMYcc 10Foundation3URLV
++ _symbolic y_____yxGcSg 11ShazamKitUI15TrackActionItemO
++ _symbolic y_____yx_GcSg 11ShazamKitUI13RematchBannerV6ActionO
++ _symbolic ypSg
++ _symbolic ytIeghr_
++ _symbolic ytSg
++ _symbolic ytSgIeAgHr_
++ _symbolic yxcSg
++ _symbolic yyYbScMYccSg
++ _symbolic yyc
++ _symbolic yyyXEcSg
++ _type_layout_string 11ShazamKitUI0A15PaletteModifier33_6FF019020AE37C17ED628DE91767A8AELLV
++ _type_layout_string 11ShazamKitUI0A17ToastViewModifierV
++ _type_layout_string 11ShazamKitUI0A22ExperienceViewModifier33_3F860C3ECD5393F98BE1134EC08226FDLLV
++ _type_layout_string 11ShazamKitUI10ScrollData33_588A9C1FBB67E7B4AEA815D3C7D54041LLV
++ _type_layout_string 11ShazamKitUI11EmptyColors33_AE1FCB430A3CE51BB47CB8F6FAF5FEADLLV
++ _type_layout_string 11ShazamKitUI11NoMatchViewV
++ _type_layout_string 11ShazamKitUI11TrackColors33_9C593E8820A32A78E9AEABFD5E1C17B1LLV
++ _type_layout_string 11ShazamKitUI12LoadingStateO
++ _type_layout_string 11ShazamKitUI13ClassicColors33_FB213785121884FABA024A42A6E35A56LLV
++ _type_layout_string 11ShazamKitUI13TrackProtocolRzlAA13RematchBannerVyxG
++ _type_layout_string 11ShazamKitUI13TrackProtocolRzlAA24MatchResultSuccessBannerVyxG
++ _type_layout_string 11ShazamKitUI13TruncatedTextV
++ _type_layout_string 11ShazamKitUI14AppStoreBannerV
++ _type_layout_string 11ShazamKitUI14ITunesCampaignV
++ _type_layout_string 11ShazamKitUI15MusicExperienceV
++ _type_layout_string 11ShazamKitUI15TrackUpsellViewV
++ _type_layout_string 11ShazamKitUI16NavigationButtonV
++ _type_layout_string 11ShazamKitUI16PlaylistProtocolRzlAA017LibraryControllerD5StateOyxG
++ _type_layout_string 11ShazamKitUI16PlaylistProtocolRzlAA0D11LibraryViewVyxG
++ _type_layout_string 11ShazamKitUI16PlaylistProtocolRzlAA0D14LibrarySectionVyxG
++ _type_layout_string 11ShazamKitUI16RecognitionLabelV
++ _type_layout_string 11ShazamKitUI16SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLV
++ _type_layout_string 11ShazamKitUI17DesignTimeArtworkV
++ _type_layout_string 11ShazamKitUI17PreviewUpsellView33_564DD8EC8C20C27E4930C8D68F6A215FLLV
++ _type_layout_string 11ShazamKitUI17SecondPartyColors33_8C6B09A8B792B91251D0BE71E54EE880LLV
++ _type_layout_string 11ShazamKitUI17TrackSectionTitleV
++ _type_layout_string 11ShazamKitUI18DesignTimePlaylistV
++ _type_layout_string 11ShazamKitUI18TrackArtworkColors33_9C593E8820A32A78E9AEABFD5E1C17B1LLV
++ _type_layout_string 11ShazamKitUI19PlaybackButtonLabelV
++ _type_layout_string 11ShazamKitUI20LocationAddressLabelV
++ _type_layout_string 11ShazamKitUI20TrackPaletteModifier33_32E67F6C263E3FE7620F70395A8B28FELLV
++ _type_layout_string 11ShazamKitUI21CachedAsyncImagePhaseO
++ _type_layout_string 11ShazamKitUI21RecognitionCountLabelV
++ _type_layout_string 11ShazamKitUI22ArtworkPlaceholderViewV
++ _type_layout_string 11ShazamKitUI22OpenAnnouncementActionV
++ _type_layout_string 11ShazamKitUI23DesignTimePreviewUpsellV
++ _type_layout_string 11ShazamKitUI23MatchResultBannerHeaderV
++ _type_layout_string 11ShazamKitUI23SHArtworkViewImagePhaseO
++ _type_layout_string 11ShazamKitUI23TrackSectionModuleStyleV
++ _type_layout_string 11ShazamKitUI24MatchResultRematchBannerV
++ _type_layout_string 11ShazamKitUI24PlaylistLibraryErrorViewV
++ _type_layout_string 11ShazamKitUI25AnimatedArtworkPlayerViewV
++ _type_layout_string 11ShazamKitUI25ClassicListeningStyleViewV
++ _type_layout_string 11ShazamKitUI25MatchResultNotFoundBannerV
++ _type_layout_string 11ShazamKitUI25PreviewUpsellActionButton33_564DD8EC8C20C27E4930C8D68F6A215FLLV
++ _type_layout_string 11ShazamKitUI25RecognitionBackgroundViewV
++ _type_layout_string 11ShazamKitUI26ListeningStyleViewModifier33_11EDDD40B5FC0FC3F974EEACF119EFA3LLV
++ _type_layout_string 11ShazamKitUI26SecondPartyListeningButton33_8C6B09A8B792B91251D0BE71E54EE880LLV
++ _type_layout_string 11ShazamKitUI26TrackRecognitionCountLabelV
++ _type_layout_string 11ShazamKitUI33DesignTimeMusicMetadataControllerV
++ _type_layout_string 11ShazamKitUI9ToastViewV
++ _type_layout_string 7SwiftUI4ViewRzAaBR_r0_l09ShazamKitB0011RecognitionC0Vyxq_G
++ _type_layout_string 7SwiftUI4ViewRzAaBR_r0_l09ShazamKitB0012TrackDetailsC0Vyxq_G
++ _type_layout_string 7SwiftUI4ViewRzAaBR_r0_l09ShazamKitB012OpenURLLabelVyxq_G
++ _type_layout_string 7SwiftUI4ViewRzAaBR_r0_l09ShazamKitB012TrackSectionVyxq_G
++ _type_layout_string 7SwiftUI4ViewRzAaBR_r0_l09ShazamKitB013TextPresenterVyxq_G
++ _type_layout_string 7SwiftUI4ViewRzAaBR_r0_l09ShazamKitB026DynamicHeightSheetModifierVyxq_G
++ _type_layout_string 7SwiftUI4ViewRzl09ShazamKitB0013TextPresenterC8ModifierVyxG
++ _type_layout_string 7SwiftUI4ViewRzl09ShazamKitB0013TrackMetadataC0VyxG
++ _type_layout_string 7SwiftUI4ViewRzl09ShazamKitB0014ObservedScrollC0VyxG
++ _type_layout_string 7SwiftUI4ViewRzl09ShazamKitB0019StatusBadgedArtworkC0VyxG
++ _type_layout_string 7SwiftUI4ViewRzl09ShazamKitB0022TrackArtworkBackgroundC033_588A9C1FBB67E7B4AEA815D3C7D54041LLVyxG
++ _type_layout_string 7SwiftUI4ViewRzl09ShazamKitB019TrackPlaybackButtonVyxG
++ _type_layout_string So11ASCAppStatea
++ _type_layout_string So16os_unfair_lock_sV
++ _type_layout_string So22CLLocationCoordinate2DV
++ _type_layout_string So6CGRectV
++ _type_layout_string So7CGPointV
++ get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQOQr.6
++ get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOQr.4
++ get_underlying_witness 7SwiftUI4ViewPAAEAcAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQOqd0__AaBHC.7
++ get_underlying_witness 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOqd__AaBHC.5
++ get_witness_table 11ShazamKitUI13TrackProtocolRz05SwiftC04ViewR_r0_lAC15ModifiedContentVyAC6ButtonVyq_GAA0D13ActionHandler33_E2DC1EDD1BCE284E4C55EAE389018733LLVyxGGAcDHPAicDHPyHC_AmC0G8ModifierHPyHCHC.7
++ get_witness_table 11ShazamKitUI13TrackProtocolRz05SwiftC04ViewR_r0_lAC15ModifiedContentVyAFyAFyAcDPACE11buttonStyleyQrqd__AC06ButtonK0Rd__lFQOyAA0d6ActionL0Vyxq_G_AA0dmlK0VyxGQo_AC32_EnvironmentKeyTransformModifierVySbGGAC010_AnimationQ0VyAA0dM4ItemOyxGSgGGAC023AccessibilityAttachmentQ0VGAcDHPA0_AcDHPAtcDHPqd0__AcDHD3_APHO_AsC0gQ0HPyHCHC_A_ACA4_HPyHCHC_A2_ACA4_HPyHCHC.8
++ get_witness_table 11ShazamKitUI13TrackProtocolRzl05SwiftC015ModifiedContentVyAC4ViewPACE11buttonStyleyQrqd__AC015PrimitiveButtonK0Rd__lFQOyAC0M0VyAEyAC6VStackVyAC05TupleI0VyAEyAEyAEyAC6HStackVyAOyAEyAEyAEyAEyAA07ArtworkI0Vy0Q0QzAC012_ConditionalH0VyAC5ImageVAA0q11PlaceholderI0VGGAC12_FrameLayoutVGAC11_ClipEffectVyAC16RoundedRectangleVGGAC16_OverlayModifierVyAC011StrokeShapeI0VyA8_AC5ColorVAC05EmptyI0VGGGAC31AccessibilityAttachmentModifierVG_AMyAOyAEyAC4TextVA23_G_A27_tGGtGGAC05_FlexuV0VGAC08_PaddingV0VGA36_G_AEyAC7DividerVA36_GSgtGGAC01_H13ShapeModifierVyAC0Z0VGGG_AC05PlainmK0VQo_A23_GAcFHPqd0__AcFHD3_A54_HO_A23_AC0I8ModifierHPyHCHC.18
++ get_witness_table 11ShazamKitUI13TrackProtocolRzl05SwiftC015ModifiedContentVyAC4ViewPACE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQOyAgCE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAEyAA04NanoD14PlaybackButtonVyAA0U6StatusOGAC32_EnvironmentKeyTransformModifierVySbGG_AC10ScenePhaseOQo__4SongQzSgQo_AA0d13PreviewUpsellI8ModifierVGAcFHPqd0__AcFHD3_A5_HO_A7_AC0I8ModifierHPyHCHC.27
++ get_witness_table 11ShazamKitUI13TrackProtocolRzl05SwiftC015ModifiedContentVyAC4ViewPACE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAgCE15sensoryFeedback_7trigger9conditionQrAC07SensoryO0V_qd__Sbqd___qd__tctSQRd__lFQOyAEyAC4MenuVyAEyAEyAEyAC5ImageVAC24_ForegroundStyleModifierVyAC5ColorVGGAC023_IndefiniteSymbolEffectW0VGAC022_EnvironmentKeyWritingW0VyAC0H10TransitionVGGAA0d11ActionItemsI0VyxGGAA0D13ActionHandler33_E2DC1EDD1BCE284E4C55EAE389018733LLVyxGG_AA0D11ActionToastOSgQo__xQo_AC023AccessibilityAttachmentW0VGAcFHPqd0__AcFHD3_A20_HO_A22_AC0iW0HPyHCHC.6
++ get_witness_table 11ShazamKitUI13TrackProtocolRzl05SwiftC015ModifiedContentVyAC6VStackVyAC9TupleViewVyAA0d12ActionButtonK0VyxAA0dlM5LabelVyxGG_AEyAEyAEyAC4TextVAC14_PaddingLayoutVGAC31AccessibilityAttachmentModifierVGAC013_TraitWritingT0VyAC010TransitionU3KeyVGGSgtGGAC010_AnimationT0VySbGGAC0K0HPA4_ACA9_HPyHC_A7_AC0kT0HPyHCHC.1
++ get_witness_table 11ShazamKitUI13TrackProtocolRzl05SwiftC015ModifiedContentVyAEyAA0D14PlaybackButtonVyAA0iJ5LabelVGAC32_EnvironmentKeyTransformModifierVySbGGAA0d17PreviewUpsellViewO0VGAC0R0HPAncRHPAjcRHPyHC_AmC0rO0HPyHCHC_ApcSHPyHCHC.14
++ get_witness_table 11ShazamKitUI13TrackProtocolRzl05SwiftC015ModifiedContentVyAEyAEyAC6VStackVyAC012_ConditionalH0VyAIyAA11NoMatchViewVAC0M0PACE15fullScreenCover4item9onDismiss7contentQrAC7BindingVyqd__SgG_yycSgqd_0_qd__cts12IdentifiableRd__AcLRd_0_r0_lFQOyAA011RecognitionM0VyAA0W5LabelVAA0W6ButtonVG_xAC15NavigationStackVyAC0Z4PathVAmCE7toolbarAQQrqd__yXE_tAC07ToolbarH0Rd__lFQOyAA0dM0VyxG_AC07ToolbarH7BuilderV10buildBlockyQrxACA8_RzlFZQOy_AC11ToolbarItemVyytAA0zY0VGQo_Qo_GQo_GAIyAC05EmptyM0VA2_GGGAC30_EnvironmentKeyWritingModifierVyAC0H10TransitionVGGAC16_FlexFrameLayoutVGAC19_BackgroundModifierVyAA0w10BackgroundM0VGGAcLHPA38_AcLHPA35_AcLHPA29_AcLHPyHC_A34_AC0M8ModifierHPyHCHC_A37_ACA45_HPyHCHC_A43_ACA45_HPyHCHC.8
++ get_witness_table 11ShazamKitUI13TrackProtocolRzl05SwiftC015ModifiedContentVyAEyAEyAEyAEyAEyAEyAEyAEyAEyAC4ViewPACE15dynamicTypeSizeyQrqd__SXRd__AC07DynamickL0O5BoundRtd__lFQOyAEyAEyAC24ButtonStyleConfigurationV5LabelVAC30_EnvironmentKeyWritingModifierVyAC4FontVSgGGARySiSgGG_SNyAJGQo_AC14_PaddingLayoutVGA2_GAC010_FlexFrameY0VGAC011_ForegroundpV0VyAC5ColorVGGAC011_BackgroundpV0VyA11_GGAC01_h9ShapeKindV0VyAC7CapsuleVGGAC11_ClipEffectVyA21_GGAC14_OpacityEffectVGAC010_AnimationV0VySbGGA33_GAcFHPA34_AcFHPA30_AcFHPA27_AcFHPA23_AcFHPA17_AcFHPA13_AcFHPA7_AcFHPA4_AcFHPA3_AcFHPqd0__AcFHD3_A0_HO_A2_AC0iV0HPyHCHC_A2_ACA36_HPyHCHC_A6_ACA36_HPyHCHC_A12_ACA36_HPyHCHC_A16_ACA36_HPyHCHC_A22_ACA36_HPyHCHC_A26_ACA36_HPyHCHC_A29_ACA36_HPyHCHC_A33_ACA36_HPyHCHC_A33_ACA36_HPyHCHC.22
++ get_witness_table 11ShazamKitUI13TrackProtocolRzl05SwiftC019_ConditionalContentVyAC08ModifiedH0VyAGyAGyAGyAC6HStackVyAC9TupleViewVyAA019StatusBadgedArtworkL0VyAA0oL0Vy0O0QzAEyAC5ImageVAA0o11PlaceholderL0VGGG_AC4TextVtGGAC16_FlexFrameLayoutVGAC08_PaddingU0VGA5_GAA22MatchResultBannerStyle33_54CCC5E8AABF8E5AB7731DD474B7956BLLVGAGyAC0L0PACE20accessibilityElement8childrenQrAC26AccessibilityChildBehaviorV_tFQOyAC6VStackVyAKyA19_yAKyAA0wxY6HeaderV_AC7DividerVtGG_AC7ForEachVySayxG2IDQzAA0wx7SuccessY0V0D3Row33_4E3338193380B9CB65F6EEB959DA15BALLVyx_GGtGG_Qo_AC31AccessibilityAttachmentModifierVGGACA12_HPA11_ACA12_HPA7_ACA12_HPA6_ACA12_HPA3_ACA12_HPA0_ACA12_HPyHC_A2_AC0L8ModifierHPyHCHC_A5_ACA45_HPyHCHC_A5_ACA45_HPyHCHC_A10_ACA45_HPyHCHC_A43_ACA12_HPqd__ACA12_HD2_A40_HO_A42_ACA45_HPyHCHCHC.2
++ get_witness_table 11ShazamKitUI13TrackProtocolRzl05SwiftC07ForEachVySayAA0D17ActionItemSectionVyxGG10Foundation4UUIDVAC0K0VyAC4TextVSgAEySayAA0diJ0OyxGGSSAC15ModifiedContentVyAC5GroupVyAC012_ConditionalP0VyAC9ShareLinkVys15CollectionOfOneVyAJ3URLVGs5NeverOA8_AC07DefaultsT5LabelVGAC6ButtonVyAC5LabelVyApC5ImageVGGGGAC31AccessibilityAttachmentModifierVGGAC9EmptyViewVGGAC4ViewHPA28_ACA30_HPAqCA30_HpApCA30_HPyHC_HC_A25_ACA30_HPA24_ACA30_HPA21_ACA30_HPA20_ACA30_HPA11_ACA30_HPyHC_A19_ACA30_HPyHCHC_HC_A23_AC12ViewModifierHPyHCHC_HCA27_ACA30_HPyHCHC_HC.1
++ get_witness_table 11ShazamKitUI13TrackProtocolRzlqd0__05SwiftC04ViewHD3_AcDPACE10labelStyleyQrqd__AC05LabelI0Rd__lFQOyAA12OpenURLLabelVyAC4TextVAC19_ConditionalContentVyAC5ImageVAC05EmptyG0VGSgG_AA012TrailingIconjI0VQo_HO.5
++ get_witness_table 11ShazamKitUI13TrackProtocolRzlqd0__05SwiftC04ViewHD3_AcDPACE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQOyAeCE7toolbar7contentQrqd__yXE_tAC14ToolbarContentRd__lFQOyAC08ModifiedQ0VyAQyAQyAeCE14scrollPosition_6anchorQrAC7BindingVyAC06ScrollT0VG_AC9UnitPointVSgtFQOyAC0wG0VyAC6VStackVyAC05TupleG0VyAA0d6HeaderG0VyAA0d7ArtworkG0Vy7ArtworkQzGAA0d7DetailsG0VyAA0D21RecognitionCountLabelVSgAA04Nanod8PlaybackG0VyxGGG_AA0d12MusicButtonsG0VyxGAQyAA0D7SectionVyAC012_ConditionalQ0VyAA0D12SectionTitleVAC05EmptyG0VGAQyAA0d12AnnouncementG0VyA11_GAC25_AppearanceActionModifierVGGAC21_TraitWritingModifierVyAC18TransitionTraitKeyVGGSgA27_yA34_AA0d13ArtistProfileG0VyA11_GGSgA27_yA34_A5_yAA0d8LocationG0VyA11_GSg_AA0d8MetadataG0VyA29_yAA0d18MetadataFieldValueG0VA61_GGtGGSgtGGG_Qo_AC23SafeAreaPaddingModifierVGAA0d17ArtworkBackgroundG033_588A9C1FBB67E7B4AEA815D3C7D54041LLVyAA0D21ArtworkBackgroundMaskA75_LLVGGAC18_AnimationModifierVySbGG_AC0pQ7BuilderV10buildBlockyQrxAcORzlFZQOy_A86_A87_yQrxAcORzlFZQOy_AA0dpG0VyxGQo_SgQo_Qo__SSQo_HO.14
++ get_witness_table 11ShazamKitUI13TrackProtocolRzlqd__05SwiftC014ToolbarContentHD2_AC0gH7BuilderV10buildBlockyQrxAcDRzlFZQOy_AC0G9ItemGroupVyAC9TupleViewVyAC08ModifiedH0VyAC9ShareLinkVys15CollectionOfOneVy10Foundation3URLVGs5NeverOAwC07DefaultqR5LabelVGAC31AccessibilityAttachmentModifierVGSg_AA0dG10ActionMenuVyxGtGGQo_HO.2
++ get_witness_table 11ShazamKitUI13TrackProtocolRzlqd__05SwiftC04ViewHD2_AcDP06_Musicb1_fC0E22musicSubscriptionOffer11isPresented7options16onLoadCompletionQrAC7BindingVySbG_AF0hjK0V7OptionsVys5Error_pSgctFQOyAeCE5sheetAH0O7Dismiss7contentQrAM_yycSgqd__yctAcDRd__lFQOyAeCEAT4itemAuVQrALyqd__SgG_AWqd_0_qd__cts12IdentifiableRd__AcDRd_0_r0_lFQOyAeCE5alert_AH7actions7messageQrAC4TextV_AMqd__yXEqd_0_yXEtAcDRd__AcDRd_0_r0_lFQOyAeCE0O6Change2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAC01_G16Modifier_ContentVyAA0D13ActionHandler33_E2DC1EDD1BCE284E4C55EAE389018733LLVyxGG_AA0D10ActionItemOyxGSgQo__AC15ModifiedContentVyAC6ButtonVyA4_GAC31AccessibilityAttachmentModifierVGA4_Qo__21LibraryControllerTypeQzAC15NavigationStackVyAC14NavigationPathVAA0d15PlaylistLibraryG0VyA30_GGQo__AC010NavigationG0VyAeCE29navigationBarTitleDisplayModeyQrAC17NavigationBarItemV16TitleDisplayModeOFQOyA21_yA21_yAeCE7toolbarAVQrqd__yXE_tAC14ToolbarContentRd__lFQOyAA0a3WebG0V_AC21ToolbarContentBuilderV10buildBlockyQrxACA48_RzlFZQOy_AC11ToolbarItemVyytA21_yAA16NavigationButtonVA26_GGQo_Qo_AC30_SafeAreaRegionsIgnoringLayoutVGA26_G_Qo_GSgQo__Qo_HO.67
++ get_witness_table 11ShazamKitUI13TrackProtocolRzlqd__05SwiftC04ViewHD2_AcDPACE12onTapGesture5count7performQrSi_yyctFQOyAC5GroupVyAC19_ConditionalContentVyAA24MatchResultSuccessBannerVyxGAA0pq8NotFoundS0VGSgG_Qo_HO.7
++ get_witness_table 11ShazamKitUI15ArtworkProtocolRz05SwiftC04ViewR_r0_lAC15ModifiedContentVyAC5GroupVyAC012_ConditionalI0VyAJy06_Musicb1_fC00D5ImageV01_lb9Internal_fC0E18artworkPlaceholderyQrx0lB00D0VSg_So6CGSizeVAC5ColorVtcAcDRzlFQOy_q_Qo_AA011CachedAsyncM0Vyq_GGAC0tM0Vyq_GGGAC23_GeometryActionModifierVyA2USQ12CoreGraphicsyHCg_GGAcDHPA5_AcDHPA4_AcDHPA0_AcDHPqd__AcDHD2_AXHO_A_AcDHPyHCHC_A3_AcDHPyHCHC_HC_A9_AC0gW0HPyHCHC.27
++ get_witness_table 11ShazamKitUI15ArtworkProtocolRzl05SwiftC015ModifiedContentVyAA17ArtistProfileViewVyAEyAA0ijdK0VyxGAC31AccessibilityAttachmentModifierVGAC0K0PACE18accessibilityLabel7contentQrqd__AC011PlaceholderhK0VyxGXE_tAcNRd__lFQOyAA0ij5TitleK0V_AC05TupleK0VyASyAVG_AC4TextVSgtGQo_xGAC16_FlexFrameLayoutVGAcNHPA3_AcNHPyHC_A5_AC0kN0HPyHCHC.8
++ get_witness_table 11ShazamKitUI15ArtworkProtocolRzl05SwiftC015ModifiedContentVyAC012_ConditionalH0VyAGyAEyAA0D4ViewVyxAGyAC5ImageVAA0d11PlaceholderJ0VGGAA04SongD5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLVGAEyAoA06ArtistdN0AQLLVGGAEyAoA010BackgrounddN0AQLLVGGAC12_FrameLayoutVGAC0J0HPA_ACA3_HPAwCA3_HPAsCA3_HPAoCA3_HPyHC_ArC0J8ModifierHPyHCHC_AvCA3_HPAoCA3_HPyHC_AuCA4_HPyHCHCHC_AzCA3_HPAoCA3_HPyHC_AyCA4_HPyHCHCHC_A1_ACA4_HPyHCHC.53
++ get_witness_table 11ShazamKitUI15ArtworkProtocolRzl05SwiftC015ModifiedContentVyAC4ViewPACE20accessibilityElement8childrenQrAC26AccessibilityChildBehaviorV_tFQOyAEyAA0dI0VyxAC012_ConditionalH0VyAOyAOyAEyAOyAOyAEyAgCE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQOyAC5ImageV_AXQo_AA04SongD5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLVGAEyAyA06ArtistdY0A_LLVGGAEyAyA010BackgrounddY0A_LLVGGAC21_TraitWritingModifierVyAC18TransitionTraitKeyVGGAEyAOyAOyAEyAA08AnimateddI0VyAYGA0_GAEyA18_A3_GGAEyA18_A7_GGA14_GGAEyAOyAOyAEyAA0d11PlaceholderI0VA0_GAEyA27_A3_GGAEyA27_A7_GGA14_GGAEyAC9RectangleVAC011_ForegroundY8ModifierVyAC5ColorVGGGGAC18_AspectRatioLayoutVG_Qo_AC0M18AttachmentModifierVGAcFHPqd__AcFHD2_A48_HO_A50_AC0I8ModifierHPyHCHC.3
++ get_witness_table 11ShazamKitUI15ArtworkProtocolRzl05SwiftC015ModifiedContentVyAC4ViewPACE5sheet4item9onDismiss7contentQrAC7BindingVyqd__SgG_yycSgqd_0_qd__cts12IdentifiableRd__AcFRd_0_r0_lFQOyAC6ButtonVyAEyAEyAEyAC09_VariadicI0O4TreeVy_AC11_LayoutRootVyAC03AnyT0VGAC05TupleI0VyAEyAEyAA0dI0VyxAC012_ConditionalH0VyAC5ImageVAA0d11PlaceholderI0VGGAC06_FrameT0VGAC11_ClipEffectVyAC16RoundedRectangleVGG_AEyAEyAC6VStackVyA2_yAEyAEyAEyAEyAC4TextVAC30_EnvironmentKeyWritingModifierVySiSgGGA27_yAC13TextAlignmentOGGA27_yAC4FontVSgGGAC24_ForegroundStyleModifierVyAC5ColorVGG_A45_tGGAC010_FixedSizeT0VGAC08_PaddingT0VGtGGAC010_FlexFrameT0VGAC16_OverlayModifierVyAEyAEyAEyA8_A38_GA44_GA33_GSgGGA52_GG_AA18DestinationURLItem33_BE2C47A1C92387F9A819DE6DC3DC9254LLVAA020TrackAnnouncementWebI0VQo_A57_GAcFHPqd0__AcFHD4_A74_HO_A57_AC0I8ModifierHPyHCHC.6
++ get_witness_table 11ShazamKitUI15ArtworkProtocolRzl05SwiftC015ModifiedContentVyAEyAEyAA0D4ViewVyxAC012_ConditionalH0VyAC5ImageVAA0d11PlaceholderI0VGGAC12_FrameLayoutVGAC11_ClipEffectVyAC16RoundedRectangleVGGAC16_OverlayModifierVyAC011StrokeShapeI0VyAvC5ColorVAC05EmptyI0VGGGAC0I0HPAxCA8_HPArCA8_HPAoCA8_HPyHC_AqC0iT0HPyHCHC_AwCA9_HPyHCHC_A6_ACA9_HPyHCHC.1
++ get_witness_table 11ShazamKitUI15ArtworkProtocolRzl05SwiftC015ModifiedContentVyAEyAEyAEy04_Mapb1_fC00I0VyAF0iH4ViewVys5NeverOAF05EmptyiH0VGGAC31AccessibilityAttachmentModifierVGAC08_OverlayO0VyAEyAA013TrackLocationdJ0VyxGARGGGAC12_FrameLayoutVGAC11_ClipEffectVyAC16RoundedRectangleVGGAC0J0HPA2_ACA9_HPA_ACA9_HPAsCA9_HPApCA9_HPyHC_ArC0jO0HPyHCHC_AzCA10_HPyHCHC_A1_ACA10_HPyHCHC_A7_ACA10_HPyHCHC.1
++ get_witness_table 11ShazamKitUI16PlaylistProtocolRzl05SwiftC019_ConditionalContentVyAA0D16LibraryEmptyViewVAC0K0PACE9listStyleyQrqd__AC04ListM0Rd__lFQOyAC0N0Vys5NeverOAC05TupleK0VyAA0dI7SectionVyxGSg_ATtGG_AC05PlainnM0VQo_GAcHHPAgcHHPyHC_qd0__AcHHD3_AZHOHC.6
++ get_witness_table 11ShazamKitUI16PlaylistProtocolRzl05SwiftC06HStackVyAC9TupleViewVyAC15ModifiedContentVyAEyAGyAIyAIyAIyAIyAA07ArtworkI0Vy0L4TypeQzAC012_ConditionalK0VyAC5ImageVAA0l11PlaceholderI0VGGAC16_OverlayModifierVyAIyAC011StrokeShapeI0VyAC16RoundedRectangleVAC5ColorVAC05EmptyI0VGAC14_OpacityEffectVGGGAC12_FrameLayoutVGAC05_ClipZ0VyA_GGAC023AccessibilityAttachmentR0VG_AIyAC0I0PACE10textSuffixyQrAC4TextV6SuffixVFQOyA24__Qo_AC022_EnvironmentKeyWritingR0VySiSgGGtGGAC16_FlexFrameLayoutVG_AIyAIyAIyAQA29_yA1_SgGGA29_yAC4FontVSgGGA18_GSgtGGACA20_HPyHC.1
++ get_witness_table 11ShazamKitUI16PlaylistProtocolRzl05SwiftC07SectionVyAC15ModifiedContentVyAGyAC4TextVAC14_PaddingLayoutVGAC31AccessibilityAttachmentModifierVGAC7ForEachVySayxGSSAC012_ConditionalI0VyAC6ButtonVyAA0D12LibraryLabelVyxGGAYGGAC9EmptyViewVGAC0W0HPAoCA4_HPAlCA4_HPAiCA4_HPyHC_AkC0wO0HPyHCHC_AnCA5_HPyHCHC_A0_ACA4_HPA_ACA4_HPAzCA4_HPyHC_AyCA4_HPyHCHC_HCA2_ACA4_HPyHCHC.1
++ get_witness_table 11ShazamKitUI17LibraryControllerRz05SwiftC04ViewR_AcDR0_AcDR1_r2_lAC19_ConditionalContentVyAFyq_AcDPACE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAgCEAhijkL_QrAM_ScPSSSiyyYaYAcntFQOyq0__Qo__Qo_Gq1_GAcDHPApcDHPq_AcDHD2__qd__AcDHD2_AOHOHC_q1_AcDHD4_HC.13
++ get_witness_table 11ShazamKitUI17LibraryControllerRzlqd0__05SwiftC04ViewHD3_AcDPACE7toolbar7contentQrqd__yXE_tAcDRd__lFQOyAeCE29navigationBarTitleDisplayModeyQrAC010NavigationK4ItemV0lmN0OFQOyAeCE0jL0yQrAC4TextVFQOyAA08Playlistd7ContentG0VyxAA0rdG0Vy0R4TypeQzGAA0rd8ProgressG0VAA0rd5ErrorG0VG_Qo__Qo__AC08ModifiedS0VyAeCE8staticIf_4thenQrqd___qd_0_xXEtAC0G14InputPredicateRd__AcDRd_0_r0_lFQOyAC6ButtonVyAC012_ConditionalS0VyAeCE10fontWeightyQrAC4FontV6WeightVSgFQOyAC5ImageV_Qo_AOGG_AC8SolariumVAeCE11buttonStyleyQrqd__AC20PrimitiveButtonStyleRd__lFQOyA3_yA21_AC30_EnvironmentKeyWritingModifierVyA13_SgGG_AC16PlainButtonStyleVQo_Qo_AC31AccessibilityAttachmentModifierVGQo_HO.6
++ get_witness_table 11ShazamKitUI22PlaybackStatusProtocolRzl05SwiftC015ModifiedContentVyAC6ZStackVyAC9TupleViewVyAC0L0PACE15dynamicTypeSizeyQrAC07DynamicnO0OFQOyAEyAEyAEyAC5ImageVAC14_OpacityEffectVGAC06_ScaleS0VGAC18_AnimationModifierVySbGG_Qo__AEyAEyAEyAEyAEyAC08ProgressL0VyAC05EmptyL0VA3_GAC06_FixedO6LayoutVGAC022_EnvironmentKeyWritingV0VyAC07ControlO0OGGARGAUGAYGA_tGGAC023AccessibilityAttachmentV0VGAcJHPA18_AcJHPyHC_A20_AC0lV0HPyHCHC.1
++ get_witness_table 11ShazamKitUI22PlaybackStatusProtocolRzlqd__05SwiftC04ViewHD2_AcDPACE19handGestureShortcut_9isEnabledQrAC04HandjK0V_SbtFQOyAC15ModifiedContentVyAeCE11buttonStyleyQrqd__AC06ButtonR0Rd__lFQOyAC0S0VyAA09NanoTrackdS5LabelVyxGG_AA0udsR0VQo_AC31AccessibilityAttachmentModifierVG_Qo_HO.35
++ get_witness_table 11ShazamKitUI31AppStoreBannerViewRepresentable33_57A0D73B7BDF7FF3A91BAB66BB849754LLV05SwiftC00G0HPyHC.3
++ get_witness_table 7SwiftUI10ShapeStyleRzlAA15ModifiedContentVyAA4ViewPAAE08progressgD0yQrqd__AA08ProgressgD0Rd__lFQOyAA0iG0VyAA05EmptyG0VALG_09ShazamKitB008CircularigD0VyxGQo_AA20_TransactionModifierVGAaEHPqd0__AaEHD3_ARHO_AtA0gO0HPyHCHC.2
++ get_witness_table 7SwiftUI10ShapeStyleRzlAA15ModifiedContentVyADyAA5GroupVyAA012_ConditionalF0VyADyADyAA6ZStackVyAA9TupleViewVyAA06StrokecK0VyAA017ContainerRelativeC0VxAA05EmptyK0VG_ADyAA08_StrokedC0VyAA08_TrimmedC0VyAPGGAA20_TransactionModifierVGtGGAA14_PaddingLayoutVGAA15_RotationEffectVGARGGAA01_m18RoundedRectangularcS0VyAA6CircleVGGAA022_EnvironmentKeyWritingS0VyAA0U9DirectionOGGAA0K0HPA16_AAA23_HPA10_AAA23_HPA9_AAA23_HPA8_AAA23_HPA5_AAA23_HPA2_AAA23_HPyHC_A4_AA0kS0HPyHCHC_A7_AAA24_HPyHCHC_ArAA23_HPyHCHC_HC_A15_AAA24_HPyHCHC_A21_AAA24_HPyHCHC.1
++ get_witness_table 7SwiftUI14LinearGradientVAA4ViewHPyHC.11
++ get_witness_table 7SwiftUI15ModifiedContentVy09ShazamKitB00E14AppStoreBannerVyACyAD0ghI0VAA31AccessibilityAttachmentModifierVGACyAA6VStackVyAA9TupleViewVyACyACyAA4TextVAA14_PaddingLayoutVGAJG_A2uCyAA7DividerVASGtGGAA010_FlexFrameR0VGGAF0eghi10BackgroundL033_676D130147FB3ECD9461848F7B3B03D1LLVyAKA1__GGAA0O0HPA2_AAA8_HPyHC_A6_AA0oL0HPyHCHC.9
++ get_witness_table 7SwiftUI15ModifiedContentVy09ShazamKitB013ListeningViewVAD0g5StyleH8Modifier33_11EDDD40B5FC0FC3F974EEACF119EFA3LLVGAA0H0HPAfaKHPyHC_AiA0hJ0HPyHCHC.6
++ get_witness_table 7SwiftUI15ModifiedContentVy09ShazamKitB025ClassicListeningStyleViewVAA18_AspectRatioLayoutVGAA0J0HPAfaJHPyHC_AhA0J8ModifierHPyHCHC.5
++ get_witness_table 7SwiftUI15ModifiedContentVyAA014_ViewModifier_D0Vy09ShazamKitB0012TrackPaletteF033_32E67F6C263E3FE7620F70395A8B28FELLVGAA022_EnvironmentKeyWritingF0VyAF0iJ0CGGAA0E0HPAjaQHPyHC_AoA0eF0HPyHCHC.5
++ get_witness_table 7SwiftUI15ModifiedContentVyAA014_ViewModifier_D0Vy09ShazamKitB0014ListeningStyleeF033_11EDDD40B5FC0FC3F974EEACF119EFA3LLVGAA022_EnvironmentKeyWritingF0VyAF0ieJ0OGGAA0E0HPAjaQHPyHC_AoA0eF0HPyHCHC.13
++ get_witness_table 7SwiftUI15ModifiedContentVyAA014_ViewModifier_D0Vy09ShazamKitB00g10ExperienceeF033_3F860C3ECD5393F98BE1134EC08226FDLLVGAA022_EnvironmentKeyWritingF0VyAF0gI0OGGAA0E0HPAjaQHPyHC_AoA0eF0HPyHCHC.15
++ get_witness_table 7SwiftUI15ModifiedContentVyAA014_ViewModifier_D0Vy09ShazamKitB00g21AppStoreBannerOverlayF0VGAA06_InseteF0VyACyACyAA0E0PAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicoP0O5BoundRtd__lFQOyACyAF0gijK0VyAF0ijK0VAA05EmptyE0VGAT0gijk10BackgroundF033_676D130147FB3ECD9461848F7B3B03D1LLVyAvX_GG_s19PartialRangeThroughVyAPGQo_AA12_FrameLayoutVGAA01_tF0VyACyAA14LinearGradientVAA30_SafeAreaRegionsIgnoringLayoutVGSgGGGGAaLHPAiaLHPyHC_A20_AA0eF0HPyHCHC.7
++ get_witness_table 7SwiftUI15ModifiedContentVyAA014_ViewModifier_D0Vy09ShazamKitB00g7PaletteF033_6FF019020AE37C17ED628DE91767A8AELLVGAA022_EnvironmentKeyWritingF0VyAF0gI0CGGAA0E0HPAjaQHPyHC_AoA0eF0HPyHCHC.5
++ get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE11glassEffect_2inQrAA5GlassV_qd__tAA5ShapeRd__lFQOyAA01_e9Modifier_D0Vy09ShazamKitB022MatchResultBannerStyle33_54CCC5E8AABF8E5AB7731DD474B7956BLLVG_AA16RoundedRectangleVQo_AA07_ShadowG0VGAaDHPqd0__AaDHD3_ATHO_AvA0eK0HPyHCHC.2
++ get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQOyAeAE11glassEffect_2inQrAA5GlassV_qd__tAA5ShapeRd__lFQOyAA6VStackVyAA05TupleE0VyACyACyACyAA6HStackVyARyACyAeAEAfGQrAI_tFQOy09ShazamKitB0019StatusBadgedArtworkE0VyAU0x11PlaceholderE0VG_Qo_AA0I18AttachmentModifierVG_APyARyACyACyACyAA4TextVAA30_EnvironmentKeyWritingModifierVySiSgGGAA16_FixedSizeLayoutVGA1_G_ACyA4_A1_GSgtGGtGGAA16_FlexFrameLayoutVGAA14_PaddingLayoutVGA24_G_ARyAA7DividerV_ACyACyAeAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQOyACyAA6ButtonVyA4_GA24_G_AA21BorderlessButtonStyleVQo_A6_yAA03AnyP5StyleVSgGGA1_GtGSgtGG_AA16RoundedRectangleVQo__Qo_A1_GAaDHPqd__AaDHD2_A51_HO_A1_AA0E8ModifierHPyHCHC.3
++ get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE23labelIconToTitleSpacingyQr12CoreGraphics7CGFloatVFQOyAA5LabelVyAA4TextVAA5ImageVG_Qo_AA31AccessibilityAttachmentModifierVGAaDHPqd__AaDHD2_AQHO_AsA0eS0HPyHCHC.6
++ get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE5alert_11isPresented7actions7messageQrqd___AA7BindingVySbGqd_0_yXEqd_1_yXEtSyRd__AaDRd_0_AaDRd_1_r1_lFQOyACyAeAE11buttonStyleyQrqd__AA015PrimitiveButtonM0Rd__lFQOyACyAA0O0VyACyACyAeAE10fontWeightyQrAA4FontV0Q0VSgFQOyAA5LabelVyAA4TextVAA5ImageVG_Qo_AA30_EnvironmentKeyWritingModifierVyASSgGGAA011_ForegroundmY0VyAA5ColorVGGGA4_yAA08AnyShapeM0VSgGG_AA017BorderedProminentoM0VQo_A4_yAA0O11BorderShapeVGG_SSAPyAZGAZQo_AA023AccessibilityAttachmentY0VGAaDHPqd0__AaDHD5_A28_HO_A30_AA0eY0HPyHCHC.13
++ get_witness_table 7SwiftUI15ModifiedContentVyAA6ButtonVyACyACyAA5ImageVAA25_ForegroundStyleModifier2VyAA5ColorVAKGGAA30_EnvironmentKeyWritingModifierVyAKSgGGGAA023AccessibilityAttachmentN0VGAA4ViewHPAsaWHPyHC_AuA0qN0HPyHCHC.5
++ get_witness_table 7SwiftUI15ModifiedContentVyAA6ZStackVyAA14LinearGradientVGAA30_SafeAreaRegionsIgnoringLayoutVGAA4ViewHPAhaLHPyHC_AjA0M8ModifierHPyHCHC.1
++ get_witness_table 7SwiftUI15ModifiedContentVyACyAA014_ViewModifier_D0Vy09ShazamKitB00g5ToasteF0VGAA022_EnvironmentKeyWritingF0VyAF0gI0CSgGGAA08_OverlayF0VyACyAF0iE0VAA017_AppearanceActionF0VGSgGGAA0E0HPApAA_HPAiAA_HPyHC_AoA0eF0HPyHCHC_AyAA0_HPyHCHC.9
++ get_witness_table 7SwiftUI15ModifiedContentVyACyAA014_ViewModifier_D0Vy09ShazamKitB018ArtistArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLVGAA11_ClipEffectVyAA6CircleVGGAA08_OverlayF0VyAA017StrokeBorderShapeE0VyAnA15AngularGradientVAA05EmptyE0VGGGAA0E0HPApAA0_HPAjAA0_HPyHC_AoA0eF0HPyHCHC_AzAA1_HPyHCHC.17
++ get_witness_table 7SwiftUI15ModifiedContentVyACyAA014_ViewModifier_D0Vy09ShazamKitB023TrackSectionModuleStyleVGAA011_BackgroundlF0VyAA5ColorVGGAA11_ClipEffectVyAA16RoundedRectangleVGGAA0E0HPAoaVHPAiaVHPyHC_AnA0eF0HPyHCHC_AtaWHPyHCHC.5
++ get_witness_table 7SwiftUI15ModifiedContentVyACyAA6ButtonVyACyACyACyACyACyAA4TextVAA30_EnvironmentKeyWritingModifierVySiSgGGAA016_ForegroundStyleJ0VyAA5ColorVGGAA14_PaddingLayoutVGAA010_FlexFrameO0VGAA026_InsettableBackgroundShapeJ0VyApA7CapsuleVGGGAWGATGAA4ViewHPA4_AAA6_HPA3_AAA6_HPyHC_AwA0vJ0HPyHCHC_AtAA7_HPyHCHC.60
++ get_witness_table 7SwiftUI15ModifiedContentVyACyAA6VStackVyAA9TupleViewVyACyAA5ImageVAA14_PaddingLayoutVG_ACyAA4TextVAKGANtGGAA30_EnvironmentKeyWritingModifierVyAA0K9AlignmentOGGAKGAA0G0HPAwaYHPAqaYHPyHC_AvA0gO0HPyHCHC_AkaZHPyHCHC.61
++ get_witness_table 7SwiftUI15ModifiedContentVyACyACyAA014_ViewModifier_D0Vy09ShazamKitB027PercentDrivenFrameAnimationVGAA12_ScaleEffectVGAA07_OffsetN0VGAA015_GeometryActionF0VySo6CGRectVASSQ12CoreGraphicsyHCg_GGAA0E0HPAoaWHPAlaWHPAiaWHPyHC_AkA0eF0HPyHCHC_AnaXHPyHCHC_AuaXHPyHCHC.12
++ get_witness_table 7SwiftUI15ModifiedContentVyACyACyAA12ProgressViewVyAA4TextVAA05EmptyF0VGAA16_FixedSizeLayoutVGAA30_EnvironmentKeyWritingModifierVyAA07ControlJ0OGGAA023AccessibilityAttachmentO0VGAA0F0HPAsaWHPAmaWHPAjaWHPyHC_AlA0fO0HPyHCHC_AraXHPyHCHC_AuaXHPyHCHC.5
++ get_witness_table 7SwiftUI15ModifiedContentVyACyACyAA4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonG0Rd__lFQOyAA0I0VyAeAE05labelG0yQrqd__AA05LabelG0Rd__lFQOyAeAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicmN0O5BoundRtd__lFQOyACyACyAeAE10fontWeightyQrAA4FontV0R0VSgFQOyAA0K0VyACyAA4TextVAA31AccessibilityAttachmentModifierVGAA5ImageVG_Qo_AA022_EnvironmentKeyWritingW0VyAA0T9AlignmentOGGAA14_PaddingLayoutVG_s19PartialRangeThroughVyANGQo__09ShazamKitB0013CenterAlignedkG0VQo_G_AA017BorderedProminentiG0VQo_A7_yAA5ColorVSgGGAA015SafeAreaPaddingW0VGA0_GAaDHPA34_AaDHPA31_AaDHPqd0__AaDHD3_A26_HO_A30_AA0eW0HPyHCHC_A33_AAA36_HPyHCHC_A0_AAA36_HPyHCHC.32
++ get_witness_table 7SwiftUI15ModifiedContentVyACyACyAA5ColorVAA16_OverlayModifierVyACyACyACyAA5ImageVAA18_AspectRatioLayoutVGAA022_EnvironmentKeyWritingG0VyAESgGGAA06_FrameK0VGSgGGAA015_GeometryActionG0VySo6CGSizeVA_SQ12CoreGraphicsyHCg_GGAA023AccessibilityAttachmentG0VGAA4ViewHPA2_AAA6_HPAwAA6_HPAeAA6_HPyHC_AvA0wG0HPyHCHC_A1_AAA7_HPyHCHC_A4_AAA7_HPyHCHC.5
++ get_witness_table 7SwiftUI15ModifiedContentVyACyACyACyAA014_ViewModifier_D0Vy09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLVGAA11_ClipEffectVyAA16RoundedRectangleVGGAA08_OverlayF0VyAA011StrokeShapeE0VyAnA5ColorVAA05EmptyE0VGGGAA07_ShadowW0VGA1_GAA0E0HPA2_AAA4_HPA_AAA4_HPApAA4_HPAjAA4_HPyHC_AoA0eF0HPyHCHC_AzAA5_HPyHCHC_A1_AAA5_HPyHCHC_A1_AAA5_HPyHCHC.16
++ get_witness_table 7SwiftUI15ModifiedContentVyACyACyACyAA6HStackVyAA9TupleViewVyACyACyAA23LabelStyleConfigurationV4IconVAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGAA12_FrameLayoutVG_ACyACyACyAI5TitleVAQGAMySiSgGGAMySbGGtGGAA08_PaddingR0VGAA05_FlexqR0VGAA026_InsettableBackgroundShapeO0VyAA8MaterialVAA16RoundedRectangleVGGAA13_ShadowEffectVGAA0G0HPA17_AAA21_HPA9_AAA21_HPA6_AAA21_HPA3_AAA21_HPyHC_A5_AA0gO0HPyHCHC_A8_AAA22_HPyHCHC_A16_AAA22_HPyHCHC_A19_AAA22_HPyHCHC.2
++ get_witness_table 7SwiftUI15ModifiedContentVyACyACyACyACyAA014_ViewModifier_D0Vy09ShazamKitB022BackgroundArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLVGAA12_ScaleEffectVGAA011_SaturationW0VGAA05_BlurW0VGAA01_ikF0VyAA8MaterialVGGAA08_OverlayF0VyAA5ColorVGGAA0E0HPAyAA4_HPAsAA4_HPApAA4_HPAmAA4_HPAjAA4_HPyHC_AlA0eF0HPyHCHC_AoAA5_HPyHCHC_ArAA5_HPyHCHC_AxAA5_HPyHCHC_A2_AAA5_HPyHCHC.18
++ get_witness_table 7SwiftUI15ModifiedContentVyACyACyACyACyACyAA24ButtonStyleConfigurationV5LabelVAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGAA011_ForegroundfL0VyAKGGAA12_FrameLayoutVGAA08_PaddingP0VGAA011_BackgroundL0VyAA10_ShapeViewVyAA6CircleVAKGGGAA14_OpacityEffectVGAA0T0HPA5_AAA9_HPAxAA9_HPAuAA9_HPArAA9_HPAnAA9_HPAgAA9_HPyHC_AmA0tL0HPyHCHC_AqAA10_HPyHCHC_AtAA10_HPyHCHC_AwAA10_HPyHCHC_A4_AAA10_HPyHCHC_A7_AAA10_HPyHCHC.2
++ get_witness_table 7SwiftUI15ModifiedContentVyACyACyACyACyACyACyACyAA4ViewPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQOyACyACyACyACyAA24ButtonStyleConfigurationV5LabelVAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGAPyAA08AnyShapeL0VSgGGAA14_PaddingLayoutVGAA08_OverlayR0VyACyAA08TimelineE0VyAA09AnimationY8ScheduleV09ShazamKitB0016CircularProgressE0VyAA5ColorVGGAA06_TraitqR0VyAA015TransitionTraitP0VGGSgGG_SNyAHGQo_AA011_ForegroundlR0VyA12_GGAA011_BackgroundlR0VyA12_GGAA01_duR0VyAA6CircleVGGAA11_ClipEffectVyA37_GGAA14_OpacityEffectVGAA01_zR0VySbGGA49_GA49_GAaDHPA51_AaDHPA50_AaDHPA46_AaDHPA43_AaDHPA39_AaDHPA33_AaDHPA29_AaDHPqd0__AaDHD3_A25_HO_A28_AA0eR0HPyHCHC_A32_AAA53_HPyHCHC_A38_AAA53_HPyHCHC_A42_AAA53_HPyHCHC_A45_AAA53_HPyHCHC_A49_AAA53_HPyHCHC_A49_AAA53_HPyHCHC_A49_AAA53_HPyHCHC.34
++ get_witness_table 7SwiftUI15NavigationStackVyAA0C4PathVAA4ViewPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAgAE15navigationTitleyQrAA4TextVFQOy09ShazamKitB00n3WebF0V_Qo__AA0iJ7BuilderV10buildBlockyQrxAaJRzlFZQOy_AsTyQrxAaJRzlFZQOy_AA0I4ItemVyytAN0C6ButtonVGQo_Qo_Qo_GAaFHPyHC.5
++ get_witness_table 7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAEyAEyAEyAA4TextVAA30_EnvironmentKeyWritingModifierVyAA0F9AlignmentOGGAA14_PaddingLayoutVGAA023AccessibilityAttachmentJ0VGAIySiSgGGAA0D15UnavailableViewVyA2gA0Q0PAAE11buttonStyleyQrqd__AA015PrimitiveButtonS0Rd__lFQOyAA0U0VyAGG_AA08BordereduS0VQo_GGSgAaYHpA8_AaYHPAvaYHPAsaYHPApaYHPAmaYHPAgaYHPyHC_AlA0qJ0HPyHCHC_AoAA10_HPyHCHC_ArAA10_HPyHCHC_AuAA10_HPyHCHC_A7_AaYHPyHCHC_HC.7
++ get_witness_table 7SwiftUI19_ConditionalContentVyAA08ModifiedD0VyAEyAEyAEyAA6HStackVyAA9TupleViewVy09ShazamKitB0019StatusBadgedArtworkH0VyAJ0m11PlaceholderH0VG_AEyAA4TextVAA30_EnvironmentKeyWritingModifierVySiSgGGtGGAA16_FlexFrameLayoutVGAA08_PaddingV0VGA1_GAJ22MatchResultBannerStyle33_54CCC5E8AABF8E5AB7731DD474B7956BLLVGAEyAA0H0PAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQOyAA6VStackVyAIyAJ0xyZ6HeaderV_AA7DividerVAEyAqA023AccessibilityAttachmentS0VGtGG_Qo_A21_GGAAA8_HPA7_AAA8_HPA3_AAA8_HPA2_AAA8_HPA_AAA8_HPAxAA8_HPyHC_AzA0hS0HPyHCHC_A1_AAA28_HPyHCHC_A1_AAA28_HPyHCHC_A6_AAA28_HPyHCHC_A26_AAA8_HPqd__AAA8_HD2_A25_HO_A21_AAA28_HPyHCHCHC.2
++ get_witness_table 7SwiftUI19_ConditionalContentVyACy09ShazamKitB025TrackRecognitionLabelViewVyAD0h4DateI0VAA4TextVAD015LocationAddressI0VGAD0h5CountI0VGACyACyAA08ModifiedD0VyAA6ButtonVyARyAjA30_EnvironmentKeyWritingModifierVyAA0L9AlignmentOGGGAA023AccessibilityAttachmentU0VGAJGAJGGAA0J0HPApAA6_HPAmAA6_HPyHC_AoAA6_HPyHCHC_A4_AAA6_HPA3_AAA6_HPA2_AAA6_HPA_AAA6_HPyHC_A1_AA0jU0HPyHCHC_AjAA6_HPyHCHC_AjAA6_HPyHCHCHC.19
++ get_witness_table 7SwiftUI21_ViewModifier_ContentVy09ShazamKitB0018TrackPreviewUpsellcD0VGAA0C0HPyHC.11
++ get_witness_table 7SwiftUI4TextVAA4ViewHPyHC.7
++ get_witness_table 7SwiftUI4ViewRzAaBR_09ShazamKitB015ArtworkProtocolR0_r1_lqd0__AaBHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAeAEAfgH_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAeAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA15ModifiedContentVyAPyAPyAPyAA6VStackVyAA05TupleC0VyAeAE11hoverEffect_9isEnabledQrqd___SbtAA011CustomHoverV0Rd__lFQOyAA6HStackVyATyx_APyAeAE10fontWeightyQrAA4FontV6WeightVSgFQOyARyATyq__APyAPyAPyAA4TextVAA30_EnvironmentKeyWritingModifierVyA5_4CaseOSgGGA7_yA0_SgGGAA24_ForegroundStyleModifierVyAA5ColorVGGSgtGG_Qo_A7_yAA13TextAlignmentOGGtGG_AA09AutomaticzV0VQo__APyAPyAeAE0H10TapGesture5count7performQrSi_yyctFQOyAPyAC13TruncatedTextVA7_ySiSgGG_Qo_AC013TextPresenterC8ModifierVyAeAE29navigationBarTitleDisplayModeyQrAA17NavigationBarItemV16TitleDisplayModeOFQOyAeAE15navigationTitleyQrqd__SyRd__lFQOyAPyAPyAPyAPyA5_AA16_FlexFrameLayoutVGA28_GAA14_PaddingLayoutVGAA23SafeAreaPaddingModifierVG_SSQo__Qo_GGAA31AccessibilityAttachmentModifierVGSgtGGA67_GA57_GA57_GA53_G_Qo__ANQo__AA15DynamicTypeSizeOQo_HO.52
++ get_witness_table 7SwiftUI4ViewRzAaBR_AA10ShapeStyleRd__r0__lqd0__AaBHD3_AaBPAAE08progresscE0yQrqd__AA08ProgresscE0Rd__lFQOyAA0gC0Vyxq_G_09ShazamKitB008CirculargcE0Vyqd__GQo_HO.4
++ get_witness_table 7SwiftUI4ViewRzAaBR_AaBR0_r1_lqd__AaBHD2_AaBPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQOyAA6VStackVyAA05TupleC0Vy09ShazamKitB0020RecognitionDateLabelC0VyAA15ModifiedContentVyAPyAPyxAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGAA016_ForegroundStyleV0VyAA017HierarchicalShapeY0VGGAA0g10AttachmentV0VGSgAPyq_A3_GG_APyq0_A3_GSgtGG_Qo_HO.2
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lAA15ModifiedContentVy09ShazamKitB0011RecognitionC0Vyxq_GAE014ListeningStyleC8Modifier33_11EDDD40B5FC0FC3F974EEACF119EFA3LLVGAaBHPAhaBHPyHC_AkA0cK0HPyHCHC.5
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lAA15ModifiedContentVy09ShazamKitB00F14AppStoreBannerVyxq_GAG0fhiJ18BackgroundModifier33_676D130147FB3ECD9461848F7B3B03D1LLVyxq__GGAaBHPAhaBHPyHC_AlA0cL0HPyHCHC.5
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lAA15ModifiedContentVyADyADyAaBPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQOyAA6VStackVyAA7ForEachVySaySi_09ShazamKitB0011RecognitionC0V0Q7Subview33_36A4E50B88DA213E2F850863D344CC97LLOyxq__GtGSiAA012_ConditionalE0VyADyAeAE22containerRelativeFrame_9alignment_QrAA4AxisO3SetV_AA9AlignmentV12CoreGraphics7CGFloatVA6__A_tctFQOyq__Qo_AA0I18AttachmentModifierVGADyADyADyxAA14_PaddingLayoutVGAA21_TraitWritingModifierVyAA14ZIndexTraitKeyVGGA9_GGGG_Qo_A9_GAA13_OffsetEffectVGAA16_FlexFrameLayoutVGAaBHPA28_AaBHPA25_AaBHPqd__AaBHD2_A24_HO_A9_AA0C8ModifierHPyHCHC_A27_AAA32_HPyHCHC_A30_AAA32_HPyHCHC.3
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lAA15NavigationStackVyAA0D4PathVAaBPAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQOyAgAEAhiJ_Qrqd___SbyyctSQRd__lFQOyAgAEAhiJ_Qrqd___SbyyctSQRd__lFQOyAgAE19presentationDetentsyQrShyAA18PresentationDetentVGFQOyAgAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAA08ModifiedR0VyASyASyASyASyAgAE20scrollBounceBehavior_4axesQrAA06ScrolluV0V_AA4AxisO3SetVtFQOy09ShazamKitB008ObservedxC0VyxG_Qo_AA06_InsetC8ModifierVyASyASyASyq_AA16_FlexFrameLayoutVGAA24_BackgroundStyleModifierVyAA5ColorVGGAA23_GeometryActionModifierVy12CoreGraphics7CGFloatVGGGGAA30_SafeAreaRegionsIgnoringLayoutVGA17_yAA10EdgeInsetsVGGA8_GA14_G_AA0qR7BuilderV10buildBlockyQrxAaQRzlFZQOy_AA0Q4ItemVyytAA012_ConditionalR0VyAA03AnyC0VAA6ButtonVyASyASyASyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGA48_yAA19SymbolRenderingModeVSgGGAA25_ForegroundStyleModifier2VyAA30HierarchicalShapeStyleModifierVyAA15ForegroundStyleVGA62_yAA14FillShapeStyleVGGGGGGQo_Qo__Qo__A20_Qo__A20_Qo__A29_Qo_GAaBHPyHC.45
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lAA19_ConditionalContentVyADyAA08ModifiedE0VyAaBPAAE11glassEffect_2inQrAA5GlassV_qd__tAA5ShapeRd__lFQOyAFyAA01_c9Modifier_E0Vy09ShazamKitB00M14AppStoreBannerV0mopq10BackgroundL033_676D130147FB3ECD9461848F7B3B03D1LLVyxq__GGAA14_PaddingLayoutVG_AA16RoundedRectangleVQo_AXGAFyAFyAyXGAA01_r5StyleL0VyAA14LinearGradientVGGGAFyAFyAFyAFyAFyA2_AXGA4_yAA5ColorVGGAA05_ClipH0VyA_GGAXGAXGGAaBHPA9_AaBHPA1_AaBHPqd0__AaBHD3_A0_HO_AxA0cL0HPyHCHC_A8_AaBHPA2_AaBHPAyaBHPAvaBHPyHC_AxAA22_HPyHCHC_AxAA22_HPyHCHC_A7_AAA22_HPyHCHCHC_A20_AaBHPA19_AaBHPA18_AaBHPA14_AaBHPA10_AaBHPA2_AaBHPAyaBHPAvaBHPyHC_AxAA22_HPyHCHC_AxAA22_HPyHCHC_AxAA22_HPyHCHC_A13_AAA22_HPyHCHC_A17_AAA22_HPyHCHC_AxAA22_HPyHCHC_AxAA22_HPyHCHCHC.11
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lAA5GroupVyAA19_ConditionalContentVyAA6ButtonVy09ShazamKitB012OpenURLLabelVyxq_GGxGGAaBHPAnaBHPAmaBHPyHC_xAaBHD1_HC_HC.1
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lAA5LabelVyxq_GAaBHPyHC.1
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lAA6VStackVyAA05TupleC0VyAA15ModifiedContentVyxAA31AccessibilityAttachmentModifierVG_AHyAA5GroupVyAA012_ConditionalG0VyAHyq_09ShazamKitB023TrackSectionModuleStyleVGq_GGAJGtGGAaBHPyHC.6
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lAA6VStackVyAA05TupleC0Vyq__xtGGAaBHPyHC.1
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lAA6VStackVyAA05TupleC0Vyx_q_tGGAaBHPyHC.1
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lqd0__AaBHD3_AaBPAAE08progressC5StyleyQrqd__AA08ProgresscE0Rd__lFQOyAA0fC0Vyxq_G_09ShazamKitB008CircularfcE0VyAA08AnyShapeE0VGQo_HO.3
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lqd0__AaBHD3_AaBPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQOyAA01_C16Modifier_ContentVy09ShazamKitB0018DynamicHeightSheetK0Vyxq_GG_AN0opqC033_3D0A66EB200C5583450D12203FEE7C9ELLVyxq_GQo_HO.10
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lqd0__AaBHD3_AaBPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAcAE29navigationBarTitleDisplayModeyQrAA010NavigationI4ItemV0jkL0OFQOyAcAE24onScrollVisibilityChange9threshold_QrSd_ySbctFQOyAA6VStackVyAA05TupleC0VyAA08ModifiedG0Vy09ShazamKitB0020MusicalFeaturesBadgeC0VAA16_FlexFrameLayoutVGSg_AA6HStackVyAQyASyAOyAQyASyASyAcAE10fontWeightyQrAA4FontV6WeightVSgFQOyAcAE10textSuffixyQrAA4TextV6SuffixVFQOyA9__Qo__Qo_AA30_EnvironmentKeyWritingModifierVySiSgGGAA31AccessibilityAttachmentModifierVGSg_ASyASyA9_A17_GA20_GSgASyxA20_GtGGAXG_q_tGGtGG_Qo__Qo__AA0fG7BuilderV10buildBlockyQrxAaFRzlFZQOy_A37_A38_yQrxAaFRzlFZQOy_AA0fN0VyytASyASyASyASyA9_AA14_OpacityEffectVGA15_yAA13TextAlignmentOGGA17_GA20_GGQo_SgQo_Qo_HO.5
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lqd0__AaBHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAcAE5sheet11isPresented0D7Dismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQOyx_AA15NavigationStackVyAA0N4PathVAcAE7toolbarAJQrqd__yXE_tAA14ToolbarContentRd__lFQOyAA06ScrollC0VyAA08ModifiedS0Vyq_AA30_EnvironmentKeyWritingModifierVySiSgGGG_AA0rS7BuilderV10buildBlockyQrxAaTRzlFZQOy_AA0R4ItemVyyt09ShazamKitB00N6ButtonVGQo_Qo_GQo__SbQo_HO.32
++ get_witness_table 7SwiftUI4ViewRzAaBR_r0_lqd__AaBHD2_AaBPAAE22containerRelativeFrame_9alignment_QrAA4AxisO3SetV_AA9AlignmentV12CoreGraphics7CGFloatVAN_AGtctFQOyAA15ModifiedContentVyAA6VStackVyAA05TupleC0VyAcAE16scrollTransition_4axis10transitionQrAA06ScrollS13ConfigurationV_AGSgqd__AA17EmptyVisualEffectV_AA0vS5PhaseOtYbctAA0yZ0Rd__lFQOyAPyxAA14_PaddingLayoutVG_AAA3_PAAE7opacityyQrSdFQOyA0__Qo_Qo__q_tGGA5_G_Qo_HO.8
++ get_witness_table 7SwiftUI4ViewRzAaBRd__r__lAA15ModifiedContentVyx09ShazamKitB0013TextPresenterC8ModifierVyqd__GGAaBHPxAaBHD1__AhA0cJ0HPyHCHC.8
++ get_witness_table 7SwiftUI4ViewRzl09ShazamKitB013TextPresenterVyAA01_C16Modifier_ContentVyAC0fgcH0VyxGGxGAaBHPyHC.7
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyAA09_VariadicC0O4TreeVy_AA11_LayoutRootVyAA03AnyH0VGAA05TupleC0VyADyADyAA4TextVAA06_FrameH0VGAA30_EnvironmentKeyWritingModifierVySiSgGG_ADyADyADyxAXGAVyAA4FontVSgGGAA05_FlexmH0VGtGGAA023AccessibilityAttachmentQ0VGAaBHPA8_AaBHPAmA01_fc1_cI0HPyHC_A7_AaBHPyHCHC_A10_AA0cQ0HPyHCHC.5
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyAA6VStackVyAA7ForEachVySay09ShazamKitB018TrackMetadataFieldOGSSAA05TupleC0VyADyAaBPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQOyAI0klmC0VyADyADyADyxAA16_FixedSizeLayoutVGAA30_EnvironmentKeyWritingModifierVyAA13TextAlignmentOGGAA010_FlexFrameW0VGG_Qo_AA08_PaddingW0VG_AA7DividerVSgtGGGAA0R18AttachmentModifierVGAaBHPA16_AaBHPyHC_A18_AA0C8ModifierHPyHCHC.18
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyADyADyADyADyxAA11_ClipEffectVyAA16RoundedRectangleVGGAA16_OverlayModifierVyAA011StrokeShapeC0VyAH6_InsetVAA5ColorVAA05EmptyC0VGGGAA014_MaskAlignmentG0VyADyAA0I0VALyADyADyADyADyAA6CircleVAA12_FrameLayoutVGAA010_BlendModeG0VGAA01_r7WritingK0VGA9_GGGGGA3_GALyADyADyADyADyAaBPAAE10fontWeightyQrAA4FontV0Z0VSgFQOyA17_AAE13symbolVariantyQrAA14SymbolVariantsVFQOyADyAA5ImageVAA012_AspectRatioU0VG_Qo__Qo_A3_GAA016_ForegroundStyleK0VyARGGA9_GA9_GGGAaBHPA16_AaBHPA15_AaBHPAwaBHPAjaBHPxAaBHD1__AiA0cK0HPyHCHC_AvAA43_HPyHCHC_A14_AAA43_HPyHCHC_A3_AAA43_HPyHCHC_A41_AAA43_HPyHCHC.16
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyAaBPAAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicgH0O5BoundRtd__lFQOyAeAE11buttonStyleyQrqd__AA06ButtonL0Rd__lFQOyAA0M0VyxG_09ShazamKitB0013TrackPlaybackmL0VQo__SNyAHGQo_AA31AccessibilityAttachmentModifierVGAaBHPqd0__AaBHD3_AUHO_AwA0cT0HPyHCHC.29
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyAaBPAAE22onScrollGeometryChange3for2of6actionQrqd__m_qd__AA0gH0Vcyqd___qd__tctSQRd__lFQOyAA01_c9Modifier_E0Vy09ShazamKitB0022TrackArtworkBackgroundC033_588A9C1FBB67E7B4AEA815D3C7D54041LLVyxGG_AN0G4DataAPLLVQo_AA01_rM0VyADyADyADyADyADyADyADyADyAA012_ConditionalE0VyAZyADyADyAA5GroupVyAZyADyAA5ImageVAA013_TraitWritingM0VyAA18TransitionTraitKeyVGGADyAN0q11PlaceholderC0VA7_GGGAA18_AspectRatioLayoutVGAN04SongQ5Style33_57E75DFE5B200E6A52A6AF7259E8B6F6LLVGADyA16_AN06ArtistQ5StyleA18_LLVGGADyA16_AN0rQ5StyleA18_LLVGGAA20_MaskAlignmentEffectVyxGGAA13_OffsetEffectVGAA12_FrameLayoutVGAA16_FlexFrameLayoutVGA40_GAA30_SafeAreaRegionsIgnoringLayoutVGAA010_AnimationM0VySbGGAA023AccessibilityAttachmentM0VGGGAaBHPqd0__AaBHD3_AVHO_A53_AA0cM0HPyHCHC.10
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyAaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAeAEAfgH_Qrqd___Sbyqd___qd__tctSQRd__lFQOyADyAA6ZStackVyAA05TupleC0VyADy09ShazamKitB0021AnimatedArtworkPlayerC0VAA31AccessibilityAttachmentModifierVGSg_ADyADyxAA14_OpacityEffectVGAQGSgtGGAA010_AnimationS0VySbGG_10Foundation3URLVSgQo__SbQo_AA017_AppearanceActionS0VGAaBHPqd0__AaBHD3_A8_HO_A10_AA0cS0HPyHCHC.11
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx09ShazamKitB00F15PaletteModifier33_6FF019020AE37C17ED628DE91767A8AELLVGAaBHPxAaBHD1__AhA0cI0HPyHCHC.3
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx09ShazamKitB00F29AppStoreBannerOverlayModifierVGAaBHPxAaBHD1__AgA0cL0HPyHCHC.6
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx09ShazamKitB00f10ExperienceC8Modifier33_3F860C3ECD5393F98BE1134EC08226FDLLVGAaBHPxAaBHD1__AhA0cI0HPyHCHC.5
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx09ShazamKitB00f5ToastC8ModifierVGAaBHPxAaBHD1__AgA0cI0HPyHCHC.10
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx09ShazamKitB020TrackPaletteModifier33_32E67F6C263E3FE7620F70395A8B28FELLVGAaBHPxAaBHD1__AhA0cJ0HPyHCHC.3
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx09ShazamKitB026DynamicHeightSheetModifierVyAE013PreviewUpsellC033_564DD8EC8C20C27E4930C8D68F6A215FLLVAE0lM12ActionButtonAILLVGGAaBHPxAaBHD1__AmA0cK0HPyHCHC.10
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx09ShazamKitB027PercentDrivenFrameAnimationVGAaBHPxAaBHD1__AgA0C8ModifierHPyHCHC.2
++ get_witness_table 7SwiftUI4ViewRzlAA19_ConditionalContentVyADyAA08ModifiedE0Vyx09ShazamKitB016SongArtworkStyle33_57E75DFE5B200E6A52A6AF7259E8B6F6LLVGAFyxAG06ArtistjK0AILLVGGAFyxAG010BackgroundjK0AILLVGGAaBHPAoaBHPAkaBHPxAaBHD1__AjA0C8ModifierHPyHCHC_AnaBHPxAaBHD1__AmaTHPyHCHCHC_AraBHPxAaBHD1__AqaTHPyHCHCHC.9
++ get_witness_table 7SwiftUI4ViewRzlAA5GroupVyAA19_ConditionalContentVyAA03AnyC0VAA06ScrollC0VyAA08ModifiedF0VyxAA23_GeometryActionModifierVy12CoreGraphics7CGFloatVGGGGGAaBHPAuaBHPAhaBHPyHC_AtaBHPyHCHC_HC.1
++ get_witness_table 7SwiftUI4ViewRzlqd0__AaBHD3_AaBPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQOyx_10Foundation3URLVSgQo_HO.9
++ get_witness_table 7SwiftUI4ViewRzlqd__AaBHD2_AaBPAAE8redacted6reasonQrAA16RedactionReasonsV_tFQOyx_Qo_HO.2
++ get_witness_table 7SwiftUI5GroupVyAA9TupleViewVyAA15ModifiedContentVyAGyAGyAA4TextVAA22_MatchedGeometryEffectVySSGGAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGAA016_ForegroundStyleO0VyAA5ColorVGG_AZtGGAA0E0HPA_AAA1_HPyHC_HC.1
++ get_witness_table 7SwiftUI6HStackVyAA19_ConditionalContentVyAA9TupleViewVyAA23LabelStyleConfigurationV4IconV_AI5TitleVtGAGyAM_AKtGGGAA0G0HPyHC.2
++ get_witness_table 7SwiftUI6HStackVyAA9TupleViewVyAA15ModifiedContentVyAGyAGyAA5ImageVAA24_ForegroundStyleModifierVyAA5ColorVGGAA022_EnvironmentKeyWritingK0VyAA4FontVSgGGAA023AccessibilityAttachmentK0VG_AGyAGyAA4TextVAA16_FlexFrameLayoutVGAXGAGyAA0E0PAAE06buttonJ0yQrqd__AA015PrimitiveButtonJ0Rd__lFQOyAA0Y0VyAGyAGyAiUGAXGG_AA010BorderlessyJ0VQo_AKyAA017HierarchicalShapeJ0VGGSgtGGAAA4_HPyHC.1
++ get_witness_table 7SwiftUI6HStackVyAA9TupleViewVyAA23LabelStyleConfigurationV5TitleV_AG4IconVtGGAA0E0HPyHC.5
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE10labelStyleyQrqd__AA05LabelE0Rd__lFQOy09ShazamKitB013OpenURLButtonVyAA15ModifiedContentVyAJyAA4TextVAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGANySiSgGGAJyAJyAA5ImageVANyAA4FontVSgGGARGG_AF012TrailingIconfE0VQo_HO.55
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE11buttonStyleyQrqd__AA06ButtonE0Rd__lFQOyAA15ModifiedContentVyAGyAA0F0Vy09ShazamKitB009ListeningC0VGAA01_H13ShapeModifierVyAA6CircleVGGAA023AccessibilityAttachmentM0VG_AJ011RecognitionfE033_40E509DF5024AAABD0931DE9899D0D38LLVQo_HO.3
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE18accessibilityLabel7contentQrqd__AA018PlaceholderContentC0VyxGXE_tAaBRd__lFQOyAA08ModifiedH0VyAJy09ShazamKitB0016RecognitionCountE0VAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGAA016_ForegroundStyleQ0VyAA017HierarchicalShapeT0VGG_AA05TupleC0VyAA4TextV_AGyAZGtGQo_HO.6
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE18accessibilityLabel7contentQrqd__AA018PlaceholderContentC0VyxGXE_tAaBRd__lFQOyAA08ModifiedH0VyAcAE0D7Element8childrenQrAA26AccessibilityChildBehaviorV_tFQOyAJyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAA0H10TransitionVGG_Qo_AA0l10AttachmentS0VG_AA012_ConditionalH0VyAA4TextVA2_GQo_HO.7
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE18accessibilityLabel7contentQrqd__AA018PlaceholderContentC0VyxGXE_tAaBRd__lFQOyAcAE0D7Element8childrenQrAA26AccessibilityChildBehaviorV_tFQOyAA6VStackVy09ShazamKitB0015RecognitionDateeC0VyAA08ModifiedH0VyAcAE15dynamicTypeSizeyQrqd__SXRd__AA07DynamicuV0O5BoundRtd__lFQOyASyASyASyAcAE10fontWeightyQrAA4FontV0Z0VSgFQOyASyAO0qrE0VAA30_EnvironmentKeyWritingModifierVyA_SgGG_Qo_AA24_ForegroundStyleModifierVyAA22HierarchicalShapeStyleVGGA6_ySiSgGGA6_yAA4TextV14TruncationModeOGG_s19PartialRangeThroughVyAVGQo_AA0K18AttachmentModifierVGASyAcAEATyQrqd__SXRd__AvXRSlFQOyASyASyA9_A18_GA24_G_A28_Qo_A31_GGG_Qo__A21_SgQo_HO.4
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAA08ModifiedG0VyAA0g11UnavailableC0VyAA4TextVALSgAA05EmptyC0VGAA31AccessibilityAttachmentModifierVG_AA0fG7BuilderV10buildBlockyQrxAaFRzlFZQOy_AuVyQrxAaFRzlFZQOy_AA0F4ItemVyytAHyAcAE11buttonStyleyQrqd__AA015PrimitiveButtonT0Rd__lFQOyAA0V0VyAA012_ConditionalG0VyAlA5ImageVGG_AA017BorderedProminentvT0VQo_ARGGQo_SgQo_Qo_HO.3
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE7toolbar7contentQrqd__yXE_tAA14ToolbarContentRd__lFQOyAA08ModifiedG0VyAHyAA6VStackVyAA05TupleC0VyAHyAHyAHyAHyAA5ImageVAA18_AspectRatioLayoutVGAA08_PaddingN0VGAA19_BackgroundModifierVyAA06_ShapeC0VyAA6CircleVAA012HierarchicalR5StyleVGGGAA06_FrameN0VGSg_AHyAHyAA4TextVAA023AccessibilityAttachmentQ0VGAA022_EnvironmentKeyWritingQ0VyAA0W9AlignmentOGGAHyA9_A17_GSgtGGAA05_FlexvN0VGAA024_SafeAreaRegionsIgnoringN0VG_AA0jfG0VyAA0fG7BuilderV10buildBlockyQrxAaFRzlFZQOy_AA0F4ItemVyyt09ShazamKitB019NoMatchActionButton33_6561A5CBF7DC6BD195431B6114BF7F9DLLVGQo_Sg_A35_yytA36_16NavigationButtonVGtGQo_HO.2
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAA15ModifiedContentVyAHyAA24ButtonStyleConfigurationV5LabelVAA12_ScaleEffectVGAA18_AnimationModifierVy12CoreGraphics7CGFloatVGG_SbQo_HO.17
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAcAEAdeF_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAA15ModifiedContentVyAA4TextVAA30_EnvironmentKeyWritingModifierVyAA0J9AlignmentOGG_09ShazamKitB016RecognitionStateOQo__SiQo_HO.9
++ get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE10textSuffixyQrAA4TextV0E0VFQOyAF_Qo_HO.17
++ get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA15ModifiedContentVyAKyAcAE12scenePaddingyQrAA4EdgeO3SetVFQOyAcAE15sensoryFeedback7trigger_Qrqd___AA07SensoryP0VSgqd___qd__tctSQRd__lFQOyAA6VStackVyAA05TupleC0VyAA6SpacerV_AKyAKyAKyAA6ZStackVyAKyAcAE10labelStyleyQrqd__AA05LabelX0Rd__lFQOyAA0Y0VyAA4TextVAA5ImageVG_09ShazamKitB005ToastcyX0VQo_AA21_TraitWritingModifierVyAA18TransitionTraitKeyVGGSgGAA01_L6LayoutVGAA16_FlexFrameLayoutVGAA19_BackgroundModifierVyAKyAKyAKyAA06_ShapeC0VyAA22ContainerRelativeShapeVAA8MaterialVGAA11_MaskEffectVyAA14LinearGradientVGGAA30_SafeAreaRegionsIgnoringLayoutVGAA14_OpacityEffectVGGGtGG_SbQo__Qo_A45_GAA25_AllowsHitTestingModifierVG_Qo_HO.8
++ get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAcAE8redacted6reasonQrAA16RedactionReasonsV_tFQOyAA4TextV_Qo__Qo_HO.4
++ get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE8redacted6reasonQrAA16RedactionReasonsV_tFQOyAA4TextV_Qo_HO.10
++ keypath_set.13Tm
++ objectdestroy.10Tm
++ objectdestroy.13Tm
++ objectdestroy.16Tm
++ objectdestroy.20Tm
++ objectdestroy.21Tm
++ objectdestroy.28Tm
++ objectdestroy.2Tm
++ objectdestroy.3Tm
++ objectdestroy.4Tm
++ objectdestroy.5Tm
++ objectdestroy.6Tm
++ objectdestroy.8Tm
++ objectdestroy.9Tm
+- +[SHPalette contentsScale]
+- +[SHPalette default]
+- -[SHCustomBackgroundCompatiblePalette listeningButtonBackgroundColor]
+- -[SHCustomBackgroundCompatiblePalette listeningButtonBackgroundTransparentColor]
+- -[SHCustomBackgroundCompatiblePalette listeningCircleColor]
+- -[SHListeningLayer addTouchDownAnimation]
+- -[SHListeningLayer initWithIntroAnimation:useCustomCompatibleBackground:]
+- -[SHPalette R:G:B:A:]
+- -[SHPalette alternateTintColor]
+- -[SHPalette appTintColor]
+- -[SHPalette blackColor]
+- -[SHPalette clearColor]
+- -[SHPalette listeningButtonBackgroundTransparentColor]
+- -[SHPalette listeningCircleColor]
+- -[SHPalette shadowColor]
+- -[SHPalette shazamColorNearBlack]
+- _OBJC_CLASS_$_MKMapCamera
+- _OBJC_CLASS_$_MKMapSnapshotOptions
+- _OBJC_CLASS_$_MKMapSnapshotter
+- _OBJC_CLASS_$_SHCustomBackgroundCompatiblePalette
+- _OBJC_CLASS_$_UIScreen
+- _OBJC_CLASS_$__TtCV11ShazamKitUI29ListeningLayerPlatformWrapper15ListeningUIView
+- _OBJC_METACLASS_$_SHCustomBackgroundCompatiblePalette
+- _OBJC_METACLASS_$__TtCV11ShazamKitUI29ListeningLayerPlatformWrapper15ListeningUIView
+- __DATA__TtC11ShazamKitUI17LocationViewModel
+- __DATA__TtC11ShazamKitUI22MediaLibraryController
+- __DATA__TtC11ShazamKitUIP33_518FA81EA2015F933ABF9B18421899FF6Assets
+- __DATA__TtCV11ShazamKitUI29ListeningLayerPlatformWrapper15ListeningUIView
+- __INSTANCE_METHODS__TtCV11ShazamKitUI29ListeningLayerPlatformWrapper15ListeningUIView
+- __IVARS__TtC11ShazamKitUI17LocationViewModel
+- __IVARS__TtC11ShazamKitUI22MediaLibraryController
+- __IVARS__TtCV11ShazamKitUI29ListeningLayerPlatformWrapper15ListeningUIView
+- __METACLASS_DATA__TtC11ShazamKitUI17LocationViewModel
+- __METACLASS_DATA__TtC11ShazamKitUI22MediaLibraryController
+- __METACLASS_DATA__TtC11ShazamKitUIP33_518FA81EA2015F933ABF9B18421899FF6Assets
+- __METACLASS_DATA__TtCV11ShazamKitUI29ListeningLayerPlatformWrapper15ListeningUIView
+- __OBJC_$_INSTANCE_METHODS_SHCustomBackgroundCompatiblePalette
+- __OBJC_CLASS_RO_$_SHCustomBackgroundCompatiblePalette
+- __OBJC_METACLASS_RO_$_SHCustomBackgroundCompatiblePalette
+- ___38-[SHListeningLayer startIdleAnimation]_block_invoke
+- ___block_descriptor_48_e8_32s40s_e5_v8?0ls32l8s40l8
+- ___defaultPalette
+- _associated conformance 11ShazamKitUI12LocationViewV05SwiftC00E0AA4BodyAdEP_AdE
+- _associated conformance 11ShazamKitUI12MediaLibraryV05SwiftC04ViewAA4BodyAdEP_AdE
+- _associated conformance 11ShazamKitUI16MediaLibraryListV05SwiftC04ViewAA4BodyAdEP_AdE
+- _associated conformance 11ShazamKitUI19MediaLibraryItemRowV05SwiftC04ViewAA4BodyAdEP_AdE
+- _associated conformance 11ShazamKitUI21MediaLibraryHeaderRowV05SwiftC04ViewAA4BodyAdEP_AdE
+- _associated conformance 11ShazamKitUI22ArtworkUnavailableViewV05SwiftC00F0AA4BodyAdEP_AdE
+- _associated conformance 11ShazamKitUI22MediaLibraryControllerC7Combine16ObservableObjectAA0I19WillChangePublisherAdEP_AD0L0
+- _associated conformance 11ShazamKitUI26MediaLibraryItemRowContentV05SwiftC04ViewAA4BodyAdEP_AdE
+- _associated conformance 11ShazamKitUI29ListeningLayerPlatformWrapperV05SwiftC019UIViewRepresentableAaD4View
+- _associated conformance 11ShazamKitUI29ListeningLayerPlatformWrapperV05SwiftC04ViewAA4BodyAdEP_AdE
+- _get_enum_tag_for_layout_string 7SwiftUI11StateObjectV7StorageOy09ShazamKitB022MediaLibraryControllerC_G
+- _objc_claimAutoreleasedReturnValue
+- _objc_msgSend$default
+- _objc_msgSend$initWithIntroAnimation:useCustomCompatibleBackground:
+- _objc_msgSend$listeningButtonBackgroundTransparentColor
+- _objc_msgSend$listeningCircleColor
+- _objc_msgSend$mainScreen
+- _objc_msgSend$shadowColor
+- _objc_msgSend$shazamColorNearBlack
+- _objc_retainAutoreleaseReturnValue
+- _objc_retain_x3
+- _swift_continuation_throwingResume
+- _swift_continuation_throwingResumeWithError
+- _swift_dynamicCastClass
+- _symbolic $s11ShazamKitUI19MediaLibraryLoadingP
+- _symbolic $s11ShazamKitUI22ListeningLayerProtocolP
+- _symbolic SaySo11SHMediaItemCG
+- _symbolic SaySo11SHMediaItemCGSg
+- _symbolic ScGyytG
+- _symbolic SccySaySo9MKMapItemCG______pG s5ErrorP
+- _symbolic SccySo13MKMapSnapshotC______pG s5ErrorP
+- _symbolic Sccyyt______pG s5ErrorP
+- _symbolic So7UIImageCSg
+- _symbolic _____ 11ShazamKitUI12LocationViewV
+- _symbolic _____ 11ShazamKitUI12MediaLibraryV
+- _symbolic _____ 11ShazamKitUI16MediaLibraryListV
+- _symbolic _____ 11ShazamKitUI17LocationViewModelC
+- _symbolic _____ 11ShazamKitUI18MediaLibraryLoaderV
+- _symbolic _____ 11ShazamKitUI19MediaLibraryItemRowV
+- _symbolic _____ 11ShazamKitUI21LocationViewPopulatorV
+- _symbolic _____ 11ShazamKitUI21MediaLibraryHeaderRowV
+- _symbolic _____ 11ShazamKitUI21MediaLibraryViewModelV
+- _symbolic _____ 11ShazamKitUI22ArtworkUnavailableViewV
+- _symbolic _____ 11ShazamKitUI22MediaLibraryControllerC
+- _symbolic _____ 11ShazamKitUI26MediaLibraryItemRowContentV
+- _symbolic _____ 11ShazamKitUI29ListeningLayerPlatformWrapperV
+- _symbolic _____ 11ShazamKitUI29ListeningLayerPlatformWrapperV0D6UIViewC
+- _symbolic _____ 11ShazamKitUI6Assets33_518FA81EA2015F933ABF9B18421899FFLLC
+- _symbolic _____ 7SwiftUI13GeometryProxyV
+- _symbolic _____Sg 7SwiftUI7AnyViewV
+- _symbolic ___________y_____y__________y_____GG_Qo_t 11ShazamKitUI26MediaLibraryItemRowContentV 05SwiftC04ViewPADE12onTapGesture5count7performQrSi_yyctFQO AD08ModifiedH0V AD6SpacerV AD01_H13ShapeModifierV AD9RectangleV
+- _symbolic ______pSg 11ShazamKitUI19MediaLibraryLoadingP
+- _symbolic _____yAAyAAyAAyAAy_____y_____yACy__________G_____GG_____G_____y_____GG_____y_____yAM__________GGG_____G_____G 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V AA7AnyViewV AA5ImageV 09ShazamKitB0018ArtworkUnavailableH0V AA12_FrameLayoutV AA11_ClipEffectV AA16RoundedRectangleV AA16_OverlayModifierV AA011StrokeShapeH0V AA5ColorV AA05EmptyH0V AA08_PaddingO0V AA023AccessibilityAttachmentU0V
+- _symbolic _____yAAyAAyAAy_____y_____yACy__________G_____GG_____G_____y_____GG_____y_____yAM__________GGG_____G 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V AA7AnyViewV AA5ImageV 09ShazamKitB0018ArtworkUnavailableH0V AA12_FrameLayoutV AA11_ClipEffectV AA16RoundedRectangleV AA16_OverlayModifierV AA011StrokeShapeH0V AA5ColorV AA05EmptyH0V AA08_PaddingO0V
+- _symbolic _____yAAyAAy__________G_____G_____y_____SgGG 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameH0V AA30_EnvironmentKeyWritingModifierV AA5ColorV
+- _symbolic _____yAAyAAy__________ySSGG_____y_____SgGGAFy_____SgGG 7SwiftUI15ModifiedContentV AA4TextV AA22_MatchedGeometryEffectV AA30_EnvironmentKeyWritingModifierV AA4FontV AA5ColorV
+- _symbolic _____yAAyAAy_____y_____yACy__________G_____GG_____G_____y_____GG_____y_____yAM__________GGG 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V AA7AnyViewV AA5ImageV 09ShazamKitB0018ArtworkUnavailableH0V AA12_FrameLayoutV AA11_ClipEffectV AA16RoundedRectangleV AA16_OverlayModifierV AA011StrokeShapeH0V AA5ColorV AA05EmptyH0V
+- _symbolic _____yAAy__________G_____G 7SwiftUI19_ConditionalContentV AA7AnyViewV AA5ImageV 09ShazamKitB0018ArtworkUnavailableF0V
+- _symbolic _____yAAy_____y_____yACy__________G_____GG_____G_____y_____GG 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V AA7AnyViewV AA5ImageV 09ShazamKitB0018ArtworkUnavailableH0V AA12_FrameLayoutV AA11_ClipEffectV AA16RoundedRectangleV
+- _symbolic _____ySaySo11SHMediaItemCGSgG 7Combine9PublishedV
+- _symbolic _____ySaySo11SHMediaItemCG__________G 7SwiftUI7ForEachV 10Foundation4UUIDV 09ShazamKitB019MediaLibraryItemRowV
+- _symbolic _____y_____G 7SwiftUI11StateObjectV 09ShazamKitB022MediaLibraryControllerC
+- _symbolic _____y_____G 7SwiftUI30_EnvironmentKeyWritingModifierV 12CoreGraphics7CGFloatV
+- _symbolic _____y_____G 7SwiftUI5StateV 09ShazamKitB017LocationViewModelC
+- _symbolic _____y_____G 7SwiftUI7BindingV So21SHListeningLayerStateV
+- _symbolic _____y_____G 7SwiftUI8BindableV 09ShazamKitB017LocationViewModelC
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI4EdgeO3SetV
+- _symbolic _____y______Qo_ 7SwiftUI4ViewPAAE16listRowSeparator_5edgesQrAA10VisibilityO_AA12VerticalEdgeO3SetVtFQO 09ShazamKitB027MusicRecognitionAttributionV
+- _symbolic _____y______Qo____________ySaySo11SHMediaItemCG__________Gt 7SwiftUI4ViewPAAE16listRowSeparator_5edgesQrAA10VisibilityO_AA12VerticalEdgeO3SetVtFQO 09ShazamKitB027MusicRecognitionAttributionV AL018MediaLibraryHeaderE0V AA7ForEachV 10Foundation4UUIDV AL0qr4ItemE0V
+- _symbolic _____y__________G 7SwiftUI15ModifiedContentV 09ShazamKitB029ListeningLayerPlatformWrapperV AA18_AspectRatioLayoutV
+- _symbolic _____y__________G 7SwiftUI15ModifiedContentV 09ShazamKitB08AlbumArtV AA12_FrameLayoutV
+- _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA5ImageV AA31AccessibilityAttachmentModifierV
+- _symbolic _____y__________G 7SwiftUI19_ConditionalContentV AA7AnyViewV AA5ImageV
+- _symbolic _____y__________G______y_____y______AGtGGt 7SwiftUI15ModifiedContentV 09ShazamKitB08AlbumArtV AA12_FrameLayoutV AA6VStackV AA9TupleViewV AA4TextV
+- _symbolic _____y___________ABtG 7SwiftUI9TupleViewV AA4TextV AA6SpacerV
+- _symbolic _____y___________yACyACy__________G_____G_____yABSgGGtG 7SwiftUI9TupleViewV AA5ColorV AA15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameK0V AA30_EnvironmentKeyWritingModifierV
+- _symbolic _____y___________y___________y_____y__________y_____GG_Qo_tGG 7SwiftUI13_VariadicViewO4TreeV AA13_HStackLayoutV AA05TupleD0V 09ShazamKitB026MediaLibraryItemRowContentV AA0D0PAAE12onTapGesture5count7performQrSi_yyctFQO AA08ModifiedO0V AA6SpacerV AA01_O13ShapeModifierV AA9RectangleV
+- _symbolic _____y___________y_____y_____y__________G_____G_AEyAEyAEyAEyAEy_____yADyADy_____AFG_____GG_____G_____y_____GG_____y_____yAT_____AIGGG_____GAGGtGG 7SwiftUI13_VariadicViewO4TreeV AA13_ZStackLayoutV AA05TupleD0V AA19_ConditionalContentV AA08ModifiedJ0V AA5ImageV AA31AccessibilityAttachmentModifierV AA05EmptyD0V AA5GroupV AA03AnyD0V 09ShazamKitB0018ArtworkUnavailableD0V AA06_FrameG0V AA11_ClipEffectV AA16RoundedRectangleV AA08_OverlayO0V AA011StrokeShapeD0V AA5ColorV AA08_PaddingG0V
+- _symbolic _____y__________y_____GG 7SwiftUI15ModifiedContentV AA6SpacerV AA01_D13ShapeModifierV AA9RectangleV
+- _symbolic _____y__________y_____y_____AEG_____GG 7SwiftUI19_ConditionalContentV 09ShazamKitB016MediaLibraryListV AA08ModifiedD0V AA12ProgressViewV AA05EmptyL0V AA13_TaskModifierV
+- _symbolic _____y__________y_____y_____AEG_____G_G 7SwiftUI19_ConditionalContentV7StorageO 09ShazamKitB016MediaLibraryListV AA08ModifiedD0V AA12ProgressViewV AA05EmptyM0V AA13_TaskModifierV
+- _symbolic _____y__________y_____y______Qo____________ySaySo11SHMediaItemCG__________GtGG 7SwiftUI4ListV s5NeverO AA9TupleViewV AA0F0PAAE16listRowSeparator_5edgesQrAA10VisibilityO_AA12VerticalEdgeO3SetVtFQO 09ShazamKitB027MusicRecognitionAttributionV AR018MediaLibraryHeaderH0V AA7ForEachV 10Foundation4UUIDV AR0tu4ItemH0V
+- _symbolic _____y_____yAByABy__________ySSGG_____y_____SgGGAGy_____SgGG_AOtG 7SwiftUI9TupleViewV AA15ModifiedContentV AA4TextV AA22_MatchedGeometryEffectV AA30_EnvironmentKeyWritingModifierV AA4FontV AA5ColorV
+- _symbolic _____y_____yABy__________G_____GG 7SwiftUI5GroupV AA19_ConditionalContentV AA7AnyViewV AA5ImageV 09ShazamKitB0018ArtworkUnavailableG0V
+- _symbolic _____y_____y_____ACG_____G 7SwiftUI15ModifiedContentV AA12ProgressViewV AA05EmptyF0V AA13_TaskModifierV
+- _symbolic _____y_____y______ACtGG 7SwiftUI6VStackV AA9TupleViewV AA4TextV
+- _symbolic _____y_____y______Qo____________ySaySo11SHMediaItemCG__________GtG 7SwiftUI9TupleViewV AA0D0PAAE16listRowSeparator_5edgesQrAA10VisibilityO_AA12VerticalEdgeO3SetVtFQO 09ShazamKitB027MusicRecognitionAttributionV AN018MediaLibraryHeaderF0V AA7ForEachV 10Foundation4UUIDV AN0rs4ItemF0V
+- _symbolic _____y_____y__________G_____G 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA5ImageV AA31AccessibilityAttachmentModifierV AA9EmptyViewV
+- _symbolic _____y_____y__________G_____G_AByAByAByAByABy_____yAAyAAy_____ACG_____GG_____G_____y_____GG_____y_____yAQ_____AFGGG_____GADGt 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA5ImageV AA31AccessibilityAttachmentModifierV AA9EmptyViewV AA5GroupV AA03AnyK0V 09ShazamKitB0018ArtworkUnavailableK0V AA12_FrameLayoutV AA11_ClipEffectV AA16RoundedRectangleV AA08_OverlayI0V AA011StrokeShapeK0V AA5ColorV AA08_PaddingS0V
+- _symbolic _____y_____y__________G______G 7SwiftUI19_ConditionalContentV7StorageO AA08ModifiedD0V AA5ImageV AA31AccessibilityAttachmentModifierV AA9EmptyViewV
+- _symbolic _____y_____y__________G______yAAy______AGtGGtG 7SwiftUI9TupleViewV AA15ModifiedContentV 09ShazamKitB08AlbumArtV AA12_FrameLayoutV AA6VStackV AA4TextV
+- _symbolic _____y_____y___________ACtGG 7SwiftUI6HStackV AA9TupleViewV AA4TextV AA6SpacerV
+- _symbolic _____y_____y___________y_____y__________y_____GG_Qo_tGG 7SwiftUI6HStackV AA9TupleViewV 09ShazamKitB026MediaLibraryItemRowContentV AA0E0PAAE12onTapGesture5count7performQrSi_yyctFQO AA08ModifiedL0V AA6SpacerV AA01_L13ShapeModifierV AA9RectangleV
+- _symbolic _____y_____y__________y_____GG_Qo_ 7SwiftUI4ViewPAAE12onTapGesture5count7performQrSi_yyctFQO AA15ModifiedContentV AA6SpacerV AA01_J13ShapeModifierV AA9RectangleV
+- _symbolic _____y_____y__________y_____y______Qo____________ySaySo11SHMediaItemCG__________GtGG_____y_____GG 7SwiftUI15ModifiedContentV AA4ListV s5NeverO AA9TupleViewV AA0H0PAAE16listRowSeparator_5edgesQrAA10VisibilityO_AA12VerticalEdgeO3SetVtFQO 09ShazamKitB027MusicRecognitionAttributionV AT018MediaLibraryHeaderJ0V AA7ForEachV 10Foundation4UUIDV AT0vw4ItemJ0V AA30_EnvironmentKeyWritingModifierV 12CoreGraphics7CGFloatV
+- _symbolic _____y_____y_____yACyACyACy__________ySSGG_____G_____G_____G______y_____GABy___________y_____yACyACyACy_____AFG_____y_____GG_____y_____SgGGG______y_____GQo_tGSgtGG 7SwiftUI6HStackV AA9TupleViewV AA15ModifiedContentV 09ShazamKitB08AlbumArtV AA22_MatchedGeometryEffectV AA12_FrameLayoutV AA012_AspectRatioP0V AA08_PaddingP0V AA6VStackV AH17MatchResultTitlesV AA6SpacerV AA0E0PAAE19simultaneousGesture_9includingQrqd___AA0Z4MaskVtAA0Z0Rd__lFQO AA4LinkV AA5ImageV AA24_ForegroundStyleModifierV AA22HierarchicalShapeStyleV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA06_EndedZ0V AA03TapZ0V
+- _symbolic _____y_____y_____yACyACy__________ySSGG_____y_____SgGGAHy_____SgGG_APtGG 7SwiftUI5GroupV AA9TupleViewV AA15ModifiedContentV AA4TextV AA22_MatchedGeometryEffectV AA30_EnvironmentKeyWritingModifierV AA4FontV AA5ColorV
+- _symbolic _____y_____y_____yACy__________G_____GG_____G 7SwiftUI15ModifiedContentV AA5GroupV AA012_ConditionalD0V AA7AnyViewV AA5ImageV 09ShazamKitB0018ArtworkUnavailableH0V AA12_FrameLayoutV
+- _symbolic _____y_____y_____y__________G______yABy______AHtGGtGG 7SwiftUI5GroupV AA9TupleViewV AA15ModifiedContentV 09ShazamKitB08AlbumArtV AA12_FrameLayoutV AA6VStackV AA4TextV
+- _symbolic _____y_____y_____y___________yAEyAEy__________G_____G_____yADSgGGtGGG 7SwiftUI14GeometryReaderV AA6ZStackV AA9TupleViewV AA5ColorV AA15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameN0V AA30_EnvironmentKeyWritingModifierV
+- _symbolic _____y_____y_____y__________y_____y______Qo____________ySaySo11SHMediaItemCG__________GtGG_____y_____GG______Qo_ 7SwiftUI4ViewPAAE9listStyleyQrqd__AA04ListE0Rd__lFQO AA15ModifiedContentV AA0F0V s5NeverO AA05TupleC0V AcAE0D12RowSeparator_5edgesQrAA10VisibilityO_AA12VerticalEdgeO3SetVtFQO 09ShazamKitB027MusicRecognitionAttributionV AV018MediaLibraryHeaderK0V AA7ForEachV 10Foundation4UUIDV AV0wx4ItemK0V AA30_EnvironmentKeyWritingModifierV 12CoreGraphics7CGFloatV AA05PlainfE0V
+- _symbolic _____y_____y_____y_____yAAy__________G_____G_AAyAAyAAyAAyAAy_____yADyADy_____AEG_____GG_____G_____y_____GG_____y_____yAS_____AHGGG_____GAFGtGG_____G 7SwiftUI15ModifiedContentV AA6ZStackV AA9TupleViewV AA012_ConditionalD0V AA5ImageV AA31AccessibilityAttachmentModifierV AA05EmptyG0V AA5GroupV AA03AnyG0V 09ShazamKitB0018ArtworkUnavailableG0V AA12_FrameLayoutV AA11_ClipEffectV AA16RoundedRectangleV AA08_OverlayL0V AA011StrokeShapeG0V AA5ColorV AA08_PaddingU0V AA05_TaskL0V
+- _symbolic _____y_____y_____y_____y_____yABy__________G_____G_AByAByAByAByABy_____yAEyAEy_____AFG_____GG_____G_____y_____GG_____y_____yAT_____AIGGG_____GAGGtGG_____GG 7SwiftUI14GeometryReaderV AA15ModifiedContentV AA6ZStackV AA9TupleViewV AA012_ConditionalF0V AA5ImageV AA31AccessibilityAttachmentModifierV AA05EmptyI0V AA5GroupV AA03AnyI0V 09ShazamKitB0018ArtworkUnavailableI0V AA12_FrameLayoutV AA11_ClipEffectV AA16RoundedRectangleV AA08_OverlayN0V AA011StrokeShapeI0V AA5ColorV AA08_PaddingW0V AA05_TaskN0V
+- _type_layout_string 11ShazamKitUI12LocationViewV
+- _type_layout_string 11ShazamKitUI12MediaLibraryV
+- _type_layout_string 11ShazamKitUI16MediaLibraryListV
+- _type_layout_string 11ShazamKitUI19MediaLibraryItemRowV
+- _type_layout_string 11ShazamKitUI21MediaLibraryHeaderRowV
+- _type_layout_string 11ShazamKitUI21MediaLibraryViewModelV
+- _type_layout_string 11ShazamKitUI22ArtworkUnavailableViewV
+- _type_layout_string 11ShazamKitUI26MediaLibraryItemRowContentV
+- _type_layout_string So18SHAnalyticsPayloada
+- _type_layout_string So6CGSizeV
+- block_copy_helper.20
+- block_descriptor.22
+- block_destroy_helper.21
+- get_witness_table 7SwiftUI14GeometryReaderVyAA15ModifiedContentVyAA6ZStackVyAA9TupleViewVyAA012_ConditionalF0VyAEyAA5ImageVAA31AccessibilityAttachmentModifierVGAA05EmptyI0VG_AEyAEyAEyAEyAEyAA5GroupVyAKyAKyAA03AnyI0VAMG09ShazamKitB0018ArtworkUnavailableI0VGGAA12_FrameLayoutVGAA11_ClipEffectVyAA16RoundedRectangleVGGAA08_OverlayN0VyAA011StrokeShapeI0VyA8_AA5ColorVARGGGAA08_PaddingW0VGAOGtGGAA05_TaskN0VGGAA0I0HPyHC.1
+- get_witness_table 7SwiftUI14GeometryReaderVyAA6ZStackVyAA9TupleViewVyAA5ColorV_AA15ModifiedContentVyAKyAKyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameN0VGAA30_EnvironmentKeyWritingModifierVyAISgGGtGGGAA0G0HPyHC.1
+- get_witness_table 7SwiftUI15ModifiedContentVy09ShazamKitB029ListeningLayerPlatformWrapperVAA18_AspectRatioLayoutVGAA4ViewHPAfaJHPyHC_AhA0N8ModifierHPyHCHC.1
+- get_witness_table 7SwiftUI19_ConditionalContentVy09ShazamKitB016MediaLibraryListVAA08ModifiedD0VyAA12ProgressViewVyAA05EmptyL0VALGAA13_TaskModifierVGGAA0L0HPAfaRHPyHC_ApaRHPAmaRHPyHC_AoA0lO0HPyHCHCHC.4
+- get_witness_table 7SwiftUI5GroupVyAA9TupleViewVyAA15ModifiedContentVy09ShazamKitB08AlbumArtVAA12_FrameLayoutVG_AA6VStackVyAEyAA4TextV_AQtGGtGGAA0E0HPAtaVHPyHC_HC.2
+- get_witness_table 7SwiftUI5GroupVyAA9TupleViewVyAA15ModifiedContentVyAGyAGyAA4TextVAA22_MatchedGeometryEffectVySSGGAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGAOyAA5ColorVSgGG_AYtGGAA0E0HPAzAA0_HPyHC_HC.5
+- get_witness_table 7SwiftUI6HStackVyAA9TupleViewVy09ShazamKitB026MediaLibraryItemRowContentV_AA0E0PAAE12onTapGesture5count7performQrSi_yyctFQOyAA08ModifiedL0VyAA6SpacerVAA01_L13ShapeModifierVyAA9RectangleVGG_Qo_tGGAaIHPyHC.1
+- get_witness_table 7SwiftUI6HStackVyAA9TupleViewVyAA4TextV_AA6SpacerVAGtGGAA0E0HPyHC.1
+- get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE9listStyleyQrqd__AA04ListE0Rd__lFQOyAA15ModifiedContentVyAA0F0Vys5NeverOAA05TupleC0VyAcAE0D12RowSeparator_5edgesQrAA10VisibilityO_AA12VerticalEdgeO3SetVtFQOy09ShazamKitB027MusicRecognitionAttributionV_Qo__AV018MediaLibraryHeaderK0VAA7ForEachVySaySo11SHMediaItemCG10Foundation4UUIDVAV0wx4ItemK0VGtGGAA30_EnvironmentKeyWritingModifierVy12CoreGraphics7CGFloatVGG_AA05PlainfE0VQo_HO.2
+
+```

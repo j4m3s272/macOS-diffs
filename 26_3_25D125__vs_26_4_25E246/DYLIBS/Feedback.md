@@ -1,0 +1,654 @@
+## Feedback
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/Feedback.framework/Versions/A/Feedback`
+
+```diff
+
+-191.13.0.0.0
+-  __TEXT.__text: 0xfc414
+-  __TEXT.__auth_stubs: 0x3380
++208.3.0.0.0
++  __TEXT.__text: 0x10dc60
++  __TEXT.__auth_stubs: 0x33e0
+   __TEXT.__objc_methlist: 0xa08
+-  __TEXT.__const: 0xb144
+-  __TEXT.__cstring: 0x57b0
+-  __TEXT.__constg_swiftt: 0x392c
+-  __TEXT.__swift5_typeref: 0xb96c
++  __TEXT.__const: 0xb104
++  __TEXT.__constg_swiftt: 0x397c
++  __TEXT.__swift5_typeref: 0xbd74
+   __TEXT.__swift5_builtin: 0x140
+-  __TEXT.__swift5_reflstr: 0x23ea
+-  __TEXT.__swift5_fieldmd: 0x2728
++  __TEXT.__swift5_reflstr: 0x239a
++  __TEXT.__swift5_fieldmd: 0x26e8
+   __TEXT.__swift5_assocty: 0x858
+-  __TEXT.__swift5_capture: 0xec4
+-  __TEXT.__swift5_proto: 0x558
+-  __TEXT.__swift5_types: 0x30c
+-  __TEXT.__oslogstring: 0x381a
++  __TEXT.__cstring: 0x417a
++  __TEXT.__swift5_capture: 0x11b4
++  __TEXT.__swift5_proto: 0x550
++  __TEXT.__swift5_types: 0x308
++  __TEXT.__oslogstring: 0x3b5a
+   __TEXT.__swift5_mpenum: 0x40
+   __TEXT.__swift_as_entry: 0x8c
+   __TEXT.__swift_as_ret: 0xc4
+   __TEXT.__swift5_protos: 0x18
+-  __TEXT.__unwind_info: 0x3440
+-  __TEXT.__eh_frame: 0x2b7c
+-  __TEXT.__objc_classname: 0x116
+-  __TEXT.__objc_methname: 0x223f
+-  __TEXT.__objc_methtype: 0x915
+-  __DATA_CONST.__got: 0xec8
+-  __DATA_CONST.__const: 0x500
++  __TEXT.__unwind_info: 0x33b0
++  __TEXT.__eh_frame: 0x2b04
++  __TEXT.__objc_classname: 0x817
++  __TEXT.__objc_methname: 0x3099
++  __TEXT.__objc_methtype: 0xea4
++  __TEXT.__objc_stubs: 0x2080
++  __DATA_CONST.__got: 0xf20
++  __DATA_CONST.__const: 0x4f8
+   __DATA_CONST.__objc_classlist: 0xe8
+   __DATA_CONST.__objc_protolist: 0xc8
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0xaf0
+   __DATA_CONST.__objc_protorefs: 0x70
+-  __AUTH_CONST.__auth_got: 0x19c0
+-  __AUTH_CONST.__auth_ptr: 0x1060
+-  __AUTH_CONST.__const: 0x65d0
+-  __AUTH_CONST.__objc_const: 0x34b8
+-  __AUTH.__objc_data: 0x1528
+-  __AUTH.__data: 0x26f8
+-  __DATA.__data: 0x37c0
++  __AUTH_CONST.__auth_got: 0x19f8
++  __AUTH_CONST.__auth_ptr: 0x10b0
++  __AUTH_CONST.__const: 0x6950
++  __AUTH_CONST.__objc_const: 0x34d8
++  __AUTH.__objc_data: 0x1538
++  __AUTH.__data: 0x2708
++  __DATA.__data: 0x37a8
+   __DATA.__objc_stublist: 0x8
+-  __DATA.__bss: 0xaac8
++  __DATA.__bss: 0xa8b8
+   __DATA.__common: 0x130
+   __DATA_DIRTY.__objc_data: 0x720
+-  __DATA_DIRTY.__data: 0x258
+-  __DATA_DIRTY.__bss: 0x500
++  __DATA_DIRTY.__data: 0x2a0
+   __DATA_DIRTY.__common: 0x20
++  __DATA_DIRTY.__bss: 0x600
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /usr/lib/swift/libswiftCoreLocation.dylib
+   - /usr/lib/swift/libswiftCoreMIDI.dylib
+   - /usr/lib/swift/libswiftCoreMedia.dylib
+-  - /usr/lib/swift/libswiftDarwin.dylib
+   - /usr/lib/swift/libswiftDispatch.dylib
+   - /usr/lib/swift/libswiftIOKit.dylib
+-  - /usr/lib/swift/libswiftMLCompute.dylib
+   - /usr/lib/swift/libswiftMetal.dylib
+   - /usr/lib/swift/libswiftOSLog.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+
+   - /usr/lib/swift/libswift_DarwinFoundation1.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: AD723730-4FF1-3E7C-998F-591DD4E34FDD
+-  Functions: 5037
+-  Symbols:   2352
++  UUID: C9BEE61C-B788-3031-A849-401A1A5DBC05
++  Functions: 5076
++  Symbols:   2644
+   CStrings:  0
+ 
+Symbols:
++ _PROTOCOLS__TtC8FeedbackP33_EE21497D76FC0771846C2AC1D57947B534FBK_EXQueryObserverDelegateWrapper.64
++ _PROTOCOLS__TtC8FeedbackP33_EE21497D76FC0771846C2AC1D57947B539FBK_EXHostViewControllerDelegateWrapper.53
++ _objc_msgSend$CGImage
++ _objc_msgSend$ID
++ _objc_msgSend$JSONObjectWithData:options:error:
++ _objc_msgSend$_deleteCurrentDraftWithCompletion:
++ _objc_msgSend$_setColorFilterEnabled:
++ _objc_msgSend$_setDrawsBackground:
++ _objc_msgSend$abortAllSessions
++ _objc_msgSend$actionWithTitle:style:handler:
++ _objc_msgSend$activateConstraints:
++ _objc_msgSend$addAction:
++ _objc_msgSend$addChildViewController:
++ _objc_msgSend$addSubview:
++ _objc_msgSend$agreeButtonText
++ _objc_msgSend$alertControllerWithTitle:message:preferredStyle:
++ _objc_msgSend$allChoices
++ _objc_msgSend$allVisibleAnswers
++ _objc_msgSend$animateChanges:
++ _objc_msgSend$answerType
++ _objc_msgSend$answers
++ _objc_msgSend$appendAttributedString:
++ _objc_msgSend$archivedDataWithRootObject:requiringSecureCoding:error:
++ _objc_msgSend$authenticateWithContext:completion:
++ _objc_msgSend$authenticationContextForUsername:
++ _objc_msgSend$autoGathersDiagnosticExtensions
++ _objc_msgSend$autoLoginWithCompletion:
++ _objc_msgSend$bodyText
++ _objc_msgSend$boolForKey:
++ _objc_msgSend$boolValue
++ _objc_msgSend$bottomAnchor
++ _objc_msgSend$boundingRectWithSize:options:attributes:context:
++ _objc_msgSend$bugForm
++ _objc_msgSend$bugFormStubs
++ _objc_msgSend$bundleForClass:
++ _objc_msgSend$bundleIdentifier
++ _objc_msgSend$centerXAnchor
++ _objc_msgSend$centerYAnchor
++ _objc_msgSend$closeDraftAndDelete:completion:
++ _objc_msgSend$code
++ _objc_msgSend$constraintEqualToAnchor:
++ _objc_msgSend$contentItem
++ _objc_msgSend$copyItemAtURL:toURL:error:
++ _objc_msgSend$createDirectoryAtURL:withIntermediateDirectories:attributes:error:
++ _objc_msgSend$currentDevice
++ _objc_msgSend$currentUser
++ _objc_msgSend$declineButtonText
++ _objc_msgSend$decodeBoolForKey:
++ _objc_msgSend$decodeIntegerForKey:
++ _objc_msgSend$defaultManager
++ _objc_msgSend$defaultTeam
++ _objc_msgSend$description
++ _objc_msgSend$devicesController
++ _objc_msgSend$didFailSubmissionWithError:
++ _objc_msgSend$didRequestViewDismissalWithSaved:
++ _objc_msgSend$didRequestViewFullScreen
++ _objc_msgSend$dismissViewControllerAnimated:completion:
++ _objc_msgSend$domain
++ _objc_msgSend$draftingController
++ _objc_msgSend$encodeBool:forKey:
++ _objc_msgSend$encodeInteger:forKey:
++ _objc_msgSend$encodeObject:forKey:
++ _objc_msgSend$enumeratorWithOptions:
++ _objc_msgSend$evaluateJavaScript:completionHandler:
++ _objc_msgSend$extensionPointIdentifierQuery:
++ _objc_msgSend$extensions
++ _objc_msgSend$feedbackDidCompleteWithResponseType:responseID:completedForm:
++ _objc_msgSend$feedbackDidFailToAttachURL:nsError:
++ _objc_msgSend$feedbackDraftViewController:didCompleteWithFeedbackID:
++ _objc_msgSend$feedbackDraftViewController:didCompleteWithResponseType:responseID:
++ _objc_msgSend$feedbackDraftViewController:didFailToAttachURL:error:
++ _objc_msgSend$feedbackDraftViewController:didFailToStartWithError:
++ _objc_msgSend$feedbackDraftViewController:didFailToSubmitFeedback:
++ _objc_msgSend$feedbackDraftViewControllerDidCancel:
++ _objc_msgSend$feedbackDraftViewControllerDidLoadForm:
++ _objc_msgSend$feedbackFrameworkLoadDataWithFormTat:orFormID:completion:
++ _objc_msgSend$fileExistsAtPath:
++ _objc_msgSend$formResponse
++ _objc_msgSend$hasSignedInSystemAccount
++ _objc_msgSend$horizontalSizeClass
++ _objc_msgSend$imageByApplyingTransform:
++ _objc_msgSend$init
++ _objc_msgSend$initWithArray:
++ _objc_msgSend$initWithAttributedString:
++ _objc_msgSend$initWithBundleIdentifier:
++ _objc_msgSend$initWithCGImage:
++ _objc_msgSend$initWithCIImage:
++ _objc_msgSend$initWithCoder:
++ _objc_msgSend$initWithConfiguration:
++ _objc_msgSend$initWithData:
++ _objc_msgSend$initWithDescription:URL:
++ _objc_msgSend$initWithDescription:diagnosticExtensionIdentifier:
++ _objc_msgSend$initWithDomain:code:userInfo:
++ _objc_msgSend$initWithFrame:configuration:
++ _objc_msgSend$initWithNibName:bundle:
++ _objc_msgSend$initWithQueries:delegate:
++ _objc_msgSend$initWithRootViewController:
++ _objc_msgSend$initWithSize:scale:
++ _objc_msgSend$initWithString:
++ _objc_msgSend$initWithString:attributes:
++ _objc_msgSend$initWithURL:resolvingAgainstBaseURL:
++ _objc_msgSend$initWithUnsignedInteger:
++ _objc_msgSend$integerForKey:
++ _objc_msgSend$integerValue
++ _objc_msgSend$interactiveStartupUsingSystemAccount:completion:
++ _objc_msgSend$interfaceWithProtocol:
++ _objc_msgSend$invalidate
++ _objc_msgSend$isAnswered
++ _objc_msgSend$isAppleConnectUser
++ _objc_msgSend$isBeingDismissed
++ _objc_msgSend$isBeingDismissedBySelf
++ _objc_msgSend$isMainThread
++ _objc_msgSend$isPIPLConsent
++ _objc_msgSend$isRequired
++ _objc_msgSend$isSystemAccount
++ _objc_msgSend$isUnauthenticatedUser
++ _objc_msgSend$largeDetent
++ _objc_msgSend$largeTitleIcon
++ _objc_msgSend$leadingAnchor
++ _objc_msgSend$learnMoreURL
++ _objc_msgSend$loadHTMLString:baseURL:
++ _objc_msgSend$loadNewResponseForBugFormStub:forTeam:completion:
++ _objc_msgSend$loadRequest:
++ _objc_msgSend$localizedName
++ _objc_msgSend$localizedStringForDate:relativeToDate:
++ _objc_msgSend$logOutIfNeededAndRun:
++ _objc_msgSend$loginAsUnauthenticatedUserWithCompletion:
++ _objc_msgSend$loginManager
++ _objc_msgSend$loginState
++ _objc_msgSend$loginWithSystemAccountWithCompletion:
++ _objc_msgSend$loginWithUsername:authenticationResults:completion:
++ _objc_msgSend$mainBundle
++ _objc_msgSend$makeContentViewController
++ _objc_msgSend$makeXPCConnectionWithError:
++ _objc_msgSend$nextResponder
++ _objc_msgSend$originalLocalFileURL
++ _objc_msgSend$overrideEnvironment:host:
++ _objc_msgSend$pendingConsents
++ _objc_msgSend$pendingQandA
++ _objc_msgSend$platform
++ _objc_msgSend$predicateForAllStubs
++ _objc_msgSend$preferredFontForTextStyle:
++ _objc_msgSend$prepareImageForDescriptor:
++ _objc_msgSend$presentViewController:animated:completion:
++ _objc_msgSend$presentationController
++ _objc_msgSend$presentedViewController
++ _objc_msgSend$presentingViewController
++ _objc_msgSend$queryItems
++ _objc_msgSend$question
++ _objc_msgSend$questionID
++ _objc_msgSend$recordConsentResponseForConsent:response:completionWithError:
++ _objc_msgSend$remoteObjectProxyWithErrorHandler:
++ _objc_msgSend$removeFromParentViewController
++ _objc_msgSend$removeFromSuperview
++ _objc_msgSend$removeItemAtURL:error:
++ _objc_msgSend$resetContentAndFormItems
++ _objc_msgSend$resume
++ _objc_msgSend$role
++ _objc_msgSend$saveDraftWithIsClosing:completion:
++ _objc_msgSend$scrollView
++ _objc_msgSend$selectedDetentIdentifier
++ _objc_msgSend$serviceName
++ _objc_msgSend$setActivityIndicatorViewStyle:
++ _objc_msgSend$setAllowsAttachmentDragAndDrop:
++ _objc_msgSend$setAlternateImagePreviewEnabled:
++ _objc_msgSend$setAlwaysDeletesDrafts:
++ _objc_msgSend$setAppToken:
++ _objc_msgSend$setAutoGathersDiagnosticExtensions:
++ _objc_msgSend$setBackgroundColor:
++ _objc_msgSend$setBouncesVertically:
++ _objc_msgSend$setCanShowTeamPicker:
++ _objc_msgSend$setCanShowTopicPicker:
++ _objc_msgSend$setCandidateFormStubsPredicate:
++ _objc_msgSend$setClasses:forSelector:argumentIndex:ofReply:
++ _objc_msgSend$setDateFormat:
++ _objc_msgSend$setDateStyle:
++ _objc_msgSend$setDateTimeStyle:
++ _objc_msgSend$setDelegate:
++ _objc_msgSend$setDetents:
++ _objc_msgSend$setDisableAccountSwitching:
++ _objc_msgSend$setExportedInterface:
++ _objc_msgSend$setExportedObject:
++ _objc_msgSend$setExtension:
++ _objc_msgSend$setFeedbackForm:reply:
++ _objc_msgSend$setInterruptionHandler:
++ _objc_msgSend$setInvalidationHandler:
++ _objc_msgSend$setIsAppleConnectUser:
++ _objc_msgSend$setIsUsernameEditable:
++ _objc_msgSend$setLargeTitleIcon:
++ _objc_msgSend$setLargestUndimmedDetentIdentifier:
++ _objc_msgSend$setLocalizedAttachmentLegalText:
++ _objc_msgSend$setLocalizedAttributedLegalString:
++ _objc_msgSend$setModalInPresentation:
++ _objc_msgSend$setModalPresentationStyle:
++ _objc_msgSend$setNavigationDelegate:
++ _objc_msgSend$setObject:forKey:
++ _objc_msgSend$setOnBoardingKitIdentifier:
++ _objc_msgSend$setPendingAttachments:
++ _objc_msgSend$setPendingQandA:
++ _objc_msgSend$setPendingStub:
++ _objc_msgSend$setPrefersGrabberVisible:
++ _objc_msgSend$setPresentingViewController:
++ _objc_msgSend$setReAuthHandler:
++ _objc_msgSend$setReason:
++ _objc_msgSend$setRemoteObjectInterface:
++ _objc_msgSend$setRequestedPlugIns:
++ _objc_msgSend$setSelectedDetentIdentifier:
++ _objc_msgSend$setShouldAllowAppleIDCreation:
++ _objc_msgSend$setShouldShowAttachmentButton:
++ _objc_msgSend$setShouldShowUserSwitcherInForm:
++ _objc_msgSend$setShowInlineUserInfo:
++ _objc_msgSend$setShowUserSwitcherLast:
++ _objc_msgSend$setShowsCompletionPage:
++ _objc_msgSend$setSubmissionStyle:
++ _objc_msgSend$setTimeStyle:
++ _objc_msgSend$setTitle:
++ _objc_msgSend$setTranslatesAutoresizingMaskIntoConstraints:
++ _objc_msgSend$setUnitsStyle:
++ _objc_msgSend$setUseInlineChoices:
++ _objc_msgSend$setUserInteractionEnabled:
++ _objc_msgSend$setUsername:
++ _objc_msgSend$setView:
++ _objc_msgSend$sharedApplication
++ _objc_msgSend$sharedInstance
++ _objc_msgSend$sharedSession
++ _objc_msgSend$sharedUserDefaults
++ _objc_msgSend$sheetPresentationController
++ _objc_msgSend$shouldShowAttachmentButton
++ _objc_msgSend$shouldShowUserSwitcherInForm
++ _objc_msgSend$showInlineUserInfo
++ _objc_msgSend$showUserSwitcherLast
++ _objc_msgSend$sizeWithAttributes:
++ _objc_msgSend$standardUserDefaults
++ _objc_msgSend$startAnimating
++ _objc_msgSend$stringForKey:
++ _objc_msgSend$stringFromDate:
++ _objc_msgSend$stringValue
++ _objc_msgSend$suspend
++ _objc_msgSend$symbolImageName
++ _objc_msgSend$systemBackgroundColor
++ _objc_msgSend$systemFontOfSize:
++ _objc_msgSend$tat
++ _objc_msgSend$text
++ _objc_msgSend$title
++ _objc_msgSend$topAnchor
++ _objc_msgSend$touchesBegan:withEvent:
++ _objc_msgSend$touchesCancelled:withEvent:
++ _objc_msgSend$touchesEnded:withEvent:
++ _objc_msgSend$touchesMoved:withEvent:
++ _objc_msgSend$trailingAnchor
++ _objc_msgSend$traitCollection
++ _objc_msgSend$unsignedIntegerValue
++ _objc_msgSend$userInfo
++ _objc_msgSend$userInterfaceIdiom
++ _objc_msgSend$username
++ _objc_msgSend$value
++ _objc_msgSend$valueForEntitlement:
++ _objc_msgSend$values
++ _objc_msgSend$view
++ _objc_msgSend$visible
++ _objc_msgSend$willMoveToParentViewController:
++ _objc_msgSend$window
++ _objc_retain_x10
++ _swift_bridgeObjectRetain_n
++ _symbolic So17UIAlertControllerC
++ _symbolic _____Sg 12FeedbackCore19AuthenticationErrorO
++ _symbolic _____Sg 15FeedbackService15FBKSInteractionC15StructuredValueO
++ _symbolic _____SgXwz_Xx 8Feedback31DraftingExtensionViewControllerC
++ _symbolic _____Sg_ABt 15FeedbackService14FBKSEvaluationC12FormResponseV
++ _symbolic _____Sg_ABt 15FeedbackService15FBKSInteractionC16AnnotatedContentV
++ _symbolic _____Sg_ABt 15FeedbackService15FBKSInteractionC7ContentO
++ _symbolic _____yAAyAAyAAyAAy_____y_____y_____yAAy_____y_____y_____yAEyAAy__________G___________tGG_AAyAFyAEyAAyAAy__________ySiSgGGAOy_____GG_AJtGGAHG_____y_____AEyAZ______AZtGGAjFyAYyAEy______A2_tG_____GGtGGATGGG______Qo_AOy_____SgGG_____y_____GG_____G_____G_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE11environmentyQrqd__SgRld__C11Observation10ObservableRd__lFQO 8Feedback4CardV AA14GeometryReaderV AA6VStackV AA05TupleE0V AA6HStackV AJ07AppMetaE0V AA25_AllowsHitTestingModifierV AA6SpacerV AJ10SkipButtonV AA4TextV AA022_EnvironmentKeyWritingU0V 12CoreGraphics7CGFloatV AA012_ConditionalD0V AJ9PreviewerV AA7DividerV AJ06ActionX0V AA05EmptyE0V AJ23FBKEvaluationControllerC AA5ColorV AA013_TraitWritingU0V AA18TransitionTraitKeyV AA16_FlexFrameLayoutV AJ013FBKEvaluationeU033_6141CC318CFD22D4662C8620F73FEFB3LLV AA14_TaskModifier2V
++ _symbolic _____yAAy__________y_____GGACy_____SgGG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO AA4FontV
++ _symbolic _____yAAy_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y______Qo______yACyACyACy_____AAy__________GGACyAAy_____AIGAAy_____AIGGGAAy_____AIGG______SgtGGG______y_____y______yyt_____y_____GGQo_Sg_A5______y_A_yyt_____y_____yA0_yAAyAAy__________y_____GGAIGG______Qo_______Qo_GQo_SgtGQo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo______y_____SgGG_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE11environmentyQrqd__SgRld__C11Observation10ObservableRd__lFQO AeAEAFyQrAGRld__CAhIRd__lFQO AeAEAFyQrAGRld__CAhIRd__lFQO AeAEAFyQrAGRld__CAhIRd__lFQO AeAEAFyQrAGRld__CAhIRd__lFQO AeAEAFyQrAGRld__CAhIRd__lFQO AeAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaDRd__lFQO AeAEAjklMQrAP_AQqd__yctAaDRd__lFQO AeAE7toolbarAMQrqd__yXE_tAA07ToolbarD0Rd__lFQO AA6ZStackV AA012_ConditionalD0V AeAE011interactiveM8DisabledyQrSbFQO 8Feedback015BatchOnboardingE0V AA05TupleE0V AY9CardStackV AY0w8LoadMoreE0V AA14_PaddingLayoutV AY0w5EmptyE0V AY0w7LoadingE0V AY0w6StatusE0V AY11DebugWindowV AA0yqD0V AA0qD7BuilderV10buildBlockyQrxAaSRzlFZQO AA0Q4ItemV AA6ButtonV AA5ImageV A19_A20_yQrxAaSRzlFZQO AeAE7popoverAK16attachmentAnchor9arrowEdgeAMQrAP_AA23PopoverAttachmentAnchorOAA4EdgeOSgqd__yctAaDRd__lFQO AeAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO AY14ScoreIndicatorV AA01_D13ShapeModifierV AA9RectangleV AA16PlainButtonStyleV AY11ScoreDetailV AY10DebugSheetV AY12ScoreLevelUpV AY0W10ControllerC AY18DonationControllerC AY15ScoreControllerC AY15StateControllerC AY0X10ControllerC AY15DebugControllerC AA30_EnvironmentKeyWritingModifierV AA13AnyShapeStyleV AA14_TaskModifier2V
++ _symbolic _____ySo14FBKBugFormStubC_____G s6ResultOsRi_zRi0_zrlE 8Feedback13FBKDraftErrorO
++ _symbolic _____y_____yAAyAAyAAy_____y_____y_____yAAy_____y_____y_____yAEyAAy__________G___________tGG_AAyAFyAEyAAyAAy__________ySiSgGGAOy_____GG_AJtGGAHG_____y_____AEyAZ______AZtGGAjFyAYyAEy______A2_tG_____GGtGGATGGG______Qo_AOy_____SgGG_____y_____GG_____G_____G_Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA15ModifiedContentV AcAE11environmentyQrqd__SgRld__C11Observation10ObservableRd__lFQO 8Feedback4CardV AA14GeometryReaderV AA6VStackV AA05TupleC0V AA6HStackV AP07AppMetaC0V AA25_AllowsHitTestingModifierV AA6SpacerV AP10SkipButtonV AA4TextV AA022_EnvironmentKeyWritingZ0V 12CoreGraphics7CGFloatV AA012_ConditionalJ0V AP9PreviewerV AA7DividerV AP12ActionButtonV AA05EmptyC0V AP23FBKEvaluationControllerC AA5ColorV AA013_TraitWritingZ0V AA18TransitionTraitKeyV AA16_FlexFrameLayoutV AP013FBKEvaluationcZ033_6141CC318CFD22D4662C8620F73FEFB3LLV
++ _symbolic _____y_____y_____yABy_____yADy__________y_____GG_____G______tGG_AL_____tGG 7SwiftUI6VStackV AA9TupleViewV AA6ZStackV AA15ModifiedContentV AA6CircleV AA24_ForegroundStyleModifierV AA5ColorV AA12_FrameLayoutV AA4TextV AA6SpacerV
++ _symbolic _____y_____y_____yACy__________ySiSgGGAEy_____GG______tGG 7SwiftUI6HStackV AA9TupleViewV AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV 12CoreGraphics7CGFloatV AA6SpacerV
++ _symbolic _____y_____y_____yACy__________y_____GG_____y_____SgGG___________tGG 7SwiftUI6HStackV AA9TupleViewV AA15ModifiedContentV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA022_EnvironmentKeyWritingK0V AA4FontV AA4TextV AA6SpacerV
++ _symbolic _____y_____y_____y_____GG__________G 7SwiftUI15StrokeShapeViewV AA07RotatedD0V AA08_TrimmedD0V AA6CircleV AA5ColorV AA05EmptyE0V
++ _symbolic _____y_____y_____y_____yAAyAAy__________y_____GG_____y_____SgGG___________tGGG_____G 7SwiftUI15ModifiedContentV AA6VStackV AA6HStackV AA9TupleViewV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA022_EnvironmentKeyWritingL0V AA4FontV AA4TextV AA6SpacerV AA14_PaddingLayoutV
++ _symbolic _____y_____y_____y_____yADy__________y_____GG_____y_____SgGG___________tGGG 7SwiftUI6VStackV AA6HStackV AA9TupleViewV AA15ModifiedContentV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA022_EnvironmentKeyWritingL0V AA4FontV AA4TextV AA6SpacerV
++ _symbolic _____y_____y_____y_____y_____GG__________G_____G 7SwiftUI15ModifiedContentV AA15StrokeShapeViewV AA07RotatedF0V AA08_TrimmedF0V AA6CircleV AA5ColorV AA05EmptyG0V AA12_FrameLayoutV
++ _symbolic _____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y______Qo______yACyACyACy_____AAy__________GGACyAAy_____AIGAAy_____AIGGGAAy_____AIGG______SgtGGG______y_____y______yyt_____y_____GGQo_Sg_A5______y_A_yyt_____y_____yA0_yAAyAAy__________y_____GGAIGG______Qo_______Qo_GQo_SgtGQo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo______y_____SgGG_Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA15ModifiedContentV AcAE11environmentyQrqd__SgRld__C11Observation10ObservableRd__lFQO AcAEALyQrAMRld__CAnORd__lFQO AcAEALyQrAMRld__CAnORd__lFQO AcAEALyQrAMRld__CAnORd__lFQO AcAEALyQrAMRld__CAnORd__lFQO AcAEALyQrAMRld__CAnORd__lFQO AcAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQO AcAEApqrSQrAV_AWqd__yctAaBRd__lFQO AcAE7toolbarASQrqd__yXE_tAA07ToolbarJ0Rd__lFQO AA6ZStackV AA012_ConditionalJ0V AcAE011interactiveR8DisabledyQrSbFQO 8Feedback015BatchOnboardingC0V AA05TupleC0V A3_9CardStackV A3_013BatchLoadMoreC0V AA14_PaddingLayoutV A3_010BatchEmptyC0V A3_012BatchLoadingC0V A3_011BatchStatusC0V A3_11DebugWindowV AA05TuplevJ0V AA0vJ7BuilderV10buildBlockyQrxAaYRzlFZQO AA0V4ItemV AA6ButtonV AA5ImageV A25_A26_yQrxAaYRzlFZQO AcAE7popoverAQ16attachmentAnchor9arrowEdgeASQrAV_AA23PopoverAttachmentAnchorOAA4EdgeOSgqd__yctAaBRd__lFQO AcAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO A3_14ScoreIndicatorV AA01_J13ShapeModifierV AA9RectangleV AA16PlainButtonStyleV A3_11ScoreDetailV A3_10DebugSheetV A3_12ScoreLevelUpV A3_15BatchControllerC A3_18DonationControllerC A3_15ScoreControllerC A3_15StateControllerC A3_20OnboardingControllerC A3_15DebugControllerC AA30_EnvironmentKeyWritingModifierV AA13AnyShapeStyleV
++ _symbolic _____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y______Qo______yACyACyACy_____AAy__________GGACyAAy_____AIGAAy_____AIGGGAAy_____AIGG______SgtGGG______y_____y______yyt_____y_____GGQo_Sg_A5______y_A_yyt_____y_____yA0_yAAyAAy__________y_____GGAIGG______Qo_______Qo_GQo_SgtGQo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo______y_____SgGG_Qo_______Qo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA15ModifiedContentV AcAE11environmentyQrqd__SgRld__C11Observation10ObservableRd__lFQO AcAEAOyQrAPRld__CAqRRd__lFQO AcAEAOyQrAPRld__CAqRRd__lFQO AcAEAOyQrAPRld__CAqRRd__lFQO AcAEAOyQrAPRld__CAqRRd__lFQO AcAEAOyQrAPRld__CAqRRd__lFQO AcAE5sheet11isPresented0D7Dismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQO AcAEAstuVQrAY_AZqd__yctAaBRd__lFQO AcAE7toolbarAVQrqd__yXE_tAA07ToolbarN0Rd__lFQO AA6ZStackV AA012_ConditionalN0V AcAE011interactiveU8DisabledyQrSbFQO 8Feedback015BatchOnboardingC0V AA05TupleC0V A6_9CardStackV A6_013BatchLoadMoreC0V AA14_PaddingLayoutV A6_010BatchEmptyC0V A6_012BatchLoadingC0V A6_011BatchStatusC0V A6_11DebugWindowV AA05TupleyN0V AA0yN7BuilderV10buildBlockyQrxAAA0_RzlFZQO AA0Y4ItemV AA6ButtonV AA5ImageV A28_A29_yQrxAAA0_RzlFZQO AcAE7popoverAT16attachmentAnchor9arrowEdgeAVQrAY_AA23PopoverAttachmentAnchorOAA4EdgeOSgqd__yctAaBRd__lFQO AcAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO A6_14ScoreIndicatorV AA01_N13ShapeModifierV AA9RectangleV AA16PlainButtonStyleV A6_11ScoreDetailV A6_10DebugSheetV A6_12ScoreLevelUpV A6_15BatchControllerC A6_18DonationControllerC A6_15ScoreControllerC A6_15StateControllerC A6_20OnboardingControllerC A6_15DebugControllerC AA30_EnvironmentKeyWritingModifierV AA13AnyShapeStyleV AA10ScenePhaseO
++ block_copy_helper.109
++ block_copy_helper.116
++ block_copy_helper.119
++ block_copy_helper.125
++ block_copy_helper.126
++ block_copy_helper.132
++ block_copy_helper.137
++ block_copy_helper.139
++ block_copy_helper.14
++ block_copy_helper.146
++ block_copy_helper.150
++ block_copy_helper.153
++ block_copy_helper.161
++ block_copy_helper.163
++ block_copy_helper.170
++ block_copy_helper.172
++ block_copy_helper.176
++ block_copy_helper.182
++ block_copy_helper.198
++ block_copy_helper.214
++ block_copy_helper.221
++ block_copy_helper.227
++ block_copy_helper.236
++ block_copy_helper.245
++ block_copy_helper.251
++ block_copy_helper.257
++ block_copy_helper.276
++ block_copy_helper.37
++ block_copy_helper.39
++ block_copy_helper.45
++ block_copy_helper.65
++ block_copy_helper.76
++ block_copy_helper.78
++ block_copy_helper.81
++ block_copy_helper.86
++ block_copy_helper.87
++ block_copy_helper.93
++ block_copy_helper.99
++ block_descriptor.101
++ block_descriptor.111
++ block_descriptor.118
++ block_descriptor.121
++ block_descriptor.127
++ block_descriptor.128
++ block_descriptor.134
++ block_descriptor.139
++ block_descriptor.141
++ block_descriptor.148
++ block_descriptor.152
++ block_descriptor.155
++ block_descriptor.16
++ block_descriptor.163
++ block_descriptor.165
++ block_descriptor.172
++ block_descriptor.174
++ block_descriptor.178
++ block_descriptor.184
++ block_descriptor.200
++ block_descriptor.216
++ block_descriptor.223
++ block_descriptor.229
++ block_descriptor.238
++ block_descriptor.247
++ block_descriptor.253
++ block_descriptor.259
++ block_descriptor.278
++ block_descriptor.39
++ block_descriptor.41
++ block_descriptor.47
++ block_descriptor.67
++ block_descriptor.78
++ block_descriptor.80
++ block_descriptor.83
++ block_descriptor.88
++ block_descriptor.89
++ block_descriptor.95
++ block_destroy_helper.100
++ block_destroy_helper.110
++ block_destroy_helper.117
++ block_destroy_helper.120
++ block_destroy_helper.126
++ block_destroy_helper.127
++ block_destroy_helper.133
++ block_destroy_helper.138
++ block_destroy_helper.140
++ block_destroy_helper.147
++ block_destroy_helper.15
++ block_destroy_helper.151
++ block_destroy_helper.154
++ block_destroy_helper.162
++ block_destroy_helper.164
++ block_destroy_helper.171
++ block_destroy_helper.173
++ block_destroy_helper.177
++ block_destroy_helper.183
++ block_destroy_helper.199
++ block_destroy_helper.215
++ block_destroy_helper.222
++ block_destroy_helper.228
++ block_destroy_helper.237
++ block_destroy_helper.246
++ block_destroy_helper.252
++ block_destroy_helper.258
++ block_destroy_helper.277
++ block_destroy_helper.38
++ block_destroy_helper.40
++ block_destroy_helper.46
++ block_destroy_helper.66
++ block_destroy_helper.77
++ block_destroy_helper.79
++ block_destroy_helper.82
++ block_destroy_helper.87
++ block_destroy_helper.88
++ block_destroy_helper.94
++ get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOQr.4
++ get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE7popover11isPresented16attachmentAnchor9arrowEdge7contentQrAA7BindingVySbG_AA017PopoverAttachmentH0OAA0J0OSgqd__yctAaBRd__lFQOQr.1
++ get_underlying_witness 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOqd__AaBHC.5
++ get_underlying_witness 7SwiftUI4ViewPAAEAcAE7popover11isPresented16attachmentAnchor9arrowEdge7contentQrAA7BindingVySbG_AA017PopoverAttachmentH0OAA0J0OSgqd__yctAaBRd__lFQOqd0__AaBHC.2
++ get_witness_table 7SwiftUI15ModifiedContentVyACyAA6VStackVyAA9TupleViewVyAA6SpacerV_ACyAA0G0PAAE10fontWeightyQrAA4FontV0J0VSgFQOyACyAA4TextVAA30_EnvironmentKeyWritingModifierVyAA0L9AlignmentOGG_Qo_AA14_PaddingLayoutVGAkAE7toolbar7contentQrqd__yXE_tAA07ToolbarD0Rd__lFQOyAA06ScrollG0VyAEyAA012_ConditionalD0VyAEyAGyAY_AItGGAGy8Feedback3Row33_DAC8BD4B02283985EBB63480AE1FAE38LLV_A14_A14_tGGGG_AA0fvD0VyAA0vD7BuilderV10buildBlockyQrxAAA4_RzlFZQOy_AA0V4ItemVyytAA6ButtonVyASGGQo_Sg_A25_yytAIGA29_tGQo_tGGA0_GAA010_FlexFrameS0VGAaJHPA37_AaJHPA36_AaJHPyHC_A0_AA0gP0HPyHCHC_A39_AAA41_HPyHCHC.32
++ get_witness_table 7SwiftUI19_ConditionalContentVyACyAA15NavigationStackVyAA0E4PathV8Feedback019BatchEvaluationViewD0VGAJGAA6VStackVyAA05TupleK0VyAA5ImageV_AA4TextVtGGGAA0K0HPAlaXHPAkaXHPyHC_AjaXHPyHCHC_AvaXHPyHCHC.51
++ get_witness_table 7SwiftUI6HStackVyAA9TupleViewVyAA15ModifiedContentVyAGyAA5ImageVAA24_ForegroundStyleModifierVyAA5ColorVGGAA022_EnvironmentKeyWritingK0VyAA4FontVSgGG_AA6VStackVyAEyACyAEyAA4TextV_AA6SpacerVtGG_AZtGGtGGAA0E0HPyHC.37
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA15ModifiedContentVyAcAE11environmentyQrqd__SgRld__C11Observation10ObservableRd__lFQOyAcAEAOyQrAPRld__CAqRRd__lFQOyAcAEAOyQrAPRld__CAqRRd__lFQOyAcAEAOyQrAPRld__CAqRRd__lFQOyAcAEAOyQrAPRld__CAqRRd__lFQOyAcAEAOyQrAPRld__CAqRRd__lFQOyAcAE5sheet11isPresented0D7Dismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQOyAcAEAstuVQrAY_AZqd__yctAaBRd__lFQOyAcAE7toolbarAVQrqd__yXE_tAA07ToolbarN0Rd__lFQOyAA6ZStackVyAA012_ConditionalN0VyAcAE011interactiveU8DisabledyQrSbFQOy8Feedback015BatchOnboardingC0V_Qo_AA05TupleC0VyA4_yA4_yA4_yA6_9CardStackVANyA6_013BatchLoadMoreC0VAA14_PaddingLayoutVGGA4_yANyA6_010BatchEmptyC0VA17_GANyA6_012BatchLoadingC0VA17_GGGANyA6_011BatchStatusC0VA17_GG_A6_11DebugWindowVSgtGGG_AA05TupleyN0VyAA0yN7BuilderV10buildBlockyQrxAAA0_RzlFZQOy_AA0Y4ItemVyytAA6ButtonVyAA5ImageVGGQo_Sg_A52_A41_A42_yQrxAAA0_RzlFZQOy_A44_yytAcAE7popoverAT16attachmentAnchor9arrowEdgeAVQrAY_AA23PopoverAttachmentAnchorOAA4EdgeOSgqd__yctAaBRd__lFQOyAcAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQOyA46_yANyANyA6_14ScoreIndicatorVAA01_N13ShapeModifierVyAA9RectangleVGGA17_GG_AA16PlainButtonStyleVQo__A6_11ScoreDetailVQo_GQo_SgtGQo__A6_10DebugSheetVQo__A6_12ScoreLevelUpVQo__A6_15BatchControllerCQo__A6_18DonationControllerCQo__A6_15ScoreControllerCQo__A6_15StateControllerCQo__A6_20OnboardingControllerCQo__A6_15DebugControllerCQo_AA30_EnvironmentKeyWritingModifierVyAA13AnyShapeStyleVSgGG_Qo__AA10ScenePhaseOQo_HO.53
++ get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA15ModifiedContentVyAKyAKyAKyAcAE11environmentyQrqd__SgRld__C11Observation10ObservableRd__lFQOy8Feedback4CardVyAA14GeometryReaderVyAKyAA6VStackVyAA05TupleC0VyAA6HStackVyAXyAKyAP07AppMetaC0VAA25_AllowsHitTestingModifierVG_AA6SpacerVAP10SkipButtonVtGG_AKyAZyAXyAKyAKyAA4TextVAA022_EnvironmentKeyWritingZ0VySiSgGGA13_y12CoreGraphics7CGFloatVGG_A5_tGGA2_GAA012_ConditionalJ0VyAP9PreviewerVAXyA28__AA7DividerVA28_tGGA5_AZyA26_yAXyAP12ActionButtonV_A34_tGAA05EmptyC0VGGtGGA20_GGG_AP23FBKEvaluationControllerCQo_A13_yAA5ColorVSgGGAA013_TraitWritingZ0VyAA18TransitionTraitKeyVGGAA16_FlexFrameLayoutVGAP013FBKEvaluationcZ033_6141CC318CFD22D4662C8620F73FEFB3LLVG_Qo_HO.43
++ keypath_set.14Tm
++ objectdestroy.124Tm
++ objectdestroy.212Tm
++ objectdestroy.240Tm
++ objectdestroy.31Tm
++ objectdestroy.42Tm
++ objectdestroy.47Tm
++ objectdestroy.60Tm
++ objectdestroy.63Tm
++ objectdestroy.69Tm
++ objectdestroy.76Tm
+- _PROTOCOLS__TtC8FeedbackP33_EE21497D76FC0771846C2AC1D57947B534FBK_EXQueryObserverDelegateWrapper.63
+- _PROTOCOLS__TtC8FeedbackP33_EE21497D76FC0771846C2AC1D57947B539FBK_EXHostViewControllerDelegateWrapper.52
+- ___swift_destroy_boxed_opaque_existential_1Tm
+- __swift_FORCE_LOAD_$_swiftMLCompute
+- __swift_FORCE_LOAD_$_swiftMLCompute_$_Feedback
+- _associated conformance 8Feedback14AuthenticationC0B5ErrorOSHAASQ
+- _sqrt
+- _symbolic _____ 8Feedback14AuthenticationC0B5ErrorO
+- _symbolic _____yAAyAAyAAyAAy_____y_____y_____yAAy_____y_____y_____yAEyAAy__________G___________tGG_AAyAFyAEyAAyAAy__________ySiSgGGAOy_____GG_AJtGGAHG_____y_____AEyAZ______AZtGGAjFyAYyAEy______A2_tG_____GGtGGATGGG______Qo_AOy_____SgGG_____y_____GG_____G_____G_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE11environmentyQrqd__SgRld__C11Observation10ObservableRd__lFQO 8Feedback4CardV AA14GeometryReaderV AA6VStackV AA05TupleE0V AA6HStackV AJ07AppMetaE0V AA25_AllowsHitTestingModifierV AA6SpacerV AJ10SkipButtonV AA4TextV AA022_EnvironmentKeyWritingU0V 12CoreGraphics7CGFloatV AA012_ConditionalD0V AJ9PreviewerV AA7DividerV AJ06ActionX0V AA05EmptyE0V AJ23FBKEvaluationControllerC AA5ColorV AA013_TraitWritingU0V AA18TransitionTraitKeyV AA16_FlexFrameLayoutV AJ013FBKEvaluationeU033_6141CC318CFD22D4662C8620F73FEFB3LLV AA05_TaskU0V
+- _symbolic _____yAAy_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y______Qo______yACyACyACy_____AAy__________GGACyAAy_____AIGAAy_____AIGGGAAy_____AIGG______SgtGGG______y_____y______yyt_____y_____GGQo_Sg_A5______y_A_yyt_____y_____yA0_yAAyAAy__________y_____GGAIGG______Qo_______Qo_GQo_SgtGQo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo______y_____SgGG_____G 7SwiftUI15ModifiedContentV AA4ViewPAAE11environmentyQrqd__SgRld__C11Observation10ObservableRd__lFQO AeAEAFyQrAGRld__CAhIRd__lFQO AeAEAFyQrAGRld__CAhIRd__lFQO AeAEAFyQrAGRld__CAhIRd__lFQO AeAEAFyQrAGRld__CAhIRd__lFQO AeAEAFyQrAGRld__CAhIRd__lFQO AeAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaDRd__lFQO AeAEAjklMQrAP_AQqd__yctAaDRd__lFQO AeAE7toolbarAMQrqd__yXE_tAA07ToolbarD0Rd__lFQO AA6ZStackV AA012_ConditionalD0V AeAE011interactiveM8DisabledyQrSbFQO 8Feedback015BatchOnboardingE0V AA05TupleE0V AY9CardStackV AY0w8LoadMoreE0V AA14_PaddingLayoutV AY0w5EmptyE0V AY0w7LoadingE0V AY0w6StatusE0V AY11DebugWindowV AA0yqD0V AA0qD7BuilderV10buildBlockyQrxAaSRzlFZQO AA0Q4ItemV AA6ButtonV AA5ImageV A19_A20_yQrxAaSRzlFZQO AeAE7popoverAK16attachmentAnchor9arrowEdgeAMQrAP_AA23PopoverAttachmentAnchorOAA4EdgeOSgqd__yctAaDRd__lFQO AeAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO AY14ScoreIndicatorV AA01_D13ShapeModifierV AA9RectangleV AA16PlainButtonStyleV AY11ScoreDetailV AY10DebugSheetV AY12ScoreLevelUpV AY0W10ControllerC AY18DonationControllerC AY15ScoreControllerC AY15StateControllerC AY0X10ControllerC AY15DebugControllerC AA30_EnvironmentKeyWritingModifierV AA13AnyShapeStyleV AA13_TaskModifierV
+- _symbolic _____ySbGSg 7SwiftUI11AnyLocationC
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI4AxisO3SetV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI4EdgeO3SetV
+- _symbolic _____y_______________G 7SwiftUI15StrokeShapeViewV AA16RoundedRectangleV AA5ColorV AA05EmptyE0V
+- _symbolic _____y_____yAAy_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y______Qo______yACyACyACy_____AAy__________GGACyAAy_____AIGAAy_____AIGGGAAy_____AIGG______SgtGGG______y_____y______yyt_____y_____GGQo_Sg_A5______y_A_yyt_____y_____yA0_yAAyAAy__________y_____GGAIGG______Qo_______Qo_GQo_SgtGQo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo_______Qo______y_____SgGG_____G______Qo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AA15ModifiedContentV AcAE11environmentyQrqd__SgRld__C11Observation10ObservableRd__lFQO AcAEAIyQrAJRld__CAkLRd__lFQO AcAEAIyQrAJRld__CAkLRd__lFQO AcAEAIyQrAJRld__CAkLRd__lFQO AcAEAIyQrAJRld__CAkLRd__lFQO AcAEAIyQrAJRld__CAkLRd__lFQO AcAE5sheet11isPresented0D7Dismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQO AcAEAmnoPQrAS_ATqd__yctAaBRd__lFQO AcAE7toolbarAPQrqd__yXE_tAA07ToolbarI0Rd__lFQO AA6ZStackV AA012_ConditionalI0V AcAE011interactiveP8DisabledyQrSbFQO 8Feedback015BatchOnboardingC0V AA05TupleC0V A0_9CardStackV A0_0z8LoadMoreC0V AA14_PaddingLayoutV A0_0z5EmptyC0V A0_0z7LoadingC0V A0_0z6StatusC0V A0_11DebugWindowV AA05TupletI0V AA0tI7BuilderV10buildBlockyQrxAaVRzlFZQO AA0T4ItemV AA6ButtonV AA5ImageV A22_A23_yQrxAaVRzlFZQO AcAE7popoverAN16attachmentAnchor9arrowEdgeAPQrAS_AA23PopoverAttachmentAnchorOAA4EdgeOSgqd__yctAaBRd__lFQO AcAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO A0_14ScoreIndicatorV AA01_I13ShapeModifierV AA9RectangleV AA16PlainButtonStyleV A0_11ScoreDetailV A0_10DebugSheetV A0_12ScoreLevelUpV A0_0Z10ControllerC A0_18DonationControllerC A0_15ScoreControllerC A0_15StateControllerC A0_20OnboardingControllerC A0_15DebugControllerC AA30_EnvironmentKeyWritingModifierV AA13AnyShapeStyleV AA13_TaskModifierV AA10ScenePhaseO
+- _symbolic _____y_____y_____y_____yAAy_____y_____y__________y_____y______Qo_______ySay_____GAH_____GtGG______Qo______GAPG_Qo__SbQo__Qo_ 7SwiftUI4ViewPAAE16scrollIndicators_4axesQrAA25ScrollIndicatorVisibilityV_AA4AxisO3SetVtFQO AcAE0dE5Flash7triggerQrqd___tSQRd__lFQO AcAE0D17ContentBackgroundyQrAA0I0OFQO AA08ModifiedN0V AcAE9listStyleyQrqd__AA04ListR0Rd__lFQO AA0S0V s5NeverO AA05TupleC0V AcAE0Q12RowSeparator_5edgesQrAP_AA12VerticalEdgeOAJVtFQO 8Feedback16ImageWithPreviewV AA7ForEachV A4_0S9PreviewerV0N0V7SectionV A4_0S7SectionV AA05PlainsR0V AA14_PaddingLayoutV
+- _symbolic _____y_____y_____y_____yABy__________GADG_Qo_G______Qo_ 7SwiftUI4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonE0Rd__lFQO AA0G0V AcAE10fontWeightyQrAA4FontV0I0VSgFQO AA15ModifiedContentV AA4TextV AA14_PaddingLayoutV AA017BorderedProminentgE0V
+- block_copy_helper.100
+- block_copy_helper.101
+- block_copy_helper.108
+- block_copy_helper.111
+- block_copy_helper.121
+- block_copy_helper.128
+- block_copy_helper.135
+- block_copy_helper.142
+- block_copy_helper.149
+- block_copy_helper.155
+- block_copy_helper.168
+- block_copy_helper.171
+- block_copy_helper.174
+- block_copy_helper.213
+- block_copy_helper.220
+- block_copy_helper.226
+- block_copy_helper.235
+- block_copy_helper.244
+- block_copy_helper.250
+- block_copy_helper.256
+- block_copy_helper.274
+- block_copy_helper.34
+- block_copy_helper.43
+- block_copy_helper.73
+- block_copy_helper.77
+- block_copy_helper.79
+- block_copy_helper.83
+- block_copy_helper.88
+- block_copy_helper.91
+- block_copy_helper.95
+- block_copy_helper.98
+- block_descriptor.100
+- block_descriptor.102
+- block_descriptor.103
+- block_descriptor.110
+- block_descriptor.113
+- block_descriptor.123
+- block_descriptor.130
+- block_descriptor.137
+- block_descriptor.144
+- block_descriptor.151
+- block_descriptor.157
+- block_descriptor.170
+- block_descriptor.173
+- block_descriptor.176
+- block_descriptor.215
+- block_descriptor.222
+- block_descriptor.228
+- block_descriptor.237
+- block_descriptor.246
+- block_descriptor.252
+- block_descriptor.258
+- block_descriptor.276
+- block_descriptor.36
+- block_descriptor.45
+- block_descriptor.75
+- block_descriptor.79
+- block_descriptor.81
+- block_descriptor.85
+- block_descriptor.90
+- block_descriptor.93
+- block_descriptor.97
+- block_destroy_helper.101
+- block_destroy_helper.102
+- block_destroy_helper.109
+- block_destroy_helper.112
+- block_destroy_helper.122
+- block_destroy_helper.129
+- block_destroy_helper.136
+- block_destroy_helper.143
+- block_destroy_helper.150
+- block_destroy_helper.156
+- block_destroy_helper.169
+- block_destroy_helper.172
+- block_destroy_helper.175
+- block_destroy_helper.214
+- block_destroy_helper.221
+- block_destroy_helper.227
+- block_destroy_helper.236
+- block_destroy_helper.245
+- block_destroy_helper.251
+- block_destroy_helper.257
+- block_destroy_helper.275
+- block_destroy_helper.35
+- block_destroy_helper.44
+- block_destroy_helper.74
+- block_destroy_helper.78
+- block_destroy_helper.80
+- block_destroy_helper.84
+- block_destroy_helper.89
+- block_destroy_helper.92
+- block_destroy_helper.96
+- block_destroy_helper.99
+- get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE7popover11isPresented16attachmentAnchor9arrowEdge7contentQrAA7BindingVySbG_AA017PopoverAttachmentH0OAA0J0OSgqd__yctAaBRd__lFQOQr.12
+- get_underlying_witness 7SwiftUI4ViewPAAEAcAE7popover11isPresented16attachmentAnchor9arrowEdge7contentQrAA7BindingVySbG_AA017PopoverAttachmentH0OAA0J0OSgqd__yctAaBRd__lFQOqd0__AaBHC.13
+- get_witness_table 7SwiftUI15ModifiedContentVyACyAA6VStackVyAA9TupleViewVyAA6SpacerV_ACyAA0G0PAAE10fontWeightyQrAA4FontV0J0VSgFQOyACyAA4TextVAA30_EnvironmentKeyWritingModifierVyAA0L9AlignmentOGG_Qo_AA14_PaddingLayoutVGAkAE7toolbar7contentQrqd__yXE_tAA07ToolbarD0Rd__lFQOyAA06ScrollG0VyAEyAA012_ConditionalD0VyAEyAGyAY_AItGGAGy8Feedback3Row33_DAC8BD4B02283985EBB63480AE1FAE38LLV_A14_A14_tGGGG_AA0fvD0VyAA0vD7BuilderV10buildBlockyQrxAAA4_RzlFZQOy_AA0V4ItemVyytAA6ButtonVyASGGQo_Sg_A25_yytAIGA29_tGQo_tGGA0_GAA010_FlexFrameS0VGAaJHPA37_AaJHPA36_AaJHPyHC_A0_AA0gP0HPyHCHC_A39_AAA41_HPyHCHC.41
+- get_witness_table 7SwiftUI15ModifiedContentVyACyACyACyACyAA4ViewPAAE11environmentyQrqd__SgRld__C11Observation10ObservableRd__lFQOy8Feedback4CardVyAA14GeometryReaderVyACyAA6VStackVyAA05TupleE0VyAA6HStackVyARyACyAJ07AppMetaE0VAA25_AllowsHitTestingModifierVG_AA6SpacerVAJ10SkipButtonVtGG_ACyATyARyACyACyAA4TextVAA022_EnvironmentKeyWritingU0VySiSgGGA7_y12CoreGraphics7CGFloatVGG_A_tGGAXGAA012_ConditionalD0VyAJ9PreviewerVARyA22__AA7DividerVA22_tGGA_ATyA20_yARyAJ06ActionX0V_A28_tGAA05EmptyE0VGGtGGA14_GGG_AJ23FBKEvaluationControllerCQo_A7_yAA5ColorVSgGGAA013_TraitWritingU0VyAA18TransitionTraitKeyVGGAA16_FlexFrameLayoutVGAJ013FBKEvaluationeU033_6141CC318CFD22D4662C8620F73FEFB3LLVGAA05_TaskU0VGAaDHPA59_AaDHPA55_AaDHPA52_AaDHPA46_AaDHPqd0__AaDHD3_A41_HO_A45_AA0eU0HPyHCHC_A51_AAA63_HPyHCHC_A54_AAA63_HPyHCHC_A58_AAA63_HPyHCHC_A61_AAA63_HPyHCHC.42
+- get_witness_table 7SwiftUI19_ConditionalContentVyACyAA15NavigationStackVyAA0E4PathV8Feedback019BatchEvaluationViewD0VGAJGAA6VStackVyAA05TupleK0VyAA5ImageV_AA4TextVtGGGAA0K0HPAlaXHPAkaXHPyHC_AjaXHPyHCHC_AvaXHPyHCHC.50
+- get_witness_table 7SwiftUI6HStackVyAA9TupleViewVyAA15ModifiedContentVyAGyAA5ImageVAA24_ForegroundStyleModifierVyAA5ColorVGGAA022_EnvironmentKeyWritingK0VyAA4FontVSgGG_AA6VStackVyAEyACyAEyAA4TextV_AA6SpacerVtGG_AZtGGtGGAA0E0HPyHC.46
+- get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAA15ModifiedContentVyAHyAcAE11environmentyQrqd__SgRld__C11Observation10ObservableRd__lFQOyAcAEAIyQrAJRld__CAkLRd__lFQOyAcAEAIyQrAJRld__CAkLRd__lFQOyAcAEAIyQrAJRld__CAkLRd__lFQOyAcAEAIyQrAJRld__CAkLRd__lFQOyAcAEAIyQrAJRld__CAkLRd__lFQOyAcAE5sheet11isPresented0D7Dismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQOyAcAEAmnoPQrAS_ATqd__yctAaBRd__lFQOyAcAE7toolbarAPQrqd__yXE_tAA07ToolbarI0Rd__lFQOyAA6ZStackVyAA012_ConditionalI0VyAcAE011interactiveP8DisabledyQrSbFQOy8Feedback015BatchOnboardingC0V_Qo_AA05TupleC0VyAZyAZyAZyA0_9CardStackVAHyA0_0z8LoadMoreC0VAA14_PaddingLayoutVGGAZyAHyA0_0z5EmptyC0VA11_GAHyA0_0z7LoadingC0VA11_GGGAHyA0_0z6StatusC0VA11_GG_A0_11DebugWindowVSgtGGG_AA05TupletI0VyAA0tI7BuilderV10buildBlockyQrxAaVRzlFZQOy_AA0T4ItemVyytAA6ButtonVyAA5ImageVGGQo_Sg_A46_A35_A36_yQrxAaVRzlFZQOy_A38_yytAcAE7popoverAN16attachmentAnchor9arrowEdgeAPQrAS_AA23PopoverAttachmentAnchorOAA4EdgeOSgqd__yctAaBRd__lFQOyAcAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQOyA40_yAHyAHyA0_14ScoreIndicatorVAA01_I13ShapeModifierVyAA9RectangleVGGA11_GG_AA16PlainButtonStyleVQo__A0_11ScoreDetailVQo_GQo_SgtGQo__A0_10DebugSheetVQo__A0_12ScoreLevelUpVQo__A0_0Z10ControllerCQo__A0_18DonationControllerCQo__A0_15ScoreControllerCQo__A0_15StateControllerCQo__A0_20OnboardingControllerCQo__A0_15DebugControllerCQo_AA30_EnvironmentKeyWritingModifierVyAA13AnyShapeStyleVSgGGAA13_TaskModifierVG_AA10ScenePhaseOQo_HO.52
+- keypath_set.46Tm
+- objectdestroy.211Tm
+- objectdestroy.239Tm
+- objectdestroy.28Tm
+- objectdestroy.44Tm
+- objectdestroy.59Tm
+
+```

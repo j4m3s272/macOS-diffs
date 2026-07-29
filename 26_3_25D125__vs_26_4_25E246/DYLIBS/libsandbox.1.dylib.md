@@ -1,0 +1,407 @@
+## libsandbox.1.dylib
+
+> `/usr/lib/libsandbox.1.dylib`
+
+```diff
+
+-2680.80.20.0.0
+-  __TEXT.__text: 0x30084
+-  __TEXT.__auth_stubs: 0x6c0
+-  __TEXT.__const: 0x1452c
+-  __TEXT.__cstring: 0x15524
++2680.100.174.0.0
++  __TEXT.__text: 0x303a4
++  __TEXT.__auth_stubs: 0x6e0
++  __TEXT.__const: 0x15354
++  __TEXT.__cstring: 0x156fd
+   __TEXT.__oslogstring: 0xed
+-  __TEXT.__unwind_info: 0x890
++  __TEXT.__unwind_info: 0x880
+   __DATA_CONST.__got: 0xf0
+-  __DATA_CONST.__const: 0xcb70
+-  __AUTH_CONST.__auth_got: 0x360
++  __DATA_CONST.__const: 0xce20
++  __AUTH_CONST.__auth_got: 0x370
+   __AUTH_CONST.__auth_ptr: 0x18
+   __AUTH_CONST.__const: 0x27b0
+   __DATA.__crash_info: 0x148
+-  __DATA.__data: 0x9f90
++  __DATA.__data: 0x9fe0
+   __DATA_DIRTY.__bss: 0x38
+   - /usr/lib/libMatch.1.dylib
+   - /usr/lib/libSystem.B.dylib
+-  UUID: 222EE110-B8D5-3EEE-8EA9-AE3EB792CB91
+-  Functions: 703
+-  Symbols:   1676
++  UUID: 371D12AD-6696-38A6-8BD0-AEC5F095D65F
++  Functions: 706
++  Symbols:   1690
+   CStrings:  0
+ 
+Symbols:
++ .compoundliteral.234
++ .compoundliteral.238
++ .compoundliteral.242
++ .compoundliteral.243
++ .compoundliteral.256
++ .compoundliteral.266
++ .compoundliteral.267
++ .compoundliteral.268
++ .compoundliteral.280
++ .compoundliteral.285
++ .compoundliteral.313
++ .compoundliteral.3157
++ .compoundliteral.316
++ .compoundliteral.398
++ .compoundliteral.426
++ .compoundliteral.427
++ .compoundliteral.440
++ .compoundliteral.450
++ .compoundliteral.454
++ .compoundliteral.515
++ .compoundliteral.519
++ .compoundliteral.529
++ .compoundliteral.545
++ .compoundliteral.555
++ .compoundliteral.568
++ .compoundliteral.581
++ .compoundliteral.582
++ .compoundliteral.595
++ .compoundliteral.614
++ .compoundliteral.619
++ .compoundliteral.661
++ .compoundliteral.668
++ .compoundliteral.708
++ .compoundliteral.709
++ .compoundliteral.710
++ .compoundliteral.711
++ .compoundliteral.712
++ .compoundliteral.722
++ .compoundliteral.735
++ .compoundliteral.739
++ .compoundliteral.743
++ .compoundliteral.771
++ .compoundliteral.775
++ .compoundliteral.782
++ .compoundliteral.804
++ .compoundliteral.808
++ .compoundliteral.812
++ .compoundliteral.822
++ .compoundliteral.824
++ .compoundliteral.827
++ .compoundliteral.859
++ .compoundliteral.863
++ .compoundliteral.869
++ .compoundliteral.880
++ .compoundliteral.887
++ .compoundliteral.888
++ .compoundliteral.890
++ .compoundliteral.891
++ .compoundliteral.892
++ .compoundliteral.894
++ .compoundliteral.895
++ .compoundliteral.896
++ .compoundliteral.897
++ .compoundliteral.898
++ .compoundliteral.899
++ _OUTLINED_FUNCTION_0
++ __block_descriptor_tmp.10.3548
++ __block_descriptor_tmp.10.3840
++ __block_descriptor_tmp.11.2681
++ __block_descriptor_tmp.11.3945
++ __block_descriptor_tmp.115
++ __block_descriptor_tmp.12.315
++ __block_descriptor_tmp.12.3307
++ __block_descriptor_tmp.12.483
++ __block_descriptor_tmp.12.539
++ __block_descriptor_tmp.13.205
++ __block_descriptor_tmp.13.316
++ __block_descriptor_tmp.136
++ __block_descriptor_tmp.14.317
++ __block_descriptor_tmp.14.541
++ __block_descriptor_tmp.143
++ __block_descriptor_tmp.15.3544
++ __block_descriptor_tmp.16.164
++ __block_descriptor_tmp.16.2696
++ __block_descriptor_tmp.161
++ __block_descriptor_tmp.166
++ __block_descriptor_tmp.17.206
++ __block_descriptor_tmp.172
++ __block_descriptor_tmp.18.3929
++ __block_descriptor_tmp.184
++ __block_descriptor_tmp.198
++ __block_descriptor_tmp.20.2697
++ __block_descriptor_tmp.20.3312
++ __block_descriptor_tmp.20.3928
++ __block_descriptor_tmp.21.3937
++ __block_descriptor_tmp.218
++ __block_descriptor_tmp.22.3846
++ __block_descriptor_tmp.222
++ __block_descriptor_tmp.23.3788
++ __block_descriptor_tmp.236
++ __block_descriptor_tmp.24.218
++ __block_descriptor_tmp.249
++ __block_descriptor_tmp.25.3605
++ __block_descriptor_tmp.2535
++ __block_descriptor_tmp.257
++ __block_descriptor_tmp.26.3938
++ __block_descriptor_tmp.260
++ __block_descriptor_tmp.262
++ __block_descriptor_tmp.2653
++ __block_descriptor_tmp.270
++ __block_descriptor_tmp.2713
++ __block_descriptor_tmp.2748
++ __block_descriptor_tmp.276
++ __block_descriptor_tmp.278
++ __block_descriptor_tmp.28.3931
++ __block_descriptor_tmp.286
++ __block_descriptor_tmp.290
++ __block_descriptor_tmp.2912
++ __block_descriptor_tmp.3.3533
++ __block_descriptor_tmp.30.3606
++ __block_descriptor_tmp.308
++ __block_descriptor_tmp.33.3610
++ __block_descriptor_tmp.3391
++ __block_descriptor_tmp.34
++ __block_descriptor_tmp.34.3611
++ __block_descriptor_tmp.3433
++ __block_descriptor_tmp.3538
++ __block_descriptor_tmp.36.215
++ __block_descriptor_tmp.3604
++ __block_descriptor_tmp.38.297
++ __block_descriptor_tmp.3838
++ __block_descriptor_tmp.3880
++ __block_descriptor_tmp.39.2661
++ __block_descriptor_tmp.3948
++ __block_descriptor_tmp.4.423
++ __block_descriptor_tmp.4.474
++ __block_descriptor_tmp.4.546
++ __block_descriptor_tmp.41.326
++ __block_descriptor_tmp.41.3619
++ __block_descriptor_tmp.413
++ __block_descriptor_tmp.42.2660
++ __block_descriptor_tmp.43.353
++ __block_descriptor_tmp.43.3621
++ __block_descriptor_tmp.47
++ __block_descriptor_tmp.481
++ __block_descriptor_tmp.496
++ __block_descriptor_tmp.5.306
++ __block_descriptor_tmp.5.3564
++ __block_descriptor_tmp.5.475
++ __block_descriptor_tmp.53
++ __block_descriptor_tmp.532
++ __block_descriptor_tmp.56
++ __block_descriptor_tmp.59
++ __block_descriptor_tmp.6.301
++ __block_descriptor_tmp.6.3316
++ __block_descriptor_tmp.6.3439
++ __block_descriptor_tmp.6.3549
++ __block_descriptor_tmp.6.424
++ __block_descriptor_tmp.6.476
++ __block_descriptor_tmp.62.131
++ __block_descriptor_tmp.62.3631
++ __block_descriptor_tmp.65
++ __block_descriptor_tmp.68
++ __block_descriptor_tmp.7.3930
++ __block_descriptor_tmp.71
++ __block_descriptor_tmp.74
++ __block_descriptor_tmp.77
++ __block_descriptor_tmp.79.3641
++ __block_descriptor_tmp.8.221
++ __block_descriptor_tmp.8.3305
++ __block_descriptor_tmp.81.3697
++ __block_descriptor_tmp.82.142
++ __block_descriptor_tmp.82.3643
++ __block_descriptor_tmp.84.143
++ __block_descriptor_tmp.9.3569
++ __block_descriptor_tmp.9.491
++ __block_literal_global.2533
++ __block_literal_global.305
++ __block_literal_global.3304
++ __block_literal_global.3664
++ __block_literal_global.55
++ __block_literal_global.8.295
++ __define_action_block_invoke.137
++ __define_filter
++ _os_variant_is_basesystem
++ _root_translation_scm
++ _sysctlbyname
++ assert_is_mutable.373
++ compute_hash.281
+- .compoundliteral.228
+- .compoundliteral.229.3147
+- .compoundliteral.233
+- .compoundliteral.237
+- .compoundliteral.241
+- .compoundliteral.245
+- .compoundliteral.246
+- .compoundliteral.259
+- .compoundliteral.271
+- .compoundliteral.272
+- .compoundliteral.273
+- .compoundliteral.286
+- .compoundliteral.291
+- .compoundliteral.3146
+- .compoundliteral.319
+- .compoundliteral.322
+- .compoundliteral.407
+- .compoundliteral.435
+- .compoundliteral.436
+- .compoundliteral.449
+- .compoundliteral.459
+- .compoundliteral.463
+- .compoundliteral.524
+- .compoundliteral.528
+- .compoundliteral.538
+- .compoundliteral.554
+- .compoundliteral.564
+- .compoundliteral.577
+- .compoundliteral.590
+- .compoundliteral.591
+- .compoundliteral.604
+- .compoundliteral.623
+- .compoundliteral.628
+- .compoundliteral.670
+- .compoundliteral.677
+- .compoundliteral.717
+- .compoundliteral.718
+- .compoundliteral.719
+- .compoundliteral.720
+- .compoundliteral.721
+- .compoundliteral.731
+- .compoundliteral.744
+- .compoundliteral.748
+- .compoundliteral.752
+- .compoundliteral.780
+- .compoundliteral.784
+- .compoundliteral.791
+- .compoundliteral.813
+- .compoundliteral.817
+- .compoundliteral.821
+- .compoundliteral.831
+- .compoundliteral.833
+- .compoundliteral.836
+- .compoundliteral.867
+- .compoundliteral.872
+- .compoundliteral.882
+- __block_descriptor_tmp.10.3537
+- __block_descriptor_tmp.10.3824
+- __block_descriptor_tmp.11.2673
+- __block_descriptor_tmp.11.3931
+- __block_descriptor_tmp.114
+- __block_descriptor_tmp.12.316
+- __block_descriptor_tmp.12.3296
+- __block_descriptor_tmp.12.484
+- __block_descriptor_tmp.12.540
+- __block_descriptor_tmp.13.204
+- __block_descriptor_tmp.13.317
+- __block_descriptor_tmp.135
+- __block_descriptor_tmp.14.318
+- __block_descriptor_tmp.14.542
+- __block_descriptor_tmp.141
+- __block_descriptor_tmp.15.3533
+- __block_descriptor_tmp.16.163
+- __block_descriptor_tmp.16.2688
+- __block_descriptor_tmp.160
+- __block_descriptor_tmp.164
+- __block_descriptor_tmp.17.205
+- __block_descriptor_tmp.171
+- __block_descriptor_tmp.18.3913
+- __block_descriptor_tmp.183
+- __block_descriptor_tmp.197
+- __block_descriptor_tmp.20.2689
+- __block_descriptor_tmp.20.3301
+- __block_descriptor_tmp.20.3912
+- __block_descriptor_tmp.21.3923
+- __block_descriptor_tmp.217
+- __block_descriptor_tmp.22
+- __block_descriptor_tmp.22.3772
+- __block_descriptor_tmp.22.3830
+- __block_descriptor_tmp.221
+- __block_descriptor_tmp.235
+- __block_descriptor_tmp.24.3593
+- __block_descriptor_tmp.247
+- __block_descriptor_tmp.2527
+- __block_descriptor_tmp.256
+- __block_descriptor_tmp.259
+- __block_descriptor_tmp.26.3924
+- __block_descriptor_tmp.261
+- __block_descriptor_tmp.2645
+- __block_descriptor_tmp.269
+- __block_descriptor_tmp.2705
+- __block_descriptor_tmp.2740
+- __block_descriptor_tmp.275
+- __block_descriptor_tmp.277
+- __block_descriptor_tmp.28.3915
+- __block_descriptor_tmp.285
+- __block_descriptor_tmp.289
+- __block_descriptor_tmp.29.3919
+- __block_descriptor_tmp.2904
+- __block_descriptor_tmp.3.3522
+- __block_descriptor_tmp.309
+- __block_descriptor_tmp.32.3916
+- __block_descriptor_tmp.33.3597
+- __block_descriptor_tmp.3381
+- __block_descriptor_tmp.34.303
+- __block_descriptor_tmp.3421
+- __block_descriptor_tmp.3527
+- __block_descriptor_tmp.3592
+- __block_descriptor_tmp.36
+- __block_descriptor_tmp.38.295
+- __block_descriptor_tmp.3822
+- __block_descriptor_tmp.3864
+- __block_descriptor_tmp.39.2653
+- __block_descriptor_tmp.3934
+- __block_descriptor_tmp.4.424
+- __block_descriptor_tmp.4.475
+- __block_descriptor_tmp.4.547
+- __block_descriptor_tmp.40.3605
+- __block_descriptor_tmp.41.327
+- __block_descriptor_tmp.414
+- __block_descriptor_tmp.42.2652
+- __block_descriptor_tmp.42.3607
+- __block_descriptor_tmp.43.354
+- __block_descriptor_tmp.44
+- __block_descriptor_tmp.482
+- __block_descriptor_tmp.497
+- __block_descriptor_tmp.5.307
+- __block_descriptor_tmp.5.3553
+- __block_descriptor_tmp.5.476
+- __block_descriptor_tmp.51
+- __block_descriptor_tmp.533
+- __block_descriptor_tmp.54
+- __block_descriptor_tmp.57
+- __block_descriptor_tmp.6.299
+- __block_descriptor_tmp.6.3305
+- __block_descriptor_tmp.6.3427
+- __block_descriptor_tmp.6.3538
+- __block_descriptor_tmp.6.425
+- __block_descriptor_tmp.6.477
+- __block_descriptor_tmp.60
+- __block_descriptor_tmp.62.130
+- __block_descriptor_tmp.63
+- __block_descriptor_tmp.66
+- __block_descriptor_tmp.69
+- __block_descriptor_tmp.7.3914
+- __block_descriptor_tmp.73
+- __block_descriptor_tmp.76.3625
+- __block_descriptor_tmp.78
+- __block_descriptor_tmp.8.218
+- __block_descriptor_tmp.8.3294
+- __block_descriptor_tmp.80.3682
+- __block_descriptor_tmp.81.3628
+- __block_descriptor_tmp.82.141
+- __block_descriptor_tmp.84.142
+- __block_descriptor_tmp.9.3558
+- __block_descriptor_tmp.9.492
+- __block_literal_global.2525
+- __block_literal_global.306
+- __block_literal_global.3293
+- __block_literal_global.3649
+- __block_literal_global.53
+- __block_literal_global.8.292
+- __define_action_block_invoke.136
+- assert_is_mutable.374
+- compute_hash.278
+
+```

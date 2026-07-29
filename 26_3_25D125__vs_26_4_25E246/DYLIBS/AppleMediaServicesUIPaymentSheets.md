@@ -1,0 +1,267 @@
+## AppleMediaServicesUIPaymentSheets
+
+> `/System/Library/PrivateFrameworks/AppleMediaServicesUIPaymentSheets.framework/Versions/A/AppleMediaServicesUIPaymentSheets`
+
+```diff
+
+-7.3.5.0.0
+-  __TEXT.__text: 0x22344
+-  __TEXT.__auth_stubs: 0x1560
++7.4.25.1.3
++  __TEXT.__text: 0x24c18
++  __TEXT.__auth_stubs: 0x1660
+   __TEXT.__objc_methlist: 0x1f4
+-  __TEXT.__const: 0x2724
+-  __TEXT.__cstring: 0xc16
+-  __TEXT.__constg_swiftt: 0xca8
+-  __TEXT.__swift5_typeref: 0x321c
+-  __TEXT.__swift5_reflstr: 0x70d
+-  __TEXT.__swift5_fieldmd: 0x9d0
+-  __TEXT.__swift5_assocty: 0x330
++  __TEXT.__const: 0x2934
++  __TEXT.__constg_swiftt: 0xdbc
++  __TEXT.__swift5_typeref: 0x3184
++  __TEXT.__swift5_reflstr: 0x79d
++  __TEXT.__swift5_fieldmd: 0xa3c
++  __TEXT.__swift5_assocty: 0x348
+   __TEXT.__swift5_builtin: 0x3c
+-  __TEXT.__swift5_proto: 0x110
+-  __TEXT.__swift5_types: 0xd4
+-  __TEXT.__swift5_capture: 0x3b8
++  __TEXT.__swift5_proto: 0x114
++  __TEXT.__swift5_types: 0xe0
++  __TEXT.__cstring: 0x820
++  __TEXT.__swift5_capture: 0x3ec
++  __TEXT.__swift_as_entry: 0x28
++  __TEXT.__swift_as_ret: 0x24
+   __TEXT.__swift5_protos: 0xc
+-  __TEXT.__swift_as_entry: 0x14
+-  __TEXT.__swift_as_ret: 0xc
+-  __TEXT.__unwind_info: 0xa40
+-  __TEXT.__eh_frame: 0x45c
+-  __TEXT.__objc_classname: 0x26
+-  __TEXT.__objc_methname: 0x6a1
+-  __TEXT.__objc_methtype: 0xd5
+-  __DATA_CONST.__got: 0x4d8
+-  __DATA_CONST.__const: 0x180
+-  __DATA_CONST.__objc_classlist: 0x48
++  __TEXT.__unwind_info: 0xb08
++  __TEXT.__eh_frame: 0x7a4
++  __TEXT.__objc_classname: 0x301
++  __TEXT.__objc_methname: 0x831
++  __TEXT.__objc_methtype: 0x207
++  __TEXT.__objc_stubs: 0x660
++  __DATA_CONST.__got: 0x510
++  __DATA_CONST.__const: 0x150
++  __DATA_CONST.__objc_classlist: 0x50
+   __DATA_CONST.__objc_protolist: 0x20
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x280
+   __DATA_CONST.__objc_protorefs: 0x10
+-  __AUTH_CONST.__auth_got: 0xab0
+-  __AUTH_CONST.__auth_ptr: 0x5d0
+-  __AUTH_CONST.__const: 0x1fa0
+-  __AUTH_CONST.__objc_const: 0x6e0
+-  __AUTH.__objc_data: 0x128
+-  __AUTH.__data: 0x4b0
+-  __DATA.__data: 0xad0
+-  __DATA.__bss: 0x17d8
+-  __DATA.__common: 0x30
++  __AUTH_CONST.__auth_got: 0xb38
++  __AUTH_CONST.__auth_ptr: 0x5e0
++  __AUTH_CONST.__const: 0x1ff0
++  __AUTH_CONST.__objc_const: 0x710
++  __AUTH.__objc_data: 0x178
++  __AUTH.__data: 0x660
++  __DATA.__data: 0xb68
++  __DATA.__bss: 0x1878
++  __DATA.__common: 0x38
+   __DATA_DIRTY.__objc_data: 0x2b0
+-  __DATA_DIRTY.__data: 0x2f8
++  __DATA_DIRTY.__data: 0x2e8
+   __DATA_DIRTY.__bss: 0x900
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/swift/libswiftAccelerate.dylib
+-  - /usr/lib/swift/libswiftCompression.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreAudio.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+   - /usr/lib/swift/libswiftCoreImage.dylib
+-  - /usr/lib/swift/libswiftCoreLocation.dylib
+   - /usr/lib/swift/libswiftDispatch.dylib
+   - /usr/lib/swift/libswiftIOKit.dylib
+-  - /usr/lib/swift/libswiftIntents.dylib
+   - /usr/lib/swift/libswiftMetal.dylib
+   - /usr/lib/swift/libswiftOSLog.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 9AD4991D-934C-3C14-AF11-1217AAAF76B5
+-  Functions: 1170
+-  Symbols:   828
++  UUID: C95A609F-3175-38A5-BF81-837B18B9D1AD
++  Functions: 1276
++  Symbols:   978
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_40
++ _OUTLINED_FUNCTION_41
++ _OUTLINED_FUNCTION_42
++ _OUTLINED_FUNCTION_43
++ _OUTLINED_FUNCTION_44
++ _OUTLINED_FUNCTION_45
++ _OUTLINED_FUNCTION_46
++ _OUTLINED_FUNCTION_47
++ _OUTLINED_FUNCTION_48
++ __DATA__TtC33AppleMediaServicesUIPaymentSheets24AppleLogoHeaderViewModel
++ __IVARS__TtC33AppleMediaServicesUIPaymentSheets24AppleLogoHeaderViewModel
++ __METACLASS_DATA__TtC33AppleMediaServicesUIPaymentSheets24AppleLogoHeaderViewModel
++ ___swift_allocate_boxed_opaque_existential_0Tm
++ ___swift_memcpy11_8
++ _associated conformance 33AppleMediaServicesUIPaymentSheets0A19LogoHeaderViewModelC7Combine16ObservableObjectAA0L19WillChangePublisherAdEP_AD0O0
++ _objc_msgSend$CGImageForProposedRect:context:hints:
++ _objc_msgSend$URLForResource:withExtension:
++ _objc_msgSend$__swift_objectForKeyedSubscript:
++ _objc_msgSend$accessibilityIdentifier
++ _objc_msgSend$addSubview:positioned:relativeTo:
++ _objc_msgSend$attributedSubstringFromRange:
++ _objc_msgSend$attributesAtIndex:effectiveRange:
++ _objc_msgSend$boolValue
++ _objc_msgSend$bundleForClass:
++ _objc_msgSend$bundlePath
++ _objc_msgSend$currentContext
++ _objc_msgSend$defaultManager
++ _objc_msgSend$drawBackground
++ _objc_msgSend$drawBottomDivider
++ _objc_msgSend$drawInRect:fromRect:operation:fraction:
++ _objc_msgSend$enumerateAttributesInRange:options:usingBlock:
++ _objc_msgSend$expandableInfo
++ _objc_msgSend$fetchListenerEndpointWithReply:
++ _objc_msgSend$fileExistsAtPath:
++ _objc_msgSend$image
++ _objc_msgSend$imageForResource:
++ _objc_msgSend$imageWithSize:flipped:drawingHandler:
++ _objc_msgSend$init
++ _objc_msgSend$initWithCoder:
++ _objc_msgSend$initWithData:
++ _objc_msgSend$initWithNibName:bundle:
++ _objc_msgSend$initWithPath:
++ _objc_msgSend$label
++ _objc_msgSend$languageTagBagValue
++ _objc_msgSend$length
++ _objc_msgSend$localizedNavigationTitle
++ _objc_msgSend$padding
++ _objc_msgSend$paymentContentItems
++ _objc_msgSend$pointSize
++ _objc_msgSend$preferredFontForTextStyle:options:
++ _objc_msgSend$removeFromSuperview
++ _objc_msgSend$requestViewController:connectionHandler:
++ _objc_msgSend$salableInfo
++ _objc_msgSend$secondaryContentItems
++ _objc_msgSend$secondarySalableInfo
++ _objc_msgSend$secondarySystemFillColor
++ _objc_msgSend$serviceViewControllerProxyWithErrorHandler:
++ _objc_msgSend$setImageInterpolation:
++ _objc_msgSend$setServiceBundleIdentifier:
++ _objc_msgSend$setServiceViewControllerClassName:
++ _objc_msgSend$setTranslatesAutoresizingMaskIntoConstraints:
++ _objc_msgSend$size
++ _objc_msgSend$string
++ _objc_msgSend$substringWithRange:
++ _objc_msgSend$systemGrayColor
++ _objc_msgSend$view
++ _swift_bridgeObjectRetain_n
++ _symbolic Sny_____G 10Foundation16AttributedStringV5IndexV
++ _symbolic Sny_____GSg 10Foundation16AttributedStringV5IndexV
++ _symbolic _____ 33AppleMediaServicesUIPaymentSheets0A19LogoHeaderViewModelC
++ _symbolic _____ 33AppleMediaServicesUIPaymentSheets0A19LogoHeaderViewModelC5StateO
++ _symbolic _____ 33AppleMediaServicesUIPaymentSheets18JetpackAssetLoaderV
++ _symbolic _____ 7SwiftUI5ImageV
++ _symbolic _____Sg 10Foundation6LocaleV
++ _symbolic _____yAAy__________G_____G 7SwiftUI15ModifiedContentV 33AppleMediaServicesUIPaymentSheets15SalableIconViewV AA14_PaddingLayoutV AA010_FlexFrameN0V
++ _symbolic _____yAAy__________G_____ySSGG 7SwiftUI15ModifiedContentV AA5ImageV AA31AccessibilityAttachmentModifierV AA19_TaskValueModifier2V
++ _symbolic _____ySSG 7SwiftUI19_TaskValueModifier2V
++ _symbolic _____y_____G 7Combine9PublishedV 33AppleMediaServicesUIPaymentSheets0C19LogoHeaderViewModelC5StateO
++ _symbolic _____y_____G 7SwiftUI14ObservedObjectV 33AppleMediaServicesUIPaymentSheets0E19LogoHeaderViewModelC
++ _symbolic _____y_____G 7SwiftUI6VStackV AA9EmptyViewV
++ _symbolic _____y______SSQo_ 7SwiftUI4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA4TextV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 33AppleMediaServicesUIPaymentSheets15SalableIconViewV AA14_PaddingLayoutV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA5ImageV AA16_FlexFrameLayoutV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA5ImageV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y__________ySSGG 7SwiftUI15ModifiedContentV AA4TextV AA19_TaskValueModifier2V
++ _symbolic _____y_____y_____G_Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA6HStackV AA4TextV
++ _symbolic _____y_____y_____G_Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA6VStackV AA05EmptyC0V
++ _symbolic _____y_____y_____G_____G 7SwiftUI15ModifiedContentV AA6VStackV AA9EmptyViewV AA14_TaskModifier2V
++ _symbolic _____y_____y__________G_SSQo_ 7SwiftUI4ViewPAAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQO AA15ModifiedContentV AA5ImageV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____y_____G_Qo______yAC_SSQo_G 7SwiftUI19_ConditionalContentV AA4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA6HStackV AA4TextV AeAEAF2idAghiJ_Qrqd___AKScPSSSiyyYaYAcntSQRd__lFQO
++ _symbolic _____y_____y_____y_____G_Qo______yAC_SSQo__G 7SwiftUI19_ConditionalContentV7StorageO AA4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA6HStackV AA4TextV AgAEAH2idAijkL_Qrqd___AMScPSSSiyyYaYAcntSQRd__lFQO
++ _symbolic _____y_____y_____y_____G_Qo______y_____y__________G_SSQo_G 7SwiftUI19_ConditionalContentV AA4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA6VStackV AA05EmptyE0V AeAEAF2idAghiJ_Qrqd___AKScPSSSiyyYaYAcntSQRd__lFQO AA08ModifiedD0V AA5ImageV AA31AccessibilityAttachmentModifierV
++ _symbolic _____y_____y_____y_____G_Qo______y_____y__________G_SSQo__G 7SwiftUI19_ConditionalContentV7StorageO AA4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA6VStackV AA05EmptyF0V AgAEAH2idAijkL_Qrqd___AMScPSSSiyyYaYAcntSQRd__lFQO AA08ModifiedD0V AA5ImageV AA31AccessibilityAttachmentModifierV
++ _symbolic qd0__
++ _type_layout_string 33AppleMediaServicesUIPaymentSheets0A19LogoHeaderViewModelC5StateO
++ block_copy_helper.43
++ block_copy_helper.53
++ block_copy_helper.76
++ block_descriptor.45
++ block_descriptor.55
++ block_descriptor.78
++ block_destroy_helper.44
++ block_destroy_helper.54
++ block_destroy_helper.77
++ get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQOQr.3
++ get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOQr.1
++ get_underlying_witness 7SwiftUI4ViewPAAEAcAE4task2id4name8priority4file4line_Qrqd___SSSgScPSSSiyyYaYAcntSQRd__lFQOqd0__AaBHC.4
++ get_underlying_witness 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOqd__AaBHC.2
++ get_witness_table 7SwiftUI15ModifiedContentVyAA6VStackVyAA7ForEachVySaySi6offset_So010AMSPaymentD4ItemC7elementtGSiAA9TupleViewVyACyAA7DividerVAA14_PaddingLayoutVGSg_ACy33AppleMediaServicesUIPaymentSheets08FlexListjM0VARGtGGGARGAA0M0HPA_AAA1_HPyHC_ArA0M8ModifierHPyHCHC.11
++ get_witness_table 7SwiftUI19_ConditionalContentVyAA4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA6HStackVyAA4TextVG_Qo_AeAEAF2idAghiJ_Qrqd___AKScPSSSiyyYaYAcntSQRd__lFQOyAO_SSQo_GAaDHPqd__AaDHD2_AQHO_qd0__AaDHD3_ASHOHC.58
++ get_witness_table 7SwiftUI19_ConditionalContentVyAA4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA6VStackVyAA05EmptyE0VG_Qo_AeAEAF2idAghiJ_Qrqd___AKScPSSSiyyYaYAcntSQRd__lFQOyAA08ModifiedD0VyAA5ImageVAA31AccessibilityAttachmentModifierVG_SSQo_GAaDHPqd__AaDHD2_AQHO_qd0__AaDHD3_AZHOHC.31
++ get_witness_table 7SwiftUI6HStackVyAA9TupleViewVy33AppleMediaServicesUIPaymentSheets011LeadingItemE0VSg_AA15ModifiedContentVyAA6VStackVyAA7ForEachVySayAF08FlexListL0VG10Foundation4UUIDVAA012_ConditionalN0VyAA0E0PAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaXRd__lFQOyAyAE0Z10TapGesture5count7performQrSi_yyctFQOyAEyAKyAA6SpacerVAA12_FrameLayoutVGSg_AKyACyAEyA10_Sg_AKyAyAE10fontWeightyQrAA4FontV6WeightVSgFQOyAKyAKyAKyAKyAKyAKyAKyAKyAA4TextVAA30_EnvironmentKeyWritingModifierVyAA5ImageV5ScaleOGGAA31AccessibilityAttachmentModifierVGAA01_R11FrameLayoutVGA36_GA25_yAA13TextAlignmentOGGA25_yA18_SgGGAA19_BackgroundModifierVyAA5ColorVGGA25_yA49_SgGG_Qo_AA16_FixedSizeLayoutVGAWyA10_AWyAKyAKyA27_AA18_AspectRatioLayoutVGA12_GA61_GGSgA27_SgtGGAA16_OverlayModifierVyAKyA27_A36_GSgGGA14_tG_Qo__0fghB0031AMSUIPaymentSheetExpandableInfoE0VQo_A75_GGGAA14_PaddingLayoutVGtGGAaXHPyHC.79
++ get_witness_table 7SwiftUI7AnyViewVAA0D0HPyHC.45
++ objectdestroy.47Tm
+- ___swift_allocate_boxed_opaque_existential_1Tm
+- ___swift_memcpy10_8
+- ___swift_memcpy64_8
+- __swift_FORCE_LOAD_$_swiftCompression
+- __swift_FORCE_LOAD_$_swiftCompression_$_AppleMediaServicesUIPaymentSheets
+- __swift_FORCE_LOAD_$_swiftCoreLocation
+- __swift_FORCE_LOAD_$_swiftCoreLocation_$_AppleMediaServicesUIPaymentSheets
+- __swift_FORCE_LOAD_$_swiftIntents
+- __swift_FORCE_LOAD_$_swiftIntents_$_AppleMediaServicesUIPaymentSheets
+- _swift_initStackObject
+- _symbolic _____yAAyAAy__________G_____G_____G 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA010_FlexFrameH0V AA31AccessibilityAttachmentModifierV
+- _symbolic _____yAAyAAy__________G_____G_____GSg 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA010_FlexFrameH0V AA31AccessibilityAttachmentModifierV
+- _symbolic _____yAAy__________G_____G 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA010_FlexFrameH0V
+- _symbolic _____ySSG 7SwiftUI18_TaskValueModifierV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI4EdgeO3SetV
+- _symbolic _____y_____Sg_Qo_ 7SwiftUI4ViewP13PaymentUIBaseE21paymentItemBackgroundQryFQO 33AppleMediaServicesUIPaymentSheets010CardOnFileC0V
+- _symbolic _____y__________ySSGG 7SwiftUI15ModifiedContentV AA4TextV AA18_TaskValueModifierV
+- _symbolic _____y__________ySSGGSg 7SwiftUI15ModifiedContentV AA4TextV AA18_TaskValueModifierV
+- _symbolic _____y_____yAAyAAyAAyAAyAAyAAyAAy__________y_____GG_____G_____GAIGACy_____GGACy_____SgGG_____y_____GGACyATSgGG_Qo_ 7SwiftUI4ViewPAAE10fontWeightyQrAA4FontV0E0VSgFQO AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA5ImageV5ScaleO AA023AccessibilityAttachmentM0V AA16_FlexFrameLayoutV AA0I9AlignmentO AF AA011_BackgroundM0V AA5ColorV
+- _symbolic _____y_____ySay_____G__________y_____y_____y_____y_____y__________GSg_AHy_____yAGyAISg_AHy_____yAHyAHyAHyAHyAHyAHyAHyAHy__________y_____GG_____G_____GAVGAPy_____GGAPy_____SgGG_____y_____GGAPyA5_SgGG_Qo______GAFyAiFyAHyAHy__________GAJGA16_GGSgA14_SgtGG_____yAHyA14_AVGSgGGALtG_Qo_______Qo_A29_GGG 7SwiftUI6VStackV AA7ForEachV 33AppleMediaServicesUIPaymentSheets12FlexListItemV 10Foundation4UUIDV AA19_ConditionalContentV AA4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaNRd__lFQO AoAE0V10TapGesture5count7performQrSi_yyctFQO AA05TupleR0V AA08ModifiedQ0V AA6SpacerV AA12_FrameLayoutV AA6HStackV AoAE10fontWeightyQrAA4FontV6WeightVSgFQO AA4TextV AA30_EnvironmentKeyWritingModifierV AA5ImageV5ScaleO AA31AccessibilityAttachmentModifierV AA01_K11FrameLayoutV AA13TextAlignmentO A11_ AA19_BackgroundModifierV AA5ColorV AA16_FixedSizeLayoutV A20_ AA18_AspectRatioLayoutV AA16_OverlayModifierV 0fghB0031AMSUIPaymentSheetExpandableInfoR0V
+- _symbolic _____y_____y_____G_Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQO AA6HStackV AA4TextV
+- _symbolic _____y_____y_____G_____G 7SwiftUI15ModifiedContentV AA6HStackV AA4TextV AA13_TaskModifierV
+- _symbolic _____y_____y_____y_____G_Qo______yAC_____ySSGGSgG 7SwiftUI19_ConditionalContentV AA4ViewPAAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQO AA6HStackV AA4TextV AA08ModifiedD0V AA18_TaskValueModifierV
+- _symbolic _____y_____y_____y_____G_Qo______yAC_____ySSGGSg_G 7SwiftUI19_ConditionalContentV7StorageO AA4ViewPAAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQO AA6HStackV AA4TextV AA08ModifiedD0V AA18_TaskValueModifierV
+- _type_layout_string 33AppleMediaServicesUIPaymentSheets0A14LogoHeaderViewV
+- block_copy_helper.52
+- block_copy_helper.75
+- block_descriptor.54
+- block_descriptor.77
+- block_destroy_helper.53
+- block_destroy_helper.76
+- get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQOQr.3
+- get_underlying_witness 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQOqd__AaBHC.4
+- get_witness_table 7SwiftUI15ModifiedContentVyAA6VStackVyAA7ForEachVySaySi6offset_So010AMSPaymentD4ItemC7elementtGSiAA9TupleViewVyACyAA7DividerVAA14_PaddingLayoutVGSg_ACy33AppleMediaServicesUIPaymentSheets08FlexListjM0VARGtGGGARGAA0M0HPA_AAA1_HPyHC_ArA0M8ModifierHPyHCHC.10
+- get_witness_table 7SwiftUI15ModifiedContentVyACyACyAA5ImageVAA18_AspectRatioLayoutVGAA010_FlexFrameH0VGAA31AccessibilityAttachmentModifierVGSgAA4ViewHpAnaPHPAkaPHPAhaPHPAeaPHPyHC_AgA0nM0HPyHCHC_AjaQHPyHCHC_AmaQHPyHCHC_HC.1
+- get_witness_table 7SwiftUI19_ConditionalContentVyAA4ViewPAAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQOyAA6HStackVyAA4TextVG_Qo_AA08ModifiedD0VyApA18_TaskValueModifierVySSGGSgGAaDHPqd__AaDHD2_ARHO_AyaDHpAxaDHPApaDHPyHC_AwA0eQ0HPyHCHC_HCHC.59
+- get_witness_table 7SwiftUI6HStackVyAA9TupleViewVy33AppleMediaServicesUIPaymentSheets011LeadingItemE0VSg_AA15ModifiedContentVyAA6VStackVyAA7ForEachVySayAF08FlexListL0VG10Foundation4UUIDVAA012_ConditionalN0VyAA0E0PAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaXRd__lFQOyAyAE0Z10TapGesture5count7performQrSi_yyctFQOyAEyAKyAA6SpacerVAA12_FrameLayoutVGSg_AKyACyAEyA10_Sg_AKyAyAE10fontWeightyQrAA4FontV6WeightVSgFQOyAKyAKyAKyAKyAKyAKyAKyAKyAA4TextVAA30_EnvironmentKeyWritingModifierVyAA5ImageV5ScaleOGGAA31AccessibilityAttachmentModifierVGAA01_R11FrameLayoutVGA36_GA25_yAA13TextAlignmentOGGA25_yA18_SgGGAA19_BackgroundModifierVyAA5ColorVGGA25_yA49_SgGG_Qo_AA16_FixedSizeLayoutVGAWyA10_AWyAKyAKyA27_AA18_AspectRatioLayoutVGA12_GA61_GGSgA27_SgtGGAA16_OverlayModifierVyAKyA27_A36_GSgGGA14_tG_Qo__0fghB0031AMSUIPaymentSheetExpandableInfoE0VQo_A75_GGGAA14_PaddingLayoutVGtGGAaXHPyHC.78
+- get_witness_table 7SwiftUI7AnyViewVAA0D0HPyHC.48
+
+```

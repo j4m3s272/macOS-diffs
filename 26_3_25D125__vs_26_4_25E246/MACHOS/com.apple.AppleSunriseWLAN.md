@@ -1,0 +1,114 @@
+## com.apple.AppleSunriseWLAN
+
+> `/System/Library/DriverExtensions/com.apple.AppleSunriseWLAN.dext/com.apple.AppleSunriseWLAN`
+
+```diff
+
+-290.14.0.0.0
+-  __TEXT.__text: 0x3896e8
+-  __TEXT.__auth_stubs: 0x13e0
+-  __TEXT.__cstring: 0xe11bb
+-  __TEXT.__const: 0xc030
+-  __TEXT.__unwind_info: 0x4b90
++300.22.0.0.0
++  __TEXT.__text: 0x383d6c
++  __TEXT.__auth_stubs: 0x1380
++  __TEXT.__cstring: 0xe265a
++  __TEXT.__const: 0xcdd0
++  __TEXT.__unwind_info: 0x4be8
+   __TEXT.__oslogstring: 0x18f
+-  __DATA_CONST.__auth_got: 0x9f0
++  __DATA_CONST.__auth_got: 0x9c0
+   __DATA_CONST.__got: 0xf0
+-  __DATA_CONST.__const: 0xe1f0
++  __DATA_CONST.__const: 0xe3f0
+   __DATA_CONST.__osclassinfo: 0xd8
+-  __DATA.__data: 0xd588
++  __DATA.__data: 0xd5f8
+   __DATA.__common: 0x1f5810
+   __DATA.__bss: 0xe7b0
+   - /System/DriverKit/System/Library/Frameworks/DriverKit.framework/DriverKit
+
+   - /System/DriverKit/System/Library/PrivateFrameworks/IO80211DriverKit.framework/IO80211DriverKit
+   - /System/DriverKit/System/Library/PrivateFrameworks/IOFileValidation.framework/IOFileValidation
+   - /System/DriverKit/usr/lib/libc++.dylib
+-  UUID: 00C97251-8D2A-392D-A659-27AC01894B32
+-  Functions: 7883
+-  Symbols:   10314
++  UUID: 71418906-4B45-3F11-9DCA-A65265B6763C
++  Functions: 7977
++  Symbols:   10393
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_26
++ _OUTLINED_FUNCTION_27
++ _OUTLINED_FUNCTION_28
++ _OUTLINED_FUNCTION_29
++ _OUTLINED_FUNCTION_30
++ _OUTLINED_FUNCTION_31
++ _OUTLINED_FUNCTION_32
++ _OUTLINED_FUNCTION_33
++ __ZN17IO80211BufferPool11withOptionsEP24IO80211BufferPoolOptionsb
++ __ZN17IOUserNetworkWLAN21addRxFlowSteeringRuleEjP29ifnet_traffic_descriptor_inet
++ __ZN17IOUserNetworkWLAN22getRxFlowSteeringRulesEP31IOUserNetworkRxFlowSteeringRulejPj
++ __ZN17IOUserNetworkWLAN24removeRxFlowSteeringRuleEj
++ __ZN23IO80211VirtualInterface14p2pMulticastTxEjb
++ __ZN23IO80211VirtualInterface22signalMulticastPacketsEjj
++ __ZN30AppleSunriseWLANInfraInterface18getACCESSORY_STATEEP32apple80211_device_accessory_info
++ __ZN30AppleSunriseWLANInfraInterface18setACCESSORY_STATEEP32apple80211_device_accessory_info
++ __ZN30AppleSunriseWLANInfraInterface21getDEVICE_ORIENTATIONEP29apple80211_device_orientation
++ __ZN30AppleSunriseWLANInfraInterface21getPOWERTABLE_VERSIONEP34apple80211_powertable_version_data
++ __ZN30AppleSunriseWLANInfraInterface21setDEVICE_ORIENTATIONEP29apple80211_device_orientation
++ __ZN30AppleSunriseWLANInfraInterface24setMITIGATE_INTERFERENCEEP32apple80211_mitigate_interference
++ __ZThn112_N30AppleSunriseWLANInfraInterface18getACCESSORY_STATEEP32apple80211_device_accessory_info
++ __ZThn112_N30AppleSunriseWLANInfraInterface18setACCESSORY_STATEEP32apple80211_device_accessory_info
++ __ZThn112_N30AppleSunriseWLANInfraInterface21getDEVICE_ORIENTATIONEP29apple80211_device_orientation
++ __ZThn112_N30AppleSunriseWLANInfraInterface21getPOWERTABLE_VERSIONEP34apple80211_powertable_version_data
++ __ZThn112_N30AppleSunriseWLANInfraInterface21setDEVICE_ORIENTATIONEP29apple80211_device_orientation
++ __ZThn112_N30AppleSunriseWLANInfraInterface24setMITIGATE_INTERFERENCEEP32apple80211_mitigate_interference
++ __ZThn128_N30AppleSunriseWLANInfraInterface18getACCESSORY_STATEEP32apple80211_device_accessory_info
++ __ZThn128_N30AppleSunriseWLANInfraInterface18setACCESSORY_STATEEP32apple80211_device_accessory_info
++ __ZThn128_N30AppleSunriseWLANInfraInterface21getDEVICE_ORIENTATIONEP29apple80211_device_orientation
++ __ZThn128_N30AppleSunriseWLANInfraInterface21getPOWERTABLE_VERSIONEP34apple80211_powertable_version_data
++ __ZThn128_N30AppleSunriseWLANInfraInterface21setDEVICE_ORIENTATIONEP29apple80211_device_orientation
++ __ZThn128_N30AppleSunriseWLANInfraInterface24setMITIGATE_INTERFERENCEEP32apple80211_mitigate_interference
++ __ZThn64_N17IOUserNetworkWLAN21addRxFlowSteeringRuleEjP29ifnet_traffic_descriptor_inet
++ __ZThn64_N17IOUserNetworkWLAN22getRxFlowSteeringRulesEP31IOUserNetworkRxFlowSteeringRulejPj
++ __ZThn64_N17IOUserNetworkWLAN24removeRxFlowSteeringRuleEj
++ __ZThn96_N23IO80211VirtualInterface14p2pMulticastTxEjb
++ __ZThn96_N23IO80211VirtualInterface22signalMulticastPacketsEjj
++ _g_rHtCap_E900
++ _g_rHtCap_N301
++ _g_rIotVendorInfo_E900
++ _g_rIotVendorInfo_N301
++ _sm_EAP_INITIALIZE_PASSTHROUGH_Enter
++ _sm_EAP_INITIATE_REAUTH_START_Enter
++ _sm_EAP_INTEGRITY_CHECK_Enter
++ _sm_EAP_RETRANSMIT2_Enter
++ _sm_EAP_RETRANSMIT_Enter
++ _sm_EAP_SUCCESS2_Enter
++ _sm_EAP_SUCCESS_Enter
+- _ZN30AppleSunriseWLANInfraInterface42storeFWTrapInformationForDriverAvailabiltyEP13CCFaultReportPKcj.cold.4
+- __ZN13IO80211Buffer10writeBytesEmPKvm
+- __ZN13IO80211Buffer14getBytesNoCopyEv
+- __ZN13IO80211Buffer16getSlabReferenceEv
+- __ZN13IO80211Buffer8getIndexEv
+- __ZN13IO80211Buffer9setLengthEm
+- __ZN17IO80211BufferPool11withOptionsEP24IO80211BufferPoolOptions
+- __ZN17IO80211Controller18getACCESSORY_STATEEP23IO80211SkywalkInterfaceP32apple80211_device_accessory_info
+- __ZN17IO80211Controller18setACCESSORY_STATEEP23IO80211SkywalkInterfaceP32apple80211_device_accessory_info
+- __ZN17IO80211Controller21getDEVICE_ORIENTATIONEP23IO80211SkywalkInterfaceP29apple80211_device_orientation
+- __ZN17IO80211Controller21getPOWERTABLE_VERSIONEP23IO80211SkywalkInterfaceP34apple80211_powertable_version_data
+- __ZN17IO80211Controller21setDEVICE_ORIENTATIONEP23IO80211SkywalkInterfaceP29apple80211_device_orientation
+- __ZNK13IO80211Buffer9getLengthEv
+- __ZThn48_N17IO80211Controller18getACCESSORY_STATEEP23IO80211SkywalkInterfaceP32apple80211_device_accessory_info
+- __ZThn48_N17IO80211Controller18setACCESSORY_STATEEP23IO80211SkywalkInterfaceP32apple80211_device_accessory_info
+- __ZThn48_N17IO80211Controller21getDEVICE_ORIENTATIONEP23IO80211SkywalkInterfaceP29apple80211_device_orientation
+- __ZThn48_N17IO80211Controller21getPOWERTABLE_VERSIONEP23IO80211SkywalkInterfaceP34apple80211_powertable_version_data
+- __ZThn48_N17IO80211Controller21setDEVICE_ORIENTATIONEP23IO80211SkywalkInterfaceP29apple80211_device_orientation
+- _dfs_check_chans_radar
+- _nanSchedAcquireNdcCtrl
+- _nanUtilCompareStaDevCapAttribute
+
+```

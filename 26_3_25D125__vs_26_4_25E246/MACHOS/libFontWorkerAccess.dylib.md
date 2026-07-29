@@ -1,0 +1,68 @@
+## libFontWorkerAccess.dylib
+
+> `/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/Resources/libFontWorkerAccess.dylib`
+
+```diff
+
+-408.2.0.1.0
+-  __TEXT.__text: 0xdc20
++408.4.0.1.0
++  __TEXT.__text: 0xda30
+   __TEXT.__auth_stubs: 0xeb0
+   __TEXT.__objc_methlist: 0x128
+-  __TEXT.__gcc_except_tab: 0xc7c
++  __TEXT.__gcc_except_tab: 0xc6c
+   __TEXT.__cstring: 0xa23
+   __TEXT.__const: 0x78
+   __TEXT.__oslogstring: 0x3
+-  __TEXT.__unwind_info: 0x8f0
++  __TEXT.__unwind_info: 0x900
+   __TEXT.__objc_classname: 0x26
+   __TEXT.__objc_methname: 0x6a7
+   __TEXT.__objc_methtype: 0x230
+
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libicucore.A.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: F60A572A-3497-3EFB-A5FE-CD3D7531D266
+-  Functions: 412
++  UUID: D60675EF-A42F-3C2F-845A-4FE3EA9C1D7D
++  Functions: 413
+   Symbols:   1011
+   CStrings:  0
+ 
+Symbols:
++ EnableSandbox.cold.1
++ GCC_except_table58
++ GCC_except_table60
++ GCC_except_table84
++ __ZNKSt3__111__copy_implclB9nqe210106I16CFArray_iteratorIPKvES5_35CFMutableArray_back_insert_iteratorIS4_EEENS_4pairIT_T1_EES9_T0_SA_
++ __ZNSt12length_errorC1B9nqe210106EPKc
++ __ZNSt3__113__equal_rangeB9nqe210106INS_17_ClassicAlgPolicyER20TCFComparatorFunctorILln1EE16CFArray_iteratorIPK10__CFStringES9_PKvNS_10__identityEEENS_4pairIT1_SE_EESE_T2_RKT3_OT0_OT4_
++ __ZNSt3__113__upper_boundB9nqe210106INS_17_ClassicAlgPolicyER20TCFComparatorFunctorILln1EE16CFArray_iteratorIPK10__CFStringES9_PKvRNS_10__identityEEET1_SE_T2_RKT3_OT0_OT4_
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorIPKvEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS7_m
++ __ZNSt3__120__throw_length_errorB9nqe210106EPKc
++ __ZNSt3__123__lower_bound_bisectingB9nqe210106INS_17_ClassicAlgPolicyE16CFArray_iteratorIPK10__CFStringEPKvNS_10__identityE20TCFComparatorFunctorILln1EEEET0_SC_RKT1_NS_15iterator_traitsISC_E15difference_typeERT3_RT2_
++ __ZNSt3__16vectorIPKvNS_9allocatorIS2_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorIcNS_9allocatorIcEEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorIhNS_9allocatorIhEEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__17__mergeB9nqe210106IR20TCFComparatorFunctorILln1EE16CFArray_iteratorIPKvES7_35CFMutableArray_back_insert_iteratorIS6_EEET2_T0_SB_T1_SC_SA_T_
++ __ZSt28__throw_bad_array_new_lengthB9nqe210106v
+- GCC_except_table59
+- GCC_except_table74
+- GCC_except_table86
+- __ZN15TCFMutableArrayC2EP9__CFArray
+- __ZNKSt3__111__copy_implclB8ne200100I16CFArray_iteratorIPKvES5_35CFMutableArray_back_insert_iteratorIS4_EEENS_4pairIT_T1_EES9_T0_SA_
+- __ZNSt12length_errorC1B8ne200100EPKc
+- __ZNSt3__113__equal_rangeB8ne200100INS_17_ClassicAlgPolicyER20TCFComparatorFunctorILln1EE16CFArray_iteratorIPK10__CFStringES9_PKvNS_10__identityEEENS_4pairIT1_SE_EESE_T2_RKT3_OT0_OT4_
+- __ZNSt3__113__upper_boundB8ne200100INS_17_ClassicAlgPolicyER20TCFComparatorFunctorILln1EE16CFArray_iteratorIPK10__CFStringES9_PKvRNS_10__identityEEET1_SE_T2_RKT3_OT0_OT4_
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorIPKvEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS7_m
+- __ZNSt3__120__throw_length_errorB8ne200100EPKc
+- __ZNSt3__123__lower_bound_bisectingB8ne200100INS_17_ClassicAlgPolicyE16CFArray_iteratorIPK10__CFStringEPKvNS_10__identityE20TCFComparatorFunctorILln1EEEET0_SC_RKT1_NS_15iterator_traitsISC_E15difference_typeERT3_RT2_
+- __ZNSt3__16vectorIPKvNS_9allocatorIS2_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorIcNS_9allocatorIcEEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorIhNS_9allocatorIhEEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__17__mergeB8ne200100IR20TCFComparatorFunctorILln1EE16CFArray_iteratorIPKvES7_35CFMutableArray_back_insert_iteratorIS6_EEET2_T0_SB_T1_SC_SA_T_
+- __ZSt28__throw_bad_array_new_lengthB8ne200100v
+
+```

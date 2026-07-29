@@ -1,0 +1,249 @@
+## ExtensionKitSettings
+
+> `/System/Library/PrivateFrameworks/ExtensionKitSettings.framework/Versions/A/ExtensionKitSettings`
+
+```diff
+
+-264.3.2.0.0
+-  __TEXT.__text: 0x638a4
+-  __TEXT.__auth_stubs: 0x1d70
++264.4.8.0.0
++  __TEXT.__text: 0x6727c
++  __TEXT.__auth_stubs: 0x1d60
+   __TEXT.__delay_helper: 0xdc
+   __TEXT.__objc_methlist: 0x5cc
+   __TEXT.__const: 0x3ef8
+   __TEXT.__gcc_except_tab: 0x1c
+-  __TEXT.__cstring: 0x3577
++  __TEXT.__cstring: 0x2503
+   __TEXT.__oslogstring: 0x55b
+   __TEXT.__constg_swiftt: 0x17a8
+-  __TEXT.__swift5_typeref: 0x39dd
++  __TEXT.__swift5_typeref: 0x39fb
+   __TEXT.__swift5_reflstr: 0xf7c
+   __TEXT.__swift5_fieldmd: 0xf8c
+   __TEXT.__swift5_assocty: 0x560
+
+   __TEXT.__swift_as_entry: 0x88
+   __TEXT.__swift_as_ret: 0x78
+   __TEXT.__swift5_protos: 0x14
+-  __TEXT.__unwind_info: 0x1778
+-  __TEXT.__eh_frame: 0x1e90
+-  __TEXT.__objc_classname: 0xe7
+-  __TEXT.__objc_methname: 0xd8a
+-  __TEXT.__objc_methtype: 0x2a5
+-  __TEXT.__objc_stubs: 0xe0
+-  __DATA_CONST.__got: 0x5e8
+-  __DATA_CONST.__const: 0x168
++  __TEXT.__unwind_info: 0x16e8
++  __TEXT.__eh_frame: 0x1de8
++  __TEXT.__objc_classname: 0x952
++  __TEXT.__objc_methname: 0x1529
++  __TEXT.__objc_methtype: 0x572
++  __TEXT.__objc_stubs: 0xfa0
++  __DATA_CONST.__got: 0x5e0
++  __DATA_CONST.__const: 0x180
+   __DATA_CONST.__objc_classlist: 0xd0
+   __DATA_CONST.__objc_protolist: 0xc8
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x528
+   __DATA_CONST.__objc_protorefs: 0x70
+-  __AUTH_CONST.__auth_got: 0xec8
+-  __AUTH_CONST.__auth_ptr: 0x838
++  __AUTH_CONST.__auth_got: 0xec0
++  __AUTH_CONST.__auth_ptr: 0x850
+   __AUTH_CONST.__const: 0x32c0
+   __AUTH_CONST.__objc_const: 0x3010
+   __AUTH.__objc_data: 0x1210
+   __AUTH.__data: 0x11b8
+-  __DATA.__data: 0x1b64
+-  __DATA.__bss: 0x35b0
+-  __DATA.__common: 0x140
++  __DATA.__data: 0x1b44
++  __DATA.__bss: 0x35c0
++  __DATA.__common: 0xb0
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 4CC05054-5C32-309A-A7EB-468D109BAA0F
+-  Functions: 1994
+-  Symbols:   1212
++  UUID: 596B760F-CB6B-3E57-88EA-BFCA6047AFE8
++  Functions: 1969
++  Symbols:   1329
+   CStrings:  0
+ 
+Symbols:
++ _PROTOCOLS__TtC20ExtensionKitSettings18QuickActionManager.26
++ _PROTOCOLS__TtC20ExtensionKitSettings21SystemExtensionsModel.2
++ _PROTOCOLS__TtC20ExtensionKitSettings33ExtensionPointGroupSynopsisUpdate.9
++ _PROTOCOLS__TtC20ExtensionKitSettings35EnablementSceneConfigurationRequest.17
++ _objc_autoreleaseReturnValue
++ _objc_msgSend$SDKDictionary
++ _objc_msgSend$URL
++ _objc_msgSend$__swift_objectForKeyedSubscript:
++ _objc_msgSend$_plugIn
++ _objc_msgSend$_setPlugIn:
++ _objc_msgSend$activate
++ _objc_msgSend$activeQuickActions
++ _objc_msgSend$addListObserver:
++ _objc_msgSend$addObserver:error:
++ _objc_msgSend$allObjects
++ _objc_msgSend$allOrderedQuickActions
++ _objc_msgSend$anonymousListener
++ _objc_msgSend$attemptOptIn:
++ _objc_msgSend$attemptOptOut:
++ _objc_msgSend$beginConfiguration
++ _objc_msgSend$beginMonitoringProviderDomainChangesWithHandler:
++ _objc_msgSend$beginWithConfiguration:response:
++ _objc_msgSend$bundleWithIdentifier:
++ _objc_msgSend$canDisable
++ _objc_msgSend$container
++ _objc_msgSend$containingAppURL
++ _objc_msgSend$containingBundleRecord
++ _objc_msgSend$decodeIntegerForKey:
++ _objc_msgSend$defaultHost
++ _objc_msgSend$didUpdateExtensionPointGroupsSynopsis:response:
++ _objc_msgSend$disableExtension:error:
++ _objc_msgSend$domainDisplayName
++ _objc_msgSend$enableExtension:error:
++ _objc_msgSend$enabled
++ _objc_msgSend$encodeInteger:forKey:
++ _objc_msgSend$encodeObject:forKey:
++ _objc_msgSend$endpoint
++ _objc_msgSend$enumerator
++ _objc_msgSend$enumeratorWithExtensionPointRecord:options:
++ _objc_msgSend$enumeratorWithOptions:
++ _objc_msgSend$enumeratorWithParentApplicationRecord:
++ _objc_msgSend$extensionBundleIdentifier
++ _objc_msgSend$extensionBundleURL
++ _objc_msgSend$extensionDisplayName
++ _objc_msgSend$extensionPointGroupSynopsisWithRequest:response:
++ _objc_msgSend$extensionPointIdentifier
++ _objc_msgSend$extensionPointRecord
++ _objc_msgSend$extensionPointType
++ _objc_msgSend$extensionWithUUID:completion:
++ _objc_msgSend$findPlugInByUUID:withError:
++ _objc_msgSend$getItemsMatching:error:
++ _objc_msgSend$identifier
++ _objc_msgSend$infoDictionary
++ _objc_msgSend$init
++ _objc_msgSend$initWithApplicationExtensionRecord:
++ _objc_msgSend$initWithBundleIdentifier:
++ _objc_msgSend$initWithBundleIdentifier:error:
++ _objc_msgSend$initWithDomain:code:userInfo:
++ _objc_msgSend$initWithIdentifier:error:
++ _objc_msgSend$initWithIdentifier:platform:error:
++ _objc_msgSend$initWithIdentifier:platform:parentAppRecord:error:
++ _objc_msgSend$initWithListenerEndpoint:
++ _objc_msgSend$initWithPersistentIdentifier:
++ _objc_msgSend$initWithSize:scale:
++ _objc_msgSend$initWithSymbolName:configuration:
++ _objc_msgSend$initWithSystemColor:
++ _objc_msgSend$initWithType:
++ _objc_msgSend$initWithURL:
++ _objc_msgSend$initWithURL:allowPlaceholder:error:
++ _objc_msgSend$initWithURL:error:
++ _objc_msgSend$interfaceWithProtocol:
++ _objc_msgSend$intersectsType:
++ _objc_msgSend$invalidate
++ _objc_msgSend$isAllowed
++ _objc_msgSend$isDynamicFunctionRowAvailable
++ _objc_msgSend$isHidden
++ _objc_msgSend$isManaged
++ _objc_msgSend$isiCloudDriveProvider
++ _objc_msgSend$items
++ _objc_msgSend$listAllExtensions:
++ _objc_msgSend$loadISIconOnQueue:completionHandler:
++ _objc_msgSend$localizedName
++ _objc_msgSend$mainBundle
++ _objc_msgSend$name
++ _objc_msgSend$objectForKey:ofClass:
++ _objc_msgSend$owningCategoryIdentifier
++ _objc_msgSend$parentAppRecord
++ _objc_msgSend$persistentIdentifier
++ _objc_msgSend$platform
++ _objc_msgSend$preferredFontForTextStyle:options:
++ _objc_msgSend$providerDisplayName
++ _objc_msgSend$providerWithObserver:presentationMode:
++ _objc_msgSend$refreshWithError:
++ _objc_msgSend$removable
++ _objc_msgSend$requiresLegacyInfrastructure
++ _objc_msgSend$resume
++ _objc_msgSend$save
++ _objc_msgSend$setActive:forQuickAction:
++ _objc_msgSend$setAllowed:
++ _objc_msgSend$setDelegate:
++ _objc_msgSend$setEnabled:
++ _objc_msgSend$setEnabled:completionHandler:
++ _objc_msgSend$setEnclosureColors:
++ _objc_msgSend$setExportedInterface:
++ _objc_msgSend$setExportedObject:
++ _objc_msgSend$setInvalidationHandler:
++ _objc_msgSend$setRemoteObjectInterface:
++ _objc_msgSend$setRenderingMode:
++ _objc_msgSend$setSymbolColors:
++ _objc_msgSend$shared
++ _objc_msgSend$sharedWorkspace
++ _objc_msgSend$sizeWithAttributes:
++ _objc_msgSend$startObserving
++ _objc_msgSend$swift_forEach:
++ _objc_msgSend$synchronousRemoteObjectProxyWithErrorHandler:
++ _objc_msgSend$title
++ _objc_msgSend$type
++ _objc_msgSend$uniqueIdentifier
++ _objc_msgSend$updateExtensionWithInfo:error:
++ _objc_msgSend$updateItem:error:
++ _objc_msgSend$url
++ _objc_msgSend$userElection
++ _objc_msgSend$uuid
++ _swift_bridgeObjectRelease_n
++ _symbolic _____yAAy__________y_____y_____GGG_____G 7SwiftUI15ModifiedContentV AA4TextV AA19_BackgroundModifierV AA14GeometryReaderV AA5ColorV AA14_OpacityEffectV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA4TextV AA16_FlexFrameLayoutV
++ block_copy_helper.13
++ block_copy_helper.15
++ block_copy_helper.27
++ block_descriptor.15
++ block_descriptor.17
++ block_descriptor.29
++ block_destroy_helper.14
++ block_destroy_helper.16
++ block_destroy_helper.28
++ get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE14formInfoAction6actionQryyc_tFQOyAA5LabelVyAA05TupleE0VyAA4TextV_ACyAA14GeometryReaderVyACyACyAmA19_BackgroundModifierVyAOyAA5ColorVGGGAA14_OpacityEffectVGGAA08_OverlayP0VyACyAmA16_FlexFrameLayoutVGGGtG014_IconServices_aB005AsyncX5ImageVyAA5ImageVGG_Qo_AA08_PaddingW0VGAaDHPqd__AaDHD2_A14_HO_A16_AA0eP0HPyHCHC.81
++ get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE7toolbar7contentQrqd__yXE_tAA07ToolbarD0Rd__lFQOyAeAE9formStyleyQrqd__AA04FormJ0Rd__lFQOyAA0K0VyAA05TupleE0VyAA7SectionVyAA05EmptyE0VAA6HStackVyANy014_IconServices_aB005AsyncP5ImageVyAA0S0VG_AA6VStackVyANyAA4TextV_AA012_ConditionalD0VyA2_A2_GtGGAA6SpacerVtGGARG_A4_yAPyArA7ForEachVyAA7BindingVySay20ExtensionKitSettings031ExtendableApplicationEnablementE0V14ObservableListCAOCGGSSACyA14_yA16_ySayA21_4ItemCGG10Foundation4UUIDVA19_04ItemE0VGAA25_AlignmentWritingModifierVGGARGAPyARA14_ySnySiGSiAPyARA4_yANyACyAA5LabelVyANyA2__A2_tGAZGA36_G_ACyACyAeAE06toggleJ0yQrqd__AA06ToggleJ0Rd__lFQOyA0_yA14_yA40_SiANyACyACyACyAA6ToggleVyA2_GAA32_EnvironmentKeyTransformModifierVySbGGAA14_PaddingLayoutVGA56_G_AA7DividerVSgtGGG_AA012SwitchToggleJ0VQo_AA30_EnvironmentKeyWritingModifierVyAA11ControlSizeOGGA56_GtGA42_yACyA49_yA43_GA53_GAZGGSgARGGARGGtGG_AA07GroupedkJ0VQo__AA0hD7BuilderV10buildBlockyQrxAaHRzlFZQOy_AA0H4ItemVyytAA6ButtonVyA2_GGQo_Qo_AA25_AppearanceActionModifierVGAaDHPqd0__AaDHD3_A100_HO_A102_AA0E8ModifierHPyHCHC.130
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyAA6VStackVyAA05TupleC0VyADyADyAA8GroupBoxVyAA05EmptyC0VAA6HStackVyAHy014_IconServices_aB005AsyncL5ImageVyAA0O0VGSg_AFyAHyAA4TextV_AWtGGtGGGAA14_PaddingLayoutVGA2_G_AA012_ConditionalE0VyA6_yxAA6SpacerVGA8_GtGGAA010_FlexFrameR0VGAaBHPA12_AaBHPyHC_A14_AA0C8ModifierHPyHCHC.133
++ get_witness_table 7SwiftUI4ViewRzlqd0__AaBHD3_AaBPAAE9formStyleyQrqd__AA04FormE0Rd__lFQOyAA15ModifiedContentVyAcAE06scrollH10BackgroundyQrAA10VisibilityOFQOyAA0F0VyAA05TupleC0VyAA7SectionVyAA05EmptyC0VAA5LabelVyANyAA4TextV_AVtG014_IconServices_aB005AsyncQ5ImageVyAA0T0VGSgGARG_AA012_ConditionalH0VyA6_yxAA6SpacerVGA8_GtGG_Qo_AA16_FlexFrameLayoutVG_AA07GroupedfE0VQo_HO.134
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE11toggleStyleyQrqd__AA06ToggleE0Rd__lFQOyAA15ModifiedContentVyAA0F0VyAA5LabelVyAA05TupleC0VyAA4TextV_AOSgtG014_IconServices_aB005AsyncL5ImageVyAA0O0VGSgGGAA30_EnvironmentKeyWritingModifierVyAA11ControlSizeOGG_AA06SwitchfE0VQo_HO.132
++ get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE14formInfoAction6actionQryyc_tFQOyAA5LabelVyAA05TupleC0VyAA4TextV_AA15ModifiedContentVyAcAE9lineLimit_13reservesSpaceQrSi_SbtFQOyAK_Qo_AA30_EnvironmentKeyWritingModifierVyAK14TruncationModeOGGtG014_IconServices_aB005AsyncW5ImageVyAA0Z0VGG_Qo_HO.80
++ keypath_get.14Tm
+- _PROTOCOLS__TtC20ExtensionKitSettings18QuickActionManager.27
+- _PROTOCOLS__TtC20ExtensionKitSettings21SystemExtensionsModel.22
+- _PROTOCOLS__TtC20ExtensionKitSettings33ExtensionPointGroupSynopsisUpdate.8
+- _PROTOCOLS__TtC20ExtensionKitSettings35EnablementSceneConfigurationRequest.16
+- _malloc
+- _objc_retainAutoreleaseReturnValue
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI4EdgeO3SetV
+- _symbolic _____y______Qo_ 7SwiftUI4ViewPAAE9lineLimit_13reservesSpaceQrSi_SbtFQO AA4TextV
+- block_copy_helper.14
+- block_copy_helper.16
+- block_copy_helper.26
+- block_descriptor.16
+- block_descriptor.18
+- block_descriptor.28
+- block_destroy_helper.15
+- block_destroy_helper.17
+- block_destroy_helper.27
+- get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE14formInfoAction6actionQryyc_tFQOyAA5LabelVyAA05TupleE0VyAA4TextV_ACyAA14GeometryReaderVyACyACyAmA19_BackgroundModifierVyAOyAA5ColorVGGGAA14_OpacityEffectVGGAA08_OverlayP0VyACyAmA16_FlexFrameLayoutVGGGtG014_IconServices_aB005AsyncX5ImageVyAA5ImageVGG_Qo_AA08_PaddingW0VGAaDHPqd__AaDHD2_A14_HO_A16_AA0eP0HPyHCHC.75
+- get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE7toolbar7contentQrqd__yXE_tAA07ToolbarD0Rd__lFQOyAeAE9formStyleyQrqd__AA04FormJ0Rd__lFQOyAA0K0VyAA05TupleE0VyAA7SectionVyAA05EmptyE0VAA6HStackVyANy014_IconServices_aB005AsyncP5ImageVyAA0S0VG_AA6VStackVyANyAA4TextV_AA012_ConditionalD0VyA2_A2_GtGGAA6SpacerVtGGARG_A4_yAPyArA7ForEachVyAA7BindingVySay20ExtensionKitSettings031ExtendableApplicationEnablementE0V14ObservableListCAOCGGSSACyA14_yA16_ySayA21_4ItemCGG10Foundation4UUIDVA19_04ItemE0VGAA25_AlignmentWritingModifierVGGARGAPyARA14_ySnySiGSiAPyARA4_yANyACyAA5LabelVyANyA2__A2_tGAZGA36_G_ACyACyAeAE06toggleJ0yQrqd__AA06ToggleJ0Rd__lFQOyA0_yA14_yA40_SiANyACyACyACyAA6ToggleVyA2_GAA32_EnvironmentKeyTransformModifierVySbGGAA14_PaddingLayoutVGA56_G_AA7DividerVSgtGGG_AA012SwitchToggleJ0VQo_AA30_EnvironmentKeyWritingModifierVyAA11ControlSizeOGGA56_GtGA42_yACyA49_yA43_GA53_GAZGGSgARGGARGGtGG_AA07GroupedkJ0VQo__AA0hD7BuilderV10buildBlockyQrxAaHRzlFZQOy_AA0H4ItemVyytAA6ButtonVyA2_GGQo_Qo_AA25_AppearanceActionModifierVGAaDHPqd0__AaDHD3_A100_HO_A102_AA0E8ModifierHPyHCHC.129
+- get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyAA6VStackVyAA05TupleC0VyADyADyAA8GroupBoxVyAA05EmptyC0VAA6HStackVyAHy014_IconServices_aB005AsyncL5ImageVyAA0O0VGSg_AFyAHyAA4TextV_AWtGGtGGGAA14_PaddingLayoutVGA2_G_AA012_ConditionalE0VyA6_yxAA6SpacerVGA8_GtGGAA010_FlexFrameR0VGAaBHPA12_AaBHPyHC_A14_AA0C8ModifierHPyHCHC.131
+- get_witness_table 7SwiftUI4ViewRzlqd0__AaBHD3_AaBPAAE9formStyleyQrqd__AA04FormE0Rd__lFQOyAA15ModifiedContentVyAcAE06scrollH10BackgroundyQrAA10VisibilityOFQOyAA0F0VyAA05TupleC0VyAA7SectionVyAA05EmptyC0VAA5LabelVyANyAA4TextV_AVtG014_IconServices_aB005AsyncQ5ImageVyAA0T0VGSgGARG_AA012_ConditionalH0VyA6_yxAA6SpacerVGA8_GtGG_Qo_AA16_FlexFrameLayoutVG_AA07GroupedfE0VQo_HO.132
+- get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE11toggleStyleyQrqd__AA06ToggleE0Rd__lFQOyAA15ModifiedContentVyAA0F0VyAA5LabelVyAA05TupleC0VyAA4TextV_AOSgtG014_IconServices_aB005AsyncL5ImageVyAA0O0VGSgGGAA30_EnvironmentKeyWritingModifierVyAA11ControlSizeOGG_AA06SwitchfE0VQo_HO.131
+- get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE14formInfoAction6actionQryyc_tFQOyAA5LabelVyAA05TupleC0VyAA4TextV_AA15ModifiedContentVyAcAE9lineLimit_13reservesSpaceQrSi_SbtFQOyAK_Qo_AA30_EnvironmentKeyWritingModifierVyAK14TruncationModeOGGtG014_IconServices_aB005AsyncW5ImageVyAA0Z0VGG_Qo_HO.74
+- keypath_get.15Tm
+- objectdestroy.24Tm
+
+```

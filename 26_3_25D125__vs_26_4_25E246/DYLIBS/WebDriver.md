@@ -1,0 +1,168 @@
+## WebDriver
+
+> `/System/Library/PrivateFrameworks/WebDriver.framework/Versions/A/WebDriver`
+
+```diff
+
+-623.2.7.11.6
+-  __TEXT.__text: 0xb4bb8
+-  __TEXT.__auth_stubs: 0x1e40
++624.1.16.11.4
++  __TEXT.__text: 0xb81f8
++  __TEXT.__auth_stubs: 0x1e80
+   __TEXT.__objc_methlist: 0x5e94
+-  __TEXT.__cstring: 0xb684
+-  __TEXT.__oslogstring: 0x448a
++  __TEXT.__cstring: 0xb008
++  __TEXT.__oslogstring: 0x443a
+   __TEXT.__const: 0x7412
+-  __TEXT.__gcc_except_tab: 0x7de0
++  __TEXT.__gcc_except_tab: 0x7d90
+   __TEXT.__ustring: 0x4
+   __TEXT.__constg_swiftt: 0x810
+-  __TEXT.__swift5_typeref: 0x8b3
++  __TEXT.__swift5_typeref: 0x8c3
+   __TEXT.__swift5_reflstr: 0x78e
+   __TEXT.__swift5_fieldmd: 0x884
+   __TEXT.__swift5_assocty: 0x138
+
+   __TEXT.__swift5_types: 0x8c
+   __TEXT.__swift5_builtin: 0x3c
+   __TEXT.__swift5_mpenum: 0x18
+-  __TEXT.__swift5_capture: 0x11c
++  __TEXT.__swift5_capture: 0x130
+   __TEXT.__swift_as_entry: 0x1c
+   __TEXT.__swift_as_ret: 0x20
+   __TEXT.__swift5_protos: 0x4
+-  __TEXT.__unwind_info: 0x3220
+-  __TEXT.__eh_frame: 0x1020
+-  __TEXT.__objc_classname: 0xab5
+-  __TEXT.__objc_methname: 0xcfdd
+-  __TEXT.__objc_methtype: 0x2679
+-  __TEXT.__objc_stubs: 0xa880
+-  __DATA_CONST.__got: 0x7a8
+-  __DATA_CONST.__const: 0x16f0
++  __TEXT.__unwind_info: 0x32e8
++  __TEXT.__eh_frame: 0x1090
++  __TEXT.__objc_classname: 0xc26
++  __TEXT.__objc_methname: 0xd45f
++  __TEXT.__objc_methtype: 0x2a2b
++  __TEXT.__objc_stubs: 0xaa60
++  __DATA_CONST.__got: 0x7c8
++  __DATA_CONST.__const: 0x1728
+   __DATA_CONST.__objc_classlist: 0x330
+   __DATA_CONST.__objc_catlist: 0x40
+   __DATA_CONST.__objc_protolist: 0xd0
+
+   __DATA_CONST.__objc_selrefs: 0x3670
+   __DATA_CONST.__objc_protorefs: 0x30
+   __DATA_CONST.__objc_superrefs: 0x2a8
+-  __DATA_CONST.__objc_arraydata: 0x278
+-  __AUTH_CONST.__auth_got: 0xf38
+-  __AUTH_CONST.__auth_ptr: 0x2b8
+-  __AUTH_CONST.__const: 0x3930
++  __DATA_CONST.__objc_arraydata: 0x280
++  __AUTH_CONST.__auth_got: 0xf58
++  __AUTH_CONST.__auth_ptr: 0x2c0
++  __AUTH_CONST.__const: 0x3908
+   __AUTH_CONST.__cfstring: 0x98c0
+   __AUTH_CONST.__objc_const: 0x9930
+   __AUTH_CONST.__objc_intobj: 0x498
+
+   __AUTH.__objc_data: 0x23f0
+   __AUTH.__data: 0x2a0
+   __DATA.__objc_ivar: 0x6b4
+-  __DATA.__data: 0xf08
++  __DATA.__data: 0xf28
+   __DATA.__bss: 0x3860
+   __DATA.__common: 0x30
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+
+   - /usr/lib/swift/libswiftOSLog.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftQuartzCore.dylib
++  - /usr/lib/swift/libswiftSpatial.dylib
+   - /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: EC19D7E1-1E5E-3C30-8AFB-B421D1E34616
+-  Functions: 3393
+-  Symbols:   6721
++  UUID: D785B3D1-270C-3711-A2F4-36ABBC46E5F8
++  Functions: 3414
++  Symbols:   6771
+   CStrings:  0
+ 
+Symbols:
++ WDSafariDriverMain.cold.9
++ _OUTLINED_FUNCTION_8
++ __71-[WDSafariDriverXPCClient runServerOnPort:bidiPort:captureDiagnostics:]_block_invoke.cold.1
++ __71-[WDSafariDriverXPCClient runServerOnPort:bidiPort:captureDiagnostics:]_block_invoke_2.cold.1
++ __ZN5mpark24throw_bad_variant_accessEv
++ __ZNSt3__123__lower_bound_bisectingB9sqn210106INS_17_ClassicAlgPolicyEPKNS_4pairIN3WTF28ComparableASCIISubsetLiteralILNS3_11ASCIISubsetE0EEE30WDProtocolAutomationVirtualKeyEENS3_20ComparableStringViewENS_10__identityEZNKS3_14SortedArrayMapIS8_Lm70EE6tryGetINS3_6StringEEEPKS7_RKT_EUlRSJ_RT0_E_EESN_SN_RKT1_NS_15iterator_traitsISN_E15difference_typeERT3_RT2_
++ __ZNSt3__123__lower_bound_bisectingB9sqn210106INS_17_ClassicAlgPolicyEPKNS_4pairIN3WTF28ComparableASCIISubsetLiteralILNS3_11ASCIISubsetE0EEE32WDProtocolAutomationErrorMessageEENS3_20ComparableStringViewENS_10__identityEZNKS3_14SortedArrayMapIS8_Lm22EE6tryGetINS3_6StringEEEPKS7_RKT_EUlRSJ_RT0_E_EESN_SN_RKT1_NS_15iterator_traitsISN_E15difference_typeERT3_RT2_
++ __ZNSt3__127__throw_bad_optional_accessB9sqn210106Ev
++ __ZSt9terminatev
++ __ZZN9Inspector18fromProtocolStringI30WDProtocolAutomationVirtualKeyEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI31WDProtocolAutomationKeyModifierEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI31WDProtocolAutomationMouseButtonEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI32WDProtocolAutomationErrorMessageEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI35WDProtocolAutomationInputSourceTypeEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI35WDProtocolAutomationMouseMoveOriginEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI35WDProtocolAutomationPermissionStateEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI36WDProtocolAutomationCoordinateSystemEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI36WDProtocolAutomationMouseInteractionEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI36WDProtocolAutomationPageLoadStrategyEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI40WDProtocolAutomationCookieSameSitePolicyEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI41WDProtocolAutomationAuthenticatorProtocolEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI42WDProtocolAutomationAuthenticatorTransportEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI43WDProtocolAutomationKeyboardInteractionTypeEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI47WDProtocolAutomationBrowsingContextPresentationEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __ZZN9Inspector18fromProtocolStringI47WDProtocolAutomationWebExtensionResourceOptionsEENSt3__18optionalIT_EERKN3WTF6StringEE3map
++ __swift_FORCE_LOAD_$_swiftSpatial
++ __swift_FORCE_LOAD_$_swiftSpatial_$_WebDriver
++ _objc_msgSend$clientDidConnect:for:
++ _objc_msgSend$clientDidDisconnect:
++ _objc_msgSend$didReceiveMessage:from:
++ _objc_msgSend$init
++ _objc_msgSend$initWithBool:
++ _objc_msgSend$initWithDomain:code:userInfo:
++ _objc_msgSend$initWithDouble:
++ _objc_msgSend$initWithInteger:
++ _objc_msgSend$notificationManager
++ _objc_msgSend$processBidiMessage:
++ _objc_msgSend$webSocketServer:clientDidConnectOn:
++ _objc_msgSend$webSocketServer:didFailReceiveWithError:on:
++ _objc_msgSend$webSocketServer:didFailSendWithError:on:
++ _objc_msgSend$webSocketServer:didReceiveMessage:on:
++ _objc_msgSend$webSocketServerShouldAcceptIncomingClient:
++ _swift_willThrowTypedImpl
++ _symbolic Say_____G 8Dispatch0A13WorkItemFlagsV
++ _symbolic ypSg
+- _ZN3WTF7HashMapINS_6StringENS_3RefINS_8JSONImpl5ValueENS_12RawPtrTraitsIS4_EENS_21DefaultRefDerefTraitsIS4_EEEENS_11DefaultHashIS1_EENS_10HashTraitsIS1_EENSC_IS9_EENS_15HashTableTraitsELNS_17ShouldValidateKeyE1ENS_10FastMallocEE9inlineSetIRKS1_NS2_INS3_10ObjectBaseENS5_ISM_EENS7_ISM_EEEEEENS_18HashTableAddResultINS_17HashTableIteratorINS_9HashTableIS1_NS_12KeyValuePairIS1_S9_EENS_24KeyValuePairKeyExtractorISU_EESB_NSI_18KeyValuePairTraitsESD_SH_EES1_SU_SW_SB_SX_SD_EEEEOT_OT0_.cold.2
+- _ZN3WTF7HashMapINS_6StringENS_3RefINS_8JSONImpl5ValueENS_12RawPtrTraitsIS4_EENS_21DefaultRefDerefTraitsIS4_EEEENS_11DefaultHashIS1_EENS_10HashTraitsIS1_EENSC_IS9_EENS_15HashTableTraitsELNS_17ShouldValidateKeyE1ENS_10FastMallocEE9inlineSetIRKS1_S9_EENS_18HashTableAddResultINS_17HashTableIteratorINS_9HashTableIS1_NS_12KeyValuePairIS1_S9_EENS_24KeyValuePairKeyExtractorISQ_EESB_NSI_18KeyValuePairTraitsESD_SH_EES1_SQ_SS_SB_ST_SD_EEEEOT_OT0_.cold.2
+- _ZN9Inspector11toObjCArrayI36WDProtocolAutomationInputSourceStateEEP7NSArrayON3WTF6RefPtrINS4_8JSONImpl5ArrayENS4_12RawPtrTraitsIS7_EENS4_21DefaultRefDerefTraitsIS7_EEEE.cold.2
+- __ZNSt3__123__lower_bound_bisectingB8sn200100INS_17_ClassicAlgPolicyEPKNS_4pairIN3WTF28ComparableASCIISubsetLiteralILNS3_11ASCIISubsetE0EEE30WDProtocolAutomationVirtualKeyEENS3_20ComparableStringViewENS_10__identityEZNKS3_14SortedArrayMapIA70_S8_E6tryGetINS3_6StringEEEPKS7_RKT_EUlRSK_RT0_E_EESO_SO_RKT1_NS_15iterator_traitsISO_E15difference_typeERT3_RT2_
+- __ZNSt3__123__lower_bound_bisectingB8sn200100INS_17_ClassicAlgPolicyEPKNS_4pairIN3WTF28ComparableASCIISubsetLiteralILNS3_11ASCIISubsetE0EEE32WDProtocolAutomationErrorMessageEENS3_20ComparableStringViewENS_10__identityEZNKS3_14SortedArrayMapIA22_S8_E6tryGetINS3_6StringEEEPKS7_RKT_EUlRSK_RT0_E_EESO_SO_RKT1_NS_15iterator_traitsISO_E15difference_typeERT3_RT2_
+- __ZNSt3__127__throw_bad_optional_accessB8sn200100Ev
+- __ZZN9Inspector18fromProtocolStringI30WDProtocolAutomationVirtualKeyEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI31WDProtocolAutomationKeyModifierEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI31WDProtocolAutomationMouseButtonEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI32WDProtocolAutomationErrorMessageEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI35WDProtocolAutomationInputSourceTypeEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI35WDProtocolAutomationMouseMoveOriginEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI35WDProtocolAutomationPermissionStateEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI36WDProtocolAutomationCoordinateSystemEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI36WDProtocolAutomationMouseInteractionEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI36WDProtocolAutomationPageLoadStrategyEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI40WDProtocolAutomationCookieSameSitePolicyEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI41WDProtocolAutomationAuthenticatorProtocolEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI42WDProtocolAutomationAuthenticatorTransportEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI43WDProtocolAutomationKeyboardInteractionTypeEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI47WDProtocolAutomationBrowsingContextPresentationEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+- __ZZN9Inspector18fromProtocolStringI47WDProtocolAutomationWebExtensionResourceOptionsEENSt3__18optionalIT_EERKN3WTF6StringEE8mappings
+
+```

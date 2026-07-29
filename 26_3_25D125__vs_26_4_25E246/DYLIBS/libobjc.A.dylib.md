@@ -1,0 +1,227 @@
+## libobjc.A.dylib
+
+> `/usr/lib/libobjc.A.dylib`
+
+```diff
+
+-951.1.0.0.0
+-  __TEXT.__text: 0x411a0
++951.7.0.0.0
++  __TEXT.__text: 0x4084c
+   __TEXT.__auth_stubs: 0x880
+   __TEXT.__delay_helper: 0x114
+   __TEXT.__objc_methlist: 0x5ec
+-  __TEXT.__const: 0x4140
++  __TEXT.__const: 0x4130
+   __TEXT.__objc_opt_ro: 0x4000
+   __TEXT.__cstring: 0x4ec5
+-  __TEXT.__gcc_except_tab: 0xb78
++  __TEXT.__gcc_except_tab: 0xb70
+   __TEXT.__dof_objc_runt: 0x1138
+   __TEXT.__objc_init_offs: 0x0
+-  __TEXT.__unwind_info: 0xda8
++  __TEXT.__unwind_info: 0xdb0
+   __TEXT.__objc_classname: 0x4d
+   __TEXT.__objc_methname: 0x3c1
+   __TEXT.__objc_methtype: 0x11e
+
+   __DATA.__objc_ivar: 0x8
+   __DATA.__data: 0xc0
+   __DATA.__crash_info: 0x148
+-  __DATA.__bss: 0x458
+-  __DATA.__common: 0x18
++  __DATA.__bss: 0x498
++  __DATA.__common: 0x20
+   __DATA_DIRTY.__objc_data: 0x140
+   __DATA_DIRTY.__data: 0x948
+-  __DATA_DIRTY.__bss: 0x5a6c
++  __DATA_DIRTY.__bss: 0x5a2c
+   __DATA_DIRTY.__common: 0x20
+   - /usr/lib/libRosetta.dylib
+   - /usr/lib/libSystem.B.dylib
+
+   - /usr/lib/libc++abi.dylib
+   - /usr/lib/libobjc-env.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+-  UUID: 9E66CFF2-3EBD-3242-8166-D5D0C204755B
+-  Functions: 931
+-  Symbols:   1498
++  UUID: 2E858E25-1FF6-3DA6-84F6-911630620512
++  Functions: 932
++  Symbols:   1499
+   CStrings:  0
+ 
+Symbols:
++ GCC_except_table285
++ GCC_except_table316
++ GCC_except_table323
++ GCC_except_table329
++ GCC_except_table334
++ GCC_except_table339
++ GCC_except_table340
++ GCC_except_table348
++ GCC_except_table351
++ GCC_except_table381
++ GCC_except_table391
++ GCC_except_table397
++ GCC_except_table400
++ GCC_except_table403
++ GCC_except_table406
++ GCC_except_table408
++ GCC_except_table420
++ GCC_except_table442
++ GCC_except_table446
++ GCC_except_table451
++ GCC_except_table452
++ GCC_except_table455
++ GCC_except_table456
++ GCC_except_table459
++ GCC_except_table462
++ GCC_except_table470
++ GCC_except_table473
++ GCC_except_table478
++ GCC_except_table479
++ GCC_except_table488
++ GCC_except_table489
++ GCC_except_table493
++ GCC_except_table498
++ GCC_except_table504
++ GCC_except_table509
++ GCC_except_table526
++ GCC_except_table568
++ GCC_except_table569
++ GCC_except_table579
++ GCC_except_table582
++ GCC_except_table586
++ GCC_except_table634
++ GCC_except_table639
++ GCC_except_table640
++ GCC_except_table643
++ GCC_except_table650
++ GCC_except_table653
++ GCC_except_table740
++ GCC_except_table741
++ GCC_except_table744
++ GCC_except_table838
++ __ZL18startWeakTableScanv
++ __ZL27methodSetImplementationHook
++ __ZN10objc_class27printInstancesRequireRawIsaEb
++ __ZNKSt3__110__function6__funcIZ12appendHeaderE3$_0FvPK18segment_command_64lEE7__cloneEPNS0_6__baseIS6_EE
++ __ZNKSt3__110__function6__funcIZ12appendHeaderE3$_0FvPK18segment_command_64lEE7__cloneEv
++ __ZNKSt3__110__function6__funcIZ12removeHeaderE3$_0FvPK18segment_command_64lEE7__cloneEPNS0_6__baseIS6_EE
++ __ZNKSt3__110__function6__funcIZ12removeHeaderE3$_0FvPK18segment_command_64lEE7__cloneEv
++ __ZNSt3__110__function12__value_funcIFvPK18segment_command_64lEED2B9nqn210106Ev
++ __ZNSt3__110__function6__funcIZ12appendHeaderE3$_0FvPK18segment_command_64lEE18destroy_deallocateEv
++ __ZNSt3__110__function6__funcIZ12appendHeaderE3$_0FvPK18segment_command_64lEE7destroyEv
++ __ZNSt3__110__function6__funcIZ12appendHeaderE3$_0FvPK18segment_command_64lEED0Ev
++ __ZNSt3__110__function6__funcIZ12appendHeaderE3$_0FvPK18segment_command_64lEED1Ev
++ __ZNSt3__110__function6__funcIZ12appendHeaderE3$_0FvPK18segment_command_64lEEclEOS5_Ol
++ __ZNSt3__110__function6__funcIZ12removeHeaderE3$_0FvPK18segment_command_64lEE18destroy_deallocateEv
++ __ZNSt3__110__function6__funcIZ12removeHeaderE3$_0FvPK18segment_command_64lEE7destroyEv
++ __ZNSt3__110__function6__funcIZ12removeHeaderE3$_0FvPK18segment_command_64lEED0Ev
++ __ZNSt3__110__function6__funcIZ12removeHeaderE3$_0FvPK18segment_command_64lEED1Ev
++ __ZNSt3__110__function6__funcIZ12removeHeaderE3$_0FvPK18segment_command_64lEEclEOS5_Ol
++ __ZNSt3__112construct_atB9nqn210106IN8method_t9bigSignedEJS2_EPS2_EEPT_S5_DpOT0_
++ __ZNSt3__125__throw_bad_function_callB9nqn210106Ev
++ __ZNSt3__127__insertion_sort_incompleteB9nqn210106INS_17_ClassicAlgPolicyERZN4objc10SafeRanges4findEmRjE3$_0PNS3_5RangeEEEbT1_S9_T0_
++ __ZNSt3__16vectorI29_dyld_objc_notify_mapped_infoNS_9allocatorIS1_EEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__16vectorINS_4pairIPK14mach_header_64ZL21withHeaderInfoForPathIZ24objc_copyClassesForImageE3$_0EvPKcRKT_E11uuidWrapperEENS_9allocatorISD_EEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__16vectorINS_4pairIPK14mach_header_64ZL21withHeaderInfoForPathIZ27objc_copyClassNamesForImageE3$_0EvPKcRKT_E11uuidWrapperEENS_9allocatorISD_EEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__16vectorIPK14mach_header_64NS_9allocatorIS3_EEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__17__sort5B9nqn210106INS_17_ClassicAlgPolicyERZN4objc10SafeRanges4findEmRjE3$_0PNS3_5RangeELi0EEEvT1_S9_S9_S9_S9_T0_
++ __ZNSt3__18_IterOpsINS_17_ClassicAlgPolicyEE9iter_swapB9nqn210106IRPN8method_t9bigSignedES7_EEvOT_OT0_
++ __ZSt28__throw_bad_array_new_lengthB9nqn210106v
++ __ZTVNSt3__110__function6__funcIZ12appendHeaderE3$_0FvPK18segment_command_64lEEE
++ __ZTVNSt3__110__function6__funcIZ12removeHeaderE3$_0FvPK18segment_command_64lEEE
++ ___ZL13setSuperclassP10objc_classS0__block_invoke.191
++ ___ZL32objc_getRealizedClassList_nolockPP10objc_classm_block_invoke.172
++ __destroy_helper_block_e8_32.713
++ __objc_setHook_methodSetImplementation
++ _objc_debug_methodSetImplementationCallCount
+- GCC_except_table288
+- GCC_except_table319
+- GCC_except_table325
+- GCC_except_table331
+- GCC_except_table336
+- GCC_except_table341
+- GCC_except_table342
+- GCC_except_table350
+- GCC_except_table353
+- GCC_except_table384
+- GCC_except_table394
+- GCC_except_table398
+- GCC_except_table401
+- GCC_except_table405
+- GCC_except_table407
+- GCC_except_table414
+- GCC_except_table426
+- GCC_except_table443
+- GCC_except_table448
+- GCC_except_table453
+- GCC_except_table454
+- GCC_except_table457
+- GCC_except_table460
+- GCC_except_table461
+- GCC_except_table468
+- GCC_except_table472
+- GCC_except_table477
+- GCC_except_table480
+- GCC_except_table481
+- GCC_except_table491
+- GCC_except_table496
+- GCC_except_table500
+- GCC_except_table503
+- GCC_except_table512
+- GCC_except_table513
+- GCC_except_table528
+- GCC_except_table570
+- GCC_except_table571
+- GCC_except_table581
+- GCC_except_table584
+- GCC_except_table588
+- GCC_except_table638
+- GCC_except_table641
+- GCC_except_table642
+- GCC_except_table645
+- GCC_except_table652
+- GCC_except_table655
+- GCC_except_table742
+- GCC_except_table745
+- GCC_except_table746
+- GCC_except_table840
+- __ZN4objc16DenseMapIteratorIPKcP8ProtocolNS_17DenseMapValueInfoIS4_EENS_12DenseMapInfoIS2_EENS_6detail12DenseMapPairIS2_S4_EELb0EE23AdvancePastEmptyBucketsEv
+- __ZNK20relative_list_list_tI13method_list_tE10countListsEv
+- __ZNK20relative_list_list_tI15property_list_tE10countListsEv
+- __ZNK20relative_list_list_tI15protocol_list_tE10countListsEv
+- __ZNKSt3__110__function6__funcIZ12appendHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEE7__cloneEPNS0_6__baseIS8_EE
+- __ZNKSt3__110__function6__funcIZ12appendHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEE7__cloneEv
+- __ZNKSt3__110__function6__funcIZ12removeHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEE7__cloneEPNS0_6__baseIS8_EE
+- __ZNKSt3__110__function6__funcIZ12removeHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEE7__cloneEv
+- __ZNSt3__110__function12__value_funcIFvPK18segment_command_64lEED2B8nn200100Ev
+- __ZNSt3__110__function6__funcIZ12appendHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEE18destroy_deallocateEv
+- __ZNSt3__110__function6__funcIZ12appendHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEE7destroyEv
+- __ZNSt3__110__function6__funcIZ12appendHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEED0Ev
+- __ZNSt3__110__function6__funcIZ12appendHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEED1Ev
+- __ZNSt3__110__function6__funcIZ12appendHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEEclEOS7_Ol
+- __ZNSt3__110__function6__funcIZ12removeHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEE18destroy_deallocateEv
+- __ZNSt3__110__function6__funcIZ12removeHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEE7destroyEv
+- __ZNSt3__110__function6__funcIZ12removeHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEED0Ev
+- __ZNSt3__110__function6__funcIZ12removeHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEED1Ev
+- __ZNSt3__110__function6__funcIZ12removeHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEEclEOS7_Ol
+- __ZNSt3__112construct_atB8nn200100IN8method_t9bigSignedEJS2_EPS2_EEPT_S5_DpOT0_
+- __ZNSt3__125__throw_bad_function_callB8nn200100Ev
+- __ZNSt3__127__insertion_sort_incompleteB8nn200100INS_17_ClassicAlgPolicyERZN4objc10SafeRanges4findEmRjE3$_0PNS3_5RangeEEEbT1_S9_T0_
+- __ZNSt3__16vectorI29_dyld_objc_notify_mapped_infoNS_9allocatorIS1_EEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__16vectorINS_4pairIPK14mach_header_64ZL21withHeaderInfoForPathIZ24objc_copyClassesForImageE3$_0EvPKcRKT_E11uuidWrapperEENS_9allocatorISD_EEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__16vectorINS_4pairIPK14mach_header_64ZL21withHeaderInfoForPathIZ27objc_copyClassNamesForImageE3$_0EvPKcRKT_E11uuidWrapperEENS_9allocatorISD_EEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__16vectorIPK14mach_header_64NS_9allocatorIS3_EEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__17__sort5B8nn200100INS_17_ClassicAlgPolicyERZN4objc10SafeRanges4findEmRjE3$_0PNS3_5RangeELi0EEEvT1_S9_S9_S9_S9_T0_
+- __ZNSt3__18_IterOpsINS_17_ClassicAlgPolicyEE9iter_swapB8nn200100IRPN8method_t9bigSignedES7_EEvOT_OT0_
+- __ZSt28__throw_bad_array_new_lengthB8nn200100v
+- __ZTVNSt3__110__function6__funcIZ12appendHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEEE
+- __ZTVNSt3__110__function6__funcIZ12removeHeaderE3$_0NS_9allocatorIS2_EEFvPK18segment_command_64lEEE
+- ___ZL13setSuperclassP10objc_classS0__block_invoke.190
+- ___ZL32objc_getRealizedClassList_nolockPP10objc_classm_block_invoke.171
+- __destroy_helper_block_e8_32.718
+
+```

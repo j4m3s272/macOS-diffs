@@ -1,0 +1,281 @@
+## remindd
+
+> `/usr/libexec/remindd`
+
+```diff
+
+-3900.1.0.0.0
+-  __TEXT.__text: 0x799338
+-  __TEXT.__auth_stubs: 0x7fb0
+-  __TEXT.__objc_stubs: 0x100a0
+-  __TEXT.__objc_methlist: 0xa8a0
+-  __TEXT.__const: 0x27cd8
+-  __TEXT.__objc_methname: 0x23023
+-  __TEXT.__objc_classname: 0x159f
+-  __TEXT.__objc_methtype: 0x3882
+-  __TEXT.__gcc_except_tab: 0x26fc
+-  __TEXT.__cstring: 0x2057a
+-  __TEXT.__oslogstring: 0x5ca60
++3973.0.0.0.0
++  __TEXT.__text: 0x833008
++  __TEXT.__auth_stubs: 0x8320
++  __TEXT.__objc_stubs: 0x1b520
++  __TEXT.__objc_methlist: 0xa8e0
++  __TEXT.__const: 0x28708
++  __TEXT.__objc_methname: 0x277a1
++  __TEXT.__objc_classname: 0x5fc6
++  __TEXT.__objc_methtype: 0x4227
++  __TEXT.__gcc_except_tab: 0x2558
++  __TEXT.__cstring: 0x17f37
++  __TEXT.__oslogstring: 0x5d7d0
+   __TEXT.__swift5_entry: 0x8
+-  __TEXT.__swift5_typeref: 0x13af4
+-  __TEXT.__swift5_fieldmd: 0xa2b4
+-  __TEXT.__constg_swiftt: 0xc838
+-  __TEXT.__swift5_builtin: 0x3ac
+-  __TEXT.__swift5_reflstr: 0xbce5
+-  __TEXT.__swift5_assocty: 0x1eb8
+-  __TEXT.__swift5_capture: 0x5e94
+-  __TEXT.__swift5_protos: 0x2c8
+-  __TEXT.__swift5_proto: 0x1860
+-  __TEXT.__swift5_types: 0xad0
+-  __TEXT.__swift_as_entry: 0x160
+-  __TEXT.__swift_as_ret: 0x1c4
++  __TEXT.__swift5_typeref: 0x13e9a
++  __TEXT.__swift5_fieldmd: 0xa448
++  __TEXT.__constg_swiftt: 0xca24
++  __TEXT.__swift5_builtin: 0x3c0
++  __TEXT.__swift5_reflstr: 0xbdc5
++  __TEXT.__swift5_assocty: 0x1f18
++  __TEXT.__swift5_capture: 0x5e78
++  __TEXT.__swift5_protos: 0x2d4
++  __TEXT.__swift5_proto: 0x18f4
++  __TEXT.__swift5_types: 0xaf0
++  __TEXT.__swift_as_entry: 0x19c
++  __TEXT.__swift_as_ret: 0x1fc
+   __TEXT.__swift5_mpenum: 0xc4
+-  __TEXT.__info_plist: 0x459
+-  __TEXT.__unwind_info: 0x10720
+-  __TEXT.__eh_frame: 0x20814
+-  __DATA_CONST.__auth_got: 0x3fe8
+-  __DATA_CONST.__got: 0x3168
+-  __DATA_CONST.__auth_ptr: 0x2658
+-  __DATA_CONST.__const: 0x25108
++  __TEXT.__info_plist: 0x454
++  __TEXT.__unwind_info: 0x102a0
++  __TEXT.__eh_frame: 0x1f60c
++  __DATA_CONST.__auth_got: 0x41a0
++  __DATA_CONST.__got: 0x32b0
++  __DATA_CONST.__auth_ptr: 0x27b0
++  __DATA_CONST.__const: 0x24c48
+   __DATA_CONST.__cfstring: 0x50e0
+-  __DATA_CONST.__objc_classlist: 0xbc8
++  __DATA_CONST.__objc_classlist: 0xbd0
+   __DATA_CONST.__objc_catlist: 0x110
+   __DATA_CONST.__objc_catlist2: 0x10
+   __DATA_CONST.__objc_protolist: 0x520
+
+   __DATA_CONST.__objc_arrayobj: 0x360
+   __DATA_CONST.__objc_dictobj: 0x140
+   __DATA_CONST.__objc_doubleobj: 0x30
+-  __DATA.__objc_const: 0x1d030
+-  __DATA.__objc_selrefs: 0x7a28
++  __DATA.__objc_const: 0x1d1a8
++  __DATA.__objc_selrefs: 0x7a78
+   __DATA.__objc_ivar: 0x480
+-  __DATA.__objc_data: 0x8438
+-  __DATA.__data: 0x1def0
++  __DATA.__objc_data: 0x8440
++  __DATA.__data: 0x1e1c0
+   __DATA.__objc_stublist: 0x38
+-  __DATA.__bss: 0x22ae0
+-  __DATA.__common: 0x9e8
++  __DATA.__bss: 0x23af0
++  __DATA.__common: 0x9f0
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+   - /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+
+   - /System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration
+   - /System/Library/Frameworks/UserNotifications.framework/Versions/A/UserNotifications
+   - /System/Library/Frameworks/_LocationEssentials.framework/Versions/A/_LocationEssentials
++  - /System/Library/PrivateFrameworks/AppIntentsServices.framework/Versions/A/AppIntentsServices
+   - /System/Library/PrivateFrameworks/AppleAccount.framework/Versions/A/AppleAccount
+   - /System/Library/PrivateFrameworks/ApplePushService.framework/Versions/A/ApplePushService
+   - /System/Library/PrivateFrameworks/BehaviorMiner.framework/Versions/A/BehaviorMiner
+
+   - /System/Library/PrivateFrameworks/GenerativeModelsFoundation.framework/Versions/A/GenerativeModelsFoundation
+   - /System/Library/PrivateFrameworks/IntelligencePlatform.framework/Versions/A/IntelligencePlatform
+   - /System/Library/PrivateFrameworks/InternalSwiftProtobuf.framework/Versions/A/InternalSwiftProtobuf
++  - /System/Library/PrivateFrameworks/LinkMetadata.framework/Versions/A/LinkMetadata
++  - /System/Library/PrivateFrameworks/LinkServices.framework/Versions/A/LinkServices
+   - /System/Library/PrivateFrameworks/MobileAsset.framework/Versions/A/MobileAsset
+   - /System/Library/PrivateFrameworks/ModelCatalog.framework/Versions/A/ModelCatalog
+   - /System/Library/PrivateFrameworks/PromptKit.framework/Versions/A/PromptKit
+   - /System/Library/PrivateFrameworks/ReminderKit.framework/Versions/A/ReminderKit
+   - /System/Library/PrivateFrameworks/ReminderKitInternal.framework/Versions/A/ReminderKitInternal
++  - /System/Library/PrivateFrameworks/ReplicatorServices.framework/Versions/A/ReplicatorServices
+   - /System/Library/PrivateFrameworks/TCC.framework/Versions/A/TCC
+   - /System/Library/PrivateFrameworks/TokenGeneration.framework/Versions/A/TokenGeneration
+   - /System/Library/PrivateFrameworks/TokenGenerationCore.framework/Versions/A/TokenGenerationCore
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 8FA5E07F-968F-36AC-A39C-56BCB12A11FD
+-  Functions: 22279
+-  Symbols:   3950
++  UUID: BB2ADD1C-AC7B-3207-A7B9-84284B71B4B6
++  Functions: 22134
++  Symbols:   4060
+   CStrings:  0
+ 
+Symbols:
++ _$s10ObjectiveC8SelectorVyACSScfC
++ _$s12FindMyLocate22PreferenceStreamChangeO11initializedyA2CmFWC
++ _$s12FindMyLocate22PreferenceStreamChangeO8meDeviceyAcA0H0VSg_tcACmFWC
++ _$s12FindMyLocate22PreferenceStreamChangeOMa
++ _$s12FindMyLocate22PreferenceStreamChangeOMn
++ _$s12FindMyLocate6DeviceVMn
++ _$s12FindMyLocate7SessionC32startMonitoringPreferencesChangeScSyAA016PreferenceStreamH0OGyYaKF
++ _$s12FindMyLocate7SessionC32startMonitoringPreferencesChangeScSyAA016PreferenceStreamH0OGyYaKFTu
++ _$s12FindMyLocate7SessionCMn
++ _$s12FindMyLocate7SessionCyAcA13RequestOriginVcfc
++ _$s13AsyncIteratorSciTl
++ _$s18AppIntentsServices0A10IdentifierV06bundleD08locationACSS_AA0A16InstanceLocationVSgtcfC
++ _$s18AppIntentsServices0A10IdentifierVMa
++ _$s18AppIntentsServices0A16EntityIdentifierP08instanceE0SSvgTj
++ _$s18AppIntentsServices0A16InstanceLocationVMa
++ _$s18AppIntentsServices0A16InstanceLocationVMn
++ _$s18AppIntentsServices0A17IntentDispatchingPAAE7perform_7options8delegateAA0aD13SuccessResultVySo7LNValueCGAA0aD13SpecificationV_AA0aD14PerformOptionsVSgAA0maD8Delegate_pSgtYaKF
++ _$s18AppIntentsServices0A17IntentDispatchingPAAE7perform_7options8delegateAA0aD13SuccessResultVySo7LNValueCGAA0aD13SpecificationV_AA0aD14PerformOptionsVSgAA0maD8Delegate_pSgtYaKFTu
++ _$s18AppIntentsServices0A19EntitySpecificationV012identifiableD014typeIdentifier08instanceH0ACSS_SStFZ
++ _$s18AppIntentsServices0A19EntitySpecificationV10identifierAA0aD10Identifier_pvg
++ _$s18AppIntentsServices0A19EntitySpecificationVAA11IntentValueAAWP
++ _$s18AppIntentsServices0A19EntitySpecificationVMa
++ _$s18AppIntentsServices0A19EntitySpecificationVMn
++ _$s18AppIntentsServices0A19IntentSpecificationV3app16actionIdentifier10parameters13schemaVersionAcA0aH0V_SSSayAA13NamedPropertyVGAA06SchemaK0VSgtcfC
++ _$s18AppIntentsServices0A19IntentSpecificationVMa
++ _$s18AppIntentsServices0A19IntentSuccessResultVMn
++ _$s18AppIntentsServices0A19IntentSuccessResultVyxGs23CustomStringConvertibleAAMc
++ _$s18AppIntentsServices0A20IntentPerformOptionsVMa
++ _$s18AppIntentsServices0A20IntentPerformOptionsVMn
++ _$s18AppIntentsServices0bC0O14InterfaceIdiomO23defaultForCurrentDeviceAESgvgZ
++ _$s18AppIntentsServices0bC0O14InterfaceIdiomOMn
++ _$s18AppIntentsServices0bC0O14PayloadPrivacyO7defaultyA2EmFWC
++ _$s18AppIntentsServices0bC0O14PayloadPrivacyOMa
++ _$s18AppIntentsServices0bC0O15localDispatcher11clientLabel6source11environment7optionsAA0A17IntentDispatching_pSS_So24LNTranscriptActionSourceVAA0aK11Environment_pAC0E7OptionsVtFZ
++ _$s18AppIntentsServices0bC0O17DispatcherOptionsV14interfaceIdiom14payloadPrivacyAeC09InterfaceG0OSg_AC07PayloadI0OtcfC
++ _$s18AppIntentsServices0bC0O17DispatcherOptionsVMa
++ _$s18AppIntentsServices13NamedPropertyV10identifier5valueACSS_xSgtcAA11IntentValueRzlufC
++ _$s18AppIntentsServices13NamedPropertyVMa
++ _$s18AppIntentsServices13NamedPropertyVMn
++ _$s18AppIntentsServices13SchemaVersionVMa
++ _$s18AppIntentsServices13SchemaVersionVMn
++ _$s18ReplicatorServices0A12RecordChangeOMa
++ _$s18ReplicatorServices0A12RecordChangeOMn
++ _$s18ReplicatorServices0A13RecordVersionV2idAA0aC0V2IDVvg
++ _$s18ReplicatorServices0A13RecordVersionVMa
++ _$s18ReplicatorServices0A5CoderC6decode_4from7versionxxm_10Foundation4DataVs6UInt64VSgtKSeRzlFZ
++ _$s18ReplicatorServices0A5CoderCMa
++ _$s18ReplicatorServices0A6ClientC13recordUpdatesScSySayAA0A12RecordChangeOGGvg
++ _$s18ReplicatorServices0A6ClientC7records9recordIDs3url15protocolVersionSDyAA0A6RecordV2IDVAIGSayAKG_10Foundation3URLVSgs6UInt64VSgtKF
++ _$s18ReplicatorServices0A6ClientCMn
++ _$s18ReplicatorServices0A6RecordV2IDV9OwnershipO2eeoiySbAG_AGtFZ
++ _$s18ReplicatorServices0A6RecordV2IDV9OwnershipOMa
++ _$s18ReplicatorServices0A6RecordV2IDV9ownershipAE9OwnershipOvg
++ _$s18ReplicatorServices0A6RecordV2IDVMa
++ _$s18ReplicatorServices0A6RecordV2IDVMn
++ _$s18ReplicatorServices0A6RecordV2IDVs23CustomStringConvertibleAAMc
++ _$s18ReplicatorServices0A6RecordV5ValueV4data10Foundation4DataVvg
++ _$s18ReplicatorServices0A6RecordV5ValueVMa
++ _$s18ReplicatorServices0A6RecordV6valuesSDys6UInt64VAC5ValueVGvg
++ _$s18ReplicatorServices0A6RecordVMa
++ _$s18ReplicatorServices0A6RecordVMn
++ _$s18ReplicatorServices0A6RecordVs23CustomStringConvertibleAAMc
++ _$s19ReminderKitInternal08REMAlarmB12ManagerErrorO015unknownScheduleF0yA2CmFWC
++ _$s19ReminderKitInternal08REMAlarmB12ManagerErrorOMa
++ _$s19ReminderKitInternal15REMFeatureFlagsOSQAAMc
++ _$s19ReminderKitInternal21REMSearchableItemTypeO11descriptionSSvg
++ _$s19ReminderKitInternal22RDUserNotificationTypeO05todayE0yACSaySo11REMObjectIDCGcACmFWC
++ _$s19ReminderKitInternal23REMAccountsListDataViewC0A6CountsV9scheduled7flagged3all5today6urgent29siriFoundInAppsRemindersCount012assignedToMerS0015recentlyDeletedrS17ByAccountObjectID10byObjectIDA2E08ComputedS9ContainerV_A4PS2iSDy10Foundation4UUIDVSiGSDyAA19REMObjectID_CodableCAPGtcfC
++ _$s19ReminderKitInternal23REMAccountsListDataViewC12FetchOptionsV31fetchGrocerySupportedInLanguageSbvg
++ _$s19ReminderKitInternal23REMAccountsListDataViewC5ModelV8accounts07defaultE014reminderCounts13hashtagLabels05smarte7HashtagN043userDefinedVisibilityOfPredefinedSmartLists013orderedPinnedW025suggestGroceriesDismissed26grocerySupportedInLanguageAESayAE7AccountVG_AA15REMList_CodableCSgAC0aL0VSayAA23REMHashtagLabel_CodableCGSaySSGSDySo08REMSmartE4TypeaSo08REMSmarte4UserrS0VGSayAE0yE0OGSbSgA7_tcfC
++ _$s19ReminderKitInternal24REMRemindersListDataViewO16SortingDirectionOSQAAMc
++ _$s19ReminderKitInternal24REMRemindersListDataViewO16UrgentAlarmModelV04flatJ006urgenti5SmartE0AeC04FlatJ0V_AA08REMSmartE8_CodableCSgtcfC
++ _$s19ReminderKitInternal24REMRemindersListDataViewO16UrgentAlarmModelVMa
++ _$s19ReminderKitInternal24REMRemindersListDataViewO16UrgentAlarmModelVMn
++ _$s19ReminderKitInternal24REMRemindersListDataViewO16UrgentAlarmModelVSEAAMc
++ _$s19ReminderKitInternal24REMRemindersListDataViewO16UrgentAlarmModelVSeAAMc
++ _$s19ReminderKitInternal24REMRemindersListDataViewO21UrgentAlarmInvocationC10ParametersV13configurationAC18FetchConfigurationVvg
++ _$s19ReminderKitInternal24REMRemindersListDataViewO21UrgentAlarmInvocationC10ParametersVMa
++ _$s19ReminderKitInternal24REMRemindersListDataViewO21UrgentAlarmInvocationC10ParametersVSeAAMc
++ _$s19ReminderKitInternal24REMRemindersListDataViewO21UrgentAlarmInvocationCAA25REMSwiftInvocableProtocolAAMc
++ _$s19ReminderKitInternal24REMRemindersListDataViewO21UrgentAlarmInvocationCMa
++ _$s19ReminderKitInternal24REMRemindersListDataViewO21UrgentAlarmInvocationCMn
++ _$s19ReminderKitInternal26RDUserNotificationCategoryOSQAAMc
++ _$s19ReminderKitInternal34REMCustomSmartListFilterDescriptorC0G4DateOSQAAMc
++ _$s19ReminderKitInternal34REMCustomSmartListFilterDescriptorC0G4TimeOSQAAMc
++ _$s19ReminderKitInternal34REMCustomSmartListFilterDescriptorC18PostFetchPredicateO010FilterableA0V10identifier14listIdentifier07accountO0011displayDateR00qR8IsAllDay0qR14SecondsFromGMT13alarmTriggers8priority7flagged9completed20isUrgentStateEnabledAG10Foundation4UUIDVSg_A2vS0R0VSgSbSgSiSgSaySo15REMAlarmTriggerCGSgSo24REMReminderPriorityLevelVSgA3ZtcfC
++ _$s19ReminderKitInternal34REMCustomSmartListFilterDescriptorC18PostFetchPredicateO010FilterableA0V20isUrgentStateEnabledSbSgvg
++ _$s19ReminderKitInternal7PromiseC3all2on_ACySayxGGSo17OS_dispatch_queueC_qd__tSlRd__ACyxG7ElementRtd__lFZ
++ _$sSb18AppIntentsServices11IntentValueAAWP
++ _$sScI4next9isolation7ElementQzSgScA_pSgYi_tYa7FailureQzYKFTj
++ _$sScI4next9isolation7ElementQzSgScA_pSgYi_tYa7FailureQzYKFTjTu
++ _$sScM6sharedScMvgZ
++ _$sScMMa
++ _$sScMScAsWP
++ _$sScP8rawValueScPs5UInt8V_tcfC
++ _$sScS_15bufferingPolicy_ScSyxGxm_ScS12ContinuationV09BufferingB0Oyx__GyADyx_GXEtcfC
++ _$sScSyxGScisMc
++ _$sScT6cancelyyF
++ _$sSci13AsyncIteratorSci_ScITn
++ _$sSci17makeAsyncIterator0bC0QzyFTj
++ _$sSciMp
++ _$sSciTL
++ _$sSo13LNEnvironmentC18AppIntentsServices0B17IntentEnvironmentACWP
++ _$sSo28CSSearchableItemAttributeSetC10AppIntentsE9associate24entityInstanceIdentifier0h4TypeJ012displayTitle0L8Subtitle0L8Synonyms15typeDisplayName0pqO018propertyDictionary8priority06schemaJ0ySS_S3SSgSaySSGAoPSDySSypGSiAOtF
++ _$sSo28CSSearchableItemAttributeSetC19ReminderKitInternalE16rem_itemTypeNameSSSgvs
++ _$ss13DecodingErrorO12typeMismatchyABypXp_AB7ContextVtcABmFWC
++ _$ss13DecodingErrorO7ContextV10codingPath16debugDescription010underlyingB0ADSays9CodingKey_pG_SSs0B0_pSgtcfC
++ _$ss13DecodingErrorO7ContextVMn
++ _$ss13DecodingErrorOMa
++ _$ss13DecodingErrorOs0B0sWP
++ _$ss15ContiguousArrayV28_allocateBufferUninitialized15minimumCapacitys01_abD0VyxGSi_tFZ
++ _$ss16AsyncMapSequenceVMn
++ _$ss16AsyncMapSequenceV_9transformAByxq_Gx_q_7ElementQzYactcfC
++ _$ss16AsyncMapSequenceVyxq_GScisMc
++ _$ss20CollectionDifferenceV6ChangeOMn
++ _$ss22KeyedDecodingContainerV06nestedC07keyedBy6forKeyAByqd__Gqd__m_xtKs06CodingH0Rd__lF
++ _$ss22KeyedDecodingContainerV10codingPathSays9CodingKey_pGvg
++ _$ss22KeyedDecodingContainerV7allKeysSayxGvg
++ _$ss22KeyedEncodingContainerV06nestedC07keyedBy6forKeyAByqd__Gqd__m_xts06CodingH0Rd__lF
++ _OBJC_CLASS_$_LNEntityIdentifier
++ _OBJC_CLASS_$_LNEnvironment
++ _REMAppIntentsGroupSchemaIdentifier
++ _REMAppIntentsListSchemaIdentifier
++ _REMAppIntentsReminderSchemaIdentifier
++ _REMAppIntentsSectionSchemaIdentifier
++ _REMSmartListTypeUrgent
++ _object_getClass
++ _swift_getOpaqueTypeConformance2
+- _$s12FindMyLocate7SessionC06sharedD0yAcA13RequestOriginVFZ
+- _$s19ReminderKitInternal22RDUserNotificationTypeO05todayE0yA2CmFWC
+- _$s19ReminderKitInternal23REMAccountsListDataViewC0A6CountsV9scheduled7flagged3all5today29siriFoundInAppsRemindersCount012assignedToMeqR0015recentlyDeletedqR17ByAccountObjectID02byZ2IDA2E08ComputedR9ContainerV_A3OS2iSDy10Foundation4UUIDVSiGSDyAA19REMObjectID_CodableCAOGtcfC
+- _$s19ReminderKitInternal23REMAccountsListDataViewC5ModelV8accounts07defaultE014reminderCounts13hashtagLabels05smarte7HashtagN043userDefinedVisibilityOfPredefinedSmartLists013orderedPinnedW025suggestGroceriesDismissedAESayAE7AccountVG_AA15REMList_CodableCSgAC0aL0VSayAA23REMHashtagLabel_CodableCGSaySSGSDySo08REMSmartE4TypeaSo08REMSmarte4UserrS0VGSayAE0yE0OGSbSgtcfC
+- _$s19ReminderKitInternal24REMRemindersListDataViewO13FetchSubtasksOSYAAMc
+- _$s19ReminderKitInternal24REMRemindersListDataViewO16SortingDirectionOSYAAMc
+- _$s19ReminderKitInternal26RDUserNotificationCategoryOSYAAMc
+- _$s19ReminderKitInternal34REMCustomSmartListFilterDescriptorC18PostFetchPredicateO010FilterableA0V10identifier14listIdentifier07accountO0011displayDateR00qR8IsAllDay0qR14SecondsFromGMT13alarmTriggers8priority7flagged9completedAG10Foundation4UUIDVSg_A2uR0R0VSgSbSgSiSgSaySo15REMAlarmTriggerCGSgSo24REMReminderPriorityLevelVSgA2YtcfC
+- _$s19ReminderKitInternal7PromiseC3allyACySayxGGqd__SlRd__ACyxG7ElementRtd__lFZ
+- _$sSDyq_Sgxcig
+- _$sSDyq_Sgxcis
+- _$sSTsE6reduceyqd__qd___qd__qd___7ElementQztKXEtKlF
+- _$sSY8rawValue03RawB0QzvgTj
+- _$sSo28CSSearchableItemAttributeSetC10AppIntentsE9associate24entityInstanceIdentifier0h4TypeJ012displayTitle0L8Subtitle0L8Synonyms15typeDisplayName0pqO018propertyDictionary8priorityySS_S3SSgSaySSGAnOSDySSypGSitF
+- _malloc
+- _memset_pattern16
+- _swift_deallocUninitializedObject
+- _swift_initStaticObject
+
+```

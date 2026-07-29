@@ -1,0 +1,523 @@
+## RAQLPreviewExtension
+
+> `/System/Library/PrivateFrameworks/AssetViewer.framework/PlugIns/RAQLPreviewExtension.appex/Contents/MacOS/RAQLPreviewExtension`
+
+```diff
+
+-533.40.3.0.0
+-  __TEXT.__text: 0x6625c
+-  __TEXT.__auth_stubs: 0x34b0
+-  __TEXT.__objc_stubs: 0x4e0
++533.100.2.0.0
++  __TEXT.__text: 0x6e3bc
++  __TEXT.__auth_stubs: 0x34e0
++  __TEXT.__objc_stubs: 0x12c0
+   __TEXT.__objc_methlist: 0x590
+-  __TEXT.__const: 0x3368
+-  __TEXT.__cstring: 0x1b79
+-  __TEXT.__swift5_typeref: 0x306f
++  __TEXT.__const: 0x3430
++  __TEXT.__swift5_typeref: 0x300f
+   __TEXT.__constg_swiftt: 0x1640
+-  __TEXT.__objc_methname: 0x139a
++  __TEXT.__cstring: 0x1082
++  __TEXT.__objc_classname: 0x571
++  __TEXT.__objc_methname: 0x1b33
++  __TEXT.__objc_methtype: 0x53d
+   __TEXT.__swift5_reflstr: 0xec5
+   __TEXT.__swift5_fieldmd: 0xf64
+   __TEXT.__oslogstring: 0x26a5
+
+   __TEXT.__swift5_assocty: 0x270
+   __TEXT.__swift5_proto: 0x174
+   __TEXT.__swift5_types: 0x10c
+-  __TEXT.__objc_classname: 0xf3
+-  __TEXT.__objc_methtype: 0x461
+   __TEXT.__swift5_capture: 0x7cc
+   __TEXT.__swift5_protos: 0x24
+   __TEXT.__swift_as_entry: 0x78
+   __TEXT.__swift_as_ret: 0x74
+   __TEXT.__swift5_mpenum: 0x10
+-  __TEXT.__unwind_info: 0x1300
+-  __TEXT.__eh_frame: 0x1e6c
+-  __DATA_CONST.__auth_got: 0x1a60
+-  __DATA_CONST.__got: 0x778
+-  __DATA_CONST.__auth_ptr: 0xaf0
++  __TEXT.__unwind_info: 0x1298
++  __TEXT.__eh_frame: 0x1ef4
++  __DATA_CONST.__auth_got: 0x1a78
++  __DATA_CONST.__got: 0x7c8
++  __DATA_CONST.__auth_ptr: 0xb00
+   __DATA_CONST.__const: 0x2920
+   __DATA_CONST.__cfstring: 0xe0
+   __DATA_CONST.__objc_classlist: 0xb8
+
+   __DATA.__objc_selrefs: 0x658
+   __DATA.__objc_ivar: 0x24
+   __DATA.__objc_data: 0x7a0
+-  __DATA.__data: 0x2758
++  __DATA.__data: 0x27b0
+   __DATA.__objc_stublist: 0x8
+   __DATA.__common: 0x158
+-  __DATA.__bss: 0x2b08
++  __DATA.__bss: 0x2b18
+   - /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+
+   - /System/Library/PrivateFrameworks/CoreRealityIO.framework/Versions/A/CoreRealityIO
+   - /System/Library/PrivateFrameworks/CoreUtilsSwift.framework/Versions/A/CoreUtilsSwift
+   - /System/Library/PrivateFrameworks/RealityIO.framework/Versions/A/RealityIO
+-  - /System/Library/PrivateFrameworks/USDKit.framework/Versions/A/USDKit
++  - /System/Library/PrivateFrameworks/USDObjCKit.framework/Versions/A/USDObjCKit
+   - /usr/lib/libMobileGestalt.dylib
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libc++.1.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: C5365ACD-F41C-3EF4-A75E-27B1DCB44C85
+-  Functions: 1696
+-  Symbols:   14039
++  UUID: 9BCBA4E9-107E-35A6-BD0B-1A0D92DA5A3D
++  Functions: 1685
++  Symbols:   14102
+   CStrings:  0
+ 
+Symbols:
++ $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.228
++ $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.228TQ0_
++ $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.228Tu
++ $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.244
++ $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.244TQ0_
++ $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.244Tu
++ $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.249
++ $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.249TQ0_
++ $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.249Tu
++ $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.259
++ $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.259TQ0_
++ $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.259Tu
++ $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.214
++ $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.214TQ0_
++ $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.214Tu
++ $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.239
++ $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.239TQ0_
++ $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.239Tu
++ $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.254
++ $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.254TQ0_
++ $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.254Tu
++ $s20RAQLPreviewExtension11AssetLoaderV14importUSDZFile33_F800FD6F264EC0B6F1381EA0516D44BDLL4info10completionyAC15LoadInformationV_ys6ResultOyAC12FileMetadataV_AC05SceneS0Vts5Error_pGctFZyAQcfU1_TA.178
++ $s20RAQLPreviewExtension11AssetLoaderV18importModelFileCDM33_F800FD6F264EC0B6F1381EA0516D44BDLL4info9modelType10completion9RealityIO5StageCSgAC15LoadInformationV_AC0G8MetadataV0gT0Oys6ResultOyAP_AC05SceneZ0Vts5Error_pGctFZyycfU1_yyXEfU0_TA.203
++ $s20RAQLPreviewExtension11AssetLoaderV18importModelFileCDM33_F800FD6F264EC0B6F1381EA0516D44BDLL4info9modelType10completion9RealityIO5StageCSgAC15LoadInformationV_AC0G8MetadataV0gT0Oys6ResultOyAP_AC05SceneZ0Vts5Error_pGctFZyycfU1_yyXEfU_TA.202
++ $s20RAQLPreviewExtension11AssetLoaderV18importModelFileCDM33_F800FD6F264EC0B6F1381EA0516D44BDLL4info9modelType10completion9RealityIO5StageCSgAC15LoadInformationV_AC0G8MetadataV0gT0Oys6ResultOyAP_AC05SceneZ0Vts5Error_pGctFZyycfU1_yycfU1_TA.207
++ $s20RAQLPreviewExtension11AssetLoaderV8loadFile4info10completionyAC15LoadInformationV_ys6ResultOyAC0F8MetadataV_AC05SceneJ0Vts5Error_pGctFZyAPcfU1_TA.197
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/DerivedSources/
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ARQLAnimationManager.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ASVUserDefaults+extensions.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ASVUserDefaults_macOS.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/AnalyticsHelper.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/AnimationManager.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/AnimationSetupHelpers.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/AppWorkloadState.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/AssetLoader.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/CameraController.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/HierarchyPrinter.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/LineUpScenesHelper.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/Logging-macOS.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/LoggingSupport.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/MRQLFileManager.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ModelAnimationController.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ModelController+ARViewDelegate.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ModelController+TouchEvents.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ModelController.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension.swiftmodule
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/0.arm64e.thinlto.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/1.arm64e.thinlto.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/2.arm64e.thinlto.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/3.arm64e.thinlto.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/4.arm64e.thinlto.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/5.arm64e.thinlto.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/6.arm64e.thinlto.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLViewController.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RECompatibility.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/REMatrix.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/REObject+extensions.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/REVector.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RealityEntity+extension.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/SecurityScopedURL.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/SharedEngine.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/SharedUserDefaults.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/Signposter.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/Task+Sleep.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantSet.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantsAnalytics.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantsLoader.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantsService.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantsSpec.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantsView.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantsViewModel.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/WraparoundStack.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/simd+extensions.o
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Sources/ARQuickLook_Swift/Source/ARQuickLook/Shared/Helper/
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Sources/ARQuickLook_Swift/Source/ARQuickLook/Viewer/Variants/
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Sources/ARQuickLook_Swift/Source/RAQL/RAQLPreviewExtension/
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Sources/ARQuickLook_Swift/Source/RAQL/Shared/Logging/
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Sources/ARQuickLook_Swift/Source/Shared/AssetLoader/
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Sources/ARQuickLook_Swift/Source/Shared/AssetLoader/TextureDownsampling/
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Sources/ARQuickLook_Swift/Source/Shared/AssetViewer/AssetViewer/
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Sources/ARQuickLook_Swift/Source/Shared/Extensions/
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Sources/ARQuickLook_Swift/Source/Shared/Swift/
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Sources/ARQuickLook_Swift/Source/Shared/Swift/Animations/
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Sources/ARQuickLook_Swift/Source/Shared/Swift/ModelAnimationController/
++ /AppleInternal/Library/BuildRoots/4~CJvougBkvAc29N6Bdt26FpZNcHoioX0-NBSKj-I/Library/Caches/com.apple.xbs/TemporaryDirectory.8fjPWb/Sources/ARQuickLook_Swift/Source/Shared/Swift/Shared Analytics/
++ _$s10Foundation3URLVACSQAAWlTm
++ _$s10RealityKit12HasHierarchyPAAE8childrenAA6EntityC15ChildCollectionVvM
++ _$s10RealityKit17__REAnchoringTypeO9AlignmentVAESQAAWL
++ _$s10RealityKit17__REAnchoringTypeO9AlignmentVSQAAMc
++ _$s10RealityKit18AnchoringComponentV6TargetO9AlignmentVAGSQAAWL
++ _$s10RealityKit18AnchoringComponentV6TargetO9AlignmentVSQAAMc
++ _$s10RealityKit18AnchoringComponentV6TargetOAESQAAWL
++ _$s10RealityKit18AnchoringComponentV6TargetOSQAAMc
++ _$s10RealityKit18AnchoringComponentV6TargetOSgWOb
++ _$s10RealityKit18AnchoringComponentV6TargetOSg_AFtMR
++ _$s10RealityKit18AnchoringComponentV6TargetOSg_AFtMd
++ _$s10RealityKit18AnchoringComponentVACSQAAWL
++ _$s10RealityKit18AnchoringComponentVSQAAMc
++ _$s10RealityKit18AnchoringComponentVSgWOcTm
++ _$s10RealityKit18AnchoringComponentVSg_ADtMR
++ _$s10RealityKit18AnchoringComponentVSg_ADtMd
++ _$s10RealityKit20PhysicsBodyComponentVACSQAAWL
++ _$s10RealityKit20PhysicsBodyComponentVSQAAMc
++ _$s10RealityKit20PhysicsBodyComponentVSgWOcTm
++ _$s10RealityKit20PhysicsBodyComponentVSg_ADtMR
++ _$s10RealityKit20PhysicsBodyComponentVSg_ADtMd
++ _$s10RealityKit27AnimationPlaybackControllerCACSQAAWlTm
++ _$s10RealityKit6EntityC15ChildCollectionV0A10Foundation0cE0AFMc
++ _$s10RealityKit6EntityC15ChildCollectionVAE0A10Foundation0cE0AFWL
++ _$s10RealityKit6EntityC20RAQLPreviewExtensionE15containsPhysicsSbyF
++ _$s17RealityFoundation16EntityCollectionPAAE6appendyy0A3Kit0C0CF
++ _$s17RealityFoundation21AmbientAudioComponentVACSQAAWL
++ _$s17RealityFoundation21AmbientAudioComponentVSQAAMc
++ _$s17RealityFoundation21AmbientAudioComponentVSg_ADtMR
++ _$s17RealityFoundation21AmbientAudioComponentVSg_ADtMd
++ _$s17RealityFoundation21ChannelAudioComponentVACSQAAWL
++ _$s17RealityFoundation21ChannelAudioComponentVSQAAMc
++ _$s17RealityFoundation21ChannelAudioComponentVSg_ADtMR
++ _$s17RealityFoundation21ChannelAudioComponentVSg_ADtMd
++ _$s17RealityFoundation21SpatialAudioComponentVACSQAAWL
++ _$s17RealityFoundation21SpatialAudioComponentVSQAAMc
++ _$s17RealityFoundation21SpatialAudioComponentVSgWOcTm
++ _$s17RealityFoundation21SpatialAudioComponentVSg_ADtMR
++ _$s17RealityFoundation21SpatialAudioComponentVSg_ADtMd
++ _$s20RAQLPreviewExtension11AssetLoaderV15importModelFile33_F800FD6F264EC0B6F1381EA0516D44BDLL4info9modelType10completionyAC15LoadInformationV_AC0G8MetadataV0gS0Oys6ResultOyAL_AC05SceneV0Vts5Error_pGctFZyyKcfU4_ySbcfU2_yALcfU_Tf4nndndn_n
++ _$s20RAQLPreviewExtension12SharedEngineC7releaseyyFZyyXEfU_
++ _$s20RAQLPreviewExtension15MRQLFileManagerV4copy2at2toy10Foundation3URLV_AItKFyyKXEfU_
++ _$s20RAQLPreviewExtension15MRQLFileManagerV4move2at2toy10Foundation3URLV_AItKFyyKXEfU_
++ _$s20RAQLPreviewExtension15ModelControllerC16handleFileLoaded_10resetFrameys6ResultOyAA11AssetLoaderV0F8MetadataV_AI16SceneInformationVts5Error_pG_SbtKFy10RealityKit6EntityCXEfU1_yARXEfU_
++ _$s20RAQLPreviewExtension16VariantViewModelC11maxBarWidth12CoreGraphics7CGFloatVSgvpfF
++ _$s20RAQLPreviewExtension17MRQLConfigurationV10CodingKeys33_8614E64ECCA704354483E2F5228B3815LLOSHAASH13_rawHashValue4seedS2i_tFTWTm
++ _$s20RAQLPreviewExtension17MRQLConfigurationV10CodingKeys33_8614E64ECCA704354483E2F5228B3815LLOSHAASH9hashValueSivgTWTm
++ _$sSTsSQ7ElementRpzrlE8containsySbABFSD6ValuesVyS2S_G_Tg5
++ _$sSTsSQ7ElementRpzrlE8containsySbABFSay10RealityKit27AnimationPlaybackControllerCG_Tg5
++ _$sSo16REStartupOptionsVs25ExpressibleByArrayLiteralSCsACP05arrayF0x0eF7ElementQzd_tcfCTWTm
++ _$sSr13_mergeTopRuns_6buffer2bySbSaySnySiGGz_SpyxGSbx_xtKXEtKF20RAQLPreviewExtension17MRQLConfigurationV_Tg504$s20f63Extension19VariantsServiceImplC23calculateConfigurationsSayAA17H21VGyYaKFSbAF_AFtXEfU0_Tf1nncn_n
++ _$sSr13_mergeTopRuns_6buffer2bySbSaySnySiGGz_SpyxGSbx_xtKXEtKF20RAQLPreviewExtension18LineUpScenesHelperV9SceneDataV_Tg504$s20f11Extension18hijk50V04linedE17InAscendingHeight6scenes7spacingySayAC9lM21VG_SftFZSbAH_AHtXEfU_Tf1nncn_n
++ _$sSr13_mergeTopRuns_6buffer2bySbSaySnySiGGz_SpyxGSbx_xtKXEtKFSS_Tg5048$sSTsSL7ElementRpzrlE6sortedSayABGyFSbAB_ABtcfu_L9SSG_Tt1G5Tf1nncn_n
++ _$ss15ContiguousArrayV28_allocateBufferUninitialized15minimumCapacitys01_abD0VyxGSi_tFZ
++ _objc_msgSend$URLForDirectory:inDomain:appropriateForURL:create:error:
++ _objc_msgSend$URLsForDirectory:inDomains:
++ _objc_msgSend$activateConstraints:
++ _objc_msgSend$addGestureRecognizer:
++ _objc_msgSend$addObserver:forKeyPath:options:context:
++ _objc_msgSend$addSubview:
++ _objc_msgSend$attributesOfItemAtPath:error:
++ _objc_msgSend$blueColor
++ _objc_msgSend$boolForKey:
++ _objc_msgSend$boolValue
++ _objc_msgSend$bottomAnchor
++ _objc_msgSend$bounds
++ _objc_msgSend$bundleIdentifier
++ _objc_msgSend$bundleWithIdentifier:
++ _objc_msgSend$centerXAnchor
++ _objc_msgSend$centerYAnchor
++ _objc_msgSend$clearColor
++ _objc_msgSend$constraintEqualToAnchor:
++ _objc_msgSend$constraintEqualToAnchor:constant:
++ _objc_msgSend$conversionEstimatesFromTextureDescriptions:toFitAvailableMemory:withConverters:preferredMaxTextureSize:outcome:
++ _objc_msgSend$copyItemAtURL:toURL:error:
++ _objc_msgSend$createDirectoryAtURL:withIntermediateDirectories:attributes:error:
++ _objc_msgSend$currentRunLoop
++ _objc_msgSend$currentThread
++ _objc_msgSend$cyanColor
++ _objc_msgSend$dataNoCopy
++ _objc_msgSend$defaultCenter
++ _objc_msgSend$defaultManager
++ _objc_msgSend$defaultTextureConverters
++ _objc_msgSend$deltaX
++ _objc_msgSend$deltaY
++ _objc_msgSend$dictionaryMetadataWithKey:dictionaryKey:
++ _objc_msgSend$fileExistsAtPath:isDirectory:
++ _objc_msgSend$greenColor
++ _objc_msgSend$init
++ _objc_msgSend$initSceneFromURL:
++ _objc_msgSend$initWithFrame:
++ _objc_msgSend$initWithName:destinationPixelFormat:imageProperties:fileType:generateMipmaps:
++ _objc_msgSend$initWithTarget:action:
++ _objc_msgSend$intValue
++ _objc_msgSend$integerForKey:
++ _objc_msgSend$isAppleInternalInstall
++ _objc_msgSend$isMainThread
++ _objc_msgSend$isReadableFileAtPath:
++ _objc_msgSend$isWritableFileAtPath:
++ _objc_msgSend$keyCode
++ _objc_msgSend$labelWithString:
++ _objc_msgSend$layer
++ _objc_msgSend$leftAnchor
++ _objc_msgSend$locationInWindow
++ _objc_msgSend$lock
++ _objc_msgSend$magentaColor
++ _objc_msgSend$magnification
++ _objc_msgSend$mainBundle
++ _objc_msgSend$metadata
++ _objc_msgSend$modifierFlags
++ _objc_msgSend$mouseDown:
++ _objc_msgSend$mouseDragged:
++ _objc_msgSend$mouseUp:
++ _objc_msgSend$moveItemAtURL:toURL:error:
++ _objc_msgSend$objectForKey:
++ _objc_msgSend$orangeColor
++ _objc_msgSend$parentViewController
++ _objc_msgSend$path
++ _objc_msgSend$pixelFormat
++ _objc_msgSend$postNotificationName:object:userInfo:
++ _objc_msgSend$previewMode
++ _objc_msgSend$processInfo
++ _objc_msgSend$processName
++ _objc_msgSend$purpleColor
++ _objc_msgSend$redColor
++ _objc_msgSend$removeFromSuperview
++ _objc_msgSend$removeItemAtURL:error:
++ _objc_msgSend$removeObserver:forKeyPath:context:
++ _objc_msgSend$resolvedPath
++ _objc_msgSend$resourcePathArray
++ _objc_msgSend$resourceWithPath:
++ _objc_msgSend$rightAnchor
++ _objc_msgSend$rootNode
++ _objc_msgSend$rotation
++ _objc_msgSend$runAnimationGroup:
++ _objc_msgSend$runUntilDate:
++ _objc_msgSend$scrollWheel:
++ _objc_msgSend$scrollingDeltaY
++ _objc_msgSend$secondaryLabelColor
++ _objc_msgSend$setActive:
++ _objc_msgSend$setAlphaValue:
++ _objc_msgSend$setBezeled:
++ _objc_msgSend$setCategory:error:
++ _objc_msgSend$setDuration:
++ _objc_msgSend$setEditable:
++ _objc_msgSend$setHidden:
++ _objc_msgSend$setOpaque:
++ _objc_msgSend$setStyle:
++ _objc_msgSend$setTextColor:
++ _objc_msgSend$setTranslatesAutoresizingMaskIntoConstraints:
++ _objc_msgSend$setTranslation:inView:
++ _objc_msgSend$sharedInstance
++ _objc_msgSend$standardUserDefaults
++ _objc_msgSend$startAnimation:
++ _objc_msgSend$stopAnimation:
++ _objc_msgSend$stringByReplacingOccurrencesOfString:withString:
++ _objc_msgSend$stringValue
++ _objc_msgSend$systemFillColor
++ _objc_msgSend$tertiarySystemFillColor
++ _objc_msgSend$topAnchor
++ _objc_msgSend$translationInView:
++ _objc_msgSend$unlock
++ _objc_msgSend$view
++ _objc_msgSend$viewerMemoryAvailableForTexturesOnThisDevice
++ _objc_msgSend$yellowColor
++ _symbolic _____Sg_ABt 10RealityKit18AnchoringComponentV
++ _symbolic _____Sg_ABt 10RealityKit18AnchoringComponentV6TargetO
++ _symbolic _____Sg_ABt 10RealityKit20PhysicsBodyComponentV
++ _symbolic _____Sg_ABt 17RealityFoundation21AmbientAudioComponentV
++ _symbolic _____Sg_ABt 17RealityFoundation21ChannelAudioComponentV
++ _symbolic _____Sg_ABt 17RealityFoundation21SpatialAudioComponentV
++ block_copy_helper.191
++ block_copy_helper.219
++ block_copy_helper.222
++ block_copy_helper.230
++ block_copy_helper.233
++ block_descriptor.193
++ block_descriptor.221
++ block_descriptor.224
++ block_descriptor.232
++ block_descriptor.235
++ block_destroy_helper.192
++ block_destroy_helper.220
++ block_destroy_helper.223
++ block_destroy_helper.231
++ block_destroy_helper.234
++ get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE7popover11isPresented16attachmentAnchor9arrowEdge7contentQrAA7BindingVySbG_AA017PopoverAttachmentH0OAA0J0OSgqd__yctAaBRd__lFQOQr.3
++ get_underlying_witness 7SwiftUI4ViewPAAEAcAE7popover11isPresented16attachmentAnchor9arrowEdge7contentQrAA7BindingVySbG_AA017PopoverAttachmentH0OAA0J0OSgqd__yctAaBRd__lFQOqd0__AaBHC.4
++ objectdestroy.200Tm
+- $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.229
+- $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.229TQ0_
+- $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.229Tu
+- $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.245
+- $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.245TQ0_
+- $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.245Tu
+- $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.250
+- $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.250TQ0_
+- $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.250Tu
+- $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.260
+- $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.260TQ0_
+- $s20RAQLPreviewExtension10SignposterC11endInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.260Tu
+- $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.215
+- $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.215TQ0_
+- $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.215Tu
+- $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.240
+- $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.240TQ0_
+- $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.240Tu
+- $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.255
+- $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.255TQ0_
+- $s20RAQLPreviewExtension10SignposterC13beginInterval_7sceneIDyAA8SignpostO_SStFyyYaAC0C5Actor33_4314A69744405C0F719A2F31F66D56D7LLCYccfU_TA.255Tu
+- $s20RAQLPreviewExtension11AssetLoaderV14importUSDZFile33_F800FD6F264EC0B6F1381EA0516D44BDLL4info10completionyAC15LoadInformationV_ys6ResultOyAC12FileMetadataV_AC05SceneS0Vts5Error_pGctFZ10Foundation3URLVSo15USKResourcePathCXEfU_TA.175
+- $s20RAQLPreviewExtension11AssetLoaderV14importUSDZFile33_F800FD6F264EC0B6F1381EA0516D44BDLL4info10completionyAC15LoadInformationV_ys6ResultOyAC12FileMetadataV_AC05SceneS0Vts5Error_pGctFZyAQcfU1_TA.179
+- $s20RAQLPreviewExtension11AssetLoaderV18importModelFileCDM33_F800FD6F264EC0B6F1381EA0516D44BDLL4info9modelType10completion9RealityIO5StageCSgAC15LoadInformationV_AC0G8MetadataV0gT0Oys6ResultOyAP_AC05SceneZ0Vts5Error_pGctFZyycfU1_yyXEfU0_TA.204
+- $s20RAQLPreviewExtension11AssetLoaderV18importModelFileCDM33_F800FD6F264EC0B6F1381EA0516D44BDLL4info9modelType10completion9RealityIO5StageCSgAC15LoadInformationV_AC0G8MetadataV0gT0Oys6ResultOyAP_AC05SceneZ0Vts5Error_pGctFZyycfU1_yyXEfU_TA.203
+- $s20RAQLPreviewExtension11AssetLoaderV18importModelFileCDM33_F800FD6F264EC0B6F1381EA0516D44BDLL4info9modelType10completion9RealityIO5StageCSgAC15LoadInformationV_AC0G8MetadataV0gT0Oys6ResultOyAP_AC05SceneZ0Vts5Error_pGctFZyycfU1_yycfU1_TA.208
+- $s20RAQLPreviewExtension11AssetLoaderV8loadFile4info10completionyAC15LoadInformationV_ys6ResultOyAC0F8MetadataV_AC05SceneJ0Vts5Error_pGctFZyAPcfU1_TA.198
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/DerivedSources/
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ARQLAnimationManager.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ASVUserDefaults+extensions.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ASVUserDefaults_macOS.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/AnalyticsHelper.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/AnimationManager.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/AnimationSetupHelpers.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/AppWorkloadState.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/AssetLoader.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/CameraController.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/HierarchyPrinter.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/LineUpScenesHelper.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/Logging-macOS.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/LoggingSupport.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/MRQLFileManager.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ModelAnimationController.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ModelController+ARViewDelegate.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ModelController+TouchEvents.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/ModelController.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension.swiftmodule
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/0.arm64e.thinlto.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/1.arm64e.thinlto.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/2.arm64e.thinlto.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/3.arm64e.thinlto.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/4.arm64e.thinlto.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/5.arm64e.thinlto.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLPreviewExtension_lto.o/6.arm64e.thinlto.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RAQLViewController.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RECompatibility.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/REMatrix.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/REObject+extensions.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/REVector.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/RealityEntity+extension.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/SecurityScopedURL.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/SharedEngine.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/SharedUserDefaults.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/Signposter.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/Task+Sleep.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantSet.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantsAnalytics.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantsLoader.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantsService.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantsSpec.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantsView.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/VariantsViewModel.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/WraparoundStack.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Binaries/ARQuickLook_Swift/install/TempContent/Objects/ARQuickLook.build/RAQLPreviewExtension.build/Objects-normal/arm64e/simd+extensions.o
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Sources/ARQuickLook_Swift/Source/ARQuickLook/Shared/Helper/
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Sources/ARQuickLook_Swift/Source/ARQuickLook/Viewer/Variants/
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Sources/ARQuickLook_Swift/Source/RAQL/RAQLPreviewExtension/
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Sources/ARQuickLook_Swift/Source/RAQL/Shared/Logging/
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Sources/ARQuickLook_Swift/Source/Shared/AssetLoader/
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Sources/ARQuickLook_Swift/Source/Shared/AssetLoader/TextureDownsampling/
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Sources/ARQuickLook_Swift/Source/Shared/AssetViewer/AssetViewer/
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Sources/ARQuickLook_Swift/Source/Shared/Extensions/
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Sources/ARQuickLook_Swift/Source/Shared/Swift/
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Sources/ARQuickLook_Swift/Source/Shared/Swift/Animations/
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Sources/ARQuickLook_Swift/Source/Shared/Swift/ModelAnimationController/
+- /AppleInternal/Library/BuildRoots/4~CG5augDbW5KXQiq2zBinc14hDs2ypwxKH3DC2Mw/Library/Caches/com.apple.xbs/Sources/ARQuickLook_Swift/Source/Shared/Swift/Shared Analytics/
+- _$s10Foundation3URLV3url_10RealityKit6EntityC6entitytWOcTm
+- _$s10Foundation3URLV_SitMR
+- _$s10Foundation3URLV_SitMd
+- _$s10RealityKit17__REAnchoringTypeO9AlignmentVAESYAAWL
+- _$s10RealityKit17__REAnchoringTypeO9AlignmentVSYAAMc
+- _$s10RealityKit18AnchoringComponentV6TargetO9AlignmentVAGSYAAWL
+- _$s10RealityKit18AnchoringComponentV6TargetO9AlignmentVSYAAMc
+- _$s10RealityKit27AnimationPlaybackControllerCACSQAAWl
+- _$s20RAQLPreviewExtension10SignposterC16NotificationKeysO_yptWOcTm
+- _$s20RAQLPreviewExtension11AssetLoaderV12FileMetadataV23__derived_struct_equalsySbAE_AEtFZTf4nnd_n
+- _$s20RAQLPreviewExtension11AssetLoaderV14importUSDZFile33_F800FD6F264EC0B6F1381EA0516D44BDLL4info10completionyAC15LoadInformationV_ys6ResultOyAC12FileMetadataV_AC05SceneS0Vts5Error_pGctFZ10Foundation3URLVSo15USKResourcePathCXEfU_
+- _$s20RAQLPreviewExtension11AssetLoaderV14importUSDZFile33_F800FD6F264EC0B6F1381EA0516D44BDLL4info10completionyAC15LoadInformationV_ys6ResultOyAC12FileMetadataV_AC05SceneS0Vts5Error_pGctFZ10Foundation3URLVSo15USKResourcePathCXEfU_TA
+- _$s20RAQLPreviewExtension11VariantsBarV4bodyQrvgyyScMYccfU_
+- _$s20RAQLPreviewExtension12SharedEngineC7releaseyyFZyyXEfU_y10RealityKit5SceneCXEfU_TA
+- _$s20RAQLPreviewExtension14VariantsLoaderC7OptionsV17ThumbnailOrViewerOSHAASH13_rawHashValue4seedS2i_tFTWTm
+- _$s20RAQLPreviewExtension14VariantsLoaderC7OptionsV17ThumbnailOrViewerOSHAASH9hashValueSivgTWTm
+- _$s20RAQLPreviewExtension15MRQLFileManagerV16catchLogAndThrow33_3660F26496905F64FBE3F2FA91F75AD2LL9operationxxyKXE_tKlFyt_Tg5
+- _$s20RAQLPreviewExtension15MRQLFileManagerV4copy2at2toy10Foundation3URLV_AItKFyyKXEfU_TA
+- _$s20RAQLPreviewExtension15MRQLFileManagerV4copy2at2toy10Foundation3URLV_AItKFyyKXEfU_Tm
+- _$s20RAQLPreviewExtension15MRQLFileManagerV4move2at2toy10Foundation3URLV_AItKFyyKXEfU_TA
+- _$s20RAQLPreviewExtension15MRQLFileManagerV4read7fileURL14asyncOperationx10Foundation0G0V_xyYaYbKXEtYaKlFTY2_
+- _$s20RAQLPreviewExtension15MRQLFileManagerV4read8fileURLs14asyncOperationxSay10Foundation3URLVG_xyYaYbKXEtYaKlFTY2_
+- _$s20RAQLPreviewExtension15MRQLFileManagerV5write7fileURL14asyncOperationx10Foundation0G0V_xyYaYbKXEtYaKlFTY2_
+- _$s20RAQLPreviewExtension15MRQLFileManagerV5write8fileURLs14asyncOperationxSay10Foundation3URLVG_xyYaYbKXEtYaKlFTY2_
+- _$s20RAQLPreviewExtension15MRQLFileManagerV7replace2at4withy10Foundation3URLV_AItKFyyKXEfU_
+- _$s20RAQLPreviewExtension15MRQLFileManagerV7replace2at4withy10Foundation3URLV_AItKFyyKXEfU_TA
+- _$s20RAQLPreviewExtension15WraparoundStackV7SwiftUI6LayoutAadEP17explicitAlignment2of2in8proposal8subviews5cache12CoreGraphics7CGFloatVSgAD010HorizontalI0V_So6CGRectVAD16ProposedViewSizeVAD0G8SubviewsV5CacheQzztFTWTm
+- _$s20RAQLPreviewExtension8RAQLViewC9mouseDown4withySo7NSEventC_tFToTm
+- _$s7SwiftUI15ModifiedContentVyAA4ViewPAAE10fontWeightyQrAA4FontV0G0VSgFQOyACyAA24ButtonStyleConfigurationV5LabelVAA30_EnvironmentKeyWritingModifierVyAHSgGG_Qo_AA14_PaddingLayoutVGWObTm
+- _$s7SwiftUI15ModifiedContentVyAA7ForEachVySaySi6offset_20RAQLPreviewExtension10VariantSetV7elementtGSiAA6VStackVyAA9TupleViewVyACyACyACyAG05TitleO033_0A1808EC982E89636001C08BDA1F6399LLVAA13_OffsetEffectVGAA14_PaddingLayoutVGAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGG_ACyACyACyACyAA09_VariadicO0O4TreeVy_AA01_Z4RootVyAG15WraparoundStackVGAEySaySiAF_AI0J6OptionVAJtGSiAA6IDViewVyAG12OptionButtonAQLLVSiGGGAWGAWGAA24_BackgroundStyleModifierVyAA5ColorVGGAA05_ClipX0VyAA16RoundedRectangleVGGtGGGAWGWObTm
+- _$s7SwiftUI15StrokeShapeViewVyAA16RoundedRectangleVAA5ColorVAA05EmptyE0VGMR
+- _$s7SwiftUI15StrokeShapeViewVyAA16RoundedRectangleVAA5ColorVAA05EmptyE0VGMd
+- _$s7SwiftUI4EdgeO3SetVMn
+- _$s7SwiftUI4ViewPAAE10fontWeightyQrAA4FontV0E0VSgFQOyAA15ModifiedContentVyAA24ButtonStyleConfigurationV5LabelVAA30_EnvironmentKeyWritingModifierVyAFSgGG_Qo_MR
+- _$s7SwiftUI4ViewPAAE10fontWeightyQrAA4FontV0E0VSgFQOyAA15ModifiedContentVyAA24ButtonStyleConfigurationV5LabelVAA30_EnvironmentKeyWritingModifierVyAFSgGG_Qo_Md
+- _$s7SwiftUI4ViewPAAE11buttonStyleyQrqd__AA06ButtonE0Rd__lFQOyAA15ModifiedContentVyAGyAA0F0VyAA4TextVGAA14_PaddingLayoutVGAA16_OverlayModifierVyAGyAA011StrokeShapeC0VyAA16RoundedRectangleVAA5ColorVAA05EmptyC0VGAA14_OpacityEffectVGGG_20RAQLPreviewExtension06OptionfE033_0A1808EC982E89636001C08BDA1F6399LLVQo_MR
+- _$s7SwiftUI4ViewPAAE11buttonStyleyQrqd__AA06ButtonE0Rd__lFQOyAA15ModifiedContentVyAGyAA0F0VyAA4TextVGAA14_PaddingLayoutVGAA16_OverlayModifierVyAGyAA011StrokeShapeC0VyAA16RoundedRectangleVAA5ColorVAA05EmptyC0VGAA14_OpacityEffectVGGG_20RAQLPreviewExtension06OptionfE033_0A1808EC982E89636001C08BDA1F6399LLVQo_Md
+- _$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfC10Foundation3URLV_SiTt0g5Tf4g_n
+- _$sSTsE7forEachyyy7ElementQzKXEKFSay10RealityKit5SceneCG_Tg5
+- _$sSTsE8contains5whereS2b7ElementQzKXE_tKFSD6ValuesVyS2S_G_Tg5
+- _$sSTsE8contains5whereS2b7ElementQzKXE_tKFSay10RealityKit27AnimationPlaybackControllerCG_Tg5
+- _$sSTsSQ7ElementRpzrlE8containsySbABFSbABXEfU_SD6ValuesVyS2S_G_TG5TA
+- _$sSTsSQ7ElementRpzrlE8containsySbABFSbABXEfU_Say10RealityKit27AnimationPlaybackControllerCG_TG5
+- _$sSTsSQ7ElementRpzrlE8containsySbABFSbABXEfU_Say10RealityKit27AnimationPlaybackControllerCG_TG5TA
+- _$sSY8rawValue03RawB0QzvgTj
+- _$sSlsE3mapySayqd__Gqd__7ElementQzqd_0_YKXEqd_0_YKs5ErrorRd_0_r0_lFSaySo15USKResourcePathCG_10Foundation3URLVs5NeverOTg5
+- _$sSo18NSFileAttributeKeyaABSHSCWlTm
+- _$ss12_ArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtFSnySiG_Tg5
+- _$ss23_ContiguousArrayStorageCy7SwiftUI4EdgeO3SetVGMR
+- _$ss23_ContiguousArrayStorageCy7SwiftUI4EdgeO3SetVGMd
+- _symbolic ______Sit 10Foundation3URLV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI4EdgeO3SetV
+- _symbolic _____y_______________G 7SwiftUI15StrokeShapeViewV AA16RoundedRectangleV AA5ColorV AA05EmptyE0V
+- _symbolic _____y_____yAAy_____y_____G_____G_____yAAy_____y_______________G_____GGG______Qo_ 7SwiftUI4ViewPAAE11buttonStyleyQrqd__AA06ButtonE0Rd__lFQO AA15ModifiedContentV AA0F0V AA4TextV AA14_PaddingLayoutV AA16_OverlayModifierV AA011StrokeShapeC0V AA16RoundedRectangleV AA5ColorV AA05EmptyC0V AA14_OpacityEffectV 20RAQLPreviewExtension06OptionfE033_0A1808EC982E89636001C08BDA1F6399LLV
+- _symbolic _____y_____y__________y_____SgGG_Qo_ 7SwiftUI4ViewPAAE10fontWeightyQrAA4FontV0E0VSgFQO AA15ModifiedContentV AA24ButtonStyleConfigurationV5LabelV AA30_EnvironmentKeyWritingModifierV AF
+- block_copy_helper.192
+- block_copy_helper.220
+- block_copy_helper.223
+- block_copy_helper.231
+- block_copy_helper.234
+- block_descriptor.194
+- block_descriptor.222
+- block_descriptor.225
+- block_descriptor.233
+- block_descriptor.236
+- block_destroy_helper.193
+- block_destroy_helper.221
+- block_destroy_helper.224
+- block_destroy_helper.232
+- block_destroy_helper.235
+- get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE7popover11isPresented16attachmentAnchor9arrowEdge7contentQrAA7BindingVySbG_AA017PopoverAttachmentH0OAA0J0OSgqd__yctAaBRd__lFQOQr.18
+- get_underlying_witness 7SwiftUI4ViewPAAEAcAE7popover11isPresented16attachmentAnchor9arrowEdge7contentQrAA7BindingVySbG_AA017PopoverAttachmentH0OAA0J0OSgqd__yctAaBRd__lFQOqd0__AaBHC.19
+- objectdestroy.201Tm
+
+```

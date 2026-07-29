@@ -1,0 +1,1322 @@
+## NetworkExtension
+
+> `/System/Library/Frameworks/NetworkExtension.framework/Versions/A/NetworkExtension`
+
+```diff
+
+-2205.81.1.0.0
+-  __TEXT.__text: 0x2299e0
+-  __TEXT.__auth_stubs: 0x44e0
+-  __TEXT.__objc_methlist: 0xeff0
+-  __TEXT.__const: 0x3408
+-  __TEXT.__cstring: 0x19fec
++2226.101.1.0.0
++  __TEXT.__text: 0x22df9c
++  __TEXT.__auth_stubs: 0x44f0
++  __TEXT.__objc_methlist: 0xf148
++  __TEXT.__const: 0x34c0
++  __TEXT.__cstring: 0x18cd2
+   __TEXT.__constg_swiftt: 0xc1c
+   __TEXT.__swift5_typeref: 0xdd3
+-  __TEXT.__swift5_reflstr: 0x465
++  __TEXT.__swift5_reflstr: 0x464
+   __TEXT.__swift5_fieldmd: 0x5a8
+   __TEXT.__swift5_builtin: 0x8c
+   __TEXT.__swift5_assocty: 0x60
+   __TEXT.__swift5_proto: 0x60
+   __TEXT.__swift5_types: 0x90
+   __TEXT.__swift5_capture: 0xd58
+-  __TEXT.__oslogstring: 0x25050
++  __TEXT.__oslogstring: 0x2596a
+   __TEXT.__swift_as_entry: 0xe4
+   __TEXT.__swift_as_ret: 0x104
+   __TEXT.__swift5_protos: 0x14
+-  __TEXT.__gcc_except_tab: 0x5adc
+-  __TEXT.__unwind_info: 0x5458
+-  __TEXT.__eh_frame: 0x2820
+-  __TEXT.__objc_classname: 0x24c8
+-  __TEXT.__objc_methname: 0x1af95
+-  __TEXT.__objc_methtype: 0x3c1b
+-  __TEXT.__objc_stubs: 0x10620
+-  __DATA_CONST.__got: 0x1718
+-  __DATA_CONST.__const: 0x31e0
+-  __DATA_CONST.__objc_classlist: 0xb28
++  __TEXT.__gcc_except_tab: 0x5bc4
++  __TEXT.__unwind_info: 0x5510
++  __TEXT.__eh_frame: 0x2908
++  __TEXT.__objc_classname: 0x2fc9
++  __TEXT.__objc_methname: 0x1b5f7
++  __TEXT.__objc_methtype: 0x42ad
++  __TEXT.__objc_stubs: 0x10bc0
++  __DATA_CONST.__got: 0x1730
++  __DATA_CONST.__const: 0x32e8
++  __DATA_CONST.__objc_classlist: 0xb40
+   __DATA_CONST.__objc_catlist: 0x10
+-  __DATA_CONST.__objc_protolist: 0x268
++  __DATA_CONST.__objc_protolist: 0x270
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x52d0
++  __DATA_CONST.__objc_selrefs: 0x5320
+   __DATA_CONST.__objc_protorefs: 0x158
+-  __DATA_CONST.__objc_superrefs: 0x708
++  __DATA_CONST.__objc_superrefs: 0x718
+   __DATA_CONST.__objc_arraydata: 0x148
+-  __AUTH_CONST.__auth_got: 0x2280
+-  __AUTH_CONST.__auth_ptr: 0x370
+-  __AUTH_CONST.__const: 0x6ea8
+-  __AUTH_CONST.__cfstring: 0x18140
+-  __AUTH_CONST.__objc_const: 0x22960
++  __AUTH_CONST.__auth_got: 0x2288
++  __AUTH_CONST.__auth_ptr: 0x368
++  __AUTH_CONST.__const: 0x6e98
++  __AUTH_CONST.__cfstring: 0x183a0
++  __AUTH_CONST.__objc_const: 0x22c88
+   __AUTH_CONST.__objc_intobj: 0x3d8
+   __AUTH_CONST.__objc_arrayobj: 0x180
+   __AUTH_CONST.__objc_dictobj: 0x28
+-  __AUTH.__objc_data: 0x618
++  __AUTH.__objc_data: 0x708
+   __AUTH.__data: 0x150
+-  __DATA.__objc_ivar: 0x1b74
+-  __DATA.__data: 0x1e08
+-  __DATA.__bss: 0x1420
++  __DATA.__objc_ivar: 0x1b98
++  __DATA.__data: 0x1e60
++  __DATA.__bss: 0x1430
+   __DATA.__common: 0x180
+   __DATA_DIRTY.__objc_data: 0x6f50
+-  __DATA_DIRTY.__data: 0xdf0
++  __DATA_DIRTY.__data: 0xde8
+   __DATA_DIRTY.__bss: 0x140
+   __DATA_DIRTY.__common: 0x40
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 1EB9A37E-86A8-3B52-BE70-0F3F16F7FDC0
+-  Functions: 7981
+-  Symbols:   16798
++  UUID: 65146FDE-4846-34BA-A2F6-C21ABA3BE65B
++  Functions: 8018
++  Symbols:   16943
+   CStrings:  0
+ 
+Symbols:
++ +[NEGuardProxyManager sharedManager]
++ -[NEAgentExtension extensionCleanup]
++ -[NEFlowDivertFileHandle initFlowDivertControlSocketWithParams:isGuardProxy:order:]
++ -[NEFlowDivertFileHandle initGuardProxyFlowDivertControlSocket]
++ -[NEGuardProxy .cxx_destruct]
++ -[NEGuardProxy init]
++ -[NEGuardProxy startWithOptions:completionHandler:]
++ -[NEGuardProxy stop]
++ -[NEGuardProxyManager .cxx_destruct]
++ -[NEGuardProxyManager container:didFailWithError:]
++ -[NEGuardProxyManager container:didRequestFlowDivertControlSocketWithCompletionHandler:]
++ -[NEGuardProxyManager container:didSetTunnelConfiguration:completionHandler:]
++ -[NEGuardProxyManager container:didStartWithError:]
++ -[NEGuardProxyManager init]
++ -[NEGuardProxyManager start]
++ -[NEGuardProxyManager stopWithCompletionHandler:]
++ -[NEGuardProxyProvider handleNewFlow:]
++ -[NEGuardProxyProvider startProxyWithOptions:completionHandler:]
++ -[NEGuardProxyProvider stopProxyWithReason:completionHandler:]
++ -[NEIKEv2Packet parsePacketData:packetHeader:firstPayloadType:ikeSA:]
++ -[NEPvDConfiguration proxyPolicyRuleCount]
++ -[NEPvDFetcher initWithDelegate:queue:url:identityRef:additionalHTTPHeaders:cachedPvDConfig:]
++ -[NEPvDFetcher scheduleNextFetchForExpiration:]
++ -[NEPvDFetcher scheduleRetryAfterFailure:]
++ -[NEPvDFetcher setQueue:]
++ -[NERelayConfiguration cachedPvDConfig]
++ -[NERelayConfiguration setCachedPvDConfig:]
++ GCC_except_table1073
++ GCC_except_table1130
++ GCC_except_table1131
++ GCC_except_table1136
++ GCC_except_table1137
++ GCC_except_table1138
++ GCC_except_table1314
++ GCC_except_table1315
++ GCC_except_table1316
++ GCC_except_table1317
++ GCC_except_table1323
++ GCC_except_table1328
++ GCC_except_table1329
++ GCC_except_table1342
++ GCC_except_table1353
++ GCC_except_table1354
++ GCC_except_table145
++ GCC_except_table1482
++ GCC_except_table164
++ GCC_except_table1643
++ GCC_except_table1644
++ GCC_except_table1649
++ GCC_except_table1652
++ GCC_except_table1703
++ GCC_except_table1704
++ GCC_except_table1706
++ GCC_except_table1707
++ GCC_except_table1708
++ GCC_except_table1709
++ GCC_except_table1710
++ GCC_except_table1711
++ GCC_except_table1712
++ GCC_except_table1713
++ GCC_except_table1714
++ GCC_except_table1715
++ GCC_except_table1716
++ GCC_except_table1717
++ GCC_except_table1722
++ GCC_except_table1726
++ GCC_except_table1729
++ GCC_except_table1737
++ GCC_except_table1738
++ GCC_except_table1745
++ GCC_except_table1775
++ GCC_except_table1803
++ GCC_except_table2012
++ GCC_except_table286
++ GCC_except_table2921
++ GCC_except_table2931
++ GCC_except_table3166
++ GCC_except_table3171
++ GCC_except_table3177
++ GCC_except_table3180
++ GCC_except_table3197
++ GCC_except_table3198
++ GCC_except_table3199
++ GCC_except_table3213
++ GCC_except_table3223
++ GCC_except_table3224
++ GCC_except_table3308
++ GCC_except_table3359
++ GCC_except_table3418
++ GCC_except_table3435
++ GCC_except_table3444
++ GCC_except_table3446
++ GCC_except_table3465
++ GCC_except_table3466
++ GCC_except_table3467
++ GCC_except_table3478
++ GCC_except_table3485
++ GCC_except_table3526
++ GCC_except_table3536
++ GCC_except_table3571
++ GCC_except_table3573
++ GCC_except_table3574
++ GCC_except_table3667
++ GCC_except_table3696
++ GCC_except_table3938
++ GCC_except_table3963
++ GCC_except_table3964
++ GCC_except_table3965
++ GCC_except_table3966
++ GCC_except_table3968
++ GCC_except_table4053
++ GCC_except_table4119
++ GCC_except_table4126
++ GCC_except_table420
++ GCC_except_table422
++ GCC_except_table4228
++ GCC_except_table4243
++ GCC_except_table4264
++ GCC_except_table4265
++ GCC_except_table4266
++ GCC_except_table4267
++ GCC_except_table4268
++ GCC_except_table4269
++ GCC_except_table4270
++ GCC_except_table4271
++ GCC_except_table4272
++ GCC_except_table4276
++ GCC_except_table4281
++ GCC_except_table4282
++ GCC_except_table4288
++ GCC_except_table4295
++ GCC_except_table4296
++ GCC_except_table4368
++ GCC_except_table4369
++ GCC_except_table4377
++ GCC_except_table4471
++ GCC_except_table4472
++ GCC_except_table4473
++ GCC_except_table4474
++ GCC_except_table4475
++ GCC_except_table4476
++ GCC_except_table4478
++ GCC_except_table4560
++ GCC_except_table4703
++ GCC_except_table4707
++ GCC_except_table4743
++ GCC_except_table4753
++ GCC_except_table4757
++ GCC_except_table4770
++ GCC_except_table4790
++ GCC_except_table4792
++ GCC_except_table4798
++ GCC_except_table4800
++ GCC_except_table4892
++ GCC_except_table493
++ GCC_except_table4962
++ GCC_except_table4982
++ GCC_except_table4996
++ GCC_except_table5094
++ GCC_except_table5099
++ GCC_except_table513
++ GCC_except_table5143
++ GCC_except_table5189
++ GCC_except_table5191
++ GCC_except_table5254
++ GCC_except_table5257
++ GCC_except_table5295
++ GCC_except_table5315
++ GCC_except_table5317
++ GCC_except_table5319
++ GCC_except_table5331
++ GCC_except_table5370
++ GCC_except_table5371
++ GCC_except_table5373
++ GCC_except_table5375
++ GCC_except_table5378
++ GCC_except_table5424
++ GCC_except_table5445
++ GCC_except_table5448
++ GCC_except_table5526
++ GCC_except_table583
++ GCC_except_table584
++ GCC_except_table585
++ GCC_except_table5854
++ GCC_except_table5890
++ GCC_except_table5891
++ GCC_except_table5894
++ GCC_except_table591
++ GCC_except_table596
++ GCC_except_table5960
++ GCC_except_table5966
++ GCC_except_table5967
++ GCC_except_table597
++ GCC_except_table5975
++ GCC_except_table6003
++ GCC_except_table6004
++ GCC_except_table6005
++ GCC_except_table6007
++ GCC_except_table6008
++ GCC_except_table6010
++ GCC_except_table6014
++ GCC_except_table6017
++ GCC_except_table6023
++ GCC_except_table6032
++ GCC_except_table6035
++ GCC_except_table6039
++ GCC_except_table604
++ GCC_except_table611
++ GCC_except_table6117
++ GCC_except_table6118
++ GCC_except_table612
++ GCC_except_table6246
++ GCC_except_table6247
++ GCC_except_table6248
++ GCC_except_table6250
++ GCC_except_table6251
++ GCC_except_table6252
++ GCC_except_table6253
++ GCC_except_table6257
++ GCC_except_table6258
++ GCC_except_table6259
++ GCC_except_table6260
++ GCC_except_table6262
++ GCC_except_table6263
++ GCC_except_table6264
++ GCC_except_table6265
++ GCC_except_table6266
++ GCC_except_table6275
++ GCC_except_table6280
++ GCC_except_table6281
++ GCC_except_table6282
++ GCC_except_table6313
++ GCC_except_table6392
++ GCC_except_table6393
++ GCC_except_table6394
++ GCC_except_table6395
++ GCC_except_table703
++ GCC_except_table770
++ GCC_except_table777
++ GCC_except_table827
++ GCC_except_table832
++ GCC_except_table850
++ GCC_except_table857
++ GCC_except_table858
++ GCC_except_table859
++ GCC_except_table887
++ GCC_except_table928
++ GCC_except_table934
++ GCC_except_table935
++ GCC_except_table937
++ GCC_except_table980
++ OBJC_IVAR_$_NEAppProxyFlow._guard_proxy_completion_handler
++ OBJC_IVAR_$_NEAppProxyProviderContainer._guardProxyFlows
++ OBJC_IVAR_$_NEGuardProxy._flowDivertControlHandle
++ OBJC_IVAR_$_NEGuardProxy._policyIDs
++ OBJC_IVAR_$_NEGuardProxy._session
++ OBJC_IVAR_$_NEGuardProxy._started
++ OBJC_IVAR_$_NEGuardProxyManager._guardProxy
++ OBJC_IVAR_$_NEPvDFetcher._failureRetryCount
++ OBJC_IVAR_$_NERelayConfiguration._cachedPvDConfig
++ _NEFlowDirectorSetCFILVerdictCallback
++ _OBJC_CLASS_$_NEGuardProxy
++ _OBJC_CLASS_$_NEGuardProxyManager
++ _OBJC_CLASS_$_NEGuardProxyProvider
++ _OBJC_METACLASS_$_NEGuardProxy
++ _OBJC_METACLASS_$_NEGuardProxyManager
++ _OBJC_METACLASS_$_NEGuardProxyProvider
++ __57-[NERelayManager saveToPreferencesWithCompletionHandler:]_block_invoke.88
++ __59-[NERelayManager loadFromPreferencesWithCompletionHandler:]_block_invoke.68
++ __61-[NERelayManager removeFromPreferencesWithCompletionHandler:]_block_invoke.84
++ __61-[NERelayManager removeFromPreferencesWithCompletionHandler:]_block_invoke.85
++ __65-[NEAppProxyProviderContainer setInitialFlowDivertControlSocket:]_block_invoke.13
++ __65-[NEAppProxyProviderContainer setInitialFlowDivertControlSocket:]_block_invoke.17
++ __65-[NEAppProxyProviderContainer setInitialFlowDivertControlSocket:]_block_invoke.21
++ __Block_byref_object_copy_.12827
++ __Block_byref_object_copy_.15312
++ __Block_byref_object_copy_.17800
++ __Block_byref_object_copy_.185
++ __Block_byref_object_copy_.20912
++ __Block_byref_object_copy_.22231
++ __Block_byref_object_copy_.23290
++ __Block_byref_object_copy_.24519
++ __Block_byref_object_copy_.25201
++ __Block_byref_object_copy_.27868
++ __Block_byref_object_copy_.29022
++ __Block_byref_object_copy_.7232
++ __Block_byref_object_copy_.9744
++ __Block_byref_object_dispose_.12828
++ __Block_byref_object_dispose_.15313
++ __Block_byref_object_dispose_.17801
++ __Block_byref_object_dispose_.186
++ __Block_byref_object_dispose_.20913
++ __Block_byref_object_dispose_.22232
++ __Block_byref_object_dispose_.23291
++ __Block_byref_object_dispose_.24520
++ __Block_byref_object_dispose_.25202
++ __Block_byref_object_dispose_.27869
++ __Block_byref_object_dispose_.29023
++ __Block_byref_object_dispose_.7233
++ __Block_byref_object_dispose_.9745
++ __OBJC_$_CLASS_METHODS_NEGuardProxyManager
++ __OBJC_$_INSTANCE_METHODS_NEGuardProxy
++ __OBJC_$_INSTANCE_METHODS_NEGuardProxyManager
++ __OBJC_$_INSTANCE_METHODS_NEGuardProxyProvider
++ __OBJC_$_INSTANCE_VARIABLES_NEGuardProxy
++ __OBJC_$_INSTANCE_VARIABLES_NEGuardProxyManager
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_NEAppProxyProviderContainerDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_NEAppProxyProviderContainerDelegate
++ __OBJC_CLASS_PROTOCOLS_$_NEGuardProxyManager
++ __OBJC_CLASS_RO_$_NEGuardProxy
++ __OBJC_CLASS_RO_$_NEGuardProxyManager
++ __OBJC_CLASS_RO_$_NEGuardProxyProvider
++ __OBJC_LABEL_PROTOCOL_$_NEAppProxyProviderContainerDelegate
++ __OBJC_METACLASS_RO_$_NEGuardProxy
++ __OBJC_METACLASS_RO_$_NEGuardProxyManager
++ __OBJC_METACLASS_RO_$_NEGuardProxyProvider
++ __OBJC_PROTOCOL_$_NEAppProxyProviderContainerDelegate
++ ___28-[NEGuardProxyManager start]_block_invoke
++ ___36+[NEGuardProxyManager sharedManager]_block_invoke
++ ___37-[NEAgentExtension extensionDidStop:]_block_invoke
++ ___69-[NEIKEv2Packet parsePacketData:packetHeader:firstPayloadType:ikeSA:]_block_invoke
++ ___93-[NEPvDFetcher initWithDelegate:queue:url:identityRef:additionalHTTPHeaders:cachedPvDConfig:]_block_invoke
++ __block_descriptor_tmp.20110
++ __block_descriptor_tmp.23992
++ __block_descriptor_tmp.26077
++ __block_descriptor_tmp.26694
++ __block_descriptor_tmp.66
++ __block_descriptor_tmp.76
++ __block_descriptor_tmp.77
++ __block_descriptor_tmp.81
++ __block_descriptor_tmp.82
++ __block_descriptor_tmp.83
++ __block_literal_global.10.15860
++ __block_literal_global.10.9393
++ __block_literal_global.10348
++ __block_literal_global.1154
++ __block_literal_global.13125
++ __block_literal_global.13490
++ __block_literal_global.14.22756
++ __block_literal_global.14.26307
++ __block_literal_global.14442
++ __block_literal_global.14621
++ __block_literal_global.1481
++ __block_literal_global.15314
++ __block_literal_global.15862
++ __block_literal_global.16455
++ __block_literal_global.16697
++ __block_literal_global.17383
++ __block_literal_global.17808
++ __block_literal_global.18261
++ __block_literal_global.18398
++ __block_literal_global.18709
++ __block_literal_global.1889
++ __block_literal_global.19.14455
++ __block_literal_global.19.18389
++ __block_literal_global.20019
++ __block_literal_global.20697
++ __block_literal_global.2099
++ __block_literal_global.21217
++ __block_literal_global.22.14456
++ __block_literal_global.22.18395
++ __block_literal_global.22326
++ __block_literal_global.2243
++ __block_literal_global.2263
++ __block_literal_global.22761
++ __block_literal_global.23156
++ __block_literal_global.2359
++ __block_literal_global.23905
++ __block_literal_global.23990
++ __block_literal_global.24453
++ __block_literal_global.24604
++ __block_literal_global.24713
++ __block_literal_global.24759
++ __block_literal_global.24953
++ __block_literal_global.2526
++ __block_literal_global.26025
++ __block_literal_global.26075
++ __block_literal_global.26311
++ __block_literal_global.26417
++ __block_literal_global.2649
++ __block_literal_global.26800
++ __block_literal_global.27357
++ __block_literal_global.27445
++ __block_literal_global.27595
++ __block_literal_global.27834
++ __block_literal_global.28.27872
++ __block_literal_global.28.5715
++ __block_literal_global.28386
++ __block_literal_global.2853
++ __block_literal_global.29075
++ __block_literal_global.3010
++ __block_literal_global.3134
++ __block_literal_global.3227
++ __block_literal_global.3511
++ __block_literal_global.3798
++ __block_literal_global.3879
++ __block_literal_global.4.14445
++ __block_literal_global.4304
++ __block_literal_global.4390
++ __block_literal_global.4769
++ __block_literal_global.5
++ __block_literal_global.5068
++ __block_literal_global.5736
++ __block_literal_global.63.20692
++ __block_literal_global.63.3129
++ __block_literal_global.63.3222
++ __block_literal_global.63.5063
++ __block_literal_global.68
++ __block_literal_global.69.2094
++ __block_literal_global.69.3793
++ __block_literal_global.69.3874
++ __block_literal_global.7.26015
++ __block_literal_global.7262
++ __block_literal_global.73.26412
++ __block_literal_global.7486
++ __block_literal_global.75.4299
++ __block_literal_global.75.4385
++ __block_literal_global.7670
++ __block_literal_global.8070
++ __block_literal_global.9391
++ __oidMldsa44EcdsaP256Sha256
++ __oidMldsa44Ed25519Sha512
++ __oidMldsa44Rsa2048Pkcs15Sha256
++ __oidMldsa44Rsa2048PssSha256
++ __oidMldsa65EcdsaBrainpoolP256r1Sha512
++ __oidMldsa65EcdsaP256Sha512
++ __oidMldsa65EcdsaP384Sha512
++ __oidMldsa65Ed25519Sha512
++ __oidMldsa65Rsa3072Pkcs15Sha512
++ __oidMldsa65Rsa3072PssSha512
++ __oidMldsa65Rsa4096Pkcs15Sha512
++ __oidMldsa65Rsa4096PssSha512
++ __oidMldsa87EcdsaBrainpoolP384r1Sha512
++ __oidMldsa87EcdsaP384Sha512
++ __oidMldsa87EcdsaP521Sha512
++ __oidMldsa87Ed448Shake256
++ __oidMldsa87Rsa3072PssSha512
++ __oidMldsa87Rsa4096PssSha512
++ _arc4random_uniform
++ _extensionAuxiliaryHostProtocol.protocol.20693
++ _extensionAuxiliaryHostProtocol.protocol.2095
++ _extensionAuxiliaryHostProtocol.protocol.24760
++ _extensionAuxiliaryHostProtocol.protocol.2523
++ _extensionAuxiliaryHostProtocol.protocol.26413
++ _extensionAuxiliaryHostProtocol.protocol.2646
++ _extensionAuxiliaryHostProtocol.protocol.2850
++ _extensionAuxiliaryHostProtocol.protocol.3007
++ _extensionAuxiliaryHostProtocol.protocol.3130
++ _extensionAuxiliaryHostProtocol.protocol.3223
++ _extensionAuxiliaryHostProtocol.protocol.3794
++ _extensionAuxiliaryHostProtocol.protocol.3875
++ _extensionAuxiliaryHostProtocol.protocol.4300
++ _extensionAuxiliaryHostProtocol.protocol.4386
++ _extensionAuxiliaryHostProtocol.protocol.4766
++ _extensionAuxiliaryHostProtocol.protocol.5064
++ _extensionAuxiliaryHostProtocol.protocolInit.20691
++ _extensionAuxiliaryHostProtocol.protocolInit.2093
++ _extensionAuxiliaryHostProtocol.protocolInit.24758
++ _extensionAuxiliaryHostProtocol.protocolInit.2522
++ _extensionAuxiliaryHostProtocol.protocolInit.26411
++ _extensionAuxiliaryHostProtocol.protocolInit.2645
++ _extensionAuxiliaryHostProtocol.protocolInit.2849
++ _extensionAuxiliaryHostProtocol.protocolInit.3006
++ _extensionAuxiliaryHostProtocol.protocolInit.3128
++ _extensionAuxiliaryHostProtocol.protocolInit.3221
++ _extensionAuxiliaryHostProtocol.protocolInit.3792
++ _extensionAuxiliaryHostProtocol.protocolInit.3873
++ _extensionAuxiliaryHostProtocol.protocolInit.4298
++ _extensionAuxiliaryHostProtocol.protocolInit.4384
++ _extensionAuxiliaryHostProtocol.protocolInit.4765
++ _extensionAuxiliaryHostProtocol.protocolInit.5062
++ _extensionAuxiliaryVendorProtocol.protocol.20698
++ _extensionAuxiliaryVendorProtocol.protocol.2100
++ _extensionAuxiliaryVendorProtocol.protocol.2264
++ _extensionAuxiliaryVendorProtocol.protocol.2360
++ _extensionAuxiliaryVendorProtocol.protocol.2527
++ _extensionAuxiliaryVendorProtocol.protocol.26418
++ _extensionAuxiliaryVendorProtocol.protocol.2650
++ _extensionAuxiliaryVendorProtocol.protocol.2854
++ _extensionAuxiliaryVendorProtocol.protocol.3011
++ _extensionAuxiliaryVendorProtocol.protocol.3135
++ _extensionAuxiliaryVendorProtocol.protocol.3228
++ _extensionAuxiliaryVendorProtocol.protocol.3799
++ _extensionAuxiliaryVendorProtocol.protocol.3880
++ _extensionAuxiliaryVendorProtocol.protocol.4305
++ _extensionAuxiliaryVendorProtocol.protocol.4391
++ _extensionAuxiliaryVendorProtocol.protocol.4770
++ _extensionAuxiliaryVendorProtocol.protocol.5069
++ _extensionAuxiliaryVendorProtocol.protocolInit.20696
++ _extensionAuxiliaryVendorProtocol.protocolInit.2098
++ _extensionAuxiliaryVendorProtocol.protocolInit.2262
++ _extensionAuxiliaryVendorProtocol.protocolInit.2358
++ _extensionAuxiliaryVendorProtocol.protocolInit.2525
++ _extensionAuxiliaryVendorProtocol.protocolInit.26416
++ _extensionAuxiliaryVendorProtocol.protocolInit.2648
++ _extensionAuxiliaryVendorProtocol.protocolInit.2852
++ _extensionAuxiliaryVendorProtocol.protocolInit.3009
++ _extensionAuxiliaryVendorProtocol.protocolInit.3133
++ _extensionAuxiliaryVendorProtocol.protocolInit.3226
++ _extensionAuxiliaryVendorProtocol.protocolInit.3797
++ _extensionAuxiliaryVendorProtocol.protocolInit.3878
++ _extensionAuxiliaryVendorProtocol.protocolInit.4303
++ _extensionAuxiliaryVendorProtocol.protocolInit.4389
++ _extensionAuxiliaryVendorProtocol.protocolInit.4768
++ _extensionAuxiliaryVendorProtocol.protocolInit.5067
++ _nw_channel_create_with_attributes
++ _objc_msgSend$_setQueue:
++ _objc_msgSend$allowsUnsafeSocketAccess
++ _objc_msgSend$bundleWithIdentifier:
++ _objc_msgSend$cachedPvDConfig
++ _objc_msgSend$copyDesignatedRequirementSPIForProvider:extensionPoint:providerURL:
++ _objc_msgSend$copyHandlerForMethod:error:
++ _objc_msgSend$copyHandlerForMethod:peerPayload:error:
++ _objc_msgSend$createConnectionForURLFilter
++ _objc_msgSend$dataWithJSONObject:options:error:
++ _objc_msgSend$deliverInternal
++ _objc_msgSend$exportedObject
++ _objc_msgSend$extensionBundleIdentifier
++ _objc_msgSend$extensionDelegate
++ _objc_msgSend$extensionExportedObject
++ _objc_msgSend$extensionHostXPCProtocol
++ _objc_msgSend$extensionPointName
++ _objc_msgSend$extensionQueue
++ _objc_msgSend$extensionXPCProtocol
++ _objc_msgSend$fetchExtendedStatusWithCompletionHandler:
++ _objc_msgSend$fetchPrefilterDataWithTag:reply:
++ _objc_msgSend$fetchServerParameters
++ _objc_msgSend$handleXPCError
++ _objc_msgSend$initFlowDivertControlSocketWithParams:isGuardProxy:order:
++ _objc_msgSend$initGuardProxyFlowDivertControlSocket
++ _objc_msgSend$initWithDelegate:providerClass:
++ _objc_msgSend$initWithMethod:keyExchangeData:
++ _objc_msgSend$isInbound
++ _objc_msgSend$localizedStringForKey:value:table:
++ _objc_msgSend$readDatagramsAndFlowEndpointsWithCompletionHandler:
++ _objc_msgSend$registerWithOptions:queue:handler:
++ _objc_msgSend$removeObserver:
++ _objc_msgSend$resetCache
++ _objc_msgSend$setCachedPvDConfig:
++ _objc_msgSend$setExtensionBundleIdentifier:
++ _objc_msgSend$setExtensionDelegate:
++ _objc_msgSend$setExtensionExportedObject:
++ _objc_msgSend$setExtensionHostXPCProtocol:
++ _objc_msgSend$setExtensionPointName:
++ _objc_msgSend$setExtensionQueue:
++ _objc_msgSend$setExtensionXPCProtocol:
++ _objc_msgSend$setMetadata:
++ _objc_msgSend$setNetworkInterface:
++ _objc_msgSend$setPacketHandler:
++ _objc_msgSend$setupWithReply:
++ _objc_msgSend$startWithReply:
++ _objc_msgSend$stopWithStopReason:reply:
++ _objc_msgSend$verdictForURL:completionHandler:
++ _objc_msgSend$writeDatagrams:sentByFlowEndpoints:completionHandler:
++ _objectdestroyTm
++ _oidMldsa44EcdsaP256Sha256
++ _oidMldsa44Ed25519Sha512
++ _oidMldsa44Rsa2048Pkcs15Sha256
++ _oidMldsa44Rsa2048PssSha256
++ _oidMldsa65EcdsaBrainpoolP256r1Sha512
++ _oidMldsa65EcdsaP256Sha512
++ _oidMldsa65EcdsaP384Sha512
++ _oidMldsa65Ed25519Sha512
++ _oidMldsa65Rsa3072Pkcs15Sha512
++ _oidMldsa65Rsa3072PssSha512
++ _oidMldsa65Rsa4096Pkcs15Sha512
++ _oidMldsa65Rsa4096PssSha512
++ _oidMldsa87EcdsaBrainpoolP384r1Sha512
++ _oidMldsa87EcdsaP384Sha512
++ _oidMldsa87EcdsaP521Sha512
++ _oidMldsa87Ed448Shake256
++ _oidMldsa87Rsa3072PssSha512
++ _oidMldsa87Rsa4096PssSha512
++ block_copy_helper.193
++ block_copy_helper.204
++ block_copy_helper.217
++ block_copy_helper.229
++ block_copy_helper.238
++ block_copy_helper.241
++ block_copy_helper.253
++ block_copy_helper.260
++ block_copy_helper.266
++ block_copy_helper.272
++ block_copy_helper.278
++ block_copy_helper.282
++ block_copy_helper.285
++ block_copy_helper.288
++ block_copy_helper.294
++ block_copy_helper.297
++ block_copy_helper.301
++ block_copy_helper.76
++ block_copy_helper.84
++ block_copy_helper.90
++ block_descriptor.195
++ block_descriptor.206
++ block_descriptor.219
++ block_descriptor.231
++ block_descriptor.240
++ block_descriptor.243
++ block_descriptor.255
++ block_descriptor.262
++ block_descriptor.268
++ block_descriptor.274
++ block_descriptor.280
++ block_descriptor.284
++ block_descriptor.287
++ block_descriptor.290
++ block_descriptor.296
++ block_descriptor.299
++ block_descriptor.303
++ block_descriptor.78
++ block_descriptor.86
++ block_descriptor.92
++ block_destroy_helper.194
++ block_destroy_helper.205
++ block_destroy_helper.218
++ block_destroy_helper.230
++ block_destroy_helper.239
++ block_destroy_helper.242
++ block_destroy_helper.254
++ block_destroy_helper.261
++ block_destroy_helper.267
++ block_destroy_helper.273
++ block_destroy_helper.279
++ block_destroy_helper.283
++ block_destroy_helper.286
++ block_destroy_helper.289
++ block_destroy_helper.295
++ block_destroy_helper.298
++ block_destroy_helper.302
++ block_destroy_helper.77
++ block_destroy_helper.85
++ block_destroy_helper.91
++ convert_error_to_string.25194
++ driverInterface.driverInterface.10345
++ driverInterface.driverInterface.17384
++ driverInterface.driverInterface.21214
++ driverInterface.driverInterface.22757
++ driverInterface.driverInterface.7664
++ driverInterface.onceToken.10344
++ driverInterface.onceToken.17382
++ driverInterface.onceToken.21213
++ driverInterface.onceToken.22755
++ driverInterface.onceToken.7663
++ g_noAppFilter.28996
++ globalConfigurationManager.gChangeQueue.18393
++ globalConfigurationManager.gChangeQueue.5734
++ globalConfigurationManager.gConfigurationManager.18390
++ globalConfigurationManager.gConfigurationManager.5732
++ globalConfigurationManager.onceToken.18388
++ globalConfigurationManager.onceToken.5731
++ initGlobals.onceToken.16696
++ keypath_get.194Tm
++ keypath_get.198Tm
++ loadedManagers.loadedManagers.27832
++ loadedManagers.loadedManagers.28999
++ loadedManagers.managers_init.27831
++ loadedManagers.managers_init.28998
++ managerInterface.managerInterface.10349
++ managerInterface.managerInterface.21218
++ managerInterface.managerInterface.22762
++ managerInterface.onceToken.10347
++ managerInterface.onceToken.21216
++ managerInterface.onceToken.22760
++ objectdestroy.20Tm
++ objectdestroy.233Tm
++ objectdestroy.264Tm
++ objectdestroy.94Tm
++ sharedManager.g_manager.27446
++ sharedManager.g_manager.7487
++ sharedManager.g_manager.8071
++ sharedManager.init_manager.7485
++ sharedManager.init_manager.8069
++ sharedManager.onceToken.18397
++ sharedManager.onceToken.27444
++ sharedManager.onceToken.29074
++ sharedManager.onceToken.5735
+- -[NEConfiguration configureIKE:vpnType:payloadBase:vpn:]
+- -[NEConfigurationManager setAppGroupMap:]
+- -[NEFlowDivertFileHandle initFlowDivertControlSocketWithParams:order:]
+- -[NEIKEv2Packet parsePacketData:firstPayloadType:ikeSA:]
+- -[NEPvDFetcher initWithDelegate:queue:url:identityRef:additionalHTTPHeaders:]
+- GCC_except_table1069
+- GCC_except_table1126
+- GCC_except_table1127
+- GCC_except_table1132
+- GCC_except_table1133
+- GCC_except_table1134
+- GCC_except_table1301
+- GCC_except_table1302
+- GCC_except_table1307
+- GCC_except_table1308
+- GCC_except_table1319
+- GCC_except_table1324
+- GCC_except_table1325
+- GCC_except_table1338
+- GCC_except_table1349
+- GCC_except_table1350
+- GCC_except_table144
+- GCC_except_table1478
+- GCC_except_table1603
+- GCC_except_table1604
+- GCC_except_table1609
+- GCC_except_table1612
+- GCC_except_table163
+- GCC_except_table1663
+- GCC_except_table1664
+- GCC_except_table1665
+- GCC_except_table1666
+- GCC_except_table1667
+- GCC_except_table1668
+- GCC_except_table1669
+- GCC_except_table1670
+- GCC_except_table1671
+- GCC_except_table1672
+- GCC_except_table1673
+- GCC_except_table1674
+- GCC_except_table1675
+- GCC_except_table1676
+- GCC_except_table1677
+- GCC_except_table1682
+- GCC_except_table1686
+- GCC_except_table1689
+- GCC_except_table1697
+- GCC_except_table1698
+- GCC_except_table1735
+- GCC_except_table1763
+- GCC_except_table1972
+- GCC_except_table285
+- GCC_except_table2881
+- GCC_except_table2891
+- GCC_except_table3126
+- GCC_except_table3131
+- GCC_except_table3137
+- GCC_except_table3140
+- GCC_except_table3157
+- GCC_except_table3158
+- GCC_except_table3159
+- GCC_except_table3173
+- GCC_except_table3183
+- GCC_except_table3184
+- GCC_except_table3268
+- GCC_except_table3319
+- GCC_except_table3378
+- GCC_except_table3395
+- GCC_except_table3404
+- GCC_except_table3406
+- GCC_except_table3425
+- GCC_except_table3426
+- GCC_except_table3427
+- GCC_except_table3438
+- GCC_except_table3445
+- GCC_except_table3486
+- GCC_except_table3494
+- GCC_except_table3496
+- GCC_except_table3531
+- GCC_except_table3533
+- GCC_except_table3627
+- GCC_except_table3656
+- GCC_except_table3895
+- GCC_except_table3920
+- GCC_except_table3921
+- GCC_except_table3922
+- GCC_except_table3923
+- GCC_except_table3925
+- GCC_except_table4008
+- GCC_except_table4072
+- GCC_except_table4079
+- GCC_except_table4181
+- GCC_except_table4196
+- GCC_except_table4202
+- GCC_except_table421
+- GCC_except_table4217
+- GCC_except_table4218
+- GCC_except_table4219
+- GCC_except_table4220
+- GCC_except_table4221
+- GCC_except_table4222
+- GCC_except_table4223
+- GCC_except_table4224
+- GCC_except_table4225
+- GCC_except_table4229
+- GCC_except_table423
+- GCC_except_table4234
+- GCC_except_table4235
+- GCC_except_table4241
+- GCC_except_table4248
+- GCC_except_table4321
+- GCC_except_table4322
+- GCC_except_table4330
+- GCC_except_table4424
+- GCC_except_table4425
+- GCC_except_table4426
+- GCC_except_table4427
+- GCC_except_table4428
+- GCC_except_table4429
+- GCC_except_table4431
+- GCC_except_table4513
+- GCC_except_table4689
+- GCC_except_table4691
+- GCC_except_table4728
+- GCC_except_table4738
+- GCC_except_table4742
+- GCC_except_table4755
+- GCC_except_table4775
+- GCC_except_table4777
+- GCC_except_table4783
+- GCC_except_table4785
+- GCC_except_table4877
+- GCC_except_table494
+- GCC_except_table4947
+- GCC_except_table4967
+- GCC_except_table4981
+- GCC_except_table5079
+- GCC_except_table5084
+- GCC_except_table5128
+- GCC_except_table514
+- GCC_except_table5174
+- GCC_except_table5176
+- GCC_except_table5239
+- GCC_except_table5242
+- GCC_except_table5280
+- GCC_except_table5300
+- GCC_except_table5302
+- GCC_except_table5304
+- GCC_except_table5316
+- GCC_except_table5355
+- GCC_except_table5356
+- GCC_except_table5358
+- GCC_except_table5360
+- GCC_except_table5363
+- GCC_except_table5407
+- GCC_except_table5428
+- GCC_except_table5431
+- GCC_except_table5509
+- GCC_except_table576
+- GCC_except_table577
+- GCC_except_table578
+- GCC_except_table5839
+- GCC_except_table5875
+- GCC_except_table5876
+- GCC_except_table5879
+- GCC_except_table588
+- GCC_except_table593
+- GCC_except_table5934
+- GCC_except_table594
+- GCC_except_table5940
+- GCC_except_table5941
+- GCC_except_table5949
+- GCC_except_table5952
+- GCC_except_table5962
+- GCC_except_table5977
+- GCC_except_table5979
+- GCC_except_table5980
+- GCC_except_table5981
+- GCC_except_table5982
+- GCC_except_table5983
+- GCC_except_table5984
+- GCC_except_table5987
+- GCC_except_table5991
+- GCC_except_table5997
+- GCC_except_table601
+- GCC_except_table608
+- GCC_except_table609
+- GCC_except_table6091
+- GCC_except_table6092
+- GCC_except_table6220
+- GCC_except_table6221
+- GCC_except_table6222
+- GCC_except_table6223
+- GCC_except_table6224
+- GCC_except_table6225
+- GCC_except_table6226
+- GCC_except_table6227
+- GCC_except_table6228
+- GCC_except_table6229
+- GCC_except_table6230
+- GCC_except_table6231
+- GCC_except_table6232
+- GCC_except_table6233
+- GCC_except_table6234
+- GCC_except_table6235
+- GCC_except_table6236
+- GCC_except_table6237
+- GCC_except_table6238
+- GCC_except_table6239
+- GCC_except_table6240
+- GCC_except_table6366
+- GCC_except_table6367
+- GCC_except_table6368
+- GCC_except_table6369
+- GCC_except_table700
+- GCC_except_table767
+- GCC_except_table774
+- GCC_except_table824
+- GCC_except_table829
+- GCC_except_table847
+- GCC_except_table853
+- GCC_except_table854
+- GCC_except_table855
+- GCC_except_table884
+- GCC_except_table922
+- GCC_except_table923
+- GCC_except_table924
+- GCC_except_table925
+- GCC_except_table976
+- __57-[NERelayManager saveToPreferencesWithCompletionHandler:]_block_invoke.55
+- __59-[NERelayManager loadFromPreferencesWithCompletionHandler:]_block_invoke.34
+- __61-[NERelayManager removeFromPreferencesWithCompletionHandler:]_block_invoke.51
+- __61-[NERelayManager removeFromPreferencesWithCompletionHandler:]_block_invoke.52
+- __65-[NEAppProxyProviderContainer setInitialFlowDivertControlSocket:]_block_invoke.10
+- __65-[NEAppProxyProviderContainer setInitialFlowDivertControlSocket:]_block_invoke.14
+- __Block_byref_object_copy_.12574
+- __Block_byref_object_copy_.15056
+- __Block_byref_object_copy_.17515
+- __Block_byref_object_copy_.179
+- __Block_byref_object_copy_.20779
+- __Block_byref_object_copy_.22103
+- __Block_byref_object_copy_.23161
+- __Block_byref_object_copy_.24390
+- __Block_byref_object_copy_.25056
+- __Block_byref_object_copy_.27681
+- __Block_byref_object_copy_.28839
+- __Block_byref_object_copy_.6977
+- __Block_byref_object_copy_.9488
+- __Block_byref_object_dispose_.12575
+- __Block_byref_object_dispose_.15057
+- __Block_byref_object_dispose_.17516
+- __Block_byref_object_dispose_.180
+- __Block_byref_object_dispose_.20780
+- __Block_byref_object_dispose_.22104
+- __Block_byref_object_dispose_.23162
+- __Block_byref_object_dispose_.24391
+- __Block_byref_object_dispose_.25057
+- __Block_byref_object_dispose_.27682
+- __Block_byref_object_dispose_.28840
+- __Block_byref_object_dispose_.6978
+- __Block_byref_object_dispose_.9489
+- ___56-[NEIKEv2Packet parsePacketData:firstPayloadType:ikeSA:]_block_invoke
+- ___77-[NEPvDFetcher initWithDelegate:queue:url:identityRef:additionalHTTPHeaders:]_block_invoke
+- __block_descriptor_tmp.19820
+- __block_descriptor_tmp.23863
+- __block_descriptor_tmp.25931
+- __block_descriptor_tmp.26556
+- __block_descriptor_tmp.60
+- __block_descriptor_tmp.73
+- __block_descriptor_tmp.74
+- __block_descriptor_tmp.78
+- __block_descriptor_tmp.79
+- __block_descriptor_tmp.80
+- __block_literal_global.10.15603
+- __block_literal_global.10.9136
+- __block_literal_global.10093
+- __block_literal_global.1146
+- __block_literal_global.12872
+- __block_literal_global.13239
+- __block_literal_global.14.22628
+- __block_literal_global.14.26161
+- __block_literal_global.14191
+- __block_literal_global.1425
+- __block_literal_global.14370
+- __block_literal_global.15058
+- __block_literal_global.15605
+- __block_literal_global.16178
+- __block_literal_global.16420
+- __block_literal_global.17106
+- __block_literal_global.17523
+- __block_literal_global.17972
+- __block_literal_global.18109
+- __block_literal_global.1830
+- __block_literal_global.18421
+- __block_literal_global.19.14204
+- __block_literal_global.19.18100
+- __block_literal_global.19729
+- __block_literal_global.2040
+- __block_literal_global.20591
+- __block_literal_global.21089
+- __block_literal_global.2183
+- __block_literal_global.22.14205
+- __block_literal_global.22.18106
+- __block_literal_global.2203
+- __block_literal_global.22198
+- __block_literal_global.22633
+- __block_literal_global.2299
+- __block_literal_global.23027
+- __block_literal_global.23776
+- __block_literal_global.23861
+- __block_literal_global.24324
+- __block_literal_global.24475
+- __block_literal_global.24584
+- __block_literal_global.24618
+- __block_literal_global.2466
+- __block_literal_global.24811
+- __block_literal_global.25876
+- __block_literal_global.2589
+- __block_literal_global.25929
+- __block_literal_global.26165
+- __block_literal_global.26282
+- __block_literal_global.26662
+- __block_literal_global.27219
+- __block_literal_global.27409
+- __block_literal_global.27647
+- __block_literal_global.2793
+- __block_literal_global.28.27685
+- __block_literal_global.28.5645
+- __block_literal_global.28200
+- __block_literal_global.28860
+- __block_literal_global.2949
+- __block_literal_global.3073
+- __block_literal_global.3167
+- __block_literal_global.3449
+- __block_literal_global.3736
+- __block_literal_global.3817
+- __block_literal_global.4.14194
+- __block_literal_global.4240
+- __block_literal_global.4326
+- __block_literal_global.4706
+- __block_literal_global.5006
+- __block_literal_global.5666
+- __block_literal_global.63.20586
+- __block_literal_global.63.3068
+- __block_literal_global.63.3162
+- __block_literal_global.63.5001
+- __block_literal_global.65
+- __block_literal_global.69.2035
+- __block_literal_global.69.3731
+- __block_literal_global.69.3812
+- __block_literal_global.7.25866
+- __block_literal_global.7007
+- __block_literal_global.7233
+- __block_literal_global.73.26277
+- __block_literal_global.7416
+- __block_literal_global.75.4235
+- __block_literal_global.75.4321
+- __block_literal_global.7814
+- __block_literal_global.9134
+- _extensionAuxiliaryHostProtocol.protocol.2036
+- _extensionAuxiliaryHostProtocol.protocol.20587
+- _extensionAuxiliaryHostProtocol.protocol.24619
+- _extensionAuxiliaryHostProtocol.protocol.2463
+- _extensionAuxiliaryHostProtocol.protocol.2586
+- _extensionAuxiliaryHostProtocol.protocol.26278
+- _extensionAuxiliaryHostProtocol.protocol.2790
+- _extensionAuxiliaryHostProtocol.protocol.2946
+- _extensionAuxiliaryHostProtocol.protocol.3069
+- _extensionAuxiliaryHostProtocol.protocol.3163
+- _extensionAuxiliaryHostProtocol.protocol.3732
+- _extensionAuxiliaryHostProtocol.protocol.3813
+- _extensionAuxiliaryHostProtocol.protocol.4236
+- _extensionAuxiliaryHostProtocol.protocol.4322
+- _extensionAuxiliaryHostProtocol.protocol.4703
+- _extensionAuxiliaryHostProtocol.protocol.5002
+- _extensionAuxiliaryHostProtocol.protocolInit.2034
+- _extensionAuxiliaryHostProtocol.protocolInit.20585
+- _extensionAuxiliaryHostProtocol.protocolInit.24617
+- _extensionAuxiliaryHostProtocol.protocolInit.2462
+- _extensionAuxiliaryHostProtocol.protocolInit.2585
+- _extensionAuxiliaryHostProtocol.protocolInit.26276
+- _extensionAuxiliaryHostProtocol.protocolInit.2789
+- _extensionAuxiliaryHostProtocol.protocolInit.2945
+- _extensionAuxiliaryHostProtocol.protocolInit.3067
+- _extensionAuxiliaryHostProtocol.protocolInit.3161
+- _extensionAuxiliaryHostProtocol.protocolInit.3730
+- _extensionAuxiliaryHostProtocol.protocolInit.3811
+- _extensionAuxiliaryHostProtocol.protocolInit.4234
+- _extensionAuxiliaryHostProtocol.protocolInit.4320
+- _extensionAuxiliaryHostProtocol.protocolInit.4702
+- _extensionAuxiliaryHostProtocol.protocolInit.5000
+- _extensionAuxiliaryVendorProtocol.protocol.2041
+- _extensionAuxiliaryVendorProtocol.protocol.20592
+- _extensionAuxiliaryVendorProtocol.protocol.2204
+- _extensionAuxiliaryVendorProtocol.protocol.2300
+- _extensionAuxiliaryVendorProtocol.protocol.2467
+- _extensionAuxiliaryVendorProtocol.protocol.2590
+- _extensionAuxiliaryVendorProtocol.protocol.26283
+- _extensionAuxiliaryVendorProtocol.protocol.2794
+- _extensionAuxiliaryVendorProtocol.protocol.2950
+- _extensionAuxiliaryVendorProtocol.protocol.3074
+- _extensionAuxiliaryVendorProtocol.protocol.3168
+- _extensionAuxiliaryVendorProtocol.protocol.3737
+- _extensionAuxiliaryVendorProtocol.protocol.3818
+- _extensionAuxiliaryVendorProtocol.protocol.4241
+- _extensionAuxiliaryVendorProtocol.protocol.4327
+- _extensionAuxiliaryVendorProtocol.protocol.4707
+- _extensionAuxiliaryVendorProtocol.protocol.5007
+- _extensionAuxiliaryVendorProtocol.protocolInit.2039
+- _extensionAuxiliaryVendorProtocol.protocolInit.20590
+- _extensionAuxiliaryVendorProtocol.protocolInit.2202
+- _extensionAuxiliaryVendorProtocol.protocolInit.2298
+- _extensionAuxiliaryVendorProtocol.protocolInit.2465
+- _extensionAuxiliaryVendorProtocol.protocolInit.2588
+- _extensionAuxiliaryVendorProtocol.protocolInit.26281
+- _extensionAuxiliaryVendorProtocol.protocolInit.2792
+- _extensionAuxiliaryVendorProtocol.protocolInit.2948
+- _extensionAuxiliaryVendorProtocol.protocolInit.3072
+- _extensionAuxiliaryVendorProtocol.protocolInit.3166
+- _extensionAuxiliaryVendorProtocol.protocolInit.3735
+- _extensionAuxiliaryVendorProtocol.protocolInit.3816
+- _extensionAuxiliaryVendorProtocol.protocolInit.4239
+- _extensionAuxiliaryVendorProtocol.protocolInit.4325
+- _extensionAuxiliaryVendorProtocol.protocolInit.4705
+- _extensionAuxiliaryVendorProtocol.protocolInit.5005
+- _nw_channel_create_with_nexus
+- _objc_msgSend$handlerForMethod:error:
+- _objc_msgSend$handlerForMethod:peerPayload:error:
+- _objc_msgSend$initFlowDivertControlSocketWithParams:order:
+- block_copy_helper.192
+- block_copy_helper.203
+- block_copy_helper.215
+- block_copy_helper.227
+- block_copy_helper.23
+- block_copy_helper.237
+- block_copy_helper.240
+- block_copy_helper.252
+- block_copy_helper.259
+- block_copy_helper.264
+- block_copy_helper.271
+- block_copy_helper.277
+- block_copy_helper.281
+- block_copy_helper.284
+- block_copy_helper.287
+- block_copy_helper.293
+- block_copy_helper.296
+- block_copy_helper.300
+- block_copy_helper.36
+- block_copy_helper.59
+- block_copy_helper.65
+- block_copy_helper.85
+- block_descriptor.194
+- block_descriptor.205
+- block_descriptor.217
+- block_descriptor.229
+- block_descriptor.239
+- block_descriptor.242
+- block_descriptor.25
+- block_descriptor.254
+- block_descriptor.261
+- block_descriptor.266
+- block_descriptor.273
+- block_descriptor.279
+- block_descriptor.283
+- block_descriptor.286
+- block_descriptor.289
+- block_descriptor.295
+- block_descriptor.298
+- block_descriptor.302
+- block_descriptor.38
+- block_descriptor.61
+- block_descriptor.67
+- block_descriptor.87
+- block_destroy_helper.193
+- block_destroy_helper.204
+- block_destroy_helper.216
+- block_destroy_helper.228
+- block_destroy_helper.238
+- block_destroy_helper.24
+- block_destroy_helper.241
+- block_destroy_helper.253
+- block_destroy_helper.260
+- block_destroy_helper.265
+- block_destroy_helper.272
+- block_destroy_helper.278
+- block_destroy_helper.282
+- block_destroy_helper.285
+- block_destroy_helper.288
+- block_destroy_helper.294
+- block_destroy_helper.297
+- block_destroy_helper.301
+- block_destroy_helper.37
+- block_destroy_helper.60
+- block_destroy_helper.66
+- block_destroy_helper.86
+- convert_error_to_string.25046
+- driverInterface.driverInterface.10090
+- driverInterface.driverInterface.17107
+- driverInterface.driverInterface.21086
+- driverInterface.driverInterface.22629
+- driverInterface.driverInterface.7410
+- driverInterface.onceToken.10089
+- driverInterface.onceToken.17105
+- driverInterface.onceToken.21085
+- driverInterface.onceToken.22627
+- driverInterface.onceToken.7409
+- g_noAppFilter.28813
+- globalConfigurationManager.gChangeQueue.18104
+- globalConfigurationManager.gChangeQueue.5664
+- globalConfigurationManager.gConfigurationManager.18101
+- globalConfigurationManager.gConfigurationManager.5662
+- globalConfigurationManager.onceToken.18099
+- globalConfigurationManager.onceToken.5661
+- initGlobals.onceToken.16419
+- keypath_get.145Tm
+- loadedManagers.loadedManagers.27645
+- loadedManagers.loadedManagers.28816
+- loadedManagers.managers_init.27644
+- loadedManagers.managers_init.28815
+- managerInterface.managerInterface.10094
+- managerInterface.managerInterface.21090
+- managerInterface.managerInterface.22634
+- managerInterface.onceToken.10092
+- managerInterface.onceToken.21088
+- managerInterface.onceToken.22632
+- objectdestroy.232Tm
+- objectdestroy.263Tm
+- objectdestroy.27Tm
+- objectdestroy.31Tm
+- objectdestroy.40Tm
+- objectdestroy.44Tm
+- sharedManager.g_manager.7234
+- sharedManager.g_manager.7815
+- sharedManager.init_manager.7232
+- sharedManager.init_manager.7813
+- sharedManager.onceToken.18108
+- sharedManager.onceToken.28859
+- sharedManager.onceToken.5665
+
+```

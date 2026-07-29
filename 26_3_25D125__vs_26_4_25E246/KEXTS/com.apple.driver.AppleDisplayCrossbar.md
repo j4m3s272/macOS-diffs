@@ -1,0 +1,143 @@
+## com.apple.driver.AppleDisplayCrossbar
+
+> `com.apple.driver.AppleDisplayCrossbar`
+
+```diff
+
+-387.81.1.0.0
++387.100.19.0.0
+   __TEXT.__const: 0x1a4
+-  __TEXT.__cstring: 0x4949
+-  __TEXT.__os_log: 0x668b
+-  __TEXT_EXEC.__text: 0x3e0c8
++  __TEXT.__cstring: 0x4b17
++  __TEXT.__os_log: 0x6812
++  __TEXT_EXEC.__text: 0x3ce1c
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0xc4
+-  __DATA.__common: 0x498
+-  __DATA_CONST.__auth_got: 0x2f8
++  __DATA.__common: 0x4e8
++  __DATA_CONST.__auth_got: 0x308
+   __DATA_CONST.__got: 0x100
+-  __DATA_CONST.__mod_init_func: 0xe0
+-  __DATA_CONST.__mod_term_func: 0xe0
+-  __DATA_CONST.__const: 0x16030
+-  __DATA_CONST.__kalloc_type: 0x740
+-  UUID: 53438E2D-27CB-38B2-B415-45E59F931992
+-  Functions: 1963
+-  Symbols:   3227
++  __DATA_CONST.__mod_init_func: 0xf0
++  __DATA_CONST.__mod_term_func: 0xf0
++  __DATA_CONST.__const: 0x17c48
++  __DATA_CONST.__kalloc_type: 0x7c0
++  __DATA_CONST.__kalloc_var: 0xa0
++  UUID: 5A00089D-B7A4-3280-BE13-5D1118134A02
++  Functions: 2126
++  Symbols:   3435
+   CStrings:  0
+ 
+Symbols:
++ _GLOBAL__sub_I_AppleT6050DPTXPort.cpp
++ _GLOBAL__sub_I_AppleT6050DisplayCrossbar.cpp
++ _IOFreeTypeVarImpl
++ _IOMallocTypeVarImpl
++ _OUTLINED_FUNCTION_31
++ _OUTLINED_FUNCTION_32
++ _OUTLINED_FUNCTION_33
++ _OUTLINED_FUNCTION_34
++ _ZN13AppleDPTXPort5startEP9IOService.cold.2
++ __ZL22AppleT6050DPTXPort_ktv
++ __ZL29AppleT6050DisplayCrossbar_ktv
++ __ZN13AppleDPTXPort11activatePhyEv
++ __ZN13AppleDPTXPort11activatePllEv
++ __ZN13AppleDPTXPort13deactivatePhyEv
++ __ZN13AppleDPTXPort18getPclkdrvSelValueEv
++ __ZN13AppleDPTXPort18phySetHalfLinkRateEb
++ __ZN13AppleDPTXPort21phySetActiveLaneCountEj
++ __ZN18AppleT6050DPTXPort10gMetaClassE
++ __ZN18AppleT6050DPTXPort10superClassE
++ __ZN18AppleT6050DPTXPort23getDPTXSourceSelectMaskEv
++ __ZN18AppleT6050DPTXPort24getDPTXSourceSelectValueE17IODPTXPortAddress
++ __ZN18AppleT6050DPTXPort9MetaClassC1Ev
++ __ZN18AppleT6050DPTXPort9MetaClassC2Ev
++ __ZN18AppleT6050DPTXPort9MetaClassD0Ev
++ __ZN18AppleT6050DPTXPort9MetaClassD1Ev
++ __ZN18AppleT6050DPTXPort9metaClassE
++ __ZN18AppleT6050DPTXPortC1EPK11OSMetaClass
++ __ZN18AppleT6050DPTXPortC1Ev
++ __ZN18AppleT6050DPTXPortC2EPK11OSMetaClass
++ __ZN18AppleT6050DPTXPortC2Ev
++ __ZN18AppleT6050DPTXPortD0Ev
++ __ZN18AppleT6050DPTXPortD1Ev
++ __ZN18AppleT6050DPTXPortD2Ev
++ __ZN18AppleT6050DPTXPortdlEPvm
++ __ZN18AppleT6050DPTXPortnwEm
++ __ZN18AppleT8112DPTXPort13writeTunablesEPNS_16DTTunableEntriesEj
++ __ZN25AppleT6050DisplayCrossbar10gMetaClassE
++ __ZN25AppleT6050DisplayCrossbar10superClassE
++ __ZN25AppleT6050DisplayCrossbar11handleStartEP9IOService
++ __ZN25AppleT6050DisplayCrossbar20allocatePeerUFPGatedEP10IODPTXPortN20AppleDisplayCrossbar10PipeConfigE
++ __ZN25AppleT6050DisplayCrossbar9MetaClassC1Ev
++ __ZN25AppleT6050DisplayCrossbar9MetaClassC2Ev
++ __ZN25AppleT6050DisplayCrossbar9MetaClassD0Ev
++ __ZN25AppleT6050DisplayCrossbar9MetaClassD1Ev
++ __ZN25AppleT6050DisplayCrossbar9metaClassE
++ __ZN25AppleT6050DisplayCrossbarC1EPK11OSMetaClass
++ __ZN25AppleT6050DisplayCrossbarC1Ev
++ __ZN25AppleT6050DisplayCrossbarC2EPK11OSMetaClass
++ __ZN25AppleT6050DisplayCrossbarC2Ev
++ __ZN25AppleT6050DisplayCrossbarD0Ev
++ __ZN25AppleT6050DisplayCrossbarD1Ev
++ __ZN25AppleT6050DisplayCrossbarD2Ev
++ __ZN25AppleT6050DisplayCrossbardlEPvm
++ __ZN25AppleT6050DisplayCrossbarnwEm
++ __ZNK18AppleT6050DPTXPort12getMetaClassEv
++ __ZNK18AppleT6050DPTXPort9MetaClass5allocEv
++ __ZNK25AppleT6050DisplayCrossbar12getMetaClassEv
++ __ZNK25AppleT6050DisplayCrossbar14isInternalPipeEPK10IODPTXPort
++ __ZNK25AppleT6050DisplayCrossbar17isValidPeerForUFPEPK10IODPTXPortS2_
++ __ZNK25AppleT6050DisplayCrossbar18hasLimitedDualPipeEPK10IODPTXPort
++ __ZNK25AppleT6050DisplayCrossbar20getCurrentPipeConfigEP25IODPSwitchAllocationStatePK10IODPTXPort
++ __ZNK25AppleT6050DisplayCrossbar20hasAvailablePeerUFPsEPK10IODPTXPort
++ __ZNK25AppleT6050DisplayCrossbar21getExpectedPipeConfigEPK10IODPTXPortPK16IOAVDisplayHints
++ __ZNK25AppleT6050DisplayCrossbar21reachedDispCountLimitEP25IODPSwitchAllocationState
++ __ZNK25AppleT6050DisplayCrossbar23updateDisplayAllocationEPK10IODPTXPortP25IODPTXPortConnectionStateP21IOAVDisplayAllocation
++ __ZNK25AppleT6050DisplayCrossbar24hasAvailableExternalPipeEPK10IODPTXPort
++ __ZNK25AppleT6050DisplayCrossbar9MetaClass5allocEv
++ __ZTV18AppleT6050DPTXPort
++ __ZTV25AppleT6050DisplayCrossbar
++ __ZTVN18AppleT6050DPTXPort9MetaClassE
++ __ZTVN25AppleT6050DisplayCrossbar9MetaClassE
++ __ZThn136_N18AppleT6050DPTXPortD0Ev
++ __ZThn136_N18AppleT6050DPTXPortD1Ev
++ __ZThn136_N25AppleT6050DisplayCrossbarD0Ev
++ __ZThn136_N25AppleT6050DisplayCrossbarD1Ev
++ __ZThn144_N18AppleT6050DPTXPortD0Ev
++ __ZThn144_N18AppleT6050DPTXPortD1Ev
++ __ZThn152_N18AppleT6050DPTXPortD0Ev
++ __ZThn152_N18AppleT6050DPTXPortD1Ev
++ __ZThn160_N18AppleT6050DPTXPortD0Ev
++ __ZThn160_N18AppleT6050DPTXPortD1Ev
++ __ZZN13AppleDPTXPort5startEP9IOServiceE11_os_log_fmt_0
++ __ZZN13AppleDPTXPort5startEP9IOServiceE11_os_log_fmt_1
++ __ZZN18AppleT8112DPTXPort13writeTunablesEPNS_16DTTunableEntriesEjE11_os_log_fmt
++ __ZZN18AppleT8112DPTXPort13writeTunablesEPNS_16DTTunableEntriesEjE11_os_log_fmt_0
++ __ZZN18AppleT8112DPTXPort13writeTunablesEPNS_16DTTunableEntriesEjE11_os_log_fmt_1
++ __ZZN18AppleT8112DPTXPort13writeTunablesEPNS_16DTTunableEntriesEjE20kalloc_type_view_468
++ __ZZN18AppleT8112DPTXPort13writeTunablesEPNS_16DTTunableEntriesEjE20kalloc_type_view_482
++ __ZZNK25AppleT6050DisplayCrossbar21reachedDispCountLimitEP25IODPSwitchAllocationStateE11_os_log_fmt
++ ____ZN25AppleT6050DisplayCrossbar20allocatePeerUFPGatedEP10IODPTXPortN20AppleDisplayCrossbar10PipeConfigE_block_invoke
++ ____ZNK25AppleT6050DisplayCrossbar18hasLimitedDualPipeEPK10IODPTXPort_block_invoke
++ ____ZNK25AppleT6050DisplayCrossbar20getCurrentPipeConfigEP25IODPSwitchAllocationStatePK10IODPTXPort_block_invoke
++ ____ZNK25AppleT6050DisplayCrossbar21reachedDispCountLimitEP25IODPSwitchAllocationState_block_invoke
++ ____ZNK25AppleT6050DisplayCrossbar24hasAvailableExternalPipeEPK10IODPTXPort_block_invoke
++ __block_descriptor_tmp.14
++ __block_descriptor_tmp.26
++ __block_descriptor_tmp.46
++ __block_descriptor_tmp.63
++ __block_descriptor_tmp.7
+- __ZNK18AppleT8122DPTXPort23panicOnAssertionFailureEv
+- __block_descriptor_tmp.54
+
+```

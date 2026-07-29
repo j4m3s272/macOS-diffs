@@ -1,0 +1,914 @@
+## ScreenTimeSwift
+
+> `/System/Library/PrivateFrameworks/ScreenTimeSwift.framework/Versions/A/ScreenTimeSwift`
+
+```diff
+
+-605.3.1.0.0
+-  __TEXT.__text: 0x1919c
+-  __TEXT.__auth_stubs: 0xb90
+-  __TEXT.__objc_methlist: 0x140
+-  __TEXT.__const: 0xcd4
+-  __TEXT.__constg_swiftt: 0x62c
+-  __TEXT.__swift5_typeref: 0x63a
+-  __TEXT.__swift5_fieldmd: 0x2a8
+-  __TEXT.__swift5_builtin: 0x3c
+-  __TEXT.__swift5_reflstr: 0x4a5
+-  __TEXT.__swift5_assocty: 0x78
+-  __TEXT.__swift5_proto: 0x60
+-  __TEXT.__swift5_types: 0x30
+-  __TEXT.__swift5_capture: 0x148
+-  __TEXT.__cstring: 0x833
+-  __TEXT.__oslogstring: 0x224
+-  __TEXT.__swift_as_entry: 0x14
+-  __TEXT.__swift_as_ret: 0x1c
+-  __TEXT.__unwind_info: 0x628
+-  __TEXT.__eh_frame: 0x508
+-  __TEXT.__objc_classname: 0x34
+-  __TEXT.__objc_methname: 0x16b3
+-  __TEXT.__objc_methtype: 0x156
+-  __DATA_CONST.__got: 0x318
+-  __DATA_CONST.__const: 0x208
+-  __DATA_CONST.__objc_classlist: 0x10
+-  __DATA_CONST.__objc_protolist: 0x30
++605.4.18.1.0
++  __TEXT.__text: 0x5d9c8
++  __TEXT.__auth_stubs: 0x19d0
++  __TEXT.__objc_methlist: 0x200
++  __TEXT.__const: 0x3e8c
++  __TEXT.__swift5_typeref: 0x1298
++  __TEXT.__oslogstring: 0x200f
++  __TEXT.__swift5_capture: 0x274
++  __TEXT.__swift5_reflstr: 0x1c0b
++  __TEXT.__swift5_assocty: 0x198
++  __TEXT.__swift5_fieldmd: 0x127c
++  __TEXT.__constg_swiftt: 0xff4
++  __TEXT.__swift5_builtin: 0xa0
++  __TEXT.__cstring: 0xc97
++  __TEXT.__swift5_protos: 0x2c
++  __TEXT.__swift5_proto: 0x2e4
++  __TEXT.__swift5_types: 0x11c
++  __TEXT.__swift_as_entry: 0xa8
++  __TEXT.__swift_as_ret: 0xb0
++  __TEXT.__unwind_info: 0x13d8
++  __TEXT.__eh_frame: 0x2620
++  __TEXT.__objc_classname: 0x169
++  __TEXT.__objc_methname: 0x2ca5
++  __TEXT.__objc_methtype: 0x4e2
++  __TEXT.__objc_stubs: 0x2f00
++  __DATA_CONST.__got: 0x6e8
++  __DATA_CONST.__const: 0x2a8
++  __DATA_CONST.__objc_classlist: 0x18
++  __DATA_CONST.__objc_protolist: 0x60
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x790
+-  __DATA_CONST.__objc_protorefs: 0x18
+-  __AUTH_CONST.__auth_got: 0x5c8
+-  __AUTH_CONST.__auth_ptr: 0x1c8
+-  __AUTH_CONST.__const: 0x858
+-  __AUTH_CONST.__objc_const: 0x7e8
+-  __AUTH.__objc_data: 0xa0
+-  __AUTH.__data: 0x698
+-  __DATA.__data: 0x6e0
+-  __DATA.__bss: 0xca0
+-  __DATA.__common: 0x68
+-  __DATA_DIRTY.__data: 0x38
++  __DATA_CONST.__objc_selrefs: 0xc90
++  __DATA_CONST.__objc_protorefs: 0x30
++  __AUTH_CONST.__auth_got: 0xcf0
++  __AUTH_CONST.__auth_ptr: 0x420
++  __AUTH_CONST.__const: 0x27f0
++  __AUTH_CONST.__objc_const: 0xed8
++  __AUTH.__objc_data: 0xf0
++  __AUTH.__data: 0xa38
++  __DATA.__data: 0x1008
++  __DATA.__bss: 0x55a0
++  __DATA.__common: 0x80
++  __DATA_DIRTY.__data: 0x458
++  - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
++  - /System/Library/Frameworks/CoreData.framework/Versions/A/CoreData
++  - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/DeviceActivity.framework/Versions/A/DeviceActivity
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+   - /System/Library/Frameworks/UserNotifications.framework/Versions/A/UserNotifications
++  - /System/Library/PrivateFrameworks/Categories.framework/Versions/A/Categories
+   - /System/Library/PrivateFrameworks/ConfigurationEngineModel.framework/Versions/A/ConfigurationEngineModel
++  - /System/Library/PrivateFrameworks/FamilyCircle.framework/Versions/A/FamilyCircle
+   - /System/Library/PrivateFrameworks/FeatureFlags.framework/Versions/A/FeatureFlags
+   - /System/Library/PrivateFrameworks/ManagedSettingsObjC.framework/Versions/A/ManagedSettingsObjC
++  - /System/Library/PrivateFrameworks/OSEligibility.framework/Versions/A/OSEligibility
+   - /System/Library/PrivateFrameworks/ScreenTimeCore.framework/Versions/A/ScreenTimeCore
++  - /System/Library/PrivateFrameworks/ScreenTimeSettingsServices.framework/Versions/A/ScreenTimeSettingsServices
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/swift/libswiftAccelerate.dylib
+
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreAudio.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+-  - /usr/lib/swift/libswiftCoreImage.dylib
+   - /usr/lib/swift/libswiftCoreLocation.dylib
+   - /usr/lib/swift/libswiftCoreMIDI.dylib
+   - /usr/lib/swift/libswiftDispatch.dylib
+   - /usr/lib/swift/libswiftIOKit.dylib
+-  - /usr/lib/swift/libswiftIntents.dylib
+   - /usr/lib/swift/libswiftMetal.dylib
+   - /usr/lib/swift/libswiftOSLog.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 01D86A0F-9572-3ECC-AD90-7BA8998FA77F
+-  Functions: 652
+-  Symbols:   394
++  UUID: 2B30FB0C-D2C4-3702-99DD-65298327E572
++  Functions: 1826
++  Symbols:   1197
+   CStrings:  0
+ 
+Symbols:
++ _ACAccountDataclassContacts
++ _CEMPolicyAppDeclaration_Mode_ask
++ _CEMPolicyCategoryDeclaration_Mode_ask
++ _CEMPolicyWebSiteDeclaration_Mode_ask
++ _CTCategoryIdentifierCreativity
++ _CTCategoryIdentifierEducation
++ _CTCategoryIdentifierEntertainment
++ _CTCategoryIdentifierGames
++ _CTCategoryIdentifierHealthAndFitness
++ _CTCategoryIdentifierProductivity
++ _CTCategoryIdentifierReadingAndReference
++ _CTCategoryIdentifierShoppingAndFood
++ _CTCategoryIdentifierSocialNetworking
++ _CTCategoryIdentifierTravel
++ _CTCategoryIdentifierUtilities
++ _OBJC_CLASS_$_ACAccountStore
++ _OBJC_CLASS_$_CEMPolicyAppDeclaration
++ _OBJC_CLASS_$_CEMPolicyCategoryDeclaration
++ _OBJC_CLASS_$_CEMPolicyWebSiteDeclaration
++ _OBJC_CLASS_$_FAFamilyMember
++ _OBJC_CLASS_$_FAFetchFamilyCircleRequest
++ _OBJC_CLASS_$_NSUserDefaults
++ _OBJC_CLASS_$_STBlueprintConfiguration
++ _OBJC_CLASS_$_STBlueprintScheduleCustomDayItem
++ _OBJC_CLASS_$_STBlueprintUsageLimitScheduleCustomDayItem
++ _OBJC_CLASS_$_STCoreAnalyticsReporter
++ _OBJC_CLASS_$_STCoreOrganization
++ _OBJC_CLASS_$_STFamilyOrganization
++ _OBJC_CLASS_$_STFamilyOrganizationSettings
++ _OBJC_CLASS_$_STIntroductionModel
++ _OBJC_CLASS_$_STLocalOrganization
++ _OBJC_CLASS_$_STRegulatoryPolicy
++ _OBJC_CLASS_$_STRestrictionsConverter
++ _OBJC_CLASS_$_STRestrictionsFetcher
++ _OBJC_CLASS_$_STScreenTimeAgentPrivateConnection
++ _OBJC_CLASS_$_STShadowMigrationDidStartCoreAnalyticsEvent
++ _OBJC_CLASS_$_STShadowMigrationErrorCoreAnalyticsEvent
++ _OBJC_CLASS_$_STShadowMigrationResultCoreAnalyticsEvent
++ _OBJC_CLASS_$_STiCloudOrganization
++ _STAvailableCategoriesExcludingSystemCategories
++ _STBlueprintConfigurationTypeAccountSettings
++ _STBlueprintConfigurationTypeApplicationSettings
++ _STBlueprintConfigurationTypeApplicationStore
++ _STBlueprintConfigurationTypeLegacyAppRestrictions
++ _STBlueprintConfigurationTypeMediaSettings
++ _STBlueprintConfigurationTypeNetworkCellularSettings
++ _STBlueprintConfigurationTypePasscodeSettings
++ _STBlueprintConfigurationTypeSystemAirDrop
++ _STBlueprintConfigurationTypeSystemCamera
++ _STBlueprintConfigurationTypeSystemCarPlay
++ _STBlueprintConfigurationTypeSystemDoNotDisturb
++ _STBlueprintConfigurationTypeSystemGameCenter
++ _STBlueprintConfigurationTypeSystemICloud
++ _STBlueprintConfigurationTypeSystemMusic
++ _STBlueprintConfigurationTypeSystemRatings
++ _STBlueprintConfigurationTypeSystemSiri
++ _STBlueprintConfigurationTypeSystemTVProvider
++ _STBlueprintConfigurationTypeSystemWebContentFilterBasic
++ _STBlueprintConfigurationTypeSystemWebTracking
++ _STBlueprintTypeAlwaysAllowedApps
++ _STBlueprintTypeDowntime
++ _STBlueprintTypeRestrictions
++ _STBlueprintTypeUsageLimit
++ _STFamilyMemberTypeChild
++ __DATA__TtCOO15ScreenTimeSwift21STExpressIntroduction8Internal26STServerProxySettingsStore
++ __IVARS__TtCOO15ScreenTimeSwift21STExpressIntroduction8Internal26STServerProxySettingsStore
++ __METACLASS_DATA__TtCOO15ScreenTimeSwift21STExpressIntroduction8Internal26STServerProxySettingsStore
++ __OBJC_$_PROP_LIST_STPersistenceControllerProtocol
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_STExpressIntroductionServerProtocol
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_STOrganizationSettingsRestrictionUtilityProtocol
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_STPersistenceControllerProtocol
++ __OBJC_$_PROTOCOL_METHOD_TYPES_STExpressIntroductionServerProtocol
++ __OBJC_$_PROTOCOL_METHOD_TYPES_STOrganizationSettingsRestrictionUtilityProtocol
++ __OBJC_$_PROTOCOL_METHOD_TYPES_STPersistenceControllerProtocol
++ __OBJC_$_PROTOCOL_REFS_STExpressIntroductionServerProtocol
++ __OBJC_$_PROTOCOL_REFS_STOrganizationSettingsRestrictionUtilityProtocol
++ __OBJC_$_PROTOCOL_REFS_STPersistenceControllerProtocol
++ __OBJC_LABEL_PROTOCOL_$_STExpressIntroductionServerProtocol
++ __OBJC_LABEL_PROTOCOL_$_STOrganizationSettingsRestrictionUtilityProtocol
++ __OBJC_LABEL_PROTOCOL_$_STPersistenceControllerProtocol
++ __OBJC_PROTOCOL_$_STExpressIntroductionServerProtocol
++ __OBJC_PROTOCOL_$_STOrganizationSettingsRestrictionUtilityProtocol
++ __OBJC_PROTOCOL_$_STPersistenceControllerProtocol
++ ___swift_destroy_boxed_opaque_existential_1Tm
++ ___swift_memcpy104_8
++ ___swift_memcpy16_8
++ ___swift_memcpy2_1
++ ___swift_memcpy32_8
++ ___swift_memcpy3_1
++ ___swift_memcpy40_8
++ ___swift_memcpy49_8
++ ___swift_memcpy5_1
++ ___swift_memcpy80_8
++ ___swift_memcpy9_8
++ ___swift_project_boxed_opaque_existential_1Tm
++ __swift_stdlib_bridgeErrorToNSError
++ _associated conformance 15ScreenTimeSwift0aB16SettingsMigratorV14MigrationErrorOSHAASQ
++ _associated conformance 15ScreenTimeSwift10RegulationOSHAASQ
++ _associated conformance 15ScreenTimeSwift10RegulationOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 15ScreenTimeSwift10RegulatoryO28STOSEligibilityProviderErrorOSHAASQ
++ _associated conformance 15ScreenTimeSwift19RegulatoryStringKeyOSHAASQ
++ _associated conformance 15ScreenTimeSwift19RegulatoryStringKeyOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 15ScreenTimeSwift21RegulatoryAccountTypeOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO0A16DistanceSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO0A16DistanceSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO0A16DistanceSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO10STSettingsV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO10STSettingsV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO10STSettingsV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO12ResolvedUserV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO12ResolvedUserV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO12ResolvedUserV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO16PasscodeSettingsV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO16PasscodeSettingsV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO16PasscodeSettingsV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO16SettingsDefaultsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO16SettingsDefaultsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO16SettingsDefaultsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO27CommunicationLimitsSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO27CommunicationLimitsSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO27CommunicationLimitsSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO27CommunicationLimitsSettingsV9LimitTypeOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO27CommunicationSafetySettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO27CommunicationSafetySettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO27CommunicationSafetySettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO27ContentRestrictionsSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO27ContentRestrictionsSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO27ContentRestrictionsSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV08DowntimeJ0V10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV08DowntimeJ0V10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0L3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV08DowntimeJ0V10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0L3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0K3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0K3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO4UserO10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO4UserO10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO4UserO10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO4UserO15LocalCodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO4UserO15LocalCodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO4UserO16RemoteCodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO4UserO16RemoteCodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO4UserO16RemoteCodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO4UserOSHAASQ
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO4UserOs12IdentifiableAA2IDsAFP_SH
++ _associated conformance 15ScreenTimeSwift21STExpressIntroductionO8InternalO10STDatabaseV0G5ErrorOSHAASQ
++ _associated conformance 15ScreenTimeSwift32STExpressIntroductionClientError33_549657C2A5CCB7CFFA987D6CCE4D5A69LLOSHAASQ
++ _associated conformance So20CTCategoryIdentifieraSHSCSQ
++ _associated conformance So20CTCategoryIdentifieras20_SwiftNewtypeWrapperSCSY
++ _associated conformance So20CTCategoryIdentifieras20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
++ _associated conformance So28STBlueprintConfigurationTypeaSHSCSQ
++ _associated conformance So28STBlueprintConfigurationTypeas20_SwiftNewtypeWrapperSCSY
++ _associated conformance So28STBlueprintConfigurationTypeas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
++ _clock_gettime_nsec_np
++ _dispatch_group_create
++ _dispatch_group_enter
++ _dispatch_group_leave
++ _flat unique So31STPersistenceControllerProtocol_p
++ _flat unique So35STExpressIntroductionServerProtocol_p
++ _flat unique So48STOrganizationSettingsRestrictionUtilityProtocol_p
++ _objc_msgSend$URIRepresentation
++ _objc_msgSend$aa_personID
++ _objc_msgSend$aa_primaryAppleAccount
++ _objc_msgSend$account
++ _objc_msgSend$activate
++ _objc_msgSend$addNotificationRequest:withCompletionHandler:
++ _objc_msgSend$airDrop
++ _objc_msgSend$all
++ _objc_msgSend$allLimitsEnabled
++ _objc_msgSend$allPolicyWithExceptions:
++ _objc_msgSend$allPolicyWithExcludedContent:
++ _objc_msgSend$allowDeletingApps
++ _objc_msgSend$allowExplicitBooks
++ _objc_msgSend$allowExplicitLanguageInSiri
++ _objc_msgSend$allowExplicitMediaContent
++ _objc_msgSend$allowExternalIntelligenceIntegrations
++ _objc_msgSend$allowImageCreation
++ _objc_msgSend$allowMusicProfiles
++ _objc_msgSend$allowMusicVideos
++ _objc_msgSend$allowWebContentSearchInSiri
++ _objc_msgSend$allowWritingTools
++ _objc_msgSend$allowedApps
++ _objc_msgSend$altDSID
++ _objc_msgSend$appStore
++ _objc_msgSend$application
++ _objc_msgSend$applicationIdentifiers
++ _objc_msgSend$appsRating
++ _objc_msgSend$appsRatingEditable
++ _objc_msgSend$appsRatingFooterInfo
++ _objc_msgSend$appsRatingForcedToDoNotAllow
++ _objc_msgSend$archivedDataWithRootObject:requiringSecureCoding:error:
++ _objc_msgSend$authenticateWithIdentifier:forced:completionHandler:
++ _objc_msgSend$autoPolicyWithDomains:exceptions:
++ _objc_msgSend$batchUpdate:
++ _objc_msgSend$blueprints
++ _objc_msgSend$boolForKey:
++ _objc_msgSend$boolValue
++ _objc_msgSend$budgetLimitScheduleRepresentation
++ _objc_msgSend$camera
++ _objc_msgSend$carPlay
++ _objc_msgSend$categoryIdentifiersVersion2
++ _objc_msgSend$cellular
++ _objc_msgSend$cemConfiguration
++ _objc_msgSend$checkForUnsafePhotos
++ _objc_msgSend$clearAllSettings
++ _objc_msgSend$commSafety
++ _objc_msgSend$communicationPolicy
++ _objc_msgSend$communicationWhileLimitedPolicy
++ _objc_msgSend$compare:
++ _objc_msgSend$configurations
++ _objc_msgSend$connectToFamilyBanner
++ _objc_msgSend$contactManagementState
++ _objc_msgSend$contactsEditable
++ _objc_msgSend$contentRestrictions
++ _objc_msgSend$customScheduleItems
++ _objc_msgSend$customizeNotificationContent:withCompletionBlock:
++ _objc_msgSend$dataForKey:
++ _objc_msgSend$dateAndTime
++ _objc_msgSend$day
++ _objc_msgSend$debugDescription
++ _objc_msgSend$defaultAlwaysAllowBundleIDs
++ _objc_msgSend$defaultStore
++ _objc_msgSend$deleteStoresWithStoreNames:sharedContainer:
++ _objc_msgSend$description
++ _objc_msgSend$destinations
++ _objc_msgSend$dsid
++ _objc_msgSend$editable
++ _objc_msgSend$effectivePasscode
++ _objc_msgSend$effectiveRecoveryAltDSID
++ _objc_msgSend$enabled
++ _objc_msgSend$endTime
++ _objc_msgSend$execute:
++ _objc_msgSend$eyeRelief
++ _objc_msgSend$faceTime
++ _objc_msgSend$familyMemberType
++ _objc_msgSend$fetchLocalUserInContext:error:
++ _objc_msgSend$fetchRequest
++ _objc_msgSend$fetchRequestForUsersWithDSID:
++ _objc_msgSend$fetchRequestMatchingBlueprintsForUserWithDSID:ofType:fromOrganization:
++ _objc_msgSend$fetchRequestMatchingLocalUser
++ _objc_msgSend$fetchRestrictionsForUserDSID:persistenceController:organizationSettingsRestrictionUtility:completionHandler:
++ _objc_msgSend$findMy
++ _objc_msgSend$footerInfo
++ _objc_msgSend$forcedToEnabled
++ _objc_msgSend$forcedToLimitAdultWebsites
++ _objc_msgSend$gameCenter
++ _objc_msgSend$getDeliveredNotificationsWithCompletionHandler:
++ _objc_msgSend$givenName
++ _objc_msgSend$guardianSignInReason
++ _objc_msgSend$hasAskToBuyEnabled
++ _objc_msgSend$hasPasscode
++ _objc_msgSend$identifier
++ _objc_msgSend$imageGenerationRestrictionFromRestrictions:
++ _objc_msgSend$init
++ _objc_msgSend$initWithAppAndWebsiteActivityEnabled:downtimeStartTime:downtimeEndTime:restrictions:passcode:communicationSafetyEnabled:eyeReliefEnabled:imageGenerationRestriction:
++ _objc_msgSend$initWithAskForTimeRequestIdentifier:childName:childDSID:requestedResourceName:
++ _objc_msgSend$initWithAskForTimeRequestIdentifier:parentName:requestedResourceName:
++ _objc_msgSend$initWithAskForTimeRequestIdentifier:parentName:requestedResourceName:amountGranted:
++ _objc_msgSend$initWithBool:
++ _objc_msgSend$initWithBundleIdentifier:
++ _objc_msgSend$initWithDomain:
++ _objc_msgSend$initWithIdentifier:
++ _objc_msgSend$initWithInteger:
++ _objc_msgSend$initWithIsShareAcrossDevicesEnabled:isManaged:error:
++ _objc_msgSend$initWithIsShareAcrossDevicesEnabled:isManaged:isChildAccount:hasPasscode:isAppAndWebsiteActivityEnabled:hasRestrictionsEnabled:hasAppInstallRestrictions:hasAppUninstallRestrictions:hasInAppPurchaseRestrictions:hasAppStorePasscodeRestrictions:hasIntelligenceAndSiriRestrictions:hasAskToBuyEnabled:hasLimitsEnabled:numberOfAppLimits:hasLimitWithCustomSchedule:hasLimitWithBlockEnabled:hasAppInMoreThanOneLimit:hasAlwaysAllowedAppInLimit:hasCategoryLimits:hasAllAppsAndCategoriesLimit:hasSocialLimit:hasGamesLimit:hasEntertainmentLimit:hasCreativityLimit:hasProductivityAndFinanceLimit:hasEducationLimit:hasInformationAndReadingLimit:hasHealthAndFitnessLimit:hasUtilitiesLimit:hasShoppingAndFoodLimit:hasTravelLimit:hasDowntimeEnabled:hasDowntimeWithCustomSchedule:hasDowntimeWithBlockEnabled:isDowntimeOvernight:isDowntimeDifferentForWeekendsAndWeekdays:hasCommunicationLimits:hasiCloudContactsEnabled:hasManagedContacts:result:
++ _objc_msgSend$initWithName:sharedContainer:
++ _objc_msgSend$initWithRatingLimit:bundleIdentifiers:
++ _objc_msgSend$initWithSuiteName:
++ _objc_msgSend$integerValue
++ _objc_msgSend$invalidate
++ _objc_msgSend$isAppAndWebsiteActivityEnabled
++ _objc_msgSend$isCommunicationSafetyAnalyticsEnabled
++ _objc_msgSend$isCommunicationSafetyNotificationEnabled
++ _objc_msgSend$isCommunicationSafetyRestricted
++ _objc_msgSend$isDowntimeEnabled
++ _objc_msgSend$isEnabled
++ _objc_msgSend$isEnabledForDataclass:
++ _objc_msgSend$isEqual:
++ _objc_msgSend$isEyeReliefEnabled
++ _objc_msgSend$isManaged
++ _objc_msgSend$isParent
++ _objc_msgSend$isRemote
++ _objc_msgSend$keyboard
++ _objc_msgSend$loadEncodedSettingsForEncodedUser:withEncodedDefaults:completion:
++ _objc_msgSend$longLongValue
++ _objc_msgSend$managingOrganization
++ _objc_msgSend$media
++ _objc_msgSend$members
++ _objc_msgSend$messages
++ _objc_msgSend$moviesRating
++ _objc_msgSend$newConnection
++ _objc_msgSend$news
++ _objc_msgSend$nonePolicy
++ _objc_msgSend$notification
++ _objc_msgSend$notificationBundleIdentifier
++ _objc_msgSend$notificationContent
++ _objc_msgSend$numberByAgePresetKeyExcludingImageGenerationForRestrictions:
++ _objc_msgSend$numberByAgePresetKeyForRestrictions:
++ _objc_msgSend$objectForKey:
++ _objc_msgSend$objectID
++ _objc_msgSend$organization
++ _objc_msgSend$passcode
++ _objc_msgSend$payloadAddress
++ _objc_msgSend$payloadAllowAccountModification
++ _objc_msgSend$payloadAllowAddingGameCenterFriends
++ _objc_msgSend$payloadAllowAirDrop
++ _objc_msgSend$payloadAllowAppCellularDataModification
++ _objc_msgSend$payloadAllowAppClips
++ _objc_msgSend$payloadAllowAppInstallation
++ _objc_msgSend$payloadAllowAppRemoval
++ _objc_msgSend$payloadAllowAssistant
++ _objc_msgSend$payloadAllowAssistantUserGeneratedContent
++ _objc_msgSend$payloadAllowAutomaticAppUpdates
++ _objc_msgSend$payloadAllowAutomaticAppUpdatesModification
++ _objc_msgSend$payloadAllowBookstore
++ _objc_msgSend$payloadAllowBookstoreErotica
++ _objc_msgSend$payloadAllowCamera
++ _objc_msgSend$payloadAllowCellularPlanModification
++ _objc_msgSend$payloadAllowChat
++ _objc_msgSend$payloadAllowDictation
++ _objc_msgSend$payloadAllowDriverDoNotDisturbModifications
++ _objc_msgSend$payloadAllowExplicitContent
++ _objc_msgSend$payloadAllowExternalIntelligenceIntegrations
++ _objc_msgSend$payloadAllowFindMyFriendsModification
++ _objc_msgSend$payloadAllowGameCenter
++ _objc_msgSend$payloadAllowGameCenterFriendsSharingModification
++ _objc_msgSend$payloadAllowGameCenterNearbyMultiplayer
++ _objc_msgSend$payloadAllowGameCenterPrivateMessaging
++ _objc_msgSend$payloadAllowGameCenterProfileModification
++ _objc_msgSend$payloadAllowGameCenterProfilePrivacyModification
++ _objc_msgSend$payloadAllowGenmoji
++ _objc_msgSend$payloadAllowGroupActivity
++ _objc_msgSend$payloadAllowImagePlayground
++ _objc_msgSend$payloadAllowImageWand
++ _objc_msgSend$payloadAllowInAppPurchases
++ _objc_msgSend$payloadAllowMarketplaceAppInstallation
++ _objc_msgSend$payloadAllowMathPaperSolving
++ _objc_msgSend$payloadAllowMultiplayerGaming
++ _objc_msgSend$payloadAllowMusicArtistActivity
++ _objc_msgSend$payloadAllowMusicService
++ _objc_msgSend$payloadAllowMusicVideos
++ _objc_msgSend$payloadAllowNews
++ _objc_msgSend$payloadAllowPasscodeModification
++ _objc_msgSend$payloadAllowPodcasts
++ _objc_msgSend$payloadAllowSafari
++ _objc_msgSend$payloadAllowScreenRecording
++ _objc_msgSend$payloadAllowSharedLibraries
++ _objc_msgSend$payloadAllowSpeakerVolumeLimitModification
++ _objc_msgSend$payloadAllowTVProviderModification
++ _objc_msgSend$payloadAllowUIAppInstallation
++ _objc_msgSend$payloadAllowVehicleUI
++ _objc_msgSend$payloadAllowVideoConferencing
++ _objc_msgSend$payloadAllowWebDistributionAppInstallation
++ _objc_msgSend$payloadAllowWritingTools
++ _objc_msgSend$payloadAllowedGameCenterOtherPlayerTypes
++ _objc_msgSend$payloadAllowiTunes
++ _objc_msgSend$payloadApps
++ _objc_msgSend$payloadBlacklistedAppBundleIDs
++ _objc_msgSend$payloadFilterBlackList
++ _objc_msgSend$payloadFilterWhiteList
++ _objc_msgSend$payloadForceAssistantProfanityFilter
++ _objc_msgSend$payloadForceITunesStorePasswordEntry
++ _objc_msgSend$payloadForceLimitAdTracking
++ _objc_msgSend$payloadMode
++ _objc_msgSend$payloadRatingApps
++ _objc_msgSend$payloadRatingMovies
++ _objc_msgSend$payloadRatingTVShows
++ _objc_msgSend$payloadRestrictWeb
++ _objc_msgSend$payloadSiteWhiteList
++ _objc_msgSend$payloadUseContentFilter
++ _objc_msgSend$payloadWhiteListEnabled
++ _objc_msgSend$performBackgroundTask:
++ _objc_msgSend$performBlockAndWait:
++ _objc_msgSend$policy
++ _objc_msgSend$privacy
++ _objc_msgSend$remoteObjectProxyWithErrorHandler:
++ _objc_msgSend$removeDeliveredNotificationsWithIdentifiers:
++ _objc_msgSend$removeObjectForKey:
++ _objc_msgSend$reportEvent:
++ _objc_msgSend$request
++ _objc_msgSend$requestAuthorizationWithOptions:completionHandler:
++ _objc_msgSend$requestWithIdentifier:content:trigger:
++ _objc_msgSend$restrictionsImmutableCopy
++ _objc_msgSend$restrictionsMutableCopy
++ _objc_msgSend$restrictionsWithIsEnabled:valueByAgePresetKey:
++ _objc_msgSend$safari
++ _objc_msgSend$save:
++ _objc_msgSend$saveCommunicationSafetySettingsForDSID:checkForUnsafePhotos:communicationSafetyNotificationEnabled:communicationSafetyAnalyticsEnabled:completionHandler:
++ _objc_msgSend$saveEncodedDefaults:forEncodedUser:completion:
++ _objc_msgSend$saveEncodedSettings:forEncodedUser:completion:
++ _objc_msgSend$scanningPolicy
++ _objc_msgSend$schedule
++ _objc_msgSend$scheduleRepresentation
++ _objc_msgSend$screenTime
++ _objc_msgSend$screenTimeEnabled
++ _objc_msgSend$setActive:
++ _objc_msgSend$setAllowDeletingApps:
++ _objc_msgSend$setAllowExplicitBooks:
++ _objc_msgSend$setAllowExplicitLanguageInSiri:
++ _objc_msgSend$setAllowExplicitMediaContent:
++ _objc_msgSend$setAllowExternalIntelligenceIntegrations:
++ _objc_msgSend$setAllowImageCreation:
++ _objc_msgSend$setAllowMusicProfiles:
++ _objc_msgSend$setAllowMusicVideos:
++ _objc_msgSend$setAllowWebContentSearchInSiri:
++ _objc_msgSend$setAllowWritingTools:
++ _objc_msgSend$setAllowedOtherPlayerTypes:
++ _objc_msgSend$setApplicationCategories:
++ _objc_msgSend$setApplicationShieldPolicies:
++ _objc_msgSend$setApplications:
++ _objc_msgSend$setAppsRating:
++ _objc_msgSend$setAppsRatingEditable:
++ _objc_msgSend$setAppsRatingForcedToDoNotAllow:
++ _objc_msgSend$setBlockedApplications:
++ _objc_msgSend$setBlockedByFilter:
++ _objc_msgSend$setCategoryShieldPolicies:
++ _objc_msgSend$setCommunicationPolicy:
++ _objc_msgSend$setCommunicationWhileLimitedPolicy:
++ _objc_msgSend$setConnectToFamilyBanner:
++ _objc_msgSend$setConnectToFamilyBannerDescription:
++ _objc_msgSend$setDenyAddingFriends:
++ _objc_msgSend$setDenyAirDrop:
++ _objc_msgSend$setDenyAppClips:
++ _objc_msgSend$setDenyAppInstallation:
++ _objc_msgSend$setDenyAppRemoval:
++ _objc_msgSend$setDenyAppStoreAppInstallation:
++ _objc_msgSend$setDenyBackgroundAppRefresh:
++ _objc_msgSend$setDenyBookstore:
++ _objc_msgSend$setDenyBookstoreErotica:
++ _objc_msgSend$setDenyCamera:
++ _objc_msgSend$setDenyCarPlay:
++ _objc_msgSend$setDenyDictation:
++ _objc_msgSend$setDenyExplicitContent:
++ _objc_msgSend$setDenyFaceTime:
++ _objc_msgSend$setDenyGameCenter:
++ _objc_msgSend$setDenyInAppPurchases:
++ _objc_msgSend$setDenyMarketplaceAppInstallation:
++ _objc_msgSend$setDenyMultiplayerGaming:
++ _objc_msgSend$setDenyMusicArtistActivity:
++ _objc_msgSend$setDenyMusicService:
++ _objc_msgSend$setDenyMusicVideos:
++ _objc_msgSend$setDenyNearbyMultiplayer:
++ _objc_msgSend$setDenyNews:
++ _objc_msgSend$setDenyPodcasts:
++ _objc_msgSend$setDenyPrivateMessaging:
++ _objc_msgSend$setDenySafari:
++ _objc_msgSend$setDenyScreenRecording:
++ _objc_msgSend$setDenySharePlay:
++ _objc_msgSend$setDenySharedMediaLibraries:
++ _objc_msgSend$setDenySiri:
++ _objc_msgSend$setDenySiriUserGeneratedContent:
++ _objc_msgSend$setDenyWebDistributionAppInstallation:
++ _objc_msgSend$setDenyiCloudLogout:
++ _objc_msgSend$setDenyiMessage:
++ _objc_msgSend$setDenyiTunes:
++ _objc_msgSend$setDestinations:
++ _objc_msgSend$setEditable:
++ _objc_msgSend$setEndDateComponents:referenceDate:
++ _objc_msgSend$setForceLimitAdTracking:
++ _objc_msgSend$setForceScreenDistanceOn:
++ _objc_msgSend$setForceSiriProfanityFilter:
++ _objc_msgSend$setForcedToEnabled:
++ _objc_msgSend$setForcedToLimitAdultWebsites:
++ _objc_msgSend$setIsCommunicationSafetyAnalyticsEnabled:
++ _objc_msgSend$setIsCommunicationSafetyNotificationEnabled:
++ _objc_msgSend$setIsCommunicationSafetyReceivingRestricted:
++ _objc_msgSend$setIsCommunicationSafetySendingRestricted:
++ _objc_msgSend$setIsContactEditingDisabled:
++ _objc_msgSend$setIsContactManagementEnabled:
++ _objc_msgSend$setIsEnabled:
++ _objc_msgSend$setLimitDisplayName:timeLeft:
++ _objc_msgSend$setLocalizedMessage:
++ _objc_msgSend$setLockAccounts:
++ _objc_msgSend$setLockAppCellularData:
++ _objc_msgSend$setLockCellularPlan:
++ _objc_msgSend$setLockDriverDoNotDisturb:
++ _objc_msgSend$setLockFindMyFriends:
++ _objc_msgSend$setLockFriendsSharing:
++ _objc_msgSend$setLockPasscode:
++ _objc_msgSend$setLockProfile:
++ _objc_msgSend$setLockProfilePrivacy:
++ _objc_msgSend$setLockSpeakerVolumeLimit:
++ _objc_msgSend$setLockTVProvider:
++ _objc_msgSend$setMaximumMovieRating:
++ _objc_msgSend$setMaximumRating:
++ _objc_msgSend$setMaximumTVShowRating:
++ _objc_msgSend$setMoviesRating:
++ _objc_msgSend$setObject:forKey:
++ _objc_msgSend$setPredicate:
++ _objc_msgSend$setRegulatoryRegionAACID:
++ _objc_msgSend$setRequireAutomaticDateAndTime:
++ _objc_msgSend$setRequirePasswordForPurchases:
++ _objc_msgSend$setScanningPolicy:
++ _objc_msgSend$setShowMessage:
++ _objc_msgSend$setShowsFullList:
++ _objc_msgSend$setTimeLeft:
++ _objc_msgSend$setTopLevelRestrictionsForcedToEnabled:
++ _objc_msgSend$setTopLevelRestrictionsValueChangePrompts:
++ _objc_msgSend$setTvShowsRating:
++ _objc_msgSend$setUnshieldableApplications:
++ _objc_msgSend$setUnshieldableWebDomains:
++ _objc_msgSend$setValueChangePrompts:
++ _objc_msgSend$setWebDomainCategories:
++ _objc_msgSend$setWebDomainShieldPolicies:
++ _objc_msgSend$setWebDomains:
++ _objc_msgSend$setWebFilterState:
++ _objc_msgSend$settings
++ _objc_msgSend$sharedController
++ _objc_msgSend$shield
++ _objc_msgSend$showsFullList
++ _objc_msgSend$simpleSchedule
++ _objc_msgSend$siri
++ _objc_msgSend$specificPolicyWithCategories:excludedContent:
++ _objc_msgSend$specificPolicyWithDomains:
++ _objc_msgSend$st_getUserAgeRange:forAccountWithAltDSID:error:
++ _objc_msgSend$standardUserDefaults
++ _objc_msgSend$startRequestWithCompletionHandler:
++ _objc_msgSend$startTime
++ _objc_msgSend$storesForSharedContainer:
++ _objc_msgSend$stringForKey:
++ _objc_msgSend$stringValue
++ _objc_msgSend$syncingEnabled
++ _objc_msgSend$topLevelRestrictionsValueChangePrompts
++ _objc_msgSend$trigger
++ _objc_msgSend$tvShowsRating
++ _objc_msgSend$type
++ _objc_msgSend$unsignedIntegerValue
++ _objc_msgSend$usageLimit
++ _objc_msgSend$user
++ _objc_msgSend$userDataWithIdentifier:
++ _objc_msgSend$userSafety
++ _objc_msgSend$valueChangePrompts
++ _objc_msgSend$viewContext
++ _objc_msgSend$webContent
++ _objc_msgSend$webContentFilter
++ _objc_msgSend$webFilterState
++ _objc_storeStrong
++ _os_variant_has_internal_content
++ _swift_arrayInitWithCopy
++ _swift_bridgeObjectRelease_n
++ _swift_cvw_initStructMetadataWithLayoutString
++ _swift_deletedAsyncMethodErrorTu
++ _swift_getEnumTagSinglePayloadGeneric
++ _swift_getExistentialTypeMetadata
++ _swift_release_n
++ _swift_retain_n
++ _swift_storeEnumTagSinglePayloadGeneric
++ _swift_willThrowTypedImpl
++ _symbolic $s15ScreenTimeSwift0aB16SettingsApplyingP
++ _symbolic $s15ScreenTimeSwift0aB17SettingsMigratingP
++ _symbolic $s15ScreenTimeSwift18AnalyticsReportingP
++ _symbolic $s15ScreenTimeSwift21STExpressIntroductionO15STSettingsStoreP
++ _symbolic $s15ScreenTimeSwift21STExpressIntroductionO8InternalO12STDataSourceP
++ _symbolic $s15ScreenTimeSwift21STExpressIntroductionO8InternalO16UserContextStoreP
++ _symbolic $s15ScreenTimeSwift21STExpressIntroductionO8InternalO26STIntroductionModelServiceP
++ _symbolic $s15ScreenTimeSwift21STExpressIntroductionO8InternalO26SettingsDefaultsDataSourceP
++ _symbolic $s15ScreenTimeSwift21STExpressIntroductionO8InternalO5CoderP
++ _symbolic $s15ScreenTimeSwift24STOSEligibilityProvidingP
++ _symbolic $s15ScreenTimeSwift29STAgeVerificationInfoFetchingP
++ _symbolic $ss12CaseIterableP
++ _symbolic $ss12IdentifiableP
++ _symbolic SDySS_____G s6UInt64V
++ _symbolic SDy_____SSG 15ScreenTimeSwift19RegulatoryStringKeyO
++ _symbolic SDy_____SbG 15ScreenTimeSwift10RegulationO
++ _symbolic SSSg
++ _symbolic SS______t s6UInt64V
++ _symbolic Say_____G 15ScreenTimeSwift0aB16SettingsMigratorV14MigrationErrorO
++ _symbolic Say_____G 15ScreenTimeSwift10RegulationO
++ _symbolic Say_____G 15ScreenTimeSwift19RegulatoryStringKeyO
++ _symbolic SbSg
++ _symbolic Sbyc
++ _symbolic Sbz_Xx
++ _symbolic SccySo14STRestrictionsC______pG s5ErrorP
++ _symbolic Sccy___________pG 10Foundation4DataV s5ErrorP
++ _symbolic Sccyyt______pG s5ErrorP
++ _symbolic Si
++ _symbolic Si4dsid_t
++ _symbolic SiSgyc
++ _symbolic So14NSUserDefaultsC
++ _symbolic So14NSUserDefaultsCyKc
++ _symbolic So15NSXPCConnectionC
++ _symbolic So17OS_dispatch_groupC
++ _symbolic So20CEMConfigurationBaseCSg
++ _symbolic So22NSManagedObjectContextC
++ _symbolic So8NSNumberC
++ _symbolic So8NSObjectCSg
++ _symbolic _____ 10Foundation11JSONDecoderC
++ _symbolic _____ 10Foundation11JSONEncoderC
++ _symbolic _____ 10Foundation14DateComponentsV
++ _symbolic _____ 15ScreenTimeSwift0aB16SettingsMigratorV
++ _symbolic _____ 15ScreenTimeSwift0aB16SettingsMigratorV0D0V
++ _symbolic _____ 15ScreenTimeSwift0aB16SettingsMigratorV14MigrationErrorO
++ _symbolic _____ 15ScreenTimeSwift10RegulationO
++ _symbolic _____ 15ScreenTimeSwift10RegulatoryO
++ _symbolic _____ 15ScreenTimeSwift10RegulatoryO23STOSEligibilityProviderV
++ _symbolic _____ 15ScreenTimeSwift10RegulatoryO28STOSEligibilityProviderErrorO
++ _symbolic _____ 15ScreenTimeSwift16RegulationLoaderV
++ _symbolic _____ 15ScreenTimeSwift17RegulatoryContextV
++ _symbolic _____ 15ScreenTimeSwift19RegulatoryStringKeyO
++ _symbolic _____ 15ScreenTimeSwift21RegulatoryAccountTypeO
++ _symbolic _____ 15ScreenTimeSwift21STAgeVerificationInfoV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO0A16DistanceSettingsV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO0A16DistanceSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO10STSettingsV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO10STSettingsV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO12ResolvedUserV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO12ResolvedUserV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO16PasscodeSettingsV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO16PasscodeSettingsV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO16SettingsDefaultsV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO16SettingsDefaultsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO27CommunicationLimitsSettingsV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO27CommunicationLimitsSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO27CommunicationLimitsSettingsV9LimitTypeO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO27CommunicationSafetySettingsV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO27CommunicationSafetySettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO27ContentRestrictionsSettingsV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO27ContentRestrictionsSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV08DowntimeJ0V
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV08DowntimeJ0V10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO4UserO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO4UserO10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO4UserO15LocalCodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO4UserO16RemoteCodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO8InternalO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO8InternalO018UserDefaultsBackedG12ContextStoreV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO8InternalO020UserDefaultsSettingsH10DataSourceV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO8InternalO10STDatabaseV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO8InternalO10STDatabaseV0G5ErrorO
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO8InternalO24ReconcilingSettingsStoreV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO8InternalO26STServerProxySettingsStoreC
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO8InternalO27DefaultsSavingSettingsStoreV
++ _symbolic _____ 15ScreenTimeSwift21STExpressIntroductionO8InternalO9JSONCoderV
++ _symbolic _____ 15ScreenTimeSwift23RegulationLoaderOptionsV
++ _symbolic _____ 15ScreenTimeSwift23RegulatoryConfigurationV
++ _symbolic _____ 15ScreenTimeSwift28LoggingOSEligibilityProvider33_A401825F9403115051B8785715BFA32FLLV
++ _symbolic _____ 15ScreenTimeSwift28STAgeVerificationInfoFetcherV
++ _symbolic _____ 15ScreenTimeSwift32STExpressIntroductionClientError33_549657C2A5CCB7CFFA987D6CCE4D5A69LLO
++ _symbolic _____ 15ScreenTimeSwift33LoggingAgeVerificationInfoFetcher33_A401825F9403115051B8785715BFA32FLLV
++ _symbolic _____ 15ScreenTimeSwift34STCommunicationLimitsDatabaseModel33_549657C2A5CCB7CFFA987D6CCE4D5A69LLV
++ _symbolic _____ 15ScreenTimeSwift43UserDefaultsOverridingOSEligibilityProviderV
++ _symbolic _____ 26ScreenTimeSettingsServices0abC0C6UpdateV
++ _symbolic _____ So20CTCategoryIdentifiera
++ _symbolic _____ So21STCommunicationPolicyV
++ _symbolic _____ So24STContactManagementStateV
++ _symbolic _____ So26STAuthenticationPromptTypeV
++ _symbolic _____ So28STBlueprintConfigurationTypea
++ _symbolic _____ s5Int64V
++ _symbolic _____Sg 10Foundation14DateComponentsV
++ _symbolic _____Sg 10Foundation4DateV
++ _symbolic _____Sg 10Foundation8CalendarV
++ _symbolic _____Sg 10Foundation8TimeZoneV
++ _symbolic _____Sg 15ScreenTimeSwift21STExpressIntroductionO0A16DistanceSettingsV
++ _symbolic _____Sg 15ScreenTimeSwift21STExpressIntroductionO10STSettingsV
++ _symbolic _____Sg 15ScreenTimeSwift21STExpressIntroductionO12ResolvedUserV
++ _symbolic _____Sg 15ScreenTimeSwift21STExpressIntroductionO16PasscodeSettingsV
++ _symbolic _____Sg 15ScreenTimeSwift21STExpressIntroductionO27CommunicationLimitsSettingsV
++ _symbolic _____Sg 15ScreenTimeSwift21STExpressIntroductionO27CommunicationSafetySettingsV
++ _symbolic _____Sg 15ScreenTimeSwift21STExpressIntroductionO27ContentRestrictionsSettingsV
++ _symbolic _____Sg 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV
++ _symbolic _____Sg 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV08DowntimeJ0V
++ _symbolic _____Sg 26ScreenTimeSettingsServices0abC0C13CommunicationV13ContactPolicyO
++ _symbolic _____Sg 26ScreenTimeSettingsServices0abC0C13CommunicationV23ContactManagementPolicyO
++ _symbolic _____Sg 26ScreenTimeSettingsServices0abC0C13FeaturePolicyO
++ _symbolic _____Sg 26ScreenTimeSettingsServices0abC0C16PermissionPolicyO
++ _symbolic _____Sg 26ScreenTimeSettingsServices0abC0C19AppStorePermissionsV25PasswordRequirementPolicyO
++ _symbolic _____Sg 26ScreenTimeSettingsServices0abC0C19ContentRestrictionsV08ExplicitE6PolicyO
++ _symbolic _____Sg 26ScreenTimeSettingsServices0abC0C19ContentRestrictionsV17RatingRestrictionV
++ _symbolic _____Sg 26ScreenTimeSettingsServices0abC0C21GameCenterPermissionsV011MultiplayerE6PolicyO
++ _symbolic _____SgXw 15ScreenTimeSwift21STExpressIntroductionO8InternalO26STServerProxySettingsStoreC
++ _symbolic _____SgXwz_Xx 15ScreenTimeSwift21STExpressIntroductionO8InternalO26STServerProxySettingsStoreC
++ _symbolic _____Sg_ABt 10Foundation14DateComponentsV
++ _symbolic _____Sg_ABt 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV
++ _symbolic _____Sg_ABt 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV08DowntimeJ0V
++ _symbolic _____Sg_ABt 26ScreenTimeSettingsServices0abC0C13CommunicationV13ContactPolicyO
++ _symbolic _____Sg_ABt 26ScreenTimeSettingsServices0abC0C13CommunicationV23ContactManagementPolicyO
++ _symbolic _____Sg_ABt 26ScreenTimeSettingsServices0abC0C13FeaturePolicyO
++ _symbolic _____Sg_ABt 26ScreenTimeSettingsServices0abC0C16PermissionPolicyO
++ _symbolic _____Sg_ABt 26ScreenTimeSettingsServices0abC0C19AppStorePermissionsV25PasswordRequirementPolicyO
++ _symbolic _____Sg_ABt 26ScreenTimeSettingsServices0abC0C19ContentRestrictionsV08ExplicitE6PolicyO
++ _symbolic ______p 15ScreenTimeSwift18AnalyticsReportingP
++ _symbolic ______p 15ScreenTimeSwift21STExpressIntroductionO15STSettingsStoreP
++ _symbolic ______p 15ScreenTimeSwift21STExpressIntroductionO8InternalO12STDataSourceP
++ _symbolic ______p 15ScreenTimeSwift21STExpressIntroductionO8InternalO16UserContextStoreP
++ _symbolic ______p 15ScreenTimeSwift21STExpressIntroductionO8InternalO26STIntroductionModelServiceP
++ _symbolic ______p 15ScreenTimeSwift21STExpressIntroductionO8InternalO26SettingsDefaultsDataSourceP
++ _symbolic ______p 15ScreenTimeSwift21STExpressIntroductionO8InternalO5CoderP
++ _symbolic ______p 15ScreenTimeSwift24STOSEligibilityProvidingP
++ _symbolic ______p 15ScreenTimeSwift29STAgeVerificationInfoFetchingP
++ _symbolic ______p So31STPersistenceControllerProtocolP
++ _symbolic ______p So35STExpressIntroductionServerProtocolP
++ _symbolic ______p So48STOrganizationSettingsRestrictionUtilityProtocolP
++ _symbolic ______pSgz_Xx s5ErrorP
++ _symbolic ______pyKc 15ScreenTimeSwift0aB16SettingsApplyingP
++ _symbolic _____ySSSo8NSNumberCG s18_DictionaryStorageC
++ _symbolic _____ySS_____G s18_DictionaryStorageC s6UInt64V
++ _symbolic _____ySS______tG s23_ContiguousArrayStorageC s6UInt64V
++ _symbolic _____ySaySSGG s23_ContiguousArrayStorageC
++ _symbolic _____ySi_____G s18_DictionaryStorageC s6UInt64V
++ _symbolic _____ySi______tG s23_ContiguousArrayStorageC s6UInt64V
++ _symbolic _____ySnySiGG s23_ContiguousArrayStorageC
++ _symbolic _____ySo11STBlueprintCG s11_SetStorageC
++ _symbolic _____ySo28STFamilyOrganizationSettingsCG s11_SetStorageC
++ _symbolic _____y_____G s11_SetStorageC 26ScreenTimeSettingsServices0cdE0C11ApplicationV
++ _symbolic _____y_____G s11_SetStorageC So28STBlueprintConfigurationTypea
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO0D16DistanceSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO10STSettingsV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO12ResolvedUserV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO16PasscodeSettingsV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO16SettingsDefaultsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO27CommunicationLimitsSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO27CommunicationSafetySettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO27ContentRestrictionsSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV08DowntimeM0V10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO4UserO10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO4UserO15LocalCodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15ScreenTimeSwift21STExpressIntroductionO4UserO16RemoteCodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO0D16DistanceSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO10STSettingsV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO12ResolvedUserV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO16PasscodeSettingsV10CodingKeys33_A80EA97D08898C4463CD89A5CC70A558LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO16SettingsDefaultsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO27CommunicationLimitsSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO27CommunicationSafetySettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO27ContentRestrictionsSettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV08DowntimeM0V10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO29AppAndWebsiteActivitySettingsV10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO4UserO10CodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO4UserO15LocalCodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15ScreenTimeSwift21STExpressIntroductionO4UserO16RemoteCodingKeys33_2CD373AAE7F6957855DBF0449104D3D8LLO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 15ScreenTimeSwift0dE16SettingsMigratorV14MigrationErrorO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 26ScreenTimeSettingsServices0deF0C16PermissionPolicyO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC So26STAuthenticationPromptTypeV
++ _symbolic _____y_____SSG s18_DictionaryStorageC 15ScreenTimeSwift19RegulatoryStringKeyO
++ _symbolic _____y_____SbG s18_DictionaryStorageC 15ScreenTimeSwift10RegulationO
++ _symbolic _____y_______G 26ScreenTimeSettingsServices0abC0C0C10CollectionV6UpdateV AC11ApplicationV
++ _symbolic _____yc s6UInt64V
++ _symbolic _____yyXlG s23_ContiguousArrayStorageC
++ _symbolic ypXmT______t s13DecodingErrorO7ContextV
++ _type_layout_string 15ScreenTimeSwift0aB16SettingsMigratorV
++ _type_layout_string 15ScreenTimeSwift16RegulationLoaderV
++ _type_layout_string 15ScreenTimeSwift17RegulatoryContextV
++ _type_layout_string 15ScreenTimeSwift21STAgeVerificationInfoV
++ _type_layout_string 15ScreenTimeSwift21STExpressIntroductionO12ResolvedUserV
++ _type_layout_string 15ScreenTimeSwift21STExpressIntroductionO16PasscodeSettingsV
++ _type_layout_string 15ScreenTimeSwift21STExpressIntroductionO27CommunicationLimitsSettingsV
++ _type_layout_string 15ScreenTimeSwift21STExpressIntroductionO27CommunicationSafetySettingsV
++ _type_layout_string 15ScreenTimeSwift21STExpressIntroductionO27ContentRestrictionsSettingsV
++ _type_layout_string 15ScreenTimeSwift21STExpressIntroductionO8InternalO9JSONCoderV
++ _type_layout_string 15ScreenTimeSwift23RegulationLoaderOptionsV
++ _type_layout_string 15ScreenTimeSwift23RegulatoryConfigurationV
++ _type_layout_string 15ScreenTimeSwift28LoggingOSEligibilityProvider33_A401825F9403115051B8785715BFA32FLLV
++ _type_layout_string 15ScreenTimeSwift33LoggingAgeVerificationInfoFetcher33_A401825F9403115051B8785715BFA32FLLV
++ _type_layout_string 15ScreenTimeSwift34STCommunicationLimitsDatabaseModel33_549657C2A5CCB7CFFA987D6CCE4D5A69LLV
++ _type_layout_string 15ScreenTimeSwift43UserDefaultsOverridingOSEligibilityProviderV
++ block_copy_helper.52
++ block_copy_helper.57
++ block_copy_helper.67
++ block_copy_helper.72
++ block_copy_helper.84
++ block_copy_helper.87
++ block_descriptor.54
++ block_descriptor.59
++ block_descriptor.69
++ block_descriptor.74
++ block_descriptor.86
++ block_descriptor.89
++ block_destroy_helper.53
++ block_destroy_helper.58
++ block_destroy_helper.68
++ block_destroy_helper.73
++ block_destroy_helper.85
++ block_destroy_helper.88
++ objectdestroy.50Tm
+- __swift_FORCE_LOAD_$_swiftCoreImage
+- __swift_FORCE_LOAD_$_swiftCoreImage_$_ScreenTimeSwift
+- __swift_FORCE_LOAD_$_swiftIntents
+- __swift_FORCE_LOAD_$_swiftIntents_$_ScreenTimeSwift
+
+```

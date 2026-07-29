@@ -1,0 +1,247 @@
+## ActionKitUI
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/ActionKitUI.framework/Versions/A/ActionKitUI`
+
+```diff
+
+-4407.0.0.0.0
+-  __TEXT.__text: 0x59704
+-  __TEXT.__auth_stubs: 0x1bf0
+-  __TEXT.__objc_methlist: 0x4814
+-  __TEXT.__const: 0x2078
++4528.0.4.2.0
++  __TEXT.__text: 0x5b1ec
++  __TEXT.__auth_stubs: 0x1ba0
++  __TEXT.__objc_methlist: 0x481c
++  __TEXT.__const: 0x2088
+   __TEXT.__dlopen_cstrs: 0x25e
+   __TEXT.__constg_swiftt: 0xb54
+-  __TEXT.__swift5_typeref: 0x311e
++  __TEXT.__swift5_typeref: 0x312a
+   __TEXT.__swift5_fieldmd: 0x610
+   __TEXT.__swift5_builtin: 0x50
+   __TEXT.__swift5_reflstr: 0x48b
+   __TEXT.__swift5_assocty: 0x278
+-  __TEXT.__cstring: 0x34dd
++  __TEXT.__cstring: 0x2fe2
+   __TEXT.__swift5_capture: 0x580
+   __TEXT.__swift5_protos: 0x4
+   __TEXT.__swift5_proto: 0xc4
+   __TEXT.__swift5_types: 0x94
+   __TEXT.__swift_as_entry: 0x48
+   __TEXT.__swift_as_ret: 0x40
+-  __TEXT.__gcc_except_tab: 0x490
++  __TEXT.__gcc_except_tab: 0x498
+   __TEXT.__oslogstring: 0xf4
+   __TEXT.__ustring: 0x88
+-  __TEXT.__unwind_info: 0x1888
+-  __TEXT.__eh_frame: 0xb04
+-  __TEXT.__objc_classname: 0x13ce
+-  __TEXT.__objc_methname: 0xd23b
+-  __TEXT.__objc_methtype: 0x4e66
+-  __TEXT.__objc_stubs: 0x84e0
+-  __DATA_CONST.__got: 0xa88
++  __TEXT.__unwind_info: 0x1968
++  __TEXT.__eh_frame: 0xabc
++  __TEXT.__objc_classname: 0x16a3
++  __TEXT.__objc_methname: 0xd33e
++  __TEXT.__objc_methtype: 0x5160
++  __TEXT.__objc_stubs: 0x8d20
++  __DATA_CONST.__got: 0xa98
+   __DATA_CONST.__const: 0xe70
+   __DATA_CONST.__objc_classlist: 0x2a8
+   __DATA_CONST.__objc_catlist: 0x30
+   __DATA_CONST.__objc_protolist: 0x310
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x3458
++  __DATA_CONST.__objc_selrefs: 0x3460
+   __DATA_CONST.__objc_protorefs: 0x68
+   __DATA_CONST.__objc_superrefs: 0x220
+   __DATA_CONST.__objc_arraydata: 0x18
+-  __AUTH_CONST.__auth_got: 0xe08
++  __AUTH_CONST.__auth_got: 0xde0
+   __AUTH_CONST.__auth_ptr: 0x598
+   __AUTH_CONST.__const: 0x1678
+   __AUTH_CONST.__cfstring: 0x1e80
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: DD9389CF-E0B2-3B06-B346-11FCFDDB426A
+-  Functions: 2223
+-  Symbols:   4825
++  UUID: A40DF696-66FA-3A44-B6D4-7161497A7F6C
++  Functions: 2229
++  Symbols:   4897
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_24
++ _OUTLINED_FUNCTION_25
++ _PROTOCOLS__TtC11ActionKitUI22InstapaperLoginSession.6
++ __OBJC_$_PROP_LIST_WFModuleSummarySupporting
++ _objc_msgSend$accountClass
++ _objc_msgSend$accountID
++ _objc_msgSend$accountWithCredential:
++ _objc_msgSend$accounts
++ _objc_msgSend$action
++ _objc_msgSend$addAccountObserver:
++ _objc_msgSend$attributesDidChange
++ _objc_msgSend$authTokenForUsername:password:userInfo:
++ _objc_msgSend$authenticate:urlBlock:callback:
++ _objc_msgSend$authenticateWithAuthorizationBlock:preferRegistration:completion:
++ _objc_msgSend$authenticationSessionWithPresentationAnchor:
++ _objc_msgSend$authorizationSessionWithResponseType:scopes:redirectURI:completionHandler:
++ _objc_msgSend$bundleForClass:
++ _objc_msgSend$comment
++ _objc_msgSend$defaultKeyComment
++ _objc_msgSend$defaultKeySize
++ _objc_msgSend$deleteAccount:
++ _objc_msgSend$evernoteSession
++ _objc_msgSend$generalPasteboard
++ _objc_msgSend$generateKeyPairWithKeySize:comment:
++ _objc_msgSend$getModifiedDateWithCompletion:
++ _objc_msgSend$handleOpenURL:
++ _objc_msgSend$init
++ _objc_msgSend$initWithDomain:code:userInfo:
++ _objc_msgSend$isAuthenticated
++ _objc_msgSend$keyFormats
++ _objc_msgSend$keySize
++ _objc_msgSend$localizedDisplayName
++ _objc_msgSend$localizedLabel
++ _objc_msgSend$localizedName
++ _objc_msgSend$localizedServiceName
++ _objc_msgSend$localizedType
++ _objc_msgSend$loginWithUsername:password:blogURL:completionHandler:
++ _objc_msgSend$makeAvailableWithUserInterface:completionHandler:
++ _objc_msgSend$parameter
++ _objc_msgSend$populateWithIcon:string:
++ _objc_msgSend$possibleKeySizes
++ _objc_msgSend$publicKey
++ _objc_msgSend$publicKeyFingerprintWithType:
++ _objc_msgSend$redirectURI
++ _objc_msgSend$registerHandler:forIncomingRequestsWithAction:scheme:
++ _objc_msgSend$removeAccountObserver:
++ _objc_msgSend$removeHandlerForIncomingRequestsWithAction:scheme:
++ _objc_msgSend$requestWithURL:fromSourceApplication:
++ _objc_msgSend$responseType
++ _objc_msgSend$resumeSessionWithURL:
++ _objc_msgSend$scopes
++ _objc_msgSend$setApiToken:
++ _objc_msgSend$setAuthenticator:
++ _objc_msgSend$setInstapaperToken:
++ _objc_msgSend$setInstapaperTokenSecret:
++ _objc_msgSend$setInstapaperUsername:
++ _objc_msgSend$setOAuthConsumerKey:
++ _objc_msgSend$setOAuthConsumerSecret:
++ _objc_msgSend$setPassword:
++ _objc_msgSend$setSecurityRestrictionMode:
++ _objc_msgSend$setSharedKeyPair:
++ _objc_msgSend$setString:
++ _objc_msgSend$setTumblrOAuthToken:
++ _objc_msgSend$setTumblrOAuthTokenSecret:
++ _objc_msgSend$setUIDelegate:
++ _objc_msgSend$setUsername:
++ _objc_msgSend$sharedKeyPair
++ _objc_msgSend$slotWithLocalizedName:localizedPlaceholder:key:
++ _objc_msgSend$startActiveListeningAnimation
++ _objc_msgSend$workflowUserDefaults
++ _symbolic _____Sg_ABt 10Foundation3URLV
++ _symbolic _____y_____G 7SwiftUI11SecureFieldV AA4TextV
++ block_copy_helper.16
++ block_copy_helper.18
++ block_copy_helper.22
++ block_copy_helper.32
++ block_copy_helper.38
++ block_copy_helper.44
++ block_copy_helper.47
++ block_copy_helper.72
++ block_copy_helper.78
++ block_copy_helper.9
++ block_descriptor.11
++ block_descriptor.18
++ block_descriptor.20
++ block_descriptor.24
++ block_descriptor.34
++ block_descriptor.40
++ block_descriptor.46
++ block_descriptor.49
++ block_descriptor.74
++ block_descriptor.80
++ block_destroy_helper.10
++ block_destroy_helper.17
++ block_destroy_helper.19
++ block_destroy_helper.23
++ block_destroy_helper.33
++ block_destroy_helper.39
++ block_destroy_helper.45
++ block_destroy_helper.48
++ block_destroy_helper.73
++ block_destroy_helper.79
++ get_witness_table 11ActionKitUI22AccountLoginLayoutViewVy05SwiftC00G0PADE5alert4item7contentQrAD7BindingVyqd__SgG_AD5AlertVqd__XEts12IdentifiableRd__lFQOyAA0dE7SectionVyAD05TupleG0VyAfDE18autocapitalizationyQrSo28UITextAutocapitalizationTypeVFQOyAfDE08keyboardT0yQrSo010UIKeyboardT0VFQOyAD15ModifiedContentVyAD9TextFieldVyAD0Y0VGAD30_EnvironmentKeyWritingModifierVySSSgGG_Qo__Qo__A0_yAD06SecureZ0VyA4_GA9_GtGAD4LinkVyA4_GG_14WorkflowUICore0M5ErrorVQo_GAdEHPyHC.36
++ get_witness_table 11ActionKitUI22AccountLoginLayoutViewVy05SwiftC00G0PADE5alert4item7contentQrAD7BindingVyqd__SgG_AD5AlertVqd__XEts12IdentifiableRd__lFQOyAD5GroupVyAD05TupleG0VyAA0dE7SectionVyAD6ToggleVyAD4TextVGAD05EmptyG0VG_AD19_ConditionalContentVyAVyAfDE18autocapitalizationyQrSo28UITextAutocapitalizationTypeVFQOyAD0S5FieldVyAZG_Qo_AD4LinkVyAZGGAVyATyAfDEA5_yQrA7_FQOyAfDE08keyboardZ0yQrSo010UIKeyboardZ0VFQOyAD08ModifiedV0VyA10_AD30_EnvironmentKeyWritingModifierVySSSgGG_Qo__Qo__A20_yAD11SecureFieldVyAZGA24_GtGA14_GGtGG_14WorkflowUICore0M5ErrorVQo_GAdEHPyHC.31
++ get_witness_table 11ActionKitUI22AccountLoginLayoutViewVy05SwiftC019_ConditionalContentVyAD08ModifiedJ0VyAHyAD08ProgressG0VyAD05EmptyG0VALGAD010_FlexFrameF0VGAD011_AppearanceA8ModifierVGAA03WebG0VGGAD0G0HPyHC.47
++ get_witness_table 11ActionKitUI22AccountLoginLayoutViewVy05SwiftC019_ConditionalContentVyAD08ModifiedJ0VyAHyAD08ProgressG0VyAD05EmptyG0VALGAD010_FlexFrameF0VGAD011_AppearanceA8ModifierVGAA03WebG0VGGAD0G0HPyHC.50
++ get_witness_table 7SwiftUI19_ConditionalContentVyAA14NavigationLinkVyAA6HStackVyAA9TupleViewVyAA4TextV_AA6SpacerVACyAkA0I0PAAE13textSelectionyQrqd__AA0J13SelectabilityRd__lFQOyAK_AA07EnabledjN0VQo_GtGGAoAE29navigationBarTitleDisplayModeyQrAA0eQ4ItemV0rsT0OFQOyAoAE0pR0yQrqd__SyRd__lFQOyAA4FormVyAA08ModifiedD0VyA5_yAtA30_EnvironmentKeyWritingModifierVySiSgGGA7_y12CoreGraphics7CGFloatVGGG_SSQo__Qo_GAWGAaNHPA19_AaNHPyHC_AwaNHPyHCHC.121
++ get_witness_table 7SwiftUI4ViewRzlAA7SectionVyAA4TextVxAA05EmptyC0VGAaBHPAfaBHPyHC_xAaBHD1_AhaBHPyHCHC.122
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE15navigationTitleyQrqd__SyRd__lFQOyAcAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQOyAcAE7toolbarAHQrqd__yXE_tAA14ToolbarContentRd__lFQOyAA4FormVyAA05TupleC0VyAA7SectionVyAA05EmptyC0VARy09ActionKitB0014SSHKeyValueRowC0014_B2AC3725FC110Y17F2DB68F7D598A9967LLV_A3ZSgAZtGAVGSg_ATyAvRyAA6ButtonVyAA5LabelVyAA4TextVAA5ImageVGGSg_A12_tGAVGtGG_AA0nO7BuilderV10buildBlockyQrxAaNRzlFZQOy_AA0N4ItemVyytA4_yA8_GGQo_Qo__AcAE0dC5StyleyQrqd__AA010NavigationC5StyleRd__lFQOyAA010NavigationC0VyAW0v10GenerationC0AYLLVG_AA015StackNavigationC5StyleVQo_Qo__SSQo_HO.61
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAA5GroupVyAcAE5alert11isPresented7contentQrAA7BindingVySbG_AA5AlertVyXEtFQOyAcAE29navigationBarTitleDisplayModeyQrAA010NavigationP4ItemV0qrS0OFQOyAcAE0oQ0yQrqd__SyRd__lFQOyAcAE7toolbarAKQrqd__yXE_tAA14ToolbarContentRd__lFQOyAA4FormVyAA05TupleC0Vy09ActionKitB013SSHKeySection33_B2AC3725FC110B2F2DB68F7D598A9967LLVyAcAE11pickerStyleyQrqd__AA11PickerStyleRd__lFQOyAA6PickerVyAA05EmptyC0VA1_016SSHKeyGenerationC0A3_LLV9KeyFormatVAA7ForEachVySayA14_GA14_AA4TextVGG_AA20SegmentedPickerStyleVQo_G_A4_yAcAEA5_yQrqd__AAA6_Rd__lFQOyA8_yA10_So8NSNumberCSgA16_ySayA27_GA27_AcAE3tag_15includeOptionalQrqd___SbtSHRd__lFQOyA19__A28_Qo_GG_A23_Qo_GSgA4_yAA9TextFieldVyA19_GGtGG_AA0zwX0VyAA0wU0VyytAcAE16keyboardShortcutyQrAA16KeyboardShortcutVFQOyAA6ButtonVyA19_G_Qo_G_A47_yytAA012_ConditionalX0VyAA08ProgressC0VyA10_A10_GA54_GGtGQo__SSQo__Qo__Qo_G_A14_Qo_HO.120
++ objectdestroy.14Tm
++ objectdestroy.17Tm
++ objectdestroy.21Tm
++ objectdestroy.33Tm
++ objectdestroy.63Tm
++ objectdestroy.9Tm
+- _PROTOCOLS__TtC11ActionKitUI22InstapaperLoginSession.5
+- __OBJC_$_CLASS_PROP_LIST_WFModuleSummarySupporting
+- _objc_claimAutoreleasedReturnValue
+- _objc_retainAutoreleaseReturnValue
+- _objc_retain_x10
+- _objc_retain_x9
+- _symbolic _____y_____G 7SwiftUI4LinkV AA4TextV
+- block_copy_helper.15
+- block_copy_helper.17
+- block_copy_helper.21
+- block_copy_helper.30
+- block_copy_helper.37
+- block_copy_helper.43
+- block_copy_helper.46
+- block_copy_helper.71
+- block_copy_helper.77
+- block_copy_helper.8
+- block_descriptor.10
+- block_descriptor.17
+- block_descriptor.19
+- block_descriptor.23
+- block_descriptor.32
+- block_descriptor.39
+- block_descriptor.45
+- block_descriptor.48
+- block_descriptor.73
+- block_descriptor.79
+- block_destroy_helper.16
+- block_destroy_helper.18
+- block_destroy_helper.22
+- block_destroy_helper.31
+- block_destroy_helper.38
+- block_destroy_helper.44
+- block_destroy_helper.47
+- block_destroy_helper.72
+- block_destroy_helper.78
+- block_destroy_helper.9
+- get_witness_table 11ActionKitUI22AccountLoginLayoutViewVy05SwiftC00G0PADE5alert4item7contentQrAD7BindingVyqd__SgG_AD5AlertVqd__XEts12IdentifiableRd__lFQOyAA0dE7SectionVyAD05TupleG0VyAfDE18autocapitalizationyQrSo28UITextAutocapitalizationTypeVFQOyAfDE08keyboardT0yQrSo010UIKeyboardT0VFQOyAD15ModifiedContentVyAD9TextFieldVyAD0Y0VGAD30_EnvironmentKeyWritingModifierVySSSgGG_Qo__Qo__A0_yAD06SecureZ0VyA4_GA9_GtGAD4LinkVyA4_GG_14WorkflowUICore0M5ErrorVQo_GAdEHPyHC.35
+- get_witness_table 11ActionKitUI22AccountLoginLayoutViewVy05SwiftC00G0PADE5alert4item7contentQrAD7BindingVyqd__SgG_AD5AlertVqd__XEts12IdentifiableRd__lFQOyAD5GroupVyAD05TupleG0VyAA0dE7SectionVyAD6ToggleVyAD4TextVGAD05EmptyG0VG_AD19_ConditionalContentVyAVyAfDE18autocapitalizationyQrSo28UITextAutocapitalizationTypeVFQOyAD0S5FieldVyAZG_Qo_AD4LinkVyAZGGAVyATyAfDEA5_yQrA7_FQOyAfDE08keyboardZ0yQrSo010UIKeyboardZ0VFQOyAD08ModifiedV0VyA10_AD30_EnvironmentKeyWritingModifierVySSSgGG_Qo__Qo__A20_yAD11SecureFieldVyAZGA24_GtGA14_GGtGG_14WorkflowUICore0M5ErrorVQo_GAdEHPyHC.30
+- get_witness_table 11ActionKitUI22AccountLoginLayoutViewVy05SwiftC019_ConditionalContentVyAD08ModifiedJ0VyAHyAD08ProgressG0VyAD05EmptyG0VALGAD010_FlexFrameF0VGAD011_AppearanceA8ModifierVGAA03WebG0VGGAD0G0HPyHC.46
+- get_witness_table 11ActionKitUI22AccountLoginLayoutViewVy05SwiftC019_ConditionalContentVyAD08ModifiedJ0VyAHyAD08ProgressG0VyAD05EmptyG0VALGAD010_FlexFrameF0VGAD011_AppearanceA8ModifierVGAA03WebG0VGGAD0G0HPyHC.49
+- get_witness_table 7SwiftUI19_ConditionalContentVyAA14NavigationLinkVyAA6HStackVyAA9TupleViewVyAA4TextV_AA6SpacerVACyAkA0I0PAAE13textSelectionyQrqd__AA0J13SelectabilityRd__lFQOyAK_AA07EnabledjN0VQo_GtGGAoAE29navigationBarTitleDisplayModeyQrAA0eQ4ItemV0rsT0OFQOyAoAE0pR0yQrqd__SyRd__lFQOyAA4FormVyAA08ModifiedD0VyA5_yAtA30_EnvironmentKeyWritingModifierVySiSgGGA7_y12CoreGraphics7CGFloatVGGG_SSQo__Qo_GAWGAaNHPA19_AaNHPyHC_AwaNHPyHCHC.120
+- get_witness_table 7SwiftUI4ViewRzlAA7SectionVyAA4TextVxAA05EmptyC0VGAaBHPAfaBHPyHC_xAaBHD1_AhaBHPyHCHC.121
+- get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE15navigationTitleyQrqd__SyRd__lFQOyAcAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQOyAcAE7toolbarAHQrqd__yXE_tAA14ToolbarContentRd__lFQOyAA4FormVyAA05TupleC0VyAA7SectionVyAA05EmptyC0VARy09ActionKitB0014SSHKeyValueRowC0014_B2AC3725FC110Y17F2DB68F7D598A9967LLV_A3ZSgAZtGAVGSg_ATyAvRyAA6ButtonVyAA5LabelVyAA4TextVAA5ImageVGGSg_A12_tGAVGtGG_AA0nO7BuilderV10buildBlockyQrxAaNRzlFZQOy_AA0N4ItemVyytA4_yA8_GGQo_Qo__AcAE0dC5StyleyQrqd__AA010NavigationC5StyleRd__lFQOyAA010NavigationC0VyAW0v10GenerationC0AYLLVG_AA015StackNavigationC5StyleVQo_Qo__SSQo_HO.60
+- get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAA5GroupVyAcAE5alert11isPresented7contentQrAA7BindingVySbG_AA5AlertVyXEtFQOyAcAE29navigationBarTitleDisplayModeyQrAA010NavigationP4ItemV0qrS0OFQOyAcAE0oQ0yQrqd__SyRd__lFQOyAcAE7toolbarAKQrqd__yXE_tAA14ToolbarContentRd__lFQOyAA4FormVyAA05TupleC0Vy09ActionKitB013SSHKeySection33_B2AC3725FC110B2F2DB68F7D598A9967LLVyAcAE11pickerStyleyQrqd__AA11PickerStyleRd__lFQOyAA6PickerVyAA05EmptyC0VA1_016SSHKeyGenerationC0A3_LLV9KeyFormatVAA7ForEachVySayA14_GA14_AA4TextVGG_AA20SegmentedPickerStyleVQo_G_A4_yAcAEA5_yQrqd__AAA6_Rd__lFQOyA8_yA10_So8NSNumberCSgA16_ySayA27_GA27_AcAE3tag_15includeOptionalQrqd___SbtSHRd__lFQOyA19__A28_Qo_GG_A23_Qo_GSgA4_yAA9TextFieldVyA19_GGtGG_AA0zwX0VyAA0wU0VyytAcAE16keyboardShortcutyQrAA16KeyboardShortcutVFQOyAA6ButtonVyA19_G_Qo_G_A47_yytAA012_ConditionalX0VyAA08ProgressC0VyA10_A10_GA54_GGtGQo__SSQo__Qo__Qo_G_A14_Qo_HO.119
+- objectdestroy.13Tm
+- objectdestroy.16Tm
+- objectdestroy.20Tm
+- objectdestroy.32Tm
+- objectdestroy.62Tm
+- objectdestroy.7Tm
+
+```

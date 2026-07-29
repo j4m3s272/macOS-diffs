@@ -1,0 +1,430 @@
+## BiomeStreams
+
+> `/System/Library/PrivateFrameworks/BiomeStreams.framework/Versions/A/BiomeStreams`
+
+```diff
+
+-200.6.0.0.0
+-  __TEXT.__text: 0x434ec4
+-  __TEXT.__auth_stubs: 0x2240
++209.15.0.2.0
++  __TEXT.__text: 0x44a9e8
++  __TEXT.__auth_stubs: 0x2210
+   __TEXT.__objc_methlist: 0x15164
+-  __TEXT.__const: 0xad0d4
+-  __TEXT.__cstring: 0x35369
+-  __TEXT.__gcc_except_tab: 0x1528
+-  __TEXT.__oslogstring: 0xc320
++  __TEXT.__const: 0xad154
++  __TEXT.__cstring: 0x30f49
++  __TEXT.__gcc_except_tab: 0x1488
++  __TEXT.__oslogstring: 0xc3b0
+   __TEXT.__dlopen_cstrs: 0x632
+   __TEXT.__constg_swiftt: 0xb2b8
+-  __TEXT.__swift5_typeref: 0x55b2
++  __TEXT.__swift5_typeref: 0x5576
+   __TEXT.__swift5_builtin: 0xf0
+   __TEXT.__swift5_reflstr: 0x6e41
+   __TEXT.__swift5_fieldmd: 0xbb70
+-  __TEXT.__swift5_capture: 0x1b4
++  __TEXT.__swift5_capture: 0x1a4
+   __TEXT.__swift5_assocty: 0xbf8
+   __TEXT.__swift5_proto: 0x1f68
+   __TEXT.__swift5_types: 0x844
+   __TEXT.__swift5_mpenum: 0x44
+   __TEXT.__swift5_protos: 0x40
+-  __TEXT.__unwind_info: 0xc240
+-  __TEXT.__eh_frame: 0xde30
+-  __TEXT.__objc_classname: 0x26ce
+-  __TEXT.__objc_methname: 0x1d0e4
+-  __TEXT.__objc_methtype: 0x3cdd
+-  __TEXT.__objc_stubs: 0x118e0
++  __TEXT.__unwind_info: 0xce98
++  __TEXT.__eh_frame: 0xdbe8
++  __TEXT.__objc_classname: 0x5436
++  __TEXT.__objc_methname: 0x1f33f
++  __TEXT.__objc_methtype: 0x3ddc
++  __TEXT.__objc_stubs: 0x11a40
+   __DATA_CONST.__got: 0x10b8
+-  __DATA_CONST.__const: 0x29de0
++  __DATA_CONST.__const: 0x29e20
+   __DATA_CONST.__objc_classlist: 0xea0
+   __DATA_CONST.__objc_catlist: 0x28
+   __DATA_CONST.__objc_protolist: 0x1c0
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x60b0
++  __DATA_CONST.__objc_selrefs: 0x60a0
+   __DATA_CONST.__objc_protorefs: 0x80
+   __DATA_CONST.__objc_superrefs: 0x990
+   __DATA_CONST.__objc_arraydata: 0x38
+-  __AUTH_CONST.__auth_got: 0x1130
++  __AUTH_CONST.__auth_got: 0x1118
+   __AUTH_CONST.__auth_ptr: 0x5a0
+-  __AUTH_CONST.__const: 0x13750
+-  __AUTH_CONST.__cfstring: 0x9160
++  __AUTH_CONST.__const: 0x136d0
++  __AUTH_CONST.__cfstring: 0x91e0
+   __AUTH_CONST.__objc_const: 0x4deb0
+   __AUTH_CONST.__objc_intobj: 0x78
+   __AUTH_CONST.__objc_arrayobj: 0x30
+
+   __AUTH.__thread_data: 0xf4
+   __AUTH.__thread_bss: 0x458
+   __DATA.__objc_ivar: 0x1878
+-  __DATA.__data: 0x9ce0
+-  __DATA.__bss: 0x3db20
++  __DATA.__data: 0x9cc8
++  __DATA.__bss: 0x3daa0
+   __DATA.__common: 0x1c10
+   __DATA_DIRTY.__objc_data: 0x34e8
+-  __DATA_DIRTY.__data: 0x128
+-  __DATA_DIRTY.__bss: 0x250
++  __DATA_DIRTY.__data: 0x138
++  __DATA_DIRTY.__bss: 0x2d0
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+   - /System/Library/Frameworks/Security.framework/Versions/A/Security
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+-  UUID: 3D65D10B-2802-3962-90D8-6AE429E29117
+-  Functions: 21902
+-  Symbols:   52180
++  UUID: 89BE0C47-C549-3DB1-AEEE-8A5DEBEE4688
++  Functions: 22050
++  Symbols:   52507
+   CStrings:  0
+ 
+Symbols:
++ +[BMDaemon registerXPCActivitiesWithTaskScheduler:]
++ +[BMDaemon(Pruning) _registerSpaceAttributionWithDomain:completion:]
++ +[BMDaemon(Pruning) pruneFeatureStoreWithShouldDefer:]
++ +[BMDaemon(Pruning) pruneFeatureStoreWithShouldDefer:].cold.1
++ +[BMDaemon(Pruning) prunePrivateStreamDirectory:maxAge:maxStreamSize:shouldDefer:]
++ +[BMDaemon(Pruning) prunePrivateStreamDirectory:maxAge:maxStreamSize:shouldDefer:].cold.1
++ +[BMDaemon(Pruning) prunePublicStreams]
++ +[BMDaemon(Pruning) pruneRestrictedStreamsInDomain:account:protectionClass:shouldDefer:]
++ +[BMDaemon(Pruning) pruneRestrictedStreamsInDomain:account:protectionClass:shouldDefer:].cold.1
++ +[BMDaemon(Pruning) pruneRestrictedStreamsWithProtectionClass:shouldDefer:]
++ +[BMDaemon(Pruning) registerSpaceAttributionWithCompletion:]
++ GCC_except_table40
++ GCC_except_table42
++ _$s10Foundation4DateVACSQAAWL
++ _$s10Foundation4DateVSQAAMc
++ _$s10Foundation4DateVSg_ADtMR
++ _$s10Foundation4DateVSg_ADtMd
++ _$s12BiomeStreams13StorableValueO10CodingKeys33_69E06497FCCD36C7847396967BD3AC6FLLO04hashD0SivgTm
++ _$s12BiomeStreams13StorableValueO10CodingKeys33_69E06497FCCD36C7847396967BD3AC6FLLOSHAASH08_rawHashD04seedS2i_tFTWTm
++ _$s12BiomeStreams19DataProtectionClassO9hashValueSivgTm
++ _$s12BiomeStreams19DataProtectionClassOSHAASH13_rawHashValue4seedS2i_tFTWTm
++ _$s12BiomeStreams22SelectCorePhysicalPlanVWObTm
++ _$s12BiomeStreams5group33_69E06497FCCD36C7847396967BD3AC6FLL7changes2by8metadata20aggregationFunctions13resultColumns6having19expressionEvaluatorSayAA12ChangeRecordVGAM_Say0A9SQLParser13SQLExpressionVGAA20QueryPlannerMetadataCSayAN19AggregationFunctionVGSayAN12ResultColumnVGAPSgAA0vR0CtKFyAA14GroupedChangesACLLVz_ALtKXEfU0_12passesHavingL_7payloadSbSDySSAA13StorableValueOG_tKFTf0nnnsn_n
++ _$s14BiomeSQLParser11SQLDataTypeOSgMR
++ _$s14BiomeSQLParser11SQLDataTypeOSgMd
++ _$s14BiomeSQLParser12PgQuery_NodeVSgWOb
++ _$s14BiomeSQLParser13SQLExpressionV2eeoiySbAC_ACtFZTf4nnd_n
++ _$s14BiomeSQLParser14PgQuery_A_ExprV8hasLexprSbvg
++ _$s14BiomeSQLParser18PgQuery_SelectStmtV14hasWhereClauseSbvg
++ _$s14BiomeSQLParser18PgQuery_SelectStmtV14hasWhereClauseSbvgTm
++ _$s14BiomeSQLParser18PgQuery_SelectStmtV15hasHavingClauseSbvg
++ _$s14BiomeSQLParser26PgQuery_DropTableSpaceStmtV21InternalSwiftProtobuf7MessageAadEPxycfCTWTm
++ _$s14BiomeSQLParser28PgQuery_DropSubscriptionStmtV21InternalSwiftProtobuf7MessageAadEPxycfCTWTm
++ _$sSD8endIndexSD0B0Vyxq__GvgSS_12BiomeStreams13DatabaseValueOTg5
++ _$sSS3key_12BiomeStreams13StorableValueO5valuetWObTm
++ _$sSS3key_14BiomeSQLParser11SQLDataTypeO5valuetSgWObTm
++ _$sSa6append10contentsOfyqd__n_t7ElementQyd__RszSTRd__lF14BiomeSQLParser13SQLExpressionV_SayAGGTg5
++ _$sSlsE3mapySayqd__Gqd__7ElementQzqd_0_YKXEqd_0_YKs5ErrorRd_0_r0_lFSDySay12BiomeStreams13StorableValueOGSDySSAHGG_AF12ChangeRecordVs5NeverOTg504$s12d83Streams14GroupedChanges33_69E06497FCCD36C7847396967BD3AC6FLLV13changeRecordsSayAA12hi13VGyFAGSayAA13fG29OG3key_SDySSAJG5valuet_tXEfU_Tf1cn_nTm
++ _$sSlsE5first7ElementQzSgvgSay14BiomeSQLParser7BindingVG_Tg5
++ _$sSr13_mergeTopRuns_6buffer2bySbSaySnySiGGz_SpyxGSbx_xtKXEtKF14BiomeSQLParser13SQLExpressionV_Tg504$s12f139Streams29KeyedAggregationMetadataCacheV16materializedView8database9cacheSizeAC0A9SQLParser012MaterializedH0V_s13OpaquePointerVSitKcfcSbAG13H10V_AMtXEfU_Tf1nncn_nTm
++ _$sSr13_mergeTopRuns_6buffer2bySbSaySnySiGGz_SpyxGSbx_xtKXEtKF14BiomeSQLParser19AggregationFunctionV_Tg504$s12f66Streams33selectAndHavingAggregateFunctions0C4CoreSay0A9SQLParser19hI32VGAD06SelectH0V_tFSbAF_AFtXEfU0_Tf1nncn_nTm
++ _$sSr13_mergeTopRuns_6buffer2bySbSaySnySiGGz_SpyxGSbx_xtKXEtKFSS3key_14BiomeSQLParser11SQLDataTypeO5valuet_Tg504$s12g105Streams12DBViewWriterV8database9tableName6schema14createTableSQLACs13OpaquePointerV_SSSDySS0A9SQLParser11iJ45OGSSSgtKcfcSbSS3key_AL5valuet_SSAO_AlPttXEfU_Tf1nncn_n
++ _$ss12_ArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtF12BiomeStreams15LibraryArtifactO04DataR0_pXp_Tg5
++ _$ss15ContiguousArrayV15reserveCapacityyySiFSay14BiomeSQLParser19AggregationFunctionVG_Tg5Tm
++ _$ss15ContiguousArrayV28_allocateBufferUninitialized15minimumCapacitys01_abD0VyxGSi_tFZ
++ _$ss5ErrorWS
++ _$ss6ResultOys17_NativeDictionaryVySSSiGs5Error_pGWOe
++ _OUTLINED_FUNCTION_213
++ _OUTLINED_FUNCTION_214
++ _OUTLINED_FUNCTION_215
++ _OUTLINED_FUNCTION_216
++ _OUTLINED_FUNCTION_217
++ _OUTLINED_FUNCTION_218
++ _OUTLINED_FUNCTION_219
++ _OUTLINED_FUNCTION_220
++ _OUTLINED_FUNCTION_221
++ _OUTLINED_FUNCTION_222
++ _OUTLINED_FUNCTION_223
++ _OUTLINED_FUNCTION_224
++ _OUTLINED_FUNCTION_225
++ __51+[BMDaemon registerXPCActivitiesWithTaskScheduler:]_block_invoke.78
++ __51+[BMDaemon registerXPCActivitiesWithTaskScheduler:]_block_invoke.84
++ __51+[BMDaemon registerXPCActivitiesWithTaskScheduler:]_block_invoke.90
++ __68+[BMDaemon(Pruning) _registerSpaceAttributionWithDomain:completion:]_block_invoke.cold.1
++ __68+[BMDaemon(Pruning) _registerSpaceAttributionWithDomain:completion:]_block_invoke.cold.2
++ ___51+[BMDaemon registerXPCActivitiesWithTaskScheduler:]_block_invoke
++ ___68+[BMDaemon(Pruning) _registerSpaceAttributionWithDomain:completion:]_block_invoke
++ ___82+[BMDaemon(Pruning) prunePrivateStreamDirectory:maxAge:maxStreamSize:shouldDefer:]_block_invoke
++ ___block_descriptor_32_e14_v16?0?<B?>8l
++ ___block_descriptor_32_e14_v16?0?<v?>8l
++ __block_literal_global.101
++ __block_literal_global.80
++ __block_literal_global.86
++ __block_literal_global.93
++ __swift_get_extra_inhabitant_index.3271Tm
++ __swift_get_extra_inhabitant_index.3310Tm
++ __swift_get_extra_inhabitant_index.3340Tm
++ __swift_get_extra_inhabitant_index.3466Tm
++ __swift_get_extra_inhabitant_index.3563Tm
++ __swift_get_extra_inhabitant_index.3599Tm
++ __swift_get_extra_inhabitant_index.3626Tm
++ __swift_get_extra_inhabitant_index.3644Tm
++ __swift_get_extra_inhabitant_index.3653Tm
++ __swift_get_extra_inhabitant_index.3905Tm
++ __swift_get_extra_inhabitant_index.3959Tm
++ __swift_get_extra_inhabitant_index.4058Tm
++ __swift_get_extra_inhabitant_index.4100Tm
++ __swift_get_extra_inhabitant_index.4226Tm
++ __swift_get_extra_inhabitant_index.4295Tm
++ __swift_get_extra_inhabitant_index.4340Tm
++ __swift_get_extra_inhabitant_index.4391Tm
++ __swift_get_extra_inhabitant_index.4535Tm
++ __swift_get_extra_inhabitant_index.4553Tm
++ __swift_get_extra_inhabitant_index.4730Tm
++ __swift_store_extra_inhabitant_index.3272Tm
++ __swift_store_extra_inhabitant_index.3311Tm
++ __swift_store_extra_inhabitant_index.3341Tm
++ __swift_store_extra_inhabitant_index.3467Tm
++ __swift_store_extra_inhabitant_index.3564Tm
++ __swift_store_extra_inhabitant_index.3600Tm
++ __swift_store_extra_inhabitant_index.3627Tm
++ __swift_store_extra_inhabitant_index.3645Tm
++ __swift_store_extra_inhabitant_index.3906Tm
++ __swift_store_extra_inhabitant_index.3960Tm
++ __swift_store_extra_inhabitant_index.4059Tm
++ __swift_store_extra_inhabitant_index.4101Tm
++ __swift_store_extra_inhabitant_index.4227Tm
++ __swift_store_extra_inhabitant_index.4242Tm
++ __swift_store_extra_inhabitant_index.4296Tm
++ __swift_store_extra_inhabitant_index.4341Tm
++ __swift_store_extra_inhabitant_index.4392Tm
++ __swift_store_extra_inhabitant_index.4536Tm
++ __swift_store_extra_inhabitant_index.4554Tm
++ __swift_store_extra_inhabitant_index.4731Tm
++ __swift_store_extra_inhabitant_index.5505Tm
++ _objc_msgSend$_registerSpaceAttributionWithDomain:completion:
++ _objc_msgSend$attachDatabaseWithResourceIdentifier:useCase:error:
++ _objc_msgSend$drivableSinkWithBookmark:completion:shouldContinue:
++ _objc_msgSend$fileExistsAtPath:
++ _objc_msgSend$initWithCString:encoding:
++ _objc_msgSend$initWithJSONDictionary:error:
++ _objc_msgSend$initWithPrivateStreamIdentifier:storeConfig:
++ _objc_msgSend$initWithRestrictedStreamIdentifier:
++ _objc_msgSend$openContainerForResource:mode:error:
++ _objc_msgSend$pathForResource:inContainer:
++ _objc_msgSend$pruneFeatureStoreWithShouldDefer:
++ _objc_msgSend$prunePrivateStreamDirectory:maxAge:maxStreamSize:shouldDefer:
++ _objc_msgSend$prunePublicStreams
++ _objc_msgSend$pruneRestrictedStreamsInDomain:account:protectionClass:shouldDefer:
++ _objc_msgSend$pruneRestrictedStreamsWithProtectionClass:shouldDefer:
++ _objc_msgSend$registerNoDeferralTaskWithIdentifier:asyncWorkHandler:
++ _objc_msgSend$registerSpaceAttributionWithCompletion:
++ _objc_msgSend$registerTaskWithIdentifier:workHandler:
++ _objc_msgSend$setLegacyStreamNameMappingCallback:
++ _objc_msgSend$setLegacyViewResourceMappingCallback:
++ _objc_msgSend$setUUIDStreamNameMappingCallback:
++ _objc_msgSend$sharedInstance
++ _swift_release_n
++ _swift_unknownObjectRelease_n
++ _swift_willThrowTypedImpl
++ _symbolic _____Sg 14BiomeSQLParser11SQLDataTypeO
++ _symbolic _____Sg_ABt 10Foundation4DateV
++ block_copy_helper.32
++ block_descriptor.34
++ block_destroy_helper.33
++ errstart.cold.2
+- $sSTsSQ7ElementRpzrlE8containsySbABFSbABXEfU_SaySSG_TG5TA.118
+- $sSTsSQ7ElementRpzrlE8containsySbABFSbABXEfU_SaySSG_TG5TA.120
+- $sSTsSQ7ElementRpzrlE8containsySbABFSbABXEfU_SaySSG_TG5TA.122
+- $sSlsSQ7ElementRpzrlE5split9separator9maxSplits25omittingEmptySubsequencesSay11SubSequenceQzGAB_SiSbtFSbABXEfU_SS_TG5TA.119
+- +[BMDaemon registerXPCActivities]
+- +[BMDaemon(Pruning) _registerWithSpaceAttributionWithActivity:domain:completion:]
+- +[BMDaemon(Pruning) pruneFeatureStoreWithActivity:]
+- +[BMDaemon(Pruning) pruneFeatureStoreWithActivity:].cold.1
+- +[BMDaemon(Pruning) prunePrivateStreamDirectory:maxAge:maxStreamSize:activity:]
+- +[BMDaemon(Pruning) prunePrivateStreamDirectory:maxAge:maxStreamSize:activity:].cold.1
+- +[BMDaemon(Pruning) prunePublicStreamsWithActivity:]
+- +[BMDaemon(Pruning) pruneRestrictedStreamsInDomain:account:activity:protectionClass:]
+- +[BMDaemon(Pruning) pruneRestrictedStreamsInDomain:account:activity:protectionClass:].cold.1
+- +[BMDaemon(Pruning) pruneRestrictedStreamsWithActivity:protectionClass:]
+- +[BMDaemon(Pruning) registerWithSpaceAttributionWithActivity:completion:]
+- GCC_except_table45
+- _$s12BiomeStreams13StorableValueO04DataD10CodingKeys33_69E06497FCCD36C7847396967BD3AC6FLLO4hash4intoys6HasherVz_tF
+- _$s12BiomeStreams13StorableValueO04DateD10CodingKeys33_69E06497FCCD36C7847396967BD3AC6FLLO4hash4intoys6HasherVz_tF
+- _$s12BiomeStreams13StorableValueO10CodingKeys33_69E06497FCCD36C7847396967BD3AC6FLLO04hashD0Sivg
+- _$s12BiomeStreams13StorableValueO10CodingKeys33_69E06497FCCD36C7847396967BD3AC6FLLO4hash4intoys6HasherVz_tF
+- _$s12BiomeStreams13StorableValueOACSHAAWl
+- _$s12BiomeStreams16DatabaseResourcePAAE4view3forAA24IntelligencePlatformView_pXpSgSS_tFZSbAaF_pXpXEfU_
+- _$s12BiomeStreams16DatabaseResourcePAAE4view3forAA24IntelligencePlatformView_pXpSgSS_tFZSbAaF_pXpXEfU_TA
+- _$s12BiomeStreams22IncrementalViewManagerCACycfcAA012MaterializedD12PhysicalPlanVSgAA8DataflowVKXEfU_
+- _$s12BiomeStreams22IncrementalViewManagerCACycfcAA012MaterializedD12PhysicalPlanVSgAA8DataflowVKXEfU_TA
+- _$s12BiomeStreams28MaterializedViewPhysicalPlanVWObTm
+- _$s12BiomeStreams5group33_69E06497FCCD36C7847396967BD3AC6FLL7changes2by8metadata20aggregationFunctions13resultColumns6having19expressionEvaluatorSayAA12ChangeRecordVGAM_Say0A9SQLParser13SQLExpressionVGAA20QueryPlannerMetadataCSayAN19AggregationFunctionVGSayAN12ResultColumnVGAPSgAA0vR0CtKFyAA14GroupedChangesACLLVz_ALtKXEfU0_12passesHavingL_7payloadSbSDySSAA13StorableValueOG_tKF
+- _$s12BiomeStreams5group33_69E06497FCCD36C7847396967BD3AC6FLL7changes2by8metadata20aggregationFunctions13resultColumns6having19expressionEvaluatorSayAA12ChangeRecordVGAM_Say0A9SQLParser13SQLExpressionVGAA20QueryPlannerMetadataCSayAN19AggregationFunctionVGSayAN12ResultColumnVGAPSgAA0vR0CtKFyAA14GroupedChangesACLLVz_ALtKXEfU0_TA
+- _$s14BiomeSQLParser10SelectCoreV6select9resourcesAcA08PgQuery_C4StmtV_AA13PlanResourcesVtKcfcAA12ResultColumnVAA0gH5_NodeVKXEfU_
+- _$s14BiomeSQLParser10SelectCoreV6select9resourcesAcA08PgQuery_C4StmtV_AA13PlanResourcesVtKcfcAA12ResultColumnVAA0gH5_NodeVKXEfU_TA
+- _$s14BiomeSQLParser10SelectCoreV6select9resourcesAcA08PgQuery_C4StmtV_AA13PlanResourcesVtKcfcAA13SQLExpressionVAA0gH5_NodeVKXEfU1_
+- _$s14BiomeSQLParser10SelectCoreV6select9resourcesAcA08PgQuery_C4StmtV_AA13PlanResourcesVtKcfcAA13SQLExpressionVAA0gH5_NodeVKXEfU1_TA
+- _$s14BiomeSQLParser12ResultColumnV10CodingKeys33_53FFB03555E1B5F278E35EF6B4945B73LLOSHAASH13_rawHashValue4seedS2i_tFTWTm
+- _$s14BiomeSQLParser12ResultColumnV10CodingKeys33_53FFB03555E1B5F278E35EF6B4945B73LLOSHAASH9hashValueSivgTWTm
+- _$s14BiomeSQLParser12ResultColumnV4node7schemas16tokenInformationAcA12PgQuery_NodeV_SayAA6SchemaVGAA08SQLTokenH0VtKcfcSbAA0iJ10_ScanTokenVXEfU_TA
+- _$s14BiomeSQLParser14SQLRawDataTypeOACSYAAWL
+- _$s14BiomeSQLParser14SQLRawDataTypeOACSYAAWlTm
+- _$s14BiomeSQLParser18SQLExpressionAExpr33_B787555787B9EFBBEFB0C9C5225A4FB7LLV19inferExprReturnType01lnO001rnO02opAA07SQLDataO0OAJSg_AJSStKFZTv2_r
+- _$s14BiomeSQLParser18SQLExpressionAExpr33_B787555787B9EFBBEFB0C9C5225A4FB7LLV19inferExprReturnType01lnO001rnO02opAA07SQLDataO0OAJSg_AJSStKFZTv3_r
+- _$s14BiomeSQLParser18SQLExpressionAExpr33_B787555787B9EFBBEFB0C9C5225A4FB7LLV19inferExprReturnType01lnO001rnO02opAA07SQLDataO0OAJSg_AJSStKFZTv5_r
+- _$s14BiomeSQLParser20SQLExpressioBoolExpr33_B787555787B9EFBBEFB0C9C5225A4FB7LLV04boolE07schemas14columnResolver16tokenInformationAdA08PgQuery_dE0V_SayAA6SchemaVGAA06ColumnP0ACLLVAA08SQLTokenR0VtKcfcAA17SQLExpressionNodeACLL_pAA0st1_Y0VKXEfU_TA
+- _$s14BiomeSQLParser21SQLExpressionFuncCall33_B787555787B9EFBBEFB0C9C5225A4FB7LLV8function7schemas14columnResolver16tokenInformationAdA08PgQuery_dE0V_SayAA6SchemaVGAA06ColumnP0ACLLVAA08SQLTokenR0VtKcfcAA0C4NodeACLL_pAA0st1_X0VKXEfU_TA
+- _$s14BiomeSQLParser21SQLExpressionFuncCall33_B787555787B9EFBBEFB0C9C5225A4FB7LLV8function7schemas14columnResolver16tokenInformationAdA08PgQuery_dE0V_SayAA6SchemaVGAA06ColumnP0ACLLVAA08SQLTokenR0VtKcfcAA0C4NodeACLL_pAA0st1_X0VKXEfU_TATm
+- _$s14BiomeSQLParser24SQLExpressionConstString33_B787555787B9EFBBEFB0C9C5225A4FB7LLV010expressionE0SSvg
+- _$s14BiomeSQLParser7BindingV10CodingKeys33_B787555787B9EFBBEFB0C9C5225A4FB7LLOSHAASH13_rawHashValue4seedS2i_tFTWTm
+- _$s14BiomeSQLParser7BindingV10CodingKeys33_B787555787B9EFBBEFB0C9C5225A4FB7LLOSHAASH9hashValueSivgTWTm
+- _$sSD8_VariantV11updateValue_6forKeyq_Sgq_n_xtFSS_12BiomeStreams08StorableC0OTg5
+- _$sSS3key_14BiomeSQLParser11SQLDataTypeO5valuetWObTm
+- _$sSTsE10compactMapySayqd__Gqd__Sg7ElementQzKXEKlFSay12BiomeStreams8DataflowVG_AF28MaterializedViewPhysicalPlanVTg5
+- _$sSTsE5first5where7ElementQzSgSbADKXE_tKFSay12BiomeStreams24IntelligencePlatformView_pXpG_Tg5
+- _$sSTsE6reduce4into_qd__qd__n_yqd__z_7ElementQztKXEtKlFSay12BiomeStreams12ChangeRecordVG_AE14GroupedChanges33_69E06497FCCD36C7847396967BD3AC6FLLVTg5
+- _$sSTsE8contains5whereS2b7ElementQzKXE_tKFSaySSG_Tg5
+- _$sSTsSQ7ElementRpzrlE8containsySbABFSay14BiomeSQLParser11SQLDataTypeOG_TB5
+- _$sSTsSQ7ElementRpzrlE8containsySbABFSbABXEfU_SaySSG_TG5TA
+- _$sSTsSQ7ElementRpzrlE8containsySbABFSbABXEfU_SaySSG_TG5TATm
+- _$sSY8rawValue03RawB0QzvgTj
+- _$sSasSQRzlE2eeoiySbSayxG_ABtFZ14BiomeSQLParser11SQLDataTypeO_Tt1g5
+- _$sSi6offset_12BiomeStreams13StorableValueO7elementtSgMR
+- _$sSi6offset_12BiomeStreams13StorableValueO7elementtSgMd
+- _$sSi6offset_12BiomeStreams13StorableValueO7elementtWObTm
+- _$sSi6offset_SS10columnName_14BiomeSQLParser11SQLDataTypeO04dataG0t7elementtSgMR
+- _$sSi6offset_SS10columnName_14BiomeSQLParser11SQLDataTypeO04dataG0t7elementtSgMd
+- _$sSi6offset_SS10columnName_14BiomeSQLParser11SQLDataTypeO04dataG0t7elementtWObTm
+- _$sSlsE10firstIndex5where0B0QzSgSb7ElementQzKXE_tKFSay14BiomeSQLParser17PgQuery_ScanTokenVG_Tg5
+- _$sSlsE3mapySayqd__Gqd__7ElementQzqd_0_YKXEqd_0_YKs5ErrorRd_0_r0_lFSay14BiomeSQLParser12PgQuery_NodeVG_AF013SQLExpressionH033_B787555787B9EFBBEFB0C9C5225A4FB7LL_psAE_pTg5
+- _$sSlsE3mapySayqd__Gqd__7ElementQzqd_0_YKXEqd_0_YKs5ErrorRd_0_r0_lFSay14BiomeSQLParser12PgQuery_NodeVG_AF12ResultColumnVsAE_pTg5
+- _$sSlsE3mapySayqd__Gqd__7ElementQzqd_0_YKXEqd_0_YKs5ErrorRd_0_r0_lFSay14BiomeSQLParser12PgQuery_NodeVG_AF13SQLExpressionVsAE_pTg5
+- _$sSlsE5first7ElementQzSgvgSDySS12BiomeStreams13DatabaseValueOG_Tg5
+- _$sSlsE5first7ElementQzSgvgSay14BiomeSQLParser11LogicalPlanVG_Tg5
+- _$sSlsE5first7ElementQzSgvgSay14BiomeSQLParser6SchemaVG_Tg5
+- _$sSlsE5split9maxSplits25omittingEmptySubsequences14whereSeparatorSay11SubSequenceQzGSi_S2b7ElementQzKXEtKFSS_Tg5
+- _$sSlsSQ7ElementRpzrlE5split9separator9maxSplits25omittingEmptySubsequencesSay11SubSequenceQzGAB_SiSbtFSbABXEfU_SS_TG5TA
+- _$sSlsSQ7ElementRpzrlE5split9separator9maxSplits25omittingEmptySubsequencesSay11SubSequenceQzGAB_SiSbtFSbABXEfU_SS_TG5TATm
+- _$sSo18BMStreamIdentifieraSo0A4BaseCs5Error_pIeggozo_SgWOy
+- _$sSr13_finalizeRuns_6buffer2bySbSaySnySiGGz_SpyxGSbx_xtKXEtKF14BiomeSQLParser13SQLExpressionV_Tg504$s12e139Streams29KeyedAggregationMetadataCacheV16materializedView8database9cacheSizeAC0A9SQLParser012MaterializedH0V_s13OpaquePointerVSitKcfcSbAG13G10V_AMtXEfU_Tf1nncn_nTm
+- _$sSr13_finalizeRuns_6buffer2bySbSaySnySiGGz_SpyxGSbx_xtKXEtKF14BiomeSQLParser19AggregationFunctionV_Tg504$s12e66Streams33selectAndHavingAggregateFunctions0C4CoreSay0A9SQLParser19gH32VGAD06SelectH0V_tFSbAF_AFtXEfU0_Tf1nncn_nTm
+- _$sSr13_finalizeRuns_6buffer2bySbSaySnySiGGz_SpyxGSbx_xtKXEtKFSS3key_14BiomeSQLParser11SQLDataTypeO5valuet_Tg504$s12f105Streams12DBViewWriterV8database9tableName6schema14createTableSQLACs13OpaquePointerV_SSSDySS0A9SQLParser11hI45OGSSSgtKcfcSbSS3key_AL5valuet_SSAO_AlPttXEfU_Tf1nncn_n
+- _$ss10_HashTableV14occupiedBucket5afterAB0D0VAF_tF
+- _$ss12_ArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtFSnySiG_Tg5
+- _$ss15ContiguousArrayV15reserveCapacityyySiFSay14BiomeSQLParser19AggregationFunctionVG_Tg5
+- _$ss17_NativeDictionaryV5index5afterSD5IndexVyxq__GAG_tFSS_14BiomeSQLParser11SQLDataTypeOTg5
+- _$ss17_NativeDictionaryV7_insert2at3key5valueys10_HashTableV6BucketV_xnq_ntFSS_12BiomeStreams13StorableValueOTg5
+- _$ss18EnumeratedSequenceV8IteratorV4nextSi6offset_7ElementQz7elementtSgyFs10ArraySliceVy14BiomeSQLParser17PgQuery_ScanTokenVG_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser11SQLDataTypeO_TB5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser11SQLDataTypeO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser11SQLDataTypeO_Tg5Tm
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser14SQLRawDataTypeO_TB5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser14SQLRawDataTypeO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser15PgQuery_CmdTypeO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser15PgQuery_RTEKindO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser16PgQuery_JoinTypeO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser17PgQuery_XmlExprOpO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser18PgQuery_ConstrTypeO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser19PgQuery_A_Expr_KindO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser19PgQuery_SubLinkTypeO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser20PgQuery_BoolTestTypeO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser22PgQuery_RowCompareTypeO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser23PgQuery_TableLikeOptionO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser23PgQuery_VariableSetKindO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser26PgQuery_SQLValueFunctionOpO_Tg5
+- _$ss2eeoiySbx_xtSYRzSQ8RawValueRpzlF14BiomeSQLParser27PgQuery_TransactionStmtKindO_Tg5
+- _$sxRi_zRi0_zlyST_pSo12BMStreamBaseC7ElementSTRts_XPIsegr_SgWOe
+- _$sxRi_zRi0_zlyST_pSo12BMStreamBaseC7ElementSTRts_XPIsegr_SgWOy
+- _$sxq_s5Error_pRi_zRi0_zRi__Ri0__r0_lySo18BMStreamIdentifieraSo0B4BaseCIsegnrzo_SgWOe
+- _OBJC_CLASS_$_BMXPCActivity
+- _XPC_ACTIVITY_CHECK_IN
+- __33+[BMDaemon registerXPCActivities]_block_invoke.77
+- __33+[BMDaemon registerXPCActivities]_block_invoke.82
+- __33+[BMDaemon registerXPCActivities]_block_invoke.86
+- __33+[BMDaemon registerXPCActivities]_block_invoke_2.80
+- __33+[BMDaemon registerXPCActivities]_block_invoke_2.85
+- __33+[BMDaemon registerXPCActivities]_block_invoke_2.87
+- __81+[BMDaemon(Pruning) _registerWithSpaceAttributionWithActivity:domain:completion:]_block_invoke.cold.1
+- __81+[BMDaemon(Pruning) _registerWithSpaceAttributionWithActivity:domain:completion:]_block_invoke.cold.2
+- ___33+[BMDaemon registerXPCActivities]_block_invoke
+- ___33+[BMDaemon registerXPCActivities]_block_invoke_2
+- ___79+[BMDaemon(Pruning) prunePrivateStreamDirectory:maxAge:maxStreamSize:activity:]_block_invoke
+- ___81+[BMDaemon(Pruning) _registerWithSpaceAttributionWithActivity:domain:completion:]_block_invoke
+- __block_literal_global.57
+- __block_literal_global.79
+- __block_literal_global.84
+- __block_literal_global.95
+- __swift_get_extra_inhabitant_index.3395Tm
+- __swift_get_extra_inhabitant_index.3434Tm
+- __swift_get_extra_inhabitant_index.3464Tm
+- __swift_get_extra_inhabitant_index.3687Tm
+- __swift_get_extra_inhabitant_index.3714Tm
+- __swift_get_extra_inhabitant_index.3723Tm
+- __swift_get_extra_inhabitant_index.3750Tm
+- __swift_get_extra_inhabitant_index.3768Tm
+- __swift_get_extra_inhabitant_index.3777Tm
+- __swift_get_extra_inhabitant_index.4029Tm
+- __swift_get_extra_inhabitant_index.4083Tm
+- __swift_get_extra_inhabitant_index.4182Tm
+- __swift_get_extra_inhabitant_index.4224Tm
+- __swift_get_extra_inhabitant_index.4350Tm
+- __swift_get_extra_inhabitant_index.4419Tm
+- __swift_get_extra_inhabitant_index.4464Tm
+- __swift_get_extra_inhabitant_index.4515Tm
+- __swift_get_extra_inhabitant_index.4659Tm
+- __swift_get_extra_inhabitant_index.4677Tm
+- __swift_get_extra_inhabitant_index.4854Tm
+- __swift_store_extra_inhabitant_index.3396Tm
+- __swift_store_extra_inhabitant_index.3435Tm
+- __swift_store_extra_inhabitant_index.3465Tm
+- __swift_store_extra_inhabitant_index.3688Tm
+- __swift_store_extra_inhabitant_index.3715Tm
+- __swift_store_extra_inhabitant_index.3724Tm
+- __swift_store_extra_inhabitant_index.3751Tm
+- __swift_store_extra_inhabitant_index.3769Tm
+- __swift_store_extra_inhabitant_index.4030Tm
+- __swift_store_extra_inhabitant_index.4084Tm
+- __swift_store_extra_inhabitant_index.4183Tm
+- __swift_store_extra_inhabitant_index.4225Tm
+- __swift_store_extra_inhabitant_index.4351Tm
+- __swift_store_extra_inhabitant_index.4366Tm
+- __swift_store_extra_inhabitant_index.4420Tm
+- __swift_store_extra_inhabitant_index.4465Tm
+- __swift_store_extra_inhabitant_index.4516Tm
+- __swift_store_extra_inhabitant_index.4660Tm
+- __swift_store_extra_inhabitant_index.4678Tm
+- __swift_store_extra_inhabitant_index.4855Tm
+- __swift_store_extra_inhabitant_index.5629Tm
+- _objc_msgSend$_registerWithSpaceAttributionWithActivity:domain:completion:
+- _objc_msgSend$didDefer
+- _objc_msgSend$initWithActivity:activityName:
+- _objc_msgSend$pruneFeatureStoreWithActivity:
+- _objc_msgSend$prunePrivateStreamDirectory:maxAge:maxStreamSize:activity:
+- _objc_msgSend$prunePublicStreamsWithActivity:
+- _objc_msgSend$pruneRestrictedStreamsInDomain:account:activity:protectionClass:
+- _objc_msgSend$pruneRestrictedStreamsWithActivity:protectionClass:
+- _objc_msgSend$registerWithSpaceAttributionWithActivity:completion:
+- _objc_msgSend$setContinue
+- _objc_msgSend$setDone
+- _objc_retainAutoreleaseReturnValue
+- _swift_retain_n
+- _symbolic Si6offset_SS10columnName______8dataTypet7elementtSg 14BiomeSQLParser11SQLDataTypeO
+- _symbolic Si6offset______7elementtSg 12BiomeStreams13StorableValueO
+- _xpc_activity_get_state
+- _xpc_activity_register
+- block_copy_helper.34
+- block_descriptor.36
+- block_destroy_helper.35
+
+```

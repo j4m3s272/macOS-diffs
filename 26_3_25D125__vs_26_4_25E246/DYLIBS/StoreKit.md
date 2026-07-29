@@ -1,0 +1,1032 @@
+## StoreKit
+
+> `/System/iOSSupport/System/Library/Frameworks/StoreKit.framework/Versions/A/StoreKit`
+
+```diff
+
+-815.3.3.0.0
+-  __TEXT.__text: 0x17defc
+-  __TEXT.__auth_stubs: 0x2f70
+-  __TEXT.__objc_methlist: 0x3764
+-  __TEXT.__const: 0x13ab8
+-  __TEXT.__gcc_except_tab: 0x9b8
+-  __TEXT.__cstring: 0x76df
+-  __TEXT.__oslogstring: 0x1975
++815.4.22.1.3
++  __TEXT.__text: 0x19edb0
++  __TEXT.__auth_stubs: 0x3030
++  __TEXT.__objc_methlist: 0x371c
++  __TEXT.__const: 0x165c0
++  __TEXT.__gcc_except_tab: 0x9a0
++  __TEXT.__cstring: 0x6c0f
++  __TEXT.__oslogstring: 0x1965
+   __TEXT.__dlopen_cstrs: 0x101
+-  __TEXT.__constg_swiftt: 0x39b8
+-  __TEXT.__swift5_typeref: 0x4f2c
+-  __TEXT.__swift5_reflstr: 0x2d87
+-  __TEXT.__swift5_fieldmd: 0x4568
+-  __TEXT.__swift5_builtin: 0x154
+-  __TEXT.__swift5_assocty: 0xa78
+-  __TEXT.__swift5_proto: 0x10a8
+-  __TEXT.__swift5_types: 0x590
+-  __TEXT.__swift_as_entry: 0x53c
+-  __TEXT.__swift_as_ret: 0x534
+-  __TEXT.__swift5_capture: 0x197c
++  __TEXT.__constg_swiftt: 0x412c
++  __TEXT.__swift5_typeref: 0x56fc
++  __TEXT.__swift5_reflstr: 0x35f7
++  __TEXT.__swift5_fieldmd: 0x504c
++  __TEXT.__swift5_builtin: 0x168
++  __TEXT.__swift5_assocty: 0xad8
++  __TEXT.__swift5_proto: 0x13c4
++  __TEXT.__swift5_types: 0x660
++  __TEXT.__swift_as_entry: 0x5ac
++  __TEXT.__swift_as_ret: 0x63c
++  __TEXT.__swift5_capture: 0x1a50
+   __TEXT.__swift5_protos: 0x2c
+   __TEXT.__swift5_mpenum: 0x38
+-  __TEXT.__unwind_info: 0x6fe0
+-  __TEXT.__eh_frame: 0xd448
+-  __TEXT.__objc_classname: 0xbfe
+-  __TEXT.__objc_methname: 0x819a
+-  __TEXT.__objc_methtype: 0x1c5b
+-  __TEXT.__objc_stubs: 0x39c0
+-  __DATA_CONST.__got: 0x910
+-  __DATA_CONST.__const: 0xeb0
+-  __DATA_CONST.__objc_classlist: 0x320
++  __TEXT.__unwind_info: 0x7cf0
++  __TEXT.__eh_frame: 0xf040
++  __TEXT.__objc_classname: 0x1290
++  __TEXT.__objc_methname: 0x880b
++  __TEXT.__objc_methtype: 0x204d
++  __TEXT.__objc_stubs: 0x4e00
++  __DATA_CONST.__got: 0x908
++  __DATA_CONST.__const: 0xee0
++  __DATA_CONST.__objc_classlist: 0x310
+   __DATA_CONST.__objc_catlist: 0x18
+-  __DATA_CONST.__objc_protolist: 0x258
++  __DATA_CONST.__objc_protolist: 0x278
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x1e90
+-  __DATA_CONST.__objc_protorefs: 0x128
+-  __DATA_CONST.__objc_superrefs: 0x168
+-  __AUTH_CONST.__auth_got: 0x17c8
+-  __AUTH_CONST.__auth_ptr: 0xc10
+-  __AUTH_CONST.__const: 0xf630
++  __DATA_CONST.__objc_selrefs: 0x1ec0
++  __DATA_CONST.__objc_protorefs: 0x138
++  __DATA_CONST.__objc_superrefs: 0x158
++  __AUTH_CONST.__auth_got: 0x1828
++  __AUTH_CONST.__auth_ptr: 0xcf0
++  __AUTH_CONST.__const: 0x113e0
+   __AUTH_CONST.__cfstring: 0x2b60
+-  __AUTH_CONST.__objc_const: 0xeb30
+-  __AUTH.__objc_data: 0x1b70
+-  __AUTH.__data: 0x2758
+-  __DATA.__objc_ivar: 0x3c0
+-  __DATA.__data: 0x5620
+-  __DATA.__bss: 0x1ca40
++  __AUTH_CONST.__objc_const: 0xe9f8
++  __AUTH.__objc_data: 0x1ad0
++  __AUTH.__data: 0x2cc8
++  __DATA.__objc_ivar: 0x3b4
++  __DATA.__data: 0x5c30
++  __DATA.__bss: 0x220c0
+   __DATA.__common: 0xb8
+   __DATA_DIRTY.__objc_data: 0x758
+-  __DATA_DIRTY.__data: 0x750
+-  __DATA_DIRTY.__bss: 0x2fb0
+-  __DATA_DIRTY.__common: 0x18
++  __DATA_DIRTY.__data: 0xaa0
++  __DATA_DIRTY.__bss: 0x3330
++  __DATA_DIRTY.__common: 0x20
+   - /System/Library/Frameworks/BackgroundAssets.framework/Versions/A/BackgroundAssets
+   - /System/Library/Frameworks/Combine.framework/Versions/A/Combine
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /usr/lib/swift/libswiftOSLog.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftQuartzCore.dylib
++  - /usr/lib/swift/libswiftSpatial.dylib
+   - /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 242B32AA-FA6A-3E7F-A6AD-DEFACCB9539E
+-  Functions: 11631
+-  Symbols:   8835
++  UUID: EDC5EA11-1F3A-37B6-A620-B245450F78F8
++  Functions: 13259
++  Symbols:   10332
+   CStrings:  0
+ 
+Symbols:
++ -[SKPaymentQueue(Package) checkServerQueueForced:]
++ GCC_except_table30
++ GCC_except_table41
++ GCC_except_table46
++ GCC_except_table62
++ GCC_except_table63
++ GCC_except_table69
++ GCC_except_table71
++ GCC_except_table74
++ GCC_except_table75
++ GCC_except_table85
++ GCC_except_table87
++ _OUTLINED_FUNCTION_516
++ _OUTLINED_FUNCTION_517
++ _OUTLINED_FUNCTION_518
++ _OUTLINED_FUNCTION_519
++ _OUTLINED_FUNCTION_520
++ _OUTLINED_FUNCTION_521
++ _OUTLINED_FUNCTION_522
++ _OUTLINED_FUNCTION_523
++ _OUTLINED_FUNCTION_524
++ _OUTLINED_FUNCTION_525
++ _OUTLINED_FUNCTION_526
++ _OUTLINED_FUNCTION_527
++ _OUTLINED_FUNCTION_528
++ _OUTLINED_FUNCTION_529
++ _OUTLINED_FUNCTION_530
++ _OUTLINED_FUNCTION_531
++ _OUTLINED_FUNCTION_532
++ _OUTLINED_FUNCTION_533
++ _OUTLINED_FUNCTION_534
++ _OUTLINED_FUNCTION_535
++ _OUTLINED_FUNCTION_536
++ _OUTLINED_FUNCTION_537
++ _OUTLINED_FUNCTION_538
++ _OUTLINED_FUNCTION_539
++ _OUTLINED_FUNCTION_540
++ _OUTLINED_FUNCTION_541
++ _OUTLINED_FUNCTION_542
++ _OUTLINED_FUNCTION_543
++ _OUTLINED_FUNCTION_544
++ _OUTLINED_FUNCTION_545
++ _OUTLINED_FUNCTION_546
++ _OUTLINED_FUNCTION_547
++ _OUTLINED_FUNCTION_548
++ _OUTLINED_FUNCTION_549
++ _OUTLINED_FUNCTION_550
++ _OUTLINED_FUNCTION_551
++ _OUTLINED_FUNCTION_552
++ _OUTLINED_FUNCTION_553
++ _OUTLINED_FUNCTION_554
++ _OUTLINED_FUNCTION_555
++ _OUTLINED_FUNCTION_556
++ _OUTLINED_FUNCTION_557
++ _OUTLINED_FUNCTION_558
++ _OUTLINED_FUNCTION_559
++ _OUTLINED_FUNCTION_560
++ _OUTLINED_FUNCTION_561
++ _OUTLINED_FUNCTION_562
++ _OUTLINED_FUNCTION_563
++ _OUTLINED_FUNCTION_564
++ _OUTLINED_FUNCTION_565
++ _OUTLINED_FUNCTION_566
++ _OUTLINED_FUNCTION_567
++ _OUTLINED_FUNCTION_568
++ _OUTLINED_FUNCTION_569
++ _OUTLINED_FUNCTION_570
++ _OUTLINED_FUNCTION_571
++ _OUTLINED_FUNCTION_572
++ _OUTLINED_FUNCTION_573
++ _OUTLINED_FUNCTION_574
++ _OUTLINED_FUNCTION_575
++ _OUTLINED_FUNCTION_576
++ _OUTLINED_FUNCTION_577
++ _OUTLINED_FUNCTION_578
++ _OUTLINED_FUNCTION_579
++ _OUTLINED_FUNCTION_580
++ _OUTLINED_FUNCTION_581
++ _OUTLINED_FUNCTION_582
++ _OUTLINED_FUNCTION_583
++ _OUTLINED_FUNCTION_584
++ _OUTLINED_FUNCTION_585
++ _OUTLINED_FUNCTION_586
++ _OUTLINED_FUNCTION_587
++ _OUTLINED_FUNCTION_588
++ _OUTLINED_FUNCTION_589
++ _OUTLINED_FUNCTION_590
++ _OUTLINED_FUNCTION_591
++ _OUTLINED_FUNCTION_592
++ _OUTLINED_FUNCTION_593
++ _OUTLINED_FUNCTION_594
++ _OUTLINED_FUNCTION_595
++ _OUTLINED_FUNCTION_596
++ _OUTLINED_FUNCTION_597
++ _OUTLINED_FUNCTION_598
++ _OUTLINED_FUNCTION_599
++ _OUTLINED_FUNCTION_600
++ _OUTLINED_FUNCTION_601
++ _OUTLINED_FUNCTION_602
++ _OUTLINED_FUNCTION_603
++ _OUTLINED_FUNCTION_604
++ _OUTLINED_FUNCTION_605
++ _OUTLINED_FUNCTION_606
++ _OUTLINED_FUNCTION_607
++ _OUTLINED_FUNCTION_608
++ _OUTLINED_FUNCTION_609
++ _OUTLINED_FUNCTION_610
++ _OUTLINED_FUNCTION_611
++ _OUTLINED_FUNCTION_612
++ _OUTLINED_FUNCTION_613
++ _OUTLINED_FUNCTION_614
++ _OUTLINED_FUNCTION_615
++ _OUTLINED_FUNCTION_616
++ _OUTLINED_FUNCTION_617
++ _OUTLINED_FUNCTION_618
++ _OUTLINED_FUNCTION_619
++ _OUTLINED_FUNCTION_620
++ _OUTLINED_FUNCTION_621
++ _OUTLINED_FUNCTION_622
++ _OUTLINED_FUNCTION_623
++ _OUTLINED_FUNCTION_624
++ _OUTLINED_FUNCTION_625
++ _OUTLINED_FUNCTION_626
++ _OUTLINED_FUNCTION_627
++ _OUTLINED_FUNCTION_628
++ _OUTLINED_FUNCTION_629
++ _OUTLINED_FUNCTION_630
++ _OUTLINED_FUNCTION_631
++ _SKInfoPlistKeyIncludeFinishedConsumables
++ _SKPaymentOptionBillingPlanType
++ _SKPaymentOptionUpdatesResultMode
++ __29-[SKPaymentQueue addPayment:]_block_invoke.21
++ __29-[SKPaymentQueue addPayment:]_block_invoke.21.cold.1
++ __36-[SKPaymentQueue finishTransaction:]_block_invoke.34
++ __48-[SKPaymentQueue _updatedTransactions:restored:]_block_invoke.84
++ __50-[SKPaymentQueue(Package) checkServerQueueForced:]_block_invoke_2.cold.1
++ __59-[SKClientBroker _handleUnfinishedTransactionsNotification]_block_invoke.32
++ __59-[SKClientBroker _handleUnfinishedTransactionsNotification]_block_invoke.32.cold.1
++ __70-[SKPaymentQueue restoreCompletedTransactionsWithApplicationUsername:]_block_invoke.38
++ __70-[SKPaymentQueue restoreCompletedTransactionsWithApplicationUsername:]_block_invoke.39
++ __70-[SKPaymentQueue restoreCompletedTransactionsWithApplicationUsername:]_block_invoke_2.42
++ __70-[SKPaymentQueue restoreCompletedTransactionsWithApplicationUsername:]_block_invoke_2.cold.1
++ __DATA__TtC8StoreKitP33_523F298521DDDFF091791E7BF33A4CA226AppTransactionQueryManager
++ __IVARS__TtC8StoreKitP33_523F298521DDDFF091791E7BF33A4CA226AppTransactionQueryManager
++ __METACLASS_DATA__TtC8StoreKitP33_523F298521DDDFF091791E7BF33A4CA226AppTransactionQueryManager
++ __MergedGlobals
++ __OBJC_$_CLASS_METHODS_SKStoreReviewController(StoreKitDaemon)
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OctaneServiceProtocol
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_ReviewService
++ __OBJC_$_PROTOCOL_METHOD_TYPES_OctaneServiceProtocol
++ __OBJC_$_PROTOCOL_METHOD_TYPES_ReviewService
++ __OBJC_LABEL_PROTOCOL_$_OctaneServiceProtocol
++ __OBJC_LABEL_PROTOCOL_$_ReviewService
++ __OBJC_PROTOCOL_$_OctaneServiceProtocol
++ __OBJC_PROTOCOL_$_ReviewService
++ ___50-[SKPaymentQueue(Package) checkServerQueueForced:]_block_invoke
++ ___50-[SKPaymentQueue(Package) checkServerQueueForced:]_block_invoke_2
++ ___swift_destroy_boxed_opaque_existential_0Tm
++ ___swift_memcpy128_8
++ ___swift_memcpy136_8
++ ___swift_memcpy352_8
++ __os_feature_enabled_impl
++ __swift_FORCE_LOAD_$_swiftSpatial
++ __swift_FORCE_LOAD_$_swiftSpatial_$_StoreKit
++ _associated conformance 8StoreKit11TransactionV14CommitmentInfoV10CodingKeys33_6BEDEBCF179F94C59836924B3AA07FABLLOSHAASQ
++ _associated conformance 8StoreKit11TransactionV14CommitmentInfoV10CodingKeys33_6BEDEBCF179F94C59836924B3AA07FABLLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit11TransactionV14CommitmentInfoV10CodingKeys33_6BEDEBCF179F94C59836924B3AA07FABLLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit11TransactionV14CommitmentInfoVSHAASQ
++ _associated conformance 8StoreKit11TransactionV14RevocationTypeVSHAASQ
++ _associated conformance 8StoreKit13PolicyRequestV10CodingKeys33_FFF46EBE08DCEE88DD7CC14A8C5E5840LLOSHAASQ
++ _associated conformance 8StoreKit13PolicyRequestV10CodingKeys33_FFF46EBE08DCEE88DD7CC14A8C5E5840LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit13PolicyRequestV10CodingKeys33_FFF46EBE08DCEE88DD7CC14A8C5E5840LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit14PolicyResponseV10CodingKeys33_FFF46EBE08DCEE88DD7CC14A8C5E5840LLOSHAASQ
++ _associated conformance 8StoreKit14PolicyResponseV10CodingKeys33_FFF46EBE08DCEE88DD7CC14A8C5E5840LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit14PolicyResponseV10CodingKeys33_FFF46EBE08DCEE88DD7CC14A8C5E5840LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit14RenewalInfoJWSO3KeyOSHAASQ
++ _associated conformance 8StoreKit14RenewalInfoJWSO3KeyOs06CodingF0AAs23CustomStringConvertible
++ _associated conformance 8StoreKit14RenewalInfoJWSO3KeyOs06CodingF0AAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit14TransactionJWSO3KeyOSHAASQ
++ _associated conformance 8StoreKit14TransactionJWSO3KeyOs06CodingE0AAs23CustomStringConvertible
++ _associated conformance 8StoreKit14TransactionJWSO3KeyOs06CodingE0AAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit16CustomReceiptURLV10CodingKeys33_3CB87402F7A92691D2ED29C5FC908528LLOSHAASQ
++ _associated conformance 8StoreKit16CustomReceiptURLV10CodingKeys33_3CB87402F7A92691D2ED29C5FC908528LLOs0F3KeyAAs0C17StringConvertible
++ _associated conformance 8StoreKit16CustomReceiptURLV10CodingKeys33_3CB87402F7A92691D2ED29C5FC908528LLOs0F3KeyAAs0C22DebugStringConvertible
++ _associated conformance 8StoreKit16TransactionQueryV13UpdatesFilterV10CodingKeys33_54432E3D6FB5540BFDF6EC5CDB170582LLOSHAASQ
++ _associated conformance 8StoreKit16TransactionQueryV13UpdatesFilterV10CodingKeys33_54432E3D6FB5540BFDF6EC5CDB170582LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit16TransactionQueryV13UpdatesFilterV10CodingKeys33_54432E3D6FB5540BFDF6EC5CDB170582LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit16TransactionQueryV4KindO33DisqualifyingIntroOfferCodingKeys33_54432E3D6FB5540BFDF6EC5CDB170582LLOSHAASQ
++ _associated conformance 8StoreKit16TransactionQueryV4KindO33DisqualifyingIntroOfferCodingKeys33_54432E3D6FB5540BFDF6EC5CDB170582LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit16TransactionQueryV4KindO33DisqualifyingIntroOfferCodingKeys33_54432E3D6FB5540BFDF6EC5CDB170582LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit17AppTransactionJWSO3KeyOSHAASQ
++ _associated conformance 8StoreKit17AppTransactionJWSO3KeyOs06CodingF0AAs23CustomStringConvertible
++ _associated conformance 8StoreKit17AppTransactionJWSO3KeyOs06CodingF0AAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit18InAppReviewRequestV10CodingKeys33_85FD04D789765D1E1EDCCC7B00350654LLOSHAASQ
++ _associated conformance 8StoreKit18InAppReviewRequestV10CodingKeys33_85FD04D789765D1E1EDCCC7B00350654LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit18InAppReviewRequestV10CodingKeys33_85FD04D789765D1E1EDCCC7B00350654LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit18TransactionRequestO6DeleteV10CodingKeys33_AC9D9F300B667D4A52B2702DACDB6CCCLLOSHAASQ
++ _associated conformance 8StoreKit18TransactionRequestO6DeleteV10CodingKeys33_AC9D9F300B667D4A52B2702DACDB6CCCLLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit18TransactionRequestO6DeleteV10CodingKeys33_AC9D9F300B667D4A52B2702DACDB6CCCLLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV10CodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOSHAASQ
++ _associated conformance 8StoreKit19AppTransactionQueryV10CodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV10CodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO10CodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOSHAASQ
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO10CodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO10CodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO13AllCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO13AllCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO14SyncCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOSHAASQ
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO14SyncCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO14SyncCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO18BundleIDCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs9CodingKeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO18BundleIDCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs9CodingKeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO21AccountTypeCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO21AccountTypeCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO29AccountTypeBundleIDCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs9CodingKeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit19AppTransactionQueryV4KindO29AccountTypeBundleIDCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLOs9CodingKeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit19InAppReviewResponseV10CodingKeys33_D077A3D4D78AADD1849BB180859159C1LLOSHAASQ
++ _associated conformance 8StoreKit19InAppReviewResponseV10CodingKeys33_D077A3D4D78AADD1849BB180859159C1LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit19InAppReviewResponseV10CodingKeys33_D077A3D4D78AADD1849BB180859159C1LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit21OctaneResourceRequestV10CodingKeys33_A819AAED11390AE96B916B63DAC01006LLOSHAASQ
++ _associated conformance 8StoreKit21OctaneResourceRequestV10CodingKeys33_A819AAED11390AE96B916B63DAC01006LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit21OctaneResourceRequestV10CodingKeys33_A819AAED11390AE96B916B63DAC01006LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit25DisplayMacReviewUIRequestV10CodingKeys017_6A88CACE9D96CA75K13AE85ECD7C27F7LLOSHAASQ
++ _associated conformance 8StoreKit25DisplayMacReviewUIRequestV10CodingKeys017_6A88CACE9D96CA75K13AE85ECD7C27F7LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit25DisplayMacReviewUIRequestV10CodingKeys017_6A88CACE9D96CA75K13AE85ECD7C27F7LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit25LegacyTransactionInternalV10CodingKeys33_7E6C348BCC05A1568AE8BE77D0211629LLOSHAASQ
++ _associated conformance 8StoreKit25LegacyTransactionInternalV10CodingKeys33_7E6C348BCC05A1568AE8BE77D0211629LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit25LegacyTransactionInternalV10CodingKeys33_7E6C348BCC05A1568AE8BE77D0211629LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit26OctaneCertificatesResponseV10CodingKeys33_CD16EFBFF8A1A1916139ACAFB758FA16LLOSHAASQ
++ _associated conformance 8StoreKit26OctaneCertificatesResponseV10CodingKeys33_CD16EFBFF8A1A1916139ACAFB758FA16LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit26OctaneCertificatesResponseV10CodingKeys33_CD16EFBFF8A1A1916139ACAFB758FA16LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit26SubscriptionStatusInternalV10CodingKeysOSHAASQ
++ _associated conformance 8StoreKit26SubscriptionStatusInternalV10CodingKeysOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit26SubscriptionStatusInternalV10CodingKeysOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit29LegacyHostedAssetInfoInternalV10CodingKeys33_7E6C348BCC05A1568AE8BE77D0211629LLOSHAASQ
++ _associated conformance 8StoreKit29LegacyHostedAssetInfoInternalV10CodingKeys33_7E6C348BCC05A1568AE8BE77D0211629LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit29LegacyHostedAssetInfoInternalV10CodingKeys33_7E6C348BCC05A1568AE8BE77D0211629LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit32LegacyUnfinishedTransactionsTaskV10CodingKeys33_F945A1667EAEB3D99BB78D420271B04BLLOSHAASQ
++ _associated conformance 8StoreKit32LegacyUnfinishedTransactionsTaskV10CodingKeys33_F945A1667EAEB3D99BB78D420271B04BLLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit32LegacyUnfinishedTransactionsTaskV10CodingKeys33_F945A1667EAEB3D99BB78D420271B04BLLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit38LegacyRestoreCompletedTransactionsTaskV10CodingKeys33_71B5BAFE2B2E17C59C210F4A3AC3F45BLLOSHAASQ
++ _associated conformance 8StoreKit38LegacyRestoreCompletedTransactionsTaskV10CodingKeys33_71B5BAFE2B2E17C59C210F4A3AC3F45BLLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit38LegacyRestoreCompletedTransactionsTaskV10CodingKeys33_71B5BAFE2B2E17C59C210F4A3AC3F45BLLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit7ProductV16SubscriptionInfoV010CommitmentE0VSHAASQ
++ _associated conformance 8StoreKit7ProductV16SubscriptionInfoV07RenewalE0V010CommitmentE0V10CodingKeys33_6BEDEBCF179F94C59836924B3AA07FABLLOSHAASQ
++ _associated conformance 8StoreKit7ProductV16SubscriptionInfoV07RenewalE0V010CommitmentE0V10CodingKeys33_6BEDEBCF179F94C59836924B3AA07FABLLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 8StoreKit7ProductV16SubscriptionInfoV07RenewalE0V010CommitmentE0V10CodingKeys33_6BEDEBCF179F94C59836924B3AA07FABLLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8StoreKit7ProductV16SubscriptionInfoV07RenewalE0V010CommitmentE0VSHAASQ
++ _associated conformance 8StoreKit7ProductV16SubscriptionInfoV12PricingTermsVSHAASQ
++ _associated conformance 8StoreKit7ProductV16SubscriptionInfoV15BillingPlanTypeVSHAASQ
++ _flat unique So13PolicyService_p
++ _flat unique So13ReviewService_p
++ _flat unique So21OctaneServiceProtocol_p
++ _objc_autorelease
++ _objc_msgSend$_persistenceIdentifier
++ _objc_msgSend$_productIdentifiers
++ _objc_msgSend$_request
++ _objc_msgSend$_setContentVersion:
++ _objc_msgSend$_setDiscounts:
++ _objc_msgSend$_setDownloadContentLengths:
++ _objc_msgSend$_setDownloadable:
++ _objc_msgSend$_setFamilyShareable:
++ _objc_msgSend$_setIdentifier:
++ _objc_msgSend$_setIntroductoryPrice:
++ _objc_msgSend$_setInvalidIdentifiers:
++ _objc_msgSend$_setLocalizedDescription:
++ _objc_msgSend$_setLocalizedTitle:
++ _objc_msgSend$_setNumberOfPeriods:
++ _objc_msgSend$_setPaymentMode:
++ _objc_msgSend$_setPrice:
++ _objc_msgSend$_setProductIdentifier:
++ _objc_msgSend$_setProductKind:
++ _objc_msgSend$_setProducts:
++ _objc_msgSend$_setSubscriptionGroupIdentifier:
++ _objc_msgSend$_setSubscriptionPeriod:
++ _objc_msgSend$_setType:
++ _objc_msgSend$_unavailableErrorWithUserInfo:
++ _objc_msgSend$_unknownErrorWithUserInfo:
++ _objc_msgSend$_visibleWindows
++ _objc_msgSend$_windows
++ _objc_msgSend$accountType:reply:
++ _objc_msgSend$activationState
++ _objc_msgSend$addGestureRecognizer:
++ _objc_msgSend$addPurchaseIntentWithRequest:reply:
++ _objc_msgSend$additionalBuyParams
++ _objc_msgSend$allowsBootstrapCellularData
++ _objc_msgSend$appTransactionForClient:ignoreCache:reply:
++ _objc_msgSend$appleIDAuthorizationClientInfo
++ _objc_msgSend$authenticateAndSyncTransactionsAndStatusWithReply:
++ _objc_msgSend$bindPaymentAccountWithRequest:reply:
++ _objc_msgSend$bundleRecordForCurrentProcess
++ _objc_msgSend$bundleRecordWithBundleIdentifier:allowPlaceholder:error:
++ _objc_msgSend$bundleVersion
++ _objc_msgSend$canMakePayments
++ _objc_msgSend$checkPaymentAccountBindingEligibilityWithRequest:reply:
++ _objc_msgSend$checkServerQueueForced:
++ _objc_msgSend$checkServerQueueForced:completionHandler:
++ _objc_msgSend$clearCache:withReply:
++ _objc_msgSend$clientIdentifier
++ _objc_msgSend$connectInWindow:completionHandler:
++ _objc_msgSend$connectedScenes
++ _objc_msgSend$createDirectoryAtPath:withIntermediateDirectories:attributes:error:
++ _objc_msgSend$dateFromString:
++ _objc_msgSend$defaultWorkspace
++ _objc_msgSend$description
++ _objc_msgSend$deviceIdentifierForVendor
++ _objc_msgSend$displayMacReviewUI:reply:
++ _objc_msgSend$displayRequest:completion:
++ _objc_msgSend$doubleForKey:
++ _objc_msgSend$engagementRequestForOfferCodeRedemptionSheetWithReply:
++ _objc_msgSend$enumerateCurrentReceiptsForClient:productID:withReceiver:skipTransactionSync:reply:
++ _objc_msgSend$enumerateReceiptsForClient:productID:withReceiver:skipTransactionSync:reply:
++ _objc_msgSend$enumerateSubscriptionStatusesForClient:withReceiver:skipStatusSync:reply:
++ _objc_msgSend$enumerateUnfinishedTransactionsForClient:withReceiver:skipTransactionSync:reply:
++ _objc_msgSend$environmentType
++ _objc_msgSend$executeAppTransactionQuery:withReceiver:reply:
++ _objc_msgSend$executeSubscriptionStatusQuery:withReceiver:reply:
++ _objc_msgSend$executeTransactionQuery:withReceiver:reply:
++ _objc_msgSend$externalGatewayRequest:reply:
++ _objc_msgSend$externalPurchaseLinkURLsForBundleID:reply:
++ _objc_msgSend$finishTransaction:reply:
++ _objc_msgSend$handlePaymentSheetRequest:reply:
++ _objc_msgSend$hasTransactionListener
++ _objc_msgSend$hidesConfirmationDialogs
++ _objc_msgSend$iTunesMetadata
++ _objc_msgSend$ignoresInAppPurchaseRestriction
++ _objc_msgSend$inAppEngagementServiceWithErrorHandler:
++ _objc_msgSend$initWithBool:
++ _objc_msgSend$initWithDecimal:
++ _objc_msgSend$initWithDouble:
++ _objc_msgSend$initWithFamilyID:
++ _objc_msgSend$initWithISO8601String:
++ _objc_msgSend$initWithIdentifier:countryCode:
++ _objc_msgSend$initWithLongLong:
++ _objc_msgSend$initWithRequestData:presentingViewController:windowScene:
++ _objc_msgSend$initWithTarget:action:
++ _objc_msgSend$initWithURL:
++ _objc_msgSend$initWithUnsignedLongLong:
++ _objc_msgSend$invalidProductIdentifiers
++ _objc_msgSend$invalidate
++ _objc_msgSend$invalidateTransactionsAndStatusCacheWithReply:
++ _objc_msgSend$isEligibleForIntroductoryOfferForGroupID:reply:
++ _objc_msgSend$isKeyWindow
++ _objc_msgSend$isStoreOriginated
++ _objc_msgSend$isValidJSONObject:
++ _objc_msgSend$keyIdentifier
++ _objc_msgSend$legacyAuthenticateAndSyncTransactionsAndStatusWithReply:
++ _objc_msgSend$legacyRestoreCompletedTransactions:reply:
++ _objc_msgSend$legacyUnfinishedTransactions:reply:
++ _objc_msgSend$listenForTransactionUpdates
++ _objc_msgSend$loadRemoteController:
++ _objc_msgSend$localizations
++ _objc_msgSend$localizedFailureReason
++ _objc_msgSend$localizedRecoverySuggestion
++ _objc_msgSend$localizedStringForKey:value:table:localization:
++ _objc_msgSend$lookupProductWithParametersProductRequest:reply:
++ _objc_msgSend$lookupProductWithURLProductRequest:reply:
++ _objc_msgSend$manageSubscriptionsEngagementRequestWithRequest:reply:
++ _objc_msgSend$metricsOverlay
++ _objc_msgSend$nonce
++ _objc_msgSend$notifyObserversForNewStorefront:
++ _objc_msgSend$notifyPurchaseIntentObserversForProducts:
++ _objc_msgSend$offerEligibilityServiceWithErrorHandler:
++ _objc_msgSend$policyWithRequest:reply:
++ _objc_msgSend$preferredLocalizationsFromArray:forPreferences:
++ _objc_msgSend$presentEngagement
++ _objc_msgSend$processPayment:forClient:paymentDelegate:reply:
++ _objc_msgSend$productKind
++ _objc_msgSend$productLookupServiceWithErrorHandler:
++ _objc_msgSend$productsRequestBundleIdentifier
++ _objc_msgSend$productsWithRequest:responseReceiver:reply:
++ _objc_msgSend$purchaseIntentsWithRequest:reply:
++ _objc_msgSend$ratingRank
++ _objc_msgSend$receiptDirectoryPath
++ _objc_msgSend$refundRequestForTransactionId:replyBlock:
++ _objc_msgSend$registerMessageListener:
++ _objc_msgSend$registerSubscriptionStatusListener:
++ _objc_msgSend$registerTransactionListener:
++ _objc_msgSend$requestReviewInScene:
++ _objc_msgSend$requestReviewWithRequest:reply:
++ _objc_msgSend$requiresAuthenticationForPayment
++ _objc_msgSend$resourceRequest:reply:
++ _objc_msgSend$restoreTransactionsWithApplicationUsername:completionHandler:
++ _objc_msgSend$serviceIdentifier
++ _objc_msgSend$setAdditionalBuyParams:
++ _objc_msgSend$setAllowsBootstrapCellularData:
++ _objc_msgSend$setAppInstallSheetBundleID:reply:
++ _objc_msgSend$setBundleIdentifier:
++ _objc_msgSend$setBundleVersion:
++ _objc_msgSend$setClientOverrideWithRequest:reply:
++ _objc_msgSend$setCompletion:
++ _objc_msgSend$setDateFormat:
++ _objc_msgSend$setDouble:forKey:
++ _objc_msgSend$setEnvironmentType:
++ _objc_msgSend$setHidesConfirmationDialogs:
++ _objc_msgSend$setIgnoresInAppPurchaseRestriction:
++ _objc_msgSend$setLastStoreAction:reply:
++ _objc_msgSend$setModalTransitionStyle:
++ _objc_msgSend$setProductsRequestBundleIdentifier:
++ _objc_msgSend$setReceiptDirectoryPath:
++ _objc_msgSend$setRequiresAuthenticationForPayment:
++ _objc_msgSend$setStoreExternalVersion:
++ _objc_msgSend$setStoreItemIdentifier:
++ _objc_msgSend$setVendorIdentifier:
++ _objc_msgSend$shouldContinueTransaction:inNewStorefront:
++ _objc_msgSend$simulatesAskToBuyInSandbox
++ _objc_msgSend$statusForClient:subscriptionGroupID:skipStatusSync:reply:
++ _objc_msgSend$statusForClient:transactionID:skipStatusSync:reply:
++ _objc_msgSend$stopListeningForTransactionUpdates
++ _objc_msgSend$storeExternalVersion
++ _objc_msgSend$storeItemIdentifier
++ _objc_msgSend$storefront:reply:
++ _objc_msgSend$teamIdentifier
++ _objc_msgSend$toISO8601String
++ _objc_msgSend$transactionForID:client:skipTransactionSync:reply:
++ _objc_msgSend$type
++ _objc_msgSend$unregisterMessageListener:
++ _objc_msgSend$unregisterSubscriptionStatusListener:
++ _objc_msgSend$unregisterTransactionListener:
++ _objc_msgSend$unsignedLongLongValue
++ _objc_msgSend$updateTransactions:forClient:
++ _objc_msgSend$vendorIdentifier
++ _objc_msgSend$windowScene
++ _objc_msgSend$xcodeTestCertificatesWithReply:
++ _storekit_dyld_2025_SU_E_os_versions
++ _swift_unknownObjectRetain_n
++ _swift_willThrowTypedImpl
++ _symbolic SS19subscriptionGroupID_SSSg010storefrontC0t
++ _symbolic Say_____G 8StoreKit25LegacyTransactionInternalV
++ _symbolic Say_____G 8StoreKit7ProductV16SubscriptionInfoV12PricingTermsV
++ _symbolic Say_____GSg 10Foundation4DataV
++ _symbolic Sb9forceAuth_t
++ _symbolic So23SKStoreReviewControllerCXDXMT
++ _symbolic So7NSArrayCSgSo7NSErrorCSgIeyByy_Sg
++ _symbolic Su
++ _symbolic _____ 10ObjectiveC8ObjCBoolV
++ _symbolic _____ 8StoreKit11TransactionV14CommitmentInfoV
++ _symbolic _____ 8StoreKit11TransactionV14CommitmentInfoV10CodingKeys33_6BEDEBCF179F94C59836924B3AA07FABLLO
++ _symbolic _____ 8StoreKit11TransactionV14RevocationTypeV
++ _symbolic _____ 8StoreKit13PolicyRequestV
++ _symbolic _____ 8StoreKit13PolicyRequestV10CodingKeys33_FFF46EBE08DCEE88DD7CC14A8C5E5840LLO
++ _symbolic _____ 8StoreKit14PolicyResponseV
++ _symbolic _____ 8StoreKit14PolicyResponseV10CodingKeys33_FFF46EBE08DCEE88DD7CC14A8C5E5840LLO
++ _symbolic _____ 8StoreKit14RenewalInfoJWSO
++ _symbolic _____ 8StoreKit14RenewalInfoJWSO3KeyO
++ _symbolic _____ 8StoreKit14TransactionJWSO
++ _symbolic _____ 8StoreKit14TransactionJWSO3KeyO
++ _symbolic _____ 8StoreKit16CustomReceiptURLV
++ _symbolic _____ 8StoreKit16CustomReceiptURLV10CodingKeys33_3CB87402F7A92691D2ED29C5FC908528LLO
++ _symbolic _____ 8StoreKit16TransactionQueryV13UpdatesFilterV
++ _symbolic _____ 8StoreKit16TransactionQueryV13UpdatesFilterV10CodingKeys33_54432E3D6FB5540BFDF6EC5CDB170582LLO
++ _symbolic _____ 8StoreKit16TransactionQueryV4KindO33DisqualifyingIntroOfferCodingKeys33_54432E3D6FB5540BFDF6EC5CDB170582LLO
++ _symbolic _____ 8StoreKit17AppTransactionJWSO
++ _symbolic _____ 8StoreKit17AppTransactionJWSO3KeyO
++ _symbolic _____ 8StoreKit18InAppReviewRequestV
++ _symbolic _____ 8StoreKit18InAppReviewRequestV10CodingKeys33_85FD04D789765D1E1EDCCC7B00350654LLO
++ _symbolic _____ 8StoreKit18TransactionRequestO
++ _symbolic _____ 8StoreKit18TransactionRequestO6DeleteV
++ _symbolic _____ 8StoreKit18TransactionRequestO6DeleteV10CodingKeys33_AC9D9F300B667D4A52B2702DACDB6CCCLLO
++ _symbolic _____ 8StoreKit19AppTransactionQueryV
++ _symbolic _____ 8StoreKit19AppTransactionQueryV10CodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____ 8StoreKit19AppTransactionQueryV4KindO
++ _symbolic _____ 8StoreKit19AppTransactionQueryV4KindO10CodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____ 8StoreKit19AppTransactionQueryV4KindO13AllCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____ 8StoreKit19AppTransactionQueryV4KindO14SyncCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____ 8StoreKit19AppTransactionQueryV4KindO18BundleIDCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____ 8StoreKit19AppTransactionQueryV4KindO21AccountTypeCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____ 8StoreKit19AppTransactionQueryV4KindO29AccountTypeBundleIDCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____ 8StoreKit19InAppReviewResponseV
++ _symbolic _____ 8StoreKit19InAppReviewResponseV10CodingKeys33_D077A3D4D78AADD1849BB180859159C1LLO
++ _symbolic _____ 8StoreKit21OctaneResourceRequestV
++ _symbolic _____ 8StoreKit21OctaneResourceRequestV10CodingKeys33_A819AAED11390AE96B916B63DAC01006LLO
++ _symbolic _____ 8StoreKit23OctaneResourceInterfaceO
++ _symbolic _____ 8StoreKit25DisplayMacReviewUIRequestV
++ _symbolic _____ 8StoreKit25DisplayMacReviewUIRequestV10CodingKeys017_6A88CACE9D96CA75K13AE85ECD7C27F7LLO
++ _symbolic _____ 8StoreKit25LegacyTransactionInternalV
++ _symbolic _____ 8StoreKit25LegacyTransactionInternalV10CodingKeys33_7E6C348BCC05A1568AE8BE77D0211629LLO
++ _symbolic _____ 8StoreKit26AppTransactionQueryManager33_523F298521DDDFF091791E7BF33A4CA2LLC
++ _symbolic _____ 8StoreKit26OctaneCertificatesResponseV
++ _symbolic _____ 8StoreKit26OctaneCertificatesResponseV10CodingKeys33_CD16EFBFF8A1A1916139ACAFB758FA16LLO
++ _symbolic _____ 8StoreKit26SubscriptionStatusInternalV10CodingKeysO
++ _symbolic _____ 8StoreKit29LegacyHostedAssetInfoInternalV
++ _symbolic _____ 8StoreKit29LegacyHostedAssetInfoInternalV10CodingKeys33_7E6C348BCC05A1568AE8BE77D0211629LLO
++ _symbolic _____ 8StoreKit32LegacyUnfinishedTransactionsTaskV
++ _symbolic _____ 8StoreKit32LegacyUnfinishedTransactionsTaskV10CodingKeys33_F945A1667EAEB3D99BB78D420271B04BLLO
++ _symbolic _____ 8StoreKit38LegacyRestoreCompletedTransactionsTaskV
++ _symbolic _____ 8StoreKit38LegacyRestoreCompletedTransactionsTaskV10CodingKeys33_71B5BAFE2B2E17C59C210F4A3AC3F45BLLO
++ _symbolic _____ 8StoreKit7ProductV16SubscriptionInfoV010CommitmentE0V
++ _symbolic _____ 8StoreKit7ProductV16SubscriptionInfoV07DecodedD6Offers33_E71EDFA0A31D35E0C4F419FD737679EFLLV
++ _symbolic _____ 8StoreKit7ProductV16SubscriptionInfoV07RenewalE0V010CommitmentE0V
++ _symbolic _____ 8StoreKit7ProductV16SubscriptionInfoV07RenewalE0V010CommitmentE0V10CodingKeys33_6BEDEBCF179F94C59836924B3AA07FABLLO
++ _symbolic _____ 8StoreKit7ProductV16SubscriptionInfoV12PricingTermsV
++ _symbolic _____ 8StoreKit7ProductV16SubscriptionInfoV15BillingPlanTypeV
++ _symbolic _____ So27NSDataBase64DecodingOptionsV
++ _symbolic _____Sg 8StoreKit11TransactionV14CommitmentInfoV
++ _symbolic _____Sg 8StoreKit11TransactionV14RevocationTypeV
++ _symbolic _____Sg 8StoreKit16CustomReceiptURLV
++ _symbolic _____Sg 8StoreKit29LegacyHostedAssetInfoInternalV
++ _symbolic _____Sg 8StoreKit7ProductV16SubscriptionInfoV07RenewalE0V010CommitmentE0V
++ _symbolic _____Sg 8StoreKit7ProductV16SubscriptionInfoV15BillingPlanTypeV
++ _symbolic _____Sg_ABt 10Foundation3URLV
++ _symbolic ______p So13PolicyServiceP
++ _symbolic ______p So13ReviewServiceP
++ _symbolic ______p So21OctaneServiceProtocolP
++ _symbolic ______p______t s5ErrorP 10Foundation4DateV
++ _symbolic ______p______tSg s5ErrorP 10Foundation4DateV
++ _symbolic _____ySDySSypGG s23_ContiguousArrayStorageC
++ _symbolic _____ySS_______ptGSgXw 8StoreKit20AsyncMultiplexStreamC So14OS_os_activityP
++ _symbolic _____ySay_____GG s23_ContiguousArrayStorageC 8StoreKit7ProductV17SubscriptionOfferV
++ _symbolic _____ySay_____G_______ptGSgXw 8StoreKit20AsyncMultiplexStreamC AA22PurchaseIntentInternalV So14OS_os_activityP
++ _symbolic _____ySo9SKProductC_______ptGSgXw 8StoreKit20AsyncMultiplexStreamC So14OS_os_activityP
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit13PolicyRequestV10CodingKeys33_FFF46EBE08DCEE88DD7CC14A8C5E5840LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit14PolicyResponseV10CodingKeys33_FFF46EBE08DCEE88DD7CC14A8C5E5840LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit16CustomReceiptURLV10CodingKeys33_3CB87402F7A92691D2ED29C5FC908528LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit16TransactionQueryV13UpdatesFilterV10CodingKeys33_54432E3D6FB5540BFDF6EC5CDB170582LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit16TransactionQueryV4KindO33DisqualifyingIntroOfferCodingKeys33_54432E3D6FB5540BFDF6EC5CDB170582LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit18InAppReviewRequestV10CodingKeys33_85FD04D789765D1E1EDCCC7B00350654LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit18TransactionRequestO6DeleteV10CodingKeys33_AC9D9F300B667D4A52B2702DACDB6CCCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit19AppTransactionQueryV10CodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit19AppTransactionQueryV4KindO10CodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit19AppTransactionQueryV4KindO13AllCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit19AppTransactionQueryV4KindO14SyncCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit19AppTransactionQueryV4KindO18BundleIDCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit19AppTransactionQueryV4KindO21AccountTypeCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit19AppTransactionQueryV4KindO29AccountTypeBundleIDCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit19InAppReviewResponseV10CodingKeys33_D077A3D4D78AADD1849BB180859159C1LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit21OctaneResourceRequestV10CodingKeys33_A819AAED11390AE96B916B63DAC01006LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit25DisplayMacReviewUIRequestV10CodingKeys017_6A88CACE9D96CA75N13AE85ECD7C27F7LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit25LegacyTransactionInternalV10CodingKeys33_7E6C348BCC05A1568AE8BE77D0211629LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit26OctaneCertificatesResponseV10CodingKeys33_CD16EFBFF8A1A1916139ACAFB758FA16LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit26SubscriptionStatusInternalV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit29LegacyHostedAssetInfoInternalV10CodingKeys33_7E6C348BCC05A1568AE8BE77D0211629LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit32LegacyUnfinishedTransactionsTaskV10CodingKeys33_F945A1667EAEB3D99BB78D420271B04BLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit38LegacyRestoreCompletedTransactionsTaskV10CodingKeys33_71B5BAFE2B2E17C59C210F4A3AC3F45BLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit13PolicyRequestV10CodingKeys33_FFF46EBE08DCEE88DD7CC14A8C5E5840LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit14PolicyResponseV10CodingKeys33_FFF46EBE08DCEE88DD7CC14A8C5E5840LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit16CustomReceiptURLV10CodingKeys33_3CB87402F7A92691D2ED29C5FC908528LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit16TransactionQueryV13UpdatesFilterV10CodingKeys33_54432E3D6FB5540BFDF6EC5CDB170582LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit16TransactionQueryV4KindO33DisqualifyingIntroOfferCodingKeys33_54432E3D6FB5540BFDF6EC5CDB170582LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit18InAppReviewRequestV10CodingKeys33_85FD04D789765D1E1EDCCC7B00350654LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit18TransactionRequestO6DeleteV10CodingKeys33_AC9D9F300B667D4A52B2702DACDB6CCCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit19AppTransactionQueryV10CodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit19AppTransactionQueryV4KindO10CodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit19AppTransactionQueryV4KindO13AllCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit19AppTransactionQueryV4KindO14SyncCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit19AppTransactionQueryV4KindO18BundleIDCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit19AppTransactionQueryV4KindO21AccountTypeCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit19AppTransactionQueryV4KindO29AccountTypeBundleIDCodingKeys33_E20F9241F6478C3913B77C9D644A3940LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit19InAppReviewResponseV10CodingKeys33_D077A3D4D78AADD1849BB180859159C1LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit21OctaneResourceRequestV10CodingKeys33_A819AAED11390AE96B916B63DAC01006LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit25DisplayMacReviewUIRequestV10CodingKeys017_6A88CACE9D96CA75N13AE85ECD7C27F7LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit25LegacyTransactionInternalV10CodingKeys33_7E6C348BCC05A1568AE8BE77D0211629LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit26OctaneCertificatesResponseV10CodingKeys33_CD16EFBFF8A1A1916139ACAFB758FA16LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit26SubscriptionStatusInternalV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit29LegacyHostedAssetInfoInternalV10CodingKeys33_7E6C348BCC05A1568AE8BE77D0211629LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit32LegacyUnfinishedTransactionsTaskV10CodingKeys33_F945A1667EAEB3D99BB78D420271B04BLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit38LegacyRestoreCompletedTransactionsTaskV10CodingKeys33_71B5BAFE2B2E17C59C210F4A3AC3F45BLLO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 8StoreKit7ProductV16SubscriptionInfoV12PricingTermsV
++ _symbolic _____y_____GSgXw 8StoreKit20AsyncMultiplexStreamC AA18StorefrontInternalV
++ _symbolic _____y_____GSgXw 8StoreKit20AsyncMultiplexStreamC AA7ProductV16SubscriptionInfoV6StatusV
++ _symbolic _____y______G 8StoreKit15DecodingContextV0C5ErrorO AA11TransactionV14CommitmentInfoV10CodingKeys33_6BEDEBCF179F94C59836924B3AA07FABLLO
++ _symbolic _____y______G 8StoreKit15DecodingContextV0C5ErrorO AA14RenewalInfoJWSO3KeyO
++ _symbolic _____y______G 8StoreKit15DecodingContextV0C5ErrorO AA14TransactionJWSO3KeyO
++ _symbolic _____y______G 8StoreKit15DecodingContextV0C5ErrorO AA17AppTransactionJWSO3KeyO
++ _symbolic _____y______G 8StoreKit15DecodingContextV0C5ErrorO AA7ProductV16SubscriptionInfoV07RenewalH0V010CommitmentH0V10CodingKeys33_6BEDEBCF179F94C59836924B3AA07FABLLO
++ _symbolic _____y____________ptGSgXw 8StoreKit20AsyncMultiplexStreamC AA14PurchaseIntentV So14OS_os_activityP
++ _symbolic _____y____________ptGSgXw 8StoreKit20AsyncMultiplexStreamC AA31SubscriptionGroupStatusInternalV So14OS_os_activityP
++ _symbolic _____y_____y_____GGSgXw 8StoreKit20AsyncMultiplexStreamC AA18VerificationResultO AA11TransactionV
++ _symbolic _____yxGSgXw 8StoreKit20AsyncMultiplexStreamC
++ _symbolic _____yxGSgXwz_SS_______pt_lXX 8StoreKit20AsyncMultiplexStreamC So14OS_os_activityP
++ _symbolic _____yxGSgXwz_Say_____G_______pt_lXX 8StoreKit20AsyncMultiplexStreamC AA22PurchaseIntentInternalV So14OS_os_activityP
++ _symbolic _____yxGSgXwz_So9SKProductC_______pt_lXX 8StoreKit20AsyncMultiplexStreamC So14OS_os_activityP
++ _symbolic _____yxGSgXwz_____________pt_lXX 8StoreKit20AsyncMultiplexStreamC AA14PurchaseIntentV So14OS_os_activityP
++ _symbolic _____yxGSgXwz_____________pt_lXX 8StoreKit20AsyncMultiplexStreamC AA31SubscriptionGroupStatusInternalV So14OS_os_activityP
++ _symbolic _____yxGSgXwz_______lXX 8StoreKit20AsyncMultiplexStreamC AA18StorefrontInternalV
++ _symbolic _____yxGSgXwz_______lXX 8StoreKit20AsyncMultiplexStreamC AA7ProductV16SubscriptionInfoV6StatusV
++ _symbolic _____yxGSgXwz______y_____G_lXX 8StoreKit20AsyncMultiplexStreamC AA18VerificationResultO AA11TransactionV
++ _symbolic _____yxGSgXwz_x_lXX 8StoreKit20AsyncMultiplexStreamC
++ _type_layout_string 8StoreKit19InAppReviewResponseV
++ _type_layout_string 8StoreKit21OctaneResourceRequestV
++ _type_layout_string 8StoreKit26OctaneCertificatesResponseV
++ _type_layout_string 8StoreKit29LegacyHostedAssetInfoInternalV
++ _type_layout_string 8StoreKit7ProductV16SubscriptionInfoV07DecodedD6Offers33_E71EDFA0A31D35E0C4F419FD737679EFLLV
++ _type_layout_string 8StoreKit7ProductV16SubscriptionInfoV15BillingPlanTypeV
++ _type_layout_string So15SKPaymentOptiona
++ _type_layout_string So27NSDataBase64DecodingOptionsV
++ block_copy_helper.10
++ block_copy_helper.100
++ block_copy_helper.105
++ block_copy_helper.106
++ block_copy_helper.112
++ block_copy_helper.114
++ block_copy_helper.118
++ block_copy_helper.122
++ block_copy_helper.124
++ block_copy_helper.13
++ block_copy_helper.131
++ block_copy_helper.132
++ block_copy_helper.138
++ block_copy_helper.14
++ block_copy_helper.147
++ block_copy_helper.151
++ block_copy_helper.153
++ block_copy_helper.159
++ block_copy_helper.22
++ block_copy_helper.37
++ block_copy_helper.38
++ block_copy_helper.55
++ block_copy_helper.57
++ block_copy_helper.65
++ block_copy_helper.75
++ block_copy_helper.76
++ block_copy_helper.82
++ block_copy_helper.84
++ block_copy_helper.87
++ block_copy_helper.88
++ block_copy_helper.90
++ block_descriptor.102
++ block_descriptor.107
++ block_descriptor.108
++ block_descriptor.114
++ block_descriptor.116
++ block_descriptor.12
++ block_descriptor.120
++ block_descriptor.124
++ block_descriptor.126
++ block_descriptor.133
++ block_descriptor.134
++ block_descriptor.140
++ block_descriptor.149
++ block_descriptor.15
++ block_descriptor.153
++ block_descriptor.155
++ block_descriptor.16
++ block_descriptor.161
++ block_descriptor.24
++ block_descriptor.39
++ block_descriptor.40
++ block_descriptor.57
++ block_descriptor.59
++ block_descriptor.67
++ block_descriptor.77
++ block_descriptor.78
++ block_descriptor.84
++ block_descriptor.86
++ block_descriptor.89
++ block_descriptor.90
++ block_descriptor.92
++ block_destroy_helper.101
++ block_destroy_helper.106
++ block_destroy_helper.107
++ block_destroy_helper.11
++ block_destroy_helper.113
++ block_destroy_helper.115
++ block_destroy_helper.119
++ block_destroy_helper.123
++ block_destroy_helper.125
++ block_destroy_helper.132
++ block_destroy_helper.133
++ block_destroy_helper.139
++ block_destroy_helper.14
++ block_destroy_helper.148
++ block_destroy_helper.15
++ block_destroy_helper.152
++ block_destroy_helper.154
++ block_destroy_helper.160
++ block_destroy_helper.23
++ block_destroy_helper.38
++ block_destroy_helper.39
++ block_destroy_helper.56
++ block_destroy_helper.58
++ block_destroy_helper.66
++ block_destroy_helper.76
++ block_destroy_helper.77
++ block_destroy_helper.83
++ block_destroy_helper.85
++ block_destroy_helper.88
++ block_destroy_helper.89
++ block_destroy_helper.91
++ objectdestroy.17Tm
++ objectdestroy.21Tm
++ objectdestroy.22Tm
++ objectdestroy.25Tm
++ objectdestroy.27Tm
++ objectdestroy.46Tm
++ objectdestroy.7Tm
++ objectdestroy.92Tm
++ objectdestroy.96Tm
+- +[PolicyRequest supportsSecureCoding]
+- +[PolicyResponse supportsSecureCoding]
+- -[PolicyRequest encodeWithCoder:]
+- -[PolicyRequest initWithCoder:]
+- -[PolicyRequest init]
+- -[PolicyResponse .cxx_destruct]
+- -[PolicyResponse encodeWithCoder:]
+- -[PolicyResponse initWithCoder:]
+- -[PolicyResponse initWithTermsOfService:privacyPolicyText:privacyPolicyURL:]
+- -[PolicyResponse privacyPolicyText]
+- -[PolicyResponse privacyPolicyURL]
+- -[PolicyResponse termsOfService]
+- -[SKPaymentQueue _checkServerQueueForced:]
+- GCC_except_table29
+- GCC_except_table44
+- GCC_except_table61
+- GCC_except_table65
+- GCC_except_table73
+- GCC_except_table78
+- GCC_except_table81
+- GCC_except_table82
+- GCC_except_table83
+- GCC_except_table89
+- GCC_except_table91
+- OBJC_IVAR_$_PolicyResponse._privacyPolicyText
+- OBJC_IVAR_$_PolicyResponse._privacyPolicyURL
+- OBJC_IVAR_$_PolicyResponse._termsOfService
+- _OBJC_CLASS_$_PolicyRequest
+- _OBJC_CLASS_$_PolicyResponse
+- _OBJC_CLASS_$_SKSpecifierWithSubtitleCell
+- _OBJC_METACLASS_$_PolicyRequest
+- _OBJC_METACLASS_$_PolicyResponse
+- _OBJC_METACLASS_$_SKSpecifierWithSubtitleCell
+- __29-[SKPaymentQueue addPayment:]_block_invoke.19
+- __29-[SKPaymentQueue addPayment:]_block_invoke.19.cold.1
+- __36-[SKPaymentQueue finishTransaction:]_block_invoke.32
+- __42-[SKPaymentQueue _checkServerQueueForced:]_block_invoke.74
+- __42-[SKPaymentQueue _checkServerQueueForced:]_block_invoke_2.cold.1
+- __48-[SKPaymentQueue _updatedTransactions:restored:]_block_invoke.82
+- __59-[SKClientBroker _handleUnfinishedTransactionsNotification]_block_invoke.30
+- __59-[SKClientBroker _handleUnfinishedTransactionsNotification]_block_invoke.30.cold.1
+- __70-[SKPaymentQueue restoreCompletedTransactionsWithApplicationUsername:]_block_invoke.36
+- __70-[SKPaymentQueue restoreCompletedTransactionsWithApplicationUsername:]_block_invoke.36.cold.1
+- __70-[SKPaymentQueue restoreCompletedTransactionsWithApplicationUsername:]_block_invoke.37
+- __OBJC_$_CLASS_METHODS_PolicyRequest
+- __OBJC_$_CLASS_METHODS_PolicyResponse
+- __OBJC_$_CLASS_METHODS_SKStoreReviewController
+- __OBJC_$_CLASS_PROP_LIST_PolicyRequest
+- __OBJC_$_CLASS_PROP_LIST_PolicyResponse
+- __OBJC_$_INSTANCE_METHODS_PolicyRequest
+- __OBJC_$_INSTANCE_METHODS_PolicyResponse
+- __OBJC_$_INSTANCE_VARIABLES_PolicyResponse
+- __OBJC_$_PROP_LIST_PolicyResponse
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_AppTransactionReceiverProtocol
+- __OBJC_$_PROTOCOL_METHOD_TYPES_AppTransactionReceiverProtocol
+- __OBJC_$_PROTOCOL_REFS_AppTransactionReceiverProtocol
+- __OBJC_CLASS_PROTOCOLS_$_PolicyRequest
+- __OBJC_CLASS_PROTOCOLS_$_PolicyResponse
+- __OBJC_CLASS_RO_$_PolicyRequest
+- __OBJC_CLASS_RO_$_PolicyResponse
+- __OBJC_CLASS_RO_$_SKSpecifierWithSubtitleCell
+- __OBJC_LABEL_PROTOCOL_$_AppTransactionReceiverProtocol
+- __OBJC_METACLASS_RO_$_PolicyRequest
+- __OBJC_METACLASS_RO_$_PolicyResponse
+- __OBJC_METACLASS_RO_$_SKSpecifierWithSubtitleCell
+- __OBJC_PROTOCOL_$_AppTransactionReceiverProtocol
+- __OBJC_PROTOCOL_REFERENCE_$_AppTransactionReceiverProtocol
+- ___42-[SKPaymentQueue _checkServerQueueForced:]_block_invoke
+- ___42-[SKPaymentQueue _checkServerQueueForced:]_block_invoke_2
+- ___70-[SKPaymentQueue restoreCompletedTransactionsWithApplicationUsername:]_block_invoke_3
+- ___70-[SKPaymentQueue restoreCompletedTransactionsWithApplicationUsername:]_block_invoke_4
+- ___70-[SKPaymentQueue restoreCompletedTransactionsWithApplicationUsername:]_block_invoke_5
+- ___70-[SKPaymentQueue restoreCompletedTransactionsWithApplicationUsername:]_block_invoke_6
+- ___swift_coroFrameAllocStub
+- ___swift_memcpy208_8
+- _associated conformance 8StoreKit11TransactionV3KeyOSHAASQ
+- _associated conformance 8StoreKit11TransactionV3KeyOs06CodingD0AAs23CustomStringConvertible
+- _associated conformance 8StoreKit11TransactionV3KeyOs06CodingD0AAs28CustomDebugStringConvertible
+- _associated conformance 8StoreKit12ClientFilterO17AccountCodingKeys33_EDC877C68F03450BEA483AC308787E4CLLOs0F3KeyAAs23CustomStringConvertible
+- _associated conformance 8StoreKit12ClientFilterO17AccountCodingKeys33_EDC877C68F03450BEA483AC308787E4CLLOs0F3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 8StoreKit14AppTransactionV3KeyOSHAASQ
+- _associated conformance 8StoreKit14ProductRequestV0D4KindO35LegacyFetchSoftwareAddOnsCodingKeys33_7972D4E53618B15FAEB62D0E0A51C150LLOs0K3KeyAAs23CustomStringConvertible
+- _associated conformance 8StoreKit14ProductRequestV0D4KindO35LegacyFetchSoftwareAddOnsCodingKeys33_7972D4E53618B15FAEB62D0E0A51C150LLOs0K3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 8StoreKit26SubscriptionStatusInternalV10CodingKeys33_3796FA57743D259D934A45F88250C690LLOSHAASQ
+- _associated conformance 8StoreKit26SubscriptionStatusInternalV10CodingKeys33_3796FA57743D259D934A45F88250C690LLOs0F3KeyAAs23CustomStringConvertible
+- _associated conformance 8StoreKit26SubscriptionStatusInternalV10CodingKeys33_3796FA57743D259D934A45F88250C690LLOs0F3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 8StoreKit7ProductV16SubscriptionInfoV07RenewalE0V3KeyOSHAASQ
+- _malloc
+- _objc_claimAutoreleasedReturnValue
+- _objc_msgSend$_checkServerQueueForced:
+- _objc_msgSend$inAppService
+- _objc_msgSend$initWithTermsOfService:privacyPolicyText:privacyPolicyURL:
+- _objc_msgSend$privacyPolicyText
+- _objc_msgSend$privacyPolicyURL
+- _objc_msgSend$requestProductReview
+- _objc_msgSend$serviceProxy
+- _objc_msgSend$termsOfService
+- _objc_retainAutoreleaseReturnValue
+- _objc_retain_x3
+- _objc_retain_x9
+- _symbolic ScCy___________pG 8StoreKit6PolicyV s5ErrorP
+- _symbolic SccySay_____GSg_____G So17SecCertificateRefa s5NeverO
+- _symbolic SccySb_____G s5NeverO
+- _symbolic Si6offset______7elementtSg 8StoreKit0A14ProductManagerC18CollectionObserverC7StorageO
+- _symbolic _____ 8StoreKit11TransactionV3KeyO
+- _symbolic _____ 8StoreKit12ClientFilterO17AccountCodingKeys33_EDC877C68F03450BEA483AC308787E4CLLO
+- _symbolic _____ 8StoreKit14AppTransactionV3KeyO
+- _symbolic _____ 8StoreKit14ProductRequestV0D4KindO35LegacyFetchSoftwareAddOnsCodingKeys33_7972D4E53618B15FAEB62D0E0A51C150LLO
+- _symbolic _____ 8StoreKit26SubscriptionStatusInternalV10CodingKeys33_3796FA57743D259D934A45F88250C690LLO
+- _symbolic _____ 8StoreKit7ProductV16SubscriptionInfoV07RenewalE0V3KeyO
+- _symbolic _____ s5UInt8V
+- _symbolic _____Sg 8StoreKit05TrustA0C10CacheValue33_535D1FE2E2210F1001050D5B3F577DE4LLV
+- _symbolic _____Sg 8StoreKit22PurchaseIntentInternalV
+- _symbolic _____y_____G s11_SetStorageC 10Foundation4UUIDV
+- _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit12ClientFilterO17AccountCodingKeys33_EDC877C68F03450BEA483AC308787E4CLLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit14ProductRequestV0G4KindO35LegacyFetchSoftwareAddOnsCodingKeys33_7972D4E53618B15FAEB62D0E0A51C150LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 8StoreKit26SubscriptionStatusInternalV10CodingKeys33_3796FA57743D259D934A45F88250C690LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit12ClientFilterO17AccountCodingKeys33_EDC877C68F03450BEA483AC308787E4CLLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit14ProductRequestV0G4KindO35LegacyFetchSoftwareAddOnsCodingKeys33_7972D4E53618B15FAEB62D0E0A51C150LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 8StoreKit26SubscriptionStatusInternalV10CodingKeys33_3796FA57743D259D934A45F88250C690LLO
+- _symbolic _____y______G 8StoreKit15DecodingContextV0C5ErrorO AA11TransactionV3KeyO
+- _symbolic _____y______G 8StoreKit15DecodingContextV0C5ErrorO AA14AppTransactionV3KeyO
+- _symbolic _____y______G 8StoreKit15DecodingContextV0C5ErrorO AA7ProductV16SubscriptionInfoV07RenewalH0V3KeyO
+- _symbolic _____y__________ySS_______pt_GG s18_DictionaryStorageC 10Foundation4UUIDV ScS12ContinuationV So14OS_os_activityP
+- _symbolic _____y__________ySay_____G_______pt_GG s18_DictionaryStorageC 10Foundation4UUIDV ScS12ContinuationV 8StoreKit22PurchaseIntentInternalV So14OS_os_activityP
+- _symbolic _____y__________ySo9SKProductC_______pt_GG s18_DictionaryStorageC 10Foundation4UUIDV ScS12ContinuationV So14OS_os_activityP
+- _symbolic _____y__________y______GG s18_DictionaryStorageC 10Foundation4UUIDV ScS12ContinuationV 8StoreKit18StorefrontInternalV
+- _symbolic _____y__________y______GG s18_DictionaryStorageC 10Foundation4UUIDV ScS12ContinuationV 8StoreKit7ProductV16SubscriptionInfoV6StatusV
+- _symbolic _____y__________y____________pt_GG s18_DictionaryStorageC 10Foundation4UUIDV ScS12ContinuationV 8StoreKit14PurchaseIntentV So14OS_os_activityP
+- _symbolic _____y__________y____________pt_GG s18_DictionaryStorageC 10Foundation4UUIDV ScS12ContinuationV 8StoreKit31SubscriptionGroupStatusInternalV So14OS_os_activityP
+- _symbolic _____y__________y_____y_____G_GG s18_DictionaryStorageC 10Foundation4UUIDV ScS12ContinuationV 8StoreKit18VerificationResultO AH11TransactionV
+- _type_layout_string 8StoreKit7ProductV14PurchaseOptionV20WinbackOfferMetadataV
+- _type_layout_string 8StoreKit7ProductV16SubscriptionInfoV
+- _type_layout_string So20SKClientOverridesKeya
+- block_copy_helper.103
+- block_copy_helper.104
+- block_copy_helper.109
+- block_copy_helper.115
+- block_copy_helper.121
+- block_copy_helper.123
+- block_copy_helper.127
+- block_copy_helper.129
+- block_copy_helper.133
+- block_copy_helper.135
+- block_copy_helper.20
+- block_copy_helper.26
+- block_copy_helper.35
+- block_copy_helper.59
+- block_copy_helper.63
+- block_copy_helper.66
+- block_copy_helper.68
+- block_copy_helper.71
+- block_copy_helper.72
+- block_copy_helper.73
+- block_copy_helper.74
+- block_copy_helper.78
+- block_copy_helper.79
+- block_copy_helper.85
+- block_copy_helper.91
+- block_copy_helper.97
+- block_descriptor.105
+- block_descriptor.106
+- block_descriptor.111
+- block_descriptor.117
+- block_descriptor.123
+- block_descriptor.125
+- block_descriptor.129
+- block_descriptor.131
+- block_descriptor.135
+- block_descriptor.137
+- block_descriptor.22
+- block_descriptor.28
+- block_descriptor.37
+- block_descriptor.61
+- block_descriptor.65
+- block_descriptor.68
+- block_descriptor.70
+- block_descriptor.73
+- block_descriptor.74
+- block_descriptor.75
+- block_descriptor.76
+- block_descriptor.80
+- block_descriptor.81
+- block_descriptor.87
+- block_descriptor.93
+- block_descriptor.99
+- block_destroy_helper.104
+- block_destroy_helper.105
+- block_destroy_helper.110
+- block_destroy_helper.116
+- block_destroy_helper.122
+- block_destroy_helper.124
+- block_destroy_helper.128
+- block_destroy_helper.130
+- block_destroy_helper.134
+- block_destroy_helper.136
+- block_destroy_helper.21
+- block_destroy_helper.27
+- block_destroy_helper.36
+- block_destroy_helper.60
+- block_destroy_helper.64
+- block_destroy_helper.67
+- block_destroy_helper.69
+- block_destroy_helper.72
+- block_destroy_helper.73
+- block_destroy_helper.74
+- block_destroy_helper.75
+- block_destroy_helper.79
+- block_destroy_helper.80
+- block_destroy_helper.86
+- block_destroy_helper.92
+- block_destroy_helper.98
+- objectdestroy.12Tm
+- objectdestroy.18Tm
+- objectdestroy.24Tm
+- objectdestroy.89Tm
+
+```

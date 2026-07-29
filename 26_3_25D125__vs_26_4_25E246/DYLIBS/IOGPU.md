@@ -1,0 +1,152 @@
+## IOGPU
+
+> `/System/Library/PrivateFrameworks/IOGPU.framework/Versions/A/IOGPU`
+
+```diff
+
+-129.3.2.0.0
+-  __TEXT.__text: 0x2afc4
++130.13.0.0.0
++  __TEXT.__text: 0x2afec
+   __TEXT.__auth_stubs: 0xe10
+-  __TEXT.__objc_methlist: 0x516c
+-  __TEXT.__cstring: 0x62c3
++  __TEXT.__objc_methlist: 0x523c
++  __TEXT.__cstring: 0x62dd
+   __TEXT.__const: 0x518
+   __TEXT.__gcc_except_tab: 0x438
+   __TEXT.__oslogstring: 0x8ae
+-  __TEXT.__unwind_info: 0xd80
++  __TEXT.__unwind_info: 0xda8
+   __TEXT.__objc_classname: 0x64b
+-  __TEXT.__objc_methname: 0xc1fb
+-  __TEXT.__objc_methtype: 0x71e9
++  __TEXT.__objc_methname: 0xc266
++  __TEXT.__objc_methtype: 0x7216
+   __TEXT.__objc_stubs: 0x3440
+-  __DATA_CONST.__got: 0x438
++  __DATA_CONST.__got: 0x440
+   __DATA_CONST.__const: 0x3a0
+   __DATA_CONST.__objc_classlist: 0x178
+   __DATA_CONST.__objc_catlist: 0x10
+   __DATA_CONST.__objc_protolist: 0xa8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x2a68
++  __DATA_CONST.__objc_selrefs: 0x2a80
+   __DATA_CONST.__objc_protorefs: 0x8
+   __DATA_CONST.__objc_superrefs: 0x138
+   __AUTH_CONST.__auth_got: 0x720
+   __AUTH_CONST.__auth_ptr: 0x48
+-  __AUTH_CONST.__const: 0x8f0
++  __AUTH_CONST.__const: 0x8c0
+   __AUTH_CONST.__cfstring: 0x1400
+-  __AUTH_CONST.__objc_const: 0x82f8
++  __AUTH_CONST.__objc_const: 0x8348
+   __AUTH.__objc_data: 0x730
+-  __DATA.__objc_ivar: 0x3d0
++  __DATA.__objc_ivar: 0x3d4
+   __DATA.__data: 0x7f0
+   __DATA.__bss: 0x28
+   __DATA_DIRTY.__objc_data: 0x780
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: B31C05B3-00B0-39A5-AD31-A4749DC3F0C0
+-  Functions: 1515
+-  Symbols:   3132
++  UUID: B601D375-9282-3556-A8A9-E8942FEA0D19
++  Functions: 1551
++  Symbols:   3179
+   CStrings:  0
+ 
+Symbols:
++ -[IOGPUMetal4CommandBuffer setLabel:]
++ -[IOGPUMetal4CommandQueue setScheduledHandler:]
++ -[IOGPUMetalPooledResource emitResourceInfoTraceEvent]
++ -[IOGPUMetalTensor doesAliasAllResources:count:]
++ -[IOGPUMetalTensor doesAliasAnyResources:count:]
++ -[IOGPUMetalTensor doesAliasResource:]
++ -[IOGPUMetalTensor getBytes:strides:fromSliceOrigin:sliceDimensions:]
++ -[IOGPUMetalTensor isAliasable]
++ -[IOGPUMetalTensor isComplete]
++ -[IOGPUMetalTensor isPurgeable]
++ -[IOGPUMetalTensor isWriteComplete]
++ -[IOGPUMetalTensor makeAliasable]
++ -[IOGPUMetalTensor replaceSliceOrigin:sliceDimensions:withBytes:strides:]
++ -[IOGPUMetalTensor setPurgeableState:]
++ -[IOGPUMetalTensor waitUntilComplete]
++ GCC_except_table36
++ GCC_except_table38
++ GCC_except_table47
++ OBJC_IVAR_$_IOGPUMetal4CommandQueue._scheduledHandler
++ OBJC_IVAR_$__MTL4CommandBuffer._labelTraceID
++ _OUTLINED_FUNCTION_2
++ _OUTLINED_FUNCTION_3
++ _OUTLINED_FUNCTION_4
++ _OUTLINED_FUNCTION_5
++ __39-[IOGPUMetalDevice launchMappingThread]_block_invoke.1437
++ __45-[IOGPUMetal4CommandQueue signalEvent:value:]_block_invoke.16
++ __77-[IOGPUMetal4CommandQueue commitFillArgs:count:args:argsSize:commitFeedback:]_block_invoke.10
++ __OBJC_$_INSTANCE_METHODS_IOGPUMetalPooledResource
++ __ZNSt12length_errorC1B9nqe210106EPKc
++ __ZNSt3__113__tree_removeB9nqe210106IPNS_16__tree_node_baseIPvEEEEvT_S5_
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorI24IOGPUIODecompressionArgsEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorI45IOGPUIOCommandQueueCommandBufferCallbackBlockEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorIP8NSObjectEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS7_m
++ __ZNSt3__120__throw_length_errorB9nqe210106EPKc
++ __ZNSt3__127__tree_balance_after_insertB9nqe210106IPNS_16__tree_node_baseIPvEEEEvT_S5_
++ __ZNSt3__16__treeINS_12__value_typeIjsEENS_19__map_value_compareIjNS_4pairIKjsEENS_4lessIjEELb1EEEN26IOGPUMetalSuballocatorHeap9AllocatorIS6_EEE15__emplace_multiIJNS4_IjsEEEEENS_15__tree_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEDpOT_
++ __ZNSt3__16__treeINS_12__value_typeIjsEENS_19__map_value_compareIjNS_4pairIKjsEENS_4lessIjEELb1EEEN26IOGPUMetalSuballocatorHeap9AllocatorIS6_EEE16__insert_node_atEPNS_15__tree_end_nodeIPNS_16__tree_node_baseIPvEEEERSI_SI_
++ __ZNSt3__16__treeINS_12__value_typeIjsEENS_19__map_value_compareIjNS_4pairIKjsEENS_4lessIjEELb1EEEN26IOGPUMetalSuballocatorHeap9AllocatorIS6_EEE21__remove_node_pointerEPNS_11__tree_nodeIS2_PvEE
++ __ZNSt3__16__treeINS_12__value_typeIjsEENS_19__map_value_compareIjNS_4pairIKjsEENS_4lessIjEELb1EEEN26IOGPUMetalSuballocatorHeap9AllocatorIS6_EEE7destroyEPNS_11__tree_nodeIS2_PvEE
++ __ZNSt3__16vectorI24IOGPUIODecompressionArgsNS_9allocatorIS1_EEE11__vallocateB9nqe210106Em
++ __ZNSt3__16vectorI24IOGPUIODecompressionArgsNS_9allocatorIS1_EEE16__init_with_sizeB9nqe210106IPS1_S6_EEvT_T0_m
++ __ZNSt3__16vectorI24IOGPUIODecompressionArgsNS_9allocatorIS1_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorI45IOGPUIOCommandQueueCommandBufferCallbackBlockNS_9allocatorIS1_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorI45IOGPUIOCommandQueueCommandBufferCallbackBlockNS_9allocatorIS1_EEE9push_backB9nqe210106ERKS1_
++ __ZNSt3__16vectorIN26IOGPUMetalSuballocatorHeap6BufferENS1_9AllocatorIS2_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorIP8NSObjectNS_9allocatorIS2_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorIP8NSObjectNS_9allocatorIS2_EEE9push_backB9nqe210106ERKS2_
++ __ZNSt3__16vectorIsN26IOGPUMetalSuballocatorHeap9AllocatorIsEEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorIsN26IOGPUMetalSuballocatorHeap9AllocatorIsEEE9push_backB9nqe210106ERKs
++ __ZSt28__throw_bad_array_new_lengthB9nqe210106v
++ ___ZL13_waitForEventP23IOGPUMetal4CommandQueuePU18objcproto8MTLEvent11objc_objectyjPP7NSError_block_invoke.87
++ ___ZL20_updateResidencySetsP23IOGPUMetal4CommandQueue_block_invoke.97
++ ___ZL20_updateResidencySetsP23IOGPUMetal4CommandQueue_block_invoke.97.cold.1
++ _objc_msgSend$initWithRank:values:
+- -[IOGPUMetalCommandEncoder globalTraceObjectID]
+- GCC_except_table34
+- GCC_except_table37
+- GCC_except_table52
+- __39-[IOGPUMetalDevice launchMappingThread]_block_invoke.1431
+- __45-[IOGPUMetal4CommandQueue signalEvent:value:]_block_invoke.13
+- __ZNSt12length_errorC1B8ne200100EPKc
+- __ZNSt3__113__tree_removeB8ne200100IPNS_16__tree_node_baseIPvEEEEvT_S5_
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorI24IOGPUIODecompressionArgsEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorI45IOGPUIOCommandQueueCommandBufferCallbackBlockEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorIP8NSObjectEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS7_m
+- __ZNSt3__120__throw_length_errorB8ne200100EPKc
+- __ZNSt3__127__tree_balance_after_insertB8ne200100IPNS_16__tree_node_baseIPvEEEEvT_S5_
+- __ZNSt3__16__treeINS_12__value_typeIjsEENS_19__map_value_compareIjS2_NS_4lessIjEELb1EEEN26IOGPUMetalSuballocatorHeap9AllocatorIS2_EEE15__emplace_multiIJNS_4pairIjsEEEEENS_15__tree_iteratorIS2_PNS_11__tree_nodeIS2_PvEElEEDpOT_
+- __ZNSt3__16__treeINS_12__value_typeIjsEENS_19__map_value_compareIjS2_NS_4lessIjEELb1EEEN26IOGPUMetalSuballocatorHeap9AllocatorIS2_EEE16__insert_node_atEPNS_15__tree_end_nodeIPNS_16__tree_node_baseIPvEEEERSF_SF_
+- __ZNSt3__16__treeINS_12__value_typeIjsEENS_19__map_value_compareIjS2_NS_4lessIjEELb1EEEN26IOGPUMetalSuballocatorHeap9AllocatorIS2_EEE21__remove_node_pointerEPNS_11__tree_nodeIS2_PvEE
+- __ZNSt3__16__treeINS_12__value_typeIjsEENS_19__map_value_compareIjS2_NS_4lessIjEELb1EEEN26IOGPUMetalSuballocatorHeap9AllocatorIS2_EEE7destroyEPNS_11__tree_nodeIS2_PvEE
+- __ZNSt3__16vectorI24IOGPUIODecompressionArgsNS_9allocatorIS1_EEE11__vallocateB8ne200100Em
+- __ZNSt3__16vectorI24IOGPUIODecompressionArgsNS_9allocatorIS1_EEE16__init_with_sizeB8ne200100IPS1_S6_EEvT_T0_m
+- __ZNSt3__16vectorI24IOGPUIODecompressionArgsNS_9allocatorIS1_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorI45IOGPUIOCommandQueueCommandBufferCallbackBlockNS_9allocatorIS1_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorI45IOGPUIOCommandQueueCommandBufferCallbackBlockNS_9allocatorIS1_EEE9push_backB8ne200100ERKS1_
+- __ZNSt3__16vectorIN26IOGPUMetalSuballocatorHeap6BufferENS1_9AllocatorIS2_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorIP8NSObjectNS_9allocatorIS2_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorIP8NSObjectNS_9allocatorIS2_EEE9push_backB8ne200100ERKS2_
+- __ZNSt3__16vectorIsN26IOGPUMetalSuballocatorHeap9AllocatorIsEEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorIsN26IOGPUMetalSuballocatorHeap9AllocatorIsEEE9push_backB8ne200100ERKs
+- __ZSt28__throw_bad_array_new_lengthB8ne200100v
+- ___ZL13_waitForEventP23IOGPUMetal4CommandQueuePU18objcproto8MTLEvent11objc_objectyjPP7NSError_block_invoke.80
+- ___ZL20_updateResidencySetsP23IOGPUMetal4CommandQueue_block_invoke.90
+- ___ZL20_updateResidencySetsP23IOGPUMetal4CommandQueue_block_invoke.90.cold.1
+- ___block_descriptor_44_e8_32b_e5_v8?0l
+- _objc_msgSend$initWithRank:extents:
+
+```

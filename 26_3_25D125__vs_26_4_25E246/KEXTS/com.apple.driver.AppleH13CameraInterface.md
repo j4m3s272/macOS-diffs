@@ -1,0 +1,61 @@
+## com.apple.driver.AppleH13CameraInterface
+
+> `com.apple.driver.AppleH13CameraInterface`
+
+```diff
+
+ 10.300.0.0.0
+-  __TEXT.__const: 0xa04
++  __TEXT.__const: 0x914
+   __TEXT.__cstring: 0x7549
+   __TEXT.__os_log: 0xd504
+   __TEXT.__ustring: 0x40
+-  __TEXT_EXEC.__text: 0x5a9f4
++  __TEXT_EXEC.__text: 0x558e4
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0x188
+   __DATA.__common: 0x2b0
+
+   __DATA_CONST.__const: 0x10100
+   __DATA_CONST.__kalloc_type: 0xc80
+   __DATA_CONST.__kalloc_var: 0xd70
+-  UUID: D65E4FC0-82A5-3ABB-84E4-A896AB98A186
+-  Functions: 1112
+-  Symbols:   2795
++  UUID: 6C32268D-2A22-3B0D-93E6-EFD96FD45058
++  Functions: 1113
++  Symbols:   2796
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_0
++ __ZZN13OSValueObjectI17H13ISPCommandArgsE4freeEvE20kalloc_type_view_493
++ __ZZN13OSValueObjectI17H13ISPCommandArgsE4initEvE20kalloc_type_view_478
++ __ZZN13OSValueObjectI18ISPCoredumpSectionE4freeEvE20kalloc_type_view_493
++ __ZZN13OSValueObjectI18ISPCoredumpSectionE4initEvE20kalloc_type_view_478
++ __ZZN13OSValueObjectI19H13ISPClientContextE4freeEvE20kalloc_type_view_493
++ __ZZN13OSValueObjectI19H13ISPClientContextE4initEvE20kalloc_type_view_478
++ __ZZN13OSValueObjectI29H13CamInChannelDataFileParamsE4freeEvE20kalloc_type_view_493
++ __ZZN13OSValueObjectI29H13CamInChannelDataFileParamsE4initEvE20kalloc_type_view_478
++ __ZZN13OSValueObjectI29H13ISPOverrideNVMParamsStructE4freeEvE20kalloc_type_view_493
++ __ZZN13OSValueObjectI29H13ISPOverrideNVMParamsStructE4initEvE20kalloc_type_view_478
++ __ZZN13OSValueObjectI40AppleH13CamInFirmwareWorkProcessorParamsE4freeEvE20kalloc_type_view_493
++ __ZZN13OSValueObjectI40AppleH13CamInFirmwareWorkProcessorParamsE4initEvE20kalloc_type_view_478
++ __ZZN13OSValueObjectI44AppleH13CamInFirmwareWorkProcessorRPCRequestE4freeEvE20kalloc_type_view_493
++ __ZZN13OSValueObjectI44AppleH13CamInFirmwareWorkProcessorRPCRequestE4initEvE20kalloc_type_view_478
+- __ZZN13OSValueObjectI17H13ISPCommandArgsE4freeEvE20kalloc_type_view_485
+- __ZZN13OSValueObjectI17H13ISPCommandArgsE4initEvE20kalloc_type_view_470
+- __ZZN13OSValueObjectI18ISPCoredumpSectionE4freeEvE20kalloc_type_view_485
+- __ZZN13OSValueObjectI18ISPCoredumpSectionE4initEvE20kalloc_type_view_470
+- __ZZN13OSValueObjectI19H13ISPClientContextE4freeEvE20kalloc_type_view_485
+- __ZZN13OSValueObjectI19H13ISPClientContextE4initEvE20kalloc_type_view_470
+- __ZZN13OSValueObjectI29H13CamInChannelDataFileParamsE4freeEvE20kalloc_type_view_485
+- __ZZN13OSValueObjectI29H13CamInChannelDataFileParamsE4initEvE20kalloc_type_view_470
+- __ZZN13OSValueObjectI29H13ISPOverrideNVMParamsStructE4freeEvE20kalloc_type_view_485
+- __ZZN13OSValueObjectI29H13ISPOverrideNVMParamsStructE4initEvE20kalloc_type_view_470
+- __ZZN13OSValueObjectI40AppleH13CamInFirmwareWorkProcessorParamsE4freeEvE20kalloc_type_view_485
+- __ZZN13OSValueObjectI40AppleH13CamInFirmwareWorkProcessorParamsE4initEvE20kalloc_type_view_470
+- __ZZN13OSValueObjectI44AppleH13CamInFirmwareWorkProcessorRPCRequestE4freeEvE20kalloc_type_view_485
+- __ZZN13OSValueObjectI44AppleH13CamInFirmwareWorkProcessorRPCRequestE4initEvE20kalloc_type_view_470
+
+```

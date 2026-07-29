@@ -1,0 +1,78 @@
+## com.apple.driver.corecapture
+
+> `com.apple.driver.corecapture`
+
+```diff
+
+-1307.6.0.0.0
+-  __TEXT.__os_log: 0x430c
+-  __TEXT.__const: 0x130
+-  __TEXT.__cstring: 0x20ad
+-  __TEXT_EXEC.__text: 0x2978c
++1315.13.0.0.0
++  __TEXT.__os_log: 0x439f
++  __TEXT.__const: 0x110
++  __TEXT.__cstring: 0x206b
++  __TEXT_EXEC.__text: 0x272c0
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0xc5
+   __DATA.__common: 0x308
+
+   __DATA_CONST.__const: 0xb150
+   __DATA_CONST.__kalloc_type: 0x10c0
+   __DATA_CONST.__kalloc_var: 0xa0
+-  UUID: DF39B1B5-6A30-35B9-ABE0-DFADFF602BF5
+-  Functions: 876
+-  Symbols:   1996
++  UUID: 8C8314D9-2650-343F-BF0B-BDD5E365ACCA
++  Functions: 877
++  Symbols:   2000
+   CStrings:  0
+ 
+Symbols:
++ _GLOBAL__D_a.2612
++ _GLOBAL__D_a.2959
++ _GLOBAL__D_a.3279
++ _ZL24kCoreCaptureStreamReport.4653
++ __ZNK13CCFaultReport20allowClientCallbacksEv
++ __ZZN10CCDataPipe4freeEvE20kalloc_type_view_749
++ __ZZN13CCFaultReport13freeResourcesEvE20kalloc_type_view_210
++ __ZZN13CCFaultReport17initWithFaultInfoEiPKcPvjS1_S1_jE11_os_log_fmt
++ __ZZN13CCFaultReport17initWithFaultInfoEiPKcPvjS1_S1_jE11_os_log_fmt_0
++ __ZZN13CCFaultReport4freeEvE20kalloc_type_view_188
++ __ZZN13CCFaultReport7addFileEP8OSStringP8OSObjectE20kalloc_type_view_521
++ __ZZN13CCFaultReport7addFileEP8OSStringP8OSObjectE20kalloc_type_view_551
++ __ZZN15CCFaultReporter17registerCallbacksEPNS_19register_callback_tEjP8OSObjectPKcE20kalloc_type_view_536
++ __ZZN15CCFaultReporter19unregisterCallbacksEP8OSObjectE20kalloc_type_view_684
++ __ZZN15CCFaultReporter22initWithStreamWorkloopEP12CCDataStreamP10IOWorkLoopE20kalloc_type_view_195
++ __ZZN15CCFaultReporter25SpinDeferredCommonCaptureEvE11_os_log_fmt_5
++ __ZZN15CCFaultReporter4freeEvE20kalloc_type_view_457
++ __ZZN20CCDataPipeUserClient4freeEvE21kalloc_type_view_1210
++ __ZZN9CCLogPipe13freeResourcesEvE20kalloc_type_view_517
++ __ZZN9CCLogPipe18freeScratchBuffersEvE21kalloc_type_view_1524
++ __ZZN9CCLogPipe18initScratchBuffersEmmE21kalloc_type_view_1489
++ __ZZN9CCLogPipe25initWithOwnerNameCapacityEP9IOServicePKcS3_PK13CCPipeOptionsE20kalloc_type_view_200
++ __ZZN9CCLogPipe25initWithOwnerNameCapacityEP9IOServicePKcS3_PK13CCPipeOptionsE20kalloc_type_view_240
++ __ZZN9CCLogPipe4freeEvE20kalloc_type_view_493
+- _GLOBAL__D_a.2613
+- _GLOBAL__D_a.2960
+- _GLOBAL__D_a.3280
+- _ZL24kCoreCaptureStreamReport.4654
+- __ZZN10CCDataPipe4freeEvE20kalloc_type_view_721
+- __ZZN13CCFaultReport13freeResourcesEvE20kalloc_type_view_205
+- __ZZN13CCFaultReport4freeEvE20kalloc_type_view_183
+- __ZZN13CCFaultReport7addFileEP8OSStringP8OSObjectE20kalloc_type_view_511
+- __ZZN13CCFaultReport7addFileEP8OSStringP8OSObjectE20kalloc_type_view_541
+- __ZZN15CCFaultReporter17registerCallbacksEPNS_19register_callback_tEjP8OSObjectPKcE20kalloc_type_view_549
+- __ZZN15CCFaultReporter19unregisterCallbacksEP8OSObjectE20kalloc_type_view_697
+- __ZZN15CCFaultReporter22initWithStreamWorkloopEP12CCDataStreamP10IOWorkLoopE20kalloc_type_view_196
+- __ZZN15CCFaultReporter4freeEvE20kalloc_type_view_470
+- __ZZN20CCDataPipeUserClient4freeEvE21kalloc_type_view_1209
+- __ZZN9CCLogPipe13freeResourcesEvE20kalloc_type_view_412
+- __ZZN9CCLogPipe18freeScratchBuffersEvE21kalloc_type_view_1405
+- __ZZN9CCLogPipe18initScratchBuffersEmmE21kalloc_type_view_1370
+- __ZZN9CCLogPipe25initWithOwnerNameCapacityEP9IOServicePKcS3_PK13CCPipeOptionsE20kalloc_type_view_199
+- __ZZN9CCLogPipe25initWithOwnerNameCapacityEP9IOServicePKcS3_PK13CCPipeOptionsE20kalloc_type_view_239
+- __ZZN9CCLogPipe4freeEvE20kalloc_type_view_388
+
+```

@@ -7,6 +7,7 @@ A comprehensive collection of binary differences between consecutive macOS Unive
 - [26.0 → 26.1 Comparison](26_0_25A354__vs_26_1_25B78/README.md) (25A354 → 25B78)
 - [26.1 → 26.2 Comparison](26_1_25B78__vs_26_2_25C56/README.md) (25B78 → 25C56)
 - [26.2 → 26.3 Comparison](26_2_25C56__vs_26_3_25D125/README.md) (25C56 → 25D125)
+- [26.3 → 26.4 Comparison](26_3_25D125__vs_26_4_25E246/README.md) (25D125 → 25E246)
 
 ## Overview
 
@@ -37,34 +38,19 @@ This repository contains detailed analysis and documentation of the differences 
 └── README.md
 ```
 
-### Easy Access
-
-| Version               | Build           | Link                                |
-| --------------------- | --------------- | ----------------------------------- |
-| 26.0 → 26.1          | 25A354 → 25B78 | [📁 View](26_0_25A354__vs_26_1_25B78/) |
-| 26.1 → 26.2          | 25B78 → 25C56  | [📁 View](26_1_25B78__vs_26_2_25C56/)  |
-| 26.2 → 26.3          | 25C56 → 25D125 | [📁 View](26_2_25C56__vs_26_3_25D125/) |
-| │   ├── README.md |                 |                                     |
-| │   ├── DYLIBS/   |                 |                                     |
-| │   ├── KEXTS/    |                 |                                     |
-| │   └── MACHOS/   |                 |                                     |
-| └── LICENSE        |                 |                                     |
-
-
 ## Versions Covered
 
 ### macOS 26.0 (Build 25A354) vs 26.1 (Build 25B78)
-Contains analysis of all changes between the initial release and the first major update
 - [View detailed comparison →](26_0_25A354__vs_26_1_25B78/README.md)
 
 ### macOS 26.1 (Build 25B78) vs 26.2 (Build 25C56)
-Documents updates and improvements in the second major release
 - [View detailed comparison →](26_1_25B78__vs_26_2_25C56/README.md)
 
 ### macOS 26.2 (Build 25C56) vs 26.3 (Build 25D125)
-Comparison of the latest available updates
-
 - [View detailed comparison →](26_2_25C56__vs_26_3_25D125/README.md)
+
+### macOS 26.3 (Build 25D125) vs 26.4 (Build 25E246)
+- [View detailed comparison →](26_3_25D125__vs_26_4_25E246/README.md)
 
 ## Content Details
 
@@ -126,5 +112,5 @@ This repository contains automatically generated diffs. For corrections or sugge
 
 ---
 
-**Last Updated:** February 2026  
+**Last Updated:** July 2026  
 **Data Source:** Universal Mac IPSW files

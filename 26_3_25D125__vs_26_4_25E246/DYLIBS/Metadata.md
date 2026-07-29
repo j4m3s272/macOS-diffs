@@ -1,0 +1,270 @@
+## Metadata
+
+> `/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Metadata`
+
+```diff
+
+-2400.22.400.0.0
+-  __TEXT.__text: 0x73ef0
+-  __TEXT.__auth_stubs: 0x2670
++2418.4.13.404.0
++  __TEXT.__text: 0x73dec
++  __TEXT.__auth_stubs: 0x26b0
+   __TEXT.__objc_methlist: 0x50c
+-  __TEXT.__const: 0x52c8
+-  __TEXT.__oslogstring: 0x18bc
+-  __TEXT.__cstring: 0x94ab
+-  __TEXT.__gcc_except_tab: 0x508
++  __TEXT.__const: 0x52b0
++  __TEXT.__cstring: 0x9636
++  __TEXT.__oslogstring: 0x19f2
++  __TEXT.__gcc_except_tab: 0x504
+   __TEXT.__dof_MetadataF: 0x8b8
+   __TEXT.__unwind_info: 0x1390
+-  __TEXT.__eh_frame: 0x50
+   __TEXT.__objc_classname: 0xae
+   __TEXT.__objc_methname: 0xbbb
+   __TEXT.__objc_methtype: 0x830
+   __TEXT.__objc_stubs: 0x620
+-  __DATA_CONST.__got: 0x1f0
+-  __DATA_CONST.__const: 0x3e30
++  __DATA_CONST.__got: 0x240
++  __DATA_CONST.__const: 0x3e98
+   __DATA_CONST.__objc_classlist: 0x58
+   __DATA_CONST.__objc_protolist: 0x8
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x200
+   __DATA_CONST.__objc_superrefs: 0x48
+-  __AUTH_CONST.__auth_got: 0x1348
++  __AUTH_CONST.__auth_got: 0x1368
+   __AUTH_CONST.__auth_ptr: 0xc0
+-  __AUTH_CONST.__const: 0x36e8
+-  __AUTH_CONST.__cfstring: 0x73c0
++  __AUTH_CONST.__const: 0x3778
++  __AUTH_CONST.__cfstring: 0x73e0
+   __AUTH_CONST.__objc_const: 0x17b0
+   __AUTH.__objc_data: 0x280
+   __AUTH.__data: 0xd8
+   __DATA.__objc_ivar: 0x220
+   __DATA.__data: 0x13b0
+-  __DATA.__bss: 0xc88
++  __DATA.__bss: 0xc98
+   __DATA.__common: 0x300c8
+   __DATA_DIRTY.__objc_data: 0xf0
+   __DATA_DIRTY.__data: 0xcac0
+
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libicucore.A.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 701CFE6E-5F7E-3D64-BE13-8F44AD9F068A
+-  Functions: 2060
+-  Symbols:   4597
++  UUID: 9A860898-453E-36F4-9830-6D754A8C7CDC
++  Functions: 2106
++  Symbols:   4676
+   CStrings:  0
+ 
+Symbols:
++ GCC_except_table10
++ GCC_except_table4
++ _MDSetMeCard.cold.1
++ _MDSetMeCard.cold.2
++ _MDSetMeCard.cold.3
++ _MDSetMeCard.cold.4
++ _MDSetMeCard.cold.5
++ _OUTLINED_FUNCTION_10
++ _OUTLINED_FUNCTION_11
++ _OUTLINED_FUNCTION_5
++ _OUTLINED_FUNCTION_6
++ _OUTLINED_FUNCTION_7
++ _OUTLINED_FUNCTION_8
++ _OUTLINED_FUNCTION_9
++ _ZL16__message_assertPKcz.4
++ __MDPlistBytesCreateMutableWithOwner
++ __MDSetMeCard
++ __MDStoreOIDArrayCreateMutableCopyWithOwner
++ __MDStoreOIDArrayCreateMutableWithOwner
++ __ZNKSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIS7_NS5_IS7_EEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SA_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SF_SJ_SH_Lb1EEENS5_ISF_EEE4findIS7_EENS_21__hash_const_iteratorIPNS_11__hash_nodeISB_PvEEEERKT_
++ __ZNKSt3__121__murmur2_or_cityhashImLm64EEclB9nqn210106EPKvm
++ __ZNKSt3__18equal_toINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEclB9nqn210106ERKS6_S9_
++ __ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIS7_NS5_IS7_EEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SA_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SF_SJ_SH_Lb1EEENS5_ISF_EEE11__do_rehashILb1EEEvm
++ __ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIS7_NS5_IS7_EEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SA_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SF_SJ_SH_Lb1EEENS5_ISF_EEE25__emplace_unique_key_argsIS7_JRKSF_EEENSD_INS_15__hash_iteratorIPNS_11__hash_nodeISB_PvEEEEbEERKT_DpOT0_
++ __ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIS7_NS5_IS7_EEEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SA_EENS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SF_SJ_SH_Lb1EEENS5_ISF_EEE8__rehashILb1EEEvm
++ __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm
++ __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9__grow_byEmmmmmm
++ __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1B9nqn210106ILi0EEEPKc
++ __ZNSt3__119__allocate_at_leastB9nqn210106INS_9allocatorINS_12basic_stringIcNS_11char_traitsIcEENS1_IcEEEEEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERSA_m
++ __ZNSt3__121__murmur2_or_cityhashImLm64EE18__hash_len_0_to_16B9nqn210106EPKcm
++ __ZNSt3__121__murmur2_or_cityhashImLm64EE19__hash_len_17_to_32B9nqn210106EPKcm
++ __ZNSt3__121__murmur2_or_cityhashImLm64EE19__hash_len_33_to_64B9nqn210106EPKcm
++ __ZNSt3__130__uninitialized_allocator_copyB9nqn210106INS_9allocatorINS_12basic_stringIcNS_11char_traitsIcEENS1_IcEEEEEEPKS6_S9_PS6_EET2_RT_T0_T1_SB_
++ __ZNSt3__130__uninitialized_allocator_copyB9nqn210106INS_9allocatorINS_12basic_stringIcNS_11char_traitsIcEENS1_IcEEEEEEPS6_S8_S8_EET2_RT_T0_T1_S9_
++ __ZNSt3__14pairIKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIS6_NS4_IS6_EEEEEC2B9nqn210106ERKSB_
++ __ZNSt3__14pairIKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIS6_NS4_IS6_EEEEEC2B9nqn210106INS_25__check_pair_constructionIS7_SA_EELi0EEERS7_RKSA_
++ __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE11__vallocateB9nqn210106Em
++ __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE16__destroy_vectorclB9nqn210106Ev
++ __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE16__init_with_sizeB9nqn210106IPKS6_SB_EEvT_T0_m
++ __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE16__init_with_sizeB9nqn210106IPS6_SA_EEvT_T0_m
++ __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE5clearB9nqn210106Ev
++ __ZSt28__throw_bad_array_new_lengthB9nqn210106v
++ ___MDRegisterFileProviderPaths_block_invoke.237
++ ___MDSetMeCard_block_invoke.218
++ ___MDSetMeCard_block_invoke.222
++ ___MDSetMeCard_block_invoke.229
++ ___MDSetMeCard_block_invoke.229.cold.1
++ ___MDSetMeCard_block_invoke.229.cold.2
++ ___MDSetMeCard_block_invoke.229.cold.3
++ ____MDSetMeCard_block_invoke
++ ___block_descriptor_40_e8_32r_e89_^v16?0^{query_node=^{query_node}^{query_node}^{query_piece}(?=^v^^^v)^v*b16ib8b1b1b1Qf}8l
++ __block_descriptor_tmp.137
++ __block_descriptor_tmp.144
++ __block_descriptor_tmp.146
++ __block_descriptor_tmp.17
++ __block_descriptor_tmp.194
++ __block_descriptor_tmp.196
++ __block_descriptor_tmp.203
++ __block_descriptor_tmp.204
++ __block_descriptor_tmp.215
++ __block_descriptor_tmp.219
++ __block_descriptor_tmp.223
++ __block_descriptor_tmp.231
++ __block_descriptor_tmp.234
++ __block_descriptor_tmp.238
++ __block_descriptor_tmp.241
++ __block_descriptor_tmp.244
++ __block_descriptor_tmp.247
++ __block_descriptor_tmp.253
++ __block_descriptor_tmp.257
++ __block_descriptor_tmp.26
++ __block_descriptor_tmp.262
++ __block_descriptor_tmp.267
++ __block_descriptor_tmp.30
++ __block_descriptor_tmp.306
++ __block_descriptor_tmp.335
++ __block_descriptor_tmp.348
++ __block_descriptor_tmp.58
++ __block_descriptor_tmp.60
++ __block_descriptor_tmp.62
++ __block_descriptor_tmp.76
++ __block_literal_global.139
++ __block_literal_global.148
++ __block_literal_global.206
++ __block_literal_global.217
++ __block_literal_global.221
++ __block_literal_global.225
++ __block_literal_global.236
++ __block_literal_global.240
++ __block_literal_global.243
++ __block_literal_global.246
++ __block_literal_global.249
++ __block_literal_global.255
++ __block_literal_global.264
++ __block_literal_global.269
++ __block_literal_global.308
++ __block_literal_global.32
++ __block_literal_global.337
++ __block_literal_global.64
++ __db_sanitize_query_tree_block_invoke.59
++ __db_sanitize_query_tree_block_invoke.59.cold.1
++ __db_sanitize_query_tree_block_invoke.61
++ __get_proximities_block_invoke.195
++ __query_node_expand_block_invoke.145
++ __xpc_type_bool
++ __xpc_type_date
++ __xpc_type_double
++ __xpc_type_int64
++ __xpc_type_null
++ __xpc_type_shmem
++ __xpc_type_string
++ __xpc_type_uint64
++ __xpc_type_uuid
++ _kMDQueryOptionSPQUParses
++ _memchr
++ _pthread_rwlock_trywrlock
++ _queryZone
++ _query_zone_init
++ _sTotal
++ _utf8_encodelen
+- GCC_except_table11
+- GCC_except_table5
+- _ZL16__message_assertPKcz.5
+- __ZNKSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIS7_NS5_IS7_EEEEEENS_22__unordered_map_hasherIS7_SB_NS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SB_SG_SE_Lb1EEENS5_ISB_EEE4findIS7_EENS_21__hash_const_iteratorIPNS_11__hash_nodeISB_PvEEEERKT_
+- __ZNKSt3__121__murmur2_or_cityhashImLm64EEclB8nn200100EPKvm
+- __ZNKSt3__18equal_toINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEclB8nn200100ERKS6_S9_
+- __ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIS7_NS5_IS7_EEEEEENS_22__unordered_map_hasherIS7_SB_NS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SB_SG_SE_Lb1EEENS5_ISB_EEE11__do_rehashILb1EEEvm
+- __ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIS7_NS5_IS7_EEEEEENS_22__unordered_map_hasherIS7_SB_NS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SB_SG_SE_Lb1EEENS5_ISB_EEE25__emplace_unique_key_argsIS7_JRKNS_4pairIKS7_SA_EEEEENSN_INS_15__hash_iteratorIPNS_11__hash_nodeISB_PvEEEEbEERKT_DpOT0_
+- __ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIS7_NS5_IS7_EEEEEENS_22__unordered_map_hasherIS7_SB_NS_4hashIS7_EENS_8equal_toIS7_EELb1EEENS_21__unordered_map_equalIS7_SB_SG_SE_Lb1EEENS5_ISB_EEE8__rehashILb1EEEvm
+- __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc
+- __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1B8nn200100ILi0EEEPKc
+- __ZNSt3__119__allocate_at_leastB8nn200100INS_9allocatorINS_12basic_stringIcNS_11char_traitsIcEENS1_IcEEEEEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERSA_m
+- __ZNSt3__121__murmur2_or_cityhashImLm64EE18__hash_len_0_to_16B8nn200100EPKcm
+- __ZNSt3__121__murmur2_or_cityhashImLm64EE19__hash_len_17_to_32B8nn200100EPKcm
+- __ZNSt3__121__murmur2_or_cityhashImLm64EE19__hash_len_33_to_64B8nn200100EPKcm
+- __ZNSt3__130__uninitialized_allocator_copyB8nn200100INS_9allocatorINS_12basic_stringIcNS_11char_traitsIcEENS1_IcEEEEEEPKS6_S9_PS6_EET2_RT_T0_T1_SB_
+- __ZNSt3__130__uninitialized_allocator_copyB8nn200100INS_9allocatorINS_12basic_stringIcNS_11char_traitsIcEENS1_IcEEEEEEPS6_S8_S8_EET2_RT_T0_T1_S9_
+- __ZNSt3__14pairIKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIS6_NS4_IS6_EEEEEC2B8nn200100ERKSB_
+- __ZNSt3__14pairIKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorIS6_NS4_IS6_EEEEEC2B8nn200100ILb1ELi0EEERS7_RKSA_
+- __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE11__vallocateB8nn200100Em
+- __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE16__destroy_vectorclB8nn200100Ev
+- __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE16__init_with_sizeB8nn200100IPKS6_SB_EEvT_T0_m
+- __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE16__init_with_sizeB8nn200100IPS6_SA_EEvT_T0_m
+- __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE5clearB8nn200100Ev
+- __ZSt28__throw_bad_array_new_lengthB8nn200100v
+- ___MDQueryCompareQueryResultStoreAndOid
+- ___MDRegisterFileProviderPaths_block_invoke.220
+- ___block_descriptor_40_e8_32r_e87_^v16?0^{query_node=^{query_node}^{query_node}^{query_piece}(?=^v^^^v)^v*Sib8b1b1b1Qf}8l
+- __block_descriptor_tmp.134
+- __block_descriptor_tmp.14
+- __block_descriptor_tmp.141
+- __block_descriptor_tmp.143
+- __block_descriptor_tmp.191
+- __block_descriptor_tmp.193
+- __block_descriptor_tmp.197
+- __block_descriptor_tmp.217
+- __block_descriptor_tmp.221
+- __block_descriptor_tmp.224
+- __block_descriptor_tmp.227
+- __block_descriptor_tmp.230
+- __block_descriptor_tmp.233
+- __block_descriptor_tmp.236
+- __block_descriptor_tmp.245
+- __block_descriptor_tmp.254
+- __block_descriptor_tmp.289
+- __block_descriptor_tmp.301
+- __block_descriptor_tmp.314
+- __block_descriptor_tmp.42
+- __block_descriptor_tmp.43
+- __block_descriptor_tmp.55
+- __block_descriptor_tmp.59
+- __block_descriptor_tmp.73
+- __block_descriptor_tmp.8
+- __block_literal_global.136
+- __block_literal_global.145
+- __block_literal_global.219
+- __block_literal_global.223
+- __block_literal_global.226
+- __block_literal_global.229
+- __block_literal_global.235
+- __block_literal_global.238
+- __block_literal_global.247
+- __block_literal_global.303
+- __block_literal_global.61
+- __db_sanitize_query_tree_block_invoke.56
+- __db_sanitize_query_tree_block_invoke.56.cold.1
+- __db_sanitize_query_tree_block_invoke.58
+- __get_proximities_block_invoke.192
+- __os_log_fault_impl
+- __query_node_expand_block_invoke.142
+- _guarded_write_np
+- _log_fault_for_malloc_failure.cold.1
+- _lseek
+- _malloc_zone_free
+- _msync
+- _open_dprotected_np
+- _vm_page_mask
+
+```

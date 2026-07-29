@@ -1,0 +1,300 @@
+## libLaunchServicesSupport.dylib
+
+> `/usr/lib/libLaunchServicesSupport.dylib`
+
+```diff
+
+-1444.3.6.0.0
+-  __TEXT.__text: 0x1510c
+-  __TEXT.__auth_stubs: 0xb20
+-  __TEXT.__objc_stubs: 0xb60
++1444.4.19.0.0
++  __TEXT.__text: 0x112a8
++  __TEXT.__auth_stubs: 0xaa0
++  __TEXT.__objc_stubs: 0xa60
+   __TEXT.__objc_methlist: 0x30c
+-  __TEXT.__const: 0x108
+-  __TEXT.__cstring: 0xa32
+-  __TEXT.__oslogstring: 0x23bb
+-  __TEXT.__gcc_except_tab: 0x1cc0
+-  __TEXT.__objc_methname: 0x901
++  __TEXT.__const: 0xf0
++  __TEXT.__cstring: 0x751
++  __TEXT.__gcc_except_tab: 0x1404
++  __TEXT.__objc_methname: 0x88c
++  __TEXT.__oslogstring: 0x148a
+   __TEXT.__objc_classname: 0x46
+   __TEXT.__objc_methtype: 0x15d
+-  __TEXT.__unwind_info: 0x5e8
+-  __DATA_CONST.__auth_got: 0x5a0
+-  __DATA_CONST.__got: 0x1b8
++  __TEXT.__unwind_info: 0x5b0
++  __DATA_CONST.__auth_got: 0x560
++  __DATA_CONST.__got: 0x190
+   __DATA_CONST.__auth_ptr: 0x8
+-  __DATA_CONST.__const: 0xc38
+-  __DATA_CONST.__cfstring: 0x9c0
++  __DATA_CONST.__const: 0x9f8
++  __DATA_CONST.__cfstring: 0x5a0
+   __DATA_CONST.__objc_classlist: 0x10
+   __DATA_CONST.__objc_protolist: 0x10
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x3b8
++  __DATA_CONST.__objc_selrefs: 0x3a8
+   __DATA.__objc_const: 0x338
+   __DATA.__objc_classrefs: 0x90
+   __DATA.__objc_superrefs: 0x8
+   __DATA.__objc_ivar: 0x8
+   __DATA.__objc_data: 0xa0
+-  __DATA.__data: 0xc0
+-  __DATA.__bss: 0x1e0
++  __DATA.__data: 0xd8
++  __DATA.__bss: 0x1c0
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+   - /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libquit.dylib
+-  UUID: B5AC7B74-1BF5-3E2E-B63C-BD7D7FD9FA93
+-  Functions: 306
+-  Symbols:   936
++  UUID: 0C03EFD1-B3CC-393B-A0AD-DBDE3A7F8731
++  Functions: 283
++  Symbols:   861
+   CStrings:  0
+ 
+Symbols:
++ -[LSExitedApplication doesApplicationStillHaveRunningCoalitionProcesses]
++ -[LSExitedApplication doesApplicationStillHaveRunningLaunchdJobs]
++ -[LSExitedApplication unloadLaunchdJobs].cold.1
++ GCC_except_table101
++ GCC_except_table111
++ GCC_except_table115
++ GCC_except_table117
++ GCC_except_table118
++ GCC_except_table119
++ GCC_except_table36
++ GCC_except_table52
++ GCC_except_table55
++ GCC_except_table65
++ GCC_except_table69
++ GCC_except_table70
++ GCC_except_table71
++ GCC_except_table72
++ GCC_except_table73
++ GCC_except_table75
++ GCC_except_table85
++ GCC_except_table92
++ GCC_except_table97
++ GCC_except_table98
++ _CFSetAddValue
++ _GetMacOSStatusErrorString
++ __37-[BTMManagerSupport forceQuitAppURL:]_block_invoke.104
++ __Z14CFSetAppendSetP7__CFSetPKS_
++ __Z20CFArrayCreateWithSetPK7__CFSet
++ __Z20CFSetCreateMergedSetPK7__CFSetS1_
++ __ZL25forciblyRemoveApplicationPK7__LSASN
++ __ZL34applicationCopyRelatedCoalitionIDsPK7__LSASN
++ __ZL50applicationCopyChildAndRelatedApplicationASNsArrayPK7__LSASN
++ __ZL62applicationStillHasRunningCoalitionOrRelatedCoalitionProcessesPK7__LSASN
++ __ZNKRSt3__119basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEE3strB9nqn210106Ev
++ __ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE4viewB9nqn210106Ev
++ __ZNSt3__111__sift_downB9nqn210106INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_EEvT1_OT0_NS_15iterator_traitsISA_E15difference_typeESA_
++ __ZNSt3__111__sort_implB9nqn210106INS_17_ClassicAlgPolicyENS_11__wrap_iterIPPKvEEU13block_pointerFbRKS4_S8_EEEvT0_SB_RT1_
++ __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE15__init_buf_ptrsB9nqn210106Ev
++ __ZNSt3__116__insertion_sortB9nqn210106INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_EEvT1_SA_T0_
++ __ZNSt3__116__pad_and_outputB9nqn210106IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_
++ __ZNSt3__117__floyd_sift_downB9nqn210106INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_EET1_SA_OT0_NS_15iterator_traitsISA_E15difference_typeE
++ __ZNSt3__119__partial_sort_implB9nqn210106INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_S9_EET1_SA_SA_T2_OT0_
++ __ZNSt3__119basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEC1B9nqn210106Ev
++ __ZNSt3__124__put_character_sequenceB9nqn210106IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m
++ __ZNSt3__126__insertion_sort_unguardedB9nqn210106INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_EEvT1_SA_T0_
++ __ZNSt3__127__insertion_sort_incompleteB9nqn210106INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_EEbT1_SA_T0_
++ __ZNSt3__131__partition_with_equals_on_leftB9nqn210106INS_17_ClassicAlgPolicyEPPKvRU13block_pointerFbRKS3_S6_EEET0_SA_SA_T1_
++ __ZNSt3__132__partition_with_equals_on_rightB9nqn210106INS_17_ClassicAlgPolicyEPPKvRU13block_pointerFbRKS3_S6_EEENS_4pairIT0_bEESB_SB_T1_
++ __ZNSt3__16vectorIPKvNS_9allocatorIS2_EEE11__vallocateB9nqn210106Em
++ __ZNSt3__16vectorIPKvNS_9allocatorIS2_EEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__16vectorIPKvNS_9allocatorIS2_EEE9push_backB9nqn210106ERKS2_
++ __ZNSt3__16vectorIcNS_9allocatorIcEEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__16vectorIhNS_9allocatorIhEEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__17__sort4B9nqn210106INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_Li0EEEvT1_SA_SA_SA_T0_
++ __ZNSt3__19__sift_upB9nqn210106INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_EEvT1_SA_OT0_NS_15iterator_traitsISA_E15difference_typeE
++ __ZNSt3__19allocatorIPKvE17allocate_at_leastB9nqn210106Em
++ __ZNSt3__1lsB9nqn210106INS_11char_traitsIcEEEERNS_13basic_ostreamIcT_EES6_RKNS_8__iom_t4IcEE
++ __ZSt28__throw_bad_array_new_lengthB9nqn210106v
++ ___LSForceQuitApplication_block_invoke.177
++ ___LSForceQuitApplication_block_invoke.180
++ ___LSForceQuitApplication_block_invoke.187
++ ___LSForceQuitApplication_block_invoke.190
++ ___ZL13appDictionaryPK7__LSASN_block_invoke.446
++ ____ZL62applicationStillHasRunningCoalitionOrRelatedCoalitionProcessesPK7__LSASN_block_invoke
++ ___block_descriptor_48_ea8_32r_e25_v32?0"NSNumber"8Q16^B24l
++ __block_literal_global.102
++ __block_literal_global.167
++ __block_literal_global.385
++ __block_literal_global.388
++ __block_literal_global.391
++ __block_literal_global.397
++ __block_literal_global.453
++ __kLSApplicationAllRelatedApplicationASNsArrayKey
++ __kLSForceQuitApplicationDoNotInformLibQuitKey
++ __kLSForceQuitApplicationPresentFirstForceQuitDialogKey
++ __kLSForceQuitApplicationSynchronousOperationKey
+- -[LSExitedApplication doesApplicationStillHaveChildrenOrRelatedApplicationsThatWeConsiderLingering]
+- -[LSExitedApplication doesApplicationStillHaveLingeringSubordinateProcesses]
+- GCC_except_table106
+- GCC_except_table114
+- GCC_except_table120
+- GCC_except_table121
+- GCC_except_table122
+- GCC_except_table123
+- GCC_except_table124
+- GCC_except_table125
+- GCC_except_table126
+- GCC_except_table128
+- GCC_except_table129
+- GCC_except_table130
+- GCC_except_table131
+- GCC_except_table134
+- GCC_except_table135
+- GCC_except_table136
+- GCC_except_table138
+- GCC_except_table139
+- GCC_except_table140
+- GCC_except_table141
+- GCC_except_table142
+- GCC_except_table35
+- GCC_except_table41
+- GCC_except_table42
+- GCC_except_table50
+- GCC_except_table51
+- GCC_except_table58
+- GCC_except_table59
+- GCC_except_table60
+- GCC_except_table74
+- GCC_except_table78
+- GCC_except_table81
+- GCC_except_table86
+- GCC_except_table87
+- GCC_except_table90
+- GCC_except_table94
+- _AnalyticsSendEvent
+- _AnalyticsSendEventLazy
+- __37-[BTMManagerSupport forceQuitAppURL:]_block_invoke.100
+- __LSModifyNotification
+- __LSScheduleNotificationOnQueueWithBlock
+- __Z28CFDictionaryGetValueAsNumberPK14__CFDictionaryPKv
+- __Z28CFDictionaryGetValueAsStringPK14__CFDictionaryPKv
+- __ZL10unloadJobsP7NSArrayIP12OSLaunchdJobEPU15__autoreleasingP7NSError
+- __ZL16haveEntitlements13audit_token_tiPPKcPU15__autoreleasingP7NSError
+- __ZL18processNameMatchesiPKc
+- __ZL19haveYESEntitlements13audit_token_tiPPKcPU15__autoreleasingP7NSError
+- __ZL36applicationSupportsSuddenTerminationPK7__LSASN
+- __ZL39applicationSupportsAutomaticTerminationPK7__LSASN
+- __ZL40copyAllChildrenApplicationsOfApplicationPK7__LSASNU13block_pointerFbS1_E
+- __ZL42applicationCopyRelatedApplicationASNsArrayPK7__LSASN
+- __ZL44scheduleCheckApplicationForExitedApplicationP19LSExitedApplicationdd
+- __ZL47scheduleCheckForProcessesThatWeKillFor162195011PK7__LSASNd
+- __ZL54generateQuitReallyTelemetryInformationAboutApplicationPK7__LSASN
+- __ZNKRSt3__119basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEE3strB8nn200100Ev
+- __ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE4viewB8nn200100Ev
+- __ZNSt3__111__sift_downB8nn200100INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_EEvT1_OT0_NS_15iterator_traitsISA_E15difference_typeESA_
+- __ZNSt3__111__sort_implB8nn200100INS_17_ClassicAlgPolicyENS_11__wrap_iterIPPKvEEU13block_pointerFbRKS4_S8_EEEvT0_SB_RT1_
+- __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE15__init_buf_ptrsB8nn200100Ev
+- __ZNSt3__116__insertion_sortB8nn200100INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_EEvT1_SA_T0_
+- __ZNSt3__116__pad_and_outputB8nn200100IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_
+- __ZNSt3__117__floyd_sift_downB8nn200100INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_EET1_SA_OT0_NS_15iterator_traitsISA_E15difference_typeE
+- __ZNSt3__119__partial_sort_implB8nn200100INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_S9_EET1_SA_SA_T2_OT0_
+- __ZNSt3__119basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEC1B8nn200100Ev
+- __ZNSt3__124__put_character_sequenceB8nn200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m
+- __ZNSt3__126__insertion_sort_unguardedB8nn200100INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_EEvT1_SA_T0_
+- __ZNSt3__127__insertion_sort_incompleteB8nn200100INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_EEbT1_SA_T0_
+- __ZNSt3__131__partition_with_equals_on_leftB8nn200100INS_17_ClassicAlgPolicyEPPKvRU13block_pointerFbRKS3_S6_EEET0_SA_SA_T1_
+- __ZNSt3__132__partition_with_equals_on_rightB8nn200100INS_17_ClassicAlgPolicyEPPKvRU13block_pointerFbRKS3_S6_EEENS_4pairIT0_bEESB_SB_T1_
+- __ZNSt3__16vectorIPKvNS_9allocatorIS2_EEE11__vallocateB8nn200100Em
+- __ZNSt3__16vectorIPKvNS_9allocatorIS2_EEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__16vectorIPKvNS_9allocatorIS2_EEE9push_backB8nn200100ERKS2_
+- __ZNSt3__16vectorIcNS_9allocatorIcEEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__16vectorIhNS_9allocatorIhEEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__17__sort4B8nn200100INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_Li0EEEvT1_SA_SA_SA_T0_
+- __ZNSt3__19__sift_upB8nn200100INS_17_ClassicAlgPolicyERU13block_pointerFbRKPKvS5_EPS3_EEvT1_SA_OT0_NS_15iterator_traitsISA_E15difference_typeE
+- __ZNSt3__19allocatorIPKvE17allocate_at_leastB8nn200100Em
+- __ZNSt3__1lsB8nn200100INS_11char_traitsIcEEEERNS_13basic_ostreamIcT_EES6_RKNS_8__iom_t4IcEE
+- __ZSt28__throw_bad_array_new_lengthB8nn200100v
+- __ZZL15asnHasExemptionPK7__LSASNE23exemptBundleIdentifiers
+- __ZZL15asnHasExemptionPK7__LSASNE9onceToken
+- ___76-[LSExitedApplication doesApplicationStillHaveLingeringSubordinateProcesses]_block_invoke
+- ___99-[LSExitedApplication doesApplicationStillHaveChildrenOrRelatedApplicationsThatWeConsiderLingering]_block_invoke
+- ___LSForceQuitApplication_block_invoke.178
+- ___LSForceQuitApplication_block_invoke.181
+- ___LSForceQuitApplication_block_invoke.184
+- ___LSForceQuitApplication_block_invoke.185
+- ___LSForceQuitApplication_block_invoke.189
+- ___LSForceQuitApplication_block_invoke.192
+- ___ZL13appDictionaryPK7__LSASN_block_invoke.441
+- ___ZL27registerForApplicationExitsv_block_invoke.cold.1
+- ___ZL44scheduleCheckApplicationForExitedApplicationP19LSExitedApplicationdd_block_invoke.332
+- ___ZL47scheduleCheckForProcessesThatWeKillFor162195011PK7__LSASNd_block_invoke.324
+- ____ZL15asnHasExemptionPK7__LSASN_block_invoke
+- ____ZL27registerForApplicationExitsv_block_invoke
+- ____ZL40copyAllChildrenApplicationsOfApplicationPK7__LSASNU13block_pointerFbS1_E_block_invoke
+- ____ZL44scheduleCheckApplicationForExitedApplicationP19LSExitedApplicationdd_block_invoke
+- ____ZL47scheduleCheckForProcessesThatWeKillFor162195011PK7__LSASNd_block_invoke
+- ____ZL52applicationHasRunningSubprocessesWhichMatch162195011PK7__LSASN_block_invoke
+- ____ZL54generateQuitReallyTelemetryInformationAboutApplicationPK7__LSASN_block_invoke
+- ____ZL54generateQuitReallyTelemetryInformationAboutApplicationPK7__LSASN_block_invoke_2
+- ____ZL54generateQuitReallyTelemetryInformationAboutApplicationPK7__LSASN_block_invoke_3
+- ___block_descriptor_32_e35_v48?0i8d12^v20^{__LSASN=}28i36^v40l
+- ___block_descriptor_40_e21_B16?0^{__CFNumber=}8l
+- ___block_descriptor_40_e5_v8?0l
+- ___block_descriptor_40_ea8_32r_e21_B16?0^{__CFNumber=}8l
+- ___block_descriptor_40_ea8_32s_e19_"NSDictionary"8?0l
+- ___block_descriptor_40_ea8_32s_e21_B16?0^{__CFNumber=}8l
+- ___block_descriptor_48_ea8_32s40r_e18_B16?0^{__LSASN=}8l
+- ___block_descriptor_48_ea8_32s40r_e25_v32?0"NSNumber"8Q16^B24l
+- ___block_descriptor_48_ea8_32s40s_e20_v20?0B8"NSError"12l
+- ___block_descriptor_56_ea8_32s_e5_v8?0l
+- ___block_descriptor_60_ea8_32s_e18_B16?0^{__LSASN=}8l
+- ___enableQuitReally_block_invoke
+- __block_literal_global.15
+- __block_literal_global.162
+- __block_literal_global.251
+- __block_literal_global.253
+- __block_literal_global.361
+- __block_literal_global.380
+- __block_literal_global.383
+- __block_literal_global.386
+- __block_literal_global.392
+- __block_literal_global.449
+- __block_literal_global.69
+- __block_literal_global.98
+- __kLSApplicationCoalitionNonForegroundApplicationPIDsKey
+- __kLSApplicationRelatedApplicationASNsArrayKey
+- __kLSBundleIdentifierLowerCaseKey
+- __kLSExitStatusKey
+- __os_feature_enabled_impl
+- _dispatch_after
+- _enableQuitReally
+- _kCFBooleanFalse
+- _kCFBundleVersionKey
+- _objc_msgSend$checkTasksAllowedInBackgroundForAppURL:shouldRegister:allowed:
+- _objc_msgSend$createApplicationWithASNRef:info:
+- _objc_msgSend$doesApplicationStillHaveChildrenOrRelatedApplicationsThatWeConsiderLingering
+- _objc_msgSend$doesApplicationStillHaveLingeringSubordinateProcesses
+- _objc_msgSend$findApplicationWithASNRef:
+- _objc_msgSend$isForeground
+- _objc_msgSend$removeApplication:
+- _objc_msgSend$setWithObjects:
+- _objc_retainAutoreleaseReturnValue
+- _proc_pidpath
+- _strcmp
+- _strrchr
+- enableQuitReally.cold.1
+- enableQuitReally.result
+- enableQuitReally.sOnce
+
+```

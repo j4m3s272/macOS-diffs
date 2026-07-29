@@ -1,0 +1,223 @@
+## PhotosUIEdit
+
+> `/System/Library/PrivateFrameworks/PhotosUIEdit.framework/Versions/A/PhotosUIEdit`
+
+```diff
+
+-831.0.104.0.0
+-  __TEXT.__text: 0x56f28
+-  __TEXT.__auth_stubs: 0x1bf0
+-  __TEXT.__objc_methlist: 0x2e04
++841.0.101.0.0
++  __TEXT.__text: 0x58378
++  __TEXT.__auth_stubs: 0x1bd0
++  __TEXT.__objc_methlist: 0x2e4c
+   __TEXT.__dlopen_cstrs: 0x43
+-  __TEXT.__const: 0x16f0
+-  __TEXT.__swift5_typeref: 0x7c56
++  __TEXT.__const: 0x1750
++  __TEXT.__swift5_typeref: 0x7d8a
+   __TEXT.__swift5_reflstr: 0x5bc
+   __TEXT.__swift5_assocty: 0x108
+   __TEXT.__constg_swiftt: 0x60c
+
+   __TEXT.__swift5_builtin: 0x78
+   __TEXT.__swift5_mpenum: 0x10
+   __TEXT.__swift5_capture: 0x200
+-  __TEXT.__cstring: 0x36d8
++  __TEXT.__cstring: 0x35bb
+   __TEXT.__swift5_proto: 0x58
+   __TEXT.__swift5_types: 0x60
+-  __TEXT.__oslogstring: 0x3e2b
++  __TEXT.__oslogstring: 0x3f38
+   __TEXT.__swift5_protos: 0x4
+   __TEXT.__swift_as_entry: 0x1c
+   __TEXT.__swift_as_ret: 0x1c
+-  __TEXT.__gcc_except_tab: 0x7c0
+-  __TEXT.__unwind_info: 0x1198
+-  __TEXT.__eh_frame: 0x388
+-  __TEXT.__objc_classname: 0x654
+-  __TEXT.__objc_methname: 0xb562
+-  __TEXT.__objc_methtype: 0x12fe
+-  __TEXT.__objc_stubs: 0x97e0
+-  __DATA_CONST.__got: 0xca8
++  __TEXT.__gcc_except_tab: 0x76c
++  __TEXT.__unwind_info: 0x1288
++  __TEXT.__eh_frame: 0x3b8
++  __TEXT.__objc_classname: 0x76f
++  __TEXT.__objc_methname: 0xb76b
++  __TEXT.__objc_methtype: 0x1315
++  __TEXT.__objc_stubs: 0x9900
++  __DATA_CONST.__got: 0xca0
+   __DATA_CONST.__const: 0x628
+   __DATA_CONST.__objc_classlist: 0x230
+   __DATA_CONST.__objc_catlist: 0x58
+   __DATA_CONST.__objc_protolist: 0x40
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x2b38
++  __DATA_CONST.__objc_selrefs: 0x2b68
+   __DATA_CONST.__objc_superrefs: 0x138
+   __DATA_CONST.__objc_arraydata: 0x70
+-  __AUTH_CONST.__auth_got: 0xe08
++  __AUTH_CONST.__auth_got: 0xdf8
+   __AUTH_CONST.__auth_ptr: 0x458
+   __AUTH_CONST.__const: 0x25e8
+-  __AUTH_CONST.__cfstring: 0x2e80
+-  __AUTH_CONST.__objc_const: 0x6300
++  __AUTH_CONST.__cfstring: 0x2f00
++  __AUTH_CONST.__objc_const: 0x6390
+   __AUTH_CONST.__objc_arrayobj: 0x30
+   __AUTH_CONST.__objc_dictobj: 0x50
+   __AUTH_CONST.__objc_intobj: 0x30
+   __AUTH.__objc_data: 0xc78
+   __AUTH.__data: 0x370
+-  __DATA.__objc_ivar: 0x3d0
+-  __DATA.__data: 0x1060
++  __DATA.__objc_ivar: 0x3dc
++  __DATA.__data: 0x1098
+   __DATA.__bss: 0x9d0
+   __DATA_DIRTY.__objc_data: 0x848
+   __DATA_DIRTY.__data: 0xe8
+
+   - /usr/lib/libtailspin.dylib
+   - /usr/lib/swift/libswiftAVFoundation.dylib
+   - /usr/lib/swift/libswiftAccelerate.dylib
+-  - /usr/lib/swift/libswiftCompression.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreAudio.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 586568AB-BA7F-3E1D-902C-1EB753C42DBC
+-  Functions: 1833
+-  Symbols:   4322
++  UUID: C1391449-6BAB-3A20-9CC1-A303D59107DC
++  Functions: 1860
++  Symbols:   4375
+   CStrings:  0
+ 
+Symbols:
++ -[PEEditSessionEventBuilder inpaintMaskCount]
++ -[PEEditSessionEventBuilder sessionExitPoint]
++ -[PEEditSessionEventBuilder setInpaintMaskCount:]
++ -[PEEditSessionEventBuilder setSessionExitPoint:]
++ -[PEEditSessionEventBuilder setTotalInpaintMaskPixels:]
++ -[PEEditSessionEventBuilder totalInpaintMaskPixels]
++ GCC_except_table1110
++ GCC_except_table1123
++ OBJC_IVAR_$_PEEditSessionEventBuilder._inpaintMaskCount
++ OBJC_IVAR_$_PEEditSessionEventBuilder._sessionExitPoint
++ OBJC_IVAR_$_PEEditSessionEventBuilder._totalInpaintMaskPixels
++ _OUTLINED_FUNCTION_63
++ _OUTLINED_FUNCTION_64
++ _OUTLINED_FUNCTION_65
++ _OUTLINED_FUNCTION_66
++ _OUTLINED_FUNCTION_67
++ _OUTLINED_FUNCTION_68
++ _OUTLINED_FUNCTION_69
++ _OUTLINED_FUNCTION_70
++ _OUTLINED_FUNCTION_71
++ _OUTLINED_FUNCTION_72
++ _OUTLINED_FUNCTION_73
++ _OUTLINED_FUNCTION_74
++ _OUTLINED_FUNCTION_75
++ _OUTLINED_FUNCTION_76
++ _OUTLINED_FUNCTION_77
++ _OUTLINED_FUNCTION_78
++ _OUTLINED_FUNCTION_79
++ _OUTLINED_FUNCTION_80
++ _OUTLINED_FUNCTION_81
++ _OUTLINED_FUNCTION_82
++ _OUTLINED_FUNCTION_83
++ _OUTLINED_FUNCTION_84
++ _OUTLINED_FUNCTION_85
++ _OUTLINED_FUNCTION_86
++ _OUTLINED_FUNCTION_87
++ _OUTLINED_FUNCTION_88
++ _PEAdjustmentStraightenMediaTypeErrorKey
++ __Block_byref_object_copy_.1674
++ __Block_byref_object_copy_.2333
++ __Block_byref_object_copy_.2514
++ __Block_byref_object_copy_.2632
++ __Block_byref_object_copy_.3132
++ __Block_byref_object_copy_.3199
++ __Block_byref_object_dispose_.1675
++ __Block_byref_object_dispose_.2334
++ __Block_byref_object_dispose_.2515
++ __Block_byref_object_dispose_.2633
++ __Block_byref_object_dispose_.3133
++ __Block_byref_object_dispose_.3200
++ ___swift_destroy_boxed_opaque_existential_1
++ __block_literal_global.1297
++ __block_literal_global.1626
++ __block_literal_global.1873
++ __block_literal_global.2535
++ __block_literal_global.2637
++ __block_literal_global.2965
++ __block_literal_global.3128
++ __block_literal_global.318
++ __block_literal_global.3201
++ __block_literal_global.434
++ __block_literal_global.529
++ __block_literal_global.651
++ __block_literal_global.738
++ _objc_msgSend$initWithDomain:code:userInfo:
++ _objc_msgSend$inpaintMaskCount
++ _objc_msgSend$loadAndRegisterInpaintModel:
++ _objc_msgSend$loadAndRegisterRefinementModel:
++ _objc_msgSend$pe_bundle
++ _objc_msgSend$sessionExitPoint
++ _objc_msgSend$stopNetworkMonitoring
++ _objc_msgSend$totalInpaintMaskPixels
++ _objc_msgSend$warmUpResources
++ _symbolic _____yAAyAAy__________G_____G_____y_____GG 7SwiftUI15ModifiedContentV 12PhotosUIEdit14PhotoStyleDPadV13BackdropImageV AA18_AspectRatioLayoutV AA17_SaturationEffectV AA21_TraitWritingModifierV AA010TransitionQ3KeyV
++ _symbolic _____yAAyAAy__________y_____y_____y_____y_____G_AHtGGGG_____G_____G 7SwiftUI15ModifiedContentV 12PhotosUIEdit14PhotoStyleDPadV14ValueIndicatorV AA19_BackgroundModifierV AA6ZStackV AA9TupleViewV AA07_ShadowP0V AA6CircleV AA15_PositionLayoutV AA13_OffsetEffectV
++ _symbolic _____yAAy__________G_____y_____GG 7SwiftUI15ModifiedContentV 12PhotosUIEdit14PhotoStyleDPadV14ValueIndicatorV AA15_PositionLayoutV AA21_TraitWritingModifierV AA010TransitionN3KeyV
++ _symbolic _____yAAy__________y_____y_____y_____y_____G_AHtGGGG_____G 7SwiftUI15ModifiedContentV 12PhotosUIEdit14PhotoStyleDPadV14ValueIndicatorV AA19_BackgroundModifierV AA6ZStackV AA9TupleViewV AA07_ShadowP0V AA6CircleV AA15_PositionLayoutV
++ _symbolic _____y_______________G 7SwiftUI15StrokeShapeViewV 12PhotosUIEdit14PhotoStyleDPadV9GridLinesV AA5ColorV AA05EmptyE0V
++ _symbolic _____y__________y_____y_____y_____y_____G_AHtGGGG 7SwiftUI15ModifiedContentV 12PhotosUIEdit14PhotoStyleDPadV14ValueIndicatorV AA19_BackgroundModifierV AA6ZStackV AA9TupleViewV AA07_ShadowP0V AA6CircleV
++ _symbolic _____y_____yAAyAAy__________G_____y_____GGSSG_____G 7SwiftUI15ModifiedContentV AA6IDViewV 12PhotosUIEdit14PhotoStyleDPadV14ValueIndicatorV AA15_PositionLayoutV AA21_TraitWritingModifierV AA010TransitionO3KeyV AA14_OpacityEffectV
++ _symbolic _____y_____y_____y_____G_AEtGG 7SwiftUI6ZStackV AA9TupleViewV AA07_ShadowE0V AA6CircleV
++ get_witness_table 7SwiftUI15ModifiedContentVyACyAA5GroupVyAA012_ConditionalD0VyAA4ViewPAAE15sensoryFeedback_7triggerQrAA07SensoryI0V_qd__tSQRd__lFQOyAiAEAJ_AK9conditionQrAM_qd__Sbqd___qd__tctSQRd__lFQOyAA14GeometryReaderVyACyAA6ZStackVyAA05TupleG0VyATyACyACyACyAA07_ShadowG0VyAA16RoundedRectangleVGAA12_ScaleEffectVGAA08_OpacityU0VGAA07_OffsetU0VG_ACyAA6IDViewVyACyACyACyACyACyACyACyACyACyACyARyATyAGyACyA8_yACyACyACyAA5ImageVAA05_ClipU0VyAA0S0VGGAA18_AspectRatioLayoutVGAA21_TraitWritingModifierVyAA18TransitionTraitKeyVGGSSGA21_yAA22LayoutPriorityTraitKeyVGGATyA8_yACyACyACy12PhotosUIEdit14PhotoStyleDPadV08BackdropY0VA18_GAA011_SaturationU0VGA24_GSo10CGImageRefaSgG_ACyAA5ColorVAA24_BackgroundStyleModifierVyAA8MaterialVGGACyA33_17CompositeGradientVA29_GtGG_ACyAA017StrokeBorderShapeG0VyAXA46_AA05EmptyG0VGAA010_BlendModeU0VGSgtGGAA14_PaddingLayoutVGAA12_FrameLayoutVGA12_yAX6_InsetVGGA38_GAA011_BrightnessU0VGAA05_BlurU0VGA_GA2_GA5_GA24_GA43_GA2_GtGSg_AEyATyAiAE8staticIf_4thenQrqd___qd_0_xXEtAA0G14InputPredicateRd__AaHRd_0_r0_lFQOyACyACyACyA78_A21_yAA14ZIndexTraitKeyVGGA2_GA64_G_AA8SolariumVAGyAiAE9animation_4bodyQrAA9AnimationVSg_qd__AA011PlaceholderdG0VyxGXEtAaHRd__lFQOyAiAE06_glassU0_2inQrAA6_GlassV_qd__tAA5ShapeRd__lFQOyA102__AXQo__AiAE06_glassU6HiddenyQrSbFQOyA111_yA118_G_Qo_Qo_A102_GQo__A102_A101_tGGSgAEyAGyACyA33_10SpiderGridVy_AXGA99_GAGyATyACyACyAiAE07drawingE06opaque9colorModeQrSb_AA18ColorRenderingModeOtFQOyACyA33_10DottedGridVA70_G_Qo_A64_GA99_G_ACyAiAEA105__A106_QrA109__qd__A112_XEtAaHRd__lFQOyA140__ACyA111_yA140_GA2_GQo_A99_GtGAGyACyACyACyACyACyA10_A18_GA70_GA70_GA64_GA99_GACyACyA139_A64_GA99_GGGGGAiAE7gesture_9includingQrqd___AA11GestureMaskVtAA7GestureRd__lFQOyACyAEyATyACyACyA8_yACyACyA33_14ValueIndicatorVAA15_PositionLayoutVGA24_GSSGA2_GA99_G_ACyACyACyACyA165_AA19_BackgroundModifierVyARyATyAVyAA6CircleVG_A177_tGGGGA167_GA5_GA99_GtGGAA01_D13ShapeModifierVyA14_GG_AA13_EndedGestureVyAA15_ChangedGestureVyAA15SequenceGestureVyAA16LongPressGestureVAA11DragGestureVGGGQo_tGGA73_GG_So7CGPointVA210_SQ12CoreGraphicsyHCg0_Qo__SbQo_ACyACyACyA213_A_GAA17_Rotation3DEffectVGA216_GGGAA024_LayoutDirectionBehaviorU0VGAA30_EnvironmentKeyWritingModifierVyAA15LayoutDirectionOGGAaHHPA223_AaHHPA220_AaHHPA219_AaHHPqd0__AaHHD3_A213_HO_A218_AaHHPA217_AaHHPA214_AaHHPqd0__AaHHD3_A213_HO_A_AA0G8ModifierHPyHCHC_A216_AAA230_HPyHCHC_A216_AAA230_HPyHCHCHC_HC_A222_AAA230_HPyHCHC_A228_AAA230_HPyHCHC.30
++ objectdestroy.52Tm
++ objectdestroy.68Tm
+- GCC_except_table1104
+- GCC_except_table1117
+- __Block_byref_object_copy_.1669
+- __Block_byref_object_copy_.2329
+- __Block_byref_object_copy_.2511
+- __Block_byref_object_copy_.2629
+- __Block_byref_object_copy_.3119
+- __Block_byref_object_copy_.3186
+- __Block_byref_object_dispose_.1670
+- __Block_byref_object_dispose_.2330
+- __Block_byref_object_dispose_.2512
+- __Block_byref_object_dispose_.2630
+- __Block_byref_object_dispose_.3120
+- __Block_byref_object_dispose_.3187
+- ___swift_coroFrameAllocStub
+- __block_literal_global.1294
+- __block_literal_global.1621
+- __block_literal_global.1868
+- __block_literal_global.2532
+- __block_literal_global.2635
+- __block_literal_global.2962
+- __block_literal_global.3115
+- __block_literal_global.3188
+- __block_literal_global.324
+- __block_literal_global.438
+- __block_literal_global.536
+- __block_literal_global.655
+- __block_literal_global.742
+- __swift_FORCE_LOAD_$_swiftCompression
+- __swift_FORCE_LOAD_$_swiftCompression_$_PhotosUIEdit
+- _malloc
+- _objc_retainAutoreleaseReturnValue
+- _symbolic _____y_____y_____y__________G_Qo__AAy_____yAEG_____GQo_ 7SwiftUI4ViewPAAE9animation_4bodyQrAA9AnimationVSg_qd__AA018PlaceholderContentC0VyxGXEtAaBRd__lFQO AcAE12drawingGroup6opaque9colorModeQrSb_AA014ColorRenderingM0OtFQO AA08ModifiedH0V 12PhotosUIEdit14PhotoStyleDPadV10DottedGridV AA14_PaddingLayoutV AJ AA14_OpacityEffectV
+- get_witness_table 7SwiftUI15ModifiedContentVyACyAA5GroupVyAA012_ConditionalD0VyAA4ViewPAAE15sensoryFeedback_7triggerQrAA07SensoryI0V_qd__tSQRd__lFQOyAiAEAJ_AK9conditionQrAM_qd__Sbqd___qd__tctSQRd__lFQOyAA14GeometryReaderVyACyAA6ZStackVyAA05TupleG0VyATyACyACyACyAA07_ShadowG0VyAA16RoundedRectangleVGAA12_ScaleEffectVGAA08_OpacityU0VGAA07_OffsetU0VG_ACyAA6IDViewVyACyACyACyACyACyACyACyACyACyACyARyATyAGyACyA8_yACyACyACyAA5ImageVAA05_ClipU0VyAA0S0VGGAA18_AspectRatioLayoutVGAA21_TraitWritingModifierVyAA18TransitionTraitKeyVGGSSGA21_yAA22LayoutPriorityTraitKeyVGGATyA8_yACyACyACy12PhotosUIEdit14PhotoStyleDPadV08BackdropY0VA18_GAA011_SaturationU0VGA24_GSo10CGImageRefaSgG_ACyAA5ColorVAA24_BackgroundStyleModifierVyAA8MaterialVGGACyA33_17CompositeGradientVA29_GtGG_ACyAA017StrokeBorderShapeG0VyAXA46_AA05EmptyG0VGAA010_BlendModeU0VGSgtGGAA14_PaddingLayoutVGAA12_FrameLayoutVGA12_yAX6_InsetVGGA38_GAA011_BrightnessU0VGAA05_BlurU0VGA_GA2_GA5_GA24_GA43_GA2_GtGSg_AEyATyAiAE8staticIf_4thenQrqd___qd_0_xXEtAA0G14InputPredicateRd__AaHRd_0_r0_lFQOyACyACyACyA78_A21_yAA14ZIndexTraitKeyVGGA2_GA64_G_AA8SolariumVAGyAiAE9animation_4bodyQrAA9AnimationVSg_qd__AA011PlaceholderdG0VyxGXEtAaHRd__lFQOyAiAE06_glassU0_2inQrAA6_GlassV_qd__tAA5ShapeRd__lFQOyA102__AXQo__AiAE06_glassU6HiddenyQrSbFQOyA111_yA118_G_Qo_Qo_A102_GQo__A102_A101_tGGSgAEyAGyACyA33_10SpiderGridVy_AXGA99_GAGyATyACyACyAiAE07drawingE06opaque9colorModeQrSb_AA18ColorRenderingModeOtFQOyACyA33_10DottedGridVA70_G_Qo_A64_GA99_G_ACyAiAEA105__A106_QrA109__qd__A112_XEtAaHRd__lFQOyA140__ACyA111_yA140_GA2_GQo_A99_GtGAGyACyACyACyACyACyA10_A18_GA70_GA70_GA64_GA99_GACyACyA139_A64_GA99_GGGGGAiAE7gesture_9includingQrqd___AA11GestureMaskVtAA7GestureRd__lFQOyACyAEyATyACyACyA8_yACyACyA33_14ValueIndicatorVAA15_PositionLayoutVGA24_GSSGA2_GA99_G_ACyACyACyACyA165_AA19_BackgroundModifierVyARyATyAVyAA6CircleVG_A177_tGGGGA167_GA5_GA99_GtGGAA01_D13ShapeModifierVyA14_GG_AA13_EndedGestureVyAA15_ChangedGestureVyAA15SequenceGestureVyAA16LongPressGestureVAA11DragGestureVGGGQo_tGGA73_GG_So7CGPointVA210_SQ12CoreGraphicsyHCg0_Qo__SbQo_ACyACyACyA213_A_GAA17_Rotation3DEffectVGA216_GGGAA024_LayoutDirectionBehaviorU0VGAA30_EnvironmentKeyWritingModifierVyAA15LayoutDirectionOGGAaHHPA223_AaHHPA220_AaHHPA219_AaHHPqd0__AaHHD3_A213_HO_A218_AaHHPA217_AaHHPA214_AaHHPqd0__AaHHD3_A213_HO_A_AA0G8ModifierHPyHCHC_A216_AAA230_HPyHCHC_A216_AAA230_HPyHCHCHC_HC_A222_AAA230_HPyHCHC_A228_AAA230_HPyHCHC.31
+- objectdestroy.51Tm
+- objectdestroy.69Tm
+
+```

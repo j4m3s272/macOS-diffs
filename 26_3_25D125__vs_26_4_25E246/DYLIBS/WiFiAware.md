@@ -1,0 +1,230 @@
+## WiFiAware
+
+> `/System/Library/Frameworks/WiFiAware.framework/Versions/A/WiFiAware`
+
+```diff
+
+-840.8.0.0.0
+-  __TEXT.__text: 0x274cc
+-  __TEXT.__auth_stubs: 0xea0
++845.22.0.0.0
++  __TEXT.__text: 0x2e94c
++  __TEXT.__auth_stubs: 0x1020
+   __TEXT.__objc_methlist: 0x17c
+-  __TEXT.__const: 0x59c8
+-  __TEXT.__cstring: 0xad5
+-  __TEXT.__swift5_typeref: 0x1238
+-  __TEXT.__constg_swiftt: 0x1160
+-  __TEXT.__swift5_fieldmd: 0x1024
+-  __TEXT.__swift5_reflstr: 0x5ec
++  __TEXT.__const: 0x6860
++  __TEXT.__cstring: 0xa65
++  __TEXT.__swift5_typeref: 0x14a8
++  __TEXT.__constg_swiftt: 0x13a8
++  __TEXT.__swift5_fieldmd: 0x1250
++  __TEXT.__swift5_reflstr: 0x65b
+   __TEXT.__swift5_assocty: 0x168
+-  __TEXT.__swift5_proto: 0x588
+-  __TEXT.__swift5_types: 0x1d4
+-  __TEXT.__oslogstring: 0x3a
+-  __TEXT.__swift5_builtin: 0x14
+-  __TEXT.__swift5_mpenum: 0x8
++  __TEXT.__swift5_proto: 0x644
++  __TEXT.__swift5_types: 0x214
++  __TEXT.__oslogstring: 0x81
++  __TEXT.__swift5_builtin: 0x28
++  __TEXT.__swift5_mpenum: 0x10
+   __TEXT.__swift5_capture: 0xd4
+-  __TEXT.__swift_as_entry: 0x30
+-  __TEXT.__swift_as_ret: 0x18
++  __TEXT.__swift_as_entry: 0x40
++  __TEXT.__swift_as_ret: 0x2c
+   __TEXT.__swift5_protos: 0x4
+-  __TEXT.__unwind_info: 0xfb0
+-  __TEXT.__eh_frame: 0xf24
+-  __TEXT.__objc_classname: 0x27
+-  __TEXT.__objc_methname: 0x338
+-  __TEXT.__objc_methtype: 0xde
+-  __DATA_CONST.__got: 0x200
+-  __DATA_CONST.__const: 0x58
++  __TEXT.__unwind_info: 0x1278
++  __TEXT.__eh_frame: 0x1314
++  __TEXT.__objc_classname: 0x18d
++  __TEXT.__objc_methname: 0x4c1
++  __TEXT.__objc_methtype: 0x191
++  __TEXT.__objc_stubs: 0x3c0
++  __DATA_CONST.__got: 0x238
++  __DATA_CONST.__const: 0x80
+   __DATA_CONST.__objc_classlist: 0x30
+   __DATA_CONST.__objc_protolist: 0x20
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x1a0
++  __DATA_CONST.__objc_selrefs: 0x1b0
+   __DATA_CONST.__objc_protorefs: 0x10
+-  __AUTH_CONST.__auth_got: 0x750
+-  __AUTH_CONST.__auth_ptr: 0x398
+-  __AUTH_CONST.__const: 0x2f70
+-  __AUTH_CONST.__objc_const: 0x590
++  __AUTH_CONST.__auth_got: 0x818
++  __AUTH_CONST.__auth_ptr: 0x3d0
++  __AUTH_CONST.__const: 0x37b2
++  __AUTH_CONST.__objc_const: 0x5d8
+   __AUTH.__objc_data: 0x128
+   __AUTH.__data: 0x9a0
+-  __DATA.__data: 0x10b8
+-  __DATA.__bss: 0xb100
+-  __DATA.__common: 0xa8
+-  __DATA_DIRTY.__data: 0x150
++  __DATA.__data: 0x13a8
++  __DATA.__bss: 0xc880
++  __DATA.__common: 0xc0
++  __DATA_DIRTY.__data: 0x158
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+   - /System/Library/Frameworks/Network.framework/Versions/A/Network
+   - /System/Library/Frameworks/Security.framework/Versions/A/Security
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+-  UUID: 4A0556AC-F4ED-3B53-A052-F55F083F16CE
+-  Functions: 1481
+-  Symbols:   676
++  UUID: 417B5B40-BDE4-3B8D-9B87-1ADB1E8A2D0A
++  Functions: 1699
++  Symbols:   797
+   CStrings:  0
+ 
+Symbols:
++ _OBJC_CLASS_$_WiFiAwareDatapathInfo
++ __DATA__TtC9WiFiAware28WiFiAwareDatapathInfoPrivate
++ __IVARS__TtC9WiFiAware12WAConnection
++ __IVARS__TtC9WiFiAware28WiFiAwareDatapathInfoPrivate
++ __METACLASS_DATA__TtC9WiFiAware28WiFiAwareDatapathInfoPrivate
++ ___swift_instantiateGenericMetadata
++ ___swift_memcpy17_8
++ ___swift_memcpy24_8
++ ___swift_memcpy96_8
++ ___unnamed_7
++ _associated conformance 9WiFiAware14WASharedSecretV12ProtocolNameVSHAASQ
++ _associated conformance 9WiFiAware14WASharedSecretV16DerivationMethodV0G033_71861FF7E1635B075652D988C0B6F8C4LLOSHAASQ
++ _associated conformance 9WiFiAware14WASharedSecretV16DerivationMethodVSHAASQ
++ _associated conformance 9WiFiAware14WASharedSecretV7ContextVSHAASQ
++ _associated conformance 9WiFiAware14WASharedSecretVSHAASQ
++ _associated conformance 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOSHAASQ
++ _associated conformance 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOSHAASQ
++ _associated conformance 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0K3KeyAAs23CustomStringConvertible
++ _associated conformance 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0K3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO21PublishableCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOSHAASQ
++ _associated conformance 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO21PublishableCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0L3KeyAAs23CustomStringConvertible
++ _associated conformance 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO21PublishableCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0L3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO22SubscribableCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOSHAASQ
++ _associated conformance 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO22SubscribableCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0L3KeyAAs23CustomStringConvertible
++ _associated conformance 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO22SubscribableCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0L3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToE0V9OperationO10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOSHAASQ
++ _associated conformance 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToE0V9OperationO10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0J3KeyAAs23CustomStringConvertible
++ _associated conformance 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToE0V9OperationO10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0J3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToE0V9OperationO20ConnectingCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0K3KeyAAs23CustomStringConvertible
++ _associated conformance 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToE0V9OperationO20ConnectingCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0K3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToE0V9OperationO27AddingConnectionsCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0L3KeyAAs23CustomStringConvertible
++ _associated conformance 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToE0V9OperationO27AddingConnectionsCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLOs0L3KeyAAs28CustomDebugStringConvertible
++ _get_enum_tag_for_layout_string 10Foundation4DataVSg
++ _get_enum_tag_for_layout_string 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO
++ _memcmp
++ _objc_msgSend$bundleIdentifier
++ _objc_msgSend$compressedDataUsingAlgorithm:error:
++ _objc_msgSend$deactivate
++ _objc_msgSend$decompressedDataUsingAlgorithm:error:
++ _objc_msgSend$deriveSharedSecretForProtocolName:context:derivationMethod:completion:
++ _objc_msgSend$description
++ _objc_msgSend$deviceID
++ _objc_msgSend$doubleValue
++ _objc_msgSend$durationActive
++ _objc_msgSend$init
++ _objc_msgSend$initWithAddress:
++ _objc_msgSend$initWithDatapathID:role:peerMacAddress:
++ _objc_msgSend$integerValue
++ _objc_msgSend$localTimestamp
++ _objc_msgSend$mainBundle
++ _objc_msgSend$modelName
++ _objc_msgSend$name
++ _objc_msgSend$pairingName
++ _objc_msgSend$performance:
++ _objc_msgSend$processIdentifier
++ _objc_msgSend$processInfo
++ _objc_msgSend$processName
++ _objc_msgSend$queryPairedDevicesInfo:
++ _objc_msgSend$setDelegate:
++ _objc_msgSend$signalStrength
++ _objc_msgSend$throughputCapacityMbps
++ _objc_msgSend$throughputCeilingMbps
++ _objc_msgSend$timestamp
++ _objc_msgSend$txLatency
++ _objc_msgSend$vendorName
++ _swift_allocateGenericClassMetadata
++ _swift_cvw_enumFn_getEnumTag
++ _swift_getGenericMetadata
++ _swift_initClassMetadata2
++ _swift_release_n
++ _symbolic ScCySo34WiFiAwareDatapathPerformanceReportCSg_____G s5NeverO
++ _symbolic ScCy_____Sg_____G 10Foundation4DataV s5NeverO
++ _symbolic So21WiFiAwareDatapathInfoC
++ _symbolic _____ 9WiFiAware0abC19DatapathInfoPrivateC
++ _symbolic _____ 9WiFiAware12WAConnectionC
++ _symbolic _____ 9WiFiAware14WASharedSecretV
++ _symbolic _____ 9WiFiAware14WASharedSecretV12ProtocolNameV
++ _symbolic _____ 9WiFiAware14WASharedSecretV16DerivationMethodV
++ _symbolic _____ 9WiFiAware14WASharedSecretV16DerivationMethodV0G033_71861FF7E1635B075652D988C0B6F8C4LLO
++ _symbolic _____ 9WiFiAware14WASharedSecretV7ContextV
++ _symbolic _____ 9WiFiAware24WAEndpointAgentInterfaceO
++ _symbolic _____ 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV
++ _symbolic _____ 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____ 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO
++ _symbolic _____ 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____ 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO21PublishableCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____ 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO22SubscribableCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____ 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToE0V9OperationO10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____ 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToE0V9OperationO20ConnectingCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____ 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToE0V9OperationO27AddingConnectionsCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____Sg 10Foundation4DataV
++ _symbolic _____Sg 7Network6NWPathV
++ _symbolic ___________t 9WiFiAware19WAPerformanceReportV s8DurationV
++ _symbolic ___________t s6UInt64V 9WiFiAware14WAPairedDeviceV
++ _symbolic ___________tSg 9WiFiAware19WAPerformanceReportV s8DurationV
++ _symbolic ______p 10Foundation15ContiguousBytesP
++ _symbolic ______pSg 10Foundation15ContiguousBytesP
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9WiFiAware24WAEndpointAgentInterfaceO0H10ToEndpointV10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9WiFiAware24WAEndpointAgentInterfaceO0H10ToEndpointV11ServiceTypeO10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9WiFiAware24WAEndpointAgentInterfaceO0H10ToEndpointV11ServiceTypeO21PublishableCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9WiFiAware24WAEndpointAgentInterfaceO0H10ToEndpointV11ServiceTypeO22SubscribableCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToH0V9OperationO10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToH0V9OperationO20ConnectingCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToH0V9OperationO27AddingConnectionsCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9WiFiAware24WAEndpointAgentInterfaceO0H10ToEndpointV10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9WiFiAware24WAEndpointAgentInterfaceO0H10ToEndpointV11ServiceTypeO10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9WiFiAware24WAEndpointAgentInterfaceO0H10ToEndpointV11ServiceTypeO21PublishableCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9WiFiAware24WAEndpointAgentInterfaceO0H10ToEndpointV11ServiceTypeO22SubscribableCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToH0V9OperationO10CodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToH0V9OperationO20ConnectingCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9WiFiAware24WAListenerAgentInterfaceO012DescriptorToH0V9OperationO27AddingConnectionsCodingKeys33_D784DEFE14DC91F05F8D4C46B5E91161LLO
++ _symbolic _____yxG 7Network0A10ConnectionC
++ _type_layout_string 9WiFiAware14WASharedSecretV
++ _type_layout_string 9WiFiAware14WASharedSecretV12ProtocolNameV
++ _type_layout_string 9WiFiAware14WASharedSecretV16DerivationMethodV
++ _type_layout_string 9WiFiAware14WASharedSecretV7ContextV
++ _type_layout_string 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV
++ _type_layout_string 9WiFiAware24WAEndpointAgentInterfaceO0E10ToEndpointV11ServiceTypeO
++ block_copy_helper.2
++ block_descriptor.4
++ block_destroy_helper.3
+- _OBJC_CLASS_$_WiFiAwareDatapathPerformanceReport
+- __DATA__TtC9WiFiAware27WiFiAwarePerformancePrivate
+- __IVARS__TtC9WiFiAware27WiFiAwarePerformancePrivate
+- __METACLASS_DATA__TtC9WiFiAware27WiFiAwarePerformancePrivate
+- _swift_deletedAsyncMethodErrorTu
+- _symbolic _____ 9WiFiAware0abC18PerformancePrivateC
+- _symbolic _____Sg 9WiFiAware19WAPerformanceReportV
+- _symbolic ___________ySDy__________G______p_Gt 10Foundation4UUIDV Scs12ContinuationV s6UInt64V 9WiFiAware14WAPairedDeviceV s5ErrorP
+
+```

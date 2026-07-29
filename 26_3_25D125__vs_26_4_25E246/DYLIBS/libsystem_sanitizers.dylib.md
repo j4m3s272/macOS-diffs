@@ -1,0 +1,96 @@
+## libsystem_sanitizers.dylib
+
+> `/usr/lib/system/libsystem_sanitizers.dylib`
+
+```diff
+
+-25.0.0.0.0
+-  __TEXT.__text: 0x6268
+-  __TEXT.__auth_stubs: 0x190
++26.0.0.0.0
++  __TEXT.__text: 0x6250
++  __TEXT.__auth_stubs: 0x1c0
+   __TEXT.__const: 0x160
+-  __TEXT.__cstring: 0xa74
++  __TEXT.__cstring: 0xacc
+   __DATA_CONST.__got: 0x30
+-  __DATA_CONST.__const: 0x90
+-  __AUTH_CONST.__auth_got: 0xc8
++  __DATA_CONST.__const: 0xb0
++  __AUTH_CONST.__auth_got: 0xe0
+   __AUTH_CONST.__const: 0xd0
+   __AUTH.__data: 0x30
+   __DATA.__common: 0x18
+-  __DATA.__bss: 0x548
++  __DATA.__bss: 0x550
+   - /usr/lib/system/libdyld.dylib
+   - /usr/lib/system/libmacho.dylib
+   - /usr/lib/system/libsystem_c.dylib
+
+   - /usr/lib/system/libsystem_malloc.dylib
+   - /usr/lib/system/libsystem_platform.dylib
+   - /usr/lib/system/libsystem_pthread.dylib
+-  UUID: 90C45178-3954-3108-9F2F-44E528DF5E44
+-  Functions: 204
+-  Symbols:   279
++  UUID: FCB93D2F-4437-3089-A43F-A19BC23DD65B
++  Functions: 207
++  Symbols:   283
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_1
++ _OUTLINED_FUNCTION_2
++ _OUTLINED_FUNCTION_3
++ _OUTLINED_FUNCTION_4
++ _OUTLINED_FUNCTION_5
++ _OUTLINED_FUNCTION_6
++ _OUTLINED_FUNCTION_7
++ _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE10loggerFuncEjmmmmj.cold.1
++ _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE10loggerFuncEjmmmmj.cold.10
++ _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE10loggerFuncEjmmmmj.cold.2
++ _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE10loggerFuncEjmmmmj.cold.3
++ _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE10loggerFuncEjmmmmj.cold.4
++ _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE10loggerFuncEjmmmmj.cold.5
++ _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE10loggerFuncEjmmmmj.cold.6
++ _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE10loggerFuncEjmmmmj.cold.7
++ _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE10loggerFuncEjmmmmj.cold.8
++ _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE10loggerFuncEjmmmmj.cold.9
++ __ZN6config3env6Parser11getTrialValILm44EEEPKcS4_RAT__S3_RA128_c
++ __ZN6config3env6Parser8unsetEnvILm44EEEvPPKcRAT__S3_
++ __ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE10loggerFuncEjmmmmj
++ __ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE14previousLoggerE
++ __ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEXadL_ZN9mach_timeL9hasPassedEyEEE8stopTimeE
++ __ZNK6config3env6Parser6getValILm44EEEPKcRAT__S3_
++ __ZNK6config3env6Parser9getNumberILm44EmXadL_Z7strtoulEEEET0_RAT__KcS3_
++ _mach_approximate_time
++ _mach_timebase_info
++ _sanitizers_init.cold.1
++ _strlen
+- _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj.cold.1
+- _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj.cold.10
+- _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj.cold.11
+- _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj.cold.12
+- _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj.cold.2
+- _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj.cold.3
+- _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj.cold.4
+- _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj.cold.5
+- _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj.cold.6
+- _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj.cold.7
+- _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj.cold.8
+- _ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj.cold.9
+- __ZN10ASanShadow11bzeroShadowEPKvm
+- __ZN10ASanShadow12memsetShadowEPvim
+- __ZN4asan15ReportGenerator25addStackUseAfterScopeInfoERNS_6ReportE
+- __ZN4asan15ReportGenerator26addStackBufferOverflowInfoERNS_6ReportE
+- __ZN4asan15ReportGenerator27addStackBufferUnderflowInfoERNS_6ReportE
+- __ZN4asan18initLibmallocHooksEP6Shadow
+- __ZN4asan20initReportGenerationEPK6ShadowPKNS_15GlobalsRegistryE
+- __ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE10loggerFuncEjmmmmj
+- __ZN9libmalloc12MallocLoggerIXadL_ZL7onAllocmmjEEXadL_ZL9onDeallocmjEEE14previousLoggerE
+- __ZNK10ASanShadow14addressIsInMemEm
+- __ZNK10ASanShadow16shadowForAddressEm
+- __ZNK10ASanShadow17addressIsInShadowEm
+- ___cxa_pure_virtual
+
+```

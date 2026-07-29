@@ -1,0 +1,52 @@
+## com.apple.iokit.IOMobileGraphicsFamily-DCP
+
+> `com.apple.iokit.IOMobileGraphicsFamily-DCP`
+
+```diff
+
+-525.30.13.0.0
++600.14.5.0.0
+   __TEXT.__cstring: 0x436a
+-  __TEXT.__const: 0x2ff8
+-  __TEXT_EXEC.__text: 0x265c4
++  __TEXT.__const: 0x3008
++  __TEXT_EXEC.__text: 0x24684
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0xe8
+   __DATA.__common: 0x26d0
+
+   __DATA_CONST.__mod_term_func: 0x20
+   __DATA_CONST.__const: 0x2068
+   __DATA_CONST.__kalloc_type: 0x840
+-  UUID: 3586389A-CA89-3DE6-8A32-E4EF0F502ACE
+-  Functions: 691
+-  Symbols:   1331
++  UUID: 5F1286DE-C563-3CBC-81CD-B5AD7ECAC3CC
++  Functions: 700
++  Symbols:   1333
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_0
++ __ZN21IOMobileFramebufferAP11surface_mapEP9IOSurfacePP12IODMACommandPybb
++ __ZZ21notify_event_callbackP8OSObjectP20IOSurfaceSharedEventyyE21kalloc_type_view_5855
++ __ZZN21IOMobileFramebufferAP13spinner_setupEvE21kalloc_type_view_4559
++ __ZZN21IOMobileFramebufferAP13spinner_setupEvE21kalloc_type_view_4607
++ __ZZN21IOMobileFramebufferAP16spinner_teardownEvE21kalloc_type_view_4613
++ __ZZN21IOMobileFramebufferAP16spinner_teardownEvE21kalloc_type_view_4642
++ __ZZN21IOMobileFramebufferAP17shared_event_waitEPN5IOMFB2AP11SharedEventEP9IOSurfaceP18IOMFBSwapIORequestjjbE21kalloc_type_view_5900
++ __ZZN21IOMobileFramebufferAP18flush_cached_stateEvE21kalloc_type_view_1594
++ __ZZN21IOMobileFramebufferAP18flush_cached_stateEvE21kalloc_type_view_1614
++ __ZZN21IOMobileFramebufferAP25shared_event_signal_abortEPN5IOMFB2AP11SharedEventEP9IOSurfacejjbE21kalloc_type_view_6016
+- __ZN21IOMobileFramebufferAP11surface_mapEP9IOSurfacePP12IODMACommandPyb
+- __ZZ21notify_event_callbackP8OSObjectP20IOSurfaceSharedEventyyE21kalloc_type_view_5833
+- __ZZN21IOMobileFramebufferAP13spinner_setupEvE21kalloc_type_view_4537
+- __ZZN21IOMobileFramebufferAP13spinner_setupEvE21kalloc_type_view_4585
+- __ZZN21IOMobileFramebufferAP16spinner_teardownEvE21kalloc_type_view_4591
+- __ZZN21IOMobileFramebufferAP16spinner_teardownEvE21kalloc_type_view_4620
+- __ZZN21IOMobileFramebufferAP17shared_event_waitEPN5IOMFB2AP11SharedEventEP9IOSurfaceP18IOMFBSwapIORequestjjbE21kalloc_type_view_5878
+- __ZZN21IOMobileFramebufferAP18flush_cached_stateEvE21kalloc_type_view_1593
+- __ZZN21IOMobileFramebufferAP18flush_cached_stateEvE21kalloc_type_view_1613
+- __ZZN21IOMobileFramebufferAP25shared_event_signal_abortEPN5IOMFB2AP11SharedEventEP9IOSurfacejjbE21kalloc_type_view_5994
+
+```

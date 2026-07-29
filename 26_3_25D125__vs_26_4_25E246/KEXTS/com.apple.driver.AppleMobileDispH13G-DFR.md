@@ -1,0 +1,175 @@
+## com.apple.driver.AppleMobileDispH13G-DFR
+
+> `com.apple.driver.AppleMobileDispH13G-DFR`
+
+```diff
+
+-525.30.13.0.0
+-  __TEXT.__const: 0x4ac4
+-  __TEXT.__cstring: 0xd6e8
+-  __TEXT.__ustring: 0x12
+-  __TEXT_EXEC.__text: 0x529cc
++600.14.5.0.0
++  __TEXT.__const: 0x4aa8
++  __TEXT.__cstring: 0xd3a0
++  __TEXT_EXEC.__text: 0x4c51c
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0x1a00
+-  __DATA.__common: 0x748
++  __DATA.__common: 0x750
+   __DATA.__bss: 0x9330
+-  __DATA_CONST.__auth_got: 0x628
++  __DATA_CONST.__auth_got: 0x5e8
+   __DATA_CONST.__got: 0x118
+   __DATA_CONST.__auth_ptr: 0x8
+   __DATA_CONST.__mod_init_func: 0x148
+   __DATA_CONST.__mod_term_func: 0x140
+-  __DATA_CONST.__const: 0xf700
+-  __DATA_CONST.__kalloc_type: 0x1600
++  __DATA_CONST.__const: 0xf4c8
++  __DATA_CONST.__kalloc_type: 0x1440
+   __DATA_CONST.__kalloc_var: 0x190
+-  UUID: 87F966C0-18BC-373A-95E0-4A1F99E99C40
+-  Functions: 2635
+-  Symbols:   3702
++  UUID: 7317F152-96F9-32DE-82F4-0C08077ADB7A
++  Functions: 2593
++  Symbols:   3632
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_0
++ _OUTLINED_FUNCTION_1
++ __Z10doubleCeild
++ __Z10doubleClipdi
++ __Z12fixedToFloatijj
++ __Z12fixedToFloatijjb
++ __Z12floatToFixedfjj
++ __Z13doubleToFixeddjj
++ __Z13fixedToDoubleijj
++ __Z13fixedToDoubleijjb
++ __Z13fixedToDoublexjj
++ __Z13fixedToDoublexjjb
++ __Z14doubleSetWholedi
++ __Z21printableInt64Integerxj
++ __Z22printableInt64Fractionxj
++ __Z5FxDivxx
++ __ZN6Fx64_t10exportFP16Ev
++ __ZN6Fx64_t16printableIntegerExj
++ __ZN6Fx64_t17printableFractionExj
++ __ZZN5IOMFB14KSFCompHandlerdlEPvmE20kalloc_type_view_228
++ __ZZN5IOMFB14KSFCompHandlernwEmE20kalloc_type_view_228
++ __ZZN5IOMFB15TempCompHandlerdlEPvmE20kalloc_type_view_168
++ __ZZN5IOMFB15TempCompHandlernwEmE20kalloc_type_view_168
++ __ZZN5IOMFB16TableCompensator14LimitGainTabledlEPvmE20kalloc_type_view_162
++ __ZZN5IOMFB16TableCompensator14LimitGainTablenwEmE20kalloc_type_view_162
++ __ZZN5IOMFB16TableCompensator15BilerpGainTabledlEPvmE20kalloc_type_view_190
++ __ZZN5IOMFB16TableCompensator15BilerpGainTablenwEmE20kalloc_type_view_190
++ __ZZN5IOMFB16TableCompensator9GainTabledlEPvmE20kalloc_type_view_112
++ __ZZN5IOMFB16TableCompensator9GainTablenwEmE20kalloc_type_view_112
++ __ZZN5IOMFB21UniformityCompensatordlEPvmE19kalloc_type_view_64
+- _ZN5IOMFB9VPHandler17setup_panel_tableEP9IOServicePKcPKNS_16TableCompensator10VersionMapEPh.cold.1
+- __Z22IOFBSAFixed64_to_otheryjj
+- __Z22other_to_IOFBSAFixed64yjj
+- __ZN5IOMFB11DBSRHandler11version_mapE
+- __ZN5IOMFB11DBSRHandler13default_tableEv
+- __ZN5IOMFB11DBSRHandler3setEPK12IOMFBDBSRLUT
+- __ZN5IOMFB11DBSRHandler4initEP9IOService
+- __ZN5IOMFB11DBSRHandler4initEPjj
+- __ZN5IOMFB11DBSRHandler6enableEb
+- __ZN5IOMFB11DBSRHandler7set_dbvEj
+- __ZN5IOMFB11DBSRHandlerD0Ev
+- __ZN5IOMFB11DBSRHandlerD1Ev
+- __ZN5IOMFB17TempComp2DHandler10temp_rangeEPfS1_
+- __ZN5IOMFB17TempComp2DHandler11add_adaptorEPNS0_7AdaptorE
+- __ZN5IOMFB17TempComp2DHandler12update_tempsEv
+- __ZN5IOMFB17TempComp2DHandler13initial_guessEi
+- __ZN5IOMFB17TempComp2DHandler13state_changedENS_11TempHandler11ChangeThingE
+- __ZN5IOMFB17TempComp2DHandler14remove_adaptorEPNS0_7AdaptorE
+- __ZN5IOMFB17TempComp2DHandler20has_calibration_dataEv
+- __ZN5IOMFB17TempComp2DHandler21set_scaled_brightnessEi
+- __ZN5IOMFB17TempComp2DHandler21set_scaled_edr_factorEf
+- __ZN5IOMFB17TempComp2DHandler26compute_center_coordinatesEv
+- __ZN5IOMFB17TempComp2DHandler3setEPK19IOMFB_2D_Temp_StatePKvj
+- __ZN5IOMFB17TempComp2DHandler4initEP9IOService
+- __ZN5IOMFB17TempComp2DHandler6set_v1EPK19IOMFB_2D_Temp_StatePKvj
+- __ZN5IOMFB17TempComp2DHandler6set_v2EPK19IOMFB_2D_Temp_StatePKvj
+- __ZN5IOMFB17TempComp2DHandler6set_v3EPK19IOMFB_2D_Temp_State
+- __ZN5IOMFB17TempComp2DHandlerC1EPNS0_7AdaptorEPNS_13MatrixHandlerE
+- __ZN5IOMFB17TempComp2DHandlerC2EPNS0_7AdaptorEPNS_13MatrixHandlerE
+- __ZN5IOMFB17TempComp2DHandlerD0Ev
+- __ZN5IOMFB17TempComp2DHandlerD1Ev
+- __ZN5IOMFB4Gate9runActionEPF11IOMFBStatusP8OSObjectPvS4_S4_S4_ES4_S4_S4_S4_
+- __ZN5IOMFB4Prop11add_watcherEPFvPvPS0_ES1_
+- __ZN5IOMFB4Prop15notify_watchersEv
+- __ZN5IOMFB4PropD0Ev
+- __ZN5IOMFB4PropD1Ev
+- __ZN5IOMFB4PropD2Ev
+- __ZN5IOMFB7PropMgr14setPropDynamicENS_15RuntimePropertyEj
+- __ZN5IOMFB7PropMgr4initEv
+- __ZN5IOMFB7PropMgr7addPropEPNS_4PropE
+- __ZN5IOMFB7PropMgr7getPropENS_15RuntimePropertyE
+- __ZN5IOMFB7PropMgrD1Ev
+- __ZN5IOMFB7PropMgrD2Ev
+- __ZN5IOMFB9VPHandler11version_mapE
+- __ZN5IOMFB9VPHandler13default_tableEv
+- __ZN5IOMFB9VPHandler17setup_panel_tableEP9IOServicePKcPKNS_16TableCompensator10VersionMapEPh
+- __ZN5IOMFB9VPHandler4initEP9IOService
+- __ZN5IOMFB9VPHandler6enableEb
+- __ZN5IOMFB9VPHandler7set_dbvEjb
+- __ZN5IOMFB9VPHandlerD0Ev
+- __ZN5IOMFB9VPHandlerD1Ev
+- __ZN6IOFBSA10fp20_to_fpEj
+- __ZN6IOFBSA10fx_to_fp20EjNS_11FxPrecisionEb
+- __ZN6IOFBSA2LnEd
+- __ZN6IOFBSA3ExpEd
+- __ZN6IOFBSA3PowEdd
+- __ZN6IOFBSA4Log2Ed
+- __ZNK5IOMFB11DBSRHandler3getEP12IOMFBDBSRLUT
+- __ZNK5IOMFB11DBSRHandler7cur_dbvEv
+- __ZNK5IOMFB11DBSRHandler9cur_rrateEv
+- __ZNK5IOMFB17TempComp2DHandler11grid_valuesENS0_4AxisEPPKjPj
+- __ZNK5IOMFB17TempComp2DHandler12current_tempEjj
+- __ZNK5IOMFB17TempComp2DHandler13current_gainsEjjPi
+- __ZNK5IOMFB17TempComp2DHandler3getEP19IOMFB_2D_Temp_StatePvj
+- __ZNK5IOMFB17TempComp2DHandler6get_v1EP19IOMFB_2D_Temp_StatePvj
+- __ZNK5IOMFB17TempComp2DHandler6get_v2EP19IOMFB_2D_Temp_StatePvj
+- __ZNK5IOMFB17TempComp2DHandler6get_v3EP19IOMFB_2D_Temp_State
+- __ZNK5IOMFB9VPHandler6cur_vpEv
+- __ZNK5IOMFB9VPHandler7cur_dbvEv
+- __ZTVN5IOMFB11DBSRHandlerE
+- __ZTVN5IOMFB17TempComp2DHandlerE
+- __ZTVN5IOMFB4PropE
+- __ZTVN5IOMFB9VPHandlerE
+- __ZThn64_N5IOMFB17TempComp2DHandler21set_scaled_brightnessEi
+- __ZThn64_N5IOMFB17TempComp2DHandler21set_scaled_edr_factorEf
+- __ZZN5IOMFB11DBSRHandler13default_tableEvE3dbv
+- __ZZN5IOMFB11DBSRHandler13default_tableEvE5rates
+- __ZZN5IOMFB11DBSRHandlerdlEPvmE20kalloc_type_view_369
+- __ZZN5IOMFB11PropTable_tdlEPvmE19kalloc_type_view_16
+- __ZZN5IOMFB11PropTable_tnwEmE19kalloc_type_view_16
+- __ZZN5IOMFB14KSFCompHandlerdlEPvmE20kalloc_type_view_326
+- __ZZN5IOMFB14KSFCompHandlernwEmE20kalloc_type_view_326
+- __ZZN5IOMFB15TempCompHandlerdlEPvmE20kalloc_type_view_183
+- __ZZN5IOMFB15TempCompHandlernwEmE20kalloc_type_view_183
+- __ZZN5IOMFB16TableCompensator14LimitGainTabledlEPvmE20kalloc_type_view_168
+- __ZZN5IOMFB16TableCompensator14LimitGainTablenwEmE20kalloc_type_view_168
+- __ZZN5IOMFB16TableCompensator15BilerpGainTabledlEPvmE20kalloc_type_view_196
+- __ZZN5IOMFB16TableCompensator15BilerpGainTablenwEmE20kalloc_type_view_196
+- __ZZN5IOMFB16TableCompensator9GainTabledlEPvmE20kalloc_type_view_118
+- __ZZN5IOMFB16TableCompensator9GainTablenwEmE20kalloc_type_view_118
+- __ZZN5IOMFB17TempComp2DHandlerdlEPvmE20kalloc_type_view_259
+- __ZZN5IOMFB21UniformityCompensatordlEPvmE19kalloc_type_view_66
+- __ZZN5IOMFB4Prop7WatcherdlEPvmE19kalloc_type_view_80
+- __ZZN5IOMFB4Prop7WatchernwEmE19kalloc_type_view_80
+- __ZZN5IOMFB9TypedPropILNS_19RuntimePropertyTypeE0EE6setValEbbENUlP8OSObjectPvS5_S5_S5_E_8__invokeES4_S5_S5_S5_S5_
+- __ZZN5IOMFB9TypedPropILNS_19RuntimePropertyTypeE1EE6setValEjbENUlP8OSObjectPvS5_S5_S5_E_8__invokeES4_S5_S5_S5_S5_
+- __ZZN5IOMFB9TypedPropILNS_19RuntimePropertyTypeE2EE6setValEibENUlP8OSObjectPvS5_S5_S5_E_8__invokeES4_S5_S5_S5_S5_
+- __ZZN5IOMFB9VPHandler13default_tableEvE3dbv
+- __ZZN5IOMFB9VPHandler13default_tableEvE5rates
+- __ZZN5IOMFB9VPHandler4initEP9IOServiceE7vp_keys
+- __ZZN5IOMFB9VPHandlerdlEPvmE20kalloc_type_view_406
+- __ZZN6IOFBSA3ExpEdE5table
+- _mach_continuous_time
+
+```

@@ -1,0 +1,393 @@
+## CoreDiagnostics
+
+> `/System/Library/PrivateFrameworks/CoreDiagnostics.framework/Versions/A/CoreDiagnostics`
+
+```diff
+
+-47.60.2.0.0
+-  __TEXT.__text: 0x54d30
+-  __TEXT.__auth_stubs: 0x1d50
+-  __TEXT.__objc_methlist: 0xa3c
+-  __TEXT.__const: 0x4201
+-  __TEXT.__cstring: 0x6413
+-  __TEXT.__oslogstring: 0x1b53
+-  __TEXT.__gcc_except_tab: 0x1b4
+-  __TEXT.__constg_swiftt: 0xf98
+-  __TEXT.__swift5_typeref: 0xfbc
+-  __TEXT.__swift5_fieldmd: 0xfe4
++49.100.12.0.0
++  __TEXT.__text: 0x66eb8
++  __TEXT.__auth_stubs: 0x1f10
++  __TEXT.__objc_methlist: 0xa5c
++  __TEXT.__const: 0x59c9
++  __TEXT.__cstring: 0x61d7
++  __TEXT.__oslogstring: 0x1b83
++  __TEXT.__gcc_except_tab: 0x1a0
++  __TEXT.__constg_swiftt: 0x14a8
++  __TEXT.__swift5_typeref: 0x1440
++  __TEXT.__swift5_fieldmd: 0x1940
+   __TEXT.__swift5_builtin: 0x78
+-  __TEXT.__swift5_reflstr: 0x777
+-  __TEXT.__swift5_assocty: 0x188
+-  __TEXT.__swift5_proto: 0x398
+-  __TEXT.__swift5_types: 0x140
+-  __TEXT.__swift5_capture: 0x2d0
++  __TEXT.__swift5_reflstr: 0xbdf
++  __TEXT.__swift5_assocty: 0x1d0
++  __TEXT.__swift5_proto: 0x4f4
++  __TEXT.__swift5_types: 0x1bc
++  __TEXT.__swift5_capture: 0x4c8
+   __TEXT.__swift5_mpenum: 0x24
+-  __TEXT.__swift5_protos: 0xc
++  __TEXT.__swift5_protos: 0x10
+   __TEXT.__swift_as_entry: 0x8
+   __TEXT.__swift_as_ret: 0x8
+-  __TEXT.__unwind_info: 0x11a0
+-  __TEXT.__eh_frame: 0x1670
+-  __TEXT.__objc_classname: 0x119
+-  __TEXT.__objc_methname: 0x2116
+-  __TEXT.__objc_methtype: 0x70d
+-  __TEXT.__objc_stubs: 0x1d00
+-  __DATA_CONST.__got: 0x490
+-  __DATA_CONST.__const: 0x3f8
+-  __DATA_CONST.__objc_classlist: 0xa0
++  __TEXT.__unwind_info: 0x15d0
++  __TEXT.__eh_frame: 0x1bc0
++  __TEXT.__objc_classname: 0x433
++  __TEXT.__objc_methname: 0x23a2
++  __TEXT.__objc_methtype: 0x823
++  __TEXT.__objc_stubs: 0x2080
++  __DATA_CONST.__got: 0x508
++  __DATA_CONST.__const: 0x438
++  __DATA_CONST.__objc_classlist: 0xa8
+   __DATA_CONST.__objc_catlist: 0x20
+   __DATA_CONST.__objc_protolist: 0x18
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0xa00
++  __DATA_CONST.__objc_selrefs: 0xa10
+   __DATA_CONST.__objc_protorefs: 0x8
+-  __DATA_CONST.__objc_superrefs: 0x38
++  __DATA_CONST.__objc_superrefs: 0x30
+   __DATA_CONST.__objc_arraydata: 0x180
+-  __AUTH_CONST.__auth_got: 0xeb8
+-  __AUTH_CONST.__auth_ptr: 0x398
+-  __AUTH_CONST.__const: 0x34f0
+-  __AUTH_CONST.__cfstring: 0x50e0
+-  __AUTH_CONST.__objc_const: 0x16b0
++  __AUTH_CONST.__auth_got: 0xf98
++  __AUTH_CONST.__auth_ptr: 0x3f0
++  __AUTH_CONST.__const: 0x4720
++  __AUTH_CONST.__cfstring: 0x5120
++  __AUTH_CONST.__objc_const: 0x17f8
+   __AUTH_CONST.__objc_arrayobj: 0x78
+   __AUTH_CONST.__objc_intobj: 0x1c8
+   __AUTH_CONST.__objc_dictobj: 0x190
+-  __AUTH.__objc_data: 0x690
+-  __AUTH.__data: 0x2c8
+-  __DATA.__objc_ivar: 0xcc
+-  __DATA.__data: 0xc1a
+-  __DATA.__bss: 0x561d
++  __AUTH.__objc_data: 0x768
++  __AUTH.__data: 0x350
++  __DATA.__objc_ivar: 0xc8
++  __DATA.__data: 0x1052
++  __DATA.__bss: 0x8190
+   __DATA.__common: 0x70
+-  __DATA_DIRTY.__objc_data: 0x4d0
+-  __DATA_DIRTY.__data: 0x840
+-  __DATA_DIRTY.__bss: 0x1c10
++  __DATA_DIRTY.__objc_data: 0x518
++  __DATA_DIRTY.__data: 0x988
++  __DATA_DIRTY.__bss: 0x1c20
+   __DATA_DIRTY.__common: 0x30
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+
+   - /System/Library/PrivateFrameworks/GenerativeModels.framework/Versions/A/GenerativeModels
+   - /System/Library/PrivateFrameworks/OSAnalytics.framework/Versions/A/OSAnalytics
+   - /System/Library/PrivateFrameworks/RTBuddyCrashlogDecoder.framework/Versions/A/RTBuddyCrashlogDecoder
++  - /System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking
+   - /System/Library/PrivateFrameworks/Symbolication.framework/Versions/A/Symbolication
+   - /System/Library/PrivateFrameworks/Trial.framework/Versions/A/Trial
+   - /System/Library/PrivateFrameworks/TrialProto.framework/Versions/A/TrialProto
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: E93D9D26-41A2-342E-88A3-F65D87904E71
+-  Functions: 1651
+-  Symbols:   1521
++  UUID: 3EC2D570-395C-398F-B5E3-488309F62301
++  Functions: 2095
++  Symbols:   1723
+   CStrings:  0
+ 
+Symbols:
++ +[ReportViewerObjC transformReport:templateString:header:report:error:streamingBlock:]
++ -[ReportViewerObjC transformLines:withDefinitions:body:header:report:error:streamingBlock:]
++ GCC_except_table13
++ GCC_except_table14
++ GCC_except_table18
++ _OBJC_CLASS_$__TtC15CoreDiagnostics21CrashReportBodyBridge
++ _OBJC_METACLASS_$__TtC15CoreDiagnostics21CrashReportBodyBridge
++ _OUTLINED_FUNCTION_10
++ _OUTLINED_FUNCTION_11
++ _OUTLINED_FUNCTION_14
++ _OUTLINED_FUNCTION_15
++ _OUTLINED_FUNCTION_16
++ _OUTLINED_FUNCTION_2
++ _OUTLINED_FUNCTION_23
++ _OUTLINED_FUNCTION_24
++ _OUTLINED_FUNCTION_29
++ _OUTLINED_FUNCTION_3
++ _OUTLINED_FUNCTION_30
++ _OUTLINED_FUNCTION_34
++ _OUTLINED_FUNCTION_37
++ _OUTLINED_FUNCTION_39
++ _OUTLINED_FUNCTION_4
++ _OUTLINED_FUNCTION_8
++ __DATA__TtC15CoreDiagnostics21CrashReportBodyBridge
++ __INSTANCE_METHODS__TtC15CoreDiagnostics21CrashReportBodyBridge
++ __IVARS__TtC15CoreDiagnostics21CrashReportBodyBridge
++ __METACLASS_DATA__TtC15CoreDiagnostics21CrashReportBodyBridge
++ __MergedGlobals
++ ___91-[ReportViewerObjC transformLines:withDefinitions:body:header:report:error:streamingBlock:]_block_invoke
++ ___block_descriptor_105_e8_32s40s48s56s64s72s80s88bs96r_e37_v32?0"NSTextCheckingResult"8Q16^B24l
++ ___copy_helper_block_e8_32s40s48s56s64s72s80s88b96r
++ ___destroy_helper_block_e8_32s40s48s56s64s72s80s88s96r
++ ___swift_memcpy120_8
++ ___swift_memcpy17_4
++ ___swift_memcpy19_8
++ ___swift_memcpy20_8
++ ___swift_memcpy241_8
++ ___swift_memcpy257_8
++ ___swift_memcpy33_8
++ ___swift_memcpy41_8
++ ___swift_memcpy74_8
++ ___swift_memcpy96_8
++ ___unnamed_17
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV011MemoryErrorD0V10CodingKeys33_5E138B050BE1246C6263098729189924LLOSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV011MemoryErrorD0V10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV011MemoryErrorD0V10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV011MemoryErrorD0V16BlamedAllocationV10CodingKeys33_5E138B050BE1246C6263098729189924LLOSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV011MemoryErrorD0V16BlamedAllocationV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0J3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV011MemoryErrorD0V16BlamedAllocationV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0J3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultO10CodingKeys33_5E138B050BE1246C6263098729189924LLOy_x_GSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultO10CodingKeys33_5E138B050BE1246C6263098729189924LLOy_x_Gs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultO10CodingKeys33_5E138B050BE1246C6263098729189924LLOy_x_Gs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV09ProbGuardD0V10CodingKeys33_5E138B050BE1246C6263098729189924LLOSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV09ProbGuardD0V10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV09ProbGuardD0V10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV10CodingKeys33_5E138B050BE1246C6263098729189924LLOSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11MallocTraceV10CodingKeys33_5E138B050BE1246C6263098729189924LLOSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11MallocTraceV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11MallocTraceV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11ThreadStateV10CodingKeys33_5E138B050BE1246C6263098729189924LLOSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11ThreadStateV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11ThreadStateV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ESRV10CodingKeys33_5E138B050BE1246C6263098729189924LLOSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ESRV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ESRV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ErrV10CodingKeys33_5E138B050BE1246C6263098729189924LLOSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ErrV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ErrV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11ThreadStateV4TrapV10CodingKeys33_5E138B050BE1246C6263098729189924LLOSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11ThreadStateV4TrapV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV11ThreadStateV4TrapV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV5FrameV10CodingKeys33_5E138B050BE1246C6263098729189924LLOSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV5FrameV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV5FrameV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV6ThreadV10CodingKeys33_5E138B050BE1246C6263098729189924LLOSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV6ThreadV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV6ThreadV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV9UsedImageV10CodingKeys33_5E138B050BE1246C6263098729189924LLOSHAASQ
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV9UsedImageV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics15CrashReportBodyV9UsedImageV10CodingKeys33_5E138B050BE1246C6263098729189924LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 15CoreDiagnostics16CrashPatternInfoCAA0dE4TypeAA07MatcheddF0AaDP_AA0gD0
++ _associated conformance 15CoreDiagnostics16CrashPatternInfoCAA0dE4TypeAA07MatcheddF0AaDP_SE
++ _associated conformance 15CoreDiagnostics16CrashPatternInfoCAA0dE4TypeAA07MatcheddF0AaDP_Se
++ _associated conformance 15CoreDiagnostics16PanicPatternInfoCAA0dE4TypeAA07MatcheddF0AaDP_AA0gD0
++ _associated conformance 15CoreDiagnostics16PanicPatternInfoCAA0dE4TypeAA07MatcheddF0AaDP_SE
++ _associated conformance 15CoreDiagnostics16PanicPatternInfoCAA0dE4TypeAA07MatcheddF0AaDP_Se
++ _associated conformance 15CoreDiagnostics22CrashPatternDefinitionV16SymbolTransitionV10CodingKeys33_0B136AF4634B1CA49DD982E54AAED5BCLLOSHAASQ
++ _associated conformance 15CoreDiagnostics22CrashPatternDefinitionV16SymbolTransitionV10CodingKeys33_0B136AF4634B1CA49DD982E54AAED5BCLLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 15CoreDiagnostics22CrashPatternDefinitionV16SymbolTransitionV10CodingKeys33_0B136AF4634B1CA49DD982E54AAED5BCLLOs0H3KeyAAs28CustomDebugStringConvertible
++ _get_enum_tag_for_layout_string 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultOy_AC09ProbGuardD0VG
++ _get_enum_tag_for_layout_string 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultOy_AC09ProbGuardD0VGSg
++ _get_enum_tag_for_layout_string 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultOy_AC0f5ErrorD0VG
++ _get_enum_tag_for_layout_string 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultOy_AC0f5ErrorD0VGSg
++ _get_enum_tag_for_layout_string 15CoreDiagnostics30DiagnosticPatternMatchingErrorO
++ _objc_msgSend$__swift_objectForKeyedSubscript:
++ _objc_msgSend$clientWithIdentifier:
++ _objc_msgSend$commonFieldsForBody:
++ _objc_msgSend$contentsAtPath:
++ _objc_msgSend$crashReportBody:
++ _objc_msgSend$createDirectoryAtURL:withIntermediateDirectories:attributes:error:
++ _objc_msgSend$createForSubmission:metadata:options:error:writing:
++ _objc_msgSend$dataWithPropertyList:format:options:error:
++ _objc_msgSend$dateFromString:
++ _objc_msgSend$defaultManager
++ _objc_msgSend$dispose
++ _objc_msgSend$fileValue
++ _objc_msgSend$formatMemoryErrorReport:
++ _objc_msgSend$formatProbGuardReport:
++ _objc_msgSend$init
++ _objc_msgSend$initWithMachServiceName:options:
++ _objc_msgSend$interfaceWithProtocol:
++ _objc_msgSend$invalidate
++ _objc_msgSend$iterateLogsWithOptions:usingBlock:
++ _objc_msgSend$levelForFactor:withNamespaceName:
++ _objc_msgSend$propertyListWithData:options:format:error:
++ _objc_msgSend$resume
++ _objc_msgSend$setDateFormat:
++ _objc_msgSend$setLocale:
++ _objc_msgSend$setRemoteObjectInterface:
++ _objc_msgSend$synchronousRemoteObjectProxyWithErrorHandler:
++ _objc_msgSend$transformLines:withDefinitions:body:header:report:error:streamingBlock:
++ _objc_msgSend$transformReport:templateString:header:error:streamingBlock:
++ _objc_msgSend$transformReport:templateString:header:report:error:streamingBlock:
++ _objc_msgSend$transformURL:template:options:
++ _objc_msgSend$writeData:
++ _objc_msgSend$writeJetsamMemoryReportWithVisibilityEndowmentSet:audioAssertionSet:with:
++ _swift_cvw_initEnumMetadataMultiPayloadWithLayoutString
++ _swift_cvw_multiPayloadEnumGeneric_destructiveInjectEnumTag
++ _swift_cvw_multiPayloadEnumGeneric_getEnumTag
++ _swift_getTupleTypeMetadata2
++ _symbolic $s15CoreDiagnostics15PatternInfoTypeP
++ _symbolic 18MatchedPatternType_____Qz 15CoreDiagnostics15PatternInfoTypeP
++ _symbolic SS10hexAddress_SSSg15formattedSymbolSS9imageNamet
++ _symbolic Say_____G 15CoreDiagnostics15CrashReportBodyV5FrameV
++ _symbolic Say_____G 15CoreDiagnostics15CrashReportBodyV6ThreadV
++ _symbolic Say_____G 15CoreDiagnostics15CrashReportBodyV9UsedImageV
++ _symbolic Say_____G 15CoreDiagnostics22CrashPatternDefinitionV16SymbolTransitionV
++ _symbolic Say_____G s5Int64V
++ _symbolic Say_____GSg 15CoreDiagnostics22CrashPatternDefinitionV16SymbolTransitionV
++ _symbolic Si
++ _symbolic SiSg
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV011MemoryErrorD0V
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV011MemoryErrorD0V10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV011MemoryErrorD0V16BlamedAllocationV
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV011MemoryErrorD0V16BlamedAllocationV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultO10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV09ProbGuardD0V
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV09ProbGuardD0V10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV11MallocTraceV
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV11MallocTraceV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV11ThreadStateV
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV11ThreadStateV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ESRV
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ESRV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ErrV
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ErrV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV11ThreadStateV4TrapV
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV11ThreadStateV4TrapV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV16UnavailableAsNilV
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV5FrameV
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV5FrameV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV6ThreadV
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV6ThreadV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV9UsedImageV
++ _symbolic _____ 15CoreDiagnostics15CrashReportBodyV9UsedImageV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____ 15CoreDiagnostics21CrashReportBodyBridgeC
++ _symbolic _____ 15CoreDiagnostics22CrashPatternDefinitionV16SymbolTransitionV
++ _symbolic _____ 15CoreDiagnostics22CrashPatternDefinitionV16SymbolTransitionV10CodingKeys33_0B136AF4634B1CA49DD982E54AAED5BCLLO
++ _symbolic _____ 15CoreDiagnostics25DiagnosticPatternMatchingC13MatchedResultV
++ _symbolic _____ s6UInt16V
++ _symbolic _____ s6UInt64V
++ _symbolic _____Sg 15CoreDiagnostics15CrashReportBodyV11ThreadStateV
++ _symbolic _____Sg 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ESRV
++ _symbolic _____Sg 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ErrV
++ _symbolic _____Sg 15CoreDiagnostics15CrashReportBodyV11ThreadStateV4TrapV
++ _symbolic _____Sg s5Int64V
++ _symbolic _____ySS10hexAddress_SSSg15formattedSymbolSS9imageNametG s23_ContiguousArrayStorageC
++ _symbolic _____ySS5label______Sg5tracetG s23_ContiguousArrayStorageC 15CoreDiagnostics15CrashReportBodyV11MallocTraceV
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics15CrashReportBodyV011MemoryErrorG0V10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics15CrashReportBodyV011MemoryErrorG0V16BlamedAllocationV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics15CrashReportBodyV09ProbGuardG0V10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics15CrashReportBodyV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics15CrashReportBodyV11MallocTraceV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics15CrashReportBodyV11ThreadStateV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ESRV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ErrV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics15CrashReportBodyV11ThreadStateV4TrapV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics15CrashReportBodyV5FrameV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics15CrashReportBodyV6ThreadV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics15CrashReportBodyV9UsedImageV10CodingKeys33_5E138B050BE1246C6263098729189924LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 15CoreDiagnostics22CrashPatternDefinitionV16SymbolTransitionV10CodingKeys33_0B136AF4634B1CA49DD982E54AAED5BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 15CoreDiagnostics22CrashPatternDefinitionV16SymbolTransitionV10CodingKeys33_0B136AF4634B1CA49DD982E54AAED5BCLLO
++ _symbolic _____y______G 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultO AC09ProbGuardD0V
++ _symbolic _____y______G 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultO AC0f5ErrorD0V
++ _symbolic _____y______G 15CoreDiagnostics15CrashReportBodyV16UnavailableAsNilV AC11MallocTraceV
++ _symbolic _____y______GSg 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultO AC09ProbGuardD0V
++ _symbolic _____y______GSg 15CoreDiagnostics15CrashReportBodyV06MemoryD6ResultO AC0f5ErrorD0V
++ _symbolic xSg
++ _type_layout_string 15CoreDiagnostics14MatchedPatternRzlAA010DiagnosticD8MatchingC0C6ResultVy_xG
++ _type_layout_string 15CoreDiagnostics15CrashReportBodyV
++ _type_layout_string 15CoreDiagnostics15CrashReportBodyV011MemoryErrorD0V
++ _type_layout_string 15CoreDiagnostics15CrashReportBodyV011MemoryErrorD0V16BlamedAllocationV
++ _type_layout_string 15CoreDiagnostics15CrashReportBodyV09ProbGuardD0V
++ _type_layout_string 15CoreDiagnostics15CrashReportBodyV11MallocTraceV
++ _type_layout_string 15CoreDiagnostics15CrashReportBodyV11ThreadStateV
++ _type_layout_string 15CoreDiagnostics15CrashReportBodyV11ThreadStateV3ESRV
++ _type_layout_string 15CoreDiagnostics15CrashReportBodyV11ThreadStateV4TrapV
++ _type_layout_string 15CoreDiagnostics15CrashReportBodyV5FrameV
++ _type_layout_string 15CoreDiagnostics15CrashReportBodyV6ThreadV
++ _type_layout_string 15CoreDiagnostics15CrashReportBodyV9UsedImageV
++ _type_layout_string 15CoreDiagnostics22CrashPatternDefinitionV16SymbolTransitionV
++ _type_layout_string 15CoreDiagnostics30DiagnosticPatternMatchingErrorO
++ block_copy_helper.135
++ block_copy_helper.85
++ block_descriptor.137
++ block_descriptor.87
++ block_destroy_helper.136
++ block_destroy_helper.86
++ objectdestroy.18Tm
++ objectdestroy.43Tm
++ objectdestroy.76Tm
++ objectdestroy.79Tm
++ objectdestroy.98Tm
+- -[ReportViewerObjC .cxx_destruct]
+- -[ReportViewerObjC init]
+- -[ReportViewerObjC prepareTemplate:forLogType:error:]
+- -[ReportViewerObjC transformJSON:header:error:streamingBlock:]
+- -[ReportViewerObjC transformLines:withDefinitions:body:header:error:streamingBlock:]
+- GCC_except_table15
+- GCC_except_table16
+- GCC_except_table20
+- OBJC_IVAR_$_ReportViewerObjC._templates
+- _OUTLINED_FUNCTION_26
+- _OUTLINED_FUNCTION_27
+- _OUTLINED_FUNCTION_5
+- _OUTLINED_FUNCTION_7
+- __OBJC_$_INSTANCE_VARIABLES_ReportViewerObjC
+- ___84-[ReportViewerObjC transformLines:withDefinitions:body:header:error:streamingBlock:]_block_invoke
+- ___block_descriptor_97_e8_32s40s48s56s64s72s80bs88r_e37_v32?0"NSTextCheckingResult"8Q16^B24l
+- ___copy_helper_block_e8_32s40s48s56s64s72s80b88r
+- ___destroy_helper_block_e8_32s40s48s56s64s72s80s88r
+- ___swift_memcpy18_8
+- ___swift_memcpy65_8
+- __connect
+- __initialized
+- _associated conformance 15CoreDiagnostics30DiagnosticPatternMatchingErrorOSHAASQ
+- _objc_msgSend$prepareTemplate:forLogType:error:
+- _objc_msgSend$setValue:forKey:
+- _objc_msgSend$transformJSON:header:error:streamingBlock:
+- _objc_msgSend$transformLines:withDefinitions:body:header:error:streamingBlock:
+- _objc_retainAutoreleaseReturnValue
+- _symbolic Say_____G s6UInt64V
+- block_copy_helper.64
+- block_copy_helper.68
+- block_descriptor.66
+- block_descriptor.70
+- block_destroy_helper.65
+- block_destroy_helper.69
+- objectdestroy.24Tm
+- objectdestroy.45Tm
+- objectdestroy.72Tm
+
+```

@@ -1,0 +1,80 @@
+## IOSurface
+
+> `/System/Library/Frameworks/IOSurface.framework/Versions/A/IOSurface`
+
+```diff
+
+-393.3.2.0.0
+-  __TEXT.__text: 0x139a4
++393.5.7.0.0
++  __TEXT.__text: 0x13720
+   __TEXT.__auth_stubs: 0xd20
+   __TEXT.__objc_methlist: 0x9ec
+   __TEXT.__gcc_except_tab: 0x144
+   __TEXT.__const: 0x12b
+   __TEXT.__oslogstring: 0x6ae
+-  __TEXT.__cstring: 0x25a8
+-  __TEXT.__unwind_info: 0x530
++  __TEXT.__cstring: 0x25e2
++  __TEXT.__unwind_info: 0x560
+   __TEXT.__objc_classname: 0x192
+   __TEXT.__objc_methname: 0x13ce
+-  __TEXT.__objc_methtype: 0xc94
++  __TEXT.__objc_methtype: 0xc7f
+   __TEXT.__objc_stubs: 0xce0
+   __DATA_CONST.__got: 0x1a0
+-  __DATA_CONST.__const: 0x8c8
++  __DATA_CONST.__const: 0x8d0
+   __DATA_CONST.__objc_classlist: 0x68
+   __DATA_CONST.__objc_protolist: 0x20
+   __DATA_CONST.__objc_imageinfo: 0x8
+
+   __AUTH_CONST.__auth_got: 0x6a8
+   __AUTH_CONST.__auth_ptr: 0x8
+   __AUTH_CONST.__const: 0x2b8
+-  __AUTH_CONST.__cfstring: 0x1e00
++  __AUTH_CONST.__cfstring: 0x1e20
+   __AUTH_CONST.__objc_const: 0x12e0
+   __AUTH_CONST.__objc_intobj: 0x30
+   __AUTH_CONST.__objc_arrayobj: 0x30
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 9DC217FC-1E0D-3151-A371-D495F49952AE
+-  Functions: 642
+-  Symbols:   1515
++  UUID: 6A59B8B3-E55E-315B-87BF-260C95008770
++  Functions: 653
++  Symbols:   1529
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_3
++ _OUTLINED_FUNCTION_4
++ _OUTLINED_FUNCTION_5
++ _OUTLINED_FUNCTION_6
++ _OUTLINED_FUNCTION_7
++ __ZNKSt9type_infoeqB9nqe210106ERKS_
++ __ZNSt3__110shared_ptrIA_30IOSurfaceTransactionSerializedEC2B9nqe210106IS1_NS_14default_deleteIS2_EELi0EEEPT_T0_
++ __ZNSt3__112__hash_tableINS_17__hash_value_typeImP20IOSurfaceTransactionEENS_22__unordered_map_hasherImNS_4pairIKmS3_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS8_SC_SA_Lb1EEENS_9allocatorIS8_EEE11__do_rehashILb1EEEvm
++ __ZNSt3__112__hash_tableINS_17__hash_value_typeImP20IOSurfaceTransactionEENS_22__unordered_map_hasherImNS_4pairIKmS3_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS8_SC_SA_Lb1EEENS_9allocatorIS8_EEE25__emplace_unique_key_argsImJRKNS_21piecewise_construct_tENS_5tupleIJRS7_EEENSN_IJEEEEEENS6_INS_15__hash_iteratorIPNS_11__hash_nodeIS4_PvEEEEbEERKT_DpOT0_
++ __ZNSt3__112__hash_tableINS_17__hash_value_typeImP20IOSurfaceTransactionEENS_22__unordered_map_hasherImNS_4pairIKmS3_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS8_SC_SA_Lb1EEENS_9allocatorIS8_EEE4findImEENS_15__hash_iteratorIPNS_11__hash_nodeIS4_PvEEEERKT_
++ __ZNSt3__112__hash_tableINS_17__hash_value_typeImP20IOSurfaceTransactionEENS_22__unordered_map_hasherImNS_4pairIKmS3_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS8_SC_SA_Lb1EEENS_9allocatorIS8_EEE8__rehashILb1EEEvm
++ __ZNSt3__112__hash_tableINS_17__hash_value_typeImP20IOSurfaceTransactionEENS_22__unordered_map_hasherImNS_4pairIKmS3_EENS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS8_SC_SA_Lb1EEENS_9allocatorIS8_EEED2Ev
++ __ZNSt3__119__shared_weak_count16__release_sharedB9nqe210106Ev
++ __ZSt28__throw_bad_array_new_lengthB9nqe210106v
++ _createSidebandVideoPropertiesLookupIDFromStruct
++ _kIOSurfaceSidebandVideoPropertiesLookupID
++ _sniffSidebandVideoPropertiesLookupIDKeyToStruct
+- __ZNKSt9type_infoeqB8ne200100ERKS_
+- __ZNSt3__110shared_ptrIA_30IOSurfaceTransactionSerializedEC2B8ne200100IS1_NS_14default_deleteIS2_EELi0EEEPT_T0_
+- __ZNSt3__112__hash_tableINS_17__hash_value_typeImP20IOSurfaceTransactionEENS_22__unordered_map_hasherImS4_NS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS4_S9_S7_Lb1EEENS_9allocatorIS4_EEE11__do_rehashILb1EEEvm
+- __ZNSt3__112__hash_tableINS_17__hash_value_typeImP20IOSurfaceTransactionEENS_22__unordered_map_hasherImS4_NS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS4_S9_S7_Lb1EEENS_9allocatorIS4_EEE25__emplace_unique_key_argsImJRKNS_21piecewise_construct_tENS_5tupleIJRKmEEENSK_IJEEEEEENS_4pairINS_15__hash_iteratorIPNS_11__hash_nodeIS4_PvEEEEbEERKT_DpOT0_
+- __ZNSt3__112__hash_tableINS_17__hash_value_typeImP20IOSurfaceTransactionEENS_22__unordered_map_hasherImS4_NS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS4_S9_S7_Lb1EEENS_9allocatorIS4_EEE4findImEENS_15__hash_iteratorIPNS_11__hash_nodeIS4_PvEEEERKT_
+- __ZNSt3__112__hash_tableINS_17__hash_value_typeImP20IOSurfaceTransactionEENS_22__unordered_map_hasherImS4_NS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS4_S9_S7_Lb1EEENS_9allocatorIS4_EEE8__rehashILb1EEEvm
+- __ZNSt3__112__hash_tableINS_17__hash_value_typeImP20IOSurfaceTransactionEENS_22__unordered_map_hasherImS4_NS_4hashImEENS_8equal_toImEELb1EEENS_21__unordered_map_equalImS4_S9_S7_Lb1EEENS_9allocatorIS4_EEED2Ev
+- __ZNSt3__119__shared_weak_count16__release_sharedB8ne200100Ev
+- __ZSt28__throw_bad_array_new_lengthB8ne200100v
+
+```

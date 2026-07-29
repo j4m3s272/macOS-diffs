@@ -1,0 +1,382 @@
+## cvmkfs
+
+> `/System/Library/Filesystems/acfs.fs/Contents/bin/cvmkfs`
+
+```diff
+
+-795.0.4.0.0
+-  __TEXT.__text: 0x926b4
++804.100.3.0.0
++  __TEXT.__text: 0x91fcc
+   __TEXT.__auth_stubs: 0x13e0
+   __TEXT.__init_offsets: 0x4
+-  __TEXT.__const: 0xc7a0
+-  __TEXT.__cstring: 0x20986
++  __TEXT.__const: 0xc910
++  __TEXT.__cstring: 0x20e61
+   __TEXT.__gcc_except_tab: 0x5b8
+-  __TEXT.__unwind_info: 0x1a50
++  __TEXT.__unwind_info: 0x1a70
+   __DATA_CONST.__auth_got: 0x9f8
+   __DATA_CONST.__got: 0xb8
+   __DATA_CONST.__auth_ptr: 0x20
+-  __DATA_CONST.__const: 0x700
++  __DATA_CONST.__const: 0x708
+   __DATA_CONST.__cfstring: 0x460
+-  __DATA.__data: 0x26028
++  __DATA.__data: 0x261d0
+   __DATA.__common: 0x14310
+   __DATA.__bss: 0x13c90
+   - /System/Library/Filesystems/acfs.fs/Contents/lib/libprotobuf.2.6.1.dylib
+
+   - /usr/lib/libcompression.dylib
+   - /usr/lib/libxml2.2.dylib
+   - /usr/lib/libz.1.dylib
+-  UUID: 9F7A5776-A147-3F97-8D2B-11C0A8BAF190
+-  Functions: 2249
+-  Symbols:   13414
++  UUID: 97FC82CB-3DBD-3EF5-A688-06A38B95C2ED
++  Functions: 2281
++  Symbols:   13573
+   CStrings:  0
+ 
+Symbols:
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/buildinfo/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../buildinfo/libbuildinfo.a(build.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/liblz4_darwin/liblz4.a(lz4_darwin.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/libsnatomic_darwin/libsnatomic.a(rs_atomic_darwin.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/libzeromq_darwin/libzeromq.a(O_ctx.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/libzeromq_darwin/libzeromq.a(O_fd.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/libzeromq_darwin/libzeromq.a(O_msg.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/libzeromq_darwin/libzeromq.a(O_ring.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/libzeromq_darwin/libzeromq.a(O_socket.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../authlib/libcvfsauth.a(auth_connection.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../authlib/libcvfsauth.a(auth_globals.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../authlib/libcvfsauth.a(md5.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../authlib/libcvfsauth.a(utilities.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../extapi/libcvextapi.a(cvapi.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(build_tag.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(cfgi.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(cvuuid.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(disks.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(dk_nomad.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(do_sum.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(efi_gpt.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(efi_util.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(fsm_cfgparse.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(mcan_toc.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(program_init.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(snfs_cverr.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(stripe_group.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(utils.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(xcvlabel.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libglobals-static.a(globals.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(buf.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(inode.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(journal.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(jrn_recover.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(l2bc.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(sb.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(sb_core.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(FsCfg.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(ascii.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(cfgparse.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(confgrammar.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(config.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(conflexer.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(data_disks.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(data_disktype.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(data_names.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(data_stripes.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(expandable_buffer.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(msg.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(splay.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(xml.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libfsmcomm/libfsmcomm-static.a(altpmap.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libfsmcomm/libfsmcomm-static.a(fsmcomm.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libfsmcomm/libfsmcomm-static.a(fsmsubrs.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libfsmcomm/libfsmcomm-static.a(pxsubr.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libfsmcomm/libfsmcomm-static.a(rerecv.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libcrc32-static.a(crc32.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(alloc.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(brandcfg.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(cvlogger.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(cvras.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(dopanic.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(fmt_syserror.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(fsports.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(getroot.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(hash_table.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(hist.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(list.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(logger.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(memsize.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(msleep.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(mutex.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(pollutil.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(pretty_print.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(priv_check.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(rawip.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(rdwrlk.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(resolvshim.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(rss.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(sid_subr.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(sn_fsname.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(sn_mmap.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(snfscfg.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(snfsio.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(snfslog.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(snprintf.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(sock46.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(strint.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(subr.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(subr2.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(thread_common.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(thrpri.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(timer.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(tmspec.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(utf8.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libzmq-util-static.a(marshal.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../metalib/libmetalib-static.a(binodecnv.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../metalib/libmetalib-static.a(fl.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../metalib/libmetalib-static.a(flbt.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../metalib/libmetalib-static.a(inode_tree_map.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../metalib/libmetalib-static.a(inodecnv.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../metalib/libmetalib-static.a(meta_alloc.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../physio/libphysio-static.a(icb.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../physio/libphysio-static.a(physio.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../physio/libphysio-static.a(physio_init.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(libqustat.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(qustat_archive.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(qustat_cfg.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(qustat_log.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(qustat_os_stats.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(qustat_print.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(qustat_rec.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(marshal_qustat.cc.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(qustat.pb.cc.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(qustat_cmd.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(qustat_msg.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(qustat_pub_group.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(qustat_publish.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(qustat_thread.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(dirhash.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_datafuncs.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_dump.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_insert.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_lookup.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_misc.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_node.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_payload.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_pfuncs.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_split.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/CMakeFiles/cvmkfs.dir/cvmkfs.c.o
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/libcvfssubrs.a(cow.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/libcvfssubrs.a(cvfssubrs.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/libcvfssubrs.a(cvinode.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/libcvfssubrs.a(inotab.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/libcvfssubrs.a(inplace_bt.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/libcvfssubrs.a(space_alloc.c.o)
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Binaries/XsanFS/install/TempContent/Objects/snfs/libconfig/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/lib/liblz4_darwin/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/lib/libsnatomic_darwin/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/lib/libzeromq_darwin/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/authlib/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/cvfsck/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/extapi/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/fsmlib/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/include/common/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/journal/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/libconfig/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/libfsmcomm/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/libutil/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/metalib/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/physio/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/qustat/libqustat/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/qustat/libqustat/nomad_pb/
++ /AppleInternal/Library/BuildRoots/4~CLdeugBi5t2GPjG3FY35ModG0EC4yIScFbHytQY/Library/Caches/com.apple.xbs/TemporaryDirectory.BKCk8S/Sources/XsanFS/snfs/snbtree/
++ _MediaSorting
++ _OUTLINED_FUNCTION_4
++ _OUTLINED_FUNCTION_5
++ _OUTLINED_FUNCTION_6
++ _OUTLINED_FUNCTION_7
++ _OUTLINED_FUNCTION_8
++ addDictForNode.cold.1
++ add_to_user_space.cold.1
++ add_to_user_space.cold.2
++ add_to_user_space.cold.3
++ cfg_yy_create_buffer.cold.1
++ cfg_yy_create_buffer.cold.2
++ cfg_yy_scan_buffer.cold.1
++ cfg_yy_scan_bytes.cold.1
++ cfg_yy_scan_bytes.cold.2
++ cfg_yyensure_buffer_stack.cold.1
++ cfg_yyensure_buffer_stack.cold.2
++ cfg_yylex.cold.1
++ cfg_yylex.cold.2
++ cfg_yylex.cold.3
++ cfg_yylex.cold.4
++ set_fsblocksize.cold.1
++ set_fsblocksize.cold.2
++ set_fsblocksize.cold.3
++ set_fsblocksize.cold.4
++ temp_file_open.cold.1
++ temp_file_open.cold.2
++ temp_file_open.cold.3
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/buildinfo/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../buildinfo/libbuildinfo.a(build.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/liblz4_darwin/liblz4.a(lz4_darwin.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/libsnatomic_darwin/libsnatomic.a(rs_atomic_darwin.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/libzeromq_darwin/libzeromq.a(O_ctx.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/libzeromq_darwin/libzeromq.a(O_fd.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/libzeromq_darwin/libzeromq.a(O_msg.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/libzeromq_darwin/libzeromq.a(O_ring.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../../lib/libzeromq_darwin/libzeromq.a(O_socket.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../authlib/libcvfsauth.a(auth_connection.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../authlib/libcvfsauth.a(auth_globals.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../authlib/libcvfsauth.a(md5.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../authlib/libcvfsauth.a(utilities.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../extapi/libcvextapi.a(cvapi.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(build_tag.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(cfgi.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(cvuuid.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(disks.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(dk_nomad.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(do_sum.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(efi_gpt.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(efi_util.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(fsm_cfgparse.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(mcan_toc.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(program_init.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(snfs_cverr.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(stripe_group.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(utils.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libfsmlib-static.a(xcvlabel.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../fsmlib/libglobals-static.a(globals.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(buf.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(inode.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(journal.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(jrn_recover.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(l2bc.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(sb.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../journal/libjournal-static.a(sb_core.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(FsCfg.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(ascii.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(cfgparse.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(confgrammar.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(config.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(conflexer.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(data_disks.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(data_disktype.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(data_names.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(data_stripes.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(expandable_buffer.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(msg.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(splay.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libconfig/libconfig-static.a(xml.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libfsmcomm/libfsmcomm-static.a(altpmap.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libfsmcomm/libfsmcomm-static.a(fsmcomm.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libfsmcomm/libfsmcomm-static.a(fsmsubrs.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libfsmcomm/libfsmcomm-static.a(pxsubr.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libfsmcomm/libfsmcomm-static.a(rerecv.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libcrc32-static.a(crc32.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(alloc.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(brandcfg.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(cvlogger.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(cvras.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(dopanic.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(fmt_syserror.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(fsports.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(getroot.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(hash_table.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(hist.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(list.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(logger.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(memsize.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(msleep.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(mutex.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(pollutil.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(pretty_print.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(priv_check.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(rawip.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(rdwrlk.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(resolvshim.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(rss.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(sid_subr.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(sn_fsname.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(sn_mmap.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(snfscfg.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(snfsio.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(snfslog.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(snprintf.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(sock46.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(strint.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(subr.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(subr2.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(thread_common.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(thrpri.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(timer.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(tmspec.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libsnutil-static.a(utf8.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../libutil/libzmq-util-static.a(marshal.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../metalib/libmetalib-static.a(binodecnv.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../metalib/libmetalib-static.a(fl.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../metalib/libmetalib-static.a(flbt.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../metalib/libmetalib-static.a(inode_tree_map.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../metalib/libmetalib-static.a(inodecnv.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../metalib/libmetalib-static.a(meta_alloc.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../physio/libphysio-static.a(icb.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../physio/libphysio-static.a(physio.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../physio/libphysio-static.a(physio_init.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(libqustat.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(qustat_archive.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(qustat_cfg.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(qustat_log.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(qustat_os_stats.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(qustat_print.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-static.a(qustat_rec.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(marshal_qustat.cc.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(qustat.pb.cc.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(qustat_cmd.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(qustat_msg.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(qustat_pub_group.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(qustat_publish.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../qustat/libqustat/libqustat-util-static.a(qustat_thread.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(dirhash.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_datafuncs.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_dump.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_insert.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_lookup.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_misc.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_node.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_payload.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_pfuncs.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/../snbtree/libsnbtree-static.a(snbt_split.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/CMakeFiles/cvmkfs.dir/cvmkfs.c.o
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/libcvfssubrs.a(cow.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/libcvfssubrs.a(cvfssubrs.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/libcvfssubrs.a(cvinode.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/libcvfssubrs.a(inotab.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/libcvfssubrs.a(inplace_bt.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/cvfsck/libcvfssubrs.a(space_alloc.c.o)
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Binaries/XsanFS/install/TempContent/Objects/snfs/libconfig/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/lib/liblz4_darwin/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/lib/libsnatomic_darwin/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/lib/libzeromq_darwin/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/authlib/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/cvfsck/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/extapi/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/fsmlib/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/include/common/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/journal/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/libconfig/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/libfsmcomm/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/libutil/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/metalib/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/physio/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/qustat/libqustat/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/qustat/libqustat/nomad_pb/
+- /AppleInternal/Library/BuildRoots/4~CHzhugDFMG-W9iS0W_yCs697bVkHlGCmhUBYOfw/Library/Caches/com.apple.xbs/Sources/XsanFS/snfs/snbtree/
+- _check_sid
+
+```

@@ -1,0 +1,704 @@
+## GameServicesCore
+
+> `/System/Library/PrivateFrameworks/GameServicesCore.framework/Versions/A/GameServicesCore`
+
+```diff
+
+-820.3.10.0.0
+-  __TEXT.__text: 0x24a538
+-  __TEXT.__auth_stubs: 0x5800
+-  __TEXT.__const: 0x1c960
+-  __TEXT.__swift5_typeref: 0x8fec
+-  __TEXT.__swift_as_entry: 0xe40
+-  __TEXT.__swift_as_ret: 0x1200
+-  __TEXT.__cstring: 0x457f
+-  __TEXT.__oslogstring: 0x2125
+-  __TEXT.__swift5_capture: 0x48c
+-  __TEXT.__constg_swiftt: 0x40dc
+-  __TEXT.__swift5_reflstr: 0x2ee6
+-  __TEXT.__swift5_fieldmd: 0x42e0
+-  __TEXT.__swift5_protos: 0x94
+-  __TEXT.__swift5_proto: 0x1048
+-  __TEXT.__swift5_types: 0x450
+-  __TEXT.__swift5_assocty: 0xbe8
+-  __TEXT.__swift5_acfuncs: 0xc80
++820.4.21.1.3
++  __TEXT.__text: 0x261af0
++  __TEXT.__auth_stubs: 0x5b60
++  __TEXT.__objc_methlist: 0x224
++  __TEXT.__const: 0x1dd70
++  __TEXT.__swift5_typeref: 0x94a6
++  __TEXT.__swift_as_entry: 0xf3c
++  __TEXT.__swift_as_ret: 0x1378
++  __TEXT.__cstring: 0x310f
++  __TEXT.__oslogstring: 0x27d7
++  __TEXT.__swift5_capture: 0x4dc
++  __TEXT.__constg_swiftt: 0x46b8
++  __TEXT.__swift5_reflstr: 0x32a6
++  __TEXT.__swift5_fieldmd: 0x46dc
++  __TEXT.__swift5_protos: 0xa0
++  __TEXT.__swift5_proto: 0x1114
++  __TEXT.__swift5_types: 0x4b0
++  __TEXT.__swift5_assocty: 0xc50
+   __TEXT.__swift5_builtin: 0x8c
+   __TEXT.__swift5_mpenum: 0x10
+-  __TEXT.__unwind_info: 0xbb90
+-  __TEXT.__eh_frame: 0x21708
+-  __TEXT.__objc_methname: 0x63c
+-  __DATA_CONST.__got: 0x14d0
+-  __DATA_CONST.__const: 0x1f0
+-  __DATA_CONST.__objc_classlist: 0x150
++  __TEXT.__swift5_acfuncs: 0xc94
++  __TEXT.__unwind_info: 0xc960
++  __TEXT.__eh_frame: 0x24738
++  __TEXT.__objc_classname: 0xdd7
++  __TEXT.__objc_methname: 0x19fa
++  __TEXT.__objc_methtype: 0x652
++  __TEXT.__objc_stubs: 0xd60
++  __DATA_CONST.__got: 0x15c0
++  __DATA_CONST.__const: 0x1d8
++  __DATA_CONST.__objc_classlist: 0x190
++  __DATA_CONST.__objc_protolist: 0x30
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x288
+-  __AUTH_CONST.__auth_got: 0x2c00
+-  __AUTH_CONST.__auth_ptr: 0x1790
+-  __AUTH_CONST.__const: 0x93a0
+-  __AUTH_CONST.__objc_const: 0x31c8
+-  __AUTH.__objc_data: 0x6e0
+-  __AUTH.__data: 0x2af8
+-  __DATA.__data: 0x42e0
+-  __DATA.__common: 0xf0
+-  __DATA.__bss: 0x1ec58
+-  __DATA_DIRTY.__objc_data: 0x1e0
+-  __DATA_DIRTY.__data: 0x1218
+-  __DATA_DIRTY.__bss: 0x1910
+-  __DATA_DIRTY.__common: 0xc8
++  __DATA_CONST.__objc_selrefs: 0x488
++  __DATA_CONST.__objc_protorefs: 0x18
++  __AUTH_CONST.__auth_got: 0x2db8
++  __AUTH_CONST.__auth_ptr: 0x1820
++  __AUTH_CONST.__const: 0x9b50
++  __AUTH_CONST.__objc_const: 0x39b0
++  __AUTH.__objc_data: 0x570
++  __AUTH.__data: 0x2518
++  __DATA.__data: 0x4410
++  __DATA.__bss: 0x1ee18
++  __DATA.__common: 0x80
++  __DATA_DIRTY.__objc_data: 0x4b0
++  __DATA_DIRTY.__data: 0x20f8
++  __DATA_DIRTY.__common: 0x158
++  __DATA_DIRTY.__bss: 0x30f0
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
++  - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+   - /System/Library/Frameworks/Contacts.framework/Versions/A/Contacts
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/swift/libswiftAccelerate.dylib
+-  - /usr/lib/swift/libswiftCompression.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+   - /usr/lib/swift/libswiftCoreImage.dylib
+
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftObservation.dylib
+   - /usr/lib/swift/libswiftQuartzCore.dylib
++  - /usr/lib/swift/libswiftSpatial.dylib
+   - /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 3D934C23-4D59-3181-983E-1241C4F7DF09
+-  Functions: 14109
+-  Symbols:   8189
++  UUID: C96AA424-307F-3C73-8140-DD0459EFA003
++  Functions: 15921
++  Symbols:   10073
+   CStrings:  0
+ 
+Symbols:
++ _MergedGlobals.202
++ _MergedGlobals.295
++ _MergedGlobals.402
++ _MergedGlobals.49
++ _OBJC_CLASS_$_AMSProcessInfo
++ _OBJC_CLASS_$_AMSURLRequest
++ _OBJC_CLASS_$_AMSURLRequestEncoder
++ _OBJC_CLASS_$_AMSURLResult
++ _OBJC_CLASS_$_AMSURLSession
++ _OBJC_CLASS_$_NSObject
++ _OBJC_CLASS_$_NSRunningApplication
++ _OBJC_CLASS_$_NSURLSessionConfiguration
++ _OBJC_CLASS_$_NSUserDefaults
++ _OBJC_CLASS_$_NSWorkspace
++ _OBJC_CLASS_$_NSWorkspaceOpenConfiguration
++ _OBJC_CLASS_$__TtC16GameServicesCore23GKAMSURLSessionDelegate
++ _OBJC_METACLASS_$_NSObject
++ _OBJC_METACLASS_$__TtC16GameServicesCore23GKAMSURLSessionDelegate
++ _OUTLINED_FUNCTION_638
++ _OUTLINED_FUNCTION_639
++ _OUTLINED_FUNCTION_640
++ _OUTLINED_FUNCTION_641
++ _OUTLINED_FUNCTION_642
++ _OUTLINED_FUNCTION_643
++ _OUTLINED_FUNCTION_644
++ _OUTLINED_FUNCTION_645
++ _OUTLINED_FUNCTION_646
++ _OUTLINED_FUNCTION_647
++ _OUTLINED_FUNCTION_648
++ _OUTLINED_FUNCTION_649
++ _OUTLINED_FUNCTION_650
++ _OUTLINED_FUNCTION_651
++ _OUTLINED_FUNCTION_652
++ _OUTLINED_FUNCTION_653
++ _OUTLINED_FUNCTION_654
++ _OUTLINED_FUNCTION_655
++ _OUTLINED_FUNCTION_656
++ _OUTLINED_FUNCTION_657
++ _OUTLINED_FUNCTION_658
++ _OUTLINED_FUNCTION_659
++ _OUTLINED_FUNCTION_660
++ _OUTLINED_FUNCTION_661
++ _OUTLINED_FUNCTION_662
++ _OUTLINED_FUNCTION_663
++ _OUTLINED_FUNCTION_664
++ _OUTLINED_FUNCTION_665
++ _OUTLINED_FUNCTION_666
++ _OUTLINED_FUNCTION_667
++ _OUTLINED_FUNCTION_668
++ _OUTLINED_FUNCTION_669
++ _OUTLINED_FUNCTION_670
++ _OUTLINED_FUNCTION_671
++ _OUTLINED_FUNCTION_672
++ _OUTLINED_FUNCTION_673
++ _OUTLINED_FUNCTION_674
++ _OUTLINED_FUNCTION_675
++ _OUTLINED_FUNCTION_676
++ _OUTLINED_FUNCTION_677
++ _OUTLINED_FUNCTION_678
++ _OUTLINED_FUNCTION_679
++ _OUTLINED_FUNCTION_680
++ _OUTLINED_FUNCTION_681
++ _OUTLINED_FUNCTION_682
++ _OUTLINED_FUNCTION_683
++ _OUTLINED_FUNCTION_684
++ _OUTLINED_FUNCTION_685
++ _OUTLINED_FUNCTION_686
++ _OUTLINED_FUNCTION_687
++ _OUTLINED_FUNCTION_688
++ _OUTLINED_FUNCTION_689
++ _OUTLINED_FUNCTION_690
++ _OUTLINED_FUNCTION_691
++ _OUTLINED_FUNCTION_692
++ _OUTLINED_FUNCTION_693
++ _OUTLINED_FUNCTION_694
++ _OUTLINED_FUNCTION_695
++ _OUTLINED_FUNCTION_696
++ _OUTLINED_FUNCTION_697
++ _OUTLINED_FUNCTION_698
++ _OUTLINED_FUNCTION_699
++ _OUTLINED_FUNCTION_700
++ _OUTLINED_FUNCTION_701
++ _OUTLINED_FUNCTION_702
++ _OUTLINED_FUNCTION_703
++ _OUTLINED_FUNCTION_704
++ _OUTLINED_FUNCTION_705
++ _OUTLINED_FUNCTION_706
++ _OUTLINED_FUNCTION_707
++ _OUTLINED_FUNCTION_708
++ _OUTLINED_FUNCTION_709
++ _OUTLINED_FUNCTION_710
++ _OUTLINED_FUNCTION_711
++ _OUTLINED_FUNCTION_712
++ _OUTLINED_FUNCTION_713
++ _OUTLINED_FUNCTION_714
++ _OUTLINED_FUNCTION_715
++ _OUTLINED_FUNCTION_716
++ _OUTLINED_FUNCTION_717
++ _OUTLINED_FUNCTION_718
++ _OUTLINED_FUNCTION_719
++ _OUTLINED_FUNCTION_720
++ _OUTLINED_FUNCTION_721
++ _OUTLINED_FUNCTION_722
++ _OUTLINED_FUNCTION_723
++ _OUTLINED_FUNCTION_724
++ _OUTLINED_FUNCTION_725
++ _OUTLINED_FUNCTION_726
++ _OUTLINED_FUNCTION_727
++ _OUTLINED_FUNCTION_728
++ _OUTLINED_FUNCTION_729
++ _OUTLINED_FUNCTION_730
++ _OUTLINED_FUNCTION_731
++ _OUTLINED_FUNCTION_732
++ _OUTLINED_FUNCTION_733
++ _OUTLINED_FUNCTION_734
++ _OUTLINED_FUNCTION_735
++ _OUTLINED_FUNCTION_736
++ _OUTLINED_FUNCTION_737
++ _OUTLINED_FUNCTION_738
++ _OUTLINED_FUNCTION_739
++ _OUTLINED_FUNCTION_740
++ _OUTLINED_FUNCTION_741
++ _OUTLINED_FUNCTION_742
++ _OUTLINED_FUNCTION_743
++ _OUTLINED_FUNCTION_744
++ _OUTLINED_FUNCTION_745
++ _OUTLINED_FUNCTION_746
++ _OUTLINED_FUNCTION_747
++ _OUTLINED_FUNCTION_748
++ _OUTLINED_FUNCTION_749
++ _OUTLINED_FUNCTION_750
++ _OUTLINED_FUNCTION_751
++ _OUTLINED_FUNCTION_752
++ _OUTLINED_FUNCTION_753
++ _OUTLINED_FUNCTION_754
++ _OUTLINED_FUNCTION_755
++ _OUTLINED_FUNCTION_756
++ _OUTLINED_FUNCTION_757
++ _OUTLINED_FUNCTION_758
++ _OUTLINED_FUNCTION_759
++ _OUTLINED_FUNCTION_760
++ _OUTLINED_FUNCTION_761
++ _OUTLINED_FUNCTION_762
++ _OUTLINED_FUNCTION_763
++ _OUTLINED_FUNCTION_764
++ _OUTLINED_FUNCTION_765
++ _OUTLINED_FUNCTION_766
++ _OUTLINED_FUNCTION_767
++ _OUTLINED_FUNCTION_768
++ _OUTLINED_FUNCTION_769
++ _OUTLINED_FUNCTION_770
++ _OUTLINED_FUNCTION_771
++ _OUTLINED_FUNCTION_772
++ _OUTLINED_FUNCTION_773
++ _OUTLINED_FUNCTION_774
++ _OUTLINED_FUNCTION_775
++ _OUTLINED_FUNCTION_776
++ _OUTLINED_FUNCTION_777
++ _OUTLINED_FUNCTION_778
++ _OUTLINED_FUNCTION_779
++ _OUTLINED_FUNCTION_780
++ _OUTLINED_FUNCTION_781
++ _OUTLINED_FUNCTION_782
++ _OUTLINED_FUNCTION_783
++ _OUTLINED_FUNCTION_784
++ _OUTLINED_FUNCTION_785
++ _OUTLINED_FUNCTION_786
++ _OUTLINED_FUNCTION_787
++ _OUTLINED_FUNCTION_788
++ _OUTLINED_FUNCTION_789
++ _OUTLINED_FUNCTION_790
++ _OUTLINED_FUNCTION_791
++ _OUTLINED_FUNCTION_792
++ _OUTLINED_FUNCTION_793
++ _OUTLINED_FUNCTION_794
++ _OUTLINED_FUNCTION_795
++ _OUTLINED_FUNCTION_796
++ _OUTLINED_FUNCTION_797
++ _OUTLINED_FUNCTION_798
++ _OUTLINED_FUNCTION_799
++ _OUTLINED_FUNCTION_800
++ _OUTLINED_FUNCTION_801
++ _OUTLINED_FUNCTION_802
++ _OUTLINED_FUNCTION_803
++ _OUTLINED_FUNCTION_804
++ _OUTLINED_FUNCTION_805
++ _OUTLINED_FUNCTION_806
++ _OUTLINED_FUNCTION_807
++ _OUTLINED_FUNCTION_808
++ _OUTLINED_FUNCTION_809
++ _OUTLINED_FUNCTION_810
++ _OUTLINED_FUNCTION_811
++ _OUTLINED_FUNCTION_812
++ _OUTLINED_FUNCTION_813
++ _OUTLINED_FUNCTION_814
++ _OUTLINED_FUNCTION_815
++ _OUTLINED_FUNCTION_816
++ _OUTLINED_FUNCTION_817
++ _OUTLINED_FUNCTION_818
++ _OUTLINED_FUNCTION_819
++ _OUTLINED_FUNCTION_820
++ _OUTLINED_FUNCTION_821
++ _OUTLINED_FUNCTION_822
++ _OUTLINED_FUNCTION_823
++ _OUTLINED_FUNCTION_824
++ _OUTLINED_FUNCTION_825
++ _OUTLINED_FUNCTION_826
++ _OUTLINED_FUNCTION_827
++ _OUTLINED_FUNCTION_828
++ _OUTLINED_FUNCTION_829
++ _OUTLINED_FUNCTION_830
++ _OUTLINED_FUNCTION_831
++ _OUTLINED_FUNCTION_832
++ _OUTLINED_FUNCTION_833
++ _OUTLINED_FUNCTION_834
++ _OUTLINED_FUNCTION_835
++ _OUTLINED_FUNCTION_836
++ _PROTOCOLS__TtC16GameServicesCore23GKAMSURLSessionDelegate.70
++ __DATA__TtC16GameServicesCore12GamesCLIRoot
++ __DATA__TtC16GameServicesCore15GamesCLIService
++ __DATA__TtC16GameServicesCore15OnboardingStore
++ __DATA__TtC16GameServicesCore16GKACAccountStore
++ __DATA__TtC16GameServicesCore22RealGamePolicyProvider
++ __DATA__TtC16GameServicesCore23GKAMSURLSessionDelegate
++ __DATA__TtC16GameServicesCore30DefaultOnboardingStoreRegistry
++ __DATA__TtC16GameServicesCoreP33_5F73BC47DBF9609F5E5744B5CA3F530E15GKAMSURLSession
++ __DATA__TtCV16GameServicesCoreP33_1A01717DE03223D061650228FD41382C23OnboardingStoreSchemaV115CrossUseConsent
++ __INSTANCE_METHODS__TtC16GameServicesCore23GKAMSURLSessionDelegate
++ __IVARS__TtC16GameServicesCore12GamesCLIRoot
++ __IVARS__TtC16GameServicesCore15GamesCLIService
++ __IVARS__TtC16GameServicesCore15OnboardingStore
++ __IVARS__TtC16GameServicesCore22RealGamePolicyProvider
++ __IVARS__TtC16GameServicesCore23GKAMSURLSessionDelegate
++ __IVARS__TtC16GameServicesCore30DefaultOnboardingStoreRegistry
++ __IVARS__TtC16GameServicesCoreP33_5F73BC47DBF9609F5E5744B5CA3F530E15GKAMSURLSession
++ __IVARS__TtCV16GameServicesCoreP33_1A01717DE03223D061650228FD41382C23OnboardingStoreSchemaV115CrossUseConsent
++ __METACLASS_DATA__TtC16GameServicesCore12GamesCLIRoot
++ __METACLASS_DATA__TtC16GameServicesCore15GamesCLIService
++ __METACLASS_DATA__TtC16GameServicesCore15OnboardingStore
++ __METACLASS_DATA__TtC16GameServicesCore16GKACAccountStore
++ __METACLASS_DATA__TtC16GameServicesCore22RealGamePolicyProvider
++ __METACLASS_DATA__TtC16GameServicesCore23GKAMSURLSessionDelegate
++ __METACLASS_DATA__TtC16GameServicesCore30DefaultOnboardingStoreRegistry
++ __METACLASS_DATA__TtC16GameServicesCoreP33_5F73BC47DBF9609F5E5744B5CA3F530E15GKAMSURLSession
++ __METACLASS_DATA__TtCV16GameServicesCoreP33_1A01717DE03223D061650228FD41382C23OnboardingStoreSchemaV115CrossUseConsent
++ __OBJC_$_PROP_LIST_NSObject
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_NSObject
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_AMSURLProtocolDelegate
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSObject
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSURLSessionDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_AMSURLProtocolDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_NSObject
++ __OBJC_$_PROTOCOL_METHOD_TYPES_NSURLSessionDelegate
++ __OBJC_$_PROTOCOL_REFS_AMSURLProtocolDelegate
++ __OBJC_$_PROTOCOL_REFS_NSURLSessionDelegate
++ __OBJC_LABEL_PROTOCOL_$_AMSURLProtocolDelegate
++ __OBJC_LABEL_PROTOCOL_$_NSObject
++ __OBJC_LABEL_PROTOCOL_$_NSURLSessionDelegate
++ __OBJC_PROTOCOL_$_AMSURLProtocolDelegate
++ __OBJC_PROTOCOL_$_NSObject
++ __OBJC_PROTOCOL_$_NSURLSessionDelegate
++ __PROTOCOLS__TtC16GameServicesCore23GKAMSURLSessionDelegate
++ ___swift_assign_boxed_opaque_existential_1
++ ___swift_memcpy57_8
++ ___swift_memcpy81_8
++ ___swift_project_boxed_opaque_existential_0
++ __swift_FORCE_LOAD_$_swiftSpatial
++ __swift_FORCE_LOAD_$_swiftSpatial_$_GameServicesCore
++ __swift_dead_method_stub
++ __swift_stdlib_reportUnimplementedInitializer
++ _associated conformance 16GameServicesCore0A10PolicyDataV0A12MetadataHintO10CodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLOSHAASQ
++ _associated conformance 16GameServicesCore0A10PolicyDataV0A12MetadataHintO10CodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 16GameServicesCore0A10PolicyDataV0A12MetadataHintO10CodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 16GameServicesCore0A10PolicyDataV0A12MetadataHintO21DisplayNameCodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLOs0J3KeyAAs23CustomStringConvertible
++ _associated conformance 16GameServicesCore0A10PolicyDataV0A12MetadataHintO21DisplayNameCodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLOs0J3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 16GameServicesCore0A10PolicyDataV0A12MetadataHintO23ExecutableURLCodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLOs9CodingKeyAAs23CustomStringConvertible
++ _associated conformance 16GameServicesCore0A10PolicyDataV0A12MetadataHintO23ExecutableURLCodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLOs9CodingKeyAAs28CustomDebugStringConvertible
++ _associated conformance 16GameServicesCore0A10PolicyDataV0A12MetadataHintOSHAASQ
++ _associated conformance 16GameServicesCore0A10PolicyDataV10CodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLOSHAASQ
++ _associated conformance 16GameServicesCore0A10PolicyDataV10CodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 16GameServicesCore0A10PolicyDataV10CodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 16GameServicesCore15GamesCLIServiceC0aB0011DistributeddE8ProtocolAA0F00F5Actor
++ _associated conformance 16GameServicesCore15GamesCLIServiceC0aB0011DistributeddE8ProtocolAaD0deG0
++ _associated conformance 16GameServicesCore15GamesCLIServiceC11Distributed0F5ActorAA0G6SystemAdEP_AD0fgH0
++ _associated conformance 16GameServicesCore15GamesCLIServiceC11Distributed0F5ActorAASH
++ _associated conformance 16GameServicesCore15GamesCLIServiceC11Distributed0F5ActorAAs12Identifiable
++ _associated conformance 16GameServicesCore15GamesCLIServiceCSHAASQ
++ _associated conformance 16GameServicesCore15GamesCLIServiceCs12IdentifiableAA2IDsADP_SH
++ _associated conformance 16GameServicesCore15OnboardingStoreC9SwiftData10ModelActorAAScA
++ _associated conformance 16GameServicesCore22DefaultAMSDataProviderV04DataF5ErrorOSHAASQ
++ _associated conformance 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC9SwiftData15PersistentModelAA11Observation10Observable
++ _associated conformance 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC9SwiftData15PersistentModelAA4RootAgHP_AgH
++ _associated conformance 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC9SwiftData15PersistentModelAASH
++ _associated conformance 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC9SwiftData15PersistentModelAAs12Identifiable
++ _associated conformance 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentCSHAASQ
++ _associated conformance 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentCs12IdentifiableAA2IDsAGP_SH
++ _associated conformance 16GameServicesCore30DefaultOnboardingStoreRegistryC0eF5ErrorOSHAASQ
++ _objc_msgSend$ICSStringWithOptions:
++ _objc_msgSend$URL
++ _objc_msgSend$URLForApplicationWithBundleIdentifier:
++ _objc_msgSend$URLForKey:
++ _objc_msgSend$accountWithIdentifier:completion:
++ _objc_msgSend$adamID
++ _objc_msgSend$addObserverForName:object:queue:usingBlock:
++ _objc_msgSend$ams_DSID
++ _objc_msgSend$ams_activeiTunesAccount
++ _objc_msgSend$ams_sharedAccountStoreForMediaType:
++ _objc_msgSend$attributesOfItemAtPath:error:
++ _objc_msgSend$bagForProfile:profileVersion:
++ _objc_msgSend$boolValue
++ _objc_msgSend$bundleID
++ _objc_msgSend$bundleIdentifier
++ _objc_msgSend$code
++ _objc_msgSend$contentsOfDirectoryAtPath:error:
++ _objc_msgSend$contentsOfDirectoryAtURL:includingPropertiesForKeys:options:error:
++ _objc_msgSend$currentUser
++ _objc_msgSend$data
++ _objc_msgSend$dataTaskPromiseWithRequest:
++ _objc_msgSend$dateFromString:
++ _objc_msgSend$datePurchased
++ _objc_msgSend$days
++ _objc_msgSend$defaultManager
++ _objc_msgSend$defaultSessionConfiguration
++ _objc_msgSend$deviceIsAppleTV
++ _objc_msgSend$displayName
++ _objc_msgSend$domain
++ _objc_msgSend$executableURL
++ _objc_msgSend$executeQuery:withResultHandler:
++ _objc_msgSend$familySettingsDidChangeExternally
++ _objc_msgSend$fetchInstalledGamesWithCompletionHandler:
++ _objc_msgSend$freq
++ _objc_msgSend$gameMetadataHints
++ _objc_msgSend$generateDurationFromICSString:
++ _objc_msgSend$hours
++ _objc_msgSend$iTunesMetadata
++ _objc_msgSend$init
++ _objc_msgSend$initWithAccountTypes:delegate:
++ _objc_msgSend$initWithBag:
++ _objc_msgSend$initWithBundleIdentifier:
++ _objc_msgSend$initWithBundleIdentifier:allowPlaceholder:error:
++ _objc_msgSend$initWithConfiguration:delegate:delegateQueue:
++ _objc_msgSend$initWithDouble:
++ _objc_msgSend$initWithFrequency:
++ _objc_msgSend$initWithInteger:
++ _objc_msgSend$initWithLongLong:
++ _objc_msgSend$initWithType:clientIdentifier:clientVersion:bag:
++ _objc_msgSend$initWithURL:allowPlaceholder:error:
++ _objc_msgSend$initWithWeeks:days:hours:minutes:seconds:
++ _objc_msgSend$integerValue
++ _objc_msgSend$interval
++ _objc_msgSend$isGame
++ _objc_msgSend$isHidden
++ _objc_msgSend$isHiddenFromSpringboard
++ _objc_msgSend$longLongValue
++ _objc_msgSend$minutes
++ _objc_msgSend$object
++ _objc_msgSend$objectForKey:
++ _objc_msgSend$openApplicationAtURL:configuration:completionHandler:
++ _objc_msgSend$perform
++ _objc_msgSend$platform
++ _objc_msgSend$preferredLocalizationsFromArray:forPreferences:
++ _objc_msgSend$recurrenceRuleFromICSString:
++ _objc_msgSend$registerInstalledGamesDidChangeHandler:
++ _objc_msgSend$registerWithCompletion:
++ _objc_msgSend$removeItemAtURL:error:
++ _objc_msgSend$removeObjectForKey:
++ _objc_msgSend$removeObserver:
++ _objc_msgSend$requestWithMethod:URL:parameters:
++ _objc_msgSend$resultWithCompletion:
++ _objc_msgSend$setAccount:
++ _objc_msgSend$setAccountID:
++ _objc_msgSend$setAdditionalQueryParams:
++ _objc_msgSend$setClientInfo:
++ _objc_msgSend$setEnvironment:
++ _objc_msgSend$setFilters:
++ _objc_msgSend$setGenreID:
++ _objc_msgSend$setIncludeArcade:
++ _objc_msgSend$setIncludedResultKeys:
++ _objc_msgSend$setInterval:
++ _objc_msgSend$setIsFirstParty:
++ _objc_msgSend$setIsHidden:
++ _objc_msgSend$setIsPreorder:
++ _objc_msgSend$setItemIdentifiers:
++ _objc_msgSend$setLocale:
++ _objc_msgSend$setMaximumFractionDigits:
++ _objc_msgSend$setMinimumFractionDigits:
++ _objc_msgSend$setNumberStyle:
++ _objc_msgSend$setProperties:
++ _objc_msgSend$setRequestEncoding:
++ _objc_msgSend$setSupportsCurrentDevice:
++ _objc_msgSend$set_sourceApplicationBundleIdentifier:
++ _objc_msgSend$sharedInstance
++ _objc_msgSend$sharedWorkspace
++ _objc_msgSend$shortVersionString
++ _objc_msgSend$standardUserDefaults
++ _objc_msgSend$storeItemID
++ _objc_msgSend$storeItemIdentifier
++ _objc_msgSend$stringForKey:
++ _objc_msgSend$stringFromContact:style:
++ _objc_msgSend$stringFromDate:
++ _objc_msgSend$stringFromNumber:
++ _objc_msgSend$stringValue
++ _objc_msgSend$valueWithCompletion:
++ _objc_msgSend$weeks
++ _objc_msgSendSuper2
++ _symbolic $s16GameServicesCore23OnboardingStoreProtocolP
++ _symbolic $s16GameServicesCore23OnboardingStoreRegistryP
++ _symbolic $s16GameServicesCore24GKACAccountStoreProtocolP
++ _symbolic IeAgH_
++ _symbolic IeghH_
++ _symbolic SDySSSDy_____SSGG 16GameServicesCore0A10PolicyDataV0A12MetadataHintO
++ _symbolic SDySS_____G 16GameServicesCore15OnboardingStoreC
++ _symbolic SDySSypG
++ _symbolic SDy_____SSG 16GameServicesCore0A10PolicyDataV0A12MetadataHintO
++ _symbolic SaySiG
++ _symbolic ScCySo12AMSURLResultC______pG s5ErrorP
++ _symbolic ScCySo13AMSURLRequestC______pG s5ErrorP
++ _symbolic ScCySo20NSRunningApplicationC______pG s5ErrorP
++ _symbolic ScCySo9ACAccountCSg______pG s5ErrorP
++ _symbolic ShySiG
++ _symbolic ShySiGSg
++ _symbolic So13AMSURLSessionC
++ _symbolic So15AMSDialogResultCSgSo7NSErrorCSgIeyBhyy_
++ _symbolic So16AMSDialogRequestC
++ _symbolic So16NSURLSessionTaskC
++ _symbolic So19AMSEngagementResultCSgSo7NSErrorCSgIeyBhyy_
++ _symbolic So20AMSEngagementRequestC
++ _symbolic So21AMSAuthenticateResultCSgSo7NSErrorCSgIeyBhyy_
++ _symbolic So22AMSAuthenticateRequestC
++ _symbolic So8NSObjectC
++ _symbolic So9ACAccountCSg
++ _symbolic _____ 12GameServices11AccountInfoV
++ _symbolic _____ 12GameServices17OnboardingRequestV
++ _symbolic _____ 16GameServicesCore04RealA14PolicyProviderC
++ _symbolic _____ 16GameServicesCore0A10PolicyDataV
++ _symbolic _____ 16GameServicesCore0A10PolicyDataV0A12MetadataHintO
++ _symbolic _____ 16GameServicesCore0A10PolicyDataV0A12MetadataHintO10CodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLO
++ _symbolic _____ 16GameServicesCore0A10PolicyDataV0A12MetadataHintO21DisplayNameCodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLO
++ _symbolic _____ 16GameServicesCore0A10PolicyDataV0A12MetadataHintO23ExecutableURLCodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLO
++ _symbolic _____ 16GameServicesCore0A10PolicyDataV10CodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLO
++ _symbolic _____ 16GameServicesCore0A25CenterServerClientWrapperV17LoggingMiddleware33_6B7BB56D898E5A6576D5DDE2AF2BBD1FLLV
++ _symbolic _____ 16GameServicesCore0a7LibraryA8LauncherO
++ _symbolic _____ 16GameServicesCore0a7LibraryA8LauncherO010LaunchableA0V
++ _symbolic _____ 16GameServicesCore12GamesCLIRootC
++ _symbolic _____ 16GameServicesCore15AppInitResponseV
++ _symbolic _____ 16GameServicesCore15GKAMSURLSession33_5F73BC47DBF9609F5E5744B5CA3F530ELLC
++ _symbolic _____ 16GameServicesCore15GamesCLIServiceC
++ _symbolic _____ 16GameServicesCore15OnboardingStoreC
++ _symbolic _____ 16GameServicesCore16GKACAccountStoreC
++ _symbolic _____ 16GameServicesCore22CrossUseOnboardingDataV
++ _symbolic _____ 16GameServicesCore22DefaultAMSDataProviderV04DataF5ErrorO
++ _symbolic _____ 16GameServicesCore23GKAMSURLSessionDelegateC
++ _symbolic _____ 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV
++ _symbolic _____ 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC
++ _symbolic _____ 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC16_SwiftDataNoTypeV
++ _symbolic _____ 16GameServicesCore28OnboardingStoreMigrationPlan33_1A01717DE03223D061650228FD41382CLLV
++ _symbolic _____ 16GameServicesCore30DefaultOnboardingStoreRegistryC
++ _symbolic _____ 16GameServicesCore30DefaultOnboardingStoreRegistryC0eF5ErrorO
++ _symbolic _____Sg 12GameServices11AccountInfoV
++ _symbolic _____Sg 16GameServicesCore0A10PolicyDataV
++ _symbolic _____Sg 22GameCenterServerClient10OperationsO57PostWebObjectsGKGameStatsService_woaWaUpdateActivityStateO5InputV4BodyO
++ _symbolic _____Sg 22GameCenterServerClient10OperationsO57PostWebObjectsGKProfileService_woaWaUpdateCrossUseConsentO5InputV4BodyO
++ _symbolic _____SgSg 12GameServices0A11DescriptionV
++ _symbolic _____Sg_ABt 10Foundation4DateV
++ _symbolic _____Sg_ABt 12GameServices0A7HistoryV
++ _symbolic _____Sg_ABt 12GameServices19AchievementProgressV
++ _symbolic __________Sg______pIetMHgrzo_ 16GameServicesCore0A14LibraryServiceC AA0A10PolicyDataV s5ErrorP
++ _symbolic __________Xj l9SwiftData07BackingB0_px5ModelRts_XPXGMq 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC
++ _symbolic ______p 16GameServicesCore23OnboardingStoreProtocolP
++ _symbolic ______p 16GameServicesCore23OnboardingStoreRegistryP
++ _symbolic ______p 16GameServicesCore24GKACAccountStoreProtocolP
++ _symbolic _____ySSSDy_____SSGG s17_NativeDictionaryV 16GameServicesCore0C10PolicyDataV0C12MetadataHintO
++ _symbolic _____ySS_SitG s23_ContiguousArrayStorageC
++ _symbolic _____ySS_____G s17_NativeDictionaryV 16GameServicesCore15OnboardingStoreC
++ _symbolic _____ySay_____y_____GGG s23_ContiguousArrayStorageC s14PartialKeyPathC 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC
++ _symbolic _____ySiG s11_SetStorageC
++ _symbolic _____ySiG s23_ContiguousArrayStorageC
++ _symbolic _____y_AAy_AAy_AAy______y______y______y______QPGG_____y_AEG_QPGAJGAJGAJGAJG 10Foundation20PredicateExpressionsO11ConjunctionV AC0B8EvaluateV AC5ValueV AA0B0V 16GameServicesCore32ChallengeDefinitionStoreSchemaV133_2D441778A4A5881EFABEBF590F5A6194LLV0K0C AC8VariableV
++ _symbolic _____y_AAy_AAy______y______y______y______QPGG_____y_AEG_QPGAJGAJGAJG 10Foundation20PredicateExpressionsO11ConjunctionV AC0B8EvaluateV AC5ValueV AA0B0V 16GameServicesCore32ChallengeDefinitionStoreSchemaV133_2D441778A4A5881EFABEBF590F5A6194LLV0K0C AC8VariableV
++ _symbolic _____y_AAy______y______y______y______QPGG_____y_AEG_QPGAJGAJG 10Foundation20PredicateExpressionsO11ConjunctionV AC0B8EvaluateV AC5ValueV AA0B0V 16GameServicesCore32ChallengeDefinitionStoreSchemaV133_2D441778A4A5881EFABEBF590F5A6194LLV0K0C AC8VariableV
++ _symbolic _____y_SiG 10Foundation20PredicateExpressionsO5ValueV
++ _symbolic _____y_____G 17_StringProcessing5RegexV AA03AnyC6OutputV
++ _symbolic _____y_____G 9SwiftData15FetchDescriptorV 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16GameServicesCore0D10PolicyDataV0D12MetadataHintO10CodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16GameServicesCore0D10PolicyDataV0D12MetadataHintO21DisplayNameCodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16GameServicesCore0D10PolicyDataV0D12MetadataHintO23ExecutableURLCodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 16GameServicesCore0D10PolicyDataV10CodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16GameServicesCore0D10PolicyDataV0D12MetadataHintO10CodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16GameServicesCore0D10PolicyDataV0D12MetadataHintO21DisplayNameCodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16GameServicesCore0D10PolicyDataV0D12MetadataHintO23ExecutableURLCodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 16GameServicesCore0D10PolicyDataV10CodingKeys33_45D2DCADF216020F72DBACAB29A050A9LLO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 9SwiftData6SchemaC9AttributeC6OptionV
++ _symbolic _____y_____GSg 17_StringProcessing5RegexV AA03AnyC6OutputV
++ _symbolic _____y_____SSG s17_NativeDictionaryV 16GameServicesCore0C10PolicyDataV0C12MetadataHintO
++ _symbolic _____y______AAQo_ 9SwiftData15PersistentModelPAAE013createBackingB0QryAaBRd__lFZQO 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC
++ _symbolic _____y______G 10Foundation20PredicateExpressionsO8VariableV 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC
++ _symbolic _____y______G 9SwiftData6SchemaC5IndexC 16GameServicesCore015OnboardingStoreC2V133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC
++ _symbolic _____y______QPG 10Foundation9PredicateV 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC
++ _symbolic _____y______QPGSg 10Foundation9PredicateV 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC
++ _symbolic _____y______pGSg_ADt 12GameServices3RefV AA11AchievementP
++ _symbolic _____y______pGSg_ADt 12GameServices3RefV AA11LeaderboardP
++ _symbolic _____y______pGSg_ADt 12GameServices3RefV AA14LeaderboardSetP
++ _symbolic _____y______pG___________pIetMHnTgzo_ 12GameServices3RefV AA0A0P 0aB4Core0A14LibraryServiceC s5ErrorP
++ _symbolic _____y______y______GSiG 10Foundation20PredicateExpressionsO7KeyPathV AC8VariableV 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC
++ _symbolic _____y______y______y______GSiG_____y_SiGG 10Foundation20PredicateExpressionsO5EqualV AC7KeyPathV AC8VariableV 16GameServicesCore23OnboardingStoreSchemaV133_1A01717DE03223D061650228FD41382CLLV15CrossUseConsentC AC5ValueV
++ _symbolic _____y______y______y______y______QPGG_____y_AEG_QPGAJG 10Foundation20PredicateExpressionsO11ConjunctionV AC0B8EvaluateV AC5ValueV AA0B0V 16GameServicesCore32ChallengeDefinitionStoreSchemaV133_2D441778A4A5881EFABEBF590F5A6194LLV0K0C AC8VariableV
++ _type_layout_string 16GameServicesCore0A10PolicyDataV
++ _type_layout_string 16GameServicesCore15AppInitResponseV
++ _type_layout_string 16GameServicesCore22CrossUseOnboardingDataV
++ block_copy_helper.129
++ block_copy_helper.138
++ block_copy_helper.144
++ block_copy_helper.15
++ block_copy_helper.18
++ block_copy_helper.24
++ block_copy_helper.27
++ block_copy_helper.3
++ block_copy_helper.34
++ block_copy_helper.37
++ block_descriptor.131
++ block_descriptor.140
++ block_descriptor.146
++ block_descriptor.17
++ block_descriptor.20
++ block_descriptor.26
++ block_descriptor.29
++ block_descriptor.36
++ block_descriptor.39
++ block_descriptor.5
++ block_destroy_helper.130
++ block_destroy_helper.139
++ block_destroy_helper.145
++ block_destroy_helper.16
++ block_destroy_helper.19
++ block_destroy_helper.25
++ block_destroy_helper.28
++ block_destroy_helper.35
++ block_destroy_helper.38
++ block_destroy_helper.4
++ get_witness_table SHRzlSSSHHPyHC.338
++ get_witness_table SlRzlSaySSGSlHPyHC.341
++ objectdestroy.23Tm
++ objectdestroy.79Tm
++ objectdestroy.8Tm
+- __DATA__TtC16GameServicesCore18GamePolicyProvider
+- __IVARS__TtC16GameServicesCore18GamePolicyProvider
+- __METACLASS_DATA__TtC16GameServicesCore18GamePolicyProvider
+- __swift_FORCE_LOAD_$_swiftCompression
+- __swift_FORCE_LOAD_$_swiftCompression_$_GameServicesCore
+- _symbolic SDySSSay_____GGSg______pIegHozo_ 12GameServices7ProfileV s5ErrorP
+- _symbolic SDySS_____GSg______pIegHozo_ 10Foundation4DateV s5ErrorP
+- _symbolic SDySS______pG______pIegHozo_ 16GameServicesCore0A16InternalProtocolP s5ErrorP
+- _symbolic SDySS______pG______pIegHozo_ 16GameServicesCore19AppMetadataProtocolP s5ErrorP
+- _symbolic SDySS_____y______pGG______pIegHozo_ 12GameServices3RefV AA0A0P s5ErrorP
+- _symbolic Sb8inserted______17memberAfterInsertt 12GameServices0A11DescriptionV12CapabilitiesV
+- _symbolic _____ 16GameServicesCore0A14PolicyProviderC
+- _symbolic _____SDySS_____y______pGG______pIetMHgozo_ 16GameServicesCore0A14LibraryServiceC 0aB03RefV AD0A0P s5ErrorP
+- _symbolic ___________pIegHozo_ 16GameServicesCore0A20ListMetadataProviderV0A10CenterData33_52E53FDD248DC3CFEE02A413DB14190FLLV s5ErrorP
+- _symbolic ______pSg 16GameServicesCore0A20ListMetadataProtocolP
+- _symbolic _____y_AAy_AAy_AAy______y______y______y_ShySSGGSbG_____y_AfCy______y______GSSGGG_____y_ADy______yAJ_QPGGAK_QPGGASGASG_____y_ACy_AKSay_____GG_____y_ACy_AIy_AXGSSGADy_SSGGGG 10Foundation20PredicateExpressionsO11ConjunctionV AC11DisjunctionV AC7KeyPathV AC5ValueV AC16SequenceContainsV AC8VariableV 16GameServicesCore32ChallengeDefinitionStoreSchemaV133_2D441778A4A5881EFABEBF590F5A6194LLV0P0C AC0B8EvaluateV AA0B0V AC0iJ5WhereV AU16PlatformMetadataC AC5EqualV
+- _symbolic _____y_AAy_AAy______y______y______y_ShySSGGSbG_____y_AfCy______y______GSSGGG_____y_ADy______yAJ_QPGGAK_QPGGASGASG 10Foundation20PredicateExpressionsO11ConjunctionV AC11DisjunctionV AC7KeyPathV AC5ValueV AC16SequenceContainsV AC8VariableV 16GameServicesCore32ChallengeDefinitionStoreSchemaV133_2D441778A4A5881EFABEBF590F5A6194LLV0P0C AC0B8EvaluateV AA0B0V
+- _symbolic _____y_AAy______y______y______y_ShySSGGSbG_____y_AfCy______y______GSSGGG_____y_ADy______yAJ_QPGGAK_QPGGASG 10Foundation20PredicateExpressionsO11ConjunctionV AC11DisjunctionV AC7KeyPathV AC5ValueV AC16SequenceContainsV AC8VariableV 16GameServicesCore32ChallengeDefinitionStoreSchemaV133_2D441778A4A5881EFABEBF590F5A6194LLV0P0C AC0B8EvaluateV AA0B0V
+- _symbolic _____y______y______y______y_ShySSGGSbG_____y_AfCy______y______GSSGGG_____y_ADy______yAJ_QPGGAK_QPGG 10Foundation20PredicateExpressionsO11ConjunctionV AC11DisjunctionV AC7KeyPathV AC5ValueV AC16SequenceContainsV AC8VariableV 16GameServicesCore32ChallengeDefinitionStoreSchemaV133_2D441778A4A5881EFABEBF590F5A6194LLV0P0C AC0B8EvaluateV AA0B0V
+- block_copy_helper.1
+- block_copy_helper.44
+- block_copy_helper.6
+- block_descriptor.3
+- block_descriptor.46
+- block_descriptor.8
+- block_destroy_helper.2
+- block_destroy_helper.45
+- block_destroy_helper.7
+- get_witness_table SHRzlSSSHHPyHC.342
+- get_witness_table SlRzlSaySSGSlHPyHC.345
+- objectdestroy.26Tm
+- objectdestroy.27Tm
+- objectdestroy.7Tm
+
+```

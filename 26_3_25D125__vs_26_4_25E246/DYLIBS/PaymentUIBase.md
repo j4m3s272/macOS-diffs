@@ -1,0 +1,279 @@
+## PaymentUIBase
+
+> `/System/Library/PrivateFrameworks/PaymentUIBase.framework/Versions/A/PaymentUIBase`
+
+```diff
+
+-1642.4.3.0.0
+-  __TEXT.__text: 0x46a60
+-  __TEXT.__auth_stubs: 0x18d0
++1642.5.17.2.0
++  __TEXT.__text: 0x43d40
++  __TEXT.__auth_stubs: 0x1850
+   __TEXT.__objc_methlist: 0x454
+-  __TEXT.__const: 0x4738
+-  __TEXT.__cstring: 0x1239
+-  __TEXT.__constg_swiftt: 0x1d88
+-  __TEXT.__swift5_typeref: 0x22a8
+-  __TEXT.__swift5_fieldmd: 0xf98
++  __TEXT.__const: 0x4568
++  __TEXT.__constg_swiftt: 0x1ce0
++  __TEXT.__swift5_typeref: 0x20fe
++  __TEXT.__swift5_fieldmd: 0xf60
+   __TEXT.__swift5_builtin: 0x8c
+-  __TEXT.__swift5_reflstr: 0x10da
+-  __TEXT.__swift5_assocty: 0x610
+-  __TEXT.__swift5_proto: 0x1a4
+-  __TEXT.__swift5_types: 0x13c
++  __TEXT.__swift5_reflstr: 0x10aa
++  __TEXT.__swift5_assocty: 0x5e0
++  __TEXT.__swift5_proto: 0x19c
++  __TEXT.__swift5_types: 0x134
++  __TEXT.__cstring: 0x8d7
+   __TEXT.__swift5_protos: 0x18
+-  __TEXT.__swift5_capture: 0x558
++  __TEXT.__swift5_capture: 0x52c
+   __TEXT.__oslogstring: 0xaf
+-  __TEXT.__unwind_info: 0x1270
++  __TEXT.__unwind_info: 0x11c8
+   __TEXT.__eh_frame: 0x94
+-  __TEXT.__objc_classname: 0x18
+-  __TEXT.__objc_methname: 0xcd3
+-  __TEXT.__objc_methtype: 0x1fe
+-  __DATA_CONST.__got: 0x540
+-  __DATA_CONST.__const: 0x4c8
+-  __DATA_CONST.__objc_classlist: 0x70
++  __TEXT.__objc_classname: 0x2cb
++  __TEXT.__objc_methname: 0x1393
++  __TEXT.__objc_methtype: 0x318
++  __TEXT.__objc_stubs: 0xec0
++  __DATA_CONST.__got: 0x510
++  __DATA_CONST.__const: 0x4c0
++  __DATA_CONST.__objc_classlist: 0x68
+   __DATA_CONST.__objc_protolist: 0x20
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x540
++  __DATA_CONST.__objc_selrefs: 0x530
+   __DATA_CONST.__objc_protorefs: 0x10
+-  __AUTH_CONST.__auth_got: 0xc68
+-  __AUTH_CONST.__auth_ptr: 0x7b8
+-  __AUTH_CONST.__const: 0x2658
+-  __AUTH_CONST.__objc_const: 0xea0
++  __AUTH_CONST.__auth_got: 0xc30
++  __AUTH_CONST.__auth_ptr: 0x788
++  __AUTH_CONST.__const: 0x25a0
++  __AUTH_CONST.__objc_const: 0xde8
+   __AUTH.__objc_data: 0x608
+-  __AUTH.__data: 0x790
+-  __DATA.__data: 0x1510
+-  __DATA.__bss: 0x2c50
++  __AUTH.__data: 0x6d0
++  __DATA.__data: 0x14c0
++  __DATA.__bss: 0x2b30
+   __DATA.__common: 0x20
+   __DATA_DIRTY.__objc_data: 0xf0
+-  __DATA_DIRTY.__data: 0xb60
++  __DATA_DIRTY.__data: 0xb90
+   __DATA_DIRTY.__bss: 0x980
+   __DATA_DIRTY.__common: 0x28
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/swift/libswiftAccelerate.dylib
+-  - /usr/lib/swift/libswiftCompression.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreAudio.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 4FE1ECC8-9365-30B7-8544-925784EE67CE
+-  Functions: 2145
+-  Symbols:   821
++  UUID: 62DE405A-6E16-3E82-B746-6C2F35A06B30
++  Functions: 2119
++  Symbols:   918
+   CStrings:  0
+ 
+Symbols:
++ _objc_msgSend$_bundleWithIdentifier:andLibraryName:
++ _objc_msgSend$_setViewHandlesEvents:
++ _objc_msgSend$accessibilityChildren
++ _objc_msgSend$accessibilityLabel
++ _objc_msgSend$accessibilityRole
++ _objc_msgSend$accessibilityValue
++ _objc_msgSend$activateConstraints:
++ _objc_msgSend$addChildViewController:
++ _objc_msgSend$addConstraint:
++ _objc_msgSend$addObserver:selector:name:object:
++ _objc_msgSend$addSubview:
++ _objc_msgSend$bottomAnchor
++ _objc_msgSend$bundleURL
++ _objc_msgSend$bundleWithIdentifier:
++ _objc_msgSend$cancelTracking
++ _objc_msgSend$cell
++ _objc_msgSend$colorWithRed:green:blue:alpha:
++ _objc_msgSend$colorWithSystemEffect:
++ _objc_msgSend$connectedDevices
++ _objc_msgSend$constraintEqualToAnchor:
++ _objc_msgSend$constraintEqualToAnchor:constant:
++ _objc_msgSend$context
++ _objc_msgSend$defaultButtonString
++ _objc_msgSend$defaultCenter
++ _objc_msgSend$deviceType
++ _objc_msgSend$enclosingMenuItem
++ _objc_msgSend$fittingSize
++ _objc_msgSend$fontDescriptor
++ _objc_msgSend$fontDescriptorByAddingAttributes:
++ _objc_msgSend$fontWithDescriptor:size:
++ _objc_msgSend$frame
++ _objc_msgSend$grayColor
++ _objc_msgSend$indexOfItem:
++ _objc_msgSend$init
++ _objc_msgSend$initWithCoder:
++ _objc_msgSend$initWithFrame:
++ _objc_msgSend$initWithFrame:pullsDown:
++ _objc_msgSend$initWithInteger:
++ _objc_msgSend$initWithNibName:bundle:
++ _objc_msgSend$initWithTitle:
++ _objc_msgSend$initWithURL:
++ _objc_msgSend$intrinsicContentSize
++ _objc_msgSend$isEnabled
++ _objc_msgSend$itemArray
++ _objc_msgSend$layout
++ _objc_msgSend$layoutSubtreeIfNeeded
++ _objc_msgSend$leadingAnchor
++ _objc_msgSend$localizedStringForKey:value:table:
++ _objc_msgSend$localizedStringForKey:value:table:localization:
++ _objc_msgSend$mainRunLoop
++ _objc_msgSend$menu
++ _objc_msgSend$notificationCenter
++ _objc_msgSend$parentItem
++ _objc_msgSend$performActionForItemAtIndex:
++ _objc_msgSend$pointSize
++ _objc_msgSend$popUpMenuPositioningItem:atLocation:inView:
++ _objc_msgSend$postNotificationName:object:
++ _objc_msgSend$preferredContentSize
++ _objc_msgSend$preferredFontForTextStyle:options:
++ _objc_msgSend$quinaryLabelColor
++ _objc_msgSend$reason
++ _objc_msgSend$representedObject
++ _objc_msgSend$resignFirstResponder
++ _objc_msgSend$secondaryLabelColor
++ _objc_msgSend$selectedMenuItemTextColor
++ _objc_msgSend$separatorItem
++ _objc_msgSend$setAccessibilityIdentifier:
++ _objc_msgSend$setAction:
++ _objc_msgSend$setActive:
++ _objc_msgSend$setAlignment:
++ _objc_msgSend$setAutoenablesItems:
++ _objc_msgSend$setBaseWritingDirection:
++ _objc_msgSend$setBezeled:
++ _objc_msgSend$setContentCompressionResistancePriority:forOrientation:
++ _objc_msgSend$setContext:
++ _objc_msgSend$setCustomBodyText:
++ _objc_msgSend$setCustomButtonTitle:
++ _objc_msgSend$setDelegate:
++ _objc_msgSend$setDrawsBackground:
++ _objc_msgSend$setEditable:
++ _objc_msgSend$setEnabled:
++ _objc_msgSend$setFont:
++ _objc_msgSend$setHideTitle:
++ _objc_msgSend$setHostView:
++ _objc_msgSend$setHostWindow:
++ _objc_msgSend$setItemArray:
++ _objc_msgSend$setLineBreakMode:
++ _objc_msgSend$setMenu:
++ _objc_msgSend$setObjectValue:
++ _objc_msgSend$setPreferredContentSize:
++ _objc_msgSend$setRepresentedObject:
++ _objc_msgSend$setSelectable:
++ _objc_msgSend$setStringValue:
++ _objc_msgSend$setSubmenu:
++ _objc_msgSend$setTarget:
++ _objc_msgSend$setTextColor:
++ _objc_msgSend$setTranslatesAutoresizingMaskIntoConstraints:
++ _objc_msgSend$setTruncatesLastVisibleLine:
++ _objc_msgSend$setUsesSingleLineMode:
++ _objc_msgSend$setView:
++ _objc_msgSend$setWantsLayer:
++ _objc_msgSend$sharedApplication
++ _objc_msgSend$sharedManager
++ _objc_msgSend$sharedWorkspace
++ _objc_msgSend$size
++ _objc_msgSend$submenu
++ _objc_msgSend$subviews
++ _objc_msgSend$supermenu
++ _objc_msgSend$systemFillColor
++ _objc_msgSend$title
++ _objc_msgSend$topAnchor
++ _objc_msgSend$trailingAnchor
++ _objc_msgSend$update
++ _objc_msgSend$userInterfaceLayoutDirection
++ _objc_msgSend$validateNoOcclusionSinceToken:
++ _objc_msgSend$view
++ _objc_msgSend$window
++ _objc_msgSend$windowBackgroundColor
++ _swift_release_n
++ _symbolic _____yAAyAAy_____y_____GADGAAy_____yAFy_____yAFy__________y_____SgGG_Qo_AHy_____SgGG_____y_____ASGG_____GG_____G 7SwiftUI19_ConditionalContentV 13PaymentUIBase18DecorativeNSButtonV AA7AnyViewV AA08ModifiedD0V AA0J0PAAE10fontWeightyQrAA4FontV0M0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AO AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV AD07ChevronJ0V AA05EmptyJ0V
++ _symbolic _____yAAy__________GACG 7SwiftUI15ModifiedContentV AA4TextV AA14_PaddingLayoutV
++ _symbolic _____yAAy_____y_____GADGAAy_____yAFy_____yAFy__________y_____SgGG_Qo_AHy_____SgGG_____y_____ASGG_____GG 7SwiftUI19_ConditionalContentV 13PaymentUIBase18DecorativeNSButtonV AA7AnyViewV AA08ModifiedD0V AA0J0PAAE10fontWeightyQrAA4FontV0M0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AO AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV AD07ChevronJ0V
++ _symbolic _____yAAy_____y_____y_____yAAyAAyAAy__________GAFGAFG______tGGG_____G_____y_____SgGG 7SwiftUI15ModifiedContentV AA6VStackV AA6HStackV AA9TupleViewV AA4TextV AA14_PaddingLayoutV AA6SpacerV AA06_FrameK0V AA30_EnvironmentKeyWritingModifierV 13PaymentUIBase19MenuItemHighlightedC
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA4TextV AA14_PaddingLayoutV
++ _symbolic _____y_____yAByAByAAy_____y_____Sg_AAyxGtGG_____G_____y_____GG_____y_____SgGGG 7SwiftUI6VStackV AA15ModifiedContentV AA9TupleViewV AA7DividerV AA14_PaddingLayoutV 13PaymentUIBase0k4ItemG18BackgroundModifierV AA5ColorV AA022_EnvironmentKeyWritingO0V AA8MaterialV
++ _symbolic _____y_____yABy_____yABy__________y_____SgGG_Qo_ADy_____SgGG_____y_____AOGG_____G 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA4ViewPAAE10fontWeightyQrAA4FontV0H0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AJ AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV 13PaymentUIBase07ChevronF0V
++ _symbolic _____y_____yABy_____yABy__________y_____SgGG_Qo_ADy_____SgGG_____y_____AOGG______G 7SwiftUI19_ConditionalContentV7StorageO AA08ModifiedD0V AA4ViewPAAE10fontWeightyQrAA4FontV0I0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AL AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV 13PaymentUIBase07ChevronG0V
++ _symbolic _____y_____yABy_____y_____GAEGABy_____yAGy_____yAGy__________y_____SgGG_Qo_AIy_____SgGG_____y_____ATGG_____GG______G 7SwiftUI19_ConditionalContentV7StorageO AC 13PaymentUIBase18DecorativeNSButtonV AA7AnyViewV AA08ModifiedD0V AA0K0PAAE10fontWeightyQrAA4FontV0N0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AQ AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV AF07ChevronK0V AA05EmptyK0V
++ _symbolic _____y_____y_____GADG 7SwiftUI19_ConditionalContentV 13PaymentUIBase18DecorativeNSButtonV AA7AnyViewV
++ _symbolic _____y_____y_____yACyACy__________GAEGAEG______tGG 7SwiftUI6HStackV AA9TupleViewV AA15ModifiedContentV AA4TextV AA14_PaddingLayoutV AA6SpacerV
++ _symbolic _____y_____y_____y_____GAEGABy_____yAGy_____yAGy__________y_____SgGG_Qo_AIy_____SgGG_____y_____ATGG_____G_G 7SwiftUI19_ConditionalContentV7StorageO AC 13PaymentUIBase18DecorativeNSButtonV AA7AnyViewV AA08ModifiedD0V AA0K0PAAE10fontWeightyQrAA4FontV0N0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AQ AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV AF07ChevronK0V
++ get_witness_table 7SwiftUI15ModifiedContentVyAA014_ViewModifier_D0Vy13PaymentUIBase0g21ItemDefaultBackgroundF0VGAA01_k5StyleF0VyAA5ColorVGGAA0E0HPAiaPHPyHC_AnA0eF0HPyHCHC.9
++ get_witness_table 7SwiftUI19_ConditionalContentVyACyACy13PaymentUIBase18DecorativeNSButtonVyAA7AnyViewVGAIGACyAA08ModifiedD0VyALyAA0J0PAAE10fontWeightyQrAA4FontV0M0VSgFQOyALyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAQSgGG_Qo_AXyAA19SymbolRenderingModeVSgGGAA25_ForegroundStyleModifier2VyAA5ColorVA9_GGAD07ChevronJ0VGGAA05EmptyJ0VGAaMHPA15_AaMHPAjaMHPAiaMHPyHC_AiaMHPyHCHC_A14_AaMHPA11_AaMHPA5_AaMHPqd__AaMHD2_A0_HO_A4_AA0jS0HPyHCHC_A10_AAA19_HPyHCHC_A13_AaMHPyHCHCHC_A17_AaMHPyHCHC.12
++ get_witness_table 7SwiftUI4ViewRzlAA19_ConditionalContentVyAA08ModifiedE0VyAA01_c9Modifier_E0Vy13PaymentUIBase0h4Itemc10BackgroundG0VyxGGAA01_kG0VyxGGAFyAmI0hj7DefaultkG0VGGAaBHPAqaBHPAmaBHPyHC_ApA0cG0HPyHCHC_AtaBHPAmaBHPyHC_AsaVHPyHCHCHC.8
++ get_witness_table 7SwiftUI4ViewRzlAA6VStackVyAA15ModifiedContentVyAFyAFyADyAA05TupleC0VyAA7DividerVSg_ADyxGtGGAA14_PaddingLayoutVG13PaymentUIBase0k4ItemC18BackgroundModifierVyAA5ColorVGGAA022_EnvironmentKeyWritingO0VyAA8MaterialVSgGGGAaBHPyHC.5
++ objectdestroy.61Tm
++ objectdestroy.73Tm
+- _OBJC_CLASS_$_NSPopUpButtonCell
+- __DATA__TtCV13PaymentUIBase23DecorativeNSPopUpArrowsP33_94679F89C80862640AF57D972CC30B356Loader
+- __IVARS__TtCV13PaymentUIBase23DecorativeNSPopUpArrowsP33_94679F89C80862640AF57D972CC30B356Loader
+- __METACLASS_DATA__TtCV13PaymentUIBase23DecorativeNSPopUpArrowsP33_94679F89C80862640AF57D972CC30B356Loader
+- __swift_FORCE_LOAD_$_swiftCompression
+- __swift_FORCE_LOAD_$_swiftCompression_$_PaymentUIBase
+- _associated conformance 13PaymentUIBase23DecorativeNSPopUpArrowsV6Loader33_94679F89C80862640AF57D972CC30B35LLC7Combine16ObservableObjectAA0P19WillChangePublisherAgHP_AG0S0
+- _associated conformance 13PaymentUIBase23DecorativeNSPopUpArrowsV7SwiftUI4ViewAA4BodyAdEP_AdE
+- _get_enum_tag_for_layout_string 7SwiftUI11StateObjectV7StorageOy13PaymentUIBase23DecorativeNSPopUpArrowsV6Loader33_94679F89C80862640AF57D972CC30B35LLC_G
+- _keypath_get_selector_isEnabled
+- _malloc
+- _symbolic So7NSImageCSg
+- _symbolic _____ 13PaymentUIBase23DecorativeNSPopUpArrowsV
+- _symbolic _____ 13PaymentUIBase23DecorativeNSPopUpArrowsV6Loader33_94679F89C80862640AF57D972CC30B35LLC
+- _symbolic _____Sg 7SwiftUI5ImageV21TemplateRenderingModeO
+- _symbolic _____yAAyAAy_____y__________y_____G_____GAFGAAyAByAC_____yAJy_____yAJy__________y_____SgGG_Qo_ALy_____SgGG_____y_____AWGGAFG_____GG_____G 7SwiftUI19_ConditionalContentV AA8StaticIfV AA8SolariumV 13PaymentUIBase18DecorativeNSButtonV AA7AnyViewV AH0J13NSPopUpArrowsV AA08ModifiedD0V AA0M0PAAE10fontWeightyQrAA4FontV0S0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AU AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV AH07ChevronM0V AA05EmptyM0V
+- _symbolic _____yAAy_____y__________y_____G_____GAFGAAyAByAC_____yAJy_____yAJy__________y_____SgGG_Qo_ALy_____SgGG_____y_____AWGGAFG_____GG 7SwiftUI19_ConditionalContentV AA8StaticIfV AA8SolariumV 13PaymentUIBase18DecorativeNSButtonV AA7AnyViewV AH0J13NSPopUpArrowsV AA08ModifiedD0V AA0M0PAAE10fontWeightyQrAA4FontV0S0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AU AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV AH07ChevronM0V
+- _symbolic _____ySo10NSMenuItemCSbG s24ReferenceWritableKeyPathC
+- _symbolic _____y_____G 7SwiftUI11StateObjectV 13PaymentUIBase23DecorativeNSPopUpArrowsV6Loader33_94679F89C80862640AF57D972CC30B35LLC
+- _symbolic _____y______Qo_ 7SwiftUI18ViewInputPredicatePAAE1nopyQrxFZQO AA8SolariumV
+- _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA6SpacerV AA12_FrameLayoutV
+- _symbolic _____y__________yACy_____yACy__________y_____SgGG_Qo_AEy_____SgGG_____y_____APGG_____y_____GG 7SwiftUI8StaticIfV AA8SolariumV AA15ModifiedContentV AA4ViewPAAE10fontWeightyQrAA4FontV0J0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AL AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV 13PaymentUIBase18DecorativeNSButtonV AA03AnyH0V
+- _symbolic _____y__________y_____G_____G 7SwiftUI8StaticIfV AA8SolariumV 13PaymentUIBase18DecorativeNSButtonV AA7AnyViewV AF0H13NSPopUpArrowsV
+- _symbolic _____y_____yAByABy__________y_____SgGG_____GAIGSgG 13PaymentUIBase18DecorativeNSButtonV 7SwiftUI15ModifiedContentV AD5ImageV AD30_EnvironmentKeyWritingModifierV AD5ColorV AD14_PaddingLayoutV
+- _symbolic _____y_____yABy_____y__________y_____G_____GAGGAByACyAD_____yAKy_____yAKy__________y_____SgGG_Qo_AMy_____SgGG_____y_____AXGGAGG_____GG______G 7SwiftUI19_ConditionalContentV7StorageO AC AA8StaticIfV AA8SolariumV 13PaymentUIBase18DecorativeNSButtonV AA7AnyViewV AJ0K13NSPopUpArrowsV AA08ModifiedD0V AA0N0PAAE10fontWeightyQrAA4FontV0T0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AW AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV AJ07ChevronN0V AA05EmptyN0V
+- _symbolic _____y_____y______Qo______y__________G_____G 7SwiftUI8StaticIfV AA18ViewInputPredicatePAAE1nopyQrxFZQO AA8SolariumV AA15ModifiedContentV AA6SpacerV AA12_FrameLayoutV AA05EmptyE0V
+- _symbolic _____y_____y__________yADy_____yADy__________y_____SgGG_Qo_AFy_____SgGG_____y_____AQGG_____y_____GG_____G 7SwiftUI19_ConditionalContentV AA8StaticIfV AA8SolariumV AA08ModifiedD0V AA4ViewPAAE10fontWeightyQrAA4FontV0K0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AN AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV 13PaymentUIBase18DecorativeNSButtonV AA03AnyI0V A0_07ChevronI0V
+- _symbolic _____y_____y__________yADy_____yADy__________y_____SgGG_Qo_AFy_____SgGG_____y_____AQGG_____y_____GG______G 7SwiftUI19_ConditionalContentV7StorageO AA8StaticIfV AA8SolariumV AA08ModifiedD0V AA4ViewPAAE10fontWeightyQrAA4FontV0L0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AP AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV 13PaymentUIBase18DecorativeNSButtonV AA03AnyJ0V A2_07ChevronJ0V
+- _symbolic _____y_____y__________y_____G_____GAFG 7SwiftUI19_ConditionalContentV AA8StaticIfV AA8SolariumV 13PaymentUIBase18DecorativeNSButtonV AA7AnyViewV AH0J13NSPopUpArrowsV
+- _symbolic _____y_____y__________y_____G_____GAF_G 7SwiftUI19_ConditionalContentV7StorageO AA8StaticIfV AA8SolariumV 13PaymentUIBase18DecorativeNSButtonV AA7AnyViewV AJ0K13NSPopUpArrowsV
+- _symbolic _____y_____y_____yACyACyAAyABy_____Sg_AAyxGtGG_____G_____y_____GG_____y_____SgGG______y_____y______Qo_ACy__________G_____GtGG 7SwiftUI6VStackV AA9TupleViewV AA15ModifiedContentV AA7DividerV AA14_PaddingLayoutV 13PaymentUIBase0k4ItemE18BackgroundModifierV AA5ColorV AA022_EnvironmentKeyWritingO0V AA8MaterialV AA8StaticIfV AA0E14InputPredicatePAAE1nopyQrxFZQO AA8SolariumV AA6SpacerV AA06_FrameJ0V AA05EmptyE0V
+- _symbolic _____y_____y_____y__________y_____G_____GAGGAByACyAD_____yAKy_____yAKy__________y_____SgGG_Qo_AMy_____SgGG_____y_____AXGGAGG_____G_G 7SwiftUI19_ConditionalContentV7StorageO AC AA8StaticIfV AA8SolariumV 13PaymentUIBase18DecorativeNSButtonV AA7AnyViewV AJ0K13NSPopUpArrowsV AA08ModifiedD0V AA0N0PAAE10fontWeightyQrAA4FontV0T0VSgFQO AA5ImageV AA30_EnvironmentKeyWritingModifierV AW AA19SymbolRenderingModeV AA25_ForegroundStyleModifier2V AA5ColorV AJ07ChevronN0V
+- _type_layout_string 13PaymentUIBase23DecorativeNSPopUpArrowsV
+- get_witness_table 13PaymentUIBase18DecorativeNSButtonVy7SwiftUI15ModifiedContentVyAFyAFyAD5ImageVAD30_EnvironmentKeyWritingModifierVyAD5ColorVSgGGAD14_PaddingLayoutVGAQGSgGAD4ViewHPyHC.5
+- get_witness_table 7SwiftUI15ModifiedContentVyAA014_ViewModifier_D0Vy13PaymentUIBase0g21ItemDefaultBackgroundF0VGAA01_k5StyleF0VyAA5ColorVGGAA0E0HPAiaPHPyHC_AnA0eF0HPyHCHC.8
+- get_witness_table 7SwiftUI19_ConditionalContentVyACyACyAA8StaticIfVyAA8SolariumV13PaymentUIBase18DecorativeNSButtonVyAA7AnyViewVGAH0J13NSPopUpArrowsVGAMGACyAEyAgA08ModifiedD0VyASyAA0M0PAAE10fontWeightyQrAA4FontV0S0VSgFQOyASyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAXSgGG_Qo_A3_yAA19SymbolRenderingModeVSgGGAA25_ForegroundStyleModifier2VyAA5ColorVA16_GGAMGAH07ChevronM0VGGAA05EmptyM0VGAaTHPA23_AaTHPAqaTHPApaTHPAgA0M14InputPredicateHPyHC_AmaTHPyHCAoaTHPyHCHC_AmaTHPyHCHC_A22_AaTHPA19_AaTHPAgAA27_HPyHC_A18_AaTHPA12_AaTHPqd__AaTHD2_A7_HO_A11_AA0mY0HPyHCHC_A17_AAA28_HPyHCHCAmaTHPyHCHC_A21_AaTHPyHCHCHC_A25_AaTHPyHCHC.12
+- get_witness_table 7SwiftUI4ViewRzlAA19_ConditionalContentVyAA08ModifiedE0VyAA01_c9Modifier_E0Vy13PaymentUIBase0h4Itemc10BackgroundG0VyxGGAA01_kG0VyxGGAFyAmI0hj7DefaultkG0VGGAaBHPAqaBHPAmaBHPyHC_ApA0cG0HPyHCHC_AtaBHPAmaBHPyHC_AsaVHPyHCHCHC.9
+- get_witness_table 7SwiftUI4ViewRzlAA6VStackVyAA05TupleC0VyAA15ModifiedContentVyAHyAHyADyAFyAA7DividerVSg_ADyxGtGGAA14_PaddingLayoutVG13PaymentUIBase0k4ItemC18BackgroundModifierVyAA5ColorVGGAA022_EnvironmentKeyWritingO0VyAA8MaterialVSgGG_AA8StaticIfVyAA0C14InputPredicatePAAE1nopyQrxFZQOyAA8SolariumV_Qo_AHyAA6SpacerVAA06_FrameJ0VGAA05EmptyC0VGtGGAaBHPyHC.5
+- keypath_get.6Tm
+- objectdestroy.77Tm
+
+```

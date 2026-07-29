@@ -1,0 +1,342 @@
+## Ecosystem
+
+> `/System/Library/PrivateFrameworks/Ecosystem.framework/Versions/A/Ecosystem`
+
+```diff
+
+-14.0.0.0.0
+-  __TEXT.__text: 0xb808
+-  __TEXT.__auth_stubs: 0xa60
+-  __TEXT.__objc_methlist: 0x134
+-  __TEXT.__const: 0x7b8
+-  __TEXT.__oslogstring: 0x5a5
+-  __TEXT.__cstring: 0xe29
+-  __TEXT.__swift5_typeref: 0x236
+-  __TEXT.__swift5_reflstr: 0x248
+-  __TEXT.__swift5_assocty: 0x48
+-  __TEXT.__constg_swiftt: 0x468
+-  __TEXT.__swift5_fieldmd: 0x2b4
+-  __TEXT.__swift5_proto: 0x3c
+-  __TEXT.__swift5_types: 0x30
+-  __TEXT.__swift5_protos: 0x4
+-  __TEXT.__swift5_builtin: 0x3c
++39.1.0.0.0
++  __TEXT.__text: 0xbef0
++  __TEXT.__auth_stubs: 0x930
++  __TEXT.__objc_methlist: 0x27c
++  __TEXT.__const: 0x10c8
++  __TEXT.__cstring: 0xc15
++  __TEXT.__oslogstring: 0x4c5
++  __TEXT.__swift5_typeref: 0x369
++  __TEXT.__constg_swiftt: 0x358
++  __TEXT.__swift5_reflstr: 0x15a
++  __TEXT.__swift5_fieldmd: 0x344
++  __TEXT.__swift5_types: 0x5c
++  __TEXT.__swift5_capture: 0x58
++  __TEXT.__swift5_proto: 0xf0
++  __TEXT.__swift5_builtin: 0x14
+   __TEXT.__swift5_mpenum: 0x8
+-  __TEXT.__swift5_capture: 0x48
+-  __TEXT.__unwind_info: 0x2f0
+-  __TEXT.__eh_frame: 0x110
+-  __TEXT.__objc_classname: 0x17
+-  __TEXT.__objc_methname: 0x286
+-  __TEXT.__objc_methtype: 0xad
+-  __TEXT.__objc_stubs: 0x80
+-  __DATA_CONST.__got: 0x110
+-  __DATA_CONST.__const: 0x70
+-  __DATA_CONST.__objc_classlist: 0x18
++  __TEXT.__unwind_info: 0x428
++  __TEXT.__eh_frame: 0x378
++  __TEXT.__objc_classname: 0xcd
++  __TEXT.__objc_methname: 0x4be
++  __TEXT.__objc_methtype: 0x161
++  __TEXT.__objc_stubs: 0x160
++  __DATA_CONST.__got: 0x100
++  __DATA_CONST.__const: 0xb8
++  __DATA_CONST.__objc_classlist: 0x28
+   __DATA_CONST.__objc_protolist: 0x20
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x148
++  __DATA_CONST.__objc_selrefs: 0x190
+   __DATA_CONST.__objc_protorefs: 0x10
+-  __AUTH_CONST.__auth_got: 0x538
+-  __AUTH_CONST.__auth_ptr: 0xf8
+-  __AUTH_CONST.__const: 0x8d0
+-  __AUTH_CONST.__objc_const: 0x3f8
+-  __AUTH.__objc_data: 0x110
+-  __AUTH.__data: 0x458
+-  __DATA.__data: 0x250
+-  __DATA.__common: 0x48
+-  __DATA.__bss: 0x780
++  __AUTH_CONST.__auth_got: 0x4a0
++  __AUTH_CONST.__auth_ptr: 0x140
++  __AUTH_CONST.__const: 0x828
++  __AUTH_CONST.__cfstring: 0x20
++  __AUTH_CONST.__objc_const: 0x460
++  __AUTH.__objc_data: 0x3d8
++  __AUTH.__data: 0x168
++  __DATA.__data: 0x420
++  __DATA.__common: 0x10
++  __DATA.__bss: 0x1e00
+   __DATA_DIRTY.__data: 0x8
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+   - /usr/lib/swift/libswiftOSLog.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftQuartzCore.dylib
++  - /usr/lib/swift/libswiftSpatial.dylib
+   - /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 74A0A6D5-99D5-3E71-99FD-5B41AA15DCCC
+-  Functions: 265
+-  Symbols:   233
++  UUID: B92170D5-A93A-3D2B-8285-16818931E22C
++  Functions: 351
++  Symbols:   276
+   CStrings:  0
+ 
+Symbols:
++ _OBJC_CLASS_$_DeprecationWarningClient
++ _OBJC_CLASS_$_EcosystemNotificationPreferences
++ _OBJC_CLASS_$_NSUserDefaults
++ _OBJC_CLASS_$_OS_dispatch_queue
++ _OBJC_CLASS_$_UnsupportedApplication
++ _OBJC_CLASS_$_UnsupportedApplicationListClient
++ _OBJC_METACLASS_$_DeprecationWarningClient
++ _OBJC_METACLASS_$_EcosystemNotificationPreferences
++ _OBJC_METACLASS_$_UnsupportedApplication
++ _OBJC_METACLASS_$_UnsupportedApplicationListClient
++ __CLASS_METHODS_EcosystemNotificationPreferences
++ __DATA_DeprecationWarningClient
++ __DATA_EcosystemNotificationPreferences
++ __DATA_UnsupportedApplication
++ __DATA_UnsupportedApplicationListClient
++ __INSTANCE_METHODS_DeprecationWarningClient
++ __INSTANCE_METHODS_EcosystemNotificationPreferences
++ __INSTANCE_METHODS_UnsupportedApplication
++ __INSTANCE_METHODS_UnsupportedApplicationListClient
++ __IVARS_DeprecationWarningClient
++ __IVARS_UnsupportedApplication
++ __IVARS_UnsupportedApplicationListClient
++ __METACLASS_DATA_DeprecationWarningClient
++ __METACLASS_DATA_EcosystemNotificationPreferences
++ __METACLASS_DATA_UnsupportedApplication
++ __METACLASS_DATA_UnsupportedApplicationListClient
++ __PROPERTIES_UnsupportedApplication
++ ___CFConstantStringClassReference
++ ___swift_destroy_boxed_opaque_existential_0Tm
++ ___swift_destroy_boxed_opaque_existential_1
++ ___swift_memcpy16_8
++ ___swift_memcpy24_8
++ __swift_FORCE_LOAD_$_swiftSpatial
++ __swift_FORCE_LOAD_$_swiftSpatial_$_Ecosystem
++ __swift_stdlib_bridgeErrorToNSError
++ __swift_stdlib_reportUnimplementedInitializer
++ _associated conformance 9Ecosystem25ClearNotificationsRequestV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 9Ecosystem25ClearNotificationsRequestV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9Ecosystem25deprecationWarningRequestV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 9Ecosystem25deprecationWarningRequestV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9Ecosystem26ClearNotificationsResponseV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLOSHAASQ
++ _associated conformance 9Ecosystem26ClearNotificationsResponseV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 9Ecosystem26ClearNotificationsResponseV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9Ecosystem26deprecationWarningResponseV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOSHAASQ
++ _associated conformance 9Ecosystem26deprecationWarningResponseV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 9Ecosystem26deprecationWarningResponseV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9Ecosystem26unsupportedApplicationDataV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOSHAASQ
++ _associated conformance 9Ecosystem26unsupportedApplicationDataV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 9Ecosystem26unsupportedApplicationDataV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9Ecosystem27AgentUnsupportedAppsRequestV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 9Ecosystem27AgentUnsupportedAppsRequestV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9Ecosystem28AgentUnsupportedAppsResponseV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLOSHAASQ
++ _associated conformance 9Ecosystem28AgentUnsupportedAppsResponseV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 9Ecosystem28AgentUnsupportedAppsResponseV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9Ecosystem34DaemonSupportedRosettaUsageRequestO10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOSHAASQ
++ _associated conformance 9Ecosystem34DaemonSupportedRosettaUsageRequestO10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 9Ecosystem34DaemonSupportedRosettaUsageRequestO10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9Ecosystem34DaemonSupportedRosettaUsageRequestO14PathCodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOSHAASQ
++ _associated conformance 9Ecosystem34DaemonSupportedRosettaUsageRequestO14PathCodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 9Ecosystem34DaemonSupportedRosettaUsageRequestO14PathCodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 9Ecosystem34DaemonSupportedRosettaUsageRequestO18BundleIDCodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOSHAASQ
++ _associated conformance 9Ecosystem34DaemonSupportedRosettaUsageRequestO18BundleIDCodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOs9CodingKeyAAs23CustomStringConvertible
++ _associated conformance 9Ecosystem34DaemonSupportedRosettaUsageRequestO18BundleIDCodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLOs9CodingKeyAAs28CustomDebugStringConvertible
++ _get_enum_tag_for_layout_string 9Ecosystem34DaemonSupportedRosettaUsageRequestO
++ _kEcosystemRosettaKBURL
++ _objc_msgSend$__swift_setObject:forKeyedSubscript:
++ _objc_msgSend$boolForKey:
++ _objc_msgSend$dateFromString:
++ _objc_msgSend$init
++ _objc_msgSend$initWithSuiteName:
++ _objc_msgSend$objectForKey:
++ _objc_msgSend$setBool:forKey:
++ _objc_msgSend$setDateFormat:
++ _objc_msgSend$setTimeZone:
++ _objc_msgSend$setValue:forKey:
++ _objc_msgSend$stringFromDate:
++ _swift_allocError
++ _swift_bridgeObjectRelease_n
++ _swift_cvw_initStructMetadataWithLayoutString
++ _swift_cvw_initWithTake
++ _swift_errorRetain
++ _swift_getEnumTagSinglePayloadGeneric
++ _swift_getErrorValue
++ _swift_storeEnumTagSinglePayloadGeneric
++ _swift_willThrow
++ _symbolic SSSg
++ _symbolic Say_____G 8Dispatch0A13WorkItemFlagsV
++ _symbolic Say_____G 9Ecosystem26unsupportedApplicationDataV
++ _symbolic Sb
++ _symbolic So8NSObjectCSg
++ _symbolic _____ 9Ecosystem0A23NotificationPreferencesC
++ _symbolic _____ 9Ecosystem22UnsupportedApplicationC
++ _symbolic _____ 9Ecosystem24DeprecationWarningClientC
++ _symbolic _____ 9Ecosystem25ClearNotificationsRequestV
++ _symbolic _____ 9Ecosystem25ClearNotificationsRequestV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLO
++ _symbolic _____ 9Ecosystem25deprecationWarningRequestV
++ _symbolic _____ 9Ecosystem25deprecationWarningRequestV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____ 9Ecosystem26ClearNotificationsResponseV
++ _symbolic _____ 9Ecosystem26ClearNotificationsResponseV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLO
++ _symbolic _____ 9Ecosystem26deprecationWarningResponseV
++ _symbolic _____ 9Ecosystem26deprecationWarningResponseV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____ 9Ecosystem26unsupportedApplicationDataV
++ _symbolic _____ 9Ecosystem26unsupportedApplicationDataV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____ 9Ecosystem27AgentUnsupportedAppsRequestV
++ _symbolic _____ 9Ecosystem27AgentUnsupportedAppsRequestV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLO
++ _symbolic _____ 9Ecosystem28AgentUnsupportedAppsResponseV
++ _symbolic _____ 9Ecosystem28AgentUnsupportedAppsResponseV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLO
++ _symbolic _____ 9Ecosystem32UnsupportedApplicationListClientC
++ _symbolic _____ 9Ecosystem34DaemonSupportedRosettaUsageRequestO
++ _symbolic _____ 9Ecosystem34DaemonSupportedRosettaUsageRequestO10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____ 9Ecosystem34DaemonSupportedRosettaUsageRequestO14PathCodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____ 9Ecosystem34DaemonSupportedRosettaUsageRequestO18BundleIDCodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9Ecosystem26ClearNotificationsResponseV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9Ecosystem26deprecationWarningResponseV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9Ecosystem26unsupportedApplicationDataV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9Ecosystem28AgentUnsupportedAppsResponseV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9Ecosystem34DaemonSupportedRosettaUsageRequestO10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9Ecosystem34DaemonSupportedRosettaUsageRequestO14PathCodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 9Ecosystem34DaemonSupportedRosettaUsageRequestO18BundleIDCodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9Ecosystem25ClearNotificationsRequestV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9Ecosystem25deprecationWarningRequestV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9Ecosystem26ClearNotificationsResponseV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9Ecosystem26deprecationWarningResponseV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9Ecosystem26unsupportedApplicationDataV10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9Ecosystem27AgentUnsupportedAppsRequestV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9Ecosystem28AgentUnsupportedAppsResponseV10CodingKeys33_4BAECC27B4492ED8567D2F636E1C67BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9Ecosystem34DaemonSupportedRosettaUsageRequestO10CodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9Ecosystem34DaemonSupportedRosettaUsageRequestO14PathCodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 9Ecosystem34DaemonSupportedRosettaUsageRequestO18BundleIDCodingKeys33_5D92BFBF767BC8A84D1EA9EAE2AC59F8LLO
++ _symbolic ypXmT______t s13DecodingErrorO7ContextV
++ _type_layout_string 9Ecosystem26ClearNotificationsResponseV
++ _type_layout_string 9Ecosystem26deprecationWarningResponseV
++ _type_layout_string 9Ecosystem28AgentUnsupportedAppsResponseV
++ _type_layout_string 9Ecosystem34DaemonSupportedRosettaUsageRequestO
++ block_copy_helper.18
++ block_copy_helper.24
++ block_descriptor.20
++ block_descriptor.26
++ block_destroy_helper.19
++ block_destroy_helper.25
+- _CFPreferencesAppValueIsForced
+- _CFPreferencesGetAppBooleanValue
+- _NSHomeDirectory
+- _OBJC_CLASS_$_NSArray
+- _OBJC_CLASS_$_NSBundle
+- _OBJC_CLASS_$_NSFileManager
+- _OBJC_CLASS_$_NSNumber
+- _OBJC_CLASS_$_SDBetaManager
+- _OBJC_CLASS_$__TtCs12_SwiftObject
+- _OBJC_METACLASS_$__TtCs12_SwiftObject
+- _OUTLINED_FUNCTION_0
+- __DATA__TtC9Ecosystem20ProcessListDataStore
+- __DATA__TtC9Ecosystem22EcosystemPolicyManager
+- __IVARS__TtC9Ecosystem20ProcessListDataStore
+- __IVARS__TtC9Ecosystem22EcosystemPolicyManager
+- __METACLASS_DATA__TtC9Ecosystem20ProcessListDataStore
+- __METACLASS_DATA__TtC9Ecosystem22EcosystemPolicyManager
+- ___stack_chk_fail
+- ___stack_chk_guard
+- ___swift_allocate_value_buffer
+- ___swift_destroy_boxed_opaque_existential_1Tm
+- ___swift_project_value_buffer
+- __os_log_debug_impl
+- __os_log_default
+- __set_user_dir_suffix
+- __swiftEmptyDictionarySingleton
+- __swiftEmptySetSingleton
+- _associated conformance 9Ecosystem10BundleTypeOSHAASQ
+- _associated conformance 9Ecosystem12sm_BuildTypeOSHAASQ
+- _associated conformance 9Ecosystem13sm_PolicyTypeOSHAASQ
+- _associated conformance 9Ecosystem15DateTimeHelpersV08PeriodOfC0OSHAASQ
+- _confstr
+- _exit
+- _free
+- _get_enum_tag_for_layout_string 9Ecosystem13RosettaReasonO
+- _memset
+- _objc_autorelease
+- _objc_msgSend$enrolledBetaProgramForCurrentDevice
+- _objc_msgSend$program
+- _objc_msgSend$sharedManager
+- _objc_msgSend$title
+- _os_variant_has_internal_content
+- _printSeedProgram
+- _realpath$DARWIN_EXTSN
+- _sandbox_init_with_parameters
+- _sm_getSeedTitle
+- _sm_getSeedType
+- _strdup
+- _swift_arrayDestroy
+- _swift_arrayInitWithCopy
+- _swift_deallocClassInstance
+- _swift_deletedMethodError
+- _swift_initStackObject
+- _swift_release_n
+- _swift_retain_n
+- _swift_setDeallocating
+- _symbolic $s9Ecosystem16SandboxedServiceP
+- _symbolic $sSY
+- _symbolic SPy_____G s4Int8V
+- _symbolic SS4name_t
+- _symbolic SS_SSt
+- _symbolic Si
+- _symbolic So13NSFileManagerC
+- _symbolic _____ 10Foundation4DateV
+- _symbolic _____ 9Ecosystem0A13PolicyManagerC
+- _symbolic _____ 9Ecosystem10BundleTypeO
+- _symbolic _____ 9Ecosystem11BundleTupleV
+- _symbolic _____ 9Ecosystem11PathParsersV
+- _symbolic _____ 9Ecosystem12sm_BuildTypeO
+- _symbolic _____ 9Ecosystem13RosettaReasonO
+- _symbolic _____ 9Ecosystem13RosettaReasonO7StringsV
+- _symbolic _____ 9Ecosystem13sm_PolicyTypeO
+- _symbolic _____ 9Ecosystem15DateTimeHelpersV
+- _symbolic _____ 9Ecosystem15DateTimeHelpersV08PeriodOfC0O
+- _symbolic _____ 9Ecosystem20ProcessListDataStoreC
+- _symbolic _____ s5Int32V
+- _symbolic _____Sg 10Foundation8TimeZoneV
+- _symbolic _____SgSg s13OpaquePointerV
+- _symbolic _____yS2SG s18_DictionaryStorageC
+- _symbolic _____ySPy_____GSgG s23_ContiguousArrayStorageC s4Int8V
+- _symbolic _____ySSG s10ArraySliceV
+- _symbolic _____ySSG s11_SetStorageC
+- _symbolic _____ySSG s23_ContiguousArrayStorageC
+- _symbolic _____ySS_SStG s23_ContiguousArrayStorageC
+- _symbolic _____ySpy_____GSgG s23_ContiguousArrayStorageC s4Int8V
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 9Ecosystem11BundleTupleV
+- _symbolic _____yypG s23_ContiguousArrayStorageC
+- _type_layout_string 9Ecosystem11BundleTupleV
+- _type_layout_string 9Ecosystem13RosettaReasonO
+- block_copy_helper.11
+- block_descriptor.13
+- block_destroy_helper.12
+- printSeedProgram.cold.1
+- printSeedProgram.cold.2
+- printSeedProgram.cold.3
+- printSeedProgram.cold.4
+- printSeedProgram.cold.5
+
+```

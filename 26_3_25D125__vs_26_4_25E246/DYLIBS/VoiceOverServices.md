@@ -1,0 +1,716 @@
+## VoiceOverServices
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/VoiceOverServices.framework/Versions/A/VoiceOverServices`
+
+```diff
+
+-3191.7.24.0.0
+-  __TEXT.__text: 0x27264
+-  __TEXT.__auth_stubs: 0x560
+-  __TEXT.__objc_methlist: 0x280c
+-  __TEXT.__cstring: 0x5efb
++3191.25.1.0.0
++  __TEXT.__text: 0x2ade0
++  __TEXT.__auth_stubs: 0x530
++  __TEXT.__objc_methlist: 0x284c
++  __TEXT.__cstring: 0x601c
+   __TEXT.__const: 0x40
+   __TEXT.__gcc_except_tab: 0xb4
+   __TEXT.__oslogstring: 0x2f1
+   __TEXT.__dlopen_cstrs: 0x41
+-  __TEXT.__unwind_info: 0x578
++  __TEXT.__unwind_info: 0x11b8
+   __TEXT.__objc_classname: 0x27f
+-  __TEXT.__objc_methname: 0x49e0
++  __TEXT.__objc_methname: 0x4a4f
+   __TEXT.__objc_methtype: 0x3b8
+-  __TEXT.__objc_stubs: 0x5380
++  __TEXT.__objc_stubs: 0x5420
+   __DATA_CONST.__got: 0x188
+   __DATA_CONST.__const: 0x378
+   __DATA_CONST.__objc_classlist: 0xc0
+   __DATA_CONST.__objc_protolist: 0x40
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x1800
++  __DATA_CONST.__objc_selrefs: 0x1828
+   __DATA_CONST.__objc_superrefs: 0x90
+-  __AUTH_CONST.__auth_got: 0x2c0
+-  __AUTH_CONST.__const: 0x2fa0
+-  __AUTH_CONST.__cfstring: 0x7100
+-  __AUTH_CONST.__objc_const: 0x3a48
++  __AUTH_CONST.__auth_got: 0x2a8
++  __AUTH_CONST.__const: 0x3040
++  __AUTH_CONST.__cfstring: 0x7280
++  __AUTH_CONST.__objc_const: 0x3a98
+   __AUTH_CONST.__objc_intobj: 0x90
+   __DATA.__objc_ivar: 0xf8
+-  __DATA.__data: 0xd70
+-  __DATA.__bss: 0x5f8
++  __DATA.__data: 0xd98
++  __DATA.__bss: 0x5e8
+   __DATA_DIRTY.__objc_data: 0x780
+-  __DATA_DIRTY.__bss: 0x11a8
++  __DATA_DIRTY.__bss: 0x1208
+   - /System/Library/Frameworks/CoreBluetooth.framework/Versions/A/CoreBluetooth
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+   - /usr/lib/libAccessibility.dylib
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 97C4B57A-E051-3E5C-A9CE-C739957E364B
+-  Functions: 1599
+-  Symbols:   4197
++  UUID: 98908454-18B4-35E8-924F-C53BC6EC32C6
++  Functions: 1616
++  Symbols:   4237
+   CStrings:  0
+ 
+Symbols:
++ +[VOSCommand MoveToNextEditField]
++ +[VOSCommand MoveToNextEditField].cold.1
++ +[VOSCommand MoveToNextSearchField]
++ +[VOSCommand MoveToNextSearchField].cold.1
++ +[VOSCommand MoveToPreviousEditField]
++ +[VOSCommand MoveToPreviousEditField].cold.1
++ +[VOSCommand MoveToPreviousSearchField]
++ +[VOSCommand MoveToPreviousSearchField].cold.1
++ +[VOSCommand ToggleTouchCurtain]
++ +[VOSCommand ToggleTouchCurtain].cold.1
++ MoveToNextEditField._Command
++ MoveToNextEditField.onceToken
++ MoveToNextSearchField._Command
++ MoveToNextSearchField.onceToken
++ MoveToPreviousEditField._Command
++ MoveToPreviousEditField.onceToken
++ MoveToPreviousSearchField._Command
++ MoveToPreviousSearchField.onceToken
++ ToggleTouchCurtain._Command
++ ToggleTouchCurtain.onceToken
++ _AXDeviceIsRealityDevice
++ _OUTLINED_FUNCTION_2
++ _OUTLINED_FUNCTION_3
++ ___32+[VOSCommand ToggleTouchCurtain]_block_invoke
++ ___33+[VOSCommand MoveToNextEditField]_block_invoke
++ ___35+[VOSCommand MoveToNextSearchField]_block_invoke
++ ___37+[VOSCommand MoveToPreviousEditField]_block_invoke
++ ___39+[VOSCommand MoveToPreviousSearchField]_block_invoke
++ __block_literal_global.1000
++ __block_literal_global.1005
++ __block_literal_global.1010
++ __block_literal_global.1015
++ __block_literal_global.1020
++ __block_literal_global.1025
++ __block_literal_global.1030
++ __block_literal_global.1035
++ __block_literal_global.1040
++ __block_literal_global.1045
++ __block_literal_global.1050
++ __block_literal_global.1055
++ __block_literal_global.1060
++ __block_literal_global.1065
++ __block_literal_global.1070
++ __block_literal_global.1075
++ __block_literal_global.1080
++ __block_literal_global.1085
++ __block_literal_global.1090
++ __block_literal_global.1095
++ __block_literal_global.1100
++ __block_literal_global.1105
++ __block_literal_global.1110
++ __block_literal_global.1115
++ __block_literal_global.1120
++ __block_literal_global.1125
++ __block_literal_global.1130
++ __block_literal_global.1135
++ __block_literal_global.1140
++ __block_literal_global.1145
++ __block_literal_global.1150
++ __block_literal_global.1155
++ __block_literal_global.1160
++ __block_literal_global.1165
++ __block_literal_global.1170
++ __block_literal_global.1175
++ __block_literal_global.1180
++ __block_literal_global.1185
++ __block_literal_global.1190
++ __block_literal_global.1195
++ __block_literal_global.1200
++ __block_literal_global.1205
++ __block_literal_global.1210
++ __block_literal_global.1215
++ __block_literal_global.1220
++ __block_literal_global.1225
++ __block_literal_global.1230
++ __block_literal_global.1235
++ __block_literal_global.1240
++ __block_literal_global.1245
++ __block_literal_global.1250
++ __block_literal_global.1255
++ __block_literal_global.1260
++ __block_literal_global.1265
++ __block_literal_global.1270
++ __block_literal_global.1275
++ __block_literal_global.1280
++ __block_literal_global.1285
++ __block_literal_global.1290
++ __block_literal_global.1295
++ __block_literal_global.1300
++ __block_literal_global.1305
++ __block_literal_global.1310
++ __block_literal_global.1315
++ __block_literal_global.1320
++ __block_literal_global.1325
++ __block_literal_global.1330
++ __block_literal_global.1335
++ __block_literal_global.1340
++ __block_literal_global.1345
++ __block_literal_global.1350
++ __block_literal_global.1355
++ __block_literal_global.1360
++ __block_literal_global.1365
++ __block_literal_global.1370
++ __block_literal_global.1375
++ __block_literal_global.1380
++ __block_literal_global.1385
++ __block_literal_global.1390
++ __block_literal_global.1395
++ __block_literal_global.1400
++ __block_literal_global.1405
++ __block_literal_global.1410
++ __block_literal_global.1415
++ __block_literal_global.1420
++ __block_literal_global.1425
++ __block_literal_global.1430
++ __block_literal_global.1435
++ __block_literal_global.1440
++ __block_literal_global.1445
++ __block_literal_global.1450
++ __block_literal_global.1455
++ __block_literal_global.1460
++ __block_literal_global.1465
++ __block_literal_global.333
++ __block_literal_global.337
++ __block_literal_global.338
++ __block_literal_global.340
++ __block_literal_global.342
++ __block_literal_global.343
++ __block_literal_global.345
++ __block_literal_global.347
++ __block_literal_global.348
++ __block_literal_global.350
++ __block_literal_global.352
++ __block_literal_global.353
++ __block_literal_global.355
++ __block_literal_global.358
++ __block_literal_global.360
++ __block_literal_global.363
++ __block_literal_global.365
++ __block_literal_global.368
++ __block_literal_global.370
++ __block_literal_global.373
++ __block_literal_global.375
++ __block_literal_global.378
++ __block_literal_global.380
++ __block_literal_global.383
++ __block_literal_global.385
++ __block_literal_global.388
++ __block_literal_global.390
++ __block_literal_global.393
++ __block_literal_global.395
++ __block_literal_global.398
++ __block_literal_global.400
++ __block_literal_global.403
++ __block_literal_global.405
++ __block_literal_global.408
++ __block_literal_global.410
++ __block_literal_global.413
++ __block_literal_global.415
++ __block_literal_global.418
++ __block_literal_global.420
++ __block_literal_global.423
++ __block_literal_global.425
++ __block_literal_global.428
++ __block_literal_global.430
++ __block_literal_global.433
++ __block_literal_global.435
++ __block_literal_global.438
++ __block_literal_global.440
++ __block_literal_global.443
++ __block_literal_global.445
++ __block_literal_global.448
++ __block_literal_global.450
++ __block_literal_global.453
++ __block_literal_global.455
++ __block_literal_global.458
++ __block_literal_global.460
++ __block_literal_global.463
++ __block_literal_global.465
++ __block_literal_global.468
++ __block_literal_global.470
++ __block_literal_global.473
++ __block_literal_global.475
++ __block_literal_global.478
++ __block_literal_global.480
++ __block_literal_global.483
++ __block_literal_global.485
++ __block_literal_global.488
++ __block_literal_global.490
++ __block_literal_global.493
++ __block_literal_global.495
++ __block_literal_global.498
++ __block_literal_global.500
++ __block_literal_global.503
++ __block_literal_global.505
++ __block_literal_global.508
++ __block_literal_global.510
++ __block_literal_global.513
++ __block_literal_global.515
++ __block_literal_global.518
++ __block_literal_global.520
++ __block_literal_global.523
++ __block_literal_global.525
++ __block_literal_global.528
++ __block_literal_global.530
++ __block_literal_global.533
++ __block_literal_global.535
++ __block_literal_global.538
++ __block_literal_global.540
++ __block_literal_global.543
++ __block_literal_global.545
++ __block_literal_global.548
++ __block_literal_global.550
++ __block_literal_global.553
++ __block_literal_global.555
++ __block_literal_global.558
++ __block_literal_global.560
++ __block_literal_global.563
++ __block_literal_global.565
++ __block_literal_global.568
++ __block_literal_global.570
++ __block_literal_global.573
++ __block_literal_global.575
++ __block_literal_global.578
++ __block_literal_global.580
++ __block_literal_global.583
++ __block_literal_global.585
++ __block_literal_global.588
++ __block_literal_global.590
++ __block_literal_global.593
++ __block_literal_global.595
++ __block_literal_global.598
++ __block_literal_global.600
++ __block_literal_global.608
++ __block_literal_global.610
++ __block_literal_global.618
++ __block_literal_global.620
++ __block_literal_global.623
++ __block_literal_global.625
++ __block_literal_global.628
++ __block_literal_global.630
++ __block_literal_global.633
++ __block_literal_global.635
++ __block_literal_global.638
++ __block_literal_global.640
++ __block_literal_global.642
++ __block_literal_global.643
++ __block_literal_global.645
++ __block_literal_global.648
++ __block_literal_global.650
++ __block_literal_global.652
++ __block_literal_global.653
++ __block_literal_global.655
++ __block_literal_global.658
++ __block_literal_global.660
++ __block_literal_global.663
++ __block_literal_global.665
++ __block_literal_global.668
++ __block_literal_global.670
++ __block_literal_global.673
++ __block_literal_global.675
++ __block_literal_global.678
++ __block_literal_global.680
++ __block_literal_global.683
++ __block_literal_global.685
++ __block_literal_global.688
++ __block_literal_global.690
++ __block_literal_global.693
++ __block_literal_global.695
++ __block_literal_global.698
++ __block_literal_global.700
++ __block_literal_global.705
++ __block_literal_global.710
++ __block_literal_global.715
++ __block_literal_global.720
++ __block_literal_global.725
++ __block_literal_global.730
++ __block_literal_global.735
++ __block_literal_global.740
++ __block_literal_global.745
++ __block_literal_global.750
++ __block_literal_global.755
++ __block_literal_global.760
++ __block_literal_global.765
++ __block_literal_global.770
++ __block_literal_global.775
++ __block_literal_global.780
++ __block_literal_global.785
++ __block_literal_global.790
++ __block_literal_global.795
++ __block_literal_global.800
++ __block_literal_global.805
++ __block_literal_global.810
++ __block_literal_global.815
++ __block_literal_global.820
++ __block_literal_global.825
++ __block_literal_global.830
++ __block_literal_global.835
++ __block_literal_global.840
++ __block_literal_global.845
++ __block_literal_global.850
++ __block_literal_global.855
++ __block_literal_global.860
++ __block_literal_global.865
++ __block_literal_global.870
++ __block_literal_global.875
++ __block_literal_global.880
++ __block_literal_global.885
++ __block_literal_global.890
++ __block_literal_global.895
++ __block_literal_global.900
++ __block_literal_global.905
++ __block_literal_global.910
++ __block_literal_global.915
++ __block_literal_global.920
++ __block_literal_global.925
++ __block_literal_global.930
++ __block_literal_global.935
++ __block_literal_global.940
++ __block_literal_global.945
++ __block_literal_global.950
++ __block_literal_global.955
++ __block_literal_global.960
++ __block_literal_global.965
++ __block_literal_global.970
++ __block_literal_global.975
++ __block_literal_global.980
++ __block_literal_global.985
++ __block_literal_global.990
++ __block_literal_global.995
++ _kVOTEventCommandNextEditField
++ _kVOTEventCommandNextSearchField
++ _kVOTEventCommandPreviousEditField
++ _kVOTEventCommandPreviousSearchField
++ _kVOTEventCommandToggleTouchCurtain
++ _objc_autorelease
++ _objc_msgSend$MoveToNextEditField
++ _objc_msgSend$MoveToNextSearchField
++ _objc_msgSend$MoveToPreviousEditField
++ _objc_msgSend$MoveToPreviousSearchField
++ _objc_msgSend$ToggleTouchCurtain
++ _objc_retainAutoreleasedReturnValue
+- __block_literal_global.1001
+- __block_literal_global.1006
+- __block_literal_global.1011
+- __block_literal_global.1016
+- __block_literal_global.1021
+- __block_literal_global.1026
+- __block_literal_global.1031
+- __block_literal_global.1036
+- __block_literal_global.1041
+- __block_literal_global.1046
+- __block_literal_global.1051
+- __block_literal_global.1056
+- __block_literal_global.1061
+- __block_literal_global.1066
+- __block_literal_global.1071
+- __block_literal_global.1076
+- __block_literal_global.1081
+- __block_literal_global.1086
+- __block_literal_global.1091
+- __block_literal_global.1096
+- __block_literal_global.1101
+- __block_literal_global.1106
+- __block_literal_global.1111
+- __block_literal_global.1116
+- __block_literal_global.1121
+- __block_literal_global.1126
+- __block_literal_global.1131
+- __block_literal_global.1136
+- __block_literal_global.1141
+- __block_literal_global.1146
+- __block_literal_global.1151
+- __block_literal_global.1156
+- __block_literal_global.1161
+- __block_literal_global.1166
+- __block_literal_global.1171
+- __block_literal_global.1176
+- __block_literal_global.1181
+- __block_literal_global.1186
+- __block_literal_global.1191
+- __block_literal_global.1196
+- __block_literal_global.1201
+- __block_literal_global.1206
+- __block_literal_global.1211
+- __block_literal_global.1216
+- __block_literal_global.1221
+- __block_literal_global.1226
+- __block_literal_global.1231
+- __block_literal_global.1236
+- __block_literal_global.1241
+- __block_literal_global.1246
+- __block_literal_global.1251
+- __block_literal_global.1256
+- __block_literal_global.1261
+- __block_literal_global.1266
+- __block_literal_global.1271
+- __block_literal_global.1276
+- __block_literal_global.1281
+- __block_literal_global.1286
+- __block_literal_global.1291
+- __block_literal_global.1296
+- __block_literal_global.1301
+- __block_literal_global.1306
+- __block_literal_global.1311
+- __block_literal_global.1316
+- __block_literal_global.1321
+- __block_literal_global.1326
+- __block_literal_global.1331
+- __block_literal_global.1336
+- __block_literal_global.1341
+- __block_literal_global.1346
+- __block_literal_global.1351
+- __block_literal_global.1356
+- __block_literal_global.1361
+- __block_literal_global.1366
+- __block_literal_global.1371
+- __block_literal_global.1376
+- __block_literal_global.1381
+- __block_literal_global.1386
+- __block_literal_global.1391
+- __block_literal_global.1396
+- __block_literal_global.1401
+- __block_literal_global.294
+- __block_literal_global.298
+- __block_literal_global.299
+- __block_literal_global.301
+- __block_literal_global.303
+- __block_literal_global.304
+- __block_literal_global.306
+- __block_literal_global.308
+- __block_literal_global.309
+- __block_literal_global.311
+- __block_literal_global.313
+- __block_literal_global.314
+- __block_literal_global.316
+- __block_literal_global.319
+- __block_literal_global.321
+- __block_literal_global.324
+- __block_literal_global.326
+- __block_literal_global.329
+- __block_literal_global.331
+- __block_literal_global.334
+- __block_literal_global.336
+- __block_literal_global.339
+- __block_literal_global.341
+- __block_literal_global.344
+- __block_literal_global.346
+- __block_literal_global.349
+- __block_literal_global.351
+- __block_literal_global.354
+- __block_literal_global.356
+- __block_literal_global.359
+- __block_literal_global.361
+- __block_literal_global.364
+- __block_literal_global.366
+- __block_literal_global.369
+- __block_literal_global.371
+- __block_literal_global.374
+- __block_literal_global.376
+- __block_literal_global.379
+- __block_literal_global.381
+- __block_literal_global.384
+- __block_literal_global.386
+- __block_literal_global.389
+- __block_literal_global.391
+- __block_literal_global.394
+- __block_literal_global.396
+- __block_literal_global.399
+- __block_literal_global.401
+- __block_literal_global.404
+- __block_literal_global.406
+- __block_literal_global.409
+- __block_literal_global.411
+- __block_literal_global.414
+- __block_literal_global.416
+- __block_literal_global.419
+- __block_literal_global.421
+- __block_literal_global.424
+- __block_literal_global.426
+- __block_literal_global.429
+- __block_literal_global.431
+- __block_literal_global.434
+- __block_literal_global.436
+- __block_literal_global.439
+- __block_literal_global.441
+- __block_literal_global.444
+- __block_literal_global.446
+- __block_literal_global.449
+- __block_literal_global.451
+- __block_literal_global.454
+- __block_literal_global.456
+- __block_literal_global.459
+- __block_literal_global.461
+- __block_literal_global.464
+- __block_literal_global.466
+- __block_literal_global.469
+- __block_literal_global.471
+- __block_literal_global.474
+- __block_literal_global.476
+- __block_literal_global.479
+- __block_literal_global.481
+- __block_literal_global.484
+- __block_literal_global.486
+- __block_literal_global.489
+- __block_literal_global.491
+- __block_literal_global.494
+- __block_literal_global.496
+- __block_literal_global.499
+- __block_literal_global.501
+- __block_literal_global.504
+- __block_literal_global.506
+- __block_literal_global.509
+- __block_literal_global.511
+- __block_literal_global.514
+- __block_literal_global.516
+- __block_literal_global.519
+- __block_literal_global.521
+- __block_literal_global.524
+- __block_literal_global.526
+- __block_literal_global.529
+- __block_literal_global.531
+- __block_literal_global.534
+- __block_literal_global.536
+- __block_literal_global.539
+- __block_literal_global.541
+- __block_literal_global.544
+- __block_literal_global.546
+- __block_literal_global.549
+- __block_literal_global.551
+- __block_literal_global.554
+- __block_literal_global.556
+- __block_literal_global.559
+- __block_literal_global.561
+- __block_literal_global.564
+- __block_literal_global.566
+- __block_literal_global.569
+- __block_literal_global.571
+- __block_literal_global.574
+- __block_literal_global.576
+- __block_literal_global.579
+- __block_literal_global.581
+- __block_literal_global.584
+- __block_literal_global.586
+- __block_literal_global.589
+- __block_literal_global.591
+- __block_literal_global.594
+- __block_literal_global.596
+- __block_literal_global.599
+- __block_literal_global.601
+- __block_literal_global.604
+- __block_literal_global.606
+- __block_literal_global.607
+- __block_literal_global.609
+- __block_literal_global.611
+- __block_literal_global.614
+- __block_literal_global.616
+- __block_literal_global.617
+- __block_literal_global.619
+- __block_literal_global.621
+- __block_literal_global.624
+- __block_literal_global.626
+- __block_literal_global.629
+- __block_literal_global.631
+- __block_literal_global.634
+- __block_literal_global.636
+- __block_literal_global.639
+- __block_literal_global.641
+- __block_literal_global.649
+- __block_literal_global.651
+- __block_literal_global.659
+- __block_literal_global.661
+- __block_literal_global.666
+- __block_literal_global.671
+- __block_literal_global.676
+- __block_literal_global.681
+- __block_literal_global.686
+- __block_literal_global.691
+- __block_literal_global.696
+- __block_literal_global.701
+- __block_literal_global.706
+- __block_literal_global.711
+- __block_literal_global.716
+- __block_literal_global.721
+- __block_literal_global.726
+- __block_literal_global.731
+- __block_literal_global.736
+- __block_literal_global.741
+- __block_literal_global.746
+- __block_literal_global.751
+- __block_literal_global.756
+- __block_literal_global.761
+- __block_literal_global.766
+- __block_literal_global.771
+- __block_literal_global.776
+- __block_literal_global.781
+- __block_literal_global.786
+- __block_literal_global.791
+- __block_literal_global.796
+- __block_literal_global.801
+- __block_literal_global.806
+- __block_literal_global.811
+- __block_literal_global.816
+- __block_literal_global.821
+- __block_literal_global.826
+- __block_literal_global.831
+- __block_literal_global.836
+- __block_literal_global.841
+- __block_literal_global.846
+- __block_literal_global.851
+- __block_literal_global.856
+- __block_literal_global.861
+- __block_literal_global.866
+- __block_literal_global.871
+- __block_literal_global.876
+- __block_literal_global.881
+- __block_literal_global.886
+- __block_literal_global.891
+- __block_literal_global.896
+- __block_literal_global.901
+- __block_literal_global.906
+- __block_literal_global.911
+- __block_literal_global.916
+- __block_literal_global.921
+- __block_literal_global.926
+- __block_literal_global.931
+- __block_literal_global.936
+- __block_literal_global.941
+- __block_literal_global.946
+- __block_literal_global.951
+- __block_literal_global.956
+- __block_literal_global.961
+- __block_literal_global.966
+- __block_literal_global.971
+- __block_literal_global.976
+- __block_literal_global.981
+- __block_literal_global.986
+- __block_literal_global.991
+- __block_literal_global.996
+- _objc_claimAutoreleasedReturnValue
+- _objc_retainAutorelease
+- _objc_retainAutoreleaseReturnValue
+- _objc_retain_x2
+- _objc_retain_x27
+- _objc_retain_x3
+
+```

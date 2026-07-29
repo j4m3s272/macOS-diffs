@@ -1,0 +1,77 @@
+## com.apple.iokit.IOSkywalkFamily
+
+> `com.apple.iokit.IOSkywalkFamily`
+
+```diff
+
+-544.80.3.0.0
+-  __TEXT.__cstring: 0x1cf0
+-  __TEXT.__const: 0xe90
+-  __TEXT_EXEC.__text: 0x42768
++550.100.31.0.0
++  __TEXT.__cstring: 0x1cf1
++  __TEXT.__const: 0x3680
++  __TEXT_EXEC.__text: 0x41880
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0xe8
+   __DATA.__common: 0x778
+   __DATA.__bss: 0x9c
+-  __DATA_CONST.__auth_got: 0xa88
++  __DATA_CONST.__auth_got: 0xa90
+   __DATA_CONST.__got: 0x168
+   __DATA_CONST.__auth_ptr: 0x10
+   __DATA_CONST.__mod_init_func: 0x158
+
+   __DATA_CONST.__const: 0x103a8
+   __DATA_CONST.__kalloc_type: 0x1880
+   __DATA_CONST.__kalloc_var: 0x780
+-  UUID: 65B8CA11-FACF-354A-B2C6-634BB1542BBC
+-  Functions: 2220
+-  Symbols:   3568
++  UUID: B208E930-FBAB-3E86-A1F0-2FAFABFBCD85
++  Functions: 2236
++  Symbols:   3578
+   CStrings:  0
+ 
+Symbols:
++ __ZN17IOUserNetworkWLAN17setRxFlowSteeringEjP31ifnet_traffic_descriptor_commonj
++ __ZN17IOUserNetworkWLAN22_AddRxFlowSteeringRuleEj29ifnet_traffic_descriptor_inetPFiP15OSMetaClassBase5IORPCE
++ __ZN17IOUserNetworkWLAN23_GetRxFlowSteeringRulesEP31IOUserNetworkRxFlowSteeringRulejPjPFiP15OSMetaClassBase5IORPCE
++ __ZN17IOUserNetworkWLAN25_RemoveRxFlowSteeringRuleEjPFiP15OSMetaClassBase5IORPCE
++ __ZN17IOUserNetworkWLAN27_AddRxFlowSteeringRule_ImplEj29ifnet_traffic_descriptor_inet
++ __ZN17IOUserNetworkWLAN28_GetRxFlowSteeringRules_ImplEP31IOUserNetworkRxFlowSteeringRulejPj
++ __ZN17IOUserNetworkWLAN29_AddRxFlowSteeringRule_InvokeE5IORPCP15OSMetaClassBasePFiS2_j29ifnet_traffic_descriptor_inetE
++ __ZN17IOUserNetworkWLAN30_GetRxFlowSteeringRules_InvokeE5IORPCP15OSMetaClassBasePFiS2_P31IOUserNetworkRxFlowSteeringRulejPjE
++ __ZN17IOUserNetworkWLAN30_RemoveRxFlowSteeringRule_ImplEj
++ __ZN17IOUserNetworkWLAN32_RemoveRxFlowSteeringRule_InvokeE5IORPCP15OSMetaClassBasePFiS2_jE
++ __ZN25IOSkywalkNetworkBSDClient16powerOnInterfaceEv
++ __ZN25IOSkywalkNetworkBSDClient17powerOffInterfaceEv
++ __ZN25IOSkywalkNetworkInterface22getRxFlowSteeringRulesEP22ifnet_rx_steering_rulejPj
++ __ZN25IOSkywalkPacketBufferPool15addPoolReporterEP9IOServiceP5OSSetb
++ __ZN25IOSkywalkPacketBufferPool23checkInReportingServiceEP9IOServicePK18IOSkywalkInterfaceb
++ __ZN25IOSkywalkPacketBufferPool25createReportersForServiceEP9IOServicePK18IOSkywalkInterfaceb
++ __ZZN17IOSkywalkQueueSet4freeEvE20kalloc_type_view_262
++ __ZZN17IOSkywalkQueueSet4freeEvE20kalloc_type_view_263
++ __ZZN17IOSkywalkQueueSet4freeEvE20kalloc_type_view_265
++ __ZZN17IOSkywalkQueueSet4freeEvE20kalloc_type_view_268
++ __ZZN20IOSkywalkLogicalLink4freeEvE20kalloc_type_view_135
++ __ZZN21IOUserNetworkEthernet31_RegisterEthernetInterface_ImplE41_IOUserNetworkEthernetInterfaceDescriptorPP8OSObjectjP29IOUserNetworkPacketBufferPoolS5_E20kalloc_type_view_875
++ __ZZN21IOUserNetworkEthernet31_RegisterEthernetInterface_ImplE41_IOUserNetworkEthernetInterfaceDescriptorPP8OSObjectjP29IOUserNetworkPacketBufferPoolS5_E20kalloc_type_view_963
++ __ZZN25IOSkywalkNetworkInterface26deregisterNetworkInterfaceEjE20kalloc_type_view_401
++ __ZZN30IOUserNetworkRxSubmissionQueue4freeEvE20kalloc_type_view_214
++ _ifnet_get_rx_steering_rules
+- _OUTLINED_FUNCTION_9
+- __ZN25IOSkywalkPacketBufferPool15addPoolReporterEP9IOServiceP5OSSet
+- __ZN25IOSkywalkPacketBufferPool23checkInReportingServiceEP9IOServicePK18IOSkywalkInterface
+- __ZN25IOSkywalkPacketBufferPool25createReportersForServiceEP9IOServicePK18IOSkywalkInterface
+- __ZZN17IOSkywalkQueueSet4freeEvE20kalloc_type_view_257
+- __ZZN17IOSkywalkQueueSet4freeEvE20kalloc_type_view_258
+- __ZZN17IOSkywalkQueueSet4freeEvE20kalloc_type_view_259
+- __ZZN17IOSkywalkQueueSet4freeEvE20kalloc_type_view_260
+- __ZZN20IOSkywalkLogicalLink4freeEvE20kalloc_type_view_133
+- __ZZN21IOUserNetworkEthernet31_RegisterEthernetInterface_ImplE41_IOUserNetworkEthernetInterfaceDescriptorPP8OSObjectjP29IOUserNetworkPacketBufferPoolS5_E20kalloc_type_view_873
+- __ZZN21IOUserNetworkEthernet31_RegisterEthernetInterface_ImplE41_IOUserNetworkEthernetInterfaceDescriptorPP8OSObjectjP29IOUserNetworkPacketBufferPoolS5_E20kalloc_type_view_961
+- __ZZN25IOSkywalkNetworkInterface26deregisterNetworkInterfaceEjE20kalloc_type_view_400
+- __ZZN30IOUserNetworkRxSubmissionQueue4freeEvE20kalloc_type_view_215
+
+```

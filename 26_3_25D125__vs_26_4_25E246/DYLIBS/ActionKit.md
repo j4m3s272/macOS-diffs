@@ -1,0 +1,2278 @@
+## ActionKit
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/ActionKit.framework/Versions/A/ActionKit`
+
+```diff
+
+-4407.0.0.0.0
+-  __TEXT.__text: 0x3704e4
+-  __TEXT.__auth_stubs: 0x52c0
+-  __TEXT.__objc_methlist: 0x2017c
+-  __TEXT.__const: 0x28530
++4528.0.4.2.0
++  __TEXT.__text: 0x395968
++  __TEXT.__auth_stubs: 0x5470
++  __TEXT.__objc_methlist: 0x2024c
++  __TEXT.__const: 0x28f00
+   __TEXT.__dlopen_cstrs: 0x1b09
+-  __TEXT.__cstring: 0x4dd75
+-  __TEXT.__constg_swiftt: 0x1850
+-  __TEXT.__swift5_typeref: 0x2f6b
+-  __TEXT.__swift5_builtin: 0x190
+-  __TEXT.__swift5_reflstr: 0x1021
+-  __TEXT.__swift5_fieldmd: 0xe7c
+-  __TEXT.__swift5_assocty: 0xbc0
+-  __TEXT.__swift5_proto: 0x5f4
+-  __TEXT.__swift5_types: 0x1b4
+-  __TEXT.__swift5_capture: 0x29c
++  __TEXT.__cstring: 0x4f072
++  __TEXT.__constg_swiftt: 0x19b4
++  __TEXT.__swift5_typeref: 0x3249
++  __TEXT.__swift5_builtin: 0x1b8
++  __TEXT.__swift5_reflstr: 0x1151
++  __TEXT.__swift5_fieldmd: 0xf2c
++  __TEXT.__swift5_assocty: 0xca8
++  __TEXT.__swift5_proto: 0x668
++  __TEXT.__swift5_types: 0x1cc
++  __TEXT.__swift_as_entry: 0x330
++  __TEXT.__swift_as_ret: 0x33c
++  __TEXT.__swift5_capture: 0x2c0
+   __TEXT.__swift5_protos: 0x18
+-  __TEXT.__swift_as_entry: 0x304
+-  __TEXT.__swift_as_ret: 0x314
++  __TEXT.__oslogstring: 0x35a8
+   __TEXT.__swift5_mpenum: 0x24
+-  __TEXT.__oslogstring: 0x3337
+-  __TEXT.__gcc_except_tab: 0x35a4
+-  __TEXT.__ustring: 0x3822
+-  __TEXT.__unwind_info: 0xc6f8
+-  __TEXT.__eh_frame: 0x59a0
+-  __TEXT.__objc_classname: 0x592f
+-  __TEXT.__objc_methname: 0x3d8bc
+-  __TEXT.__objc_methtype: 0x97b6
+-  __TEXT.__objc_stubs: 0x28680
+-  __DATA_CONST.__got: 0x3a40
+-  __DATA_CONST.__const: 0x1ca70
+-  __DATA_CONST.__objc_classlist: 0x1a10
++  __TEXT.__gcc_except_tab: 0x31e4
++  __TEXT.__ustring: 0x37c2
++  __TEXT.__unwind_info: 0xe5e0
++  __TEXT.__eh_frame: 0x5c40
++  __TEXT.__objc_classname: 0x6150
++  __TEXT.__objc_methname: 0x3dedd
++  __TEXT.__objc_methtype: 0x9bd5
++  __TEXT.__objc_stubs: 0x29e60
++  __DATA_CONST.__got: 0x3b20
++  __DATA_CONST.__const: 0x1cad0
++  __DATA_CONST.__objc_classlist: 0x1a18
+   __DATA_CONST.__objc_nlclslist: 0x8
+   __DATA_CONST.__objc_catlist: 0x108
+-  __DATA_CONST.__objc_protolist: 0x4f0
++  __DATA_CONST.__objc_protolist: 0x500
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0xe880
+-  __DATA_CONST.__objc_protorefs: 0x1a0
++  __DATA_CONST.__objc_selrefs: 0xe938
++  __DATA_CONST.__objc_protorefs: 0x1a8
+   __DATA_CONST.__objc_superrefs: 0xbb0
+-  __DATA_CONST.__objc_arraydata: 0xc60
+-  __AUTH_CONST.__auth_got: 0x2970
+-  __AUTH_CONST.__auth_ptr: 0xd40
+-  __AUTH_CONST.__const: 0xe798
++  __DATA_CONST.__objc_arraydata: 0xc68
++  __AUTH_CONST.__auth_got: 0x2a48
++  __AUTH_CONST.__auth_ptr: 0xdb0
++  __AUTH_CONST.__const: 0xea78
+   __AUTH_CONST.__cfstring: 0x29280
+-  __AUTH_CONST.__objc_const: 0x3c8b0
+-  __AUTH_CONST.__objc_intobj: 0x1248
+-  __AUTH_CONST.__objc_arrayobj: 0x330
++  __AUTH_CONST.__objc_const: 0x3c998
++  __AUTH_CONST.__objc_intobj: 0x1260
++  __AUTH_CONST.__objc_arrayobj: 0x348
+   __AUTH_CONST.__objc_dictobj: 0xa0
+   __AUTH_CONST.__objc_floatobj: 0x30
+   __AUTH_CONST.__objc_doubleobj: 0x10
+-  __AUTH.__objc_data: 0x7620
+-  __AUTH.__data: 0xba8
++  __AUTH.__objc_data: 0x7688
++  __AUTH.__data: 0xbe0
+   __DATA.__objc_ivar: 0x1d08
+-  __DATA.__data: 0xa950
+-  __DATA.__bss: 0x6fb0
+-  __DATA.__common: 0xa0
++  __DATA.__data: 0xaa40
++  __DATA.__bss: 0x7dc8
++  __DATA.__common: 0x98
+   __DATA_DIRTY.__objc_data: 0x9958
+-  __DATA_DIRTY.__data: 0x13f8
+-  __DATA_DIRTY.__bss: 0x83c0
+-  __DATA_DIRTY.__common: 0x18
++  __DATA_DIRTY.__data: 0x1578
++  __DATA_DIRTY.__bss: 0x8440
++  __DATA_DIRTY.__common: 0x20
+   - /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+   - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+   - /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents
+
+   - /usr/lib/libz.1.dylib
+   - /usr/lib/swift/libswiftAVFoundation.dylib
+   - /usr/lib/swift/libswiftAccelerate.dylib
++  - /usr/lib/swift/libswiftCallKit.dylib
+   - /usr/lib/swift/libswiftCompression.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreAudio.dylib
+
+   - /usr/lib/swift/libswiftOSLog.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftQuartzCore.dylib
++  - /usr/lib/swift/libswiftSpatial.dylib
+   - /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
++  - /usr/lib/swift/libswiftVideoToolbox.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 2C32CC86-11F3-34FA-8908-743F9C7F79E8
+-  Functions: 20458
+-  Symbols:   37404
++  UUID: 1D29013E-1E92-3C88-9C50-848221DF4EB9
++  Functions: 20845
++  Symbols:   37975
+   CStrings:  0
+ 
+Symbols:
++ +[WFSmartChargeClientHelper availableChargeLimitsWithError:]
++ +[WFSmartChargeClientHelper getMCLLimitWithError:]
++ +[WFSmartChargeClientHelper setMCLLimit:error:]
++ +[WFSmartChargeClientHelper temporarilyOverrideMCLTargetSoC:error:]
++ -[WFAppendVariableAction isEligibleForOutputVariable]
++ -[WFBatteryLevelAction outputName]
++ -[WFGetVariableAction isEligibleForOutputVariable]
++ -[WFSearchLocalBusinessesAction isSortingByDistance]
++ -[WFSearchLocalBusinessesAction performSearchWithLocation:searchQuery:radius:inputDisclosureLevel:regionPriority:]
++ -[WFSetVariableAction isEligibleForOutputVariable]
++ AVFoundationLibrary.20173
++ AVFoundationLibrary.23341
++ AVFoundationLibrary.26170
++ AVFoundationLibrary.29419
++ AVFoundationLibrary.40991
++ AVFoundationLibrary.46123
++ AVFoundationLibrary.50602
++ AVFoundationLibraryCore.frameworkLibrary.18174
++ AVFoundationLibraryCore.frameworkLibrary.20183
++ AVFoundationLibraryCore.frameworkLibrary.23351
++ AVFoundationLibraryCore.frameworkLibrary.26182
++ AVFoundationLibraryCore.frameworkLibrary.29427
++ AVFoundationLibraryCore.frameworkLibrary.29730
++ AVFoundationLibraryCore.frameworkLibrary.37150
++ AVFoundationLibraryCore.frameworkLibrary.41002
++ AVFoundationLibraryCore.frameworkLibrary.46133
++ AVFoundationLibraryCore.frameworkLibrary.50682
++ CLPlacemarkFunction.49841
++ ContactsLibraryCore.frameworkLibrary.29563
++ ContactsLibraryCore.frameworkLibrary.6873
++ CoreLocationLibrary.24915
++ CoreLocationLibrary.36606
++ CoreLocationLibrary.39956
++ CoreLocationLibrary.sLib.49846
++ CoreLocationLibrary.sOnce.49836
++ CoreLocationLibraryCore.frameworkLibrary.11439
++ CoreLocationLibraryCore.frameworkLibrary.19824
++ CoreLocationLibraryCore.frameworkLibrary.24925
++ CoreLocationLibraryCore.frameworkLibrary.26802
++ CoreLocationLibraryCore.frameworkLibrary.33142
++ CoreLocationLibraryCore.frameworkLibrary.36617
++ CoreLocationLibraryCore.frameworkLibrary.39959
++ CoreLocationLibraryCore.frameworkLibrary.52265
++ CoreRoutineLibraryCore.frameworkLibrary.11401
++ CoreRoutineLibraryCore.frameworkLibrary.26819
++ GCC_except_table10001
++ GCC_except_table10085
++ GCC_except_table10089
++ GCC_except_table10224
++ GCC_except_table10262
++ GCC_except_table10448
++ GCC_except_table10463
++ GCC_except_table10516
++ GCC_except_table10519
++ GCC_except_table10522
++ GCC_except_table10526
++ GCC_except_table10547
++ GCC_except_table10549
++ GCC_except_table10561
++ GCC_except_table10573
++ GCC_except_table10574
++ GCC_except_table10575
++ GCC_except_table10576
++ GCC_except_table10577
++ GCC_except_table10579
++ GCC_except_table10596
++ GCC_except_table10601
++ GCC_except_table10608
++ GCC_except_table10609
++ GCC_except_table10678
++ GCC_except_table10681
++ GCC_except_table10684
++ GCC_except_table10706
++ GCC_except_table10807
++ GCC_except_table10882
++ GCC_except_table10904
++ GCC_except_table10911
++ GCC_except_table10957
++ GCC_except_table10975
++ GCC_except_table10999
++ GCC_except_table11004
++ GCC_except_table11106
++ GCC_except_table11146
++ GCC_except_table11223
++ GCC_except_table11226
++ GCC_except_table11229
++ GCC_except_table11240
++ GCC_except_table11243
++ GCC_except_table2722
++ GCC_except_table2725
++ GCC_except_table2798
++ GCC_except_table2821
++ GCC_except_table2829
++ GCC_except_table2836
++ GCC_except_table2921
++ GCC_except_table2927
++ GCC_except_table2983
++ GCC_except_table3048
++ GCC_except_table3080
++ GCC_except_table3086
++ GCC_except_table3093
++ GCC_except_table3099
++ GCC_except_table3105
++ GCC_except_table3108
++ GCC_except_table3110
++ GCC_except_table4235
++ GCC_except_table4298
++ GCC_except_table4300
++ GCC_except_table4306
++ GCC_except_table4310
++ GCC_except_table4389
++ GCC_except_table4419
++ GCC_except_table4502
++ GCC_except_table4546
++ GCC_except_table4618
++ GCC_except_table4708
++ GCC_except_table4853
++ GCC_except_table4861
++ GCC_except_table4870
++ GCC_except_table4907
++ GCC_except_table4912
++ GCC_except_table4917
++ GCC_except_table4922
++ GCC_except_table4927
++ GCC_except_table4932
++ GCC_except_table4936
++ GCC_except_table4940
++ GCC_except_table4974
++ GCC_except_table5036
++ GCC_except_table5053
++ GCC_except_table5096
++ GCC_except_table5099
++ GCC_except_table5103
++ GCC_except_table5112
++ GCC_except_table5117
++ GCC_except_table5128
++ GCC_except_table5145
++ GCC_except_table5150
++ GCC_except_table5153
++ GCC_except_table5200
++ GCC_except_table5202
++ GCC_except_table5206
++ GCC_except_table5246
++ GCC_except_table5249
++ GCC_except_table5289
++ GCC_except_table5312
++ GCC_except_table5314
++ GCC_except_table5392
++ GCC_except_table5422
++ GCC_except_table5427
++ GCC_except_table5430
++ GCC_except_table5434
++ GCC_except_table5491
++ GCC_except_table5528
++ GCC_except_table5563
++ GCC_except_table5623
++ GCC_except_table5646
++ GCC_except_table5732
++ GCC_except_table5797
++ GCC_except_table5934
++ GCC_except_table6226
++ GCC_except_table6233
++ GCC_except_table6243
++ GCC_except_table6247
++ GCC_except_table6283
++ GCC_except_table6296
++ GCC_except_table6297
++ GCC_except_table6320
++ GCC_except_table6387
++ GCC_except_table6406
++ GCC_except_table6420
++ GCC_except_table6444
++ GCC_except_table6483
++ GCC_except_table6488
++ GCC_except_table6494
++ GCC_except_table6513
++ GCC_except_table6518
++ GCC_except_table6570
++ GCC_except_table6650
++ GCC_except_table6671
++ GCC_except_table6705
++ GCC_except_table6891
++ GCC_except_table6892
++ GCC_except_table6893
++ GCC_except_table6899
++ GCC_except_table6912
++ GCC_except_table6924
++ GCC_except_table6935
++ GCC_except_table6937
++ GCC_except_table6947
++ GCC_except_table6981
++ GCC_except_table6998
++ GCC_except_table7003
++ GCC_except_table7040
++ GCC_except_table7047
++ GCC_except_table7051
++ GCC_except_table7092
++ GCC_except_table7199
++ GCC_except_table7212
++ GCC_except_table7421
++ GCC_except_table7431
++ GCC_except_table7495
++ GCC_except_table7784
++ GCC_except_table7838
++ GCC_except_table8036
++ GCC_except_table8040
++ GCC_except_table8068
++ GCC_except_table8070
++ GCC_except_table8116
++ GCC_except_table8197
++ GCC_except_table8198
++ GCC_except_table8203
++ GCC_except_table8204
++ GCC_except_table8214
++ GCC_except_table8266
++ GCC_except_table8329
++ GCC_except_table8338
++ GCC_except_table8358
++ GCC_except_table8370
++ GCC_except_table8376
++ GCC_except_table8475
++ GCC_except_table8521
++ GCC_except_table8611
++ GCC_except_table8615
++ GCC_except_table8619
++ GCC_except_table8623
++ GCC_except_table8628
++ GCC_except_table8630
++ GCC_except_table8632
++ GCC_except_table8655
++ GCC_except_table8665
++ GCC_except_table8667
++ GCC_except_table8669
++ GCC_except_table8715
++ GCC_except_table8728
++ GCC_except_table8732
++ GCC_except_table8735
++ GCC_except_table8751
++ GCC_except_table8752
++ GCC_except_table8753
++ GCC_except_table8755
++ GCC_except_table8900
++ GCC_except_table8901
++ GCC_except_table8931
++ GCC_except_table8943
++ GCC_except_table8962
++ GCC_except_table9058
++ GCC_except_table9063
++ GCC_except_table9306
++ GCC_except_table9451
++ GCC_except_table9483
++ GCC_except_table9832
++ GCC_except_table9835
++ GCC_except_table9836
++ GCC_except_table9878
++ GCC_except_table9879
++ GCC_except_table9880
++ GCC_except_table9881
++ GCC_except_table9882
++ GCC_except_table9883
++ GCC_except_table9884
++ GCC_except_table9885
++ GCC_except_table9958
++ GCC_except_table9959
++ GCC_except_table9960
++ GCC_except_table9961
++ GCC_except_table9980
++ GCC_except_table9988
++ MapKitLibrary.39938
++ MapKitLibraryCore.frameworkLibrary.24950
++ MapKitLibraryCore.frameworkLibrary.29545
++ MapKitLibraryCore.frameworkLibrary.33121
++ MapKitLibraryCore.frameworkLibrary.39948
++ MapKitLibraryCore.frameworkLibrary.51165
++ MediaPlaybackCoreLibrary.12178
++ MediaPlaybackCoreLibraryCore.frameworkLibrary.10538
++ MediaPlaybackCoreLibraryCore.frameworkLibrary.12180
++ MediaPlayerLibrary.12154
++ MediaPlayerLibrary.14094
++ MediaPlayerLibrary.19342
++ MediaPlayerLibrary.19514
++ MediaPlayerLibrary.37558
++ MediaPlayerLibrary.39865
++ MediaPlayerLibrary.53272
++ MediaPlayerLibraryCore.frameworkLibrary.12163
++ MediaPlayerLibraryCore.frameworkLibrary.14104
++ MediaPlayerLibraryCore.frameworkLibrary.14600
++ MediaPlayerLibraryCore.frameworkLibrary.19128
++ MediaPlayerLibraryCore.frameworkLibrary.19351
++ MediaPlayerLibraryCore.frameworkLibrary.19437
++ MediaPlayerLibraryCore.frameworkLibrary.19524
++ MediaPlayerLibraryCore.frameworkLibrary.20743
++ MediaPlayerLibraryCore.frameworkLibrary.27951
++ MediaPlayerLibraryCore.frameworkLibrary.37564
++ MediaPlayerLibraryCore.frameworkLibrary.39875
++ MediaPlayerLibraryCore.frameworkLibrary.42120
++ MediaPlayerLibraryCore.frameworkLibrary.53283
++ NetworkExtensionLibraryCore.frameworkLibrary.53992
++ OPENSSL_config_internal.cold.1
++ PDFKitLibraryCore.frameworkLibrary.46846
++ PDFKitLibraryCore.frameworkLibrary.52536
++ PhotosLibrary.25343
++ PhotosLibrary.26634
++ PhotosLibrary.30146
++ PhotosLibrary.46000
++ PhotosLibrary.50390
++ PhotosLibrary.50533
++ PhotosLibraryCore.frameworkLibrary.25345
++ PhotosLibraryCore.frameworkLibrary.26645
++ PhotosLibraryCore.frameworkLibrary.30156
++ PhotosLibraryCore.frameworkLibrary.30283
++ PhotosLibraryCore.frameworkLibrary.38791
++ PhotosLibraryCore.frameworkLibrary.41445
++ PhotosLibraryCore.frameworkLibrary.42076
++ PhotosLibraryCore.frameworkLibrary.46006
++ PhotosLibraryCore.frameworkLibrary.50400
++ PhotosLibraryCore.frameworkLibrary.50539
++ ReminderKitLibraryCore.frameworkLibrary.29514
++ ShazamKitLibraryCore.frameworkLibrary.26342
++ TranslationLibraryCore.frameworkLibrary.52625
++ UIKitLibrary.sLib.11566
++ UIKitLibrary.sLib.42330
++ UIKitLibrary.sLib.47089
++ UIKitLibrary.sLib.49945
++ UIKitLibrary.sOnce.11561
++ UIKitLibrary.sOnce.42323
++ UIKitLibrary.sOnce.47082
++ UIKitLibrary.sOnce.49938
++ UIKitLibraryCore.frameworkLibrary.10810
++ UIKitLibraryCore.frameworkLibrary.21011
++ WFEnforceClass.14124
++ WFEnforceClass.21798
++ WFEnforceClass.30174
++ WFEnforceClass.36663
++ WFEnforceClass.37553
++ WFEnforceClass.38043
++ WFEnforceClass.38467
++ WFEnforceClass.47227
++ WFEnforceClass.47399
++ WFEnforceClass.47672
++ WFEnforceClass.52805
++ WFEnforceClass.54597
++ _LNSystemEntityProtocolIdentifierPersistentFileIdentifiableEntity
++ _MKAddressStringForAddressDictionary
++ _OBJC_CLASS_$_LNCodableValueType
++ _OBJC_CLASS_$_LNPersistentFileIdentifiableEntitySystemProtocolMetadata
++ _OBJC_CLASS_$_LNSystemEntityValueType
++ _OBJC_CLASS_$_MKAddress
++ _OBJC_CLASS_$_WFCharacterContentItem
++ _OBJC_CLASS_$_WFCharacterParameter
++ _OBJC_CLASS_$_WFCustomIntentEnumerationParameter
++ _OBJC_CLASS_$_WFLinkMetadataContentItem
++ _OBJC_CLASS_$_WFSmartChargeClientHelper
++ _OBJC_CLASS_$_WFVariableParameterState
++ _OBJC_METACLASS_$_WFSmartChargeClientHelper
++ _OUTLINED_FUNCTION_217
++ _OUTLINED_FUNCTION_218
++ _OUTLINED_FUNCTION_219
++ _OUTLINED_FUNCTION_220
++ _OUTLINED_FUNCTION_221
++ _OUTLINED_FUNCTION_222
++ _OUTLINED_FUNCTION_223
++ _OUTLINED_FUNCTION_224
++ _OUTLINED_FUNCTION_225
++ _OUTLINED_FUNCTION_226
++ _OUTLINED_FUNCTION_227
++ _OUTLINED_FUNCTION_228
++ _OUTLINED_FUNCTION_229
++ _OUTLINED_FUNCTION_230
++ _OUTLINED_FUNCTION_231
++ _OUTLINED_FUNCTION_232
++ _OUTLINED_FUNCTION_233
++ _OUTLINED_FUNCTION_234
++ _OUTLINED_FUNCTION_235
++ _OUTLINED_FUNCTION_236
++ _OUTLINED_FUNCTION_237
++ _OUTLINED_FUNCTION_238
++ _OUTLINED_FUNCTION_239
++ _OUTLINED_FUNCTION_240
++ _OUTLINED_FUNCTION_241
++ _OUTLINED_FUNCTION_242
++ _OUTLINED_FUNCTION_243
++ _OUTLINED_FUNCTION_244
++ _OUTLINED_FUNCTION_245
++ _OUTLINED_FUNCTION_246
++ _OUTLINED_FUNCTION_247
++ _OUTLINED_FUNCTION_248
++ _OUTLINED_FUNCTION_249
++ _OUTLINED_FUNCTION_250
++ _OUTLINED_FUNCTION_251
++ _OUTLINED_FUNCTION_252
++ _OUTLINED_FUNCTION_253
++ _OUTLINED_FUNCTION_254
++ _OUTLINED_FUNCTION_255
++ _OUTLINED_FUNCTION_256
++ _OUTLINED_FUNCTION_257
++ _OUTLINED_FUNCTION_258
++ _OUTLINED_FUNCTION_259
++ _OUTLINED_FUNCTION_260
++ _OUTLINED_FUNCTION_261
++ _OUTLINED_FUNCTION_262
++ _OUTLINED_FUNCTION_263
++ _OUTLINED_FUNCTION_264
++ _OUTLINED_FUNCTION_265
++ _OUTLINED_FUNCTION_266
++ _OUTLINED_FUNCTION_267
++ _OUTLINED_FUNCTION_268
++ _OUTLINED_FUNCTION_269
++ _OUTLINED_FUNCTION_270
++ _OUTLINED_FUNCTION_271
++ _OUTLINED_FUNCTION_272
++ _ParameterModeEmoji
++ _ParameterModeStandard
++ _WFDateFieldHintDateModeDate
++ _WFDateFieldHintDateModeDateAndTime
++ _WFDateFieldHintDateModeTime
++ _WFDateFieldHintDateModeYearlessDate
++ _WFDateFieldHintDateModeYearlessOrFullDate
++ _WFLogCategoryToolKit
++ __AVFoundationLibraryCore_block_invoke.18175
++ __AVFoundationLibraryCore_block_invoke.20184
++ __AVFoundationLibraryCore_block_invoke.23352
++ __AVFoundationLibraryCore_block_invoke.26183
++ __AVFoundationLibraryCore_block_invoke.29428
++ __AVFoundationLibraryCore_block_invoke.29731
++ __AVFoundationLibraryCore_block_invoke.37151
++ __AVFoundationLibraryCore_block_invoke.41003
++ __AVFoundationLibraryCore_block_invoke.46134
++ __AVFoundationLibraryCore_block_invoke.50683
++ __Block_byref_object_copy_.10328
++ __Block_byref_object_copy_.10926
++ __Block_byref_object_copy_.11942
++ __Block_byref_object_copy_.15453
++ __Block_byref_object_copy_.15631
++ __Block_byref_object_copy_.16106
++ __Block_byref_object_copy_.19530
++ __Block_byref_object_copy_.20002
++ __Block_byref_object_copy_.21329
++ __Block_byref_object_copy_.21780
++ __Block_byref_object_copy_.22527
++ __Block_byref_object_copy_.22681
++ __Block_byref_object_copy_.26223
++ __Block_byref_object_copy_.27295
++ __Block_byref_object_copy_.28159
++ __Block_byref_object_copy_.33114
++ __Block_byref_object_copy_.34354
++ __Block_byref_object_copy_.35428
++ __Block_byref_object_copy_.36599
++ __Block_byref_object_copy_.37587
++ __Block_byref_object_copy_.39485
++ __Block_byref_object_copy_.41345
++ __Block_byref_object_copy_.45351
++ __Block_byref_object_copy_.45987
++ __Block_byref_object_copy_.46978
++ __Block_byref_object_copy_.49960
++ __Block_byref_object_copy_.50378
++ __Block_byref_object_copy_.53018
++ __Block_byref_object_copy_.53675
++ __Block_byref_object_copy_.54543
++ __Block_byref_object_copy_.54587
++ __Block_byref_object_copy_.7718
++ __Block_byref_object_copy_.8398
++ __Block_byref_object_dispose_.10329
++ __Block_byref_object_dispose_.10927
++ __Block_byref_object_dispose_.11943
++ __Block_byref_object_dispose_.15454
++ __Block_byref_object_dispose_.15632
++ __Block_byref_object_dispose_.16107
++ __Block_byref_object_dispose_.19531
++ __Block_byref_object_dispose_.20003
++ __Block_byref_object_dispose_.21330
++ __Block_byref_object_dispose_.21781
++ __Block_byref_object_dispose_.22528
++ __Block_byref_object_dispose_.22682
++ __Block_byref_object_dispose_.26224
++ __Block_byref_object_dispose_.27296
++ __Block_byref_object_dispose_.28160
++ __Block_byref_object_dispose_.33115
++ __Block_byref_object_dispose_.34355
++ __Block_byref_object_dispose_.35429
++ __Block_byref_object_dispose_.36600
++ __Block_byref_object_dispose_.37588
++ __Block_byref_object_dispose_.39486
++ __Block_byref_object_dispose_.41346
++ __Block_byref_object_dispose_.45352
++ __Block_byref_object_dispose_.45988
++ __Block_byref_object_dispose_.46979
++ __Block_byref_object_dispose_.49961
++ __Block_byref_object_dispose_.50379
++ __Block_byref_object_dispose_.53019
++ __Block_byref_object_dispose_.53676
++ __Block_byref_object_dispose_.54544
++ __Block_byref_object_dispose_.54588
++ __Block_byref_object_dispose_.7719
++ __Block_byref_object_dispose_.8399
++ __ContactsLibraryCore_block_invoke.29564
++ __ContactsLibraryCore_block_invoke.6874
++ __CoreLocationLibraryCore_block_invoke.11440
++ __CoreLocationLibraryCore_block_invoke.19825
++ __CoreLocationLibraryCore_block_invoke.24926
++ __CoreLocationLibraryCore_block_invoke.26803
++ __CoreLocationLibraryCore_block_invoke.33143
++ __CoreLocationLibraryCore_block_invoke.36618
++ __CoreLocationLibraryCore_block_invoke.39960
++ __CoreLocationLibraryCore_block_invoke.52266
++ __CoreLocationLibrary_block_invoke.49844
++ __CoreRoutineLibraryCore_block_invoke.11402
++ __CoreRoutineLibraryCore_block_invoke.26820
++ __MapKitLibraryCore_block_invoke.24951
++ __MapKitLibraryCore_block_invoke.29546
++ __MapKitLibraryCore_block_invoke.33122
++ __MapKitLibraryCore_block_invoke.39949
++ __MapKitLibraryCore_block_invoke.51166
++ __MediaPlaybackCoreLibraryCore_block_invoke.10539
++ __MediaPlaybackCoreLibraryCore_block_invoke.12181
++ __MediaPlayerLibraryCore_block_invoke.12164
++ __MediaPlayerLibraryCore_block_invoke.14105
++ __MediaPlayerLibraryCore_block_invoke.14601
++ __MediaPlayerLibraryCore_block_invoke.19129
++ __MediaPlayerLibraryCore_block_invoke.19352
++ __MediaPlayerLibraryCore_block_invoke.19438
++ __MediaPlayerLibraryCore_block_invoke.19525
++ __MediaPlayerLibraryCore_block_invoke.20744
++ __MediaPlayerLibraryCore_block_invoke.27952
++ __MediaPlayerLibraryCore_block_invoke.37565
++ __MediaPlayerLibraryCore_block_invoke.39876
++ __MediaPlayerLibraryCore_block_invoke.42121
++ __MediaPlayerLibraryCore_block_invoke.53284
++ __MergedGlobals
++ __NetworkExtensionLibraryCore_block_invoke.53993
++ __OBJC_$_CLASS_METHODS_WFSmartChargeClientHelper
++ __OBJC_$_PROP_LIST_WFLinkActionProtocol
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_WFLinkActionProtocol
++ __OBJC_$_PROTOCOL_METHOD_TYPES_WFLinkActionProtocol
++ __OBJC_$_PROTOCOL_REFS_WFLinkActionProtocol
++ __OBJC_CLASS_RO_$_WFSmartChargeClientHelper
++ __OBJC_LABEL_PROTOCOL_$_WFLinkActionProtocol
++ __OBJC_METACLASS_RO_$_WFSmartChargeClientHelper
++ __OBJC_PROTOCOL_$_WFLinkActionProtocol
++ __PDFKitLibraryCore_block_invoke.46847
++ __PDFKitLibraryCore_block_invoke.52537
++ __PhotosLibraryCore_block_invoke.25346
++ __PhotosLibraryCore_block_invoke.26646
++ __PhotosLibraryCore_block_invoke.30157
++ __PhotosLibraryCore_block_invoke.30284
++ __PhotosLibraryCore_block_invoke.38792
++ __PhotosLibraryCore_block_invoke.41446
++ __PhotosLibraryCore_block_invoke.42077
++ __PhotosLibraryCore_block_invoke.46007
++ __PhotosLibraryCore_block_invoke.50401
++ __PhotosLibraryCore_block_invoke.50540
++ __ReminderKitLibraryCore_block_invoke.29515
++ __ShazamKitLibraryCore_block_invoke.26343
++ __TranslationLibraryCore_block_invoke.52626
++ __UIKitLibraryCore_block_invoke.10811
++ __UIKitLibraryCore_block_invoke.21012
++ __UIKitLibrary_block_invoke.11564
++ __UIKitLibrary_block_invoke.42328
++ __UIKitLibrary_block_invoke.47087
++ __UIKitLibrary_block_invoke.49943
++ ___114-[WFSearchLocalBusinessesAction performSearchWithLocation:searchQuery:radius:inputDisclosureLevel:regionPriority:]_block_invoke
++ ___114-[WFSearchLocalBusinessesAction performSearchWithLocation:searchQuery:radius:inputDisclosureLevel:regionPriority:]_block_invoke_2
++ ___52-[WFGetDirectionsAction runAsynchronouslyWithInput:]_block_invoke_5
++ ___block_descriptor_32_e37_"MKMapItem"24?0"WFContentItem"8Q16l
++ ___block_descriptor_40_e8_32s_e33_q24?0"MKMapItem"8"MKMapItem"16ls32l8
++ ___block_descriptor_56_e8_32s40s_e43_v24?0"MKLocalSearchResponse"8"NSError"16ls32l8s40l8
++ ___block_descriptor_96_e8_32s40s48s56s64s72s80s88s_e33_v24?0"REMList"8"REMReminder"16ls32l8s40l8s48l8s56l8s64l8s72l8s80l8s88l8
++ ___swift_memcpy32_8
++ ___swift_mutable_project_boxed_opaque_existential_1
++ __block_literal_global.1063
++ __block_literal_global.1066
++ __block_literal_global.1068
++ __block_literal_global.1071
++ __block_literal_global.1074
++ __block_literal_global.1082
++ __block_literal_global.1084
++ __block_literal_global.11022
++ __block_literal_global.11584
++ __block_literal_global.11952
++ __block_literal_global.12209
++ __block_literal_global.13413
++ __block_literal_global.13795
++ __block_literal_global.13994
++ __block_literal_global.14030
++ __block_literal_global.14090
++ __block_literal_global.14296
++ __block_literal_global.14391
++ __block_literal_global.1512
++ __block_literal_global.15255
++ __block_literal_global.15331
++ __block_literal_global.15660
++ __block_literal_global.16414
++ __block_literal_global.166.34622
++ __block_literal_global.16933
++ __block_literal_global.17102
++ __block_literal_global.172.42708
++ __block_literal_global.17227
++ __block_literal_global.17477
++ __block_literal_global.176.47946
++ __block_literal_global.178.34626
++ __block_literal_global.178.8225
++ __block_literal_global.181.32454
++ __block_literal_global.181.44621
++ __block_literal_global.18214
++ __block_literal_global.184.32221
++ __block_literal_global.184.50019
++ __block_literal_global.187.50020
++ __block_literal_global.187.54353
++ __block_literal_global.190.21714
++ __block_literal_global.194.39542
++ __block_literal_global.194.51533
++ __block_literal_global.194.52655
++ __block_literal_global.19433
++ __block_literal_global.20000
++ __block_literal_global.201.36671
++ __block_literal_global.20228
++ __block_literal_global.204.49968
++ __block_literal_global.20729
++ __block_literal_global.208.12188
++ __block_literal_global.208.41720
++ __block_literal_global.211.41721
++ __block_literal_global.21396
++ __block_literal_global.21738
++ __block_literal_global.21793
++ __block_literal_global.218.32234
++ __block_literal_global.225.32236
++ __block_literal_global.225.40463
++ __block_literal_global.225.41724
++ __block_literal_global.22545
++ __block_literal_global.22684
++ __block_literal_global.23423
++ __block_literal_global.24410
++ __block_literal_global.24656
++ __block_literal_global.24836
++ __block_literal_global.25229
++ __block_literal_global.25532
++ __block_literal_global.25651
++ __block_literal_global.2595
++ __block_literal_global.26733
++ __block_literal_global.27056
++ __block_literal_global.272.41968
++ __block_literal_global.27299
++ __block_literal_global.27429
++ __block_literal_global.27511
++ __block_literal_global.27870
++ __block_literal_global.27882
++ __block_literal_global.28537
++ __block_literal_global.28641
++ __block_literal_global.28720
++ __block_literal_global.29180
++ __block_literal_global.29220
++ __block_literal_global.29437
++ __block_literal_global.30634
++ __block_literal_global.30802
++ __block_literal_global.31845
++ __block_literal_global.32215
++ __block_literal_global.32452
++ __block_literal_global.326.36427
++ __block_literal_global.328.22547
++ __block_literal_global.32947
++ __block_literal_global.33837
++ __block_literal_global.34620
++ __block_literal_global.35614
++ __block_literal_global.36170
++ __block_literal_global.36489
++ __block_literal_global.36690
++ __block_literal_global.372.49111
++ __block_literal_global.37550
++ __block_literal_global.376.43043
++ __block_literal_global.376.49112
++ __block_literal_global.37761
++ __block_literal_global.37885
++ __block_literal_global.379.49939
++ __block_literal_global.38662
++ __block_literal_global.38915
++ __block_literal_global.39001
++ __block_literal_global.39545
++ __block_literal_global.39830
++ __block_literal_global.401
++ __block_literal_global.40462
++ __block_literal_global.40573
++ __block_literal_global.40660
++ __block_literal_global.40849
++ __block_literal_global.41229
++ __block_literal_global.41491
++ __block_literal_global.41648
++ __block_literal_global.41719
++ __block_literal_global.41973
++ __block_literal_global.42094
++ __block_literal_global.42324
++ __block_literal_global.42707
++ __block_literal_global.43082
++ __block_literal_global.43187
++ __block_literal_global.43390
++ __block_literal_global.43502
++ __block_literal_global.44216
++ __block_literal_global.44466
++ __block_literal_global.44603
++ __block_literal_global.44625
++ __block_literal_global.45131
++ __block_literal_global.45425
++ __block_literal_global.45472
++ __block_literal_global.46285
++ __block_literal_global.46840
++ __block_literal_global.47083
++ __block_literal_global.47527
++ __block_literal_global.47835
++ __block_literal_global.47958
++ __block_literal_global.48702
++ __block_literal_global.49219
++ __block_literal_global.49265
++ __block_literal_global.49837
++ __block_literal_global.50032
++ __block_literal_global.50336
++ __block_literal_global.50640
++ __block_literal_global.50928
++ __block_literal_global.51088
++ __block_literal_global.51342
++ __block_literal_global.51460
++ __block_literal_global.51506
++ __block_literal_global.51544
++ __block_literal_global.51669
++ __block_literal_global.51758
++ __block_literal_global.51816
++ __block_literal_global.52002
++ __block_literal_global.52665
++ __block_literal_global.52987
++ __block_literal_global.53408
++ __block_literal_global.541
++ __block_literal_global.54351
++ __block_literal_global.54872
++ __block_literal_global.55029
++ __block_literal_global.552
++ __block_literal_global.558
++ __block_literal_global.560
++ __block_literal_global.563
++ __block_literal_global.6272
++ __block_literal_global.6865
++ __block_literal_global.7224
++ __block_literal_global.7311
++ __block_literal_global.7419
++ __block_literal_global.7542
++ __block_literal_global.8248
++ __block_literal_global.8867
++ __block_literal_global.9269
++ __block_literal_global.9555
++ __block_literal_global.9651
++ __getAVAudioSessionCategoryPlaybackSymbolLoc_block_invoke.41030
++ __getAVAudioSessionClass_block_invoke.37147
++ __getAVAudioSessionClass_block_invoke.40990
++ __getAVAudioSessionClass_block_invoke.46143
++ __getAVAudioSessionModeDefaultSymbolLoc_block_invoke.41015
++ __getAVLinearPCMBitDepthKeySymbolLoc_block_invoke.46171
++ __getAVLinearPCMIsFloatKeySymbolLoc_block_invoke.46176
++ __getAVMediaTypeVideoSymbolLoc_block_invoke.26169
++ __getAVMediaTypeVideoSymbolLoc_block_invoke.50636
++ __getCLGeocoderClass_block_invoke.39937
++ __getCLLocationClass_block_invoke.11438
++ __getCLLocationClass_block_invoke.19814
++ __getCLLocationClass_block_invoke.24914
++ __getCLLocationClass_block_invoke.26801
++ __getCLLocationClass_block_invoke.33141
++ __getCLLocationClass_block_invoke.36603
++ __getCLLocationClass_block_invoke.52138
++ __getCLPlacemarkClass_block_invoke.36645
++ __getCLPlacemarkClass_block_invoke.39935
++ __getMKMapItemClass_block_invoke.29544
++ __getMKMapItemClass_block_invoke.33120
++ __getMKMapItemClass_block_invoke.39994
++ __getMKMapItemClass_block_invoke.51164
++ __getMPAVEndpointRouteClass_block_invoke.37557
++ __getMPAVOutputDeviceRouteClass_block_invoke.20722
++ __getMPAVOutputDeviceRouteClass_block_invoke.53294
++ __getMPAVRoutingControllerClass_block_invoke.37647
++ __getMPAVRoutingControllerErrorDomainSymbolLoc_block_invoke.53271
++ __getMPMediaItemClass_block_invoke.19358
++ __getMPMediaItemClass_block_invoke.19431
++ __getMPMediaItemCollectionClass_block_invoke.12204
++ __getMPMediaItemCollectionClass_block_invoke.42118
++ __getMPMediaLibraryClass_block_invoke.14116
++ __getMPMediaLibraryClass_block_invoke.19333
++ __getMPMediaLibraryClass_block_invoke.27945
++ __getMPMediaLibraryClass_block_invoke.39862
++ __getMPMediaPlaylistPropertyPersistentIDSymbolLoc_block_invoke.19368
++ __getMPMediaPropertyPredicateClass_block_invoke.12193
++ __getMPMediaPropertyPredicateClass_block_invoke.19365
++ __getMPMediaQueryClass_block_invoke.12153
++ __getMPMediaQueryClass_block_invoke.14089
++ __getMPMediaQueryClass_block_invoke.19372
++ __getMPMusicPlayerControllerClass_block_invoke.12172
++ __getMPMusicPlayerControllerClass_block_invoke.19127
++ __getNEVPNManagerClass_block_invoke.53959
++ __getPDFDocumentClass_block_invoke.46845
++ __getPDFDocumentClass_block_invoke.52535
++ __getPHAssetChangeRequestClass_block_invoke.50389
++ __getPHAssetClass_block_invoke.25342
++ __getPHAssetClass_block_invoke.26633
++ __getPHAssetClass_block_invoke.38788
++ __getPHAssetClass_block_invoke.42073
++ __getPHAssetClass_block_invoke.50411
++ __getPHAssetCollectionChangeRequestClass_block_invoke.46015
++ __getPHAssetCollectionChangeRequestClass_block_invoke.50385
++ __getPHAssetCollectionClass_block_invoke.30282
++ __getPHAssetCollectionClass_block_invoke.45991
++ __getPHAssetCollectionClass_block_invoke.50532
++ __getPHPhotoLibraryClass_block_invoke.41444
++ __getPHPhotoLibraryClass_block_invoke.50526
++ __getREMSaveRequestClass_block_invoke.29626
++ __getRTRoutineManagerClass_block_invoke.11400
++ __get_LTTranslatorClass_block_invoke.52622
++ __getkCLErrorDomainSymbolLoc_block_invoke.39967
++ __swift_FORCE_LOAD_$_swiftCallKit
++ __swift_FORCE_LOAD_$_swiftCallKit_$_ActionKit
++ __swift_FORCE_LOAD_$_swiftSpatial
++ __swift_FORCE_LOAD_$_swiftSpatial_$_ActionKit
++ __swift_FORCE_LOAD_$_swiftVideoToolbox
++ __swift_FORCE_LOAD_$_swiftVideoToolbox_$_ActionKit
++ _associated conformance 9ActionKit019GetMultitaskingModeA0V10AppIntents0F6IntentAA13PerformResultAdEP_AD0hJ0
++ _associated conformance 9ActionKit019GetMultitaskingModeA0V10AppIntents0F6IntentAA14SummaryContentAdEP_AD09ParameterI0
++ _associated conformance 9ActionKit019GetMultitaskingModeA0V10AppIntents0F6IntentAaD09_SupportsF12Dependencies
++ _associated conformance 9ActionKit019GetMultitaskingModeA0V10AppIntents0F6IntentAaD24PersistentlyIdentifiable
++ _associated conformance 9ActionKit019SetMultitaskingModeA0V10AppIntents0F6IntentAA13PerformResultAdEP_AD0hJ0
++ _associated conformance 9ActionKit019SetMultitaskingModeA0V10AppIntents0F6IntentAA14SummaryContentAdEP_AD09ParameterI0
++ _associated conformance 9ActionKit019SetMultitaskingModeA0V10AppIntents0F6IntentAaD09_SupportsF12Dependencies
++ _associated conformance 9ActionKit019SetMultitaskingModeA0V10AppIntents0F6IntentAaD24PersistentlyIdentifiable
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents0E4EnumAA8RawValueSY_s25LosslessStringConvertible
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents0E4EnumAASY
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents0E4EnumAaD0E5Value
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents0E4EnumAaD26StaticDisplayRepresentable
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents0E5ValueAaD07_IntentG0
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents0E5ValueAaD24PersistentlyIdentifiable
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents0E5ValueAaD24TypeDisplayRepresentable
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents12_IntentValueAA0H4TypeAdEP_AdE
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents12_IntentValueAA13SpecificationAdEP_AD08ResolverI0
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents12_IntentValueAA13UnwrappedTypeAdEP_AdE
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents24CaseDisplayRepresentableAA10Foundation40CustomLocalizedStringResourceConvertible
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents24CaseDisplayRepresentableAASH
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents24CaseDisplayRepresentableAAs0G8Iterable
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents26StaticDisplayRepresentableAaD04CasehI0
++ _associated conformance 9ActionKit16MultitaskingModeO10AppIntents26StaticDisplayRepresentableAaD04TypehI0
++ _associated conformance 9ActionKit16MultitaskingModeOSHAASQ
++ _associated conformance 9ActionKit16MultitaskingModeOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 9ActionKit31MultitaskingModeOptionsProviderV10AppIntents07DynamiceF0AA12DefaultValueAdEP_AD07_IntentK0
++ _associated conformance 9ActionKit31MultitaskingModeOptionsProviderV10AppIntents07DynamiceF0AA6ResultAdEP_AD17ResultsCollection
++ _associated conformance 9ActionKit31MultitaskingModeOptionsProviderV10AppIntents07DynamiceF0AaD09_SupportsG12Dependencies
++ _associated conformance So24WFCharacterParameterModeaSHSCSQ
++ _associated conformance So24WFCharacterParameterModeas20_SwiftNewtypeWrapperSCSY
++ _associated conformance So24WFCharacterParameterModeas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
++ _objc_msgSend$addressDictionary
++ _objc_msgSend$allProperties
++ _objc_msgSend$allowsMultipleValues
++ _objc_msgSend$allowsNegativeNumbers
++ _objc_msgSend$assistantDefinedSchemas
++ _objc_msgSend$attributeSet
++ _objc_msgSend$attributedStringValueType
++ _objc_msgSend$attributionBundleIdentifier
++ _objc_msgSend$authorizationStatusForEntityType:
++ _objc_msgSend$autocapitalizationType
++ _objc_msgSend$autocorrectionType
++ _objc_msgSend$availabilityAnnotations
++ _objc_msgSend$boolForKey:
++ _objc_msgSend$build
++ _objc_msgSend$callTypeSerializedRepresentation
++ _objc_msgSend$canPerformCoercion:
++ _objc_msgSend$codableAttribute
++ _objc_msgSend$codableDescription
++ _objc_msgSend$codableEnum
++ _objc_msgSend$componentsForContact:
++ _objc_msgSend$connectionWithError:
++ _objc_msgSend$contactWithCNContact:
++ _objc_msgSend$contentType
++ _objc_msgSend$contextWithSize:scale:flipped:
++ _objc_msgSend$countDescription
++ _objc_msgSend$dateComponentsValueType
++ _objc_msgSend$datePickerMode
++ _objc_msgSend$debugDescription
++ _objc_msgSend$decimalNumber
++ _objc_msgSend$defaultContext
++ _objc_msgSend$defaultParameterStateForKey:
++ _objc_msgSend$disambiguationEntriesForCollection:limit:completionHandler:
++ _objc_msgSend$displayRepresentation
++ _objc_msgSend$entitiesForBundleIdentifier:
++ _objc_msgSend$entityContentItemClass
++ _objc_msgSend$entityInfo
++ _objc_msgSend$entityMetadata
++ _objc_msgSend$enumAttribute
++ _objc_msgSend$enumMetadata
++ _objc_msgSend$executeFetchRequest:error:
++ _objc_msgSend$expectedCNContactKeys
++ _objc_msgSend$exportableTypes
++ _objc_msgSend$fill
++ _objc_msgSend$filterQueries
++ _objc_msgSend$fullyQualifiedLinkActionIdentifier
++ _objc_msgSend$getMCLLimitWithError:
++ _objc_msgSend$hintDateMode
++ _objc_msgSend$icon
++ _objc_msgSend$imageData
++ _objc_msgSend$imageDataAvailable
++ _objc_msgSend$imageURL
++ _objc_msgSend$imageWithCGImage:
++ _objc_msgSend$imageWithImageData:
++ _objc_msgSend$importableTypes
++ _objc_msgSend$initForReading:error:
++ _objc_msgSend$initWithConfiguration:error:
++ _objc_msgSend$initWithContact:
++ _objc_msgSend$initWithContentsOfURL:
++ _objc_msgSend$initWithDate:location:userTemperatureUnitString:temperature:highTemperature:lowTemperature:feelsLikeTemperature:localizedConditionString:visibility:dewpoint:humidity:pressure:precipitationAmount:precipitationChance:windSpeed:windDirection:uvIndex:sunriseTime:sunsetTime:localizedAirQualityIndex:localizedAirQualityCategory:pollutants:
++ _objc_msgSend$initWithDouble:
++ _objc_msgSend$initWithFullAddress:shortAddress:
++ _objc_msgSend$initWithHandle:callType:person:callTypeSerializedRepresentation:personSerializedRepresentation:
++ _objc_msgSend$initWithIdentity:parameterState:
++ _objc_msgSend$initWithInteger:
++ _objc_msgSend$initWithKey:table:bundleURL:
++ _objc_msgSend$initWithKeyName:
++ _objc_msgSend$initWithKeysToFetch:
++ _objc_msgSend$initWithLocalizedName:localizedDescription:concentration:
++ _objc_msgSend$initWithLocation:address:
++ _objc_msgSend$initWithMagnitude:unitString:
++ _objc_msgSend$initWithName:numericFormat:synonyms:
++ _objc_msgSend$initWithNames:includeDependencies:
++ _objc_msgSend$initWithOptions:
++ _objc_msgSend$initWithParameterStates:
++ _objc_msgSend$initWithPerson:serializedRepresentation:namedQueryInfo:
++ _objc_msgSend$initWithPerson:type:callTypeSerializedRepresentation:personSerializedRepresentation:namedQueryInfo:
++ _objc_msgSend$initWithPersonHandle:nameComponents:displayName:image:contactIdentifier:customIdentifier:aliases:suggestionType:
++ _objc_msgSend$initWithPixelBuffer:
++ _objc_msgSend$initWithProperties:
++ _objc_msgSend$initWithReason:
++ _objc_msgSend$initWithSymbol:
++ _objc_msgSend$initWithSymbolName:configuration:renderingMode:
++ _objc_msgSend$initWithTypeIdentifier:instanceIdentifier:
++ _objc_msgSend$initWithUserQueryString:userQueryContext:
++ _objc_msgSend$initWithValue:type:
++ _objc_msgSend$initWithValue:type:label:
++ _objc_msgSend$inputValueType
++ _objc_msgSend$intentSlotName
++ _objc_msgSend$isFilterable
++ _objc_msgSend$isKeyAvailable:
++ _objc_msgSend$isKindOfClass:
++ _objc_msgSend$isMultiline
++ _objc_msgSend$isOptional
++ _objc_msgSend$isSortingByDistance
++ _objc_msgSend$isTransient
++ _objc_msgSend$isUniqueEntity
++ _objc_msgSend$keyboardType
++ _objc_msgSend$linkValueFromParameterState:action:
++ _objc_msgSend$loadsDefaultStateAsynchronously
++ _objc_msgSend$localTimeZone
++ _objc_msgSend$locale
++ _objc_msgSend$localizedAutoShortcutDescription
++ _objc_msgSend$localizedLabel
++ _objc_msgSend$localizedTypeDescriptionWithContext:
++ _objc_msgSend$mainBundleIdentifier
++ _objc_msgSend$maximumValue
++ _objc_msgSend$memberTypeParametersFromParameterMetadata:
++ _objc_msgSend$minimumValue
++ _objc_msgSend$numberWithUnsignedInt:
++ _objc_msgSend$outputMeasurementUnitType
++ _objc_msgSend$parameterMetadataForIdentifier:
++ _objc_msgSend$parameterMode
++ _objc_msgSend$parametersByKey
++ _objc_msgSend$passwordManagerURL
++ _objc_msgSend$passwordManagerURLWithParameters:
++ _objc_msgSend$performConfigurableQuery:completionHandler:
++ _objc_msgSend$performSearchWithLocation:searchQuery:radius:inputDisclosureLevel:regionPriority:
++ _objc_msgSend$personalHotspotPasswordLocation
++ _objc_msgSend$phoneNumbers
++ _objc_msgSend$policyWithEntityMetadata:
++ _objc_msgSend$predicateForContactsMatchingHandleStrings:
++ _objc_msgSend$preferredTypes
++ _objc_msgSend$prepare
++ _objc_msgSend$preprocessedDate
++ _objc_msgSend$processingFormat
++ _objc_msgSend$processingValueClasses
++ _objc_msgSend$properties
++ _objc_msgSend$propertyBuildersForFilteringUsingQuery:
++ _objc_msgSend$queriesForBundleIdentifier:
++ _objc_msgSend$queryMetadata
++ _objc_msgSend$removeAllSerializedParametersForQueryName:completion:
++ _objc_msgSend$respondsToSelector:
++ _objc_msgSend$resultValueType
++ _objc_msgSend$safe
++ _objc_msgSend$sampleRate
++ _objc_msgSend$sanitizeRequestAsynchronously:completionHandler:
++ _objc_msgSend$setAutomaticallyShowAndHideDock:
++ _objc_msgSend$setBundleIDs:
++ _objc_msgSend$setCommunicationMethod:
++ _objc_msgSend$setDisableSemanticSearch:
++ _objc_msgSend$setEnableRankedResults:
++ _objc_msgSend$setFetchAttributes:
++ _objc_msgSend$setFilterQueries:
++ _objc_msgSend$setIsUrgentStateEnabledForCurrentUser:
++ _objc_msgSend$setMaxRankedResultCount:
++ _objc_msgSend$setMaxResultCount:
++ _objc_msgSend$setMode:
++ _objc_msgSend$setModelManagerServicesUseCaseID:
++ _objc_msgSend$setRebootType:
++ _objc_msgSend$setRegionPriority:
++ _objc_msgSend$setStyle:
++ _objc_msgSend$sharedProvider
++ _objc_msgSend$sharedService
++ _objc_msgSend$shortTitle
++ _objc_msgSend$shutdownWithOptions:
++ _objc_msgSend$slotByName:
++ _objc_msgSend$smartDashesDisabled
++ _objc_msgSend$smartQuotesDisabled
++ _objc_msgSend$storeSerializedParameters:forAppEntityIdentifier:queryName:badgeType:completion:
++ _objc_msgSend$structuredDataRepresentations
++ _objc_msgSend$subtitle
++ _objc_msgSend$subtitleString
++ _objc_msgSend$supportedContentTypes
++ _objc_msgSend$supportsUrgentAlarm
++ _objc_msgSend$systemImageName
++ _objc_msgSend$systemProtocolMetadata
++ _objc_msgSend$thumbnailImageData
++ _objc_msgSend$transferableContentTypes
++ _objc_msgSend$typeName
++ _objc_msgSend$underlyingAutoShortcut
++ _objc_msgSend$uniqueIdentifier
++ _objc_msgSend$unitAdjustForLocale
++ _objc_msgSend$unitType
++ _objc_msgSend$updateParameterSummaryIfNeeded:
++ _objc_msgSend$urgentAlarmContext
++ _objc_msgSend$valueForCustomKey:
++ _objc_msgSend$valueStyle
++ _objc_msgSend$valueType
++ _objc_msgSend$viewValidateWithViewQuery:applyFixes:verbose:error:
++ _objc_msgSend$wfParameterKey
++ _objc_msgSend$wf_contentCollectionFromLinkValue:appBundleIdentifier:displayedBundleIdentifier:disclosureLevel:
++ _objc_msgSend$wf_contentItemClass
++ _objc_msgSend$wf_contentItemClassWithAppBundleIdentifier:
++ _objc_msgSend$wf_contentItemForValue:
++ _objc_msgSend$wf_displayRepresentation
++ _objc_msgSend$wf_entityValueType
++ _objc_msgSend$wf_filenameTruncatedToMaximumLengthWithFormat:
++ _objc_msgSend$wf_objectValueType
++ _objc_msgSend$wf_parameterDefinition
++ _objc_msgSend$wf_parameterDefinitionWithParameterMetadata:dynamicOptionsSupport:
++ _objc_msgSend$wf_unionValueType
++ _objc_msgSend$wf_unsupportedActionErrorWithType:platformIdiom:
++ _objc_msgSend$writeToURL:withOptions:
++ _swift_bridgeObjectRetain_n
++ _swift_dynamicCastObjCProtocolConditional
++ _swift_makeBoxUnique
++ _symbolic $s9ActionKit23MultitaskingModeManagerP
++ _symbolic Say_____G 9ActionKit16MultitaskingModeO
++ _symbolic SccySo24WFActionParameterSummaryC______pG s5ErrorP
++ _symbolic _____ 9ActionKit019GetMultitaskingModeA0V
++ _symbolic _____ 9ActionKit019SetMultitaskingModeA0V
++ _symbolic _____ 9ActionKit16MultitaskingModeO
++ _symbolic _____ 9ActionKit26iOSMultitaskingModeManagerV
++ _symbolic _____ 9ActionKit31MultitaskingModeOptionsProviderV
++ _symbolic _____ So16WFDevicePlatformV
++ _symbolic _____ So24WFCharacterParameterModea
++ _symbolic _____Sg 16GenerativeModels0aB12AvailabilityV0C0O
++ _symbolic _____Sg 7ToolKit14TypeIdentifierO09PrimitivecD0O
++ _symbolic _____Sg 7ToolKit18RestrictionContextO25CharacterTraitsDefinitionV
++ _symbolic _____Sg 7ToolKit24EntityPropertyDefinitionV19SpotlightAttributesV
++ _symbolic _____Sg 9ActionKit26iOSMultitaskingModeManagerV
++ _symbolic _____Sg So24WFCharacterParameterModea
++ _symbolic _____Sg_ABt 10Foundation8TimeZoneV
++ _symbolic _____Sg_ABt 16GenerativeModels0aB12AvailabilityV0C0O
++ _symbolic ___________t 9ActionKit16MultitaskingModeO 10AppIntents21DisplayRepresentationV
++ _symbolic ______pSg 9ActionKit23MultitaskingModeManagerP
++ _symbolic _____y_____G 10AppIntents15IntentParameterC 9ActionKit16MultitaskingModeO
++ _symbolic _____y_____G 10AppIntents22IntentParameterSummaryV 9ActionKit019GetMultitaskingModeF0V
++ _symbolic _____y_____G 10AppIntents22IntentParameterSummaryV 9ActionKit019SetMultitaskingModeF0V
++ _symbolic _____y_____G 10AppIntents22ParameterSummaryStringV 9ActionKit019GetMultitaskingModeF0V
++ _symbolic _____y_____G 10AppIntents22ParameterSummaryStringV 9ActionKit019SetMultitaskingModeF0V
++ _symbolic _____y_____G s11_SetStorageC 22UniformTypeIdentifiers6UTTypeV
++ _symbolic _____y______G 10AppIntents22ParameterSummaryStringV0E13InterpolationV 9ActionKit019SetMultitaskingModeG0V
++ _symbolic _____y______Qo_ 10AppIntents0A4EnumPAAE28defaultResolverSpecificationQrvpZQO 9ActionKit16MultitaskingModeO
++ _symbolic _____y__________A2CG 10AppIntents21IntentResultContainerV 9ActionKit16MultitaskingModeO s5NeverO
++ _symbolic _____y_______________yABGG 10AppIntents29ParameterSummaryCaseConditionV 9ActionKit019SetMultitaskingModeG0V AD0jK0O AA06IntentcD0V
++ _symbolic _____y_______________yABGG 10AppIntents36ParameterSummaryDefaultCaseConditionV 9ActionKit019SetMultitaskingModeH0V AD0kL0O AA06IntentcD0V
++ _symbolic _____y_______________yAbC_____yABGG_AG_____yAbcFGtG 10AppIntents34ParameterSummaryTupleCaseConditionV 9ActionKit019SetMultitaskingModeH0V AD0kL0O AA0cdfG0V AA06IntentcD0V AA0cd7DefaultfG0V
++ _symbolic _____y_______________yAbC_____yAbC_____yABGG_AH_____yAbcGGtGG 10AppIntents31ParameterSummarySwitchConditionV 9ActionKit019SetMultitaskingModeG0V AD0jK0O AA0cd9TupleCaseF0V AA0cdmF0V AA06IntentcD0V AA0cd7DefaultmF0V
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 9ActionKit16MultitaskingModeO 10AppIntents21DisplayRepresentationV
++ _symbolic _____y__________y_____GG s7KeyPathC 9ActionKit019SetMultitaskingModeC0V 10AppIntents15IntentParameterC AC0fG0O
++ _type_layout_string 9ActionKit019SetMultitaskingModeA0V
++ _type_layout_string 9ActionKit26iOSMultitaskingModeManagerV
++ _wcslen
++ audit_stringAVFoundation.18178
++ audit_stringAVFoundation.20190
++ audit_stringAVFoundation.23358
++ audit_stringAVFoundation.26186
++ audit_stringAVFoundation.29431
++ audit_stringAVFoundation.29735
++ audit_stringAVFoundation.37167
++ audit_stringAVFoundation.41009
++ audit_stringAVFoundation.46137
++ audit_stringAVFoundation.50686
++ audit_stringContacts.29567
++ audit_stringContacts.6880
++ audit_stringCoreLocation.11444
++ audit_stringCoreLocation.19830
++ audit_stringCoreLocation.24932
++ audit_stringCoreLocation.26818
++ audit_stringCoreLocation.33148
++ audit_stringCoreLocation.36624
++ audit_stringCoreLocation.39962
++ audit_stringCoreLocation.52277
++ audit_stringCoreRoutine.11418
++ audit_stringCoreRoutine.26824
++ audit_stringMapKit.24953
++ audit_stringMapKit.29550
++ audit_stringMapKit.33136
++ audit_stringMapKit.39955
++ audit_stringMapKit.51181
++ audit_stringMediaPlaybackCore.10552
++ audit_stringMediaPlaybackCore.12183
++ audit_stringMediaPlayer.12170
++ audit_stringMediaPlayer.14111
++ audit_stringMediaPlayer.14605
++ audit_stringMediaPlayer.19145
++ audit_stringMediaPlayer.19355
++ audit_stringMediaPlayer.19453
++ audit_stringMediaPlayer.19529
++ audit_stringMediaPlayer.20756
++ audit_stringMediaPlayer.27968
++ audit_stringMediaPlayer.37571
++ audit_stringMediaPlayer.39882
++ audit_stringMediaPlayer.42137
++ audit_stringMediaPlayer.53287
++ audit_stringNetworkExtension.54008
++ audit_stringPDFKit.46862
++ audit_stringPDFKit.52552
++ audit_stringPhotos.25349
++ audit_stringPhotos.26652
++ audit_stringPhotos.30163
++ audit_stringPhotos.30300
++ audit_stringPhotos.38807
++ audit_stringPhotos.41462
++ audit_stringPhotos.42093
++ audit_stringPhotos.46013
++ audit_stringPhotos.50407
++ audit_stringPhotos.50546
++ audit_stringReminderKit.29521
++ audit_stringShazamKit.26357
++ audit_stringUIKit.10826
++ audit_stringUIKit.21018
++ block_copy_helper.34
++ block_descriptor.36
++ block_destroy_helper.35
++ classCLPlacemark.49839
++ getAVAudioSessionCategoryPlayback.41013
++ getAVAudioSessionCategoryPlaybackSymbolLoc.ptr.41029
++ getAVAudioSessionClass.40988
++ getAVAudioSessionClass.46138
++ getAVAudioSessionClass.softClass.37146
++ getAVAudioSessionClass.softClass.40989
++ getAVAudioSessionClass.softClass.46142
++ getAVAudioSessionModeDefaultSymbolLoc.ptr.41014
++ getAVLinearPCMBitDepthKeySymbolLoc.ptr.46170
++ getAVLinearPCMIsFloatKeySymbolLoc.ptr.46175
++ getAVMediaTypeVideoSymbolLoc.ptr.26168
++ getAVMediaTypeVideoSymbolLoc.ptr.50635
++ getCLGeocoderClass.softClass.39936
++ getCLLocationClass.24912
++ getCLLocationClass.26799
++ getCLLocationClass.33139
++ getCLLocationClass.softClass.11437
++ getCLLocationClass.softClass.19813
++ getCLLocationClass.softClass.24913
++ getCLLocationClass.softClass.26800
++ getCLLocationClass.softClass.33140
++ getCLLocationClass.softClass.36602
++ getCLLocationClass.softClass.52137
++ getCLPlacemarkClass.44464
++ getCLPlacemarkClass.49797
++ getCLPlacemarkClass.softClass.36644
++ getCLPlacemarkClass.softClass.39934
++ getMKMapItemClass.39930
++ getMKMapItemClass.softClass.29543
++ getMKMapItemClass.softClass.33119
++ getMKMapItemClass.softClass.39993
++ getMKMapItemClass.softClass.51163
++ getMPAVEndpointRouteClass.softClass.37556
++ getMPAVOutputDeviceRouteClass.softClass.20721
++ getMPAVOutputDeviceRouteClass.softClass.53293
++ getMPAVRoutingControllerClass.softClass.37646
++ getMPAVRoutingControllerErrorDomainSymbolLoc.ptr.53270
++ getMPMediaItemClass.softClass.19357
++ getMPMediaItemClass.softClass.19430
++ getMPMediaItemCollectionClass.softClass.12203
++ getMPMediaItemCollectionClass.softClass.42117
++ getMPMediaLibraryClass.softClass.14115
++ getMPMediaLibraryClass.softClass.19332
++ getMPMediaLibraryClass.softClass.27944
++ getMPMediaLibraryClass.softClass.39861
++ getMPMediaPlaylistPropertyPersistentIDSymbolLoc.ptr.19367
++ getMPMediaPropertyPredicateClass.softClass.12192
++ getMPMediaPropertyPredicateClass.softClass.19364
++ getMPMediaQueryClass.softClass.12152
++ getMPMediaQueryClass.softClass.14088
++ getMPMediaQueryClass.softClass.19371
++ getMPMusicPlayerControllerClass.19123
++ getMPMusicPlayerControllerClass.softClass.12171
++ getMPMusicPlayerControllerClass.softClass.19126
++ getNEVPNManagerClass.softClass.53958
++ getPDFDocumentClass.46841
++ getPDFDocumentClass.52520
++ getPDFDocumentClass.softClass.46844
++ getPDFDocumentClass.softClass.52534
++ getPHAssetChangeRequestClass.softClass.50388
++ getPHAssetClass.50373
++ getPHAssetClass.softClass.25341
++ getPHAssetClass.softClass.26632
++ getPHAssetClass.softClass.38787
++ getPHAssetClass.softClass.42072
++ getPHAssetClass.softClass.50410
++ getPHAssetCollectionChangeRequestClass.softClass.46014
++ getPHAssetCollectionChangeRequestClass.softClass.50384
++ getPHAssetCollectionClass.50527
++ getPHAssetCollectionClass.softClass.30281
++ getPHAssetCollectionClass.softClass.45990
++ getPHAssetCollectionClass.softClass.50531
++ getPHPhotoLibraryClass.softClass.41443
++ getPHPhotoLibraryClass.softClass.50525
++ getREMSaveRequestClass.softClass.29625
++ getRTRoutineManagerClass.softClass.11399
++ get_LTTranslatorClass.softClass.52621
++ get_witness_table 10AppIntents21IntentResultContainerVy9ActionKit16MultitaskingModeOs5NeverOA2HGAA12ReturnsValueHPyHC.2
++ get_witness_table 10AppIntents22IntentParameterSummaryVy9ActionKit019GetMultitaskingModeF0VGAA0dE0HPyHC.1
++ get_witness_table 10AppIntents31ParameterSummarySwitchConditionVy9ActionKit019SetMultitaskingModeG0VAD0jK0OAA0cd9TupleCaseF0VyAfhA0cdmF0VyAfhA06IntentcD0VyAFGG_ApA0cd7DefaultmF0VyAfhOGtGGAA0cD0HPyHC.1
++ getkCLErrorDomainSymbolLoc.ptr.39966
++ initCLPlacemark.49835
++ initialize.onceToken.38661
++ initialize.onceToken.39000
++ objectdestroy.29Tm
++ objectdestroy.4Tm
++ sharedInstance.instance.34516
++ sharedInstance.predicate.34515
++ structFields.structFields.12279
++ structFields.structFields.1280.12850
++ structFields.structFields.23561
++ structFields.structFields.27.34691
++ structFields.structFields.34658
++ structFields.structFields.52.34716
++ structFields.structFields.6499
++ structFields.structFields.77.34740
++ structFields.structFields.790.12712
+- -[WFStartCallAction iconName]
+- AVFoundationLibrary.20201
+- AVFoundationLibrary.23369
+- AVFoundationLibrary.26207
+- AVFoundationLibrary.29455
+- AVFoundationLibrary.41003
+- AVFoundationLibrary.46114
+- AVFoundationLibrary.50601
+- AVFoundationLibraryCore.frameworkLibrary.18200
+- AVFoundationLibraryCore.frameworkLibrary.20211
+- AVFoundationLibraryCore.frameworkLibrary.23379
+- AVFoundationLibraryCore.frameworkLibrary.26219
+- AVFoundationLibraryCore.frameworkLibrary.29463
+- AVFoundationLibraryCore.frameworkLibrary.29763
+- AVFoundationLibraryCore.frameworkLibrary.37183
+- AVFoundationLibraryCore.frameworkLibrary.41014
+- AVFoundationLibraryCore.frameworkLibrary.46124
+- AVFoundationLibraryCore.frameworkLibrary.50681
+- CLPlacemarkFunction.49840
+- ContactsLibraryCore.frameworkLibrary.29601
+- ContactsLibraryCore.frameworkLibrary.6872
+- CoreLocationLibrary.24947
+- CoreLocationLibrary.36639
+- CoreLocationLibrary.39967
+- CoreLocationLibrary.sLib.49845
+- CoreLocationLibrary.sOnce.49835
+- CoreLocationLibraryCore.frameworkLibrary.11445
+- CoreLocationLibraryCore.frameworkLibrary.19851
+- CoreLocationLibraryCore.frameworkLibrary.24957
+- CoreLocationLibraryCore.frameworkLibrary.26839
+- CoreLocationLibraryCore.frameworkLibrary.33175
+- CoreLocationLibraryCore.frameworkLibrary.36650
+- CoreLocationLibraryCore.frameworkLibrary.39970
+- CoreLocationLibraryCore.frameworkLibrary.52286
+- CoreRoutineLibraryCore.frameworkLibrary.11407
+- CoreRoutineLibraryCore.frameworkLibrary.26856
+- GCC_except_table10071
+- GCC_except_table10076
+- GCC_except_table10215
+- GCC_except_table10253
+- GCC_except_table10439
+- GCC_except_table10454
+- GCC_except_table10507
+- GCC_except_table10510
+- GCC_except_table10513
+- GCC_except_table10517
+- GCC_except_table10538
+- GCC_except_table10540
+- GCC_except_table10552
+- GCC_except_table10564
+- GCC_except_table10565
+- GCC_except_table10566
+- GCC_except_table10567
+- GCC_except_table10568
+- GCC_except_table10570
+- GCC_except_table10587
+- GCC_except_table10592
+- GCC_except_table10599
+- GCC_except_table10600
+- GCC_except_table10666
+- GCC_except_table10669
+- GCC_except_table10672
+- GCC_except_table10697
+- GCC_except_table10798
+- GCC_except_table10873
+- GCC_except_table10895
+- GCC_except_table10902
+- GCC_except_table10948
+- GCC_except_table10966
+- GCC_except_table10990
+- GCC_except_table10995
+- GCC_except_table11097
+- GCC_except_table11137
+- GCC_except_table11211
+- GCC_except_table11214
+- GCC_except_table11217
+- GCC_except_table11231
+- GCC_except_table11234
+- GCC_except_table2720
+- GCC_except_table2724
+- GCC_except_table2797
+- GCC_except_table2820
+- GCC_except_table2828
+- GCC_except_table2834
+- GCC_except_table2920
+- GCC_except_table2926
+- GCC_except_table2982
+- GCC_except_table3047
+- GCC_except_table3079
+- GCC_except_table3085
+- GCC_except_table3092
+- GCC_except_table3098
+- GCC_except_table3104
+- GCC_except_table3107
+- GCC_except_table3109
+- GCC_except_table4234
+- GCC_except_table4297
+- GCC_except_table4299
+- GCC_except_table4305
+- GCC_except_table4309
+- GCC_except_table4388
+- GCC_except_table4418
+- GCC_except_table4501
+- GCC_except_table4545
+- GCC_except_table4617
+- GCC_except_table4707
+- GCC_except_table4852
+- GCC_except_table4859
+- GCC_except_table4868
+- GCC_except_table4906
+- GCC_except_table4911
+- GCC_except_table4916
+- GCC_except_table4921
+- GCC_except_table4926
+- GCC_except_table4931
+- GCC_except_table4935
+- GCC_except_table4939
+- GCC_except_table4973
+- GCC_except_table5035
+- GCC_except_table5052
+- GCC_except_table5095
+- GCC_except_table5098
+- GCC_except_table5102
+- GCC_except_table5111
+- GCC_except_table5116
+- GCC_except_table5127
+- GCC_except_table5144
+- GCC_except_table5149
+- GCC_except_table5152
+- GCC_except_table5199
+- GCC_except_table5201
+- GCC_except_table5205
+- GCC_except_table5245
+- GCC_except_table5248
+- GCC_except_table5288
+- GCC_except_table5311
+- GCC_except_table5313
+- GCC_except_table5391
+- GCC_except_table5421
+- GCC_except_table5426
+- GCC_except_table5429
+- GCC_except_table5433
+- GCC_except_table5490
+- GCC_except_table5527
+- GCC_except_table5562
+- GCC_except_table5622
+- GCC_except_table5645
+- GCC_except_table5731
+- GCC_except_table5796
+- GCC_except_table5932
+- GCC_except_table6225
+- GCC_except_table6231
+- GCC_except_table6237
+- GCC_except_table6241
+- GCC_except_table6245
+- GCC_except_table6281
+- GCC_except_table6292
+- GCC_except_table6295
+- GCC_except_table6318
+- GCC_except_table6385
+- GCC_except_table6404
+- GCC_except_table6418
+- GCC_except_table6442
+- GCC_except_table6481
+- GCC_except_table6486
+- GCC_except_table6490
+- GCC_except_table6511
+- GCC_except_table6516
+- GCC_except_table6568
+- GCC_except_table6648
+- GCC_except_table6669
+- GCC_except_table6703
+- GCC_except_table6888
+- GCC_except_table6889
+- GCC_except_table6890
+- GCC_except_table6896
+- GCC_except_table6909
+- GCC_except_table6918
+- GCC_except_table6932
+- GCC_except_table6934
+- GCC_except_table6944
+- GCC_except_table6978
+- GCC_except_table6995
+- GCC_except_table7000
+- GCC_except_table7037
+- GCC_except_table7044
+- GCC_except_table7048
+- GCC_except_table7089
+- GCC_except_table7196
+- GCC_except_table7209
+- GCC_except_table7415
+- GCC_except_table7425
+- GCC_except_table7492
+- GCC_except_table7781
+- GCC_except_table7835
+- GCC_except_table8033
+- GCC_except_table8037
+- GCC_except_table8065
+- GCC_except_table8067
+- GCC_except_table8113
+- GCC_except_table8194
+- GCC_except_table8195
+- GCC_except_table8200
+- GCC_except_table8201
+- GCC_except_table8208
+- GCC_except_table8263
+- GCC_except_table8327
+- GCC_except_table8336
+- GCC_except_table8356
+- GCC_except_table8368
+- GCC_except_table8374
+- GCC_except_table8473
+- GCC_except_table8519
+- GCC_except_table8605
+- GCC_except_table8609
+- GCC_except_table8613
+- GCC_except_table8617
+- GCC_except_table8622
+- GCC_except_table8624
+- GCC_except_table8626
+- GCC_except_table8649
+- GCC_except_table8659
+- GCC_except_table8661
+- GCC_except_table8663
+- GCC_except_table8709
+- GCC_except_table8720
+- GCC_except_table8722
+- GCC_except_table8723
+- GCC_except_table8745
+- GCC_except_table8746
+- GCC_except_table8747
+- GCC_except_table8749
+- GCC_except_table8887
+- GCC_except_table8893
+- GCC_except_table8924
+- GCC_except_table8936
+- GCC_except_table8955
+- GCC_except_table9051
+- GCC_except_table9056
+- GCC_except_table9297
+- GCC_except_table9442
+- GCC_except_table9474
+- GCC_except_table9823
+- GCC_except_table9826
+- GCC_except_table9827
+- GCC_except_table9854
+- GCC_except_table9862
+- GCC_except_table9866
+- GCC_except_table9869
+- GCC_except_table9870
+- GCC_except_table9873
+- GCC_except_table9874
+- GCC_except_table9876
+- GCC_except_table9949
+- GCC_except_table9950
+- GCC_except_table9951
+- GCC_except_table9952
+- GCC_except_table9971
+- GCC_except_table9979
+- GCC_except_table9992
+- MapKitLibrary.39949
+- MapKitLibraryCore.frameworkLibrary.25002
+- MapKitLibraryCore.frameworkLibrary.29583
+- MapKitLibraryCore.frameworkLibrary.33154
+- MapKitLibraryCore.frameworkLibrary.39959
+- MapKitLibraryCore.frameworkLibrary.51164
+- MediaPlaybackCoreLibrary.12184
+- MediaPlaybackCoreLibraryCore.frameworkLibrary.10544
+- MediaPlaybackCoreLibraryCore.frameworkLibrary.12186
+- MediaPlayerLibrary.12160
+- MediaPlayerLibrary.14107
+- MediaPlayerLibrary.19369
+- MediaPlayerLibrary.19541
+- MediaPlayerLibrary.37593
+- MediaPlayerLibrary.39877
+- MediaPlayerLibrary.53315
+- MediaPlayerLibraryCore.frameworkLibrary.12169
+- MediaPlayerLibraryCore.frameworkLibrary.14117
+- MediaPlayerLibraryCore.frameworkLibrary.14613
+- MediaPlayerLibraryCore.frameworkLibrary.19155
+- MediaPlayerLibraryCore.frameworkLibrary.19378
+- MediaPlayerLibraryCore.frameworkLibrary.19464
+- MediaPlayerLibraryCore.frameworkLibrary.19551
+- MediaPlayerLibraryCore.frameworkLibrary.20771
+- MediaPlayerLibraryCore.frameworkLibrary.27988
+- MediaPlayerLibraryCore.frameworkLibrary.37599
+- MediaPlayerLibraryCore.frameworkLibrary.39887
+- MediaPlayerLibraryCore.frameworkLibrary.42132
+- MediaPlayerLibraryCore.frameworkLibrary.53326
+- NetworkExtensionLibraryCore.frameworkLibrary.54020
+- PDFKitLibraryCore.frameworkLibrary.46837
+- PDFKitLibraryCore.frameworkLibrary.52560
+- PhotosLibrary.25380
+- PhotosLibrary.26671
+- PhotosLibrary.30180
+- PhotosLibrary.45991
+- PhotosLibrary.50389
+- PhotosLibrary.50532
+- PhotosLibraryCore.frameworkLibrary.25382
+- PhotosLibraryCore.frameworkLibrary.26682
+- PhotosLibraryCore.frameworkLibrary.30190
+- PhotosLibraryCore.frameworkLibrary.30317
+- PhotosLibraryCore.frameworkLibrary.38826
+- PhotosLibraryCore.frameworkLibrary.41457
+- PhotosLibraryCore.frameworkLibrary.42088
+- PhotosLibraryCore.frameworkLibrary.45997
+- PhotosLibraryCore.frameworkLibrary.50399
+- PhotosLibraryCore.frameworkLibrary.50538
+- ReminderKitLibraryCore.frameworkLibrary.29550
+- ShazamKitLibraryCore.frameworkLibrary.26379
+- TranslationLibraryCore.frameworkLibrary.52649
+- UIKitLibrary.sLib.11572
+- UIKitLibrary.sLib.42321
+- UIKitLibrary.sLib.47080
+- UIKitLibrary.sLib.49944
+- UIKitLibrary.sOnce.11567
+- UIKitLibrary.sOnce.42314
+- UIKitLibrary.sOnce.47073
+- UIKitLibrary.sOnce.49937
+- UIKitLibraryCore.frameworkLibrary.10816
+- UIKitLibraryCore.frameworkLibrary.21039
+- WFEnforceClass.14137
+- WFEnforceClass.21826
+- WFEnforceClass.30208
+- WFEnforceClass.36696
+- WFEnforceClass.37588
+- WFEnforceClass.38078
+- WFEnforceClass.38502
+- WFEnforceClass.47218
+- WFEnforceClass.47390
+- WFEnforceClass.47663
+- WFEnforceClass.52829
+- WFEnforceClass.54625
+- _OBJC_CLASS_$_LNEffectiveBundleIdentifier
+- _OBJC_CLASS_$_MKPlacemark
+- _OBJC_CLASS_$_WFDurationParameter
+- _OBJC_CLASS_$_WFDurationParameterState
+- _OBJC_CLASS_$_WFLinkActionEnumParameterDefinition
+- _OBJC_CLASS_$_WFLinkContentItemFilterAction
+- __AVFoundationLibraryCore_block_invoke.18201
+- __AVFoundationLibraryCore_block_invoke.20212
+- __AVFoundationLibraryCore_block_invoke.23380
+- __AVFoundationLibraryCore_block_invoke.26220
+- __AVFoundationLibraryCore_block_invoke.29464
+- __AVFoundationLibraryCore_block_invoke.29764
+- __AVFoundationLibraryCore_block_invoke.37184
+- __AVFoundationLibraryCore_block_invoke.41015
+- __AVFoundationLibraryCore_block_invoke.46125
+- __AVFoundationLibraryCore_block_invoke.50682
+- __Block_byref_object_copy_.10334
+- __Block_byref_object_copy_.10932
+- __Block_byref_object_copy_.11948
+- __Block_byref_object_copy_.15466
+- __Block_byref_object_copy_.15644
+- __Block_byref_object_copy_.16119
+- __Block_byref_object_copy_.19557
+- __Block_byref_object_copy_.20030
+- __Block_byref_object_copy_.21357
+- __Block_byref_object_copy_.21808
+- __Block_byref_object_copy_.22555
+- __Block_byref_object_copy_.22709
+- __Block_byref_object_copy_.26260
+- __Block_byref_object_copy_.27332
+- __Block_byref_object_copy_.28196
+- __Block_byref_object_copy_.33147
+- __Block_byref_object_copy_.34388
+- __Block_byref_object_copy_.35462
+- __Block_byref_object_copy_.36632
+- __Block_byref_object_copy_.37622
+- __Block_byref_object_copy_.39497
+- __Block_byref_object_copy_.41357
+- __Block_byref_object_copy_.45342
+- __Block_byref_object_copy_.45978
+- __Block_byref_object_copy_.46969
+- __Block_byref_object_copy_.49959
+- __Block_byref_object_copy_.50377
+- __Block_byref_object_copy_.53061
+- __Block_byref_object_copy_.53706
+- __Block_byref_object_copy_.54571
+- __Block_byref_object_copy_.54615
+- __Block_byref_object_copy_.7717
+- __Block_byref_object_copy_.8397
+- __Block_byref_object_dispose_.10335
+- __Block_byref_object_dispose_.10933
+- __Block_byref_object_dispose_.11949
+- __Block_byref_object_dispose_.15467
+- __Block_byref_object_dispose_.15645
+- __Block_byref_object_dispose_.16120
+- __Block_byref_object_dispose_.19558
+- __Block_byref_object_dispose_.20031
+- __Block_byref_object_dispose_.21358
+- __Block_byref_object_dispose_.21809
+- __Block_byref_object_dispose_.22556
+- __Block_byref_object_dispose_.22710
+- __Block_byref_object_dispose_.26261
+- __Block_byref_object_dispose_.27333
+- __Block_byref_object_dispose_.28197
+- __Block_byref_object_dispose_.33148
+- __Block_byref_object_dispose_.34389
+- __Block_byref_object_dispose_.35463
+- __Block_byref_object_dispose_.36633
+- __Block_byref_object_dispose_.37623
+- __Block_byref_object_dispose_.39498
+- __Block_byref_object_dispose_.41358
+- __Block_byref_object_dispose_.45343
+- __Block_byref_object_dispose_.45979
+- __Block_byref_object_dispose_.46970
+- __Block_byref_object_dispose_.49960
+- __Block_byref_object_dispose_.50378
+- __Block_byref_object_dispose_.53062
+- __Block_byref_object_dispose_.53707
+- __Block_byref_object_dispose_.54572
+- __Block_byref_object_dispose_.54616
+- __Block_byref_object_dispose_.7718
+- __Block_byref_object_dispose_.8398
+- __ContactsLibraryCore_block_invoke.29602
+- __ContactsLibraryCore_block_invoke.6873
+- __CoreLocationLibraryCore_block_invoke.11446
+- __CoreLocationLibraryCore_block_invoke.19852
+- __CoreLocationLibraryCore_block_invoke.24958
+- __CoreLocationLibraryCore_block_invoke.26840
+- __CoreLocationLibraryCore_block_invoke.33176
+- __CoreLocationLibraryCore_block_invoke.36651
+- __CoreLocationLibraryCore_block_invoke.39971
+- __CoreLocationLibraryCore_block_invoke.52287
+- __CoreLocationLibrary_block_invoke.49843
+- __CoreRoutineLibraryCore_block_invoke.11408
+- __CoreRoutineLibraryCore_block_invoke.26857
+- __MapKitLibraryCore_block_invoke.25003
+- __MapKitLibraryCore_block_invoke.29584
+- __MapKitLibraryCore_block_invoke.33155
+- __MapKitLibraryCore_block_invoke.39960
+- __MapKitLibraryCore_block_invoke.51165
+- __MediaPlaybackCoreLibraryCore_block_invoke.10545
+- __MediaPlaybackCoreLibraryCore_block_invoke.12187
+- __MediaPlayerLibraryCore_block_invoke.12170
+- __MediaPlayerLibraryCore_block_invoke.14118
+- __MediaPlayerLibraryCore_block_invoke.14614
+- __MediaPlayerLibraryCore_block_invoke.19156
+- __MediaPlayerLibraryCore_block_invoke.19379
+- __MediaPlayerLibraryCore_block_invoke.19465
+- __MediaPlayerLibraryCore_block_invoke.19552
+- __MediaPlayerLibraryCore_block_invoke.20772
+- __MediaPlayerLibraryCore_block_invoke.27989
+- __MediaPlayerLibraryCore_block_invoke.37600
+- __MediaPlayerLibraryCore_block_invoke.39888
+- __MediaPlayerLibraryCore_block_invoke.42133
+- __MediaPlayerLibraryCore_block_invoke.53327
+- __NetworkExtensionLibraryCore_block_invoke.54021
+- __PDFKitLibraryCore_block_invoke.46838
+- __PDFKitLibraryCore_block_invoke.52561
+- __PhotosLibraryCore_block_invoke.25383
+- __PhotosLibraryCore_block_invoke.26683
+- __PhotosLibraryCore_block_invoke.30191
+- __PhotosLibraryCore_block_invoke.30318
+- __PhotosLibraryCore_block_invoke.38827
+- __PhotosLibraryCore_block_invoke.41458
+- __PhotosLibraryCore_block_invoke.42089
+- __PhotosLibraryCore_block_invoke.45998
+- __PhotosLibraryCore_block_invoke.50400
+- __PhotosLibraryCore_block_invoke.50539
+- __ReminderKitLibraryCore_block_invoke.29551
+- __ShazamKitLibraryCore_block_invoke.26380
+- __TranslationLibraryCore_block_invoke.52650
+- __UIKitLibraryCore_block_invoke.10817
+- __UIKitLibraryCore_block_invoke.21040
+- __UIKitLibrary_block_invoke.11570
+- __UIKitLibrary_block_invoke.42319
+- __UIKitLibrary_block_invoke.47078
+- __UIKitLibrary_block_invoke.49942
+- ___76-[WFSearchLocalBusinessesAction runSearchWithLocation:inputDisclosureLevel:]_block_invoke
+- ___block_descriptor_64_e8_32s40s48s_e43_v24?0"MKLocalSearchResponse"8"NSError"16ls32l8s40l8s48l8
+- ___block_descriptor_88_e8_32s40s48s56s64s72s80s_e33_v24?0"REMList"8"REMReminder"16ls32l8s40l8s48l8s56l8s64l8s72l8s80l8
+- ___swift_coroFrameAllocStub
+- __block_literal_global.1015
+- __block_literal_global.1017
+- __block_literal_global.1020
+- __block_literal_global.1023
+- __block_literal_global.1031
+- __block_literal_global.1033
+- __block_literal_global.11028
+- __block_literal_global.11590
+- __block_literal_global.11958
+- __block_literal_global.12215
+- __block_literal_global.13416
+- __block_literal_global.13798
+- __block_literal_global.14007
+- __block_literal_global.14043
+- __block_literal_global.14103
+- __block_literal_global.14309
+- __block_literal_global.14404
+- __block_literal_global.1461
+- __block_literal_global.15268
+- __block_literal_global.15344
+- __block_literal_global.15673
+- __block_literal_global.1599
+- __block_literal_global.16427
+- __block_literal_global.166.34656
+- __block_literal_global.16946
+- __block_literal_global.17115
+- __block_literal_global.172.42700
+- __block_literal_global.17249
+- __block_literal_global.17503
+- __block_literal_global.176.47943
+- __block_literal_global.178.34660
+- __block_literal_global.178.8224
+- __block_literal_global.181.32487
+- __block_literal_global.181.44612
+- __block_literal_global.18240
+- __block_literal_global.184.32255
+- __block_literal_global.184.50018
+- __block_literal_global.187.50019
+- __block_literal_global.187.54381
+- __block_literal_global.190.21742
+- __block_literal_global.194.39554
+- __block_literal_global.194.51532
+- __block_literal_global.194.52679
+- __block_literal_global.19460
+- __block_literal_global.20028
+- __block_literal_global.201.36704
+- __block_literal_global.20256
+- __block_literal_global.204.49967
+- __block_literal_global.20757
+- __block_literal_global.208.12194
+- __block_literal_global.208.41732
+- __block_literal_global.211.41733
+- __block_literal_global.21424
+- __block_literal_global.21766
+- __block_literal_global.218.32268
+- __block_literal_global.21821
+- __block_literal_global.225.40477
+- __block_literal_global.225.41736
+- __block_literal_global.22573
+- __block_literal_global.22712
+- __block_literal_global.23451
+- __block_literal_global.24446
+- __block_literal_global.24692
+- __block_literal_global.24872
+- __block_literal_global.25266
+- __block_literal_global.25569
+- __block_literal_global.25688
+- __block_literal_global.2591
+- __block_literal_global.26770
+- __block_literal_global.27093
+- __block_literal_global.272.41980
+- __block_literal_global.27336
+- __block_literal_global.27466
+- __block_literal_global.27548
+- __block_literal_global.27907
+- __block_literal_global.27919
+- __block_literal_global.28573
+- __block_literal_global.28677
+- __block_literal_global.28756
+- __block_literal_global.29216
+- __block_literal_global.29256
+- __block_literal_global.29473
+- __block_literal_global.30668
+- __block_literal_global.30836
+- __block_literal_global.31879
+- __block_literal_global.32249
+- __block_literal_global.32485
+- __block_literal_global.326.36460
+- __block_literal_global.328.22575
+- __block_literal_global.32980
+- __block_literal_global.33871
+- __block_literal_global.34654
+- __block_literal_global.35647
+- __block_literal_global.36203
+- __block_literal_global.36522
+- __block_literal_global.36723
+- __block_literal_global.372.49109
+- __block_literal_global.37585
+- __block_literal_global.376.43026
+- __block_literal_global.376.49110
+- __block_literal_global.37796
+- __block_literal_global.379.49938
+- __block_literal_global.37920
+- __block_literal_global.38697
+- __block_literal_global.38927
+- __block_literal_global.39013
+- __block_literal_global.39557
+- __block_literal_global.39842
+- __block_literal_global.40476
+- __block_literal_global.40587
+- __block_literal_global.40674
+- __block_literal_global.40861
+- __block_literal_global.410
+- __block_literal_global.41241
+- __block_literal_global.41503
+- __block_literal_global.41660
+- __block_literal_global.41731
+- __block_literal_global.41985
+- __block_literal_global.42106
+- __block_literal_global.42315
+- __block_literal_global.42699
+- __block_literal_global.43072
+- __block_literal_global.43177
+- __block_literal_global.43380
+- __block_literal_global.43492
+- __block_literal_global.44206
+- __block_literal_global.44457
+- __block_literal_global.44594
+- __block_literal_global.44616
+- __block_literal_global.45122
+- __block_literal_global.45416
+- __block_literal_global.45463
+- __block_literal_global.46276
+- __block_literal_global.46831
+- __block_literal_global.47074
+- __block_literal_global.47518
+- __block_literal_global.47823
+- __block_literal_global.47955
+- __block_literal_global.48698
+- __block_literal_global.49218
+- __block_literal_global.49264
+- __block_literal_global.493
+- __block_literal_global.49836
+- __block_literal_global.50031
+- __block_literal_global.50335
+- __block_literal_global.504
+- __block_literal_global.50639
+- __block_literal_global.50927
+- __block_literal_global.510
+- __block_literal_global.51087
+- __block_literal_global.512
+- __block_literal_global.51341
+- __block_literal_global.51459
+- __block_literal_global.515
+- __block_literal_global.51505
+- __block_literal_global.51543
+- __block_literal_global.51681
+- __block_literal_global.51779
+- __block_literal_global.51837
+- __block_literal_global.52023
+- __block_literal_global.52689
+- __block_literal_global.53030
+- __block_literal_global.53451
+- __block_literal_global.54379
+- __block_literal_global.54900
+- __block_literal_global.55057
+- __block_literal_global.6271
+- __block_literal_global.6864
+- __block_literal_global.7223
+- __block_literal_global.7310
+- __block_literal_global.7418
+- __block_literal_global.7541
+- __block_literal_global.8247
+- __block_literal_global.8866
+- __block_literal_global.9268
+- __block_literal_global.9563
+- __block_literal_global.9659
+- __getAVAudioSessionCategoryPlaybackSymbolLoc_block_invoke.41042
+- __getAVAudioSessionClass_block_invoke.37180
+- __getAVAudioSessionClass_block_invoke.41002
+- __getAVAudioSessionClass_block_invoke.46134
+- __getAVAudioSessionModeDefaultSymbolLoc_block_invoke.41027
+- __getAVLinearPCMBitDepthKeySymbolLoc_block_invoke.46162
+- __getAVLinearPCMIsFloatKeySymbolLoc_block_invoke.46167
+- __getAVMediaTypeVideoSymbolLoc_block_invoke.26206
+- __getAVMediaTypeVideoSymbolLoc_block_invoke.50635
+- __getCLGeocoderClass_block_invoke.39948
+- __getCLLocationClass_block_invoke.11444
+- __getCLLocationClass_block_invoke.19841
+- __getCLLocationClass_block_invoke.24946
+- __getCLLocationClass_block_invoke.26838
+- __getCLLocationClass_block_invoke.33174
+- __getCLLocationClass_block_invoke.36636
+- __getCLLocationClass_block_invoke.52159
+- __getCLPlacemarkClass_block_invoke.36678
+- __getCLPlacemarkClass_block_invoke.39946
+- __getMKErrorDomainSymbolLoc_block_invoke.40032
+- __getMKMapItemClass_block_invoke.29582
+- __getMKMapItemClass_block_invoke.33153
+- __getMKMapItemClass_block_invoke.40005
+- __getMKMapItemClass_block_invoke.51163
+- __getMPAVEndpointRouteClass_block_invoke.37592
+- __getMPAVOutputDeviceRouteClass_block_invoke.20750
+- __getMPAVOutputDeviceRouteClass_block_invoke.53337
+- __getMPAVRoutingControllerClass_block_invoke.37682
+- __getMPAVRoutingControllerErrorDomainSymbolLoc_block_invoke.53314
+- __getMPMediaItemClass_block_invoke.19385
+- __getMPMediaItemClass_block_invoke.19458
+- __getMPMediaItemCollectionClass_block_invoke.12210
+- __getMPMediaItemCollectionClass_block_invoke.42130
+- __getMPMediaLibraryClass_block_invoke.14129
+- __getMPMediaLibraryClass_block_invoke.19360
+- __getMPMediaLibraryClass_block_invoke.27982
+- __getMPMediaLibraryClass_block_invoke.39874
+- __getMPMediaPlaylistPropertyPersistentIDSymbolLoc_block_invoke.19395
+- __getMPMediaPropertyPredicateClass_block_invoke.12199
+- __getMPMediaPropertyPredicateClass_block_invoke.19392
+- __getMPMediaQueryClass_block_invoke.12159
+- __getMPMediaQueryClass_block_invoke.14102
+- __getMPMediaQueryClass_block_invoke.19399
+- __getMPMusicPlayerControllerClass_block_invoke.12178
+- __getMPMusicPlayerControllerClass_block_invoke.19154
+- __getNEVPNManagerClass_block_invoke.53987
+- __getPDFDocumentClass_block_invoke.46836
+- __getPDFDocumentClass_block_invoke.52559
+- __getPHAssetChangeRequestClass_block_invoke.50388
+- __getPHAssetClass_block_invoke.25379
+- __getPHAssetClass_block_invoke.26670
+- __getPHAssetClass_block_invoke.38823
+- __getPHAssetClass_block_invoke.42085
+- __getPHAssetClass_block_invoke.50410
+- __getPHAssetCollectionChangeRequestClass_block_invoke.46006
+- __getPHAssetCollectionChangeRequestClass_block_invoke.50384
+- __getPHAssetCollectionClass_block_invoke.30316
+- __getPHAssetCollectionClass_block_invoke.45982
+- __getPHAssetCollectionClass_block_invoke.50531
+- __getPHPhotoLibraryClass_block_invoke.41456
+- __getPHPhotoLibraryClass_block_invoke.50525
+- __getREMSaveRequestClass_block_invoke.29660
+- __getRTRoutineManagerClass_block_invoke.11406
+- __get_LTTranslatorClass_block_invoke.52646
+- __getkCLErrorDomainSymbolLoc_block_invoke.39978
+- _getMKErrorDomain
+- _malloc
+- _objc_claimAutoreleasedReturnValue
+- _objc_msgSend$naturalLanguageQuery
+- _objc_msgSend$setShowDock:
+- _objc_retain_x6
+- _objc_retain_x7
+- _symbolic $s9ActionKit012StageManagerD033_499FA4B17D49BB3AA670BAFE04CAC87CLLP
+- _symbolic Sb8inserted______17memberAfterInsertt 7ToolKit19ParameterDefinitionV0C5FlagsV
+- _symbolic _____ 9ActionKit015iOSStageManagerD033_499FA4B17D49BB3AA670BAFE04CAC87CLLV
+- _symbolic _____Sg 9ActionKit015iOSStageManagerD033_499FA4B17D49BB3AA670BAFE04CAC87CLLV
+- _type_layout_string 9ActionKit015iOSStageManagerD033_499FA4B17D49BB3AA670BAFE04CAC87CLLV
+- audit_stringAVFoundation.18204
+- audit_stringAVFoundation.20218
+- audit_stringAVFoundation.23386
+- audit_stringAVFoundation.26223
+- audit_stringAVFoundation.29467
+- audit_stringAVFoundation.29768
+- audit_stringAVFoundation.37200
+- audit_stringAVFoundation.41021
+- audit_stringAVFoundation.46128
+- audit_stringAVFoundation.50685
+- audit_stringContacts.29605
+- audit_stringContacts.6879
+- audit_stringCoreLocation.11450
+- audit_stringCoreLocation.19857
+- audit_stringCoreLocation.24964
+- audit_stringCoreLocation.26855
+- audit_stringCoreLocation.33181
+- audit_stringCoreLocation.36657
+- audit_stringCoreLocation.39973
+- audit_stringCoreLocation.52301
+- audit_stringCoreRoutine.11424
+- audit_stringCoreRoutine.26861
+- audit_stringMapKit.25005
+- audit_stringMapKit.29588
+- audit_stringMapKit.33169
+- audit_stringMapKit.39966
+- audit_stringMapKit.51180
+- audit_stringMediaPlaybackCore.10558
+- audit_stringMediaPlaybackCore.12189
+- audit_stringMediaPlayer.12176
+- audit_stringMediaPlayer.14124
+- audit_stringMediaPlayer.14618
+- audit_stringMediaPlayer.19172
+- audit_stringMediaPlayer.19382
+- audit_stringMediaPlayer.19480
+- audit_stringMediaPlayer.19556
+- audit_stringMediaPlayer.20784
+- audit_stringMediaPlayer.28005
+- audit_stringMediaPlayer.37606
+- audit_stringMediaPlayer.39894
+- audit_stringMediaPlayer.42149
+- audit_stringMediaPlayer.53330
+- audit_stringNetworkExtension.54036
+- audit_stringPDFKit.46853
+- audit_stringPDFKit.52576
+- audit_stringPhotos.25386
+- audit_stringPhotos.26689
+- audit_stringPhotos.30197
+- audit_stringPhotos.30334
+- audit_stringPhotos.38842
+- audit_stringPhotos.41474
+- audit_stringPhotos.42105
+- audit_stringPhotos.46004
+- audit_stringPhotos.50406
+- audit_stringPhotos.50545
+- audit_stringReminderKit.29557
+- audit_stringShazamKit.26394
+- audit_stringUIKit.10832
+- audit_stringUIKit.21046
+- block_copy_helper.15
+- block_copy_helper.33
+- block_descriptor.17
+- block_descriptor.35
+- block_destroy_helper.16
+- block_destroy_helper.34
+- classCLPlacemark.49838
+- getAVAudioSessionCategoryPlayback.41025
+- getAVAudioSessionCategoryPlaybackSymbolLoc.ptr.41041
+- getAVAudioSessionClass.41000
+- getAVAudioSessionClass.46129
+- getAVAudioSessionClass.softClass.37179
+- getAVAudioSessionClass.softClass.41001
+- getAVAudioSessionClass.softClass.46133
+- getAVAudioSessionModeDefaultSymbolLoc.ptr.41026
+- getAVLinearPCMBitDepthKeySymbolLoc.ptr.46161
+- getAVLinearPCMIsFloatKeySymbolLoc.ptr.46166
+- getAVMediaTypeVideoSymbolLoc.ptr.26205
+- getAVMediaTypeVideoSymbolLoc.ptr.50634
+- getCLGeocoderClass.softClass.39947
+- getCLLocationClass.24944
+- getCLLocationClass.26836
+- getCLLocationClass.33172
+- getCLLocationClass.softClass.11443
+- getCLLocationClass.softClass.19840
+- getCLLocationClass.softClass.24945
+- getCLLocationClass.softClass.26837
+- getCLLocationClass.softClass.33173
+- getCLLocationClass.softClass.36635
+- getCLLocationClass.softClass.52158
+- getCLPlacemarkClass.44455
+- getCLPlacemarkClass.49796
+- getCLPlacemarkClass.softClass.36677
+- getCLPlacemarkClass.softClass.39945
+- getMKErrorDomainSymbolLoc.ptr.40031
+- getMKMapItemClass.39941
+- getMKMapItemClass.softClass.29581
+- getMKMapItemClass.softClass.33152
+- getMKMapItemClass.softClass.40004
+- getMKMapItemClass.softClass.51162
+- getMPAVEndpointRouteClass.softClass.37591
+- getMPAVOutputDeviceRouteClass.softClass.20749
+- getMPAVOutputDeviceRouteClass.softClass.53336
+- getMPAVRoutingControllerClass.softClass.37681
+- getMPAVRoutingControllerErrorDomainSymbolLoc.ptr.53313
+- getMPMediaItemClass.softClass.19384
+- getMPMediaItemClass.softClass.19457
+- getMPMediaItemCollectionClass.softClass.12209
+- getMPMediaItemCollectionClass.softClass.42129
+- getMPMediaLibraryClass.softClass.14128
+- getMPMediaLibraryClass.softClass.19359
+- getMPMediaLibraryClass.softClass.27981
+- getMPMediaLibraryClass.softClass.39873
+- getMPMediaPlaylistPropertyPersistentIDSymbolLoc.ptr.19394
+- getMPMediaPropertyPredicateClass.softClass.12198
+- getMPMediaPropertyPredicateClass.softClass.19391
+- getMPMediaQueryClass.softClass.12158
+- getMPMediaQueryClass.softClass.14101
+- getMPMediaQueryClass.softClass.19398
+- getMPMusicPlayerControllerClass.19150
+- getMPMusicPlayerControllerClass.softClass.12177
+- getMPMusicPlayerControllerClass.softClass.19153
+- getNEVPNManagerClass.softClass.53986
+- getPDFDocumentClass.46832
+- getPDFDocumentClass.52544
+- getPDFDocumentClass.softClass.46835
+- getPDFDocumentClass.softClass.52558
+- getPHAssetChangeRequestClass.softClass.50387
+- getPHAssetClass.50372
+- getPHAssetClass.softClass.25378
+- getPHAssetClass.softClass.26669
+- getPHAssetClass.softClass.38822
+- getPHAssetClass.softClass.42084
+- getPHAssetClass.softClass.50409
+- getPHAssetCollectionChangeRequestClass.softClass.46005
+- getPHAssetCollectionChangeRequestClass.softClass.50383
+- getPHAssetCollectionClass.50526
+- getPHAssetCollectionClass.softClass.30315
+- getPHAssetCollectionClass.softClass.45981
+- getPHAssetCollectionClass.softClass.50530
+- getPHPhotoLibraryClass.softClass.41455
+- getPHPhotoLibraryClass.softClass.50524
+- getREMSaveRequestClass.softClass.29659
+- getRTRoutineManagerClass.softClass.11405
+- get_LTTranslatorClass.softClass.52645
+- getkCLErrorDomainSymbolLoc.ptr.39977
+- initCLPlacemark.49834
+- initialize.onceToken.38696
+- initialize.onceToken.39012
+- objectdestroy.28Tm
+- objectdestroy.3Tm
+- sharedInstance.instance.34550
+- sharedInstance.predicate.34549
+- structFields.structFields.12285
+- structFields.structFields.1280.12851
+- structFields.structFields.23589
+- structFields.structFields.27.34725
+- structFields.structFields.34692
+- structFields.structFields.52.34750
+- structFields.structFields.6498
+- structFields.structFields.77.34774
+- structFields.structFields.790.12713
+
+```

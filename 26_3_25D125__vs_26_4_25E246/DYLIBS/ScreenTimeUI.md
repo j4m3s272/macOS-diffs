@@ -1,0 +1,114 @@
+## ScreenTimeUI
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/ScreenTimeUI.framework/Versions/A/ScreenTimeUI`
+
+```diff
+
+-605.3.1.0.0
+-  __TEXT.__text: 0x27034
+-  __TEXT.__auth_stubs: 0x11d0
++605.4.18.1.0
++  __TEXT.__text: 0x273a4
++  __TEXT.__auth_stubs: 0x1130
+   __TEXT.__objc_methlist: 0x1ac0
+   __TEXT.__const: 0x994
+-  __TEXT.__cstring: 0x148c
+-  __TEXT.__gcc_except_tab: 0x460
++  __TEXT.__cstring: 0x10b6
++  __TEXT.__gcc_except_tab: 0x480
+   __TEXT.__oslogstring: 0x262d
+   __TEXT.__ustring: 0x4
+-  __TEXT.__swift5_typeref: 0x1678
++  __TEXT.__swift5_typeref: 0x1642
+   __TEXT.__swift5_capture: 0x90
+   __TEXT.__swift5_reflstr: 0x111
+   __TEXT.__swift5_assocty: 0x60
+
+   __TEXT.__swift5_protos: 0x4
+   __TEXT.__swift5_proto: 0x20
+   __TEXT.__swift5_types: 0x2c
+-  __TEXT.__unwind_info: 0xa50
++  __TEXT.__unwind_info: 0xa78
+   __TEXT.__eh_frame: 0x78
+-  __TEXT.__objc_classname: 0x218
+-  __TEXT.__objc_methname: 0x6557
+-  __TEXT.__objc_methtype: 0x9cf
+-  __TEXT.__objc_stubs: 0x4e20
+-  __DATA_CONST.__got: 0x5d8
++  __TEXT.__objc_classname: 0x3bc
++  __TEXT.__objc_methname: 0x66e6
++  __TEXT.__objc_methtype: 0xa14
++  __TEXT.__objc_stubs: 0x4f60
++  __DATA_CONST.__got: 0x5d0
+   __DATA_CONST.__const: 0xb20
+   __DATA_CONST.__objc_classlist: 0x88
+   __DATA_CONST.__objc_catlist: 0x28
+
+   __DATA_CONST.__objc_selrefs: 0x1938
+   __DATA_CONST.__objc_protorefs: 0x8
+   __DATA_CONST.__objc_superrefs: 0x40
+-  __AUTH_CONST.__auth_got: 0x8f8
+-  __AUTH_CONST.__auth_ptr: 0x250
++  __AUTH_CONST.__auth_got: 0x8a8
++  __AUTH_CONST.__auth_ptr: 0x248
+   __AUTH_CONST.__const: 0x568
+   __AUTH_CONST.__cfstring: 0xfe0
+   __AUTH_CONST.__objc_const: 0x2d00
+   __AUTH.__objc_data: 0x7f0
+   __AUTH.__data: 0x208
+   __DATA.__objc_ivar: 0x188
+-  __DATA.__data: 0x690
++  __DATA.__data: 0x688
+   __DATA.__objc_stublist: 0x8
+   __DATA.__bss: 0x408
+   __DATA.__common: 0x10
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: C57D54E4-907D-3485-98E9-D8F83C6CB72B
+-  Functions: 939
+-  Symbols:   2258
++  UUID: E9FEE340-DA21-37B6-AF09-84CF9EA053E5
++  Functions: 955
++  Symbols:   2282
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_10
++ _OUTLINED_FUNCTION_11
++ _OUTLINED_FUNCTION_12
++ _PROTOCOLS__TtC12ScreenTimeUIP33_7AA5360B5BA21D67B32034CD6ABDA06512MockDelegate.36
++ ___swift_destroy_boxed_opaque_existential_1Tm
++ _objc_msgSend$addToContactsButtonPressed
++ _objc_msgSend$communicationLimitsApproveInPersonButtonPressed
++ _objc_msgSend$communicationLimitsDismissButtonPressed
++ _objc_msgSend$communicationLimitsPreviewMessageButtonPressed
++ _objc_msgSend$init
++ _objc_msgSend$isLocalUserManaged
++ _objc_msgSend$secondaryLabelColor
++ _objc_msgSend$sendCommLimitsQuestionForHandles:withReply:
++ _objc_msgSend$setTextColor:
++ _objc_msgSend$systemGray6Color
++ _symbolic _____yAAy__________y_____SgGG_____y__________GG 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA25_ForegroundStyleModifier2V AA5ColorV AA14LinearGradientV
++ get_witness_table 7SwiftUI15ModifiedContentVyAA6HStackVyAA9TupleViewVyAA6SpacerV_AA6VStackVyAA012_ConditionalD0VyACyAA0G0PAAE12_glassEffect_2inQrAA6_GlassV_qd__tAA5ShapeRd__lFQOyAoAE4boldyQrSbFQOyACyAoAE11buttonStyleyQrqd__AA015PrimitiveButtonR0Rd__lFQOyAA0T0VyACyAA4TextVAA14_PaddingLayoutVGG_AA08BorderedtR0VQo_AA30_EnvironmentKeyWritingModifierVyAA11ControlSizeOGG_Qo__AA7CapsuleVQo_A8_yAA0t6BorderO0VGGA20_GSgGAKyAMyAMyACyAoAEAP_AQQrAS_qd__tAaTRd__lFQOyAoAEAUyQrSbFQOyACyAoAEAVyQrqd__AaWRd__lFQOyA3__AA0x9ProminenttR0VQo_A11_G_Qo__A15_Qo_A19_GA30_GA30_GSgGtGGA1_GAaNHPA36_AaNHPyHC_A1_AA0G8ModifierHPyHCHC.97
++ get_witness_table 7SwiftUI15ModifiedContentVyAA6VStackVyAA9TupleViewVyAA6HStackVyAGyACyACyAA0G0PAAE12_glassEffect_2inQrAA6_GlassV_qd__tAA5ShapeRd__lFQOyACyACyAA6ButtonVyACyACyAA5ImageVAA24_ForegroundStyleModifierVyAA5ColorVGGAA022_EnvironmentKeyWritingR0VyAA4FontVSgGGGAA16_FlexFrameLayoutVGA0_yAA11ControlSizeOGG_AA7CapsuleVQo_A0_yAA0n6BorderM0VGGAA08_PaddingZ0VG_AA6SpacerVtGGSg_A25_010ScreenTimeB008BlockingG6HeaderVA25_A29_08BlockinggN7SectionVtGGAA017_AppearanceActionR0VGAaJHPA35_AaJHPyHC_A37_AA0gR0HPyHCHC.42
++ get_witness_table 7SwiftUI15ModifiedContentVyAA6VStackVyAA9TupleViewVyACyACyACyACyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGAA25_ForegroundStyleModifier2VyAA5ColorVAA14LinearGradientVGGAKyAA19SymbolRenderingModeVSgGGAA14_PaddingLayoutVG_ACyAA4TextVAKyAA0Y9AlignmentOGGACyA10_A3_GAA7ForEachVys18EnumeratedSequenceVySaySSGGSiA10_GSgtGGA3_GAA0G0HPA21_AAA23_HPyHC_A3_AA0gL0HPyHCHC.98
+- _PROTOCOLS__TtC12ScreenTimeUIP33_7AA5360B5BA21D67B32034CD6ABDA06512MockDelegate.41
+- ___swift_destroy_boxed_opaque_existential_0Tm
+- _malloc
+- _objc_claimAutoreleasedReturnValue
+- _objc_retainAutoreleaseReturnValue
+- _objc_retain_x1
+- _objc_retain_x10
+- _objc_retain_x3
+- _objc_retain_x6
+- _objc_retain_x9
+- _swift_initStackObject
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI4EdgeO3SetV
+- _symbolic _____y_____yAAy_____yAAyAAy__________y_____GG_____y_____SgGGG_____GAHy_____GG______Qo_ 7SwiftUI4ViewPAAE12_glassEffect_2inQrAA6_GlassV_qd__tAA5ShapeRd__lFQO AA15ModifiedContentV AA6ButtonV AA5ImageV AA24_ForegroundStyleModifierV AA5ColorV AA022_EnvironmentKeyWritingO0V AA4FontV AA16_FlexFrameLayoutV AA11ControlSizeO AA7CapsuleV
+- get_witness_table 7SwiftUI15ModifiedContentVyAA6HStackVyAA9TupleViewVyAA6SpacerV_AA6VStackVyAA012_ConditionalD0VyACyAA0G0PAAE12_glassEffect_2inQrAA6_GlassV_qd__tAA5ShapeRd__lFQOyAoAE4boldyQrSbFQOyACyAoAE11buttonStyleyQrqd__AA015PrimitiveButtonR0Rd__lFQOyAA0T0VyACyAA4TextVAA14_PaddingLayoutVGG_AA08BorderedtR0VQo_AA30_EnvironmentKeyWritingModifierVyAA11ControlSizeOGG_Qo__AA7CapsuleVQo_A8_yAA0t6BorderO0VGGA20_GSgGAKyAMyAMyACyAoAEAP_AQQrAS_qd__tAaTRd__lFQOyAoAEAUyQrSbFQOyACyAoAEAVyQrqd__AaWRd__lFQOyA3__AA0x9ProminenttR0VQo_A11_G_Qo__A15_Qo_A19_GA30_GA30_GSgGtGGA1_GAaNHPA36_AaNHPyHC_A1_AA0G8ModifierHPyHCHC.101
+- get_witness_table 7SwiftUI15ModifiedContentVyAA6VStackVyAA9TupleViewVyAA6HStackVyAGyACyACyAA0G0PAAE12_glassEffect_2inQrAA6_GlassV_qd__tAA5ShapeRd__lFQOyACyACyAA6ButtonVyACyACyAA5ImageVAA24_ForegroundStyleModifierVyAA5ColorVGGAA022_EnvironmentKeyWritingR0VyAA4FontVSgGGGAA16_FlexFrameLayoutVGA0_yAA11ControlSizeOGG_AA7CapsuleVQo_A0_yAA0n6BorderM0VGGAA08_PaddingZ0VG_AA6SpacerVtGGSg_A25_010ScreenTimeB008BlockingG6HeaderVA25_A29_08BlockinggN7SectionVtGGAA017_AppearanceActionR0VGAaJHPA35_AaJHPyHC_A37_AA0gR0HPyHCHC.47
+- get_witness_table 7SwiftUI15ModifiedContentVyAA6VStackVyAA9TupleViewVyACyACyACyACyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGAA25_ForegroundStyleModifier2VyAA5ColorVAA14LinearGradientVGGAKyAA19SymbolRenderingModeVSgGGAA14_PaddingLayoutVG_ACyAA4TextVAKyAA0Y9AlignmentOGGACyA10_A3_GAA7ForEachVys18EnumeratedSequenceVySaySSGGSiA10_GSgtGGA3_GAA0G0HPA21_AAA23_HPyHC_A3_AA0gL0HPyHCHC.102
+
+```

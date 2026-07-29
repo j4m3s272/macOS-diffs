@@ -1,0 +1,266 @@
+## linkd
+
+> `/usr/libexec/linkd`
+
+```diff
+
+-300.3.3.1.0
+-  __TEXT.__text: 0x13b4c8
+-  __TEXT.__auth_stubs: 0x2ad0
+-  __TEXT.__objc_stubs: 0xa0
+-  __TEXT.__objc_methlist: 0x1104
++300.4.48.1.0
++  __TEXT.__text: 0x15bfec
++  __TEXT.__auth_stubs: 0x3030
++  __TEXT.__objc_stubs: 0x2a40
++  __TEXT.__objc_methlist: 0x141c
+   __TEXT.__swift5_entry: 0x8
+-  __TEXT.__const: 0x7b48
+-  __TEXT.__cstring: 0x5731
+-  __TEXT.__constg_swiftt: 0x2594
+-  __TEXT.__swift5_typeref: 0x3ce4
+-  __TEXT.__swift5_builtin: 0x1cc
+-  __TEXT.__swift5_reflstr: 0x1d11
+-  __TEXT.__swift5_fieldmd: 0x1fd8
+-  __TEXT.__swift5_assocty: 0x610
+-  __TEXT.__objc_methname: 0x38fc
+-  __TEXT.__swift5_capture: 0x148c
+-  __TEXT.__swift5_proto: 0x484
+-  __TEXT.__swift5_types: 0x264
+-  __TEXT.__objc_classname: 0x20c
+-  __TEXT.__objc_methtype: 0x12ae
+-  __TEXT.__oslogstring: 0x382f
+-  __TEXT.__swift_as_entry: 0x474
+-  __TEXT.__swift_as_ret: 0x440
+-  __TEXT.__swift5_protos: 0x8c
++  __TEXT.__const: 0x88b8
++  __TEXT.__constg_swiftt: 0x2a14
++  __TEXT.__swift5_typeref: 0x3fea
++  __TEXT.__swift5_builtin: 0x208
++  __TEXT.__swift5_reflstr: 0x1dd1
++  __TEXT.__swift5_fieldmd: 0x20d4
++  __TEXT.__swift5_assocty: 0x670
++  __TEXT.__cstring: 0x3cbf
++  __TEXT.__swift5_capture: 0x1a54
++  __TEXT.__swift5_proto: 0x4a0
++  __TEXT.__swift5_types: 0x284
++  __TEXT.__objc_classname: 0x95b
++  __TEXT.__objc_methname: 0x493d
++  __TEXT.__objc_methtype: 0x1a9b
++  __TEXT.__oslogstring: 0x3baf
++  __TEXT.__swift5_protos: 0xa0
++  __TEXT.__swift_as_entry: 0x8dc
++  __TEXT.__swift_as_ret: 0x8c0
+   __TEXT.__swift5_mpenum: 0x20
+   __TEXT.__info_plist: 0x53e
+-  __TEXT.__unwind_info: 0x5840
+-  __TEXT.__eh_frame: 0xecb0
+-  __DATA_CONST.__auth_got: 0x1570
+-  __DATA_CONST.__got: 0xb78
+-  __DATA_CONST.__auth_ptr: 0xde8
+-  __DATA_CONST.__const: 0x6cb8
+-  __DATA_CONST.__cfstring: 0x20
+-  __DATA_CONST.__objc_classlist: 0xf8
+-  __DATA_CONST.__objc_protolist: 0x150
++  __TEXT.__unwind_info: 0x70e8
++  __TEXT.__eh_frame: 0x13144
++  __DATA_CONST.__auth_got: 0x1820
++  __DATA_CONST.__got: 0xc40
++  __DATA_CONST.__auth_ptr: 0xe70
++  __DATA_CONST.__const: 0x77f0
++  __DATA_CONST.__objc_classlist: 0x100
++  __DATA_CONST.__objc_protolist: 0x160
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_protorefs: 0xa8
+-  __DATA.__objc_const: 0x2848
+-  __DATA.__objc_selrefs: 0xe58
+-  __DATA.__objc_data: 0xaa8
+-  __DATA.__data: 0x52c8
+-  __DATA.__common: 0xeb8
+-  __DATA.__bss: 0x5cf0
++  __DATA_CONST.__objc_protorefs: 0xb0
++  __DATA.__objc_const: 0x2978
++  __DATA.__objc_selrefs: 0xf58
++  __DATA.__objc_data: 0xbb0
++  __DATA.__data: 0x5ac8
++  __DATA.__bss: 0x5bf0
++  __DATA.__common: 0xef8
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+
+   - /System/Library/Frameworks/RelevanceKit.framework/Versions/A/RelevanceKit
+   - /System/Library/Frameworks/Security.framework/Versions/A/Security
+   - /System/Library/PrivateFrameworks/AppIntentSchemas.framework/Versions/A/AppIntentSchemas
++  - /System/Library/PrivateFrameworks/AppIntentsIndex.framework/Versions/A/AppIntentsIndex
+   - /System/Library/PrivateFrameworks/AppSupport.framework/Versions/A/AppSupport
+   - /System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/AssistantServices
+   - /System/Library/PrivateFrameworks/BiomeLibrary.framework/Versions/A/BiomeLibrary
+
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreAudio.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+-  - /usr/lib/swift/libswiftCoreImage.dylib
+   - /usr/lib/swift/libswiftCoreLocation.dylib
+   - /usr/lib/swift/libswiftCoreMIDI.dylib
+   - /usr/lib/swift/libswiftDispatch.dylib
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: BB6E4C71-51CB-3A6B-A9E3-DB3C02E5D2BD
+-  Functions: 7298
+-  Symbols:   1361
++  UUID: 26F29C82-FF6B-34F7-85BC-D0C64230FEB6
++  Functions: 8616
++  Symbols:   1474
+   CStrings:  0
+ 
+Symbols:
++ _$s10Foundation3URLV13DirectoryHintO02isC0yA2EmFWC
++ _$s10Foundation3URLV13DirectoryHintO03notC0yA2EmFWC
++ _$s10Foundation3URLV13DirectoryHintOMa
++ _$s10Foundation3URLV9appending9component13directoryHintACx_AC09DirectoryF0OtSyRzlF
++ _$s15AppIntentsIndex08MetadataC0V011interpolateA22ShortcutsForNextBundleSSSgyKF
++ _$s15AppIntentsIndex08MetadataC0V011setRelevantB0_3forySaySo16LNRelevantIntentCG_SStKF
++ _$s15AppIntentsIndex08MetadataC0V07processD13ForNextBundles6ResultOySSAA0H15IndexingFailureVGSgyKF
++ _$s15AppIntentsIndex08MetadataC0V08relevantB019forBundleIdentifierSaySo16LNRelevantIntentCGSS_tKF
++ _$s15AppIntentsIndex08MetadataC0V08relevantB0SDySSSaySo16LNRelevantIntentCGGyKF
++ _$s15AppIntentsIndex08MetadataC0V10properties14forIdentifiersSDy10Foundation4UUIDVSo10LNPropertyCGSayAHG_tYaKF
++ _$s15AppIntentsIndex08MetadataC0V10properties14forIdentifiersSDy10Foundation4UUIDVSo10LNPropertyCGSayAHG_tYaKFTu
++ _$s15AppIntentsIndex08MetadataC0V11openActions17forTypeIdentifier06bundleI0SaySo08LNActionD0CGSS_SStKF
++ _$s15AppIntentsIndex08MetadataC0V13autoShortcuts19forBundleIdentifier06localeI0SaySo14LNAutoShortcutCGSS_SStKF
++ _$s15AppIntentsIndex08MetadataC0V13autoShortcuts19forLocaleIdentifierSDySSSaySo14LNAutoShortcutCGGSS_tYaKF
++ _$s15AppIntentsIndex08MetadataC0V13autoShortcuts19forLocaleIdentifierSDySSSaySo14LNAutoShortcutCGGSS_tYaKFTu
++ _$s15AppIntentsIndex08MetadataC0V14enumerateEnums19forBundleIdentifier9batchSize7updatesySS_SiSo33LNMetadataProviderStreamingClient_ptYaKF
++ _$s15AppIntentsIndex08MetadataC0V14enumerateEnums19forBundleIdentifier9batchSize7updatesySS_SiSo33LNMetadataProviderStreamingClient_ptYaKFTu
++ _$s15AppIntentsIndex08MetadataC0V14examplePhrases19forBundleIdentifierSaySo26LNExamplePhraseDescriptionCGSS_tKF
++ _$s15AppIntentsIndex08MetadataC0V15metadataVersion19forBundleIdentifierSo08LNBundledF0VSS_tKF
++ _$s15AppIntentsIndex08MetadataC0V16appShortcutSpans16bundleIdentifier10identifierAA0aF10SpanResultVSgSS_SStKF
++ _$s15AppIntentsIndex08MetadataC0V16appShortcutSpans3forSayAA0aF10SpanResultVGSSSg_tKF
++ _$s15AppIntentsIndex08MetadataC0V16enumerateActions19forBundleIdentifier9batchSize7updatesySS_SiSo33LNMetadataProviderStreamingClient_ptYaKF
++ _$s15AppIntentsIndex08MetadataC0V16enumerateActions19forBundleIdentifier9batchSize7updatesySS_SiSo33LNMetadataProviderStreamingClient_ptYaKFTu
++ _$s15AppIntentsIndex08MetadataC0V16enumerateQueries19forBundleIdentifier9batchSize7updatesySS_SiSo33LNMetadataProviderStreamingClient_ptYaKF
++ _$s15AppIntentsIndex08MetadataC0V16enumerateQueries19forBundleIdentifier9batchSize7updatesySS_SiSo33LNMetadataProviderStreamingClient_ptYaKFTu
++ _$s15AppIntentsIndex08MetadataC0V16unregisterBundle14withIdentifierySS_tKF
++ _$s15AppIntentsIndex08MetadataC0V17actionIdentifiers19forBundleIdentifierSaySSGSSSg_tKF
++ _$s15AppIntentsIndex08MetadataC0V17actionsConforming2to11logicalType16bundleIdentifierSDySSSDySSSo08LNActionD0CGGShySo16LNSystemProtocolCG_So019NSCompoundPredicateI0VSSSgtKF
++ _$s15AppIntentsIndex08MetadataC0V17actionsConforming2to21withParametersOfTypes16bundleIdentifierSDySSSDySSSo08LNActionD0CGGSo16LNSystemProtocolC_SDySSSo11LNValueTypeCGSSSgtKF
++ _$s15AppIntentsIndex08MetadataC0V17entityIdentifiers19forBundleIdentifierSaySSGSSSg_tKF
++ _$s15AppIntentsIndex08MetadataC0V17enumerateEntities19forBundleIdentifier9batchSize7updatesySS_SiSo33LNMetadataProviderStreamingClient_ptYaKF
++ _$s15AppIntentsIndex08MetadataC0V17enumerateEntities19forBundleIdentifier9batchSize7updatesySS_SiSo33LNMetadataProviderStreamingClient_ptYaKFTu
++ _$s15AppIntentsIndex08MetadataC0V17suggestionPhrases10forQueriesSDySo32LNAssistantSuggestionPhraseQueryCSaySo0ijK0CGGSayAGG_tKF
++ _$s15AppIntentsIndex08MetadataC0V19bundleRegistrationsSaySo018LNRegisteredBundleD0CGyKF
++ _$s15AppIntentsIndex08MetadataC0V19setIntentEnablement16bundleIdentifier06actionI010enablementySS_SSSo08LNIntentG0CtKF
++ _$s15AppIntentsIndex08MetadataC0V20getIntentEnablements16bundleIdentifierSDySSSo18LNIntentEnablementCGSS_tKF
++ _$s15AppIntentsIndex08MetadataC0V21openCollectionActions23forEntityTypeIdentifier12capabilities06bundleK0SaySo08LNActionD0CGSS_So012LNArrayValueJ12CapabilitiesVSStKF
++ _$s15AppIntentsIndex08MetadataC0V23appShortcutInterpolatorAA0afG0Vvg
++ _$s15AppIntentsIndex08MetadataC0V24diagnoseBundleIdentifieryS2SKF
++ _$s15AppIntentsIndex08MetadataC0V24queryForBundleIdentifier_0eH0So07LNQueryD0CSgSS_SStKF
++ _$s15AppIntentsIndex08MetadataC0V30replaceParameterWithIdentifier6action10identifierSo8LNActionCAH_10Foundation4UUIDVtKF
++ _$s15AppIntentsIndex08MetadataC0V31refreshAutoShortcutSubstitution16bundleIdentifier03appG13Substitutions5spans021parameterPresentationL0ySS_SaySo06LNAutogH0CGSaySo05LNAppG8SpanDataCGAKtKF
++ _$s15AppIntentsIndex08MetadataC0V32actionsAndSystemProtocolDefaults19forBundleIdentifierSDySSSo015LNBundleActionsD0CGSSSg_tKF
++ _$s15AppIntentsIndex08MetadataC0V35appShortcutsProviderMangledTypeName19forBundleIdentifierS2S_tKF
++ _$s15AppIntentsIndex08MetadataC0V4enum19forBundleIdentifier04withH0So06LNEnumD0CSgSS_SStKF
++ _$s15AppIntentsIndex08MetadataC0V4path7context_AC10Foundation3URLV_AC7ContextVySSYbcSgtKcfC
++ _$s15AppIntentsIndex08MetadataC0V5auditSaySSGyKF
++ _$s15AppIntentsIndex08MetadataC0V5enums19forBundleIdentifierSaySo06LNEnumD0CGSS_tKF
++ _$s15AppIntentsIndex08MetadataC0V5enums19forSchemaIdentifierSDySSSo06LNEnumD0CGSS_tKF
++ _$s15AppIntentsIndex08MetadataC0V5enumsSDySSSDySSSo06LNEnumD0CGGyKF
++ _$s15AppIntentsIndex08MetadataC0V5query19forBundleIdentifier6ofTypeSo07LNQueryD0CSS_SStKF
++ _$s15AppIntentsIndex08MetadataC0V5resetyyKF
++ _$s15AppIntentsIndex08MetadataC0V6action19forBundleIdentifier0eH0So08LNActionD0CSgSS_SStKF
++ _$s15AppIntentsIndex08MetadataC0V6entity19forBundleIdentifier010withEntityH0So08LNEntityD0CSgSS_SStKF
++ _$s15AppIntentsIndex08MetadataC0V7ContextV19performInitialAuditSbvs
++ _$s15AppIntentsIndex08MetadataC0V7ContextV7defaultAEyFZ
++ _$s15AppIntentsIndex08MetadataC0V7ContextVMa
++ _$s15AppIntentsIndex08MetadataC0V7actions19forBundleIdentifier09andActionH0SaySo08LNActionD0CGSS_SStKF
++ _$s15AppIntentsIndex08MetadataC0V7actions19forBundleIdentifierSaySo08LNActionD0CGSS_tKF
++ _$s15AppIntentsIndex08MetadataC0V7actions19forSchemaIdentifierSDySSSo08LNActionD0CGSS_tKF
++ _$s15AppIntentsIndex08MetadataC0V7actions29withFullyQualifiedIdentifiersSDySSSDySSSo08LNActionD0CGGSaySo07LNFullyH16ActionIdentifierCG_tKF
++ _$s15AppIntentsIndex08MetadataC0V7actionsSDySSSDySSSo08LNActionD0CGGyKF
++ _$s15AppIntentsIndex08MetadataC0V7bundlesSaySSGyKF
++ _$s15AppIntentsIndex08MetadataC0V7queries19forBundleIdentifier6ofTypeSaySo07LNQueryD0CGSS_SSSgtKF
++ _$s15AppIntentsIndex08MetadataC0V7queries19forSchemaIdentifierSDySSSo07LNQueryD0CGSS_tKF
++ _$s15AppIntentsIndex08MetadataC0V7queries4with14inputValueType06resulthI0SDySSSDySSSo07LNQueryD0CGGSo0K12CapabilitiesV_So07LNValueI0CSgAPtKF
++ _$s15AppIntentsIndex08MetadataC0V7queriesSDySSSDySSSo07LNQueryD0CGGyKF
++ _$s15AppIntentsIndex08MetadataC0V8entities19forBundleIdentifierSaySo08LNEntityD0CGSS_tKF
++ _$s15AppIntentsIndex08MetadataC0V8entities19forSchemaIdentifierSDySSSo08LNEntityD0CGSS_tKF
++ _$s15AppIntentsIndex08MetadataC0V8entitiesSDySSSDySSSo08LNEntityD0CGGyKF
++ _$s15AppIntentsIndex08MetadataC0VMa
++ _$s15AppIntentsIndex08MetadataC0VMn
++ _$s15AppIntentsIndex0A18ShortcutSpanResultV13propertyTitleSo31LNStaticDeferredLocalizedStringCvg
++ _$s15AppIntentsIndex0A18ShortcutSpanResultV14spanIdentifierSSvg
++ _$s15AppIntentsIndex0A18ShortcutSpanResultV17providerClassNameSSvg
++ _$s15AppIntentsIndex0A18ShortcutSpanResultV23parameterTypeIdentifierSSvg
++ _$s15AppIntentsIndex0A18ShortcutSpanResultV5valueSo7LNValueCvg
++ _$s15AppIntentsIndex0A18ShortcutSpanResultV7SynonymV7synonymSo31LNStaticDeferredLocalizedStringCvg
++ _$s15AppIntentsIndex0A18ShortcutSpanResultV7SynonymVMn
++ _$s15AppIntentsIndex0A18ShortcutSpanResultV8synonymsSayAC7SynonymVGvg
++ _$s15AppIntentsIndex0A18ShortcutSpanResultVMa
++ _$s15AppIntentsIndex0A18ShortcutSpanResultVMn
++ _$s15AppIntentsIndex0A20ShortcutInterpolatorV12appShortcuts16bundleIdentifier06localeI0SaySo06LNAutoD0CGSS_SStKF
++ _$s15AppIntentsIndex0A20ShortcutInterpolatorVMn
++ _$s15AppIntentsIndex21BundleIndexingFailureV16bundleIdentifierSSvg
++ _$s15AppIntentsIndex21BundleIndexingFailureV5errors5Error_pvg
++ _$s15AppIntentsIndex21BundleIndexingFailureVMa
++ _$s15AppIntentsIndex21BundleIndexingFailureVMn
++ _$s16AppIntentSchemas13SchemaLibraryC03getD2ID4from6domainS2S_SStKF
++ _$s16AppIntentSchemas13SchemaLibraryCACycfC
++ _$s16AppIntentSchemas13SchemaLibraryCMa
++ _$sSS6append10contentsOfyx_tSTRzSJ7ElementRtzlF
++ _$sSSSTsWP
++ _$sSb10FoundationE19_bridgeToObjectiveCSo8NSNumberCyF
++ _$sScP11descriptionSSvg
++ _$sScP7utilityScPvgZ
++ _$sScP8rawValueScPs5UInt8V_tcfC
++ _$sScTss5NeverORszABRs_rlE15currentPriorityScPvgZ
++ _$sSo23LNEntitlementsValidatorC12LinkServicesE14hasEntitlement_10auditToken7equalToSbSS_So0G8_token_taxtSQRzlFZfA1_
++ _$sSo23LNSystemEntityValueTypeC12LinkMetadataE09supportedc7TypesByB10IdentifierSDySSABGvgZ
++ _$ss15ContiguousArrayV28_allocateBufferUninitialized15minimumCapacitys01_abD0VyxGSi_tFZ
++ _$ss32_diagnoseUnexpectedEnumCaseValue4type03rawE0s5NeverOxm_q_tr0_lF
++ _LNDaemonAutoShortcutMachServiceName
++ _OBJC_CLASS_$_BMAppIntentInvocationProperty
++ _OBJC_CLASS_$_CCAppIntentsSuggestedEntityContent
++ _OBJC_CLASS_$_CCAppIntentsSuggestedEntityDisplayRepresentation
++ _OBJC_CLASS_$_CCAppIntentsSuggestedEntityMetaContent
++ _OBJC_CLASS_$_CCAppIntentsSuggestedEntityProperty
++ _OBJC_CLASS_$_CCAppIntentsSuggestedEntityStaticDeferredLocalizedString
++ _OBJC_CLASS_$_CCAppIntentsSuggestedEntitySystemProtocolPropertiesByIdentifier
++ _OBJC_CLASS_$_CCAppIntentsSuggestedEntityValue
++ _OBJC_CLASS_$_CCAppIntentsSuggestedEntityValueType
++ _OBJC_CLASS_$_CCAppIntentsSuggestedEntityValueTypeArray
++ _OBJC_CLASS_$_CCAppIntentsSuggestedEntityValueTypeEntity
++ _OBJC_CLASS_$_CCAppIntentsSuggestedEntityValueTypeLinkEnumeration
++ _OBJC_CLASS_$_CCMutableAppIntentsSuggestedEntityValueTypeArrayCapabilitiesRepeatedEnum
++ _OBJC_CLASS_$_LNDaemonApplicationIdentifierRequest
++ _OBJC_CLASS_$_LNDaemonApplicationIntentValueQueryRequest
++ _OBJC_CLASS_$_LNEntityIdentifierValueType
++ _OBJC_CLASS_$_LNFeatureFlagUtilities
++ _OBJC_CLASS_$_LNIntentsValueType
++ _OBJC_CLASS_$_LNMeasurementValueType
++ _OBJC_CLASS_$_LNQueryParametersValueType
++ _OBJC_CLASS_$_LNSearchCriteriaValueType
++ _OBJC_CLASS_$_LNSystemEntityValueType
++ _swift_getOpaqueTypeConformance2
++ _swift_task_addPriorityEscalationHandler
++ _swift_task_removePriorityEscalationHandler
++ _swift_willThrowTypedImpl
+- _$s10Foundation4DateV17timeIntervalSinceySdACF
+- _$s10ObjectiveC8SelectorV11descriptionSSvg
+- _$s12LinkMetadata33AssistantSuggestionPhraseProviderC10getPhrases7actions32assistantDomainsAndActionsToLoad16bundleIdentifier20phraseResourceBundleSaySo011LNAssistantdE0CGSaySo08LNActionB0CG_SDySSANGSSSo8NSBundleCSgtFZ
+- _$s12LinkMetadata33AssistantSuggestionPhraseProviderC25getAppIntentSchemasBundleSo8NSBundleCSgyFZ
+- _$s12LinkMetadata33AssistantSuggestionPhraseProviderCMa
+- _$s16AppIntentSchemas0aB7DomainsC11getSchemaID4from6domainSSSgSS_SStFTj
+- _$s16AppIntentSchemas0aB7DomainsC4loadACyKFZ
+- _$s16AppIntentSchemas0aB7DomainsCMa
+- _$sSo27BMAppIntentInvocationActionC12LinkServicesE17convertToLNActionySo0I0CSgSo11LNValueTypeCSgF
+- _$ss5Int64VSLsWP
+- _OBJC_CLASS_$_SwiftNativeNSObject
+- _OBJC_METACLASS_$_SwiftNativeNSObject
+- ___CFConstantStringClassReference
+- __os_feature_enabled_impl
+- __swift_FORCE_LOAD_$_swiftCoreImage
+- _objc_retainAutorelease
+
+```

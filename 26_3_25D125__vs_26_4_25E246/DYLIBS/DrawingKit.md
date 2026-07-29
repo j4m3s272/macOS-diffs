@@ -1,0 +1,83 @@
+## DrawingKit
+
+> `/System/Library/PrivateFrameworks/DrawingKit.framework/Versions/A/DrawingKit`
+
+```diff
+
+-560.0.0.0.0
+-  __TEXT.__text: 0x11ad0
+-  __TEXT.__auth_stubs: 0xa20
++560.4.2.0.0
++  __TEXT.__text: 0x11e70
++  __TEXT.__auth_stubs: 0xa10
+   __TEXT.__objc_methlist: 0x1714
+-  __TEXT.__const: 0x230
+-  __TEXT.__cstring: 0x7f2
+-  __TEXT.__gcc_except_tab: 0xd64
+-  __TEXT.__unwind_info: 0x6d8
++  __TEXT.__const: 0x1f0
++  __TEXT.__cstring: 0x826
++  __TEXT.__gcc_except_tab: 0xd60
++  __TEXT.__unwind_info: 0x770
+   __TEXT.__objc_classname: 0x15e
+   __TEXT.__objc_methname: 0x3951
+   __TEXT.__objc_methtype: 0xe75
+
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0xf48
+   __DATA_CONST.__objc_superrefs: 0x50
+-  __AUTH_CONST.__auth_got: 0x520
++  __AUTH_CONST.__auth_got: 0x518
+   __AUTH_CONST.__const: 0x180
+   __AUTH_CONST.__cfstring: 0x7c0
+   __AUTH_CONST.__objc_const: 0x23b8
+
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libcompression.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: D1929F38-E07A-38F2-A0CD-5E0465325800
+-  Functions: 477
++  UUID: 49A80A48-DDFC-3CAD-A021-394ED385693A
++  Functions: 478
+   Symbols:   1396
+   CStrings:  0
+ 
+Symbols:
++ +[DKGLUtilities compileShader:ofType:].cold.1
++ __ZNSt12length_errorC1B9nqe210106EPKc
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorI11VertexGroupEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorI4PageEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorI6VertexEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorIDv2_fEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorINS_4pairIDv2_fS3_EEEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS8_m
++ __ZNSt3__120__throw_length_errorB9nqe210106EPKc
++ __ZNSt3__16vectorI11VertexGroupNS_9allocatorIS1_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorI11VertexGroupNS_9allocatorIS1_EEE9push_backB9nqe210106ERKS1_
++ __ZNSt3__16vectorI4PageNS_9allocatorIS1_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorI6VertexNS_9allocatorIS1_EEE11__vallocateB9nqe210106Em
++ __ZNSt3__16vectorI6VertexNS_9allocatorIS1_EEE16__init_with_sizeB9nqe210106INS_11__wrap_iterIPS1_EES8_EEvT_T0_m
++ __ZNSt3__16vectorI6VertexNS_9allocatorIS1_EEE16__init_with_sizeB9nqe210106IPS1_S6_EEvT_T0_m
++ __ZNSt3__16vectorI6VertexNS_9allocatorIS1_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorIDv2_fNS_9allocatorIS1_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorINS_4pairIDv2_fS2_EENS_9allocatorIS3_EEE20__throw_length_errorB9nqe210106Ev
++ __ZSt28__throw_bad_array_new_lengthB9nqe210106v
+- __ZNSt12length_errorC1B8ne200100EPKc
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorI11VertexGroupEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorI4PageEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorI6VertexEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorIDv2_fEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorINS_4pairIDv2_fS3_EEEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS8_m
+- __ZNSt3__120__throw_length_errorB8ne200100EPKc
+- __ZNSt3__16vectorI11VertexGroupNS_9allocatorIS1_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorI11VertexGroupNS_9allocatorIS1_EEE9push_backB8ne200100ERKS1_
+- __ZNSt3__16vectorI4PageNS_9allocatorIS1_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorI6VertexNS_9allocatorIS1_EEE11__vallocateB8ne200100Em
+- __ZNSt3__16vectorI6VertexNS_9allocatorIS1_EEE16__init_with_sizeB8ne200100INS_11__wrap_iterIPS1_EES8_EEvT_T0_m
+- __ZNSt3__16vectorI6VertexNS_9allocatorIS1_EEE16__init_with_sizeB8ne200100IPS1_S6_EEvT_T0_m
+- __ZNSt3__16vectorI6VertexNS_9allocatorIS1_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorIDv2_fNS_9allocatorIS1_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorINS_4pairIDv2_fS2_EENS_9allocatorIS3_EEE20__throw_length_errorB8ne200100Ev
+- __ZSt28__throw_bad_array_new_lengthB8ne200100v
+- _objc_retainAutoreleaseReturnValue
+
+```

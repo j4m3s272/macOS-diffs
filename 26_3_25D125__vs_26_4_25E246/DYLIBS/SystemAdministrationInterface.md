@@ -1,0 +1,110 @@
+## SystemAdministrationInterface
+
+> `/System/Library/PrivateFrameworks/SystemAdministrationInterface.framework/Versions/A/SystemAdministrationInterface`
+
+```diff
+
+ 216.0.0.0.0
+-  __TEXT.__text: 0x57514
++  __TEXT.__text: 0x55f5c
+   __TEXT.__auth_stubs: 0x16f0
+   __TEXT.__objc_methlist: 0xb4c
+-  __TEXT.__const: 0x3702
+-  __TEXT.__cstring: 0x36e1
++  __TEXT.__const: 0x3762
++  __TEXT.__cstring: 0x2eb1
+   __TEXT.__gcc_except_tab: 0x12c
+   __TEXT.__ustring: 0x2a
+-  __TEXT.__swift5_typeref: 0x3bcb
++  __TEXT.__swift5_typeref: 0x3bb1
+   __TEXT.__swift5_capture: 0x65c
+   __TEXT.__swift5_reflstr: 0xbb6
+   __TEXT.__swift5_assocty: 0x300
+-  __TEXT.__constg_swiftt: 0xd88
++  __TEXT.__constg_swiftt: 0xd94
+   __TEXT.__swift5_fieldmd: 0x918
+   __TEXT.__swift5_builtin: 0x3c
+   __TEXT.__oslogstring: 0x7b4
+-  __TEXT.__swift5_proto: 0xc4
++  __TEXT.__swift5_proto: 0xd4
+   __TEXT.__swift5_types: 0x98
+   __TEXT.__swift_as_entry: 0x80
+   __TEXT.__swift_as_ret: 0x40
+-  __TEXT.__unwind_info: 0x1520
++  __TEXT.__unwind_info: 0x1500
+   __TEXT.__eh_frame: 0x1d98
+-  __TEXT.__objc_classname: 0xa4
+-  __TEXT.__objc_methname: 0x36d1
+-  __TEXT.__objc_methtype: 0x828
+-  __TEXT.__objc_stubs: 0x2520
+-  __DATA_CONST.__got: 0x578
++  __TEXT.__objc_classname: 0x2da
++  __TEXT.__objc_methname: 0x3d4b
++  __TEXT.__objc_methtype: 0x889
++  __TEXT.__objc_stubs: 0x2700
++  __DATA_CONST.__got: 0x580
+   __DATA_CONST.__const: 0xf0
+   __DATA_CONST.__objc_classlist: 0x68
+   __DATA_CONST.__objc_protolist: 0x10
+
+   __AUTH.__objc_data: 0x320
+   __AUTH.__data: 0xa20
+   __DATA.__objc_ivar: 0x124
+-  __DATA.__data: 0xcc0
+-  __DATA.__bss: 0x2188
++  __DATA.__data: 0xcb8
++  __DATA.__bss: 0x2158
+   __DATA.__common: 0x50
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 16A19DF7-D4C4-33F6-B2B9-1B7FDC1BC3C8
+-  Functions: 1840
+-  Symbols:   1456
++  UUID: C6745E14-16F8-3265-97CC-6989C32BA653
++  Functions: 1832
++  Symbols:   1472
+   CStrings:  0
+ 
+Symbols:
++ __swift_dead_method_stub
++ _associated conformance So11CFBundleRefa14CoreFoundation9_CFObjectSCSH
++ _associated conformance So11CFBundleRefaSHSCSQ
++ _objc_msgSend$accountPoliciesAndReturnError:
++ _objc_msgSend$bundleWithIdentifier:
++ _objc_msgSend$evaluatePolicy:options:reply:
++ _objc_msgSend$findUserByName:searchParent:
++ _objc_msgSend$infoDictionary
++ _objc_msgSend$init
++ _objc_msgSend$initWithSession:type:error:
++ _objc_msgSend$mainBundle
++ _objc_msgSend$mainRunLoop
++ _objc_msgSend$openApplicationAtURL:configuration:completionHandler:
++ _objc_msgSend$passwordChangeAllowed:error:
++ _objc_msgSend$passwordContentCheck:forRecordName:error:
++ _objc_msgSend$performInModes:block:
++ _objc_msgSend$preferredLocalizations
++ _objc_msgSend$valuesForAttribute:error:
++ _symbolic SS3key_yp5valuet
++ _symbolic _____y_____y_____G______y_____y__________y_____SgGG_Qo_Qo_ 7SwiftUI4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQO AA01_C16Modifier_ContentV 29SystemAdministrationInterface014AutoLoginSheetK0V AcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA08ModifiedL0V AN0pqrL033_1B9B6B7A38C291CECDB67FF3458E768FLLV AA022_EnvironmentKeyWritingK0V AN0pQ10ControllerC
++ _symbolic _____y_____y__________y_____SgGG_Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA15ModifiedContentV 29SystemAdministrationInterface014AutoLoginSheetJ033_1B9B6B7A38C291CECDB67FF3458E768FLLV AA30_EnvironmentKeyWritingModifierV AL0nO10ControllerC
++ _symbolic _____y_____y_____y_____G______y_____y__________y_____SgGG_Qo_Qo_ADG 7SwiftUI19_ConditionalContentV AA4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaDRd__lFQO AA01_e9Modifier_D0V 29SystemAdministrationInterface014AutoLoginSheetM0V AeAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA08ModifiedD0V AP0qrsD033_1B9B6B7A38C291CECDB67FF3458E768FLLV AA022_EnvironmentKeyWritingM0V AP0qR10ControllerC
++ _symbolic _____y_____y_____y_____G______y_____y__________y_____SgGG_Qo_Qo_AD_G 7SwiftUI19_ConditionalContentV7StorageO AA4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaFRd__lFQO AA01_f9Modifier_D0V 29SystemAdministrationInterface014AutoLoginSheetN0V AgAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA08ModifiedD0V AR0rstD033_1B9B6B7A38C291CECDB67FF3458E768FLLV AA022_EnvironmentKeyWritingN0V AR0rS10ControllerC
++ get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOQr.3
++ get_underlying_witness 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOqd__AaBHC.4
++ get_witness_table 7SwiftUI19_ConditionalContentVyAA4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaDRd__lFQOyAA01_e9Modifier_D0Vy29SystemAdministrationInterface014AutoLoginSheetM0VG_AeAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA08ModifiedD0VyAP0qrsD033_1B9B6B7A38C291CECDB67FF3458E768FLLVAA022_EnvironmentKeyWritingM0VyAP0qR10ControllerCSgGG_Qo_Qo_ASGAaDHPqd0__AaDHD3_A11_HO_AsaDHPyHCHC.7
+- _objc_retainAutoreleaseReturnValue
+- _symbolic _____yAAy__________y_____SgGG_____G 7SwiftUI15ModifiedContentV 29SystemAdministrationInterface014AutoLoginSheetD033_1B9B6B7A38C291CECDB67FF3458E768FLLV AA30_EnvironmentKeyWritingModifierV AD0hI10ControllerC AA05_TaskV0V
+- _symbolic _____y_____y_____G_Qo_ 7SwiftUI4ViewPAAE18inputSourceLocalesyQrSaySSGFQO AA11SecureFieldV AA4TextV
+- _symbolic _____y_____y_____G______y_____y__________y_____SgGG_Qo_Qo_ 7SwiftUI4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQO AA01_C16Modifier_ContentV 29SystemAdministrationInterface014AutoLoginSheetK0V AcAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQO AA08ModifiedL0V AN0pqrL033_1B9B6B7A38C291CECDB67FF3458E768FLLV AA022_EnvironmentKeyWritingK0V AN0pQ10ControllerC
+- _symbolic _____y_____y__________y_____SgGG_Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQO AA15ModifiedContentV 29SystemAdministrationInterface014AutoLoginSheetK033_1B9B6B7A38C291CECDB67FF3458E768FLLV AA30_EnvironmentKeyWritingModifierV AM0oP10ControllerC
+- _symbolic _____y_____y_____y_____G______y_____y__________y_____SgGG_Qo_Qo_ADG 7SwiftUI19_ConditionalContentV AA4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaDRd__lFQO AA01_e9Modifier_D0V 29SystemAdministrationInterface014AutoLoginSheetM0V AeAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQO AA08ModifiedD0V AP0qrsD033_1B9B6B7A38C291CECDB67FF3458E768FLLV AA022_EnvironmentKeyWritingM0V AP0qR10ControllerC
+- _symbolic _____y_____y_____y_____G______y_____y__________y_____SgGG_Qo_Qo_AD_G 7SwiftUI19_ConditionalContentV7StorageO AA4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaFRd__lFQO AA01_f9Modifier_D0V 29SystemAdministrationInterface014AutoLoginSheetN0V AgAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQO AA08ModifiedD0V AR0rstD033_1B9B6B7A38C291CECDB67FF3458E768FLLV AA022_EnvironmentKeyWritingN0V AR0rS10ControllerC
+- get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQOQr.3
+- get_underlying_witness 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQOqd__AaBHC.4
+- get_witness_table 7SwiftUI19_ConditionalContentVyAA4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaDRd__lFQOyAA01_e9Modifier_D0Vy29SystemAdministrationInterface014AutoLoginSheetM0VG_AeAE4task4name8priority4file4line6actionQrSSSg_ScPSSSiyyYaYAcntFQOyAA08ModifiedD0VyAP0qrsD033_1B9B6B7A38C291CECDB67FF3458E768FLLVAA022_EnvironmentKeyWritingM0VyAP0qR10ControllerCSgGG_Qo_Qo_ASGAaDHPqd0__AaDHD3_A12_HO_AsaDHPyHCHC.7
+
+```

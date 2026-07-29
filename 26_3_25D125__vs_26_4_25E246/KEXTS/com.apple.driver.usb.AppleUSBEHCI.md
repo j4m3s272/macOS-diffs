@@ -1,0 +1,41 @@
+## com.apple.driver.usb.AppleUSBEHCI
+
+> `com.apple.driver.usb.AppleUSBEHCI`
+
+```diff
+
+-1504.81.1.0.0
++1504.100.61.0.0
+   __TEXT.__cstring: 0x43ed
+   __TEXT.__os_log: 0x3cfc
+-  __TEXT_EXEC.__text: 0x33b60
++  __TEXT_EXEC.__text: 0x2f598
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0xc8
+   __DATA.__common: 0x3a8
+
+   __DATA_CONST.__mod_term_func: 0x68
+   __DATA_CONST.__const: 0x59a0
+   __DATA_CONST.__kalloc_type: 0xa80
+-  UUID: F0A48746-DF81-3AF8-A084-CBEF764D002B
+-  Functions: 621
+-  Symbols:   1942
++  UUID: 66115CBB-EA8F-3201-BAF8-CB60C18257ED
++  Functions: 622
++  Symbols:   1943
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_0
++ __ZN12AppleUSBEHCI15createPipeGatedEPN22AppleUSBHostController14CreatePipeArgsERP13IOUSBHostPipe
++ __ZN13IOUSBHostPipe28initWithDescriptorsAndOwnersEPKN11StandardUSB18EndpointDescriptorEPKNS0_23ConfigurationDescriptorEP22AppleUSBHostControllerP15IOUSBHostDeviceP18IOUSBHostInterfaceht
++ __ZN22AppleUSBHostController10createPipeEPKN11StandardUSB18EndpointDescriptorEPKNS0_23ConfigurationDescriptorEP15IOUSBHostDeviceP18IOUSBHostInterface
++ __ZZN12AppleUSBEHCI15createPipeGatedEPN22AppleUSBHostController14CreatePipeArgsERP13IOUSBHostPipeE11_os_log_fmt
++ __ZZN12AppleUSBEHCI15createPipeGatedEPN22AppleUSBHostController14CreatePipeArgsERP13IOUSBHostPipeE11_os_log_fmt_0
+- __ZN12AppleUSBEHCI15createPipeGatedERN13IOUSBHostPipe22StandardUSBDescriptorsEP15IOUSBHostDeviceP18IOUSBHostInterfaceRPS0_
+- __ZN13IOUSBHostPipe28initWithDescriptorsAndOwnersEPKN11StandardUSB18EndpointDescriptorEPKNS0_37SuperSpeedEndpointCompanionDescriptorEP22AppleUSBHostControllerP15IOUSBHostDeviceP18IOUSBHostInterfaceht
+- __ZN22AppleUSBHostController10createPipeERN13IOUSBHostPipe22StandardUSBDescriptorsEP15IOUSBHostDeviceP18IOUSBHostInterface
+- __ZZN12AppleUSBEHCI15createPipeGatedERN13IOUSBHostPipe22StandardUSBDescriptorsEP15IOUSBHostDeviceP18IOUSBHostInterfaceRPS0_E11_os_log_fmt
+- __ZZN12AppleUSBEHCI15createPipeGatedERN13IOUSBHostPipe22StandardUSBDescriptorsEP15IOUSBHostDeviceP18IOUSBHostInterfaceRPS0_E11_os_log_fmt_0
+
+```

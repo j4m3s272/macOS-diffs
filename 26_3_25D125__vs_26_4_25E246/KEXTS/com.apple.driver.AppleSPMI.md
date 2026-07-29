@@ -1,0 +1,68 @@
+## com.apple.driver.AppleSPMI
+
+> `com.apple.driver.AppleSPMI`
+
+```diff
+
+-113.0.2.0.0
+-  __TEXT.__cstring: 0x1c13
++113.100.6.0.0
++  __TEXT.__cstring: 0x1c29
+   __TEXT.__os_log: 0xb39
+   __TEXT.__const: 0xf8
+-  __TEXT_EXEC.__text: 0xa784
++  __TEXT_EXEC.__text: 0xa0a0
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0xc4
+   __DATA.__common: 0x38
+
+   __DATA_CONST.__const: 0x1cc8
+   __DATA_CONST.__kalloc_type: 0x2c0
+   __DATA_CONST.__kalloc_var: 0x230
+-  UUID: BA962BB8-5CBD-3A77-BB1E-A2A52E272FE3
+-  Functions: 180
+-  Symbols:   671
++  UUID: 3D695B08-E813-331F-8DE0-E8E344FDC407
++  Functions: 182
++  Symbols:   673
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_24
++ _OUTLINED_FUNCTION_25
++ __ZZN19AppleSPMIController25initializeFaultInterruptsEP9IOServiceE20kalloc_type_view_369
++ __ZZN19AppleSPMIController25initializeFaultInterruptsEP9IOServiceE20kalloc_type_view_370
++ __ZZN19AppleSPMIController4freeEvE21kalloc_type_view_1418
++ __ZZN19AppleSPMIController4freeEvE21kalloc_type_view_1439
++ __ZZN19AppleSPMIController4freeEvE21kalloc_type_view_1440
++ __ZZN19AppleSPMIController5startEP9IOServiceE20kalloc_type_view_204
++ __ZZN19AppleSPMIController9spmiPanicEPKczE21kalloc_type_view_1495
++ __ZZN21IOTypedOperatorsMixinI20AppleGen0SPMIHandlerEdlEPvmE20kalloc_type_view_871
++ __ZZN21IOTypedOperatorsMixinI20AppleGen0SPMIHandlerEnwEmE20kalloc_type_view_871
++ __ZZN21IOTypedOperatorsMixinI20AppleGen1SPMIHandlerEdlEPvmE20kalloc_type_view_871
++ __ZZN21IOTypedOperatorsMixinI20AppleGen1SPMIHandlerEnwEmE20kalloc_type_view_871
++ __ZZN21IOTypedOperatorsMixinI20AppleGen2SPMIHandlerEdlEPvmE20kalloc_type_view_871
++ __ZZN21IOTypedOperatorsMixinI20AppleGen2SPMIHandlerEnwEmE20kalloc_type_view_871
++ __ZZN21IOTypedOperatorsMixinI20AppleGen3SPMIHandlerEdlEPvmE20kalloc_type_view_871
++ __ZZN21IOTypedOperatorsMixinI20AppleGen3SPMIHandlerEnwEmE20kalloc_type_view_871
++ __ZZN21IOTypedOperatorsMixinI20AppleGen4SPMIHandlerEdlEPvmE20kalloc_type_view_871
++ __ZZN21IOTypedOperatorsMixinI20AppleGen4SPMIHandlerEnwEmE20kalloc_type_view_871
+- __ZZN19AppleSPMIController25initializeFaultInterruptsEP9IOServiceE20kalloc_type_view_357
+- __ZZN19AppleSPMIController25initializeFaultInterruptsEP9IOServiceE20kalloc_type_view_358
+- __ZZN19AppleSPMIController4freeEvE21kalloc_type_view_1402
+- __ZZN19AppleSPMIController4freeEvE21kalloc_type_view_1423
+- __ZZN19AppleSPMIController4freeEvE21kalloc_type_view_1424
+- __ZZN19AppleSPMIController5startEP9IOServiceE20kalloc_type_view_192
+- __ZZN19AppleSPMIController9spmiPanicEPKczE21kalloc_type_view_1479
+- __ZZN21IOTypedOperatorsMixinI20AppleGen0SPMIHandlerEdlEPvmE20kalloc_type_view_850
+- __ZZN21IOTypedOperatorsMixinI20AppleGen0SPMIHandlerEnwEmE20kalloc_type_view_850
+- __ZZN21IOTypedOperatorsMixinI20AppleGen1SPMIHandlerEdlEPvmE20kalloc_type_view_850
+- __ZZN21IOTypedOperatorsMixinI20AppleGen1SPMIHandlerEnwEmE20kalloc_type_view_850
+- __ZZN21IOTypedOperatorsMixinI20AppleGen2SPMIHandlerEdlEPvmE20kalloc_type_view_850
+- __ZZN21IOTypedOperatorsMixinI20AppleGen2SPMIHandlerEnwEmE20kalloc_type_view_850
+- __ZZN21IOTypedOperatorsMixinI20AppleGen3SPMIHandlerEdlEPvmE20kalloc_type_view_850
+- __ZZN21IOTypedOperatorsMixinI20AppleGen3SPMIHandlerEnwEmE20kalloc_type_view_850
+- __ZZN21IOTypedOperatorsMixinI20AppleGen4SPMIHandlerEdlEPvmE20kalloc_type_view_850
+- __ZZN21IOTypedOperatorsMixinI20AppleGen4SPMIHandlerEnwEmE20kalloc_type_view_850
+
+```

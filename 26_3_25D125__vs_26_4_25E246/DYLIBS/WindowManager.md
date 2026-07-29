@@ -1,0 +1,509 @@
+## WindowManager
+
+> `/System/Library/PrivateFrameworks/WindowManager.framework/Versions/A/WindowManager`
+
+```diff
+
+-341.2.2.0.0
+-  __TEXT.__text: 0x76510
++341.4.4.0.0
++  __TEXT.__text: 0x860bc
+   __TEXT.__auth_stubs: 0xf00
+   __TEXT.__objc_methlist: 0x1798
+-  __TEXT.__const: 0xbb68
+-  __TEXT.__cstring: 0x24a8
+-  __TEXT.__swift5_typeref: 0x2564
++  __TEXT.__const: 0xbb48
++  __TEXT.__swift5_typeref: 0x256c
++  __TEXT.__cstring: 0xe88
+   __TEXT.__constg_swiftt: 0x2810
+   __TEXT.__swift5_reflstr: 0x1d68
+   __TEXT.__swift5_fieldmd: 0x2590
+
+   __TEXT.__swift5_types: 0x30c
+   __TEXT.__oslogstring: 0x2ac9
+   __TEXT.__swift5_assocty: 0x2d0
+-  __TEXT.__unwind_info: 0x2e50
+-  __TEXT.__eh_frame: 0x29b0
+-  __TEXT.__objc_classname: 0x37
+-  __TEXT.__objc_methname: 0x2640
+-  __TEXT.__objc_methtype: 0x127
+-  __DATA_CONST.__got: 0x338
++  __TEXT.__unwind_info: 0x2dd8
++  __TEXT.__eh_frame: 0x2bf8
++  __TEXT.__objc_classname: 0x903
++  __TEXT.__objc_methname: 0x31cc
++  __TEXT.__objc_methtype: 0xd36
++  __TEXT.__objc_stubs: 0x2660
++  __DATA_CONST.__got: 0x340
+   __DATA_CONST.__const: 0x868
+   __DATA_CONST.__objc_classlist: 0x130
+   __DATA_CONST.__objc_catlist: 0x8
+
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0xa68
+   __DATA_CONST.__objc_protorefs: 0x30
+-  __AUTH_CONST.__auth_got: 0x780
++  __AUTH_CONST.__auth_got: 0x788
+   __AUTH_CONST.__auth_ptr: 0x4e0
+   __AUTH_CONST.__const: 0x53c8
+   __AUTH_CONST.__objc_const: 0x28b0
+   __AUTH.__objc_data: 0x680
+   __AUTH.__data: 0x490
+-  __DATA.__data: 0x1588
++  __DATA.__data: 0x1598
+   __DATA.__bss: 0xc600
+   __DATA.__common: 0x8
+   __DATA_DIRTY.__objc_data: 0xde8
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: CA3E1617-F59A-3558-BD13-65A407B27767
+-  Functions: 5909
+-  Symbols:   2255
++  UUID: 6BDBA44B-0C29-3B15-8135-9A5F8589D333
++  Functions: 6278
++  Symbols:   2785
+   CStrings:  0
+ 
+Symbols:
++ _MergedGlobals.1009
++ _OUTLINED_FUNCTION_131
++ _OUTLINED_FUNCTION_132
++ _OUTLINED_FUNCTION_133
++ _OUTLINED_FUNCTION_134
++ _OUTLINED_FUNCTION_135
++ _OUTLINED_FUNCTION_136
++ _OUTLINED_FUNCTION_137
++ _OUTLINED_FUNCTION_138
++ _OUTLINED_FUNCTION_139
++ _OUTLINED_FUNCTION_140
++ _OUTLINED_FUNCTION_141
++ _OUTLINED_FUNCTION_142
++ _OUTLINED_FUNCTION_143
++ _OUTLINED_FUNCTION_144
++ _OUTLINED_FUNCTION_145
++ _OUTLINED_FUNCTION_146
++ _OUTLINED_FUNCTION_147
++ _OUTLINED_FUNCTION_148
++ _OUTLINED_FUNCTION_149
++ _OUTLINED_FUNCTION_150
++ _OUTLINED_FUNCTION_151
++ _OUTLINED_FUNCTION_152
++ _OUTLINED_FUNCTION_153
++ _OUTLINED_FUNCTION_154
++ _OUTLINED_FUNCTION_155
++ _OUTLINED_FUNCTION_156
++ _OUTLINED_FUNCTION_158
++ _OUTLINED_FUNCTION_159
++ _OUTLINED_FUNCTION_160
++ _OUTLINED_FUNCTION_161
++ _OUTLINED_FUNCTION_162
++ _OUTLINED_FUNCTION_163
++ _OUTLINED_FUNCTION_164
++ _OUTLINED_FUNCTION_165
++ _OUTLINED_FUNCTION_166
++ _OUTLINED_FUNCTION_167
++ _OUTLINED_FUNCTION_168
++ _OUTLINED_FUNCTION_169
++ _OUTLINED_FUNCTION_170
++ _OUTLINED_FUNCTION_171
++ _OUTLINED_FUNCTION_172
++ _OUTLINED_FUNCTION_173
++ _OUTLINED_FUNCTION_174
++ _OUTLINED_FUNCTION_175
++ _OUTLINED_FUNCTION_176
++ _OUTLINED_FUNCTION_177
++ _OUTLINED_FUNCTION_178
++ _OUTLINED_FUNCTION_179
++ _OUTLINED_FUNCTION_180
++ _OUTLINED_FUNCTION_181
++ _OUTLINED_FUNCTION_182
++ _OUTLINED_FUNCTION_183
++ _OUTLINED_FUNCTION_184
++ _OUTLINED_FUNCTION_185
++ _OUTLINED_FUNCTION_186
++ _OUTLINED_FUNCTION_187
++ _OUTLINED_FUNCTION_188
++ _OUTLINED_FUNCTION_189
++ _OUTLINED_FUNCTION_190
++ _OUTLINED_FUNCTION_191
++ _OUTLINED_FUNCTION_192
++ _OUTLINED_FUNCTION_193
++ _OUTLINED_FUNCTION_194
++ _OUTLINED_FUNCTION_195
++ _OUTLINED_FUNCTION_196
++ _OUTLINED_FUNCTION_197
++ _OUTLINED_FUNCTION_198
++ _OUTLINED_FUNCTION_199
++ _OUTLINED_FUNCTION_200
++ _OUTLINED_FUNCTION_201
++ _OUTLINED_FUNCTION_202
++ _OUTLINED_FUNCTION_203
++ _OUTLINED_FUNCTION_204
++ _OUTLINED_FUNCTION_205
++ _OUTLINED_FUNCTION_206
++ _OUTLINED_FUNCTION_207
++ _PROTOCOLS_WindowManagerXPCDesktopPeekMonitorID.58
++ _PROTOCOLS_WindowManagerXPCDesktopState.65
++ _PROTOCOLS_WindowManagerXPCDisplayAnimations.16
++ _PROTOCOLS_WindowManagerXPCDraggableOverlaySessionID.30
++ _PROTOCOLS_WindowManagerXPCDraggableOverlayTarget.23
++ _PROTOCOLS_WindowManagerXPCExposeCoordinatorID.100
++ _PROTOCOLS_WindowManagerXPCExposeGestureAssertionDirection.128
++ _PROTOCOLS_WindowManagerXPCExposeGestureAssertionID.121
++ _PROTOCOLS_WindowManagerXPCExposeMode.107
++ _PROTOCOLS_WindowManagerXPCExposeToggleTransition.114
++ _PROTOCOLS_WindowManagerXPCHideWindowsInclusion.79
++ _PROTOCOLS_WindowManagerXPCModalRevealAssertionID.72
++ _PROTOCOLS_WindowManagerXPCRemoteTransitionType.37
++ _PROTOCOLS_WindowManagerXPCTransitionAnimations.9
++ _PROTOCOLS_WindowManagerXPCWindowPickingSessionClientInfo.51
++ _PROTOCOLS_WindowManagerXPCWindowPickingSessionConfiguration.93
++ _PROTOCOLS_WindowManagerXPCWindowPickingSessionExclusionList.86
++ _PROTOCOLS_WindowManagerXPCWindowPickingSessionWindow.44
++ _PROTOCOLS__TtC13WindowManager37WindowManagerXPCTilingPositionRequest.135
++ __MergedGlobals
++ _objc_msgSend$AbsoluteMinimumItemHeight
++ _objc_msgSend$AdjustTilingHotzonesToAvoidDockHotzones
++ _objc_msgSend$AnimationSpeed
++ _objc_msgSend$AppIconHoverScaleDistance
++ _objc_msgSend$AppIconShadowBlurRadius
++ _objc_msgSend$AppIconSize
++ _objc_msgSend$AppIconVariantSize
++ _objc_msgSend$AppWindowGroupingBehavior
++ _objc_msgSend$AutoHide
++ _objc_msgSend$AutoHideDelay
++ _objc_msgSend$AutoHideOverlapThreshold
++ _objc_msgSend$AutoHideWhenOccluded
++ _objc_msgSend$CAContextPoolLimit
++ _objc_msgSend$DisableTilingAnimations
++ _objc_msgSend$EnableAppExpose
++ _objc_msgSend$EnableAppStickyHotKey
++ _objc_msgSend$EnableAutohideHotKey
++ _objc_msgSend$EnableAutomaticNewWindowAddToWindowSet
++ _objc_msgSend$EnableInlineAppExpose
++ _objc_msgSend$EnableMissionControl
++ _objc_msgSend$EnableMissionControlHotKey
++ _objc_msgSend$EnablePromoteToSingleAppHotKey
++ _objc_msgSend$EnableShowDesktop
++ _objc_msgSend$EnableStageManagerClickToEmptyStage
++ _objc_msgSend$EnableStageManagerExposeWindowCycling
++ _objc_msgSend$EnableStageManagerHotKey
++ _objc_msgSend$EnableStandardClickToShowDesktop
++ _objc_msgSend$EnableStrip3DTransform
++ _objc_msgSend$EnableStripCornerRadius
++ _objc_msgSend$EnableStripMostlyOccludedFlag
++ _objc_msgSend$EnableStripShadows
++ _objc_msgSend$EnableStripShadowsInnerRimRadiusScaling
++ _objc_msgSend$EnableStripShadowsOuterRimRadiusScaling
++ _objc_msgSend$EnableStripShadowsRadiiScaling
++ _objc_msgSend$EnableStripSourceAtopBlending
++ _objc_msgSend$EnableSystemStickyHotKey
++ _objc_msgSend$EnableTiledWindowMargins
++ _objc_msgSend$EnableTilingByEdgeDrag
++ _objc_msgSend$EnableTilingOptionAccelerator
++ _objc_msgSend$EnableTopTilingByEdgeDrag
++ _objc_msgSend$GloballyEnabled
++ _objc_msgSend$GloballyEnabledEver
++ _objc_msgSend$HasDisplayedShowDesktopEducation
++ _objc_msgSend$HiddenStripPeekWidth
++ _objc_msgSend$HideDesktop
++ _objc_msgSend$HorizontalInsetFromStrip
++ _objc_msgSend$InlineAppExposeIconSize
++ _objc_msgSend$InlineAppExposeMaximumColumnCount
++ _objc_msgSend$InlineAppExposeMaximumItemHeight
++ _objc_msgSend$InlineAppExposeStageMinimumHorizontalDistance
++ _objc_msgSend$InlineAppExposeStripEdgeHorizontalInset
++ _objc_msgSend$InlineAppExposeStripPileHorizontalSpacing
++ _objc_msgSend$InlineAppExposeStripPileVerticalSpacing
++ _objc_msgSend$InterItemHorizontalSpacing
++ _objc_msgSend$InterItemVerticalSpacing
++ _objc_msgSend$ItemHeight
++ _objc_msgSend$ItemWidth
++ _objc_msgSend$LeftChameleonLeftBaseAlpha
++ _objc_msgSend$LeftChameleonLeftStepValue
++ _objc_msgSend$LeftChameleonRightBaseAlpha
++ _objc_msgSend$LeftChameleonRightStepValue
++ _objc_msgSend$LeftStripAppIconBottomOffset
++ _objc_msgSend$LeftStripAppIconLeftOffset
++ _objc_msgSend$LeftStripAppIconThreeIconHorizontalSpacing
++ _objc_msgSend$LeftStripAppIconTwoIconHorizontalSpacing
++ _objc_msgSend$LeftStripEdgeHorizontalInset
++ _objc_msgSend$LeftStripMaximumRowCount
++ _objc_msgSend$LeftStripMinimumRowCount
++ _objc_msgSend$LeftStripPileInterItemHorizontalSpacing
++ _objc_msgSend$LeftStripPileMaximumWindowCount
++ _objc_msgSend$LeftStripPileVerticalSpacing
++ _objc_msgSend$LeftStripReplacementOrder
++ _objc_msgSend$LeftStripStackDepthStepValue
++ _objc_msgSend$LeftStripTiltLeftBaseAlpha
++ _objc_msgSend$LeftStripTiltLeftStepValue
++ _objc_msgSend$LeftStripTiltRightBaseAlpha
++ _objc_msgSend$LeftStripTiltRightStepValue
++ _objc_msgSend$MaximumItemHeight
++ _objc_msgSend$MissionControlAppIconShadowBlurRadius
++ _objc_msgSend$MissionControlAppIconSize
++ _objc_msgSend$MissionControlHotKey
++ _objc_msgSend$OrderAllWindowsLimitFrontSpace
++ _objc_msgSend$OrderTilingUIAboveTarget
++ _objc_msgSend$PilePerspectiveDistance
++ _objc_msgSend$PilePerspectiveDistanceOverride
++ _objc_msgSend$PileRotation
++ _objc_msgSend$PileShouldIgnoreHDR
++ _objc_msgSend$PreferredMinimumItemHeight
++ _objc_msgSend$ShiftClickToAddToSet
++ _objc_msgSend$ShouldPersistLeftStripOrdering
++ _objc_msgSend$ShowTiledWindowBorder
++ _objc_msgSend$StageFrameMinimumHorizontalInset
++ _objc_msgSend$StageManagerHideWidgets
++ _objc_msgSend$StageManagerMinimizationBehavior
++ _objc_msgSend$StandardHideDesktopIcons
++ _objc_msgSend$StandardHideWidgets
++ _objc_msgSend$StripClickDownScaleDistance
++ _objc_msgSend$StripClickSessionTimeout
++ _objc_msgSend$StripCornerRadius
++ _objc_msgSend$StripHoverScaleDistance
++ _objc_msgSend$StripWindowShadowDensityMultiplier
++ _objc_msgSend$TiledWindowSpacing
++ _objc_msgSend$TilingHotzoneDelay
++ _objc_msgSend$TilingSoftHotzoneDelay
++ _objc_msgSend$TilingSoftHotzoneSize
++ _objc_msgSend$ToggleAppStickyHotKey
++ _objc_msgSend$ToggleAutohideHotKey
++ _objc_msgSend$TogglePromoteToSingleAppHotKey
++ _objc_msgSend$ToggleStageManagerHotKey
++ _objc_msgSend$ToggleSystemStickyHotKey
++ _objc_msgSend$VerticalInset
++ _objc_msgSend$_setQueue:
++ _objc_msgSend$addObject:
++ _objc_msgSend$assertionsDidCancelWithIDs:
++ _objc_msgSend$auditToken
++ _objc_msgSend$bundleIdentifier
++ _objc_msgSend$code
++ _objc_msgSend$dataWithPropertyList:format:options:error:
++ _objc_msgSend$desktopPeekMonitorStateDidChange:
++ _objc_msgSend$didCancelWindowPickingMode
++ _objc_msgSend$didEndWindowPickingModeWithSelectedWindow:
++ _objc_msgSend$domain
++ _objc_msgSend$draggableOverlaySessionTargetDidClose:
++ _objc_msgSend$encodeObject:forKey:
++ _objc_msgSend$exposeModeDidChange:
++ _objc_msgSend$failWithError:
++ _objc_msgSend$init
++ _objc_msgSend$initWithDomain:code:userInfo:
++ _objc_msgSend$initWithMachServiceName:
++ _objc_msgSend$initWithMachServiceName:options:
++ _objc_msgSend$initWithSuiteName:
++ _objc_msgSend$interfaceWithProtocol:
++ _objc_msgSend$localizedDescription
++ _objc_msgSend$mainBundle
++ _objc_msgSend$minimumDockRevealAmountDidChange:
++ _objc_msgSend$objectForKey:
++ _objc_msgSend$processIdentifier
++ _objc_msgSend$propertyListWithData:options:format:error:
++ _objc_msgSend$rectValue
++ _objc_msgSend$remoteObjectProxyWithErrorHandler:
++ _objc_msgSend$resume
++ _objc_msgSend$setAbsoluteMinimumItemHeight:
++ _objc_msgSend$setAdjustTilingHotzonesToAvoidDockHotzones:
++ _objc_msgSend$setAnimationSpeed:
++ _objc_msgSend$setAppIconHoverScaleDistance:
++ _objc_msgSend$setAppIconShadowBlurRadius:
++ _objc_msgSend$setAppIconSize:
++ _objc_msgSend$setAppIconVariantSize:
++ _objc_msgSend$setAppWindowGroupingBehavior:
++ _objc_msgSend$setAutoHide:
++ _objc_msgSend$setAutoHideDelay:
++ _objc_msgSend$setAutoHideOverlapThreshold:
++ _objc_msgSend$setAutoHideWhenOccluded:
++ _objc_msgSend$setCAContextPoolLimit:
++ _objc_msgSend$setClasses:forSelector:argumentIndex:ofReply:
++ _objc_msgSend$setDelegate:
++ _objc_msgSend$setDisableTilingAnimations:
++ _objc_msgSend$setEnableAppExpose:
++ _objc_msgSend$setEnableAppStickyHotKey:
++ _objc_msgSend$setEnableAutohideHotKey:
++ _objc_msgSend$setEnableAutomaticNewWindowAddToWindowSet:
++ _objc_msgSend$setEnableInlineAppExpose:
++ _objc_msgSend$setEnableMissionControl:
++ _objc_msgSend$setEnableMissionControlHotKey:
++ _objc_msgSend$setEnablePromoteToSingleAppHotKey:
++ _objc_msgSend$setEnableShowDesktop:
++ _objc_msgSend$setEnableStageManagerClickToEmptyStage:
++ _objc_msgSend$setEnableStageManagerExposeWindowCycling:
++ _objc_msgSend$setEnableStageManagerHotKey:
++ _objc_msgSend$setEnableStandardClickToShowDesktop:
++ _objc_msgSend$setEnableStrip3DTransform:
++ _objc_msgSend$setEnableStripCornerRadius:
++ _objc_msgSend$setEnableStripMostlyOccludedFlag:
++ _objc_msgSend$setEnableStripShadows:
++ _objc_msgSend$setEnableStripShadowsInnerRimRadiusScaling:
++ _objc_msgSend$setEnableStripShadowsOuterRimRadiusScaling:
++ _objc_msgSend$setEnableStripShadowsRadiiScaling:
++ _objc_msgSend$setEnableStripSourceAtopBlending:
++ _objc_msgSend$setEnableSystemStickyHotKey:
++ _objc_msgSend$setEnableTiledWindowMargins:
++ _objc_msgSend$setEnableTilingByEdgeDrag:
++ _objc_msgSend$setEnableTilingOptionAccelerator:
++ _objc_msgSend$setEnableTopTilingByEdgeDrag:
++ _objc_msgSend$setExportedInterface:
++ _objc_msgSend$setExportedObject:
++ _objc_msgSend$setGloballyEnabled:
++ _objc_msgSend$setGloballyEnabledEver:
++ _objc_msgSend$setHasDisplayedShowDesktopEducation:
++ _objc_msgSend$setHiddenStripPeekWidth:
++ _objc_msgSend$setHideDesktop:
++ _objc_msgSend$setHorizontalInsetFromStrip:
++ _objc_msgSend$setInlineAppExposeIconSize:
++ _objc_msgSend$setInlineAppExposeMaximumColumnCount:
++ _objc_msgSend$setInlineAppExposeMaximumItemHeight:
++ _objc_msgSend$setInlineAppExposeStageMinimumHorizontalDistance:
++ _objc_msgSend$setInlineAppExposeStripEdgeHorizontalInset:
++ _objc_msgSend$setInlineAppExposeStripPileHorizontalSpacing:
++ _objc_msgSend$setInlineAppExposeStripPileVerticalSpacing:
++ _objc_msgSend$setInterItemHorizontalSpacing:
++ _objc_msgSend$setInterItemVerticalSpacing:
++ _objc_msgSend$setInterruptionHandler:
++ _objc_msgSend$setInvalidationHandler:
++ _objc_msgSend$setItemHeight:
++ _objc_msgSend$setItemWidth:
++ _objc_msgSend$setLeftChameleonLeftBaseAlpha:
++ _objc_msgSend$setLeftChameleonLeftStepValue:
++ _objc_msgSend$setLeftChameleonRightBaseAlpha:
++ _objc_msgSend$setLeftChameleonRightStepValue:
++ _objc_msgSend$setLeftStripAppIconBottomOffset:
++ _objc_msgSend$setLeftStripAppIconLeftOffset:
++ _objc_msgSend$setLeftStripAppIconThreeIconHorizontalSpacing:
++ _objc_msgSend$setLeftStripAppIconTwoIconHorizontalSpacing:
++ _objc_msgSend$setLeftStripEdgeHorizontalInset:
++ _objc_msgSend$setLeftStripMaximumRowCount:
++ _objc_msgSend$setLeftStripMinimumRowCount:
++ _objc_msgSend$setLeftStripPileInterItemHorizontalSpacing:
++ _objc_msgSend$setLeftStripPileMaximumWindowCount:
++ _objc_msgSend$setLeftStripPileVerticalSpacing:
++ _objc_msgSend$setLeftStripReplacementOrder:
++ _objc_msgSend$setLeftStripStackDepthStepValue:
++ _objc_msgSend$setLeftStripTiltLeftBaseAlpha:
++ _objc_msgSend$setLeftStripTiltLeftStepValue:
++ _objc_msgSend$setLeftStripTiltRightBaseAlpha:
++ _objc_msgSend$setLeftStripTiltRightStepValue:
++ _objc_msgSend$setMaximumItemHeight:
++ _objc_msgSend$setMissionControlAppIconShadowBlurRadius:
++ _objc_msgSend$setMissionControlAppIconSize:
++ _objc_msgSend$setMissionControlHotKey:
++ _objc_msgSend$setObject:forKey:
++ _objc_msgSend$setOrderAllWindowsLimitFrontSpace:
++ _objc_msgSend$setOrderTilingUIAboveTarget:
++ _objc_msgSend$setPilePerspectiveDistance:
++ _objc_msgSend$setPilePerspectiveDistanceOverride:
++ _objc_msgSend$setPileRotation:
++ _objc_msgSend$setPileShouldIgnoreHDR:
++ _objc_msgSend$setPreferredMinimumItemHeight:
++ _objc_msgSend$setRemoteObjectInterface:
++ _objc_msgSend$setShiftClickToAddToSet:
++ _objc_msgSend$setShouldPersistLeftStripOrdering:
++ _objc_msgSend$setShowTiledWindowBorder:
++ _objc_msgSend$setStageFrameMinimumHorizontalInset:
++ _objc_msgSend$setStageManagerHideWidgets:
++ _objc_msgSend$setStageManagerMinimizationBehavior:
++ _objc_msgSend$setStandardHideDesktopIcons:
++ _objc_msgSend$setStandardHideWidgets:
++ _objc_msgSend$setStripClickDownScaleDistance:
++ _objc_msgSend$setStripClickSessionTimeout:
++ _objc_msgSend$setStripCornerRadius:
++ _objc_msgSend$setStripHoverScaleDistance:
++ _objc_msgSend$setStripWindowShadowDensityMultiplier:
++ _objc_msgSend$setTiledWindowSpacing:
++ _objc_msgSend$setTilingHotzoneDelay:
++ _objc_msgSend$setTilingSoftHotzoneDelay:
++ _objc_msgSend$setTilingSoftHotzoneSize:
++ _objc_msgSend$setToggleAppStickyHotKey:
++ _objc_msgSend$setToggleAutohideHotKey:
++ _objc_msgSend$setTogglePromoteToSingleAppHotKey:
++ _objc_msgSend$setToggleStageManagerHotKey:
++ _objc_msgSend$setToggleSystemStickyHotKey:
++ _objc_msgSend$setVerticalInset:
++ _objc_msgSend$standardUserDefaults
++ _objc_msgSend$synchronousRemoteObjectProxyWithErrorHandler:
++ _objc_msgSend$valueForEntitlement:
++ _objc_msgSend$valueWithRect:
++ _objc_msgSend$windowPickingSessionDidUpdateWithOrderedWindows:
++ _objc_msgSend$xpcActivateWindowWithWindow:completion:
++ _objc_msgSend$xpcAddWindowsToSpaceWithWindowIDs:spaceID:completion:
++ _objc_msgSend$xpcAssignWindows:toSpaces:removingFrom:fence:completion:
++ _objc_msgSend$xpcBeginDesktopPeekMonitor:completion:
++ _objc_msgSend$xpcBeginDraggableOverlaySession:target:overlayWindowID:contentInsets:completion:
++ _objc_msgSend$xpcBeginExposeCoordinator:completion:
++ _objc_msgSend$xpcBeginWindowPickingModeWithSelectedWindow:completion:
++ _objc_msgSend$xpcBeginWindowPickingSessionWithConfiguration:completion:
++ _objc_msgSend$xpcCancelRemoteTransitionInCompletion:
++ _objc_msgSend$xpcCancelRemoteTransitionOutWithCompletion:
++ _objc_msgSend$xpcCommitPendingUpdatesWithCompletion:
++ _objc_msgSend$xpcCreateManagedSpaceWithDisplayUUID:completion:
++ _objc_msgSend$xpcDestroySpaceWithSpace:completion:
++ _objc_msgSend$xpcDiagnose:
++ _objc_msgSend$xpcEndDesktopPeekMonitor:completion:
++ _objc_msgSend$xpcEndDraggableOverlaySession:completion:
++ _objc_msgSend$xpcEndExposeCoordinator:completion:
++ _objc_msgSend$xpcEndWindowPickingModeWithCompletion:
++ _objc_msgSend$xpcEndWindowPickingSessionWithCompletion:
++ _objc_msgSend$xpcExposeCoordinator:toggleExposeMode:transition:completion:
++ _objc_msgSend$xpcFinalizeRemoteTransitionInCompletion:
++ _objc_msgSend$xpcFinalizeRemoteTransitionOutWithCompletion:
++ _objc_msgSend$xpcGetCurrentWindowPickingOrderedWindowsPerSpaceWithCompletion:
++ _objc_msgSend$xpcGetExpectedFrameWithTarget:overlaySize:contentInsets:completion:
++ _objc_msgSend$xpcHighlightWindowForPicking:completion:
++ _objc_msgSend$xpcInitializeRemoteTransitionCoordinationOutWithInitialLayoutState:windowAnimations:displayAnimations:options:startingAt:completion:
++ _objc_msgSend$xpcInitializeRemoteTransitionInWithFinalLayoutState:windowAnimations:displayAnimations:options:startingAt:completion:
++ _objc_msgSend$xpcProvideVisibilityHintForSpace:completion:
++ _objc_msgSend$xpcReleaseExposeGestureAssertion:completion:
++ _objc_msgSend$xpcReleaseLayoutControlWithCompletion:
++ _objc_msgSend$xpcReleaseModalRevealAssertion:completion:
++ _objc_msgSend$xpcReleaseRemoteTransitionCoordinationWithCompletion:
++ _objc_msgSend$xpcRequestLayoutControlWithCompletion:
++ _objc_msgSend$xpcRequestLayoutStateWithCompletion:
++ _objc_msgSend$xpcRequestRemoteTransitionCoordinationWithTransitionType:completion:
++ _objc_msgSend$xpcSetStageManagerEnabled:completion:
++ _objc_msgSend$xpcTakeExposeGestureAssertion:direction:completion:
++ _objc_msgSend$xpcTakeModalRevealAssertion:withInclusions:animated:completion:
++ _objc_msgSend$xpcTileWindow:completion:
++ _objc_msgSend$xpcUpdateRemoteTransitionInTo:completion:
++ _objc_msgSend$xpcUpdateRemoteTransitionOutTo:completion:
++ _objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:
++ _swift_willThrowTypedImpl
++ _symbolic ______p s5ErrorP
++ block_copy_helper.59
++ block_copy_helper.62
++ block_descriptor.61
++ block_descriptor.64
++ block_destroy_helper.60
++ block_destroy_helper.63
+- _PROTOCOLS_WindowManagerXPCDesktopPeekMonitorID.50
+- _PROTOCOLS_WindowManagerXPCDesktopState.56
+- _PROTOCOLS_WindowManagerXPCDisplayAnimations.14
+- _PROTOCOLS_WindowManagerXPCDraggableOverlaySessionID.26
+- _PROTOCOLS_WindowManagerXPCDraggableOverlayTarget.20
+- _PROTOCOLS_WindowManagerXPCExposeCoordinatorID.86
+- _PROTOCOLS_WindowManagerXPCExposeGestureAssertionDirection.110
+- _PROTOCOLS_WindowManagerXPCExposeGestureAssertionID.104
+- _PROTOCOLS_WindowManagerXPCExposeMode.92
+- _PROTOCOLS_WindowManagerXPCExposeToggleTransition.98
+- _PROTOCOLS_WindowManagerXPCHideWindowsInclusion.68
+- _PROTOCOLS_WindowManagerXPCModalRevealAssertionID.62
+- _PROTOCOLS_WindowManagerXPCRemoteTransitionType.32
+- _PROTOCOLS_WindowManagerXPCTransitionAnimations.8
+- _PROTOCOLS_WindowManagerXPCWindowPickingSessionClientInfo.44
+- _PROTOCOLS_WindowManagerXPCWindowPickingSessionConfiguration.80
+- _PROTOCOLS_WindowManagerXPCWindowPickingSessionExclusionList.74
+- _PROTOCOLS_WindowManagerXPCWindowPickingSessionWindow.38
+- _PROTOCOLS__TtC13WindowManager37WindowManagerXPCTilingPositionRequest.116
+- block_copy_helper.63
+- block_copy_helper.66
+- block_descriptor.65
+- block_descriptor.68
+- block_destroy_helper.64
+- block_destroy_helper.67
+
+```

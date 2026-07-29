@@ -1,0 +1,150 @@
+## VoiceControlUI
+
+> `/System/Library/PrivateFrameworks/VoiceControlUI.framework/Versions/A/VoiceControlUI`
+
+```diff
+
+-6.3.68.7.0
+-  __TEXT.__text: 0x2ca4c
++6.8.0.0.0
++  __TEXT.__text: 0x2a448
+   __TEXT.__auth_stubs: 0x1890
+   __TEXT.__objc_methlist: 0x604
+-  __TEXT.__const: 0x1ff4
+-  __TEXT.__cstring: 0x10c3
++  __TEXT.__const: 0x1fd4
+   __TEXT.__constg_swiftt: 0xb50
+-  __TEXT.__swift5_typeref: 0x3fb4
++  __TEXT.__swift5_typeref: 0x3f82
+   __TEXT.__swift5_builtin: 0x50
+   __TEXT.__swift5_reflstr: 0x683
+   __TEXT.__swift5_fieldmd: 0x654
+
+   __TEXT.__swift5_proto: 0x6c
+   __TEXT.__swift5_types: 0x74
+   __TEXT.__swift5_capture: 0x2e0
++  __TEXT.__cstring: 0xaca
+   __TEXT.__oslogstring: 0x896
+   __TEXT.__swift_as_entry: 0x8
+   __TEXT.__swift_as_ret: 0x8
+-  __TEXT.__unwind_info: 0x8b0
++  __TEXT.__unwind_info: 0x8a0
+   __TEXT.__eh_frame: 0x2a4
+-  __TEXT.__objc_classname: 0x51
+-  __TEXT.__objc_methname: 0xed7
+-  __TEXT.__objc_methtype: 0x67b
+-  __TEXT.__objc_stubs: 0x360
+-  __DATA_CONST.__got: 0x538
++  __TEXT.__objc_classname: 0x1ce
++  __TEXT.__objc_methname: 0x13e5
++  __TEXT.__objc_methtype: 0x746
++  __TEXT.__objc_stubs: 0xb80
++  __DATA_CONST.__got: 0x510
+   __DATA_CONST.__const: 0x1b8
+   __DATA_CONST.__objc_classlist: 0x40
+   __DATA_CONST.__objc_protolist: 0x20
+
+   __AUTH.__objc_data: 0x5d0
+   __AUTH.__data: 0x6a0
+   __DATA.__objc_ivar: 0x4
+-  __DATA.__data: 0xcd8
++  __DATA.__data: 0xce8
+   __DATA.__bss: 0xfc8
+   __DATA.__common: 0x20
+   - /System/Library/Frameworks/AVFAudio.framework/Versions/A/AVFAudio
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: D5AAFFC5-CF9E-3579-B6D0-9A675ECEEFFC
+-  Functions: 916
+-  Symbols:   672
++  UUID: 8BDE3139-A290-3628-B3AB-ECA85E8E1861
++  Functions: 917
++  Symbols:   737
+   CStrings:  0
+ 
+Symbols:
++ _objc_msgSend$attributedSubstringFromRange:
++ _objc_msgSend$bundleForClass:
++ _objc_msgSend$constraintEqualToConstant:
++ _objc_msgSend$debugDescription
++ _objc_msgSend$dictationIsEnabled
++ _objc_msgSend$displayedText
++ _objc_msgSend$downBadgeSizeForDigits
++ _objc_msgSend$downBadgeViewForText
++ _objc_msgSend$endSession
++ _objc_msgSend$heightAnchor
++ _objc_msgSend$init
++ _objc_msgSend$initWithActivationEvent:
++ _objc_msgSend$initWithCoder:
++ _objc_msgSend$initWithFrame:
++ _objc_msgSend$initWithNibName:bundle:
++ _objc_msgSend$initWithString:
++ _objc_msgSend$isWhiteSpace
++ _objc_msgSend$keyWindow
++ _objc_msgSend$keyboardFocusIndicatorColor
++ _objc_msgSend$label
++ _objc_msgSend$labelNumber
++ _objc_msgSend$language
++ _objc_msgSend$layer
++ _objc_msgSend$lhPhonemesFromIPA:language:
++ _objc_msgSend$nsRange
++ _objc_msgSend$phonemeSuggestions
++ _objc_msgSend$rightBadgeSizeForDigits
++ _objc_msgSend$rightBadgeViewForText
++ _objc_msgSend$separatorColor
++ _objc_msgSend$setAlignment:
++ _objc_msgSend$setBackgroundColor:
++ _objc_msgSend$setBezeled:
++ _objc_msgSend$setDelegate:
++ _objc_msgSend$setDrawsBackground:
++ _objc_msgSend$setEditable:
++ _objc_msgSend$setEndpointerOperationMode:
++ _objc_msgSend$setIsEyesFree:
++ _objc_msgSend$setIsWhiteSpace:
++ _objc_msgSend$setLabel:
++ _objc_msgSend$setLabelNumber:
++ _objc_msgSend$setOrthography:
++ _objc_msgSend$setStringValue:
++ _objc_msgSend$setSuppressDictationOptIn:
++ _objc_msgSend$setTextColor:
++ _objc_msgSend$setTranscriptionMode:
++ _objc_msgSend$setTranslatesAutoresizingMaskIntoConstraints:
++ _objc_msgSend$setUsesApplicationAudioSession:
++ _objc_msgSend$setVoice:
++ _objc_msgSend$setWantsLayer:
++ _objc_msgSend$sharedApplication
++ _objc_msgSend$sharedPreferences
++ _objc_msgSend$showEnableDictationForWindow:completionHandler:
++ _objc_msgSend$speakUtterance:
++ _objc_msgSend$startDictationWithLanguageCode:options:speechOptions:
++ _objc_msgSend$stopSpeakingAtBoundary:
++ _objc_msgSend$stopSpeechWithOptions:
++ _objc_msgSend$string
++ _objc_msgSend$suppressDictationOptIn
++ _objc_msgSend$systemGrayColor
++ _objc_msgSend$systemRedColor
++ _objc_msgSend$tertiarySystemFillColor
++ _objc_msgSend$textBackgroundColor
++ _objc_msgSend$voiceWithLanguage:
++ _objc_msgSend$whiteColor
++ _objc_msgSend$widthAnchor
++ _symbolic _____yAAyAAy__________y_____GG_____G_____G 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO AA16_FixedSizeLayoutV AA08_PaddingM0V
++ _symbolic _____yAAy__________y_____GGACy_____SgGG 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO AA4FontV
++ _symbolic _____yAAy__________y_____GG_____G 7SwiftUI15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0E9AlignmentO AA16_FixedSizeLayoutV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV 012VoiceControlB020VCUILabeledBadgeViewV AA14_PaddingLayoutV
++ _symbolic _____y_____y_____yACy__________y_____GG_____G_ACyACyACyAhEy_____SgGGAEy_____SgGGAIGAJtGG 7SwiftUI6ZStackV AA9TupleViewV AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0H9AlignmentO AA14_OpacityEffectV AA4FontV AA5ColorV
++ get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE7popover11isPresented16attachmentAnchor9arrowEdge7contentQrAA7BindingVySbG_AA017PopoverAttachmentH0OAA0J0OSgqd__yctAaBRd__lFQOQr.1
++ get_underlying_witness 7SwiftUI4ViewPAAEAcAE7popover11isPresented16attachmentAnchor9arrowEdge7contentQrAA7BindingVySbG_AA017PopoverAttachmentH0OAA0J0OSgqd__yctAaBRd__lFQOqd0__AaBHC.2
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQOyAA15ModifiedContentVyAcAE5alert_11isPresented7actions7messageQrqd___AA7BindingVySbGqd_0_yXEqd_1_yXEtSyRd__AaBRd_0_AaBRd_1_r1_lFQOy28AccessibilitySharedUISupport012AXOnboardingC0VyAA05TupleC0VyAHyAHyAHyAA4TextVAA30_EnvironmentKeyWritingModifierVyAA0U9AlignmentOGGAA16_FixedSizeLayoutVGAA14_PaddingLayoutVGSg_ATyAHyATyAHyA0_A5_G_AcAEAdeF_Qrqd___SbyyctSQRd__lFQOyAcAE20listHasStackBehaviorQryFQOyAcAE06scrollI10BackgroundyQrAA10VisibilityOFQOyAA4ListVySSAA7ForEachVySaySi_SStGSSAHyAcAE20accessibilityElement8childrenQrAA0P13ChildBehaviorV_tFQOyAA6HStackVyATyAcAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQOyAA6ButtonVyAA5ImageVG_AA21BorderlessButtonStyleVQo__AvHyAvA0p10AttachmentY0VGSgAHyA36_AA016_ForegroundStyleY0VyAA5ColorVGGSgAA6SpacerVAHyAHyA29_AA14_OpacityEffectVGA39_yAA14TintShapeStyleVGGtGG_Qo_A35_GGG_Qo__Qo__SSSgQo_tGA5_G_AA05EmptyC0VSgtGSgATyAV_AA0U5FieldVyAVGA3VA27_yAVGA74_AA6ToggleVyAVGtGSgSgA46_ATyAA012_ConditionalI0VyA8_ATyAHy012VoiceControlB015VCUIAudioButtonVAXyA83_18VCUIDictationStateOGG_AHyAA6ZStackVyATyAHyA0_A48_G_AHyAHyAHyA0_AXyAA4FontVSgGGAXyA41_SgGGA48_GA92_tGGA5_GtGG_AHyA91_yAcAEA24_yQrqd__AAA25_Rd__lFQOyAHyAcAE4boldyQrSbFQOyA74__Qo_A48_G_AA15LinkButtonStyleVQo_SgGA5_GtGtGA67_A67_G_SSA74_AVQo_AA017_AppearanceActionY0VG_A87_Qo_HO.136
+- _swift_initStackObject
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI4AxisO3SetV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 7SwiftUI4EdgeO3SetV
+- _symbolic _____y_____yABy__________y_____GG_____G______y_____y_____y_____ySS_____ySaySi_SStGSSABy_____y_____yAAy_____y_____y_____G______Qo__AcByAC_____GSgAByAT_____y_____GGSg_____AByAByAO_____GAVy_____GGtGG_Qo_ASGGG_Qo__Qo__SSSgQo_tG 7SwiftUI9TupleViewV AA15ModifiedContentV AA4TextV AA30_EnvironmentKeyWritingModifierV AA0G9AlignmentO AA14_PaddingLayoutV AA0D0PAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQO AoAE20listHasStackBehaviorQryFQO AoAE06scrollF10BackgroundyQrAA10VisibilityOFQO AA4ListV AA7ForEachV AoAE20accessibilityElement8childrenQrAA018AccessibilityChildV0V_tFQO AA6HStackV AoAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQO AA6ButtonV AA5ImageV AA21BorderlessButtonStyleV AA023AccessibilityAttachmentK0V AA016_ForegroundStyleK0V AA5ColorV AA6SpacerV AA14_OpacityEffectV AA14TintShapeStyleV
+- _symbolic _____y_____y_____G_Qo_ 7SwiftUI4ViewPAAE4boldyQrSbFQO AA6ButtonV AA4TextV
+- get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE7popover11isPresented16attachmentAnchor9arrowEdge7contentQrAA7BindingVySbG_AA017PopoverAttachmentH0OAA0J0OSgqd__yctAaBRd__lFQOQr.2
+- get_underlying_witness 7SwiftUI4ViewPAAEAcAE7popover11isPresented16attachmentAnchor9arrowEdge7contentQrAA7BindingVySbG_AA017PopoverAttachmentH0OAA0J0OSgqd__yctAaBRd__lFQOqd0__AaBHC.3
+- get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___SbyyctSQRd__lFQOyAA15ModifiedContentVyAcAE5alert_11isPresented7actions7messageQrqd___AA7BindingVySbGqd_0_yXEqd_1_yXEtSyRd__AaBRd_0_AaBRd_1_r1_lFQOy28AccessibilitySharedUISupport012AXOnboardingC0VyAA05TupleC0VyAHyAHyAHyAA4TextVAA30_EnvironmentKeyWritingModifierVyAA0U9AlignmentOGGAA16_FixedSizeLayoutVGAA14_PaddingLayoutVGSg_ATyAHyATyAHyA0_A5_G_AcAEAdeF_Qrqd___SbyyctSQRd__lFQOyAcAE20listHasStackBehaviorQryFQOyAcAE06scrollI10BackgroundyQrAA10VisibilityOFQOyAA4ListVySSAA7ForEachVySaySi_SStGSSAHyAcAE20accessibilityElement8childrenQrAA0P13ChildBehaviorV_tFQOyAA6HStackVyATyAcAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQOyAA6ButtonVyAA5ImageVG_AA21BorderlessButtonStyleVQo__AvHyAvA0p10AttachmentY0VGSgAHyA36_AA016_ForegroundStyleY0VyAA5ColorVGGSgAA6SpacerVAHyAHyA29_AA14_OpacityEffectVGA39_yAA14TintShapeStyleVGGtGG_Qo_A35_GGG_Qo__Qo__SSSgQo_tGA5_G_AA05EmptyC0VSgtGSgATyAV_AA0U5FieldVyAVGA3VA27_yAVGA74_AA6ToggleVyAVGtGSgSgA46_ATyAA012_ConditionalI0VyA8_ATyAHy012VoiceControlB015VCUIAudioButtonVAXyA83_18VCUIDictationStateOGG_AHyAA6ZStackVyATyAHyA0_A48_G_AHyAHyAHyA0_AXyAA4FontVSgGGAXyA41_SgGGA48_GA92_tGGA5_GtGG_AHyA91_yAcAEA24_yQrqd__AAA25_Rd__lFQOyAHyAcAE4boldyQrSbFQOyA74__Qo_A48_G_AA15LinkButtonStyleVQo_SgGA5_GtGtGA67_A67_G_SSA74_AVQo_AA017_AppearanceActionY0VG_A87_Qo_HO.134
+
+```

@@ -1,0 +1,73 @@
+## libATSServer.dylib
+
+> `/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/Resources/libATSServer.dylib`
+
+```diff
+
+ 587.0.0.0.0
+-  __TEXT.__text: 0x858a8
++  __TEXT.__text: 0x83c30
+   __TEXT.__auth_stubs: 0x1da0
+   __TEXT.__objc_methlist: 0x80
+   __TEXT.__cstring: 0xa112
+-  __TEXT.__const: 0x5104
++  __TEXT.__const: 0x5014
+   __TEXT.__gcc_except_tab: 0x270
+-  __TEXT.__unwind_info: 0x388
++  __TEXT.__unwind_info: 0x390
+   __TEXT.__objc_classname: 0x51
+   __TEXT.__objc_methname: 0x18c
+   __TEXT.__objc_methtype: 0x9e
+
+   - /usr/lib/libicucore.A.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libsqlite3.dylib
+-  UUID: E85D86D3-E0C1-3CAC-8DA8-C2774D047D68
+-  Functions: 1899
+-  Symbols:   2885
++  UUID: D9A216F1-263E-3927-85E2-A5B02B7E2D13
++  Functions: 1959
++  Symbols:   2958
+   CStrings:  0
+ 
+Symbols:
++ EnableSandbox.cold.1
++ _OUTLINED_FUNCTION_32
++ _OUTLINED_FUNCTION_33
++ _OUTLINED_FUNCTION_34
++ _OUTLINED_FUNCTION_35
++ _OUTLINED_FUNCTION_36
++ _OUTLINED_FUNCTION_37
++ _OUTLINED_FUNCTION_38
++ _OUTLINED_FUNCTION_39
++ _OUTLINED_FUNCTION_40
++ _OUTLINED_FUNCTION_41
++ _OUTLINED_FUNCTION_42
++ _OUTLINED_FUNCTION_43
++ _OUTLINED_FUNCTION_44
++ _OUTLINED_FUNCTION_45
++ _ZL28CreateStrikeFontPerOFAStrikePK14AttributeGroup.cold.1
++ __ZNKSt3__111__copy_implclB9nqn210106I16CFArray_iteratorIPKvES5_35CFMutableArray_back_insert_iteratorIS4_EEENS_4pairIT_T1_EES9_T0_SA_
++ __ZNSt3__113__equal_rangeB9nqn210106INS_17_ClassicAlgPolicyER20TCFComparatorFunctorILln1EE16CFArray_iteratorIPK10__CFStringES9_PKvNS_10__identityEEENS_4pairIT1_SE_EESE_T2_RKT3_OT0_OT4_
++ __ZNSt3__113__upper_boundB9nqn210106INS_17_ClassicAlgPolicyER20TCFComparatorFunctorILln1EE16CFArray_iteratorIPK10__CFStringES9_PKvRNS_10__identityEEET1_SE_T2_RKT3_OT0_OT4_
++ __ZNSt3__119__allocate_at_leastB9nqn210106INS_9allocatorIPKvEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS7_m
++ __ZNSt3__123__lower_bound_bisectingB9nqn210106INS_17_ClassicAlgPolicyE16CFArray_iteratorIPK10__CFStringEPKvNS_10__identityE20TCFComparatorFunctorILln1EEEET0_SC_RKT1_NS_15iterator_traitsISC_E15difference_typeERT3_RT2_
++ __ZNSt3__16vectorIPKvNS_9allocatorIS2_EEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__16vectorIcNS_9allocatorIcEEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__16vectorIhNS_9allocatorIhEEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__17__mergeB9nqn210106IR20TCFComparatorFunctorILln1EE16CFArray_iteratorIPKvES7_35CFMutableArray_back_insert_iteratorIS6_EEET2_T0_SB_T1_SC_SA_T_
++ __ZSt28__throw_bad_array_new_lengthB9nqn210106v
++ main_handler.cold.4
+- __ZN16KeyFilterContextC2EPK7__CFSet
+- __ZNKSt3__111__copy_implclB8nn200100I16CFArray_iteratorIPKvES5_35CFMutableArray_back_insert_iteratorIS4_EEENS_4pairIT_T1_EES9_T0_SA_
+- __ZNSt3__113__equal_rangeB8nn200100INS_17_ClassicAlgPolicyER20TCFComparatorFunctorILln1EE16CFArray_iteratorIPK10__CFStringES9_PKvNS_10__identityEEENS_4pairIT1_SE_EESE_T2_RKT3_OT0_OT4_
+- __ZNSt3__113__upper_boundB8nn200100INS_17_ClassicAlgPolicyER20TCFComparatorFunctorILln1EE16CFArray_iteratorIPK10__CFStringES9_PKvRNS_10__identityEEET1_SE_T2_RKT3_OT0_OT4_
+- __ZNSt3__119__allocate_at_leastB8nn200100INS_9allocatorIPKvEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS7_m
+- __ZNSt3__123__lower_bound_bisectingB8nn200100INS_17_ClassicAlgPolicyE16CFArray_iteratorIPK10__CFStringEPKvNS_10__identityE20TCFComparatorFunctorILln1EEEET0_SC_RKT1_NS_15iterator_traitsISC_E15difference_typeERT3_RT2_
+- __ZNSt3__16vectorIPKvNS_9allocatorIS2_EEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__16vectorIcNS_9allocatorIcEEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__16vectorIhNS_9allocatorIhEEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__17__mergeB8nn200100IR20TCFComparatorFunctorILln1EE16CFArray_iteratorIPKvES7_35CFMutableArray_back_insert_iteratorIS6_EEET2_T0_SB_T1_SC_SA_T_
+- __ZSt28__throw_bad_array_new_lengthB8nn200100v
+
+```

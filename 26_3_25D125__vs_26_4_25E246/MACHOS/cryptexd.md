@@ -1,0 +1,866 @@
+## cryptexd
+
+> `/usr/libexec/cryptexd`
+
+```diff
+
+-589.80.10.0.0
+-  __TEXT.__text: 0x64074
+-  __TEXT.__auth_stubs: 0x2170
+-  __TEXT.__objc_stubs: 0x2140
+-  __TEXT.__objc_methlist: 0xc54
+-  __TEXT.__const: 0xad0
+-  __TEXT.__gcc_except_tab: 0x1dd0
+-  __TEXT.__objc_methname: 0x2000
+-  __TEXT.__objc_classname: 0x149
+-  __TEXT.__objc_methtype: 0x5a5
+-  __TEXT.__cstring: 0x47af
+-  __TEXT.__oslogstring: 0xc21f
++662.100.25.0.0
++  __TEXT.__text: 0x6af48
++  __TEXT.__auth_stubs: 0x2400
++  __TEXT.__objc_stubs: 0x21a0
++  __TEXT.__objc_methlist: 0xc84
++  __TEXT.__const: 0xbd0
++  __TEXT.__gcc_except_tab: 0x1ea4
++  __TEXT.__objc_methname: 0x203a
++  __TEXT.__objc_classname: 0x173
++  __TEXT.__objc_methtype: 0x632
++  __TEXT.__cstring: 0x4809
++  __TEXT.__oslogstring: 0xc8ec
+   __TEXT.__info_plist: 0x4d7
+-  __TEXT.__swift5_typeref: 0x98
+-  __TEXT.__constg_swiftt: 0x58
+-  __TEXT.__swift5_reflstr: 0x7
+-  __TEXT.__swift5_fieldmd: 0x1c
+-  __TEXT.__swift5_capture: 0x98
+-  __TEXT.__swift5_types: 0x4
+-  __TEXT.__swift_as_entry: 0x1c
+-  __TEXT.__swift_as_ret: 0x1c
+-  __TEXT.__unwind_info: 0xf80
+-  __TEXT.__eh_frame: 0x290
+-  __DATA_CONST.__auth_got: 0x10c8
+-  __DATA_CONST.__got: 0x370
+-  __DATA_CONST.__auth_ptr: 0x48
+-  __DATA_CONST.__const: 0x3cb0
+-  __DATA_CONST.__cfstring: 0x580
++  __TEXT.__swift5_typeref: 0x130
++  __TEXT.__swift5_capture: 0x17c
++  __TEXT.__constg_swiftt: 0xa4
++  __TEXT.__swift5_reflstr: 0x11
++  __TEXT.__swift5_fieldmd: 0x28
++  __TEXT.__swift5_builtin: 0x14
++  __TEXT.__swift5_types: 0xc
++  __TEXT.__swift_as_entry: 0x3c
++  __TEXT.__swift_as_ret: 0x40
++  __TEXT.__unwind_info: 0x1208
++  __TEXT.__eh_frame: 0x9a0
++  __DATA_CONST.__auth_got: 0x1210
++  __DATA_CONST.__got: 0x3c8
++  __DATA_CONST.__auth_ptr: 0x78
++  __DATA_CONST.__const: 0x3a48
++  __DATA_CONST.__cfstring: 0x5a0
+   __DATA_CONST.__objc_classlist: 0xb0
+   __DATA_CONST.__objc_nlclslist: 0x40
++  __DATA_CONST.__objc_catlist: 0x8
+   __DATA_CONST.__objc_protolist: 0x20
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_protorefs: 0x10
+
+   __DATA_CONST.__objc_arrayobj: 0x18
+   __DATA_CONST.__subsystem: 0x18
+   __DATA_CONST.__object_init: 0x8
+-  __DATA.__objc_const: 0x1910
+-  __DATA.__objc_selrefs: 0x930
++  __DATA.__objc_const: 0x1970
++  __DATA.__objc_selrefs: 0x950
+   __DATA.__objc_ivar: 0xec
+-  __DATA.__objc_data: 0x760
+-  __DATA.__data: 0x540
+-  __DATA.__bss: 0x590
++  __DATA.__objc_data: 0x758
++  __DATA.__data: 0x5b0
++  __DATA.__bss: 0x580
++  __DATA.__common: 0x20
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+   - /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+   - /usr/lib/swift/libswiftDispatch.dylib
+   - /usr/lib/swift/libswiftIOKit.dylib
++  - /usr/lib/swift/libswiftOSLog.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftSystem.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+-  UUID: 931F9573-3EE2-3878-94D9-F9021210D5CD
+-  Functions: 1260
+-  Symbols:   7899
++  UUID: 25CE3741-8EC3-38D6-94B9-2F906E544F3C
++  Functions: 1343
++  Symbols:   8648
+   CStrings:  0
+ 
+Symbols:
++ $s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_nTA.22
++ $s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_nTA.22TQ0_
++ $s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_nTA.22Tu
++ $sIeAgH_ytIeAgHr_TRTA.74
++ $sIeAgH_ytIeAgHr_TRTA.74TQ0_
++ $sIeAgH_ytIeAgHr_TRTA.74Tu
++ $sIeghH_IeAgH_TRTA.69
++ $sIeghH_IeAgH_TRTA.69TQ0_
++ $sIeghH_IeAgH_TRTA.69Tu
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.87
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.87TQ0_
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA.87Tu
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tgq5TA.56
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tgq5TA.56TQ0_
++ $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tgq5TA.56Tu
++ -[NSLock(With) with:]
++ -[UserSpecManager getTmpfsSize:]
++ -[UserSpecManager getTmpfsSize:].cold.1
++ -[UserSpecManager unmountTmpfs:]
++ /AppleInternal/Library/BuildRoots/4~CJ8MugAUBv2uBUQp6L0KaOunGH1kHYYJQiAJmfc/Library/Caches/com.apple.xbs/TemporaryDirectory.unBCMP/Sources/AppleMobileFileIntegrity_libs/libamfi/
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.Internal.sdk/usr/local/lib/dyld/libamfi.a(libamfi.o)
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex.build/cryptexd.build/DerivedSources/
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex.build/cryptexd.build/DerivedSources/arm64e/normal/
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/DaemonServer.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/Logger+init.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/NSLock+With.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/aks.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/amfi.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/apfs.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/authinstall.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/bin_trampoline.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/cf-500d4d47b3c987ea62e8fd9f2fa0a13b.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/codex.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/collation_map.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/cryptexd.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/cryptexd.swiftmodule
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/cryptexd_objc.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/cryptexd_vers.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/daemon.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/darwin_version.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/devmode_sysctl.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/dyld_shared_region.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/event_server.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/fs.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/hdi-ff9ad764da3fbc0ebd0852b8dba68cd0.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/hdi_graft.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/img4.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/img4_xpc.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/iokit.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/launch_util.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/launchd_session.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/path.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/proc.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/protex.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/python.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/quire.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/resource.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/restricted_exec_mode_sysctl.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sandboxing.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/session.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sm.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub_codex.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub_codex_xpc.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub_collation.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub_daemon.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub_endpoint_lookup.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub_mount.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub_pipeline.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub_remote_service.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub_session.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub_upgrade_abort.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub_upgrade_lock.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/sub_upgrade_trampoline.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/upgrade_sequencer.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/upgrade_sysctl.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/usermanager.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/view.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/watchdog.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-662.100.25~617/cryptexd/RELEASE_ARM64E/xpc_entitlements.o
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Sources/libcryptex_executables/cryptexd/
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Sources/libcryptex_executables/cryptexd/sm/
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Sources/libcryptex_executables/cryptexd/sub/
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Sources/libcryptex_executables/hlutil/
++ /AppleInternal/Library/BuildRoots/4~CKcqugC-0PhSfKG7_rfVhDPMB87ifNGXvwr14eE/Library/Caches/com.apple.xbs/TemporaryDirectory.IFyasc/Sources/libcryptex_executables/swift-shared/
++ DaemonServer.swift
++ GCC_except_table17
++ GCC_except_table29
++ GCC_except_table34
++ GCC_except_table35
++ GCC_except_table40
++ Logger+init.swift
++ NSLock+With.m
++ _$s10CryptexKit021RequestInstallBuiltinA0V4path6System8FilePathVvg
++ _$s10CryptexKit021RequestInstallBuiltinA0V7optionsAA0dE7OptionsVvg
++ _$s10CryptexKit021RequestInstallBuiltinA0VAA0C0AAWP
++ _$s10CryptexKit021RequestInstallBuiltinA0VMa
++ _$s10CryptexKit022ResponseInstallBuiltinA0VACycfC
++ _$s10CryptexKit022ResponseInstallBuiltinA0VMa
++ _$s10CryptexKit022ResponseInstallBuiltinA0VMn
++ _$s10CryptexKit0A12ErrorMessageVACs0C0AAWL
++ _$s10CryptexKit0A12ErrorMessageVMa
++ _$s10CryptexKit0A12ErrorMessageV__4file8function10lineNumberACs0C0_p_S2SSgAHSuSgtcfC
++ _$s10CryptexKit0A12ErrorMessageVs0C0AAMc
++ _$s10CryptexKit0A5ErrorO12invalidInputyA2CmFWC
++ _$s10CryptexKit0A5ErrorO17unexpectedFailureyA2CmFWC
++ _$s10CryptexKit0A5ErrorOACs0C0AAWL
++ _$s10CryptexKit0A5ErrorOMa
++ _$s10CryptexKit0A5ErrorOs0C0AAMc
++ _$s10CryptexKit21InstallBuiltinOptionsV9ephemeralSbvg
++ _$s10CryptexKit21InstallBuiltinOptionsVMa
++ _$s13CryptexServer03PkgB0C10initialize3foryAA0B0C_tYaFTjTu
++ _$s13CryptexServer03PkgB0C10installEnv4from5namedy6System8FilePathV_SStYaKFTjTu
++ _$s13CryptexServer03PkgB0C12uninstallEnv4from5namedy6System8FilePathV_SStYaKFTjTu
++ _$s13CryptexServer03PkgB0C9inventoryAcA0C9InventoryC_tcfC
++ _$s13CryptexServer03PkgB0CMa
++ _$s13CryptexServer03PkgB0CMn
++ _$s13CryptexServer0B0C15createAnonymous5queue19persistentInventory09ephemeralG0ACXDSo012OS_dispatch_E7_serialC_AA0G0CSgALtFZ
++ _$s13CryptexServer0B0C16registerHandlersyyFTj
++ _$s13CryptexServer0B0C8register_7handleryxm_12ResponseTypeQzxnYaYbKYTct0A3Kit7RequestRzlFTj
++ _$s13CryptexServer0B0CACScAAAWL
++ _$s13CryptexServer0B0CACScAAAWlTm
++ _$s13CryptexServer0B0CScAAAMc
++ _$s13CryptexServer12PkgInventoryC2db3vfs10safeOriginAC6System8FilePathV_AISayAIGtKcfC
++ _$s13CryptexServer12PkgInventoryCMa
++ _$s2os6LoggerV8cryptexdE8categoryACSS_tcfC
++ _$s2os6LoggerV9logObjectSo03OS_a1_C0Cvg
++ _$s2os6LoggerV9subsystem8categoryACSS_SStcfC
++ _$s2os6LoggerVMa
++ _$s6System8FilePathV10CryptexKitE15directoryExistsSbyKF
++ _$s6System8FilePathV10CryptexKitE15resolvingSubdiryACSgACF
++ _$s6System8FilePathV10isAbsoluteSbvg
++ _$s6System8FilePathV13stringLiteralACSS_tcfC
++ _$s6System8FilePathV6stringSSvg
++ _$s8Dispatch0A3QoSV11unspecifiedACvgZ
++ _$s8Dispatch0A3QoSVMa
++ _$s8cryptexd12DaemonServerC03pkgC007CryptexC003PkgC0CSgvg
++ _$s8cryptexd12DaemonServerC03pkgC007CryptexC003PkgC0CSgvpMV
++ _$s8cryptexd12DaemonServerC03pkgC007CryptexC003PkgC0CSgvpWvd
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKF
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFTQ1_
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFTY0_
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFTY2_
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFTo
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFTu
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_To
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTA
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTATQ0_
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTATu
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTQ2_
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTY0_
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTY1_
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTY3_
++ _$s8cryptexd12DaemonServerC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTu
++ _$s8cryptexd12DaemonServerC5queueACSo012OS_dispatch_D7_serialC_tKcfC
++ _$s8cryptexd12DaemonServerC5queueACSo012OS_dispatch_D7_serialC_tKcfCTq
++ _$s8cryptexd12DaemonServerC5queueACSo012OS_dispatch_D7_serialC_tKcfc
++ _$s8cryptexd12DaemonServerC5queueACSo012OS_dispatch_D7_serialC_tKcfcTo
++ _$s8cryptexd12DaemonServerC5startyyYaKF
++ _$s8cryptexd12DaemonServerC5startyyYaKF10CryptexKit022ResponseInstallBuiltinE0VAE07RequesthiE0VnYaYbKScMYcYTcACYbcfu_AgInYaYbKScMYcYTcfu0_
++ _$s8cryptexd12DaemonServerC5startyyYaKF10CryptexKit022ResponseInstallBuiltinE0VAE07RequesthiE0VnYaYbKScMYcYTcACYbcfu_AgInYaYbKScMYcYTcfu0_TA
++ _$s8cryptexd12DaemonServerC5startyyYaKF10CryptexKit022ResponseInstallBuiltinE0VAE07RequesthiE0VnYaYbKScMYcYTcACYbcfu_AgInYaYbKScMYcYTcfu0_TATQ0_
++ _$s8cryptexd12DaemonServerC5startyyYaKF10CryptexKit022ResponseInstallBuiltinE0VAE07RequesthiE0VnYaYbKScMYcYTcACYbcfu_AgInYaYbKScMYcYTcfu0_TATu
++ _$s8cryptexd12DaemonServerC5startyyYaKF10CryptexKit022ResponseInstallBuiltinE0VAE07RequesthiE0VnYaYbKScMYcYTcACYbcfu_AgInYaYbKScMYcYTcfu0_TQ1_
++ _$s8cryptexd12DaemonServerC5startyyYaKF10CryptexKit022ResponseInstallBuiltinE0VAE07RequesthiE0VnYaYbKScMYcYTcACYbcfu_AgInYaYbKScMYcYTcfu0_TY0_
++ _$s8cryptexd12DaemonServerC5startyyYaKF10CryptexKit022ResponseInstallBuiltinE0VAE07RequesthiE0VnYaYbKScMYcYTcACYbcfu_AgInYaYbKScMYcYTcfu0_TY2_
++ _$s8cryptexd12DaemonServerC5startyyYaKF10CryptexKit022ResponseInstallBuiltinE0VAE07RequesthiE0VnYaYbKScMYcYTcACYbcfu_AgInYaYbKScMYcYTcfu0_TY3_
++ _$s8cryptexd12DaemonServerC5startyyYaKF10CryptexKit022ResponseInstallBuiltinE0VAE07RequesthiE0VnYaYbKScMYcYTcACYbcfu_AgInYaYbKScMYcYTcfu0_Tu
++ _$s8cryptexd12DaemonServerC5startyyYaKFTQ3_
++ _$s8cryptexd12DaemonServerC5startyyYaKFTQ6_
++ _$s8cryptexd12DaemonServerC5startyyYaKFTY0_
++ _$s8cryptexd12DaemonServerC5startyyYaKFTY1_
++ _$s8cryptexd12DaemonServerC5startyyYaKFTY2_
++ _$s8cryptexd12DaemonServerC5startyyYaKFTY4_
++ _$s8cryptexd12DaemonServerC5startyyYaKFTY5_
++ _$s8cryptexd12DaemonServerC5startyyYaKFTY7_
++ _$s8cryptexd12DaemonServerC5startyyYaKFTY8_
++ _$s8cryptexd12DaemonServerC5startyyYaKFTo
++ _$s8cryptexd12DaemonServerC5startyyYaKFTu
++ _$s8cryptexd12DaemonServerC5startyyYaKFyyYacfU_To
++ _$s8cryptexd12DaemonServerC5startyyYaKFyyYacfU_ToTA
++ _$s8cryptexd12DaemonServerC5startyyYaKFyyYacfU_ToTATQ0_
++ _$s8cryptexd12DaemonServerC5startyyYaKFyyYacfU_ToTATu
++ _$s8cryptexd12DaemonServerC5startyyYaKFyyYacfU_ToTQ1_
++ _$s8cryptexd12DaemonServerC5startyyYaKFyyYacfU_ToTY0_
++ _$s8cryptexd12DaemonServerC5startyyYaKFyyYacfU_ToTu
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKF
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFAHyYaKcfU_
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFAHyYaKcfU_TA
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFAHyYaKcfU_TATQ0_
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFAHyYaKcfU_TATu
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFAHyYaKcfU_TQ1_
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFAHyYaKcfU_TY0_
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFAHyYaKcfU_Tu
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFAHyYaKcfU_yScCyAHs5Error_pGXEfU_
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFAHyYaKcfU_yScCyAHs5Error_pGXEfU_TA
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFAHyYaKcfU_yScCyAHs5Error_pGXEfU_ySo10CFErrorRefaSgcfU_
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFAHyYaKcfU_yScCyAHs5Error_pGXEfU_ySo10CFErrorRefaSgcfU_TA
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFTQ1_
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFTY0_
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFTY2_
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFTY3_
++ _$s8cryptexd12DaemonServerC6handle7request10CryptexKit022ResponseInstallBuiltinF0VAF07RequestijF0Vn_tYaKFTu
++ _$s8cryptexd12DaemonServerC6server07CryptexC00C0Cvg
++ _$s8cryptexd12DaemonServerC6server07CryptexC00C0CvpMV
++ _$s8cryptexd12DaemonServerC6server07CryptexC00C0CvpWvd
++ _$s8cryptexd12DaemonServerCACycfC
++ _$s8cryptexd12DaemonServerCACycfc
++ _$s8cryptexd12DaemonServerCACycfcTo
++ _$s8cryptexd12DaemonServerCMF
++ _$s8cryptexd12DaemonServerCMa
++ _$s8cryptexd12DaemonServerCMf
++ _$s8cryptexd12DaemonServerCMn
++ _$s8cryptexd12DaemonServerCN
++ _$s8cryptexd12DaemonServerCfD
++ _$s8cryptexd12DaemonServerCfETo
++ _$s8cryptexd19cryptex_server_inityyF
++ _$s8cryptexd19cryptex_server_inityyFyyYacfU_
++ _$s8cryptexd19cryptex_server_inityyFyyYacfU_TA
++ _$s8cryptexd19cryptex_server_inityyFyyYacfU_TATQ0_
++ _$s8cryptexd19cryptex_server_inityyFyyYacfU_TATu
++ _$s8cryptexd19cryptex_server_inityyFyyYacfU_TQ0_
++ _$s8cryptexd19cryptex_server_inityyFyyYacfU_TY1_
++ _$s8cryptexd19cryptex_server_inityyFyyYacfU_TY2_
++ _$s8cryptexd19cryptex_server_inityyFyyYacfU_Tu
++ _$s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tF
++ _$s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_n
++ _$s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_nTA
++ _$s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_nTATQ0_
++ _$s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_nTATu
++ _$s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_nTQ2_
++ _$s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_nTY0_
++ _$s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_nTY1_
++ _$s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_nTY3_
++ _$s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_nTY4_
++ _$s8cryptexd30cryptex_server_create_endpoint10completionyySo13OS_xpc_object_pSgcn_tFyyYacfU_Tf2nni_nTu
++ _$s8cryptexd34cryptex_server_bootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntF
++ _$s8cryptexd34cryptex_server_bootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFTm
++ _$s8cryptexd34cryptex_server_bootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_n
++ _$s8cryptexd34cryptex_server_bootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTA
++ _$s8cryptexd34cryptex_server_bootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTATQ0_
++ _$s8cryptexd34cryptex_server_bootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTATu
++ _$s8cryptexd34cryptex_server_bootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTQ1_
++ _$s8cryptexd34cryptex_server_bootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTY0_
++ _$s8cryptexd34cryptex_server_bootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTY2_
++ _$s8cryptexd34cryptex_server_bootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTY3_
++ _$s8cryptexd34cryptex_server_bootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTu
++ _$s8cryptexd36cryptex_server_unbootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntF
++ _$s8cryptexd36cryptex_server_unbootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_n
++ _$s8cryptexd36cryptex_server_unbootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTA
++ _$s8cryptexd36cryptex_server_unbootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTATQ0_
++ _$s8cryptexd36cryptex_server_unbootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTATu
++ _$s8cryptexd36cryptex_server_unbootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTQ1_
++ _$s8cryptexd36cryptex_server_unbootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTY0_
++ _$s8cryptexd36cryptex_server_unbootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTY2_
++ _$s8cryptexd36cryptex_server_unbootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTY3_
++ _$s8cryptexd36cryptex_server_unbootstrap_pkg_async7dpmPath0B2Id3ctx10completionySPys4Int8VG_AISvSgnyAJ_SpyAHGSgtXCntFyyYacfU_Tf2nnnnii_nTu
++ _$s8cryptexd6logger2os6LoggerVvau
++ _$s8cryptexd6logger2os6LoggerVvp
++ _$s8cryptexd6logger_WZ
++ _$s8cryptexd6logger_Wz
++ _$s8cryptexd6serverAA12DaemonServerCSgvau
++ _$s8cryptexd6serverAA12DaemonServerCSgvp
++ _$sBi64_WV
++ _$sSS7cStringSSSPys4Int8VG_tcfC
++ _$sSaySo24OS_dispatch_queue_serialC8DispatchE10AttributesVGMR
++ _$sSaySo24OS_dispatch_queue_serialC8DispatchE10AttributesVGMd
++ _$sSaySo24OS_dispatch_queue_serialC8DispatchE10AttributesVGSayxGSTsWL
++ _$sSaySo24OS_dispatch_queue_serialC8DispatchE10AttributesVGSayxGSTsWl
++ _$sSayxGSTsMc
++ _$sScC6resume8throwingyq_n_tF
++ _$sScC6resume9returningyxn_tF
++ _$sScCy10CryptexKit022ResponseInstallBuiltinA0Vs5Error_pGMR
++ _$sScCy10CryptexKit022ResponseInstallBuiltinA0Vs5Error_pGMd
++ _$sScM6sharedScMvgZ
++ _$sScMMa
++ _$sScMScAsWP
++ _$sScT5valuexvg
++ _$sScT5valuexvgTu
++ _$sScTss5Error_pRs_rlE8detached4name8priority9operationScTyxsAA_pGSSSg_ScPSgxyYaKYAcntFZ10CryptexKit022ResponseInstallBuiltinF0V_Tt2g5
++ _$sScTss5NeverORs_rlE4name8priority9operationScTyxABGSSSg_ScPSgxyYaYAcntcfCyt_Tt2g5
++ _$sSo10CFErrorRefaABs5Error10FoundationWL
++ _$sSo10CFErrorRefaML
++ _$sSo10CFErrorRefaMa
++ _$sSo10CFErrorRefaMf
++ _$sSo10CFErrorRefaMn
++ _$sSo10CFErrorRefaSgIegg_ACIeyBy_TR
++ _$sSo10CFErrorRefas5Error10FoundationMc
++ _$sSo13OS_xpc_object_pSgIeyBy_ABIegg_TRTA
++ _$sSo13os_log_type_ta0A0E5errorABvgZ
++ _$sSo17OS_dispatch_queueC8DispatchE20AutoreleaseFrequencyO8workItemyA2EmFWC
++ _$sSo17OS_dispatch_queueC8DispatchE20AutoreleaseFrequencyOMa
++ _$sSo24OS_dispatch_queue_serialC8DispatchE10AttributesVAEs10SetAlgebraACWL
++ _$sSo24OS_dispatch_queue_serialC8DispatchE10AttributesVMa
++ _$sSo24OS_dispatch_queue_serialC8DispatchE10AttributesVMn
++ _$sSo24OS_dispatch_queue_serialC8DispatchE10AttributesVs10SetAlgebraACMc
++ _$sSo24OS_dispatch_queue_serialC8DispatchE5label3qos10attributes20autoreleaseFrequency6targetABSS_AC0E3QoSVAbCE10AttributesVSo0a1_b1_C0CACE011AutoreleaseJ0OANSgtcfC
++ _$sSo24OS_dispatch_queue_serialCML
++ _$sSo24OS_dispatch_queue_serialCMa
++ _$sSo29cryptex_install_persistence_taMB
++ _$sSo29cryptex_install_persistence_taML
++ _$sSo29cryptex_install_persistence_taMa
++ _$sSo29cryptex_install_persistence_taMaTm
++ _$sSo29cryptex_install_persistence_taMf
++ _$sSo29cryptex_install_persistence_taMn
++ _$sSo8NSObjectCSgMR
++ _$sSo8NSObjectCSgMd
++ _$sSo8NSObjectCSgWOhTm
++ _$sSoMXM
++ _$ss10SetAlgebraPyxqd__ncSTRd__7ElementQyd__ACRtzlufCTj
++ _$ss23_ContiguousArrayStorageCMn
++ _$ss23_ContiguousArrayStorageCy6System8FilePathVGMR
++ _$ss23_ContiguousArrayStorageCy6System8FilePathVGMd
++ _$ss26DefaultStringInterpolationV06appendC0yyxlF
++ _$ss31withCheckedThrowingContinuation9isolation8function_xScA_pSgYi_SSyScCyxs5Error_pGXEtYaKlF
++ _$ss31withCheckedThrowingContinuation9isolation8function_xScA_pSgYi_SSyScCyxs5Error_pGXEtYaKlFTu
++ _$ss4Int8VMn
++ _$ss5ErrorMp
++ _$ss5ErrorWS
++ _$ss5Error_pMR
++ _$ss5Error_pMd
++ _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5
++ _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TA
++ _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TATQ0_
++ _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TATu
++ _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5TQ0_
++ _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tg5Tu
++ _OBJC_CLASS_$_NSLock
++ _OBJC_CLASS_$_OS_dispatch_queue_serial
++ _OBJC_CLASS_$__TtC8cryptexd12DaemonServer
++ _OBJC_METACLASS_$__TtC8cryptexd12DaemonServer
++ __DATA__TtC8cryptexd12DaemonServer
++ __INSTANCE_METHODS__TtC8cryptexd12DaemonServer
++ __IVARS__TtC8cryptexd12DaemonServer
++ __METACLASS_DATA__TtC8cryptexd12DaemonServer
++ __OBJC_$_CATEGORY_INSTANCE_METHODS_NSLock_$_With
++ __OBJC_$_CATEGORY_NSLock_$_With
++ ____codex_bootstrap_continue_block_invoke
++ ____codex_install_builtin_cryptex_continue_block_invoke
++ ____codex_install_builtin_cryptex_continue_block_invoke_2
++ ____quire_abort_package_async_block_invoke
++ ____quire_abort_pkg_completion_block_invoke
++ ____quire_unbootstrap_package_async_block_invoke
++ ____quire_unbootstrap_pkg_completion_block_invoke
++ ____remote_service_install_file_recv_block_invoke_2
++ ___block_descriptor_52_e8_32s40r_e5_v8?0l
++ ___block_descriptor_60_e8_32s40r_e5_v8?0l
++ ___block_descriptor_64_e8_32s40r48r56r_e8_v12?0i8l
++ ___block_descriptor_88_e8_32s40s48r_e35_v36?0^{__CFError=}8i16i20i24i28i32l
++ ___codex_install_builtin_cryptex_block_invoke
++ ___codex_install_builtin_cryptex_block_invoke_2
++ ___copy_constructor_8_8_t0w24_s24_t32w88_s120_s128_s136_t144w16
++ ___copy_helper_block_e8_32s40r48r56r
++ ___destroy_helper_block_e8_32s40r48r56r
++ ___quire_set_mount_point_block_invoke
++ ___quire_set_mount_point_block_invoke_2
++ ___quire_unbootstrap_services_block_invoke.46
++ ___quire_unbootstrap_trust_cache_block_invoke.66
++ ___quire_unbootstrap_trust_cache_block_invoke.71
++ ___remote_service_install_file_recv_block_invoke.33
++ ___remote_service_install_file_recv_block_invoke.40
++ ___remote_service_install_file_recv_block_invoke.42
++ ___remote_service_install_file_recv_block_invoke_2.39
++ ___remote_service_install_file_recv_block_invoke_2.41
++ ___remote_service_install_file_recv_block_invoke_2.43
++ ___remote_service_list_continue_block_invoke.87
++ ___remote_service_uninstall_block_invoke.83
++ ___swift_allocate_value_buffer
++ ___swift_instantiateConcreteTypeFromMangledNameAbstractV2
++ ___swift_project_value_buffer
++ __block_descriptor_tmp.15
++ __block_descriptor_tmp.17
++ __block_descriptor_tmp.18
++ __block_descriptor_tmp.19
++ __block_descriptor_tmp.21
++ __block_descriptor_tmp.25
++ __block_descriptor_tmp.26
++ __block_descriptor_tmp.35
++ __block_descriptor_tmp.41
++ __block_descriptor_tmp.45
++ __block_descriptor_tmp.49
++ __block_descriptor_tmp.52
++ __block_descriptor_tmp.62
++ __block_descriptor_tmp.65
++ __block_descriptor_tmp.74
++ __block_descriptor_tmp.89
++ __block_descriptor_tmp.91
++ __block_descriptor_tmp.92
++ __block_descriptor_tmp.93
++ __block_descriptor_tmp.94
++ __block_descriptor_tmp.95
++ __block_descriptor_tmp.97
++ __block_descriptor_tmp.98
++ __block_descriptor_tmp.99
++ __block_literal_global.50
++ __codex_bootstrap_do_completion
++ __codex_install_builtin_cryptex_block_invoke.22
++ __codex_install_do_completion
++ __codex_install_state_destroy
++ __cryptex_asset_type_asset_root
++ __cryptex_asset_type_content_root
++ __quire_abort_pkg_completion
++ __quire_attach_dispatch_do_block
++ __quire_bootstrap_pkg_completion
++ __quire_set_mount_point_block_invoke.cold.1
++ __quire_set_mount_point_block_invoke.cold.2
++ __quire_unbootstrap_continue3
++ __quire_unbootstrap_pkg_completion
++ __swiftEmptyArrayStorage
++ __swift_FORCE_LOAD_$_swiftOSLog
++ __swift_FORCE_LOAD_$_swiftOSLog_$_cryptexd
++ __swift_stdlib_bridgeErrorToNSError
++ __xpc_create_from_plist_fd
++ _block_copy_helper
++ _block_descriptor
++ _block_destroy_helper
++ _codex_bootstrap_continue2.cold.1
++ _codex_bootstrap_f
++ _codex_import_core_continue.cold.1
++ _codex_install_builtin_cryptex
++ _codex_install_f
++ _cryptex_asset_is_open
++ _cryptex_asset_new_closed
++ _cryptex_asset_open
++ _cryptex_asset_open_sealed
++ _cryptex_core_is_sealed
++ _cryptex_server_bootstrap_pkg_async
++ _cryptex_server_create_endpoint
++ _cryptex_server_init
++ _cryptex_server_unbootstrap_pkg_async
++ _cryptex_target_async
++ _dup
++ _launch_load_jetsam_properties_path
++ _module3UUID
++ _objc_msgSend$getTmpfsSize:
++ _objc_msgSend$init
++ _objc_msgSend$lock
++ _objc_msgSend$unlock
++ _objc_msgSend$unmountTmpfs:
++ _objc_msgSend$with:
++ _protex_stage_do_completion
++ _protex_stage_f
++ _quire_set_mount_point
++ _swift_allocError
++ _swift_beginAccess
++ _swift_errorRetain
++ _swift_getErrorValue
++ _swift_getForeignTypeMetadata
++ _swift_getObjCClassMetadata
++ _swift_getTypeByMangledNameInContextInMetadataState2
++ _swift_getWitnessTable
++ _swift_once
++ _swift_slowAlloc
++ _swift_slowDealloc
++ _swift_task_isCurrentExecutor
++ _swift_task_reportUnexpectedExecutor
++ _swift_willThrow
++ _symbolic SS
++ _symbolic Say_____G So24OS_dispatch_queue_serialC8DispatchE10AttributesV
++ _symbolic ScCy___________pG 10CryptexKit022ResponseInstallBuiltinA0V s5ErrorP
++ _symbolic So8NSObjectCSg
++ _symbolic SvSg
++ _symbolic SvSgSpy_____GSgIetCyy_ s4Int8V
++ _symbolic _____ 6System8FilePathV
++ _symbolic _____ 8cryptexd12DaemonServerC
++ _symbolic _____ So29cryptex_install_persistence_ta
++ _symbolic _____Sg 13CryptexServer03PkgB0C
++ _symbolic ______p s5ErrorP
++ _symbolic ______pSgIegg_ So13OS_xpc_objectP
++ _symbolic ______pSgIeyBy_ So13OS_xpc_objectP
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 6System8FilePathV
++ _validateModule3
++ codex_install_builtin_cryptex.cold.1
++ codex_install_f.cold.1
++ cryptexd.m
++ objectdestroy.16Tm
++ objectdestroy.29Tm
++ objectdestroy.38Tm
++ pipeline_start_state_alloc.cold.1
+- $sIeAgH_ytIeAgHr_TRTA.39
+- $sIeAgH_ytIeAgHr_TRTA.39TQ0_
+- $sIeAgH_ytIeAgHr_TRTA.39Tu
+- $sIeghH_IeAgH_TRTA.34
+- $sIeghH_IeAgH_TRTA.34TQ0_
+- $sIeghH_IeAgH_TRTA.34Tu
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tgq5TA.21
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tgq5TA.21TQ0_
+- $sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tgq5TA.21Tu
+- /AppleInternal/Library/BuildRoots/4~CHS8ugAC9fmPeYW9DB4lOxZv_S_VumzQZQhlC68/Library/Caches/com.apple.xbs/Sources/AppleMobileFileIntegrity_libs/libamfi/
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.3.Internal.sdk/usr/local/lib/dyld/libamfi.a(libamfi.o)
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex.build/cryptexd.build/DerivedSources/
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex.build/cryptexd.build/DerivedSources/arm64e/normal/
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/InventoryXPC.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/aks.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/amfi.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/apfs.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/authinstall.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/bin_trampoline.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/cf-ca67e0acb66b7a83bc75d1bfe936f224.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/codex.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/collation_map.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/cryptexd.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/cryptexd.swiftmodule
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/cryptexd_objc.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/cryptexd_vers.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/daemon.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/darwin_version.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/devmode_sysctl.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/dyld_shared_region.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/event_server.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/fs.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/hdi-f3290d6679477dc6c53713375272bab3.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/hdi_graft.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/img4.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/img4_xpc.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/inventory_xpc.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/iokit.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/launch_util.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/launchd_session.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/path.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/proc.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/protex.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/python.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/quire.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/resource.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/restricted_exec_mode_sysctl.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sandboxing.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/session.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sm.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub_codex.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub_codex_xpc.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub_collation.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub_daemon.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub_endpoint_lookup.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub_mount.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub_pipeline.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub_remote_service.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub_session.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub_upgrade_abort.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub_upgrade_lock.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/sub_upgrade_trampoline.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/upgrade_sequencer.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/upgrade_sysctl.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/usermanager.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/view.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/watchdog.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Binaries/libcryptex_executables/install/TempContent/Objects/libcryptex_executables-589.80.10~496/cryptexd/RELEASE_ARM64E/xpc_entitlements.o
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Sources/libcryptex_executables/cryptexd/
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Sources/libcryptex_executables/cryptexd/sm/
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Sources/libcryptex_executables/cryptexd/sub/
+- /AppleInternal/Library/BuildRoots/4~CHTNugBK_0pStW2VcQy3aQ8jkcrSqD_A-n9XNLI/Library/Caches/com.apple.xbs/Sources/libcryptex_executables/hlutil/
+- GCC_except_table28
+- GCC_except_table32
+- GCC_except_table33
+- InventoryXPC.swift
+- _$s13CryptexServer0B0C15createAnonymous5queue19persistentInventory09ephemeralG0ACXDSo012OS_dispatch_E7_serialC_AA0G0CSgALtKFZ
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKF
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFTQ1_
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFTY0_
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFTY2_
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFTo
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFTq
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFTu
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_To
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTA
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTATQ0_
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTATu
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTQ1_
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTY0_
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTY2_
+- _$s8cryptexd12InventoryXPCC14createEndpointSo13OS_xpc_object_pyYaKFyyYacfU_ToTu
+- _$s8cryptexd12InventoryXPCC5queueACSo012OS_dispatch_D7_serialC_tKcfC
+- _$s8cryptexd12InventoryXPCC5queueACSo012OS_dispatch_D7_serialC_tKcfCTq
+- _$s8cryptexd12InventoryXPCC5queueACSo012OS_dispatch_D7_serialC_tKcfc
+- _$s8cryptexd12InventoryXPCC5queueACSo012OS_dispatch_D7_serialC_tKcfcTo
+- _$s8cryptexd12InventoryXPCC5startyyYaKF
+- _$s8cryptexd12InventoryXPCC5startyyYaKFTQ1_
+- _$s8cryptexd12InventoryXPCC5startyyYaKFTY0_
+- _$s8cryptexd12InventoryXPCC5startyyYaKFTo
+- _$s8cryptexd12InventoryXPCC5startyyYaKFTq
+- _$s8cryptexd12InventoryXPCC5startyyYaKFTu
+- _$s8cryptexd12InventoryXPCC5startyyYaKFyyYacfU_To
+- _$s8cryptexd12InventoryXPCC5startyyYaKFyyYacfU_ToTA
+- _$s8cryptexd12InventoryXPCC5startyyYaKFyyYacfU_ToTATQ0_
+- _$s8cryptexd12InventoryXPCC5startyyYaKFyyYacfU_ToTATu
+- _$s8cryptexd12InventoryXPCC5startyyYaKFyyYacfU_ToTQ1_
+- _$s8cryptexd12InventoryXPCC5startyyYaKFyyYacfU_ToTY0_
+- _$s8cryptexd12InventoryXPCC5startyyYaKFyyYacfU_ToTY2_
+- _$s8cryptexd12InventoryXPCC5startyyYaKFyyYacfU_ToTu
+- _$s8cryptexd12InventoryXPCC6server13CryptexServer0F0Cvg
+- _$s8cryptexd12InventoryXPCC6server13CryptexServer0F0CvpMV
+- _$s8cryptexd12InventoryXPCC6server13CryptexServer0F0CvpWvd
+- _$s8cryptexd12InventoryXPCCACycfC
+- _$s8cryptexd12InventoryXPCCACycfc
+- _$s8cryptexd12InventoryXPCCACycfcTo
+- _$s8cryptexd12InventoryXPCCMF
+- _$s8cryptexd12InventoryXPCCMa
+- _$s8cryptexd12InventoryXPCCMf
+- _$s8cryptexd12InventoryXPCCMn
+- _$s8cryptexd12InventoryXPCCN
+- _$s8cryptexd12InventoryXPCCfD
+- _$s8cryptexd12InventoryXPCCfETo
+- _$sScPSgWOh
+- _OBJC_CLASS_$__TtC8cryptexd12InventoryXPC
+- _OBJC_METACLASS_$__TtC8cryptexd12InventoryXPC
+- _OUTLINED_FUNCTION_18
+- _OUTLINED_FUNCTION_19
+- _OUTLINED_FUNCTION_20
+- _TCTypeConfig
+- __45+[CollationMap removeEntryForUser:withValue:]_block_invoke.cold.3
+- __45+[CollationMap removeEntryForUser:withValue:]_block_invoke.cold.4
+- __DATA__TtC8cryptexd12InventoryXPC
+- __INSTANCE_METHODS__TtC8cryptexd12InventoryXPC
+- __IVARS__TtC8cryptexd12InventoryXPC
+- __METACLASS_DATA__TtC8cryptexd12InventoryXPC
+- __NSGetArgc
+- __NSGetArgv
+- __NSGetEnviron
+- __NSGetExecutablePath
+- ____quire_bootstrap_abort_with_error_block_invoke_2
+- ____quire_unbootstrap_continue2_block_invoke
+- ___block_descriptor_32_e17_v16?0"NSError"8l
+- ___block_descriptor_40_e8_32bs_e37_v24?0"<OS_xpc_object>"8"NSError"16l
+- ___block_descriptor_48_e8_32r40r_e8_v12?0i8l
+- ___block_descriptor_52_e8_32s_e5_v8?0l
+- ___block_descriptor_88_e8_32s40s48r_e23_v32?0i8i12i16i20i24i28l
+- ___copy_constructor_8_8_t0w24_s24_t32w88_s120_s128_s136_t144w2
+- ___copy_helper_block_e8_32b
+- ___inventory_xpc_create_endpoint_block_invoke
+- ___inventory_xpc_init_block_invoke
+- ___inventory_xpc_queue_block_invoke
+- ___quire_unbootstrap_services_block_invoke.43
+- ___quire_unbootstrap_trust_cache_block_invoke.59
+- ___quire_unbootstrap_trust_cache_block_invoke.64
+- ___remote_service_install_file_recv_block_invoke.34
+- ___remote_service_install_file_recv_block_invoke.35
+- ___remote_service_list_continue_block_invoke.82
+- ___remote_service_uninstall_block_invoke.76
+- __block_descriptor_tmp.14
+- __block_descriptor_tmp.22
+- __block_descriptor_tmp.31
+- __block_descriptor_tmp.37
+- __block_descriptor_tmp.38
+- __block_descriptor_tmp.39
+- __block_descriptor_tmp.44
+- __block_descriptor_tmp.47
+- __block_descriptor_tmp.58
+- __block_descriptor_tmp.63
+- __block_descriptor_tmp.67
+- __block_descriptor_tmp.78
+- __block_descriptor_tmp.82
+- __block_descriptor_tmp.84
+- __block_descriptor_tmp.85
+- __block_literal_global.4
+- __block_literal_global.45
+- __cryptex_asset_type_root
+- __daemon_opts
+- __img4_chip_ap_software_ff00
+- __img4_chip_ap_software_ff01
+- __img4_chip_ap_software_ff06
+- __img4_chip_ap_supplemental
+- __img4_chip_cryptex1_asset
+- __img4_chip_cryptex1_asset_code_load
+- __img4_chip_cryptex1_boot_reduced
+- __img4_chip_cryptex1_generic_supplemental
+- _acquireHead
+- _addLinkAtHead
+- _amfi_check_dyld_policy_for_pid
+- _amfi_check_dyld_policy_self
+- _amfi_load_trust_cache
+- _codex_bootstrap
+- _codex_install
+- _cryptex_asset_copy
+- _dispatch_queue_attr_make_with_autorelease_frequency
+- _firmwareExecuteCallback
+- _firmwareFlagsDTRS
+- _firmwareFlagsSplat
+- _getopt_long
+- _getprogname
+- _hdi_copy_device_nodes.cold.6
+- _img4ChipEnvironmentCategorized
+- _img4ChipEnvironmentCryptex1Boot
+- _img4ChipEnvironmentCryptex1BootReduced
+- _img4ChipEnvironmentCryptex1Generic
+- _img4ChipEnvironmentCryptex1GenericSupplemental
+- _img4ChipEnvironmentCryptex1PreBoot
+- _img4ChipEnvironmentGlobalFF00
+- _img4ChipEnvironmentGlobalFF01
+- _img4ChipEnvironmentGlobalFF06
+- _img4ChipEnvironmentMobileAsset
+- _img4ChipEnvironmentMobileAssetCodeLoad
+- _img4ChipEnvironmentPersonalized
+- _img4ChipEnvironmentSupplemental
+- _img4NonceDomainCryptex
+- _img4NonceDomainDDI
+- _img4NonceDomainEphemeralCryptex
+- _img4NonceDomainPDI
+- _img4NonceDomainTrustCache
+- _img4_chip_select_categorized_ap
+- _img4_chip_select_cryptex1_boot
+- _img4_chip_select_cryptex1_preboot
+- _img4_firmware_attach_manifest
+- _img4_firmware_destroy
+- _img4_firmware_execute
+- _img4_firmware_init
+- _img4_firmware_init_from_buff
+- _img4_image_get_bytes
+- _inventoryXPC
+- _inventory_xpc_create_endpoint
+- _inventory_xpc_init
+- _module1EntryFlags
+- _module1EntryHashType
+- _module2EntryConstraintCategory
+- _module2EntryFlags
+- _module2EntryHashType
+- _moduleCapabilities
+- _moduleEntryConstraintCategory
+- _moduleEntryFlags
+- _moduleEntryHashType
+- _objc_msgSend$createEndpointWithCompletionHandler:
+- _objc_msgSend$initWithQueue:error:
+- _objc_msgSend$startWithCompletionHandler:
+- _objc_retainAutoreleaseReturnValue
+- _objectdestroyTm
+- _optind
+- _protex_skip_staging
+- _protex_stage_continue.cold.3
+- _protex_stage_continue.cold.4
+- _puts
+- _queryModule
+- _queryModule0
+- _queryModule1
+- _queryModule2
+- _searchChainForUUID
+- _searchRuntimeForUUID
+- _swift_release_n
+- _symbolic _____ 8cryptexd12InventoryXPCC
+- _trustCacheCheckRuntimeForUUID
+- _trustCacheGetCapabilities
+- _trustCacheGetModule
+- _trustCacheLoad
+- _trustCacheLoadModule
+- _trustCacheLoadModuleRange
+- _trustCacheLoadRange
+- _trustCacheUnload
+- _validateImage4
+- cryptexd.c
+- daemon_init.cold.14
+- daemon_init.cold.15
+- daemon_init.cold.16
+- daemon_init.cold.17
+- inventory_xpc.m
+- inventory_xpc_init.cold.1
+- inventory_xpc_queue.onceToken
+- inventory_xpc_queue.queue
+- objectdestroy.7Tm
+
+```

@@ -1,0 +1,74 @@
+## LatentSemanticMapping
+
+> `/System/Library/Frameworks/LatentSemanticMapping.framework/Versions/A/LatentSemanticMapping`
+
+```diff
+
+ 10.0.0.0.0
+-  __TEXT.__text: 0x1c268
+-  __TEXT.__auth_stubs: 0xa00
++  __TEXT.__text: 0x1bb58
++  __TEXT.__auth_stubs: 0x9e0
+   __TEXT.__const: 0x6d8
+-  __TEXT.__gcc_except_tab: 0x1d4c
++  __TEXT.__gcc_except_tab: 0x1d48
+   __TEXT.__cstring: 0x4c3
+-  __TEXT.__unwind_info: 0xc80
++  __TEXT.__unwind_info: 0xc70
+   __DATA_CONST.__got: 0x88
+-  __AUTH_CONST.__auth_got: 0x508
++  __AUTH_CONST.__auth_got: 0x4f8
+   __AUTH_CONST.__auth_ptr: 0x10
+   __AUTH_CONST.__const: 0x12f8
+   __AUTH_CONST.__cfstring: 0x240
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libicucore.A.dylib
+-  UUID: 7A6E91EA-909F-33C9-885D-BEE1B39167CA
+-  Functions: 592
+-  Symbols:   1105
++  UUID: A1C377C0-8666-33F2-871C-850FA17A9F61
++  Functions: 594
++  Symbols:   1107
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_0
++ _ZN13LSMVectorBase8AllocateEmb.cold.1
++ _ZN13LSMVectorBase8AllocateEmb.cold.2
++ _ZN13LSMVectorBase8AllocateEmb.cold.3
++ __ZNSt12length_errorC1B9nqe210106EPKc
++ __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE15__init_buf_ptrsB9nqe210106Ev
++ __ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B9nqe210106Ej
++ __ZNSt3__116__pad_and_outputB9nqe210106IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_
++ __ZNSt3__117__floyd_sift_downB9nqe210106INS_17_ClassicAlgPolicyER16LSMTupleIterCompPmEET1_S5_OT0_NS_15iterator_traitsIS5_E15difference_typeE
++ __ZNSt3__117__floyd_sift_downB9nqe210106INS_17_ClassicAlgPolicyER20LSMSparseRowIterCompPmEET1_S5_OT0_NS_15iterator_traitsIS5_E15difference_typeE
++ __ZNSt3__119basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEC1B9nqe210106Ev
++ __ZNSt3__120__throw_length_errorB9nqe210106EPKc
++ __ZNSt3__124__put_character_sequenceB9nqe210106IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m
++ __ZNSt3__14pairI9LSMVectorIjES1_IdEEC2B9nqe210106Ev
++ __ZNSt3__14pairI9LSMVectorIjES1_IfEEC2B9nqe210106Ev
++ __ZNSt3__14pairI9LSMVectorIjES2_EC2B9nqe210106Ev
++ __ZNSt3__19__sift_upB9nqe210106INS_17_ClassicAlgPolicyER16LSMTupleIterCompPmEEvT1_S5_OT0_NS_15iterator_traitsIS5_E15difference_typeE
++ __ZNSt3__19__sift_upB9nqe210106INS_17_ClassicAlgPolicyER20LSMSparseRowIterCompPmEEvT1_S5_OT0_NS_15iterator_traitsIS5_E15difference_typeE
+- __ZNSt12length_errorC1B8ne200100EPKc
+- __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE15__init_buf_ptrsB8ne200100Ev
+- __ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8ne200100Ej
+- __ZNSt3__116__pad_and_outputB8ne200100IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_
+- __ZNSt3__117__floyd_sift_downB8ne200100INS_17_ClassicAlgPolicyER16LSMTupleIterCompPmEET1_S5_OT0_NS_15iterator_traitsIS5_E15difference_typeE
+- __ZNSt3__117__floyd_sift_downB8ne200100INS_17_ClassicAlgPolicyER20LSMSparseRowIterCompPmEET1_S5_OT0_NS_15iterator_traitsIS5_E15difference_typeE
+- __ZNSt3__119basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEC1B8ne200100Ev
+- __ZNSt3__120__throw_length_errorB8ne200100EPKc
+- __ZNSt3__124__put_character_sequenceB8ne200100IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m
+- __ZNSt3__14pairI9LSMVectorIjES1_IdEEC2B8ne200100Ev
+- __ZNSt3__14pairI9LSMVectorIjES1_IfEEC2B8ne200100Ev
+- __ZNSt3__14pairI9LSMVectorIjES2_EC2B8ne200100Ev
+- __ZNSt3__19__sift_upB8ne200100INS_17_ClassicAlgPolicyER16LSMTupleIterCompPmEEvT1_S5_OT0_NS_15iterator_traitsIS5_E15difference_typeE
+- __ZNSt3__19__sift_upB8ne200100INS_17_ClassicAlgPolicyER20LSMSparseRowIterCompPmEEvT1_S5_OT0_NS_15iterator_traitsIS5_E15difference_typeE
+- _atan
+- _atanf
+
+```

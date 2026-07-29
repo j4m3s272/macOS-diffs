@@ -1,0 +1,1041 @@
+## ProactiveSummarization
+
+> `/System/Library/PrivateFrameworks/ProactiveSummarization.framework/Versions/A/ProactiveSummarization`
+
+```diff
+
+-1303.11.0.0.0
+-  __TEXT.__text: 0x15b48c
+-  __TEXT.__auth_stubs: 0x3630
++1311.6.0.0.0
++  __TEXT.__text: 0x157794
++  __TEXT.__auth_stubs: 0x3610
+   __TEXT.__objc_methlist: 0x58c
+-  __TEXT.__const: 0x10430
++  __TEXT.__const: 0x10448
+   __TEXT.__dlopen_cstrs: 0x56
+   __TEXT.__oslogstring: 0x642b
+-  __TEXT.__swift5_typeref: 0x3d92
+-  __TEXT.__cstring: 0xa73d
++  __TEXT.__swift5_typeref: 0x3d30
++  __TEXT.__cstring: 0x934f
+   __TEXT.__swift5_fieldmd: 0x38c8
+-  __TEXT.__constg_swiftt: 0x3024
+-  __TEXT.__swift5_reflstr: 0x36bd
+-  __TEXT.__swift5_capture: 0x14e0
++  __TEXT.__constg_swiftt: 0x300c
++  __TEXT.__swift5_reflstr: 0x36ad
++  __TEXT.__swift5_capture: 0x14d0
+   __TEXT.__swift5_protos: 0x3c
+   __TEXT.__swift5_proto: 0xb8c
+   __TEXT.__swift5_types: 0x4b0
+
+   __TEXT.__swift5_builtin: 0x12c
+   __TEXT.__swift5_mpenum: 0x60
+   __TEXT.__swift5_assocty: 0x318
+-  __TEXT.__gcc_except_tab: 0x100
+-  __TEXT.__unwind_info: 0x58c8
+-  __TEXT.__eh_frame: 0xf80c
+-  __TEXT.__objc_classname: 0x19c
+-  __TEXT.__objc_methname: 0x2926
+-  __TEXT.__objc_methtype: 0x469
+-  __TEXT.__objc_stubs: 0x640
+-  __DATA_CONST.__got: 0xfa8
+-  __DATA_CONST.__const: 0x1d0
++  __TEXT.__gcc_except_tab: 0x10c
++  __TEXT.__unwind_info: 0x56e0
++  __TEXT.__eh_frame: 0xf218
++  __TEXT.__objc_classname: 0xa35
++  __TEXT.__objc_methname: 0x34bf
++  __TEXT.__objc_methtype: 0x847
++  __TEXT.__objc_stubs: 0x2d80
++  __DATA_CONST.__got: 0xfc8
++  __DATA_CONST.__const: 0x1d8
+   __DATA_CONST.__objc_classlist: 0x148
+   __DATA_CONST.__objc_catlist: 0x8
+   __DATA_CONST.__objc_protolist: 0xc0
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0xd50
++  __DATA_CONST.__objc_selrefs: 0xd38
+   __DATA_CONST.__objc_protorefs: 0x60
+   __DATA_CONST.__objc_superrefs: 0x10
+-  __AUTH_CONST.__auth_got: 0x1b28
+-  __AUTH_CONST.__auth_ptr: 0x940
+-  __AUTH_CONST.__const: 0x9088
++  __AUTH_CONST.__auth_got: 0x1b18
++  __AUTH_CONST.__auth_ptr: 0x938
++  __AUTH_CONST.__const: 0x9060
+   __AUTH_CONST.__cfstring: 0xa0
+   __AUTH_CONST.__objc_const: 0x2ea8
+-  __AUTH.__objc_data: 0x1e0
++  __AUTH.__objc_data: 0x168
+   __AUTH.__data: 0x1d8
+   __DATA.__objc_ivar: 0xc
+-  __DATA.__data: 0x1b08
++  __DATA.__data: 0x16f0
+   __DATA.__bss: 0x162f0
+   __DATA.__common: 0x40
+-  __DATA_DIRTY.__objc_data: 0x2d8
+-  __DATA_DIRTY.__data: 0x2270
+-  __DATA_DIRTY.__bss: 0x1400
++  __DATA_DIRTY.__objc_data: 0x350
++  __DATA_DIRTY.__data: 0x26c0
++  __DATA_DIRTY.__bss: 0x1410
+   __DATA_DIRTY.__common: 0x310
+   - /System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftQuartzCore.dylib
+   - /usr/lib/swift/libswiftRegexBuilder.dylib
++  - /usr/lib/swift/libswiftSpatial.dylib
+   - /usr/lib/swift/libswiftSynchronization.dylib
+   - /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: AE2DC3BD-C264-3473-9F70-4F0DDB7053CB
+-  Functions: 8283
+-  Symbols:   5993
++  UUID: 25FA1E7D-CC10-30D9-887B-09A62A15C5AE
++  Functions: 8791
++  Symbols:   7058
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_538
++ _OUTLINED_FUNCTION_539
++ _OUTLINED_FUNCTION_540
++ _OUTLINED_FUNCTION_541
++ _OUTLINED_FUNCTION_542
++ _OUTLINED_FUNCTION_543
++ _OUTLINED_FUNCTION_544
++ _OUTLINED_FUNCTION_545
++ _OUTLINED_FUNCTION_546
++ _OUTLINED_FUNCTION_547
++ _OUTLINED_FUNCTION_548
++ _OUTLINED_FUNCTION_549
++ _OUTLINED_FUNCTION_550
++ _OUTLINED_FUNCTION_551
++ _OUTLINED_FUNCTION_552
++ _OUTLINED_FUNCTION_553
++ _OUTLINED_FUNCTION_554
++ _OUTLINED_FUNCTION_555
++ _OUTLINED_FUNCTION_556
++ _OUTLINED_FUNCTION_557
++ _OUTLINED_FUNCTION_558
++ _OUTLINED_FUNCTION_559
++ _OUTLINED_FUNCTION_560
++ _OUTLINED_FUNCTION_561
++ _OUTLINED_FUNCTION_562
++ _OUTLINED_FUNCTION_563
++ _OUTLINED_FUNCTION_564
++ _OUTLINED_FUNCTION_565
++ _OUTLINED_FUNCTION_566
++ _OUTLINED_FUNCTION_567
++ _OUTLINED_FUNCTION_568
++ _OUTLINED_FUNCTION_569
++ _OUTLINED_FUNCTION_570
++ _OUTLINED_FUNCTION_571
++ _OUTLINED_FUNCTION_572
++ _OUTLINED_FUNCTION_573
++ _OUTLINED_FUNCTION_574
++ _OUTLINED_FUNCTION_575
++ _OUTLINED_FUNCTION_576
++ _OUTLINED_FUNCTION_577
++ _OUTLINED_FUNCTION_578
++ _OUTLINED_FUNCTION_579
++ _OUTLINED_FUNCTION_580
++ _OUTLINED_FUNCTION_581
++ _OUTLINED_FUNCTION_582
++ _OUTLINED_FUNCTION_583
++ _OUTLINED_FUNCTION_584
++ _OUTLINED_FUNCTION_585
++ _OUTLINED_FUNCTION_586
++ _OUTLINED_FUNCTION_587
++ _OUTLINED_FUNCTION_588
++ _OUTLINED_FUNCTION_589
++ _OUTLINED_FUNCTION_590
++ _OUTLINED_FUNCTION_591
++ _OUTLINED_FUNCTION_592
++ _OUTLINED_FUNCTION_593
++ _OUTLINED_FUNCTION_594
++ _OUTLINED_FUNCTION_595
++ _OUTLINED_FUNCTION_596
++ _OUTLINED_FUNCTION_597
++ _OUTLINED_FUNCTION_598
++ _OUTLINED_FUNCTION_599
++ _OUTLINED_FUNCTION_600
++ _OUTLINED_FUNCTION_601
++ _OUTLINED_FUNCTION_602
++ _OUTLINED_FUNCTION_603
++ _OUTLINED_FUNCTION_604
++ _OUTLINED_FUNCTION_605
++ _OUTLINED_FUNCTION_606
++ _OUTLINED_FUNCTION_607
++ _OUTLINED_FUNCTION_608
++ _OUTLINED_FUNCTION_609
++ _OUTLINED_FUNCTION_610
++ _OUTLINED_FUNCTION_611
++ _OUTLINED_FUNCTION_612
++ _OUTLINED_FUNCTION_613
++ _OUTLINED_FUNCTION_614
++ _OUTLINED_FUNCTION_615
++ _OUTLINED_FUNCTION_616
++ _OUTLINED_FUNCTION_617
++ _OUTLINED_FUNCTION_618
++ _OUTLINED_FUNCTION_619
++ _OUTLINED_FUNCTION_620
++ _OUTLINED_FUNCTION_621
++ _OUTLINED_FUNCTION_622
++ _OUTLINED_FUNCTION_623
++ _OUTLINED_FUNCTION_624
++ _OUTLINED_FUNCTION_625
++ _OUTLINED_FUNCTION_626
++ _OUTLINED_FUNCTION_627
++ _OUTLINED_FUNCTION_628
++ _OUTLINED_FUNCTION_629
++ _OUTLINED_FUNCTION_630
++ _OUTLINED_FUNCTION_631
++ _OUTLINED_FUNCTION_632
++ _PROTOCOLS__TtC22ProactiveSummarization29SummarizationPipelineDatabase.957
++ __swift_FORCE_LOAD_$_swiftSpatial
++ __swift_FORCE_LOAD_$_swiftSpatial_$_ProactiveSummarization
++ _objc_autorelease
++ _objc_msgSend$App
++ _objc_msgSend$ComputedMode
++ _objc_msgSend$HTMLContentDataNoCopy
++ _objc_msgSend$Intent
++ _objc_msgSend$URLForResource:withExtension:
++ _objc_msgSend$UserFocus
++ _objc_msgSend$_crossPlatformUnifiedMeContactWithKeysToFetch:error:
++ _objc_msgSend$aa_fullName
++ _objc_msgSend$aa_primaryAppleAccount
++ _objc_msgSend$accountHandles
++ _objc_msgSend$accountIdentifier
++ _objc_msgSend$accumulatedString
++ _objc_msgSend$actionsResponse
++ _objc_msgSend$addEntry:
++ _objc_msgSend$addSubparser:
++ _objc_msgSend$addTextEntry:timestamp:senderIdentifier:entryIdentifier:
++ _objc_msgSend$andPredicateWithSubpredicates:
++ _objc_msgSend$appendCustomEntityWithTag:stringRepresentation:
++ _objc_msgSend$appendInnerTextWithConsumableNode:
++ _objc_msgSend$assistantDefinedSchemas
++ _objc_msgSend$attachmentCaptions
++ _objc_msgSend$attachmentFiles
++ _objc_msgSend$attachmentNames
++ _objc_msgSend$attachmentPaths
++ _objc_msgSend$attachmentTypes
++ _objc_msgSend$attributeForKey:
++ _objc_msgSend$attributeSet
++ _objc_msgSend$authors
++ _objc_msgSend$bindNamedParam:toDouble:
++ _objc_msgSend$bindNamedParam:toInteger:
++ _objc_msgSend$bindNamedParam:toNSArray:
++ _objc_msgSend$bindNamedParam:toNSData:
++ _objc_msgSend$bindNamedParam:toNSString:
++ _objc_msgSend$bodyFetchIfNotAvailable:updateFlags:allowPartial:
++ _objc_msgSend$boolForKey:
++ _objc_msgSend$boolValue
++ _objc_msgSend$bundleForClass:
++ _objc_msgSend$bundleID
++ _objc_msgSend$cancelRequestID:
++ _objc_msgSend$caption
++ _objc_msgSend$clientWithIdentifier:
++ _objc_msgSend$closePermanently
++ _objc_msgSend$connectionWithError:
++ _objc_msgSend$contactIdentifier
++ _objc_msgSend$containerIdentifier
++ _objc_msgSend$containerURLForSecurityApplicationGroupIdentifier:
++ _objc_msgSend$content
++ _objc_msgSend$contentCreationDate
++ _objc_msgSend$contentSnippet
++ _objc_msgSend$contentTypeTree
++ _objc_msgSend$contentURL
++ _objc_msgSend$conversationIdentifier
++ _objc_msgSend$creator
++ _objc_msgSend$date
++ _objc_msgSend$dateSent
++ _objc_msgSend$defaultManager
++ _objc_msgSend$defaultStore
++ _objc_msgSend$deleted
++ _objc_msgSend$descriptorForRequiredKeysForStyle:
++ _objc_msgSend$displayName
++ _objc_msgSend$doesModeHaveIntelligentBreakthroughEnabled:
++ _objc_msgSend$domain
++ _objc_msgSend$domainIdentifier
++ _objc_msgSend$doubleValue
++ _objc_msgSend$draft
++ _objc_msgSend$emailAddressValue
++ _objc_msgSend$emailAddresses
++ _objc_msgSend$emailVIPAddressesWithCompletion:
++ _objc_msgSend$entitiesForBundleIdentifier:error:
++ _objc_msgSend$error
++ _objc_msgSend$eventBody
++ _objc_msgSend$extraData
++ _objc_msgSend$fetchContextForMailWithRequest:completion:
++ _objc_msgSend$fetchContextForMessageWithRequest:completion:
++ _objc_msgSend$fetchContextForNotificationWithRequest:completion:
++ _objc_msgSend$fetchUserActivityContentIdentifiersForBundleId:completionHandler:
++ _objc_msgSend$fileExistsAtPath:
++ _objc_msgSend$fileValue
++ _objc_msgSend$filename:subdirectory:
++ _objc_msgSend$flags
++ _objc_msgSend$floatValue
++ _objc_msgSend$genreIdentifier
++ _objc_msgSend$getDoubleForColumnName:table:
++ _objc_msgSend$getInt64ForColumnName:table:
++ _objc_msgSend$getIntegerForColumn:
++ _objc_msgSend$getIntegerForColumnName:table:
++ _objc_msgSend$getNSDataForColumnName:table:
++ _objc_msgSend$groupIdentifier
++ _objc_msgSend$html
++ _objc_msgSend$iTunesMetadata
++ _objc_msgSend$importanceConfidenceScore
++ _objc_msgSend$indexSearchableItems:deleteSearchableItemsWithIdentifiers:clientState:protectionClass:forBundleID:options:completionHandler:
++ _objc_msgSend$information
++ _objc_msgSend$init
++ _objc_msgSend$initFromNotificationData:timestamp:title:subtitle:body:badge:userInfo:bundleID:threadID:categoryID:sectionID:contactIDs:isGroupMessage:derivedData:
++ _objc_msgSend$initWithAttributes:
++ _objc_msgSend$initWithBool:
++ _objc_msgSend$initWithBuilder:
++ _objc_msgSend$initWithBundleIdentifier:allowPlaceholder:error:
++ _objc_msgSend$initWithContentType:
++ _objc_msgSend$initWithData:encoding:
++ _objc_msgSend$initWithDomain:code:userInfo:
++ _objc_msgSend$initWithDouble:
++ _objc_msgSend$initWithEntityID:
++ _objc_msgSend$initWithHTML:
++ _objc_msgSend$initWithIdentifier:
++ _objc_msgSend$initWithInteger:
++ _objc_msgSend$initWithKeyName:
++ _objc_msgSend$initWithMailID:bundleID:dateReceived:sender:recipients:subject:body:
++ _objc_msgSend$initWithMailMessage:additionalContextSignals:
++ _objc_msgSend$initWithMessageID:bundleID:dateReceived:threadID:sender:recipients:subject:body:
++ _objc_msgSend$initWithMigrationObjects:
++ _objc_msgSend$initWithModelType:safetyType:
++ _objc_msgSend$initWithName:handle:contactIdentifier:handleType:
++ _objc_msgSend$initWithName:protectionClass:bundleIdentifier:
++ _objc_msgSend$initWithOptions:
++ _objc_msgSend$initWithQueryString:queryContext:
++ _objc_msgSend$initWithQueue:operation:
++ _objc_msgSend$initWithResponseText:isRichSmartReply:
++ _objc_msgSend$initWithResponseTexts:
++ _objc_msgSend$initWithResponses:
++ _objc_msgSend$initWithStartDate:endDate:maxEvents:lastN:reversed:
++ _objc_msgSend$initWithStore:options:
++ _objc_msgSend$initWithString:
++ _objc_msgSend$initWithSuiteName:
++ _objc_msgSend$initWithTIInputContextHistory:
++ _objc_msgSend$initWithTargetClass:predicate:sortDescriptors:queryOptions:label:
++ _objc_msgSend$initWithTextMessage:additionalContextSignals:
++ _objc_msgSend$initWithThreadIdentifier:participantsIDtoNamesMap:firstPersonIDs:primaryRecipients:secondaryRecipients:infoDict:
++ _objc_msgSend$initWithTypeIdentifier:instanceIdentifier:
++ _objc_msgSend$initWithUniqueIdentifier:domainIdentifier:attributeSet:
++ _objc_msgSend$initWithUserNotification:additionalContextSignals:
++ _objc_msgSend$instanceIdentifier
++ _objc_msgSend$integerValue
++ _objc_msgSend$intentClass
++ _objc_msgSend$interactionDirection
++ _objc_msgSend$isClassCLocked
++ _objc_msgSend$isCommunicationNotification
++ _objc_msgSend$isDNUEnabled
++ _objc_msgSend$isFromMe
++ _objc_msgSend$isGroupThread
++ _objc_msgSend$isInternalBuild
++ _objc_msgSend$isLikelyJunk
++ _objc_msgSend$isLowPowerModeEnabled
++ _objc_msgSend$isMe
++ _objc_msgSend$isMessageFromKnownSender
++ _objc_msgSend$isNew
++ _objc_msgSend$isPartiallyDownloaded
++ _objc_msgSend$isRichSmartReply
++ _objc_msgSend$isTwoFactorCode
++ _objc_msgSend$isUpdate
++ _objc_msgSend$isUrgent
++ _objc_msgSend$levelForFactor:withNamespaceName:
++ _objc_msgSend$linkType
++ _objc_msgSend$mailCategories
++ _objc_msgSend$mailConversationID
++ _objc_msgSend$mailDateReceived
++ _objc_msgSend$mailFlagged
++ _objc_msgSend$mailRead
++ _objc_msgSend$mailSenderImportance
++ _objc_msgSend$mailVIP
++ _objc_msgSend$mailboxIdentifiers
++ _objc_msgSend$messageForSearchableItemIdentifier:
++ _objc_msgSend$messagePinned
++ _objc_msgSend$messageRead
++ _objc_msgSend$messageRepository
++ _objc_msgSend$messageSenderImportance
++ _objc_msgSend$messageService
++ _objc_msgSend$messageTapbackType
++ _objc_msgSend$messageType
++ _objc_msgSend$messageWithRFC822Data:sanitizeData:
++ _objc_msgSend$migrateDatabases
++ _objc_msgSend$name
++ _objc_msgSend$namespaceNameFromId:
++ _objc_msgSend$needsPriority
++ _objc_msgSend$needsSummary
++ _objc_msgSend$newStringAccumulatorWithOptions:lengthLimit:
++ _objc_msgSend$nextToken
++ _objc_msgSend$notificationCritical
++ _objc_msgSend$notificationSenderImportance
++ _objc_msgSend$notificationTimeSensitive
++ _objc_msgSend$numberOfAttachments
++ _objc_msgSend$objectForKey:
++ _objc_msgSend$ownerIdentifier
++ _objc_msgSend$parse
++ _objc_msgSend$path
++ _objc_msgSend$performConfigurableQuery:completionHandler:
++ _objc_msgSend$performQuery:limit:completionHandler:
++ _objc_msgSend$performRequests:onImageURL:withIdentifier:completionHandler:
++ _objc_msgSend$personHandle
++ _objc_msgSend$personNameComponentsFromString:
++ _objc_msgSend$phoneNumbers
++ _objc_msgSend$policyWithEntityMetadata:
++ _objc_msgSend$predicateForContactsMatchingHandleStrings:
++ _objc_msgSend$predicateForContactsWithIdentifiers:
++ _objc_msgSend$predicateForExcludingMessagesInMailboxesWithTypes:
++ _objc_msgSend$predicateForMessagesInConversation:
++ _objc_msgSend$prepAndRunQuery:onPrep:onRow:onError:
++ _objc_msgSend$prewarm
++ _objc_msgSend$processInfo
++ _objc_msgSend$properties
++ _objc_msgSend$propertyListWithData:options:format:error:
++ _objc_msgSend$protection
++ _objc_msgSend$protectionClass
++ _objc_msgSend$provideDataForBundle:identifier:type:completionHandler:
++ _objc_msgSend$providerDataTypeIdentifiers
++ _objc_msgSend$psu_criticalIndexWithName:protectionClass:bundleIdentifier:
++ _objc_msgSend$publisherWithOptions:
++ _objc_msgSend$publisherWithUseCase:options:
++ _objc_msgSend$quotedRegions
++ _objc_msgSend$reaction
++ _objc_msgSend$reactionType
++ _objc_msgSend$read
++ _objc_msgSend$recentMessagesSinceDate:conversationIdentifier:appBundleId:incomingMessageID:limit:options:completionHandler:
++ _objc_msgSend$recipients
++ _objc_msgSend$referencedMessage
++ _objc_msgSend$registerForTaskWithIdentifier:usingQueue:launchHandler:
++ _objc_msgSend$removeObjectForKey:
++ _objc_msgSend$repliesResponse
++ _objc_msgSend$requestRepresentationWithOptions:completionHandler:
++ _objc_msgSend$requiresFollowUp
++ _objc_msgSend$responseText
++ _objc_msgSend$responses
++ _objc_msgSend$resultWithTimeout:error:
++ _objc_msgSend$results
++ _objc_msgSend$runAfterDelaySeconds:coalescingBehavior:
++ _objc_msgSend$runBlockWhenDeviceIsClassCUnlocked:
++ _objc_msgSend$searchableMessageID
++ _objc_msgSend$senderAddress
++ _objc_msgSend$sentenceEmbeddingForLanguage:
++ _objc_msgSend$service
++ _objc_msgSend$serviceName
++ _objc_msgSend$setAttachmentCaptions:
++ _objc_msgSend$setAttribute:forKey:
++ _objc_msgSend$setBundleIDs:
++ _objc_msgSend$setCompletionHandler:
++ _objc_msgSend$setCreator:
++ _objc_msgSend$setDuration:
++ _objc_msgSend$setEntryIdentifier:
++ _objc_msgSend$setFetchAttributes:
++ _objc_msgSend$setFoundItemsHandler:
++ _objc_msgSend$setFoundMessageBodyElementBlock:
++ _objc_msgSend$setFoundTextBlock:
++ _objc_msgSend$setFoundWhitespaceBlock:
++ _objc_msgSend$setInformation:
++ _objc_msgSend$setIsUpdate:
++ _objc_msgSend$setIsUrgent:
++ _objc_msgSend$setNetworkUsage:
++ _objc_msgSend$setObject:forKey:
++ _objc_msgSend$setPrimaryRecipientIdentifiers:
++ _objc_msgSend$setPriority:
++ _objc_msgSend$setProviderDataTypeIdentifiers:
++ _objc_msgSend$setReason:
++ _objc_msgSend$setRequestedRepresentation:
++ _objc_msgSend$setRequiresExternalPower:
++ _objc_msgSend$setResourceIntensive:
++ _objc_msgSend$setResources:
++ _objc_msgSend$setScheduleAfter:
++ _objc_msgSend$setSecondaryRecipientIdentifiers:
++ _objc_msgSend$setSenderIdentifier:
++ _objc_msgSend$setSmartRepliesResponse:
++ _objc_msgSend$setSmartRepliesStatus:
++ _objc_msgSend$setSummarizationContentSynopsis:
++ _objc_msgSend$setSummarizationContentTopLine:
++ _objc_msgSend$setSummarizationContentTopic:
++ _objc_msgSend$setSummarizationStatus:
++ _objc_msgSend$setSummarizedIdentifiers:
++ _objc_msgSend$setTaskCompleted
++ _objc_msgSend$setText:
++ _objc_msgSend$setThreadIdentifier:
++ _objc_msgSend$setTimestamp:
++ _objc_msgSend$setTrySchedulingBefore:
++ _objc_msgSend$setUrgencyStatus:
++ _objc_msgSend$sharedInstance
++ _objc_msgSend$sharedPreferencesController
++ _objc_msgSend$sharedScheduler
++ _objc_msgSend$simpleAddress
++ _objc_msgSend$sinkWithCompletion:receiveInput:
++ _objc_msgSend$sinkWithCompletion:shouldContinue:
++ _objc_msgSend$slowFetchAttributes:protectionClass:bundleID:identifiers:completionHandler:
++ _objc_msgSend$snippetFromHTMLBody:options:maxLength:preservingQuotedForwardedContent:
++ _objc_msgSend$sortDescriptorForDateAscending:
++ _objc_msgSend$sqliteDatabaseWithFilename:contentProtection:errorHandler:error:
++ _objc_msgSend$start
++ _objc_msgSend$starting
++ _objc_msgSend$stringFromContact:style:
++ _objc_msgSend$stringValue
++ _objc_msgSend$subject
++ _objc_msgSend$subjectString
++ _objc_msgSend$submitTaskRequest:error:
++ _objc_msgSend$subtitle
++ _objc_msgSend$summarizationContentSynopsis
++ _objc_msgSend$summarizationContentTopLine
++ _objc_msgSend$summarizationContentTopic
++ _objc_msgSend$summarizationStatus
++ _objc_msgSend$summarizedIdentifiers
++ _objc_msgSend$tapbackAssociatedMessageID
++ _objc_msgSend$taskRequestForIdentifier:
++ _objc_msgSend$textContent
++ _objc_msgSend$textContentNoCopy
++ _objc_msgSend$thermalState
++ _objc_msgSend$threadIdentifier
++ _objc_msgSend$title
++ _objc_msgSend$toList
++ _objc_msgSend$transcribedTextContent
++ _objc_msgSend$type
++ _objc_msgSend$unformattedInternationalStringValue
++ _objc_msgSend$unifiedContactsMatchingPredicate:keysToFetch:error:
++ _objc_msgSend$uniqueIdentifier
++ _objc_msgSend$urgencyStatus
++ _objc_msgSend$username
++ _objc_msgSend$value
++ _objc_msgSend$valueForAttributes:
++ _objc_msgSend$valueForCustomKey:
++ _swift_willThrowTypedImpl
++ _symbolic So17EMDaemonInterfaceC
++ _symbolic _____Sg 10Foundation20PersonNameComponentsV
++ _symbolic _____Sg_ABt 10Foundation16AttributedStringV
++ _symbolic _____Sg_ABt 10Foundation3URLV
++ _symbolic _____Sg_ABt 10Foundation4DateV
++ _symbolic _____Sg_ABt 28ProactiveSummarizationClient12EntityHandleV
++ block_copy_helper.103
++ block_copy_helper.11
++ block_copy_helper.114
++ block_copy_helper.125
++ block_copy_helper.17
++ block_copy_helper.22
++ block_copy_helper.239
++ block_copy_helper.249
++ block_copy_helper.260
++ block_copy_helper.270
++ block_copy_helper.280
++ block_copy_helper.291
++ block_copy_helper.31
++ block_copy_helper.333
++ block_copy_helper.344
++ block_copy_helper.354
++ block_copy_helper.365
++ block_copy_helper.375
++ block_copy_helper.385
++ block_copy_helper.396
++ block_copy_helper.406
++ block_copy_helper.41
++ block_copy_helper.416
++ block_copy_helper.427
++ block_copy_helper.437
++ block_copy_helper.447
++ block_copy_helper.458
++ block_copy_helper.468
++ block_copy_helper.479
++ block_copy_helper.489
++ block_copy_helper.500
++ block_copy_helper.510
++ block_copy_helper.52
++ block_copy_helper.521
++ block_copy_helper.562
++ block_copy_helper.572
++ block_copy_helper.583
++ block_copy_helper.593
++ block_copy_helper.604
++ block_copy_helper.614
++ block_copy_helper.62
++ block_copy_helper.624
++ block_copy_helper.635
++ block_copy_helper.645
++ block_copy_helper.656
++ block_copy_helper.666
++ block_copy_helper.677
++ block_copy_helper.687
++ block_copy_helper.69
++ block_copy_helper.698
++ block_copy_helper.708
++ block_copy_helper.719
++ block_copy_helper.729
++ block_copy_helper.73
++ block_copy_helper.739
++ block_copy_helper.75
++ block_copy_helper.750
++ block_copy_helper.760
++ block_copy_helper.771
++ block_copy_helper.781
++ block_copy_helper.792
++ block_copy_helper.802
++ block_copy_helper.81
++ block_copy_helper.813
++ block_copy_helper.823
++ block_copy_helper.83
++ block_copy_helper.833
++ block_copy_helper.844
++ block_copy_helper.854
++ block_copy_helper.865
++ block_copy_helper.87
++ block_copy_helper.875
++ block_copy_helper.886
++ block_copy_helper.896
++ block_copy_helper.907
++ block_copy_helper.917
++ block_copy_helper.928
++ block_copy_helper.93
++ block_copy_helper.938
++ block_copy_helper.949
++ block_copy_helper.97
++ block_descriptor.105
++ block_descriptor.116
++ block_descriptor.127
++ block_descriptor.13
++ block_descriptor.19
++ block_descriptor.24
++ block_descriptor.241
++ block_descriptor.251
++ block_descriptor.262
++ block_descriptor.272
++ block_descriptor.282
++ block_descriptor.293
++ block_descriptor.33
++ block_descriptor.335
++ block_descriptor.346
++ block_descriptor.356
++ block_descriptor.367
++ block_descriptor.377
++ block_descriptor.387
++ block_descriptor.398
++ block_descriptor.408
++ block_descriptor.418
++ block_descriptor.429
++ block_descriptor.43
++ block_descriptor.439
++ block_descriptor.449
++ block_descriptor.460
++ block_descriptor.470
++ block_descriptor.481
++ block_descriptor.491
++ block_descriptor.502
++ block_descriptor.512
++ block_descriptor.523
++ block_descriptor.54
++ block_descriptor.564
++ block_descriptor.574
++ block_descriptor.585
++ block_descriptor.595
++ block_descriptor.606
++ block_descriptor.616
++ block_descriptor.626
++ block_descriptor.637
++ block_descriptor.64
++ block_descriptor.647
++ block_descriptor.658
++ block_descriptor.668
++ block_descriptor.679
++ block_descriptor.689
++ block_descriptor.700
++ block_descriptor.71
++ block_descriptor.710
++ block_descriptor.721
++ block_descriptor.731
++ block_descriptor.741
++ block_descriptor.75
++ block_descriptor.752
++ block_descriptor.762
++ block_descriptor.77
++ block_descriptor.773
++ block_descriptor.783
++ block_descriptor.794
++ block_descriptor.804
++ block_descriptor.815
++ block_descriptor.825
++ block_descriptor.83
++ block_descriptor.835
++ block_descriptor.846
++ block_descriptor.85
++ block_descriptor.856
++ block_descriptor.867
++ block_descriptor.877
++ block_descriptor.888
++ block_descriptor.89
++ block_descriptor.898
++ block_descriptor.909
++ block_descriptor.919
++ block_descriptor.930
++ block_descriptor.940
++ block_descriptor.95
++ block_descriptor.951
++ block_descriptor.99
++ block_destroy_helper.104
++ block_destroy_helper.115
++ block_destroy_helper.12
++ block_destroy_helper.126
++ block_destroy_helper.18
++ block_destroy_helper.23
++ block_destroy_helper.240
++ block_destroy_helper.250
++ block_destroy_helper.261
++ block_destroy_helper.271
++ block_destroy_helper.281
++ block_destroy_helper.292
++ block_destroy_helper.32
++ block_destroy_helper.334
++ block_destroy_helper.345
++ block_destroy_helper.355
++ block_destroy_helper.366
++ block_destroy_helper.376
++ block_destroy_helper.386
++ block_destroy_helper.397
++ block_destroy_helper.407
++ block_destroy_helper.417
++ block_destroy_helper.42
++ block_destroy_helper.428
++ block_destroy_helper.438
++ block_destroy_helper.448
++ block_destroy_helper.459
++ block_destroy_helper.469
++ block_destroy_helper.480
++ block_destroy_helper.490
++ block_destroy_helper.501
++ block_destroy_helper.511
++ block_destroy_helper.522
++ block_destroy_helper.53
++ block_destroy_helper.563
++ block_destroy_helper.573
++ block_destroy_helper.584
++ block_destroy_helper.594
++ block_destroy_helper.605
++ block_destroy_helper.615
++ block_destroy_helper.625
++ block_destroy_helper.63
++ block_destroy_helper.636
++ block_destroy_helper.646
++ block_destroy_helper.657
++ block_destroy_helper.667
++ block_destroy_helper.678
++ block_destroy_helper.688
++ block_destroy_helper.699
++ block_destroy_helper.70
++ block_destroy_helper.709
++ block_destroy_helper.720
++ block_destroy_helper.730
++ block_destroy_helper.74
++ block_destroy_helper.740
++ block_destroy_helper.751
++ block_destroy_helper.76
++ block_destroy_helper.761
++ block_destroy_helper.772
++ block_destroy_helper.782
++ block_destroy_helper.793
++ block_destroy_helper.803
++ block_destroy_helper.814
++ block_destroy_helper.82
++ block_destroy_helper.824
++ block_destroy_helper.834
++ block_destroy_helper.84
++ block_destroy_helper.845
++ block_destroy_helper.855
++ block_destroy_helper.866
++ block_destroy_helper.876
++ block_destroy_helper.88
++ block_destroy_helper.887
++ block_destroy_helper.897
++ block_destroy_helper.908
++ block_destroy_helper.918
++ block_destroy_helper.929
++ block_destroy_helper.939
++ block_destroy_helper.94
++ block_destroy_helper.950
++ block_destroy_helper.98
++ get_type_metadata 15Synchronization5MutexVy19CollectionsInternal17OrderedDictionaryVySS22ProactiveSummarization15SpotlightWriterC23InMemoryMailResultCacheC0N0VGG noncopyable.6
++ get_type_metadata 15Synchronization5MutexVy19CollectionsInternal17OrderedDictionaryVySS22ProactiveSummarization24InMemoryContactNameCacheC6ResultVGG noncopyable.2
++ get_type_metadata 15Synchronization5MutexVySDySaySSG22ProactiveSummarization19AvailabilityManagerC6Result33_E9FAF68AD61679E6FD6B32D14203C1CBLLVGG noncopyable.2
++ objectdestroy.154Tm
++ objectdestroy.26Tm
++ objectdestroy.556Tm
++ objectdestroy.660Tm
++ objectdestroy.77Tm
++ objectdestroy.79Tm
+- _OUTLINED_FUNCTION_514
+- _PROTOCOLS__TtC22ProactiveSummarization29SummarizationPipelineDatabase.958
+- _objc_retainAutorelease
+- _objc_retainAutoreleaseReturnValue
+- _sqrt
+- _symbolic SS3key______5valuetSg 22ProactiveSummarization15SpotlightWriterC23InMemoryMailResultCacheC0H0V
+- _symbolic SS3key______5valuetSg 22ProactiveSummarization24InMemoryContactNameCacheC6ResultV
+- _symbolic Sb8inserted______17memberAfterInsertt 4Sage16UserNotificationV0C4TypeV
+- _symbolic Si6offset______7elementtSg 28ProactiveSummarizationClient10MailEntityV
+- _symbolic Si6offset______y______G7elementtSg 28ProactiveSummarizationClient17ModelContentInputV12EntityStatusO AA07MessageG0V
+- _symbolic So17EMDaemonInterfaceCSg
+- block_copy_helper.105
+- block_copy_helper.115
+- block_copy_helper.12
+- block_copy_helper.126
+- block_copy_helper.18
+- block_copy_helper.23
+- block_copy_helper.240
+- block_copy_helper.250
+- block_copy_helper.261
+- block_copy_helper.271
+- block_copy_helper.281
+- block_copy_helper.292
+- block_copy_helper.32
+- block_copy_helper.334
+- block_copy_helper.345
+- block_copy_helper.355
+- block_copy_helper.366
+- block_copy_helper.376
+- block_copy_helper.386
+- block_copy_helper.397
+- block_copy_helper.407
+- block_copy_helper.417
+- block_copy_helper.42
+- block_copy_helper.428
+- block_copy_helper.438
+- block_copy_helper.448
+- block_copy_helper.459
+- block_copy_helper.469
+- block_copy_helper.480
+- block_copy_helper.490
+- block_copy_helper.501
+- block_copy_helper.511
+- block_copy_helper.522
+- block_copy_helper.53
+- block_copy_helper.563
+- block_copy_helper.573
+- block_copy_helper.584
+- block_copy_helper.594
+- block_copy_helper.605
+- block_copy_helper.615
+- block_copy_helper.625
+- block_copy_helper.63
+- block_copy_helper.636
+- block_copy_helper.646
+- block_copy_helper.657
+- block_copy_helper.667
+- block_copy_helper.678
+- block_copy_helper.688
+- block_copy_helper.699
+- block_copy_helper.70
+- block_copy_helper.709
+- block_copy_helper.720
+- block_copy_helper.730
+- block_copy_helper.74
+- block_copy_helper.740
+- block_copy_helper.751
+- block_copy_helper.76
+- block_copy_helper.761
+- block_copy_helper.772
+- block_copy_helper.782
+- block_copy_helper.793
+- block_copy_helper.803
+- block_copy_helper.814
+- block_copy_helper.824
+- block_copy_helper.834
+- block_copy_helper.84
+- block_copy_helper.845
+- block_copy_helper.855
+- block_copy_helper.866
+- block_copy_helper.876
+- block_copy_helper.88
+- block_copy_helper.887
+- block_copy_helper.897
+- block_copy_helper.908
+- block_copy_helper.918
+- block_copy_helper.929
+- block_copy_helper.939
+- block_copy_helper.95
+- block_copy_helper.950
+- block_copy_helper.98
+- block_descriptor.100
+- block_descriptor.107
+- block_descriptor.117
+- block_descriptor.128
+- block_descriptor.14
+- block_descriptor.20
+- block_descriptor.242
+- block_descriptor.25
+- block_descriptor.252
+- block_descriptor.263
+- block_descriptor.273
+- block_descriptor.283
+- block_descriptor.294
+- block_descriptor.336
+- block_descriptor.34
+- block_descriptor.347
+- block_descriptor.357
+- block_descriptor.368
+- block_descriptor.378
+- block_descriptor.388
+- block_descriptor.399
+- block_descriptor.409
+- block_descriptor.419
+- block_descriptor.430
+- block_descriptor.44
+- block_descriptor.440
+- block_descriptor.450
+- block_descriptor.461
+- block_descriptor.471
+- block_descriptor.482
+- block_descriptor.492
+- block_descriptor.503
+- block_descriptor.513
+- block_descriptor.524
+- block_descriptor.55
+- block_descriptor.565
+- block_descriptor.575
+- block_descriptor.586
+- block_descriptor.596
+- block_descriptor.607
+- block_descriptor.617
+- block_descriptor.627
+- block_descriptor.638
+- block_descriptor.648
+- block_descriptor.65
+- block_descriptor.659
+- block_descriptor.669
+- block_descriptor.680
+- block_descriptor.690
+- block_descriptor.701
+- block_descriptor.711
+- block_descriptor.72
+- block_descriptor.722
+- block_descriptor.732
+- block_descriptor.742
+- block_descriptor.753
+- block_descriptor.76
+- block_descriptor.763
+- block_descriptor.774
+- block_descriptor.78
+- block_descriptor.784
+- block_descriptor.795
+- block_descriptor.805
+- block_descriptor.816
+- block_descriptor.826
+- block_descriptor.836
+- block_descriptor.847
+- block_descriptor.857
+- block_descriptor.86
+- block_descriptor.868
+- block_descriptor.878
+- block_descriptor.889
+- block_descriptor.899
+- block_descriptor.90
+- block_descriptor.910
+- block_descriptor.920
+- block_descriptor.931
+- block_descriptor.941
+- block_descriptor.952
+- block_descriptor.97
+- block_destroy_helper.106
+- block_destroy_helper.116
+- block_destroy_helper.127
+- block_destroy_helper.13
+- block_destroy_helper.19
+- block_destroy_helper.24
+- block_destroy_helper.241
+- block_destroy_helper.251
+- block_destroy_helper.262
+- block_destroy_helper.272
+- block_destroy_helper.282
+- block_destroy_helper.293
+- block_destroy_helper.33
+- block_destroy_helper.335
+- block_destroy_helper.346
+- block_destroy_helper.356
+- block_destroy_helper.367
+- block_destroy_helper.377
+- block_destroy_helper.387
+- block_destroy_helper.398
+- block_destroy_helper.408
+- block_destroy_helper.418
+- block_destroy_helper.429
+- block_destroy_helper.43
+- block_destroy_helper.439
+- block_destroy_helper.449
+- block_destroy_helper.460
+- block_destroy_helper.470
+- block_destroy_helper.481
+- block_destroy_helper.491
+- block_destroy_helper.502
+- block_destroy_helper.512
+- block_destroy_helper.523
+- block_destroy_helper.54
+- block_destroy_helper.564
+- block_destroy_helper.574
+- block_destroy_helper.585
+- block_destroy_helper.595
+- block_destroy_helper.606
+- block_destroy_helper.616
+- block_destroy_helper.626
+- block_destroy_helper.637
+- block_destroy_helper.64
+- block_destroy_helper.647
+- block_destroy_helper.658
+- block_destroy_helper.668
+- block_destroy_helper.679
+- block_destroy_helper.689
+- block_destroy_helper.700
+- block_destroy_helper.71
+- block_destroy_helper.710
+- block_destroy_helper.721
+- block_destroy_helper.731
+- block_destroy_helper.741
+- block_destroy_helper.75
+- block_destroy_helper.752
+- block_destroy_helper.762
+- block_destroy_helper.77
+- block_destroy_helper.773
+- block_destroy_helper.783
+- block_destroy_helper.794
+- block_destroy_helper.804
+- block_destroy_helper.815
+- block_destroy_helper.825
+- block_destroy_helper.835
+- block_destroy_helper.846
+- block_destroy_helper.85
+- block_destroy_helper.856
+- block_destroy_helper.867
+- block_destroy_helper.877
+- block_destroy_helper.888
+- block_destroy_helper.89
+- block_destroy_helper.898
+- block_destroy_helper.909
+- block_destroy_helper.919
+- block_destroy_helper.930
+- block_destroy_helper.940
+- block_destroy_helper.951
+- block_destroy_helper.96
+- block_destroy_helper.99
+- get_type_metadata 15Synchronization5MutexVy19CollectionsInternal17OrderedDictionaryVySS22ProactiveSummarization15SpotlightWriterC23InMemoryMailResultCacheC0N0VGG.6
+- get_type_metadata 15Synchronization5MutexVy19CollectionsInternal17OrderedDictionaryVySS22ProactiveSummarization24InMemoryContactNameCacheC6ResultVGG.2
+- get_type_metadata 15Synchronization5MutexVySDySaySSG22ProactiveSummarization19AvailabilityManagerC6Result33_E9FAF68AD61679E6FD6B32D14203C1CBLLVGG.9
+- objectdestroy.155Tm
+- objectdestroy.27Tm
+- objectdestroy.557Tm
+- objectdestroy.661Tm
+- objectdestroy.78Tm
+- objectdestroy.80Tm
+
+```

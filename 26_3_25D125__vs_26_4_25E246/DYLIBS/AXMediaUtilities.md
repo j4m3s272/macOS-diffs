@@ -1,0 +1,165 @@
+## AXMediaUtilities
+
+> `/System/Library/PrivateFrameworks/AXMediaUtilities.framework/Versions/A/AXMediaUtilities`
+
+```diff
+
+-166.1.2.0.0
+-  __TEXT.__text: 0xb81d0
+-  __TEXT.__auth_stubs: 0x1a40
++166.5.0.0.0
++  __TEXT.__text: 0xba254
++  __TEXT.__auth_stubs: 0x1a30
+   __TEXT.__objc_methlist: 0xa274
+   __TEXT.__const: 0x1750
+-  __TEXT.__cstring: 0x946c
++  __TEXT.__cstring: 0x92ec
+   __TEXT.__oslogstring: 0x3739
+-  __TEXT.__gcc_except_tab: 0x46e0
++  __TEXT.__gcc_except_tab: 0x4654
+   __TEXT.__dlopen_cstrs: 0x7d0
+   __TEXT.__ustring: 0x422
+   __TEXT.__swift5_typeref: 0x2f8
+
+   __TEXT.__swift5_builtin: 0x50
+   __TEXT.__swift5_proto: 0x8c
+   __TEXT.__swift5_types: 0x30
+-  __TEXT.__unwind_info: 0x3228
+-  __TEXT.__eh_frame: 0x3c8
+-  __TEXT.__objc_classname: 0x1264
+-  __TEXT.__objc_methname: 0x18d86
+-  __TEXT.__objc_methtype: 0x3803
+-  __TEXT.__objc_stubs: 0x107c0
++  __TEXT.__unwind_info: 0x3700
++  __TEXT.__eh_frame: 0x400
++  __TEXT.__objc_classname: 0x1316
++  __TEXT.__objc_methname: 0x18ea2
++  __TEXT.__objc_methtype: 0x3817
++  __TEXT.__objc_stubs: 0x10800
+   __DATA_CONST.__got: 0xbf0
+   __DATA_CONST.__const: 0x13e8
+   __DATA_CONST.__objc_classlist: 0x598
+
+   __DATA_CONST.__objc_protorefs: 0x10
+   __DATA_CONST.__objc_superrefs: 0x3c0
+   __DATA_CONST.__objc_arraydata: 0x6b8
+-  __AUTH_CONST.__auth_got: 0xd38
++  __AUTH_CONST.__auth_got: 0xd30
+   __AUTH_CONST.__auth_ptr: 0x1a0
+   __AUTH_CONST.__const: 0x2bc8
+   __AUTH_CONST.__cfstring: 0xb8e0
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: CF56BB82-5A2C-3376-A1B7-E91DDA1BDC4A
+-  Functions: 4592
+-  Symbols:   10684
++  UUID: 5B332702-1E40-3B30-8A54-6201EF07E44E
++  Functions: 4612
++  Symbols:   10738
+   CStrings:  0
+ 
+Symbols:
++ -[AXMindNetNetwork resizeAndProcessVImage:inputIsBGR:].cold.1
++ -[AXMindNetNetwork resizeAndProcessVImage:inputIsBGR:].cold.2
++ -[AXMindNetNetwork resizeAndProcessVImage:inputIsBGR:].cold.3
++ -[AXMindNetNetwork resizeAndProcessVImage:inputIsBGR:].cold.4
++ -[AXMindNetNetwork resizeAndProcessVImage:inputIsBGR:].cold.5
++ -[AXShotflowNetwork processVImage:inputIsBGR:].cold.1
++ -[AXShotflowNetwork resizeAndProcessVImage:inputIsBGR:].cold.1
++ -[AXShotflowNetwork resizeAndProcessVImage:inputIsBGR:].cold.2
++ -[AXShotflowNetwork resizeAndProcessVImage:inputIsBGR:].cold.3
++ -[AXShotflowNetwork resizeAndProcessVImage:inputIsBGR:].cold.4
++ -[AXShotflowNetwork resizeAndProcessVImage:inputIsBGR:].cold.5
++ -[AXShotflowNetwork runNetwork:inputIsBGR:].cold.1
++ -[AXShotflowNetwork runNetwork:inputIsBGR:].cold.2
++ _OUTLINED_FUNCTION_7
++ _OUTLINED_FUNCTION_8
++ _OUTLINED_FUNCTION_9
++ __58-[AXMMobileAssetEvaluationNode _downloadAssetsIfNecessary]_block_invoke.365
++ __58-[AXMMobileAssetEvaluationNode _downloadAssetsIfNecessary]_block_invoke.371
++ __58-[AXMMobileAssetEvaluationNode _downloadAssetsIfNecessary]_block_invoke.375
++ __58-[AXMMobileAssetEvaluationNode _downloadAssetsIfNecessary]_block_invoke.379
++ __ZNKSt3__111__copy_implclB9nqe210106IPU8__strongKP8NSStringS5_PU8__strongS3_EENS_4pairIT_T1_EES9_T0_SA_
++ __ZNKSt9type_infoeqB9nqe210106ERKS_
++ __ZNSt12length_errorC1B9nqe210106EPKc
++ __ZNSt3__110shared_ptrI7CGImageEC2B9nqe210106IS1_PFvPS1_ELi0EEEPT_T0_
++ __ZNSt3__113__fill_n_boolB9nqe210106ILb0ENS_6vectorIbNS_9allocatorIbEEEEEEvNS_14__bit_iteratorIT0_Lb0EXLi0EEEENS_29__size_difference_type_traitsIS6_vE9size_typeE
++ __ZNSt3__113__fill_n_boolB9nqe210106ILb1ENS_6vectorIbNS_9allocatorIbEEEEEEvNS_14__bit_iteratorIT0_Lb0EXLi0EEEENS_29__size_difference_type_traitsIS6_vE9size_typeE
++ __ZNSt3__114__split_bufferINS_10shared_ptrI17espresso_buffer_tEERNS_9allocatorIS3_EEE5clearB9nqe210106Ev
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorINS_10shared_ptrI17espresso_buffer_tEEEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS8_m
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorIU8__strongP8NSStringEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS8_m
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorIfEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS5_m
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorIiEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS5_m
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorImEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS5_m
++ __ZNSt3__119__shared_weak_count16__release_sharedB9nqe210106Ev
++ __ZNSt3__120__throw_length_errorB9nqe210106EPKc
++ __ZNSt3__16vectorINS_10shared_ptrI17espresso_buffer_tEENS_9allocatorIS3_EEE16__destroy_vectorclB9nqe210106Ev
++ __ZNSt3__16vectorINS_10shared_ptrI17espresso_buffer_tEENS_9allocatorIS3_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorINS_10shared_ptrI17espresso_buffer_tEENS_9allocatorIS3_EEE5clearB9nqe210106Ev
++ __ZNSt3__16vectorINS_10shared_ptrI17espresso_buffer_tEENS_9allocatorIS3_EEE9push_backB9nqe210106ERKS3_
++ __ZNSt3__16vectorIU8__strongP8NSStringNS_9allocatorIS3_EEE11__vallocateB9nqe210106Em
++ __ZNSt3__16vectorIU8__strongP8NSStringNS_9allocatorIS3_EEE16__destroy_vectorclB9nqe210106Ev
++ __ZNSt3__16vectorIU8__strongP8NSStringNS_9allocatorIS3_EEE18__assign_with_sizeB9nqe210106IPU8__strongKS2_S9_EEvT_T0_l
++ __ZNSt3__16vectorIU8__strongP8NSStringNS_9allocatorIS3_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorIbNS_9allocatorIbEEE11__vallocateB9nqe210106Em
++ __ZNSt3__16vectorIbNS_9allocatorIbEEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorIfNS_9allocatorIfEEE11__vallocateB9nqe210106Em
++ __ZNSt3__16vectorIfNS_9allocatorIfEEE18__assign_with_sizeB9nqe210106IPKfS6_EEvT_T0_l
++ __ZNSt3__16vectorIfNS_9allocatorIfEEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorIfNS_9allocatorIfEEE9push_backB9nqe210106EOf
++ __ZNSt3__16vectorIfNS_9allocatorIfEEEC2B9nqe210106Em
++ __ZNSt3__16vectorIiNS_9allocatorIiEEE11__vallocateB9nqe210106Em
++ __ZNSt3__16vectorIiNS_9allocatorIiEEE18__assign_with_sizeB9nqe210106IPKiS6_EEvT_T0_l
++ __ZNSt3__16vectorIiNS_9allocatorIiEEE20__throw_length_errorB9nqe210106Ev
++ __ZSt28__throw_bad_array_new_lengthB9nqe210106v
++ __block_literal_global.378
++ __block_literal_global.381
++ __block_literal_global.384
++ _objc_msgSend$initWithInteger:
++ _objc_msgSend$shape
++ _swift_bridgeObjectRelease_n
+- __58-[AXMMobileAssetEvaluationNode _downloadAssetsIfNecessary]_block_invoke.317
+- __58-[AXMMobileAssetEvaluationNode _downloadAssetsIfNecessary]_block_invoke.323
+- __58-[AXMMobileAssetEvaluationNode _downloadAssetsIfNecessary]_block_invoke.327
+- __58-[AXMMobileAssetEvaluationNode _downloadAssetsIfNecessary]_block_invoke.331
+- __ZNKSt3__111__copy_implclB8ne200100IPU8__strongKP8NSStringS5_PU8__strongS3_EENS_4pairIT_T1_EES9_T0_SA_
+- __ZNKSt9type_infoeqB8ne200100ERKS_
+- __ZNSt12length_errorC1B8ne200100EPKc
+- __ZNSt3__110shared_ptrI7CGImageEC2B8ne200100IS1_PFvPS1_ELi0EEEPT_T0_
+- __ZNSt3__113__fill_n_boolB8ne200100ILb0ENS_6vectorIbNS_9allocatorIbEEEEEEvNS_14__bit_iteratorIT0_Lb0EXLi0EEEENS_29__size_difference_type_traitsIS6_vE9size_typeE
+- __ZNSt3__113__fill_n_boolB8ne200100ILb1ENS_6vectorIbNS_9allocatorIbEEEEEEvNS_14__bit_iteratorIT0_Lb0EXLi0EEEENS_29__size_difference_type_traitsIS6_vE9size_typeE
+- __ZNSt3__114__split_bufferINS_10shared_ptrI17espresso_buffer_tEERNS_9allocatorIS3_EEE5clearB8ne200100Ev
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorINS_10shared_ptrI17espresso_buffer_tEEEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS8_m
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorIU8__strongP8NSStringEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS8_m
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorIfEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS5_m
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorIiEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS5_m
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorImEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS5_m
+- __ZNSt3__119__shared_weak_count16__release_sharedB8ne200100Ev
+- __ZNSt3__120__throw_length_errorB8ne200100EPKc
+- __ZNSt3__16vectorINS_10shared_ptrI17espresso_buffer_tEENS_9allocatorIS3_EEE16__destroy_vectorclB8ne200100Ev
+- __ZNSt3__16vectorINS_10shared_ptrI17espresso_buffer_tEENS_9allocatorIS3_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorINS_10shared_ptrI17espresso_buffer_tEENS_9allocatorIS3_EEE5clearB8ne200100Ev
+- __ZNSt3__16vectorINS_10shared_ptrI17espresso_buffer_tEENS_9allocatorIS3_EEE9push_backB8ne200100ERKS3_
+- __ZNSt3__16vectorIU8__strongP8NSStringNS_9allocatorIS3_EEE11__vallocateB8ne200100Em
+- __ZNSt3__16vectorIU8__strongP8NSStringNS_9allocatorIS3_EEE16__destroy_vectorclB8ne200100Ev
+- __ZNSt3__16vectorIU8__strongP8NSStringNS_9allocatorIS3_EEE18__assign_with_sizeB8ne200100IPU8__strongKS2_S9_EEvT_T0_l
+- __ZNSt3__16vectorIU8__strongP8NSStringNS_9allocatorIS3_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorIbNS_9allocatorIbEEE11__vallocateB8ne200100Em
+- __ZNSt3__16vectorIbNS_9allocatorIbEEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorIfNS_9allocatorIfEEE11__vallocateB8ne200100Em
+- __ZNSt3__16vectorIfNS_9allocatorIfEEE18__assign_with_sizeB8ne200100IPKfS6_EEvT_T0_l
+- __ZNSt3__16vectorIfNS_9allocatorIfEEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorIfNS_9allocatorIfEEE9push_backB8ne200100EOf
+- __ZNSt3__16vectorIfNS_9allocatorIfEEEC2B8ne200100Em
+- __ZNSt3__16vectorIiNS_9allocatorIiEEE11__vallocateB8ne200100Em
+- __ZNSt3__16vectorIiNS_9allocatorIiEEE18__assign_with_sizeB8ne200100IPKiS6_EEvT_T0_l
+- __ZNSt3__16vectorIiNS_9allocatorIiEEE20__throw_length_errorB8ne200100Ev
+- __ZSt28__throw_bad_array_new_lengthB8ne200100v
+- __block_literal_global.330
+- __block_literal_global.333
+- __block_literal_global.336
+- _objc_retainAutoreleaseReturnValue
+
+```

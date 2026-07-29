@@ -1,0 +1,492 @@
+## PIP
+
+> `/System/Library/PrivateFrameworks/PIP.framework/Versions/A/PIP`
+
+```diff
+
+ 160.2.2.0.0
+-  __TEXT.__text: 0x1d6e8
+-  __TEXT.__auth_stubs: 0x980
++  __TEXT.__text: 0x1da90
++  __TEXT.__auth_stubs: 0x970
+   __TEXT.__objc_methlist: 0x998
+-  __TEXT.__const: 0x620
+-  __TEXT.__cstring: 0xb91
++  __TEXT.__const: 0x630
++  __TEXT.__cstring: 0x6e1
+   __TEXT.__swift5_typeref: 0x229
+   __TEXT.__oslogstring: 0x17d
+   __TEXT.__constg_swiftt: 0x148
+
+   __TEXT.__swift5_assocty: 0x48
+   __TEXT.__swift5_proto: 0x34
+   __TEXT.__swift5_types: 0x24
+-  __TEXT.__unwind_info: 0x6b8
+-  __TEXT.__eh_frame: 0x220
+-  __TEXT.__objc_classname: 0xd8
+-  __TEXT.__objc_methname: 0x16e4
+-  __TEXT.__objc_methtype: 0x68b
+-  __TEXT.__objc_stubs: 0x1060
++  __TEXT.__unwind_info: 0x6f0
++  __TEXT.__eh_frame: 0x228
++  __TEXT.__objc_classname: 0x155
++  __TEXT.__objc_methname: 0x18fb
++  __TEXT.__objc_methtype: 0x80f
++  __TEXT.__objc_stubs: 0x1560
+   __DATA_CONST.__got: 0x1a8
+-  __DATA_CONST.__const: 0xf0
++  __DATA_CONST.__const: 0xf8
+   __DATA_CONST.__objc_classlist: 0x38
+   __DATA_CONST.__objc_protolist: 0x70
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x7b8
+   __DATA_CONST.__objc_protorefs: 0x30
+   __DATA_CONST.__objc_superrefs: 0x10
+-  __AUTH_CONST.__auth_got: 0x4c8
++  __AUTH_CONST.__auth_got: 0x4c0
+   __AUTH_CONST.__auth_ptr: 0xd0
+   __AUTH_CONST.__const: 0x1960
+   __AUTH_CONST.__cfstring: 0xe0
+   __AUTH_CONST.__objc_const: 0xb10
+   __AUTH.__objc_data: 0x280
+-  __AUTH.__data: 0xd0
++  __AUTH.__data: 0xd8
+   __DATA.__objc_ivar: 0x48
+-  __DATA.__data: 0x4b0
++  __DATA.__data: 0x4d8
+   __DATA.__bss: 0x690
+   __DATA.__common: 0x18
+   __DATA_DIRTY.__objc_data: 0x50
+
+   - /usr/lib/swift/libswiftOSLog.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftQuartzCore.dylib
++  - /usr/lib/swift/libswiftSpatial.dylib
+   - /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 122E9FE5-4029-3FAA-A8B3-88E6F45F2A1B
+-  Functions: 795
+-  Symbols:   863
++  UUID: 08CC5192-68BA-3058-A1E1-4B6136478930
++  Functions: 819
++  Symbols:   935
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_17
++ _OUTLINED_FUNCTION_18
++ _OUTLINED_FUNCTION_19
++ _OUTLINED_FUNCTION_20
++ _OUTLINED_FUNCTION_21
++ _OUTLINED_FUNCTION_22
++ _OUTLINED_FUNCTION_23
++ _OUTLINED_FUNCTION_24
++ _OUTLINED_FUNCTION_25
++ _OUTLINED_FUNCTION_26
++ _OUTLINED_FUNCTION_27
++ _OUTLINED_FUNCTION_28
++ _OUTLINED_FUNCTION_29
++ _OUTLINED_FUNCTION_30
++ _OUTLINED_FUNCTION_31
++ _PROTOCOLS_PIPAgentProxy.6
++ __swift_FORCE_LOAD_$_swiftSpatial
++ __swift_FORCE_LOAD_$_swiftSpatial_$_PIP
++ _objc_msgSend$_pipAction:
++ _objc_msgSend$_pipActionSetMicrophoneMuted:
++ _objc_msgSend$_pipActionSetPlaying:
++ _objc_msgSend$_pipActionSkipInterval:
++ _objc_msgSend$_pipSetWindowContentRect:completion:
++ _objc_msgSend$_pipWillCloseWithCompletion:
++ _objc_msgSend$_setPlaybackState:
++ _objc_msgSend$_setQueue:
++ _objc_msgSend$activate
++ _objc_msgSend$addObject:
++ _objc_msgSend$allowsKeyedCoding
++ _objc_msgSend$client:error:
++ _objc_msgSend$code
++ _objc_msgSend$decodeBoolForKey:
++ _objc_msgSend$decodeDoubleForKey:
++ _objc_msgSend$decodeIntegerForKey:
++ _objc_msgSend$description
++ _objc_msgSend$dismissController:
++ _objc_msgSend$dismissPictureInPictureByRestoringToRect:inWindow:completionHandler:
++ _objc_msgSend$dismissPictureInPictureWithCompletionHandler:
++ _objc_msgSend$domain
++ _objc_msgSend$encodeBool:forKey:
++ _objc_msgSend$encodeDouble:forKey:
++ _objc_msgSend$encodeInteger:forKey:
++ _objc_msgSend$encodeObject:forKey:
++ _objc_msgSend$failWithError:
++ _objc_msgSend$initWithCoder:
++ _objc_msgSend$initWithDomain:code:userInfo:
++ _objc_msgSend$initWithMachServiceName:options:
++ _objc_msgSend$interfaceWithProtocol:
++ _objc_msgSend$localizedDescription
++ _objc_msgSend$preferredTintColor
++ _objc_msgSend$processIdentifier
++ _objc_msgSend$remoteObjectProxyWithErrorHandler:
++ _objc_msgSend$setClasses:forSelector:argumentIndex:ofReply:
++ _objc_msgSend$setExportedInterface:
++ _objc_msgSend$setExportedObject:
++ _objc_msgSend$setInterruptionHandler:
++ _objc_msgSend$setInvalidationHandler:
++ _objc_msgSend$setRemoteObjectInterface:
++ _swift_bridgeObjectRelease_n
++ block_copy_helper.111
++ block_copy_helper.118
++ block_copy_helper.125
++ block_copy_helper.128
++ block_copy_helper.144
++ block_copy_helper.151
++ block_copy_helper.158
++ block_copy_helper.16
++ block_copy_helper.161
++ block_copy_helper.177
++ block_copy_helper.180
++ block_copy_helper.187
++ block_copy_helper.194
++ block_copy_helper.210
++ block_copy_helper.217
++ block_copy_helper.224
++ block_copy_helper.227
++ block_copy_helper.243
++ block_copy_helper.250
++ block_copy_helper.257
++ block_copy_helper.260
++ block_copy_helper.272
++ block_copy_helper.275
++ block_copy_helper.28
++ block_copy_helper.282
++ block_copy_helper.289
++ block_copy_helper.301
++ block_copy_helper.304
++ block_copy_helper.31
++ block_copy_helper.311
++ block_copy_helper.318
++ block_copy_helper.330
++ block_copy_helper.337
++ block_copy_helper.344
++ block_copy_helper.356
++ block_copy_helper.363
++ block_copy_helper.37
++ block_copy_helper.370
++ block_copy_helper.382
++ block_copy_helper.385
++ block_copy_helper.392
++ block_copy_helper.399
++ block_copy_helper.411
++ block_copy_helper.418
++ block_copy_helper.425
++ block_copy_helper.43
++ block_copy_helper.437
++ block_copy_helper.444
++ block_copy_helper.451
++ block_copy_helper.46
++ block_copy_helper.52
++ block_copy_helper.58
++ block_copy_helper.61
++ block_copy_helper.78
++ block_copy_helper.81
++ block_copy_helper.88
++ block_copy_helper.95
++ block_descriptor.113
++ block_descriptor.120
++ block_descriptor.127
++ block_descriptor.130
++ block_descriptor.146
++ block_descriptor.153
++ block_descriptor.160
++ block_descriptor.163
++ block_descriptor.179
++ block_descriptor.18
++ block_descriptor.182
++ block_descriptor.189
++ block_descriptor.196
++ block_descriptor.212
++ block_descriptor.219
++ block_descriptor.226
++ block_descriptor.229
++ block_descriptor.245
++ block_descriptor.252
++ block_descriptor.259
++ block_descriptor.262
++ block_descriptor.274
++ block_descriptor.277
++ block_descriptor.284
++ block_descriptor.291
++ block_descriptor.30
++ block_descriptor.303
++ block_descriptor.306
++ block_descriptor.313
++ block_descriptor.320
++ block_descriptor.33
++ block_descriptor.332
++ block_descriptor.339
++ block_descriptor.346
++ block_descriptor.358
++ block_descriptor.365
++ block_descriptor.372
++ block_descriptor.384
++ block_descriptor.387
++ block_descriptor.39
++ block_descriptor.394
++ block_descriptor.401
++ block_descriptor.413
++ block_descriptor.420
++ block_descriptor.427
++ block_descriptor.439
++ block_descriptor.446
++ block_descriptor.45
++ block_descriptor.453
++ block_descriptor.48
++ block_descriptor.54
++ block_descriptor.60
++ block_descriptor.63
++ block_descriptor.80
++ block_descriptor.83
++ block_descriptor.90
++ block_descriptor.97
++ block_destroy_helper.112
++ block_destroy_helper.119
++ block_destroy_helper.126
++ block_destroy_helper.129
++ block_destroy_helper.145
++ block_destroy_helper.152
++ block_destroy_helper.159
++ block_destroy_helper.162
++ block_destroy_helper.17
++ block_destroy_helper.178
++ block_destroy_helper.181
++ block_destroy_helper.188
++ block_destroy_helper.195
++ block_destroy_helper.211
++ block_destroy_helper.218
++ block_destroy_helper.225
++ block_destroy_helper.228
++ block_destroy_helper.244
++ block_destroy_helper.251
++ block_destroy_helper.258
++ block_destroy_helper.261
++ block_destroy_helper.273
++ block_destroy_helper.276
++ block_destroy_helper.283
++ block_destroy_helper.29
++ block_destroy_helper.290
++ block_destroy_helper.302
++ block_destroy_helper.305
++ block_destroy_helper.312
++ block_destroy_helper.319
++ block_destroy_helper.32
++ block_destroy_helper.331
++ block_destroy_helper.338
++ block_destroy_helper.345
++ block_destroy_helper.357
++ block_destroy_helper.364
++ block_destroy_helper.371
++ block_destroy_helper.38
++ block_destroy_helper.383
++ block_destroy_helper.386
++ block_destroy_helper.393
++ block_destroy_helper.400
++ block_destroy_helper.412
++ block_destroy_helper.419
++ block_destroy_helper.426
++ block_destroy_helper.438
++ block_destroy_helper.44
++ block_destroy_helper.445
++ block_destroy_helper.452
++ block_destroy_helper.47
++ block_destroy_helper.53
++ block_destroy_helper.59
++ block_destroy_helper.62
++ block_destroy_helper.79
++ block_destroy_helper.82
++ block_destroy_helper.89
++ block_destroy_helper.96
++ objectdestroy.23Tm
+- _PROTOCOLS_PIPAgentProxy.8
+- _objc_retainAutoreleaseReturnValue
+- block_copy_helper.10
+- block_copy_helper.115
+- block_copy_helper.122
+- block_copy_helper.129
+- block_copy_helper.132
+- block_copy_helper.148
+- block_copy_helper.155
+- block_copy_helper.162
+- block_copy_helper.165
+- block_copy_helper.18
+- block_copy_helper.181
+- block_copy_helper.184
+- block_copy_helper.191
+- block_copy_helper.198
+- block_copy_helper.214
+- block_copy_helper.221
+- block_copy_helper.228
+- block_copy_helper.231
+- block_copy_helper.247
+- block_copy_helper.254
+- block_copy_helper.261
+- block_copy_helper.264
+- block_copy_helper.276
+- block_copy_helper.279
+- block_copy_helper.286
+- block_copy_helper.293
+- block_copy_helper.3
+- block_copy_helper.30
+- block_copy_helper.305
+- block_copy_helper.308
+- block_copy_helper.315
+- block_copy_helper.322
+- block_copy_helper.33
+- block_copy_helper.334
+- block_copy_helper.341
+- block_copy_helper.348
+- block_copy_helper.360
+- block_copy_helper.367
+- block_copy_helper.374
+- block_copy_helper.386
+- block_copy_helper.389
+- block_copy_helper.39
+- block_copy_helper.396
+- block_copy_helper.403
+- block_copy_helper.415
+- block_copy_helper.422
+- block_copy_helper.429
+- block_copy_helper.441
+- block_copy_helper.448
+- block_copy_helper.45
+- block_copy_helper.455
+- block_copy_helper.48
+- block_copy_helper.54
+- block_copy_helper.60
+- block_copy_helper.63
+- block_copy_helper.82
+- block_copy_helper.85
+- block_copy_helper.92
+- block_copy_helper.99
+- block_descriptor.101
+- block_descriptor.117
+- block_descriptor.12
+- block_descriptor.124
+- block_descriptor.131
+- block_descriptor.134
+- block_descriptor.150
+- block_descriptor.157
+- block_descriptor.164
+- block_descriptor.167
+- block_descriptor.183
+- block_descriptor.186
+- block_descriptor.193
+- block_descriptor.20
+- block_descriptor.200
+- block_descriptor.216
+- block_descriptor.223
+- block_descriptor.230
+- block_descriptor.233
+- block_descriptor.249
+- block_descriptor.256
+- block_descriptor.263
+- block_descriptor.266
+- block_descriptor.278
+- block_descriptor.281
+- block_descriptor.288
+- block_descriptor.295
+- block_descriptor.307
+- block_descriptor.310
+- block_descriptor.317
+- block_descriptor.32
+- block_descriptor.324
+- block_descriptor.336
+- block_descriptor.343
+- block_descriptor.35
+- block_descriptor.350
+- block_descriptor.362
+- block_descriptor.369
+- block_descriptor.376
+- block_descriptor.388
+- block_descriptor.391
+- block_descriptor.398
+- block_descriptor.405
+- block_descriptor.41
+- block_descriptor.417
+- block_descriptor.424
+- block_descriptor.431
+- block_descriptor.443
+- block_descriptor.450
+- block_descriptor.457
+- block_descriptor.47
+- block_descriptor.5
+- block_descriptor.50
+- block_descriptor.56
+- block_descriptor.62
+- block_descriptor.65
+- block_descriptor.84
+- block_descriptor.87
+- block_descriptor.94
+- block_destroy_helper.100
+- block_destroy_helper.11
+- block_destroy_helper.116
+- block_destroy_helper.123
+- block_destroy_helper.130
+- block_destroy_helper.133
+- block_destroy_helper.149
+- block_destroy_helper.156
+- block_destroy_helper.163
+- block_destroy_helper.166
+- block_destroy_helper.182
+- block_destroy_helper.185
+- block_destroy_helper.19
+- block_destroy_helper.192
+- block_destroy_helper.199
+- block_destroy_helper.215
+- block_destroy_helper.222
+- block_destroy_helper.229
+- block_destroy_helper.232
+- block_destroy_helper.248
+- block_destroy_helper.255
+- block_destroy_helper.262
+- block_destroy_helper.265
+- block_destroy_helper.277
+- block_destroy_helper.280
+- block_destroy_helper.287
+- block_destroy_helper.294
+- block_destroy_helper.306
+- block_destroy_helper.309
+- block_destroy_helper.31
+- block_destroy_helper.316
+- block_destroy_helper.323
+- block_destroy_helper.335
+- block_destroy_helper.34
+- block_destroy_helper.342
+- block_destroy_helper.349
+- block_destroy_helper.361
+- block_destroy_helper.368
+- block_destroy_helper.375
+- block_destroy_helper.387
+- block_destroy_helper.390
+- block_destroy_helper.397
+- block_destroy_helper.4
+- block_destroy_helper.40
+- block_destroy_helper.404
+- block_destroy_helper.416
+- block_destroy_helper.423
+- block_destroy_helper.430
+- block_destroy_helper.442
+- block_destroy_helper.449
+- block_destroy_helper.456
+- block_destroy_helper.46
+- block_destroy_helper.49
+- block_destroy_helper.55
+- block_destroy_helper.61
+- block_destroy_helper.64
+- block_destroy_helper.83
+- block_destroy_helper.86
+- block_destroy_helper.93
+- objectdestroy.25Tm
+
+```

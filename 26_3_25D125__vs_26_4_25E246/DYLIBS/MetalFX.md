@@ -1,0 +1,83 @@
+## MetalFX
+
+> `/System/Library/Frameworks/MetalFX.framework/Versions/A/MetalFX`
+
+```diff
+
+-31.7.1.0.0
+-  __TEXT.__text: 0x56d04
+-  __TEXT.__auth_stubs: 0x760
++31.8.0.0.0
++  __TEXT.__text: 0x58af4
++  __TEXT.__auth_stubs: 0x750
+   __TEXT.__objc_methlist: 0x3db4
+   __TEXT.__const: 0x250
+-  __TEXT.__gcc_except_tab: 0x876c
+-  __TEXT.__cstring: 0x3341
+-  __TEXT.__unwind_info: 0xc38
++  __TEXT.__gcc_except_tab: 0x87b4
++  __TEXT.__cstring: 0x34c7
++  __TEXT.__unwind_info: 0xf30
+   __TEXT.__objc_classname: 0x5df
+   __TEXT.__objc_methname: 0x52be
+   __TEXT.__objc_methtype: 0xd30
+
+   __DATA_CONST.__objc_protorefs: 0x30
+   __DATA_CONST.__objc_superrefs: 0x68
+   __DATA_CONST.__objc_arraydata: 0x2998
+-  __AUTH_CONST.__auth_got: 0x3c0
++  __AUTH_CONST.__auth_got: 0x3b8
+   __AUTH_CONST.__const: 0x410
+   __AUTH_CONST.__cfstring: 0x3e40
+   __AUTH_CONST.__objc_const: 0xa818
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: F23EE54F-DC99-33B1-96A1-7FC29E9C55B5
+-  Functions: 1215
+-  Symbols:   3064
++  UUID: 96353673-DEA5-3623-B860-70A04632EDB5
++  Functions: 1217
++  Symbols:   3065
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_0
++ __ZNSt12length_errorC1B9nqe210106EPKc
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorI13AppBundleInfoEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorI18AppFeatureOverrideEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
++ __ZNSt3__119__allocator_destroyB9nqe210106INS_9allocatorI13AppBundleInfoEENS_16reverse_iteratorIPS2_EES6_EEvRT_T0_T1_
++ __ZNSt3__120__throw_length_errorB9nqe210106EPKc
++ __ZNSt3__128__exception_guard_exceptionsINS_29_AllocatorDestroyRangeReverseINS_9allocatorI13AppBundleInfoEEPS3_EEED2B9nqe210106Ev
++ __ZNSt3__135__uninitialized_allocator_copy_implB9nqe210106INS_9allocatorI13AppBundleInfoEEPKS2_S5_PS2_EET2_RT_T0_T1_S7_
++ __ZNSt3__16vectorI13AppBundleInfoNS_9allocatorIS1_EEE11__vallocateB9nqe210106Em
++ __ZNSt3__16vectorI13AppBundleInfoNS_9allocatorIS1_EEE16__destroy_vectorclB9nqe210106Ev
++ __ZNSt3__16vectorI13AppBundleInfoNS_9allocatorIS1_EEE16__init_with_sizeB9nqe210106IPKS1_S7_EEvT_T0_m
++ __ZNSt3__16vectorI13AppBundleInfoNS_9allocatorIS1_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorI13AppBundleInfoNS_9allocatorIS1_EEE5clearB9nqe210106Ev
++ __ZNSt3__16vectorI18AppFeatureOverrideNS_9allocatorIS1_EEE11__vallocateB9nqe210106Em
++ __ZNSt3__16vectorI18AppFeatureOverrideNS_9allocatorIS1_EEE16__init_with_sizeB9nqe210106IPKS1_S7_EEvT_T0_m
++ __ZNSt3__16vectorI18AppFeatureOverrideNS_9allocatorIS1_EEE16__init_with_sizeB9nqe210106IPS1_S6_EEvT_T0_m
++ __ZNSt3__16vectorI18AppFeatureOverrideNS_9allocatorIS1_EEE20__throw_length_errorB9nqe210106Ev
++ __ZSt28__throw_bad_array_new_lengthB9nqe210106v
+- __ZNSt12length_errorC1B8ne200100EPKc
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorI13AppBundleInfoEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorI18AppFeatureOverrideEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
+- __ZNSt3__119__allocator_destroyB8ne200100INS_9allocatorI13AppBundleInfoEENS_16reverse_iteratorIPS2_EES6_EEvRT_T0_T1_
+- __ZNSt3__120__throw_length_errorB8ne200100EPKc
+- __ZNSt3__128__exception_guard_exceptionsINS_29_AllocatorDestroyRangeReverseINS_9allocatorI13AppBundleInfoEEPS3_EEED2B8ne200100Ev
+- __ZNSt3__135__uninitialized_allocator_copy_implB8ne200100INS_9allocatorI13AppBundleInfoEEPKS2_S5_PS2_EET2_RT_T0_T1_S7_
+- __ZNSt3__16vectorI13AppBundleInfoNS_9allocatorIS1_EEE11__vallocateB8ne200100Em
+- __ZNSt3__16vectorI13AppBundleInfoNS_9allocatorIS1_EEE16__destroy_vectorclB8ne200100Ev
+- __ZNSt3__16vectorI13AppBundleInfoNS_9allocatorIS1_EEE16__init_with_sizeB8ne200100IPKS1_S7_EEvT_T0_m
+- __ZNSt3__16vectorI13AppBundleInfoNS_9allocatorIS1_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorI13AppBundleInfoNS_9allocatorIS1_EEE5clearB8ne200100Ev
+- __ZNSt3__16vectorI18AppFeatureOverrideNS_9allocatorIS1_EEE11__vallocateB8ne200100Em
+- __ZNSt3__16vectorI18AppFeatureOverrideNS_9allocatorIS1_EEE16__init_with_sizeB8ne200100IPKS1_S7_EEvT_T0_m
+- __ZNSt3__16vectorI18AppFeatureOverrideNS_9allocatorIS1_EEE16__init_with_sizeB8ne200100IPS1_S6_EEvT_T0_m
+- __ZNSt3__16vectorI18AppFeatureOverrideNS_9allocatorIS1_EEE20__throw_length_errorB8ne200100Ev
+- __ZSt28__throw_bad_array_new_lengthB8ne200100v
+- _objc_retainAutoreleaseReturnValue
+
+```

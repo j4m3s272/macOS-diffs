@@ -1,0 +1,1877 @@
+## Photos
+
+> `/System/Library/Frameworks/Photos.framework/Versions/A/Photos`
+
+```diff
+
+-831.0.104.0.0
+-  __TEXT.__text: 0x2bc700
+-  __TEXT.__auth_stubs: 0x2890
+-  __TEXT.__objc_methlist: 0x22f8c
+-  __TEXT.__const: 0x11b8
++841.0.101.0.0
++  __TEXT.__text: 0x2c16e0
++  __TEXT.__auth_stubs: 0x2870
++  __TEXT.__objc_methlist: 0x2329c
++  __TEXT.__const: 0x11c0
+   __TEXT.__dlopen_cstrs: 0x239
+   __TEXT.__swift5_typeref: 0x31c
+   __TEXT.__swift5_reflstr: 0xf1
+   __TEXT.__swift5_assocty: 0x98
+   __TEXT.__constg_swiftt: 0x360
+   __TEXT.__swift5_fieldmd: 0x11c
+-  __TEXT.__cstring: 0x2b1c4
++  __TEXT.__cstring: 0x2b203
+   __TEXT.__swift5_capture: 0xac
+-  __TEXT.__oslogstring: 0x1aca6
++  __TEXT.__oslogstring: 0x1ade1
+   __TEXT.__swift5_builtin: 0x3c
+   __TEXT.__swift5_protos: 0x4
+   __TEXT.__swift5_proto: 0x3c
+   __TEXT.__swift5_types: 0x24
+-  __TEXT.__gcc_except_tab: 0x96f4
++  __TEXT.__gcc_except_tab: 0x8cf8
+   __TEXT.__ustring: 0x4
+-  __TEXT.__unwind_info: 0x8598
+-  __TEXT.__eh_frame: 0x100
+-  __TEXT.__objc_classname: 0x34a3
+-  __TEXT.__objc_methname: 0x67f09
+-  __TEXT.__objc_methtype: 0x69d2
+-  __TEXT.__objc_stubs: 0x37cc0
+-  __DATA_CONST.__got: 0x2558
+-  __DATA_CONST.__const: 0x2b40
+-  __DATA_CONST.__objc_classlist: 0xd20
++  __TEXT.__unwind_info: 0x8da8
++  __TEXT.__eh_frame: 0xd8
++  __TEXT.__objc_classname: 0x3591
++  __TEXT.__objc_methname: 0x685ef
++  __TEXT.__objc_methtype: 0x6a74
++  __TEXT.__objc_stubs: 0x384e0
++  __DATA_CONST.__got: 0x2570
++  __DATA_CONST.__const: 0x2b48
++  __DATA_CONST.__objc_classlist: 0xd28
+   __DATA_CONST.__objc_catlist: 0x70
+   __DATA_CONST.__objc_protolist: 0x2d0
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x125f8
++  __DATA_CONST.__objc_selrefs: 0x127c8
+   __DATA_CONST.__objc_protorefs: 0x48
+   __DATA_CONST.__objc_superrefs: 0xae0
+   __DATA_CONST.__objc_arraydata: 0x890
+-  __AUTH_CONST.__auth_got: 0x1458
++  __AUTH_CONST.__auth_got: 0x1448
+   __AUTH_CONST.__auth_ptr: 0x218
+   __AUTH_CONST.__const: 0xa018
+-  __AUTH_CONST.__cfstring: 0x27560
+-  __AUTH_CONST.__objc_const: 0x3aff0
+-  __AUTH_CONST.__objc_intobj: 0x1fb0
++  __AUTH_CONST.__cfstring: 0x27680
++  __AUTH_CONST.__objc_const: 0x3b2d0
++  __AUTH_CONST.__objc_intobj: 0x1fc8
+   __AUTH_CONST.__objc_arrayobj: 0x6f0
+   __AUTH_CONST.__objc_doubleobj: 0x130
+   __AUTH_CONST.__objc_dictobj: 0xf0
+-  __AUTH.__objc_data: 0x41c0
++  __AUTH.__objc_data: 0x4210
+   __AUTH.__data: 0xa8
+-  __DATA.__objc_ivar: 0x30b0
+-  __DATA.__data: 0x2748
++  __DATA.__objc_ivar: 0x30c4
++  __DATA.__data: 0x2740
+   __DATA.__crash_info: 0x148
+   __DATA.__bss: 0x13b8
+   __DATA.__common: 0x49
+   __DATA_DIRTY.__objc_data: 0x4198
+-  __DATA_DIRTY.__data: 0x198
++  __DATA_DIRTY.__data: 0x1a0
+   __DATA_DIRTY.__bss: 0x4b0
+   - /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 99D6F9BC-C0C7-31D1-826A-8A482E0BC942
+-  Functions: 13280
+-  Symbols:   31273
++  UUID: 9ABBF028-51A5-3421-A794-3C7FCC403F53
++  Functions: 13357
++  Symbols:   31428
+   CStrings:  0
+ 
+Symbols:
++ +[PHAssetChangeRequest deleteAssets:deleteOptions:]
++ +[PHCloudIdentifier _decodeLibraryForCloudIdentifier:libraryIdentifier:libraryURL:wellKnownLibraryIdentifier:photoLibrary:error:]
++ +[PHCloudIdentifier photoLibraryForCloudIdentifier:error:]
++ +[PHCloudIdentifier photoLibraryIdentifierForCloudIdentifier:error:]
++ +[PHCloudIdentifier photoLibraryURLForCloudIdentifier:error:]
++ +[PHCloudIdentifier wellKnownPhotoLibraryIdentifierForCloudIdentifier:error:]
++ +[PHSearch updateSearchableItemAttributeSet:withIdentificationDocument:]
++ +[PHTextUnderstandingIdentificationDocument decodeFromData:]
++ -[PHAsset trashedReason]
++ -[PHAssetDeleteOptions setTrashSource:]
++ -[PHAssetDeleteOptions trashSource]
++ -[PHAssetPhotosOneUpProperties dealloc]
++ -[PHCloudIdentifier _extraComponentsForLibraryURL]
++ -[PHCloudIdentifier _generateExtraArchivalComponents]
++ -[PHCloudIdentifier initWithLocalCloudIdentifier:identifierCode:stableHash:extraArchivalStringComponents:photoLibrary:]
++ -[PHPhotoLibrary sizeOfLocallyAvailableiCloudQuotaResourcesWithError:]
++ -[PHSearchResultProcessor photosUUIDKey]
++ -[PHSearchResultProcessor setPhotosUUIDKey:]
++ -[PHTextUnderstandingIdentificationDocument .cxx_destruct]
++ -[PHTextUnderstandingIdentificationDocument _initWithPLInstance:]
++ -[PHTextUnderstandingIdentificationDocument cardCategory]
++ -[PHTextUnderstandingIdentificationDocument cardGroupNumber]
++ -[PHTextUnderstandingIdentificationDocument cardNumber]
++ -[PHTextUnderstandingIdentificationDocument cardProvider]
++ -[PHTextUnderstandingIdentificationDocument cardRestrictions]
++ -[PHTextUnderstandingIdentificationDocument cardType]
++ -[PHTextUnderstandingIdentificationDocument country]
++ -[PHTextUnderstandingIdentificationDocument dateOfBirth]
++ -[PHTextUnderstandingIdentificationDocument emailAddress]
++ -[PHTextUnderstandingIdentificationDocument encodeToData]
++ -[PHTextUnderstandingIdentificationDocument expirationDate]
++ -[PHTextUnderstandingIdentificationDocument extractionVersion]
++ -[PHTextUnderstandingIdentificationDocument init]
++ -[PHTextUnderstandingIdentificationDocument issueDate]
++ -[PHTextUnderstandingIdentificationDocument issuedBy]
++ -[PHTextUnderstandingIdentificationDocument kind]
++ -[PHTextUnderstandingIdentificationDocument name]
++ -[PHTextUnderstandingIdentificationDocument organizationHours]
++ -[PHTextUnderstandingIdentificationDocument organizationName]
++ -[PHTextUnderstandingIdentificationDocument phoneNumber]
++ -[PHTextUnderstandingIdentificationDocument plInstance]
++ -[PHTextUnderstandingIdentificationDocument placeOfBirth]
++ -[PHTextUnderstandingIdentificationDocument postalAddress]
++ -[PHTextUnderstandingIdentificationDocument region]
++ -[PHTextUnderstandingIdentificationDocument setCardCategory:]
++ -[PHTextUnderstandingIdentificationDocument setCardGroupNumber:]
++ -[PHTextUnderstandingIdentificationDocument setCardNumber:]
++ -[PHTextUnderstandingIdentificationDocument setCardProvider:]
++ -[PHTextUnderstandingIdentificationDocument setCardRestrictions:]
++ -[PHTextUnderstandingIdentificationDocument setCardType:]
++ -[PHTextUnderstandingIdentificationDocument setCountry:]
++ -[PHTextUnderstandingIdentificationDocument setDateOfBirth:]
++ -[PHTextUnderstandingIdentificationDocument setEmailAddress:]
++ -[PHTextUnderstandingIdentificationDocument setExpirationDate:]
++ -[PHTextUnderstandingIdentificationDocument setExtractionVersion:]
++ -[PHTextUnderstandingIdentificationDocument setIssueDate:]
++ -[PHTextUnderstandingIdentificationDocument setIssuedBy:]
++ -[PHTextUnderstandingIdentificationDocument setKind:]
++ -[PHTextUnderstandingIdentificationDocument setName:]
++ -[PHTextUnderstandingIdentificationDocument setOrganizationHours:]
++ -[PHTextUnderstandingIdentificationDocument setOrganizationName:]
++ -[PHTextUnderstandingIdentificationDocument setPhoneNumber:]
++ -[PHTextUnderstandingIdentificationDocument setPlaceOfBirth:]
++ -[PHTextUnderstandingIdentificationDocument setPostalAddress:]
++ -[PHTextUnderstandingIdentificationDocument setRegion:]
++ -[PHTextUnderstandingIdentificationDocument setSex:]
++ -[PHTextUnderstandingIdentificationDocument setUrlAddress:]
++ -[PHTextUnderstandingIdentificationDocument sex]
++ -[PHTextUnderstandingIdentificationDocument urlAddress]
++ GCC_except_table10025
++ GCC_except_table10117
++ GCC_except_table10260
++ GCC_except_table10298
++ GCC_except_table10388
++ GCC_except_table10406
++ GCC_except_table10871
++ GCC_except_table11024
++ GCC_except_table11027
++ GCC_except_table11033
++ GCC_except_table11039
++ GCC_except_table11043
++ GCC_except_table11049
++ GCC_except_table11155
++ GCC_except_table11174
++ GCC_except_table11176
++ GCC_except_table11178
++ GCC_except_table11180
++ GCC_except_table11262
++ GCC_except_table11269
++ GCC_except_table11271
++ GCC_except_table11273
++ GCC_except_table11279
++ GCC_except_table11316
++ GCC_except_table11462
++ GCC_except_table11474
++ GCC_except_table11516
++ GCC_except_table11530
++ GCC_except_table11614
++ GCC_except_table11655
++ GCC_except_table11659
++ GCC_except_table11668
++ GCC_except_table11669
++ GCC_except_table11676
++ GCC_except_table11713
++ GCC_except_table11720
++ GCC_except_table11762
++ GCC_except_table11846
++ GCC_except_table11849
++ GCC_except_table11855
++ GCC_except_table11859
++ GCC_except_table11918
++ GCC_except_table11927
++ GCC_except_table11965
++ GCC_except_table11967
++ GCC_except_table12027
++ GCC_except_table12171
++ GCC_except_table12175
++ GCC_except_table12179
++ GCC_except_table12216
++ GCC_except_table12240
++ GCC_except_table12247
++ GCC_except_table12449
++ GCC_except_table12691
++ GCC_except_table12769
++ GCC_except_table12814
++ GCC_except_table12861
++ GCC_except_table12871
++ GCC_except_table12889
++ GCC_except_table12904
++ GCC_except_table12933
++ GCC_except_table12946
++ GCC_except_table12948
++ GCC_except_table12950
++ GCC_except_table12969
++ GCC_except_table13051
++ GCC_except_table13057
++ GCC_except_table13073
++ GCC_except_table3689
++ GCC_except_table3713
++ GCC_except_table3747
++ GCC_except_table3757
++ GCC_except_table3772
++ GCC_except_table3777
++ GCC_except_table3809
++ GCC_except_table3814
++ GCC_except_table3815
++ GCC_except_table4129
++ GCC_except_table4135
++ GCC_except_table4163
++ GCC_except_table4184
++ GCC_except_table4187
++ GCC_except_table4192
++ GCC_except_table4197
++ GCC_except_table4208
++ GCC_except_table4212
++ GCC_except_table4225
++ GCC_except_table4290
++ GCC_except_table4607
++ GCC_except_table4609
++ GCC_except_table4617
++ GCC_except_table4682
++ GCC_except_table4686
++ GCC_except_table4688
++ GCC_except_table4691
++ GCC_except_table4760
++ GCC_except_table4765
++ GCC_except_table4798
++ GCC_except_table4945
++ GCC_except_table5302
++ GCC_except_table5351
++ GCC_except_table5377
++ GCC_except_table5387
++ GCC_except_table5421
++ GCC_except_table5445
++ GCC_except_table5449
++ GCC_except_table5453
++ GCC_except_table5473
++ GCC_except_table5479
++ GCC_except_table5483
++ GCC_except_table5497
++ GCC_except_table5500
++ GCC_except_table5503
++ GCC_except_table5524
++ GCC_except_table5572
++ GCC_except_table5583
++ GCC_except_table5630
++ GCC_except_table5661
++ GCC_except_table5664
++ GCC_except_table5670
++ GCC_except_table5674
++ GCC_except_table5703
++ GCC_except_table5733
++ GCC_except_table5759
++ GCC_except_table5771
++ GCC_except_table5818
++ GCC_except_table5893
++ GCC_except_table5898
++ GCC_except_table5903
++ GCC_except_table6044
++ GCC_except_table6049
++ GCC_except_table6062
++ GCC_except_table6087
++ GCC_except_table6098
++ GCC_except_table6101
++ GCC_except_table6138
++ GCC_except_table6176
++ GCC_except_table6178
++ GCC_except_table6566
++ GCC_except_table6592
++ GCC_except_table6609
++ GCC_except_table6638
++ GCC_except_table6641
++ GCC_except_table6643
++ GCC_except_table6645
++ GCC_except_table6647
++ GCC_except_table6656
++ GCC_except_table6701
++ GCC_except_table6714
++ GCC_except_table6747
++ GCC_except_table6749
++ GCC_except_table6788
++ GCC_except_table7048
++ GCC_except_table7052
++ GCC_except_table7059
++ GCC_except_table7069
++ GCC_except_table7076
++ GCC_except_table7094
++ GCC_except_table7098
++ GCC_except_table7099
++ GCC_except_table7100
++ GCC_except_table7101
++ GCC_except_table7102
++ GCC_except_table7103
++ GCC_except_table7112
++ GCC_except_table7113
++ GCC_except_table7114
++ GCC_except_table7271
++ GCC_except_table7490
++ GCC_except_table7516
++ GCC_except_table7535
++ GCC_except_table7537
++ GCC_except_table7538
++ GCC_except_table7598
++ GCC_except_table7623
++ GCC_except_table7633
++ GCC_except_table7686
++ GCC_except_table7852
++ GCC_except_table7854
++ GCC_except_table7901
++ GCC_except_table7941
++ GCC_except_table7945
++ GCC_except_table7949
++ GCC_except_table7961
++ GCC_except_table7966
++ GCC_except_table8006
++ GCC_except_table8034
++ GCC_except_table8151
++ GCC_except_table8209
++ GCC_except_table8230
++ GCC_except_table8233
++ GCC_except_table8252
++ GCC_except_table8310
++ GCC_except_table8322
++ GCC_except_table8331
++ GCC_except_table8333
++ GCC_except_table8376
++ GCC_except_table8440
++ GCC_except_table8597
++ GCC_except_table8634
++ GCC_except_table8640
++ GCC_except_table8643
++ GCC_except_table8895
++ GCC_except_table8899
++ GCC_except_table8903
++ GCC_except_table8927
++ GCC_except_table8928
++ GCC_except_table9024
++ GCC_except_table9034
++ GCC_except_table9066
++ GCC_except_table9136
++ GCC_except_table9154
++ GCC_except_table9182
++ GCC_except_table9207
++ GCC_except_table9240
++ GCC_except_table9242
++ GCC_except_table9332
++ GCC_except_table9423
++ GCC_except_table9624
++ GCC_except_table9625
++ GCC_except_table9626
++ GCC_except_table9627
++ GCC_except_table9628
++ GCC_except_table9629
++ GCC_except_table9630
++ GCC_except_table9631
++ GCC_except_table9632
++ GCC_except_table9633
++ GCC_except_table9634
++ GCC_except_table9635
++ GCC_except_table9636
++ GCC_except_table9637
++ GCC_except_table9638
++ GCC_except_table9639
++ GCC_except_table9640
++ GCC_except_table9641
++ GCC_except_table9642
++ GCC_except_table9643
++ GCC_except_table9644
++ GCC_except_table9645
++ GCC_except_table9646
++ GCC_except_table9647
++ GCC_except_table9648
++ GCC_except_table9649
++ GCC_except_table9650
++ GCC_except_table9651
++ GCC_except_table9652
++ GCC_except_table9653
++ GCC_except_table9654
++ GCC_except_table9655
++ GCC_except_table9656
++ GCC_except_table9657
++ GCC_except_table9658
++ GCC_except_table9659
++ GCC_except_table9660
++ GCC_except_table9661
++ GCC_except_table9662
++ GCC_except_table9663
++ GCC_except_table9664
++ GCC_except_table9665
++ GCC_except_table9666
++ GCC_except_table9667
++ GCC_except_table9668
++ GCC_except_table9669
++ GCC_except_table9670
++ GCC_except_table9671
++ GCC_except_table9672
++ GCC_except_table9673
++ GCC_except_table9674
++ GCC_except_table9675
++ GCC_except_table9676
++ GCC_except_table9677
++ GCC_except_table9678
++ GCC_except_table9679
++ GCC_except_table9680
++ GCC_except_table9681
++ GCC_except_table9682
++ GCC_except_table9683
++ GCC_except_table9684
++ GCC_except_table9685
++ GCC_except_table9686
++ GCC_except_table9687
++ GCC_except_table9792
++ GCC_except_table9793
++ GCC_except_table9795
++ GCC_except_table9796
++ GCC_except_table9799
++ GCC_except_table9844
++ GCC_except_table9845
++ GCC_except_table9846
++ GCC_except_table9847
++ GCC_except_table9848
++ GCC_except_table9858
++ GCC_except_table9878
++ GCC_except_table9879
++ GCC_except_table9880
++ GCC_except_table9881
++ GCC_except_table9882
++ GCC_except_table9883
++ GCC_except_table9885
++ GCC_except_table9886
++ GCC_except_table9887
++ GCC_except_table9923
++ GCC_except_table9924
++ GCC_except_table9928
++ GCC_except_table9948
++ GCC_except_table9955
++ OBJC_IVAR_$_PHAsset._trashedReason
++ OBJC_IVAR_$_PHAssetDeleteOptions._trashSource
++ OBJC_IVAR_$_PHCloudIdentifier._extraArchivalComponents
++ OBJC_IVAR_$_PHCloudIdentifier._photoLibrary
++ OBJC_IVAR_$_PHSearchResultProcessor._photosUUIDKey
++ OBJC_IVAR_$_PHTextUnderstandingIdentificationDocument._plInstance
++ SensitiveContentAnalysisLibraryCore.frameworkLibrary.18438
++ SensitiveContentAnalysisLibraryCore.frameworkLibrary.21161
++ SensitiveContentAnalysisLibraryCore.frameworkLibrary.35248
++ _OBJC_$_CLASS_PROP_LIST_PHAssetPropertySet.2672
++ _OBJC_$_PROP_LIST_PHAssetPropertySet.2679
++ _OBJC_CLASS_$_PHTextUnderstandingIdentificationDocument
++ _OBJC_CLASS_$_PLTextUnderstandingIdentificationDocument
++ _OBJC_METACLASS_$_PHTextUnderstandingIdentificationDocument
++ _OUTLINED_FUNCTION_10
++ _OUTLINED_FUNCTION_11
++ _OUTLINED_FUNCTION_12
++ _OUTLINED_FUNCTION_13
++ _PLSpotlightSearchAttributePhotosUUIDKey
++ __109-[PHSearchQueryManager suggestionsForSearchQuery:rangeOfSuggestionText:searchQueryResult:suggestionsHandler:]_block_invoke.110
++ __109-[PHSearchQueryManager suggestionsForSearchQuery:rangeOfSuggestionText:searchQueryResult:suggestionsHandler:]_block_invoke.111
++ __35-[PHAsset adjustmentsDebugMetadata]_block_invoke.1211
++ __35-[PHAsset canPerformEditOperation:]_block_invoke.987
++ __35-[PHAsset canPerformEditOperation:]_block_invoke.989
++ __35-[PHAsset canPerformEditOperation:]_block_invoke.991
++ __35-[PHAsset metadataDebugDescription]_block_invoke.1640
++ __37+[PHAsset propertiesToFetchWithHint:]_block_invoke.599
++ __39-[PHAsset _createKeywordPropertyObject]_block_invoke.873
++ __67-[PHSearchQueryManager performSearch:searchOptions:resultsHandler:]_block_invoke.70
++ __67-[PHSearchQueryManager performSearch:searchOptions:resultsHandler:]_block_invoke.71
++ __72-[PHSearchQueryManager performBatchSearch:searchOptions:resultsHandler:]_block_invoke.76
++ __72-[PHSearchQueryManager performBatchSearch:searchOptions:resultsHandler:]_block_invoke.81
++ __72-[PHSearchQueryManager performBatchSearch:searchOptions:resultsHandler:]_block_invoke.82
++ __72-[PHSearchQueryManager performBatchSearch:searchOptions:resultsHandler:]_block_invoke.83
++ __76-[PHSearchQueryManager suggestionsForSearchText:options:suggestionsHandler:]_block_invoke.116
++ __Block_byref_object_copy_.10222
++ __Block_byref_object_copy_.10501
++ __Block_byref_object_copy_.10666
++ __Block_byref_object_copy_.11431
++ __Block_byref_object_copy_.11688
++ __Block_byref_object_copy_.12198
++ __Block_byref_object_copy_.12675
++ __Block_byref_object_copy_.13874
++ __Block_byref_object_copy_.14732
++ __Block_byref_object_copy_.16718
++ __Block_byref_object_copy_.17710
++ __Block_byref_object_copy_.19408
++ __Block_byref_object_copy_.19573
++ __Block_byref_object_copy_.19881
++ __Block_byref_object_copy_.20407
++ __Block_byref_object_copy_.20970
++ __Block_byref_object_copy_.21169
++ __Block_byref_object_copy_.23017
++ __Block_byref_object_copy_.23892
++ __Block_byref_object_copy_.25585
++ __Block_byref_object_copy_.26127
++ __Block_byref_object_copy_.26862
++ __Block_byref_object_copy_.27147
++ __Block_byref_object_copy_.28622
++ __Block_byref_object_copy_.29602
++ __Block_byref_object_copy_.30355
++ __Block_byref_object_copy_.30645
++ __Block_byref_object_copy_.32091
++ __Block_byref_object_copy_.32669
++ __Block_byref_object_copy_.33233
++ __Block_byref_object_copy_.33302
++ __Block_byref_object_copy_.33732
++ __Block_byref_object_copy_.34314
++ __Block_byref_object_copy_.34599
++ __Block_byref_object_copy_.35558
++ __Block_byref_object_copy_.36029
++ __Block_byref_object_copy_.37655
++ __Block_byref_object_copy_.38213
++ __Block_byref_object_copy_.42050
++ __Block_byref_object_copy_.42475
++ __Block_byref_object_copy_.42689
++ __Block_byref_object_copy_.42920
++ __Block_byref_object_copy_.44227
++ __Block_byref_object_copy_.44642
++ __Block_byref_object_copy_.45066
++ __Block_byref_object_copy_.45378
++ __Block_byref_object_copy_.45736
++ __Block_byref_object_copy_.46232
++ __Block_byref_object_copy_.46520
++ __Block_byref_object_copy_.47405
++ __Block_byref_object_copy_.47603
++ __Block_byref_object_copy_.47815
++ __Block_byref_object_copy_.47854
++ __Block_byref_object_copy_.4842
++ __Block_byref_object_copy_.50000
++ __Block_byref_object_copy_.50308
++ __Block_byref_object_copy_.51049
++ __Block_byref_object_copy_.51863
++ __Block_byref_object_copy_.5936
++ __Block_byref_object_copy_.6414
++ __Block_byref_object_copy_.7906
++ __Block_byref_object_copy_.8199
++ __Block_byref_object_copy_.8757
++ __Block_byref_object_copy_.9454
++ __Block_byref_object_dispose_.10223
++ __Block_byref_object_dispose_.10502
++ __Block_byref_object_dispose_.10667
++ __Block_byref_object_dispose_.11432
++ __Block_byref_object_dispose_.11689
++ __Block_byref_object_dispose_.12199
++ __Block_byref_object_dispose_.12676
++ __Block_byref_object_dispose_.13875
++ __Block_byref_object_dispose_.14733
++ __Block_byref_object_dispose_.16719
++ __Block_byref_object_dispose_.17711
++ __Block_byref_object_dispose_.19409
++ __Block_byref_object_dispose_.19574
++ __Block_byref_object_dispose_.19882
++ __Block_byref_object_dispose_.20408
++ __Block_byref_object_dispose_.20971
++ __Block_byref_object_dispose_.21170
++ __Block_byref_object_dispose_.23018
++ __Block_byref_object_dispose_.23893
++ __Block_byref_object_dispose_.25586
++ __Block_byref_object_dispose_.26128
++ __Block_byref_object_dispose_.26863
++ __Block_byref_object_dispose_.27148
++ __Block_byref_object_dispose_.28623
++ __Block_byref_object_dispose_.29603
++ __Block_byref_object_dispose_.30356
++ __Block_byref_object_dispose_.30646
++ __Block_byref_object_dispose_.32092
++ __Block_byref_object_dispose_.32670
++ __Block_byref_object_dispose_.33234
++ __Block_byref_object_dispose_.33303
++ __Block_byref_object_dispose_.33733
++ __Block_byref_object_dispose_.34315
++ __Block_byref_object_dispose_.34600
++ __Block_byref_object_dispose_.35559
++ __Block_byref_object_dispose_.36030
++ __Block_byref_object_dispose_.37656
++ __Block_byref_object_dispose_.38214
++ __Block_byref_object_dispose_.42051
++ __Block_byref_object_dispose_.42476
++ __Block_byref_object_dispose_.42690
++ __Block_byref_object_dispose_.42921
++ __Block_byref_object_dispose_.44228
++ __Block_byref_object_dispose_.44643
++ __Block_byref_object_dispose_.45067
++ __Block_byref_object_dispose_.45379
++ __Block_byref_object_dispose_.45737
++ __Block_byref_object_dispose_.46233
++ __Block_byref_object_dispose_.46521
++ __Block_byref_object_dispose_.47406
++ __Block_byref_object_dispose_.47604
++ __Block_byref_object_dispose_.47816
++ __Block_byref_object_dispose_.47855
++ __Block_byref_object_dispose_.4843
++ __Block_byref_object_dispose_.50001
++ __Block_byref_object_dispose_.50309
++ __Block_byref_object_dispose_.51050
++ __Block_byref_object_dispose_.51864
++ __Block_byref_object_dispose_.5937
++ __Block_byref_object_dispose_.6415
++ __Block_byref_object_dispose_.7907
++ __Block_byref_object_dispose_.8200
++ __Block_byref_object_dispose_.8758
++ __Block_byref_object_dispose_.9455
++ __OBJC_$_CLASS_METHODS_PHTextUnderstandingIdentificationDocument
++ __OBJC_$_INSTANCE_METHODS_PHTextUnderstandingIdentificationDocument
++ __OBJC_$_INSTANCE_VARIABLES_PHTextUnderstandingIdentificationDocument
++ __OBJC_$_PROP_LIST_PHTextUnderstandingIdentificationDocument
++ __OBJC_CLASS_RO_$_PHTextUnderstandingIdentificationDocument
++ __OBJC_METACLASS_RO_$_PHTextUnderstandingIdentificationDocument
++ __SensitiveContentAnalysisLibraryCore_block_invoke.18439
++ __SensitiveContentAnalysisLibraryCore_block_invoke.21162
++ __SensitiveContentAnalysisLibraryCore_block_invoke.35249
++ ___46-[PHPhotoLibrary getLibrarySizesFromDB:error:]_block_invoke
++ ___block_descriptor_49_e8_32s40r_e5_v8?0l
++ __block_literal_global.100.42731
++ __block_literal_global.10322
++ __block_literal_global.1038
++ __block_literal_global.1040
++ __block_literal_global.10521
++ __block_literal_global.1069.35451
++ __block_literal_global.1083.35450
++ __block_literal_global.10903
++ __block_literal_global.1101.35448
++ __block_literal_global.1103.35446
++ __block_literal_global.1108
++ __block_literal_global.112.39836
++ __block_literal_global.1137.35444
++ __block_literal_global.11746
++ __block_literal_global.12495
++ __block_literal_global.12677
++ __block_literal_global.13238
++ __block_literal_global.134.46296
++ __block_literal_global.13573
++ __block_literal_global.13944
++ __block_literal_global.1418
++ __block_literal_global.1426
++ __block_literal_global.1441
++ __block_literal_global.1451
++ __block_literal_global.1470
++ __block_literal_global.14727
++ __block_literal_global.152.42691
++ __block_literal_global.16307
++ __block_literal_global.16954
++ __block_literal_global.173.51139
++ __block_literal_global.17741
++ __block_literal_global.17792
++ __block_literal_global.18935
++ __block_literal_global.19334
++ __block_literal_global.19856
++ __block_literal_global.206.27425
++ __block_literal_global.20772
++ __block_literal_global.214.28292
++ __block_literal_global.21618
++ __block_literal_global.219.13037
++ __block_literal_global.226.13038
++ __block_literal_global.228.32960
++ __block_literal_global.22921
++ __block_literal_global.234.32958
++ __block_literal_global.237.32953
++ __block_literal_global.24247
++ __block_literal_global.24919
++ __block_literal_global.25831
++ __block_literal_global.26559
++ __block_literal_global.26837
++ __block_literal_global.2717
++ __block_literal_global.27456
++ __block_literal_global.27730
++ __block_literal_global.27809
++ __block_literal_global.2803
++ __block_literal_global.2817
++ __block_literal_global.28279
++ __block_literal_global.28743
++ __block_literal_global.2890
++ __block_literal_global.29121
++ __block_literal_global.2920
++ __block_literal_global.29326
++ __block_literal_global.29613
++ __block_literal_global.3.10526
++ __block_literal_global.30032
++ __block_literal_global.30940
++ __block_literal_global.31084
++ __block_literal_global.31557
++ __block_literal_global.3173
++ __block_literal_global.32180
++ __block_literal_global.3225
++ __block_literal_global.3243
++ __block_literal_global.3264
++ __block_literal_global.3292
++ __block_literal_global.32963
++ __block_literal_global.3313
++ __block_literal_global.33247
++ __block_literal_global.33392
++ __block_literal_global.3355
++ __block_literal_global.33572
++ __block_literal_global.34051
++ __block_literal_global.3406
++ __block_literal_global.34608
++ __block_literal_global.348.44738
++ __block_literal_global.3497
++ __block_literal_global.35114
++ __block_literal_global.3536
++ __block_literal_global.3569
++ __block_literal_global.35892
++ __block_literal_global.36101
++ __block_literal_global.3654
++ __block_literal_global.36638
++ __block_literal_global.36946
++ __block_literal_global.37.30986
++ __block_literal_global.37.45861
++ __block_literal_global.37700
++ __block_literal_global.37959
++ __block_literal_global.38329
++ __block_literal_global.3871
++ __block_literal_global.38923
++ __block_literal_global.3915
++ __block_literal_global.39534
++ __block_literal_global.39842
++ __block_literal_global.4028
++ __block_literal_global.41061
++ __block_literal_global.4125
++ __block_literal_global.41649
++ __block_literal_global.42.42042
++ __block_literal_global.42053
++ __block_literal_global.4218
++ __block_literal_global.42746
++ __block_literal_global.42937
++ __block_literal_global.4296
++ __block_literal_global.4354
++ __block_literal_global.43558
++ __block_literal_global.4406
++ __block_literal_global.44320
++ __block_literal_global.4437
++ __block_literal_global.44674
++ __block_literal_global.4487
++ __block_literal_global.44988
++ __block_literal_global.4552
++ __block_literal_global.45646
++ __block_literal_global.45868
++ __block_literal_global.4594
++ __block_literal_global.4625
++ __block_literal_global.46317
++ __block_literal_global.4642
++ __block_literal_global.46471
++ __block_literal_global.4673
++ __block_literal_global.4679
++ __block_literal_global.4691
++ __block_literal_global.4696
++ __block_literal_global.47018
++ __block_literal_global.4717
++ __block_literal_global.4735
++ __block_literal_global.47370
++ __block_literal_global.4746
++ __block_literal_global.4761
++ __block_literal_global.4772
++ __block_literal_global.47817
++ __block_literal_global.47869
++ __block_literal_global.48083
++ __block_literal_global.48129
++ __block_literal_global.48412
++ __block_literal_global.4869
++ __block_literal_global.4885
++ __block_literal_global.49737
++ __block_literal_global.51.19335
++ __block_literal_global.51142
++ __block_literal_global.51718
++ __block_literal_global.552
++ __block_literal_global.557
++ __block_literal_global.57.24885
++ __block_literal_global.596
++ __block_literal_global.6021
++ __block_literal_global.6423
++ __block_literal_global.654
++ __block_literal_global.691
++ __block_literal_global.7101
++ __block_literal_global.730
++ __block_literal_global.7326
++ __block_literal_global.7494
++ __block_literal_global.7896
++ __block_literal_global.7987
++ __block_literal_global.8430
++ __block_literal_global.85.4217
++ __block_literal_global.85.51696
++ __block_literal_global.876
++ __block_literal_global.9597
++ __block_literal_global.985.35596
++ __block_literal_global.987.35590
++ __block_literal_global.989.35584
++ __getSCSensitivityAnalysisClass_block_invoke.18437
++ __getSCSensitivityAnalysisClass_block_invoke.21159
++ __getSCSensitivityAnalysisClass_block_invoke.35247
++ _currentTimestampString.s_formatter.45862
++ _currentTimestampString.s_onceToken.45860
++ _objc_msgSend$_decodeLibraryForCloudIdentifier:libraryIdentifier:libraryURL:wellKnownLibraryIdentifier:photoLibrary:error:
++ _objc_msgSend$_extraComponentsForLibraryURL
++ _objc_msgSend$_generateExtraArchivalComponents
++ _objc_msgSend$_initWithPLInstance:
++ _objc_msgSend$bindSelectString:bindValueStrings:
++ _objc_msgSend$cardCategory
++ _objc_msgSend$cardGroupNumber
++ _objc_msgSend$cardNumber
++ _objc_msgSend$cardProvider
++ _objc_msgSend$cardRestrictions
++ _objc_msgSend$cardType
++ _objc_msgSend$cloudIdentifier
++ _objc_msgSend$cloudIdentifierMappingsForLocalIdentifiers:
++ _objc_msgSend$containsValueForKey:
++ _objc_msgSend$country
++ _objc_msgSend$dateOfBirth
++ _objc_msgSend$expirationDate
++ _objc_msgSend$extractionVersion
++ _objc_msgSend$hasMoreTransactions
++ _objc_msgSend$initWithLocalCloudIdentifier:identifierCode:stableHash:extraArchivalStringComponents:photoLibrary:
++ _objc_msgSend$interfaceWithProtocol:
++ _objc_msgSend$isPlatformBinary
++ _objc_msgSend$issueDate
++ _objc_msgSend$issuedBy
++ _objc_msgSend$iteratorForPersistentChangeEnumeration
++ _objc_msgSend$localIdentifierMappingsForCloudIdentifiers:
++ _objc_msgSend$nextPersistentChangeWithIterator:
++ _objc_msgSend$organizationHours
++ _objc_msgSend$organizationName
++ _objc_msgSend$ph_isFirstPartyBundle
++ _objc_msgSend$photoLibraryIdentifier
++ _objc_msgSend$photosUUIDKey
++ _objc_msgSend$plInstance
++ _objc_msgSend$placeOfBirth
++ _objc_msgSend$postalAddress
++ _objc_msgSend$region
++ _objc_msgSend$resume
++ _objc_msgSend$setCardCategory:
++ _objc_msgSend$setCardGroupNumber:
++ _objc_msgSend$setCardNumber:
++ _objc_msgSend$setCardProvider:
++ _objc_msgSend$setCardRestrictions:
++ _objc_msgSend$setCardType:
++ _objc_msgSend$setCountry:
++ _objc_msgSend$setDateOfBirth:
++ _objc_msgSend$setExpirationDate:
++ _objc_msgSend$setExportedInterface:
++ _objc_msgSend$setExportedObject:
++ _objc_msgSend$setExtractionVersion:
++ _objc_msgSend$setInterruptionHandler:
++ _objc_msgSend$setInvalidationHandler:
++ _objc_msgSend$setIssueDate:
++ _objc_msgSend$setIssuedBy:
++ _objc_msgSend$setOrganizationHours:
++ _objc_msgSend$setOrganizationName:
++ _objc_msgSend$setPhotoKitStatsTracker:
++ _objc_msgSend$setPlaceOfBirth:
++ _objc_msgSend$setPostalAddress:
++ _objc_msgSend$setRegion:
++ _objc_msgSend$setSex:
++ _objc_msgSend$setTrashSource:
++ _objc_msgSend$setUrlAddress:
++ _objc_msgSend$sex
++ _objc_msgSend$sizeOfLocallyAvailableiCloudQuotaResourcesWithError:
++ _objc_msgSend$trashSource
++ _objc_msgSend$updateSearchableItemAttributeSet:withIdentificationDocument:
++ _objc_msgSend$urlAddress
++ allowedInfoKeys.allowedKeys.17999
++ allowedInfoKeys.allowedKeys.39339
++ allowedInfoKeys.onceToken.17998
++ allowedInfoKeys.onceToken.39338
++ audit_stringSensitiveContentAnalysis.18448
++ audit_stringSensitiveContentAnalysis.21166
++ audit_stringSensitiveContentAnalysis.35254
++ block_copy_helper.25
++ block_copy_helper.35
++ block_descriptor.27
++ block_descriptor.37
++ block_destroy_helper.26
++ block_destroy_helper.36
++ corePropertiesToFetch.array.21621
++ corePropertiesToFetch.array.27453
++ corePropertiesToFetch.array.32964
++ corePropertiesToFetch.onceToken.21620
++ corePropertiesToFetch.onceToken.27452
++ corePropertiesToFetch.onceToken.32962
++ defaultManager.onceToken.50089
++ entityKeyMap.pl_once_object_15.10303
++ entityKeyMap.pl_once_object_15.10914
++ entityKeyMap.pl_once_object_15.12485
++ entityKeyMap.pl_once_object_15.12783
++ entityKeyMap.pl_once_object_15.26550
++ entityKeyMap.pl_once_object_15.27820
++ entityKeyMap.pl_once_object_15.31548
++ entityKeyMap.pl_once_object_15.35104
++ entityKeyMap.pl_once_object_15.38956
++ entityKeyMap.pl_once_object_15.4117
++ entityKeyMap.pl_once_object_15.42960
++ entityKeyMap.pl_once_object_15.44665
++ entityKeyMap.pl_once_object_15.44980
++ entityKeyMap.pl_once_object_15.46468
++ entityKeyMap.pl_once_object_15.48277
++ entityKeyMap.pl_once_object_15.49207
++ entityKeyMap.pl_once_object_15.7332
++ entityKeyMap.pl_once_object_16.32948
++ entityKeyMap.pl_once_object_16.45634
++ entityKeyMap.pl_once_object_16.51705
++ entityKeyMap.pl_once_token_15.10302
++ entityKeyMap.pl_once_token_15.10913
++ entityKeyMap.pl_once_token_15.12484
++ entityKeyMap.pl_once_token_15.12782
++ entityKeyMap.pl_once_token_15.26549
++ entityKeyMap.pl_once_token_15.27819
++ entityKeyMap.pl_once_token_15.31547
++ entityKeyMap.pl_once_token_15.35103
++ entityKeyMap.pl_once_token_15.38955
++ entityKeyMap.pl_once_token_15.4116
++ entityKeyMap.pl_once_token_15.42959
++ entityKeyMap.pl_once_token_15.44664
++ entityKeyMap.pl_once_token_15.44979
++ entityKeyMap.pl_once_token_15.46467
++ entityKeyMap.pl_once_token_15.48276
++ entityKeyMap.pl_once_token_15.49206
++ entityKeyMap.pl_once_token_15.7331
++ entityKeyMap.pl_once_token_16.32947
++ entityKeyMap.pl_once_token_16.45633
++ entityKeyMap.pl_once_token_16.51704
++ getSCSensitivityAnalysisClass.18435
++ getSCSensitivityAnalysisClass.35240
++ getSCSensitivityAnalysisClass.softClass.18436
++ getSCSensitivityAnalysisClass.softClass.21158
++ getSCSensitivityAnalysisClass.softClass.35246
++ identifierPropertiesToFetch.array.34052
++ identifierPropertiesToFetch.onceToken.34050
++ propertiesToFetch.pl_once_object_24.32665
++ propertiesToFetch.pl_once_token_24.32664
++ propertiesToFetchWithHint:.array.10318
++ propertiesToFetchWithHint:.array.10921
++ propertiesToFetchWithHint:.array.12802
++ propertiesToFetchWithHint:.array.22118
++ propertiesToFetchWithHint:.array.26560
++ propertiesToFetchWithHint:.array.27830
++ propertiesToFetchWithHint:.array.31558
++ propertiesToFetchWithHint:.array.35115
++ propertiesToFetchWithHint:.array.38977
++ propertiesToFetchWithHint:.array.44675
++ propertiesToFetchWithHint:.array.46472
++ propertiesToFetchWithHint:.array.48290
++ propertiesToFetchWithHint:.array.49235
++ propertiesToFetchWithHint:.array.7359
++ propertiesToFetchWithHint:.onceToken.10317
++ propertiesToFetchWithHint:.onceToken.10920
++ propertiesToFetchWithHint:.onceToken.12494
++ propertiesToFetchWithHint:.onceToken.12801
++ propertiesToFetchWithHint:.onceToken.21615
++ propertiesToFetchWithHint:.onceToken.22117
++ propertiesToFetchWithHint:.onceToken.26558
++ propertiesToFetchWithHint:.onceToken.27455
++ propertiesToFetchWithHint:.onceToken.27829
++ propertiesToFetchWithHint:.onceToken.31556
++ propertiesToFetchWithHint:.onceToken.32952
++ propertiesToFetchWithHint:.onceToken.35113
++ propertiesToFetchWithHint:.onceToken.38976
++ propertiesToFetchWithHint:.onceToken.44673
++ propertiesToFetchWithHint:.onceToken.46470
++ propertiesToFetchWithHint:.onceToken.48289
++ propertiesToFetchWithHint:.onceToken.49234
++ propertiesToFetchWithHint:.onceToken.7358
++ propertiesToFetchWithHint:.pl_once_object_15.45647
++ propertiesToFetchWithHint:.pl_once_object_15.51719
++ propertiesToFetchWithHint:.pl_once_token_15.45645
++ propertiesToFetchWithHint:.pl_once_token_15.51717
++ propertiesToFetchWithHint:.propertiesToFetchByHint.12497
++ propertiesToFetchWithHint:.propertiesToFetchByHint.21617
++ propertiesToFetchWithHint:.propertiesToFetchByHint.27458
++ propertiesToFetchWithHint:.propertiesToFetchByHint.32955
++ propertiesToFetchWithHint:.propertyQueue.12496
++ propertiesToFetchWithHint:.propertyQueue.21616
++ propertiesToFetchWithHint:.propertyQueue.27457
++ propertiesToFetchWithHint:.propertyQueue.32954
++ propertiesToPrefetch.onceToken.21175
++ propertiesToPrefetch.onceToken.27136
++ propertiesToPrefetch.onceToken.32641
++ propertiesToPrefetch.propertiesToPrefetch.21176
++ propertiesToPrefetch.propertiesToPrefetch.27137
++ propertiesToPrefetch.propertiesToPrefetch.32642
++ propertySetAccessorsByPropertySet.accessorByPropertySetName.12183
++ propertySetAccessorsByPropertySet.accessorByPropertySetName.27307
++ propertySetAccessorsByPropertySet.accessorByPropertySetName.32920
++ propertySetAccessorsByPropertySet.onceToken.12182
++ propertySetAccessorsByPropertySet.onceToken.27306
++ propertySetAccessorsByPropertySet.onceToken.32919
++ propertySetClassForPropertySet:.onceToken.12184
++ propertySetClassForPropertySet:.onceToken.27314
++ propertySetClassForPropertySet:.onceToken.32928
++ propertySetClassForPropertySet:.propertySetClassByPropertySetName.12185
++ propertySetClassForPropertySet:.propertySetClassByPropertySetName.27315
++ propertySetClassForPropertySet:.propertySetClassByPropertySetName.32929
++ sharedDecoder.s_onceToken.48411
++ sharedDecoder.s_shared.48413
++ transformValueExpression:forKeyPath:._passThroughSet.10281
++ transformValueExpression:forKeyPath:._passThroughSet.10910
++ transformValueExpression:forKeyPath:._passThroughSet.12480
++ transformValueExpression:forKeyPath:._passThroughSet.12773
++ transformValueExpression:forKeyPath:._passThroughSet.21597
++ transformValueExpression:forKeyPath:._passThroughSet.26526
++ transformValueExpression:forKeyPath:._passThroughSet.27441
++ transformValueExpression:forKeyPath:._passThroughSet.27816
++ transformValueExpression:forKeyPath:._passThroughSet.31539
++ transformValueExpression:forKeyPath:._passThroughSet.32936
++ transformValueExpression:forKeyPath:._passThroughSet.35098
++ transformValueExpression:forKeyPath:._passThroughSet.38945
++ transformValueExpression:forKeyPath:._passThroughSet.42942
++ transformValueExpression:forKeyPath:._passThroughSet.44653
++ transformValueExpression:forKeyPath:._passThroughSet.46465
++ transformValueExpression:forKeyPath:._passThroughSet.49185
++ transformValueExpression:forKeyPath:._passThroughSet.51667
++ transformValueExpression:forKeyPath:.onceToken.10280
++ transformValueExpression:forKeyPath:.onceToken.10909
++ transformValueExpression:forKeyPath:.onceToken.12479
++ transformValueExpression:forKeyPath:.onceToken.12772
++ transformValueExpression:forKeyPath:.onceToken.21596
++ transformValueExpression:forKeyPath:.onceToken.26525
++ transformValueExpression:forKeyPath:.onceToken.27440
++ transformValueExpression:forKeyPath:.onceToken.27815
++ transformValueExpression:forKeyPath:.onceToken.31538
++ transformValueExpression:forKeyPath:.onceToken.32935
++ transformValueExpression:forKeyPath:.onceToken.35097
++ transformValueExpression:forKeyPath:.onceToken.38944
++ transformValueExpression:forKeyPath:.onceToken.42941
++ transformValueExpression:forKeyPath:.onceToken.44652
++ transformValueExpression:forKeyPath:.onceToken.46464
++ transformValueExpression:forKeyPath:.onceToken.49184
++ transformValueExpression:forKeyPath:.onceToken.51666
+- -[PHCloudIdentifier initWithLocalCloudIdentifier:identifierCode:stableHash:]
+- -[PHShareAssetChangeRequestHelper changeRequest]
+- -[PHShareAssetChangeRequestHelper initWithChangeRequest:]
+- -[PHShareAssetChangeRequestHelper setChangeRequest:]
+- GCC_except_table10053
+- GCC_except_table10196
+- GCC_except_table10234
+- GCC_except_table10324
+- GCC_except_table10342
+- GCC_except_table10807
+- GCC_except_table10960
+- GCC_except_table10963
+- GCC_except_table10969
+- GCC_except_table10975
+- GCC_except_table10979
+- GCC_except_table10985
+- GCC_except_table11091
+- GCC_except_table11110
+- GCC_except_table11112
+- GCC_except_table11114
+- GCC_except_table11116
+- GCC_except_table11151
+- GCC_except_table11198
+- GCC_except_table11205
+- GCC_except_table11207
+- GCC_except_table11209
+- GCC_except_table11252
+- GCC_except_table11398
+- GCC_except_table11410
+- GCC_except_table11452
+- GCC_except_table11466
+- GCC_except_table11546
+- GCC_except_table11550
+- GCC_except_table11589
+- GCC_except_table11593
+- GCC_except_table11602
+- GCC_except_table11603
+- GCC_except_table11647
+- GCC_except_table11654
+- GCC_except_table11696
+- GCC_except_table11780
+- GCC_except_table11783
+- GCC_except_table11789
+- GCC_except_table11793
+- GCC_except_table11833
+- GCC_except_table11852
+- GCC_except_table11861
+- GCC_except_table11901
+- GCC_except_table11961
+- GCC_except_table12105
+- GCC_except_table12109
+- GCC_except_table12113
+- GCC_except_table12150
+- GCC_except_table12174
+- GCC_except_table12181
+- GCC_except_table12383
+- GCC_except_table12625
+- GCC_except_table12703
+- GCC_except_table12748
+- GCC_except_table12795
+- GCC_except_table12805
+- GCC_except_table12823
+- GCC_except_table12838
+- GCC_except_table12867
+- GCC_except_table12880
+- GCC_except_table12882
+- GCC_except_table12884
+- GCC_except_table12903
+- GCC_except_table12985
+- GCC_except_table12991
+- GCC_except_table13007
+- GCC_except_table3685
+- GCC_except_table3711
+- GCC_except_table3745
+- GCC_except_table3753
+- GCC_except_table3770
+- GCC_except_table3773
+- GCC_except_table3807
+- GCC_except_table3812
+- GCC_except_table3813
+- GCC_except_table4075
+- GCC_except_table4081
+- GCC_except_table4109
+- GCC_except_table4130
+- GCC_except_table4133
+- GCC_except_table4138
+- GCC_except_table4143
+- GCC_except_table4154
+- GCC_except_table4158
+- GCC_except_table4171
+- GCC_except_table4236
+- GCC_except_table4553
+- GCC_except_table4555
+- GCC_except_table4563
+- GCC_except_table4628
+- GCC_except_table4632
+- GCC_except_table4634
+- GCC_except_table4637
+- GCC_except_table4706
+- GCC_except_table4711
+- GCC_except_table4744
+- GCC_except_table4891
+- GCC_except_table5247
+- GCC_except_table5296
+- GCC_except_table5322
+- GCC_except_table5332
+- GCC_except_table5362
+- GCC_except_table5388
+- GCC_except_table5392
+- GCC_except_table5396
+- GCC_except_table5422
+- GCC_except_table5426
+- GCC_except_table5440
+- GCC_except_table5443
+- GCC_except_table5446
+- GCC_except_table5467
+- GCC_except_table5515
+- GCC_except_table5526
+- GCC_except_table5573
+- GCC_except_table5604
+- GCC_except_table5607
+- GCC_except_table5613
+- GCC_except_table5617
+- GCC_except_table5646
+- GCC_except_table5676
+- GCC_except_table5702
+- GCC_except_table5704
+- GCC_except_table5714
+- GCC_except_table5835
+- GCC_except_table5840
+- GCC_except_table5845
+- GCC_except_table5986
+- GCC_except_table5991
+- GCC_except_table6004
+- GCC_except_table6029
+- GCC_except_table6040
+- GCC_except_table6043
+- GCC_except_table6080
+- GCC_except_table6118
+- GCC_except_table6120
+- GCC_except_table6507
+- GCC_except_table6520
+- GCC_except_table6533
+- GCC_except_table6550
+- GCC_except_table6582
+- GCC_except_table6584
+- GCC_except_table6586
+- GCC_except_table6588
+- GCC_except_table6597
+- GCC_except_table6642
+- GCC_except_table6655
+- GCC_except_table6688
+- GCC_except_table6690
+- GCC_except_table6729
+- GCC_except_table6989
+- GCC_except_table6993
+- GCC_except_table6994
+- GCC_except_table7000
+- GCC_except_table7010
+- GCC_except_table7017
+- GCC_except_table7035
+- GCC_except_table7039
+- GCC_except_table7040
+- GCC_except_table7041
+- GCC_except_table7042
+- GCC_except_table7043
+- GCC_except_table7044
+- GCC_except_table7054
+- GCC_except_table7055
+- GCC_except_table7212
+- GCC_except_table7431
+- GCC_except_table7457
+- GCC_except_table7476
+- GCC_except_table7478
+- GCC_except_table7479
+- GCC_except_table7539
+- GCC_except_table7564
+- GCC_except_table7568
+- GCC_except_table7574
+- GCC_except_table7793
+- GCC_except_table7795
+- GCC_except_table7842
+- GCC_except_table7882
+- GCC_except_table7886
+- GCC_except_table7888
+- GCC_except_table7890
+- GCC_except_table7902
+- GCC_except_table7907
+- GCC_except_table7975
+- GCC_except_table8091
+- GCC_except_table8149
+- GCC_except_table8170
+- GCC_except_table8173
+- GCC_except_table8192
+- GCC_except_table8250
+- GCC_except_table8256
+- GCC_except_table8262
+- GCC_except_table8271
+- GCC_except_table8273
+- GCC_except_table8380
+- GCC_except_table8537
+- GCC_except_table8578
+- GCC_except_table8583
+- GCC_except_table8828
+- GCC_except_table8832
+- GCC_except_table8836
+- GCC_except_table8860
+- GCC_except_table8861
+- GCC_except_table8957
+- GCC_except_table8967
+- GCC_except_table8999
+- GCC_except_table9051
+- GCC_except_table9069
+- GCC_except_table9089
+- GCC_except_table9143
+- GCC_except_table9176
+- GCC_except_table9178
+- GCC_except_table9268
+- GCC_except_table9359
+- GCC_except_table9478
+- GCC_except_table9492
+- GCC_except_table9493
+- GCC_except_table9500
+- GCC_except_table9503
+- GCC_except_table9526
+- GCC_except_table9527
+- GCC_except_table9528
+- GCC_except_table9529
+- GCC_except_table9530
+- GCC_except_table9531
+- GCC_except_table9532
+- GCC_except_table9533
+- GCC_except_table9534
+- GCC_except_table9535
+- GCC_except_table9536
+- GCC_except_table9537
+- GCC_except_table9538
+- GCC_except_table9539
+- GCC_except_table9541
+- GCC_except_table9543
+- GCC_except_table9544
+- GCC_except_table9545
+- GCC_except_table9546
+- GCC_except_table9547
+- GCC_except_table9548
+- GCC_except_table9549
+- GCC_except_table9551
+- GCC_except_table9552
+- GCC_except_table9553
+- GCC_except_table9554
+- GCC_except_table9555
+- GCC_except_table9558
+- GCC_except_table9559
+- GCC_except_table9560
+- GCC_except_table9561
+- GCC_except_table9562
+- GCC_except_table9563
+- GCC_except_table9565
+- GCC_except_table9566
+- GCC_except_table9568
+- GCC_except_table9569
+- GCC_except_table9570
+- GCC_except_table9571
+- GCC_except_table9572
+- GCC_except_table9573
+- GCC_except_table9574
+- GCC_except_table9575
+- GCC_except_table9576
+- GCC_except_table9577
+- GCC_except_table9578
+- GCC_except_table9579
+- GCC_except_table9580
+- GCC_except_table9581
+- GCC_except_table9582
+- GCC_except_table9583
+- GCC_except_table9584
+- GCC_except_table9585
+- GCC_except_table9586
+- GCC_except_table9587
+- GCC_except_table9588
+- GCC_except_table9589
+- GCC_except_table9604
+- GCC_except_table9614
+- GCC_except_table9719
+- GCC_except_table9728
+- GCC_except_table9729
+- GCC_except_table9730
+- GCC_except_table9731
+- GCC_except_table9732
+- GCC_except_table9735
+- GCC_except_table9753
+- GCC_except_table9780
+- GCC_except_table9781
+- GCC_except_table9782
+- GCC_except_table9784
+- GCC_except_table9814
+- GCC_except_table9815
+- GCC_except_table9816
+- GCC_except_table9818
+- GCC_except_table9819
+- GCC_except_table9820
+- GCC_except_table9821
+- GCC_except_table9822
+- GCC_except_table9823
+- GCC_except_table9859
+- GCC_except_table9860
+- GCC_except_table9864
+- GCC_except_table9891
+- GCC_except_table9961
+- OBJC_IVAR_$_PHShareAssetChangeRequestHelper._changeRequest
+- SensitiveContentAnalysisLibraryCore.frameworkLibrary.18319
+- SensitiveContentAnalysisLibraryCore.frameworkLibrary.21055
+- SensitiveContentAnalysisLibraryCore.frameworkLibrary.35096
+- _OBJC_$_CLASS_PROP_LIST_PHAssetPropertySet.2665
+- _OBJC_$_PROP_LIST_PHAssetPropertySet.2672
+- __109-[PHSearchQueryManager suggestionsForSearchQuery:rangeOfSuggestionText:searchQueryResult:suggestionsHandler:]_block_invoke.113
+- __109-[PHSearchQueryManager suggestionsForSearchQuery:rangeOfSuggestionText:searchQueryResult:suggestionsHandler:]_block_invoke.114
+- __35-[PHAsset adjustmentsDebugMetadata]_block_invoke.1208
+- __35-[PHAsset canPerformEditOperation:]_block_invoke.984
+- __35-[PHAsset canPerformEditOperation:]_block_invoke.986
+- __35-[PHAsset canPerformEditOperation:]_block_invoke.988
+- __35-[PHAsset metadataDebugDescription]_block_invoke.1637
+- __37+[PHAsset propertiesToFetchWithHint:]_block_invoke.596
+- __39-[PHAsset _createKeywordPropertyObject]_block_invoke.870
+- __67-[PHSearchQueryManager performSearch:searchOptions:resultsHandler:]_block_invoke.73
+- __67-[PHSearchQueryManager performSearch:searchOptions:resultsHandler:]_block_invoke.74
+- __72-[PHSearchQueryManager performBatchSearch:searchOptions:resultsHandler:]_block_invoke.79
+- __72-[PHSearchQueryManager performBatchSearch:searchOptions:resultsHandler:]_block_invoke.85
+- __72-[PHSearchQueryManager performBatchSearch:searchOptions:resultsHandler:]_block_invoke.86
+- __72-[PHSearchQueryManager performBatchSearch:searchOptions:resultsHandler:]_block_invoke.87
+- __76-[PHSearchQueryManager suggestionsForSearchText:options:suggestionsHandler:]_block_invoke.119
+- __Block_byref_object_copy_.10219
+- __Block_byref_object_copy_.10498
+- __Block_byref_object_copy_.10663
+- __Block_byref_object_copy_.11428
+- __Block_byref_object_copy_.11685
+- __Block_byref_object_copy_.12195
+- __Block_byref_object_copy_.12672
+- __Block_byref_object_copy_.13865
+- __Block_byref_object_copy_.14619
+- __Block_byref_object_copy_.16605
+- __Block_byref_object_copy_.17596
+- __Block_byref_object_copy_.19287
+- __Block_byref_object_copy_.19452
+- __Block_byref_object_copy_.19760
+- __Block_byref_object_copy_.20293
+- __Block_byref_object_copy_.20864
+- __Block_byref_object_copy_.21063
+- __Block_byref_object_copy_.22901
+- __Block_byref_object_copy_.23776
+- __Block_byref_object_copy_.25470
+- __Block_byref_object_copy_.26012
+- __Block_byref_object_copy_.26748
+- __Block_byref_object_copy_.27034
+- __Block_byref_object_copy_.28508
+- __Block_byref_object_copy_.29492
+- __Block_byref_object_copy_.30245
+- __Block_byref_object_copy_.30545
+- __Block_byref_object_copy_.31930
+- __Block_byref_object_copy_.32508
+- __Block_byref_object_copy_.33073
+- __Block_byref_object_copy_.33142
+- __Block_byref_object_copy_.33583
+- __Block_byref_object_copy_.34165
+- __Block_byref_object_copy_.34450
+- __Block_byref_object_copy_.35397
+- __Block_byref_object_copy_.35870
+- __Block_byref_object_copy_.37496
+- __Block_byref_object_copy_.38054
+- __Block_byref_object_copy_.41889
+- __Block_byref_object_copy_.42313
+- __Block_byref_object_copy_.42527
+- __Block_byref_object_copy_.42758
+- __Block_byref_object_copy_.44067
+- __Block_byref_object_copy_.44482
+- __Block_byref_object_copy_.44905
+- __Block_byref_object_copy_.45211
+- __Block_byref_object_copy_.45569
+- __Block_byref_object_copy_.46065
+- __Block_byref_object_copy_.46353
+- __Block_byref_object_copy_.47236
+- __Block_byref_object_copy_.47434
+- __Block_byref_object_copy_.47646
+- __Block_byref_object_copy_.47685
+- __Block_byref_object_copy_.4840
+- __Block_byref_object_copy_.49834
+- __Block_byref_object_copy_.50146
+- __Block_byref_object_copy_.50887
+- __Block_byref_object_copy_.51701
+- __Block_byref_object_copy_.5934
+- __Block_byref_object_copy_.6412
+- __Block_byref_object_copy_.7904
+- __Block_byref_object_copy_.8197
+- __Block_byref_object_copy_.8755
+- __Block_byref_object_copy_.9451
+- __Block_byref_object_dispose_.10220
+- __Block_byref_object_dispose_.10499
+- __Block_byref_object_dispose_.10664
+- __Block_byref_object_dispose_.11429
+- __Block_byref_object_dispose_.11686
+- __Block_byref_object_dispose_.12196
+- __Block_byref_object_dispose_.12673
+- __Block_byref_object_dispose_.13866
+- __Block_byref_object_dispose_.14620
+- __Block_byref_object_dispose_.16606
+- __Block_byref_object_dispose_.17597
+- __Block_byref_object_dispose_.19288
+- __Block_byref_object_dispose_.19453
+- __Block_byref_object_dispose_.19761
+- __Block_byref_object_dispose_.20294
+- __Block_byref_object_dispose_.20865
+- __Block_byref_object_dispose_.21064
+- __Block_byref_object_dispose_.22902
+- __Block_byref_object_dispose_.23777
+- __Block_byref_object_dispose_.25471
+- __Block_byref_object_dispose_.26013
+- __Block_byref_object_dispose_.26749
+- __Block_byref_object_dispose_.27035
+- __Block_byref_object_dispose_.28509
+- __Block_byref_object_dispose_.29493
+- __Block_byref_object_dispose_.30246
+- __Block_byref_object_dispose_.30546
+- __Block_byref_object_dispose_.31931
+- __Block_byref_object_dispose_.32509
+- __Block_byref_object_dispose_.33074
+- __Block_byref_object_dispose_.33143
+- __Block_byref_object_dispose_.33584
+- __Block_byref_object_dispose_.34166
+- __Block_byref_object_dispose_.34451
+- __Block_byref_object_dispose_.35398
+- __Block_byref_object_dispose_.35871
+- __Block_byref_object_dispose_.37497
+- __Block_byref_object_dispose_.38055
+- __Block_byref_object_dispose_.41890
+- __Block_byref_object_dispose_.42314
+- __Block_byref_object_dispose_.42528
+- __Block_byref_object_dispose_.42759
+- __Block_byref_object_dispose_.44068
+- __Block_byref_object_dispose_.44483
+- __Block_byref_object_dispose_.44906
+- __Block_byref_object_dispose_.45212
+- __Block_byref_object_dispose_.45570
+- __Block_byref_object_dispose_.46066
+- __Block_byref_object_dispose_.46354
+- __Block_byref_object_dispose_.47237
+- __Block_byref_object_dispose_.47435
+- __Block_byref_object_dispose_.47647
+- __Block_byref_object_dispose_.47686
+- __Block_byref_object_dispose_.4841
+- __Block_byref_object_dispose_.49835
+- __Block_byref_object_dispose_.50147
+- __Block_byref_object_dispose_.50888
+- __Block_byref_object_dispose_.51702
+- __Block_byref_object_dispose_.5935
+- __Block_byref_object_dispose_.6413
+- __Block_byref_object_dispose_.7905
+- __Block_byref_object_dispose_.8198
+- __Block_byref_object_dispose_.8756
+- __Block_byref_object_dispose_.9452
+- __SensitiveContentAnalysisLibraryCore_block_invoke.18320
+- __SensitiveContentAnalysisLibraryCore_block_invoke.21056
+- __SensitiveContentAnalysisLibraryCore_block_invoke.35097
+- ___block_descriptor_40_e8_32s_e20_v16?0"NSMapTable"8l
+- __block_literal_global.100.42569
+- __block_literal_global.10319
+- __block_literal_global.1035.35289
+- __block_literal_global.1037.35287
+- __block_literal_global.10518
+- __block_literal_global.1066
+- __block_literal_global.1083.35286
+- __block_literal_global.10900
+- __block_literal_global.1098
+- __block_literal_global.1100
+- __block_literal_global.1105.35284
+- __block_literal_global.112.39675
+- __block_literal_global.1134
+- __block_literal_global.11743
+- __block_literal_global.12492
+- __block_literal_global.12674
+- __block_literal_global.13235
+- __block_literal_global.134.46129
+- __block_literal_global.13565
+- __block_literal_global.13935
+- __block_literal_global.1414
+- __block_literal_global.1422
+- __block_literal_global.1437
+- __block_literal_global.1447
+- __block_literal_global.14614
+- __block_literal_global.1466
+- __block_literal_global.152.42529
+- __block_literal_global.16194
+- __block_literal_global.16841
+- __block_literal_global.173.50977
+- __block_literal_global.17627
+- __block_literal_global.17678
+- __block_literal_global.18815
+- __block_literal_global.19213
+- __block_literal_global.19735
+- __block_literal_global.206.27312
+- __block_literal_global.20658
+- __block_literal_global.214.28178
+- __block_literal_global.21502
+- __block_literal_global.219.13034
+- __block_literal_global.226.13035
+- __block_literal_global.228.32799
+- __block_literal_global.22805
+- __block_literal_global.234.32797
+- __block_literal_global.237.32792
+- __block_literal_global.24131
+- __block_literal_global.24804
+- __block_literal_global.25716
+- __block_literal_global.26445
+- __block_literal_global.26723
+- __block_literal_global.2710
+- __block_literal_global.27343
+- __block_literal_global.27619
+- __block_literal_global.27698
+- __block_literal_global.2796
+- __block_literal_global.2810
+- __block_literal_global.28165
+- __block_literal_global.28629
+- __block_literal_global.2881
+- __block_literal_global.29011
+- __block_literal_global.2911
+- __block_literal_global.29216
+- __block_literal_global.29503
+- __block_literal_global.29922
+- __block_literal_global.3.10523
+- __block_literal_global.30779
+- __block_literal_global.30923
+- __block_literal_global.31396
+- __block_literal_global.3164
+- __block_literal_global.32019
+- __block_literal_global.3216
+- __block_literal_global.3234
+- __block_literal_global.3255
+- __block_literal_global.32802
+- __block_literal_global.3283
+- __block_literal_global.3304
+- __block_literal_global.33087
+- __block_literal_global.33239
+- __block_literal_global.33423
+- __block_literal_global.3346
+- __block_literal_global.33902
+- __block_literal_global.3397
+- __block_literal_global.34459
+- __block_literal_global.348.44577
+- __block_literal_global.3488
+- __block_literal_global.34965
+- __block_literal_global.3527
+- __block_literal_global.3560
+- __block_literal_global.35734
+- __block_literal_global.35942
+- __block_literal_global.3645
+- __block_literal_global.36479
+- __block_literal_global.36787
+- __block_literal_global.37.30825
+- __block_literal_global.37.45694
+- __block_literal_global.37541
+- __block_literal_global.37800
+- __block_literal_global.38170
+- __block_literal_global.3862
+- __block_literal_global.38762
+- __block_literal_global.3906
+- __block_literal_global.39373
+- __block_literal_global.39681
+- __block_literal_global.4019
+- __block_literal_global.40900
+- __block_literal_global.4128
+- __block_literal_global.41488
+- __block_literal_global.41892
+- __block_literal_global.42.41881
+- __block_literal_global.4220
+- __block_literal_global.42584
+- __block_literal_global.42775
+- __block_literal_global.4294
+- __block_literal_global.43396
+- __block_literal_global.4345
+- __block_literal_global.4397
+- __block_literal_global.44160
+- __block_literal_global.4428
+- __block_literal_global.44514
+- __block_literal_global.4478
+- __block_literal_global.44827
+- __block_literal_global.4543
+- __block_literal_global.45479
+- __block_literal_global.45701
+- __block_literal_global.4585
+- __block_literal_global.46150
+- __block_literal_global.4616
+- __block_literal_global.46304
+- __block_literal_global.4633
+- __block_literal_global.4664
+- __block_literal_global.4670
+- __block_literal_global.4682
+- __block_literal_global.46849
+- __block_literal_global.4687
+- __block_literal_global.4708
+- __block_literal_global.47201
+- __block_literal_global.4726
+- __block_literal_global.4737
+- __block_literal_global.4752
+- __block_literal_global.4763
+- __block_literal_global.47648
+- __block_literal_global.47700
+- __block_literal_global.47914
+- __block_literal_global.47960
+- __block_literal_global.48243
+- __block_literal_global.4860
+- __block_literal_global.4883
+- __block_literal_global.49568
+- __block_literal_global.50980
+- __block_literal_global.51.19214
+- __block_literal_global.51556
+- __block_literal_global.549
+- __block_literal_global.554
+- __block_literal_global.57.24770
+- __block_literal_global.593
+- __block_literal_global.6019
+- __block_literal_global.6421
+- __block_literal_global.648
+- __block_literal_global.688
+- __block_literal_global.7099
+- __block_literal_global.727
+- __block_literal_global.7324
+- __block_literal_global.7492
+- __block_literal_global.7894
+- __block_literal_global.7985
+- __block_literal_global.82
+- __block_literal_global.8428
+- __block_literal_global.85.51534
+- __block_literal_global.873
+- __block_literal_global.9594
+- __block_literal_global.982
+- __block_literal_global.987.35429
+- __block_literal_global.989.35423
+- __getSCSensitivityAnalysisClass_block_invoke.18318
+- __getSCSensitivityAnalysisClass_block_invoke.21053
+- __getSCSensitivityAnalysisClass_block_invoke.35095
+- _currentTimestampString.s_formatter.45695
+- _currentTimestampString.s_onceToken.45693
+- _objc_msgSend$initWithChangeRequest:
+- _objc_msgSend$initWithLocalCloudIdentifier:identifierCode:stableHash:
+- _objc_retainAutoreleaseReturnValue
+- allowedInfoKeys.allowedKeys.17885
+- allowedInfoKeys.allowedKeys.39178
+- allowedInfoKeys.onceToken.17884
+- allowedInfoKeys.onceToken.39177
+- audit_stringSensitiveContentAnalysis.18329
+- audit_stringSensitiveContentAnalysis.21060
+- audit_stringSensitiveContentAnalysis.35101
+- block_copy_helper.24
+- block_copy_helper.34
+- block_descriptor.26
+- block_descriptor.36
+- block_destroy_helper.25
+- block_destroy_helper.35
+- corePropertiesToFetch.array.21505
+- corePropertiesToFetch.array.27340
+- corePropertiesToFetch.array.32803
+- corePropertiesToFetch.onceToken.21504
+- corePropertiesToFetch.onceToken.27339
+- corePropertiesToFetch.onceToken.32801
+- defaultManager.onceToken.49925
+- entityKeyMap.pl_once_object_15.10300
+- entityKeyMap.pl_once_object_15.10911
+- entityKeyMap.pl_once_object_15.12482
+- entityKeyMap.pl_once_object_15.12780
+- entityKeyMap.pl_once_object_15.26436
+- entityKeyMap.pl_once_object_15.27709
+- entityKeyMap.pl_once_object_15.31387
+- entityKeyMap.pl_once_object_15.34955
+- entityKeyMap.pl_once_object_15.38795
+- entityKeyMap.pl_once_object_15.4120
+- entityKeyMap.pl_once_object_15.42798
+- entityKeyMap.pl_once_object_15.44505
+- entityKeyMap.pl_once_object_15.44819
+- entityKeyMap.pl_once_object_15.46301
+- entityKeyMap.pl_once_object_15.48108
+- entityKeyMap.pl_once_object_15.49038
+- entityKeyMap.pl_once_object_15.7330
+- entityKeyMap.pl_once_object_16.32787
+- entityKeyMap.pl_once_object_16.45467
+- entityKeyMap.pl_once_object_16.51543
+- entityKeyMap.pl_once_token_15.10299
+- entityKeyMap.pl_once_token_15.10910
+- entityKeyMap.pl_once_token_15.12481
+- entityKeyMap.pl_once_token_15.12779
+- entityKeyMap.pl_once_token_15.26435
+- entityKeyMap.pl_once_token_15.27708
+- entityKeyMap.pl_once_token_15.31386
+- entityKeyMap.pl_once_token_15.34954
+- entityKeyMap.pl_once_token_15.38794
+- entityKeyMap.pl_once_token_15.4119
+- entityKeyMap.pl_once_token_15.42797
+- entityKeyMap.pl_once_token_15.44504
+- entityKeyMap.pl_once_token_15.44818
+- entityKeyMap.pl_once_token_15.46300
+- entityKeyMap.pl_once_token_15.48107
+- entityKeyMap.pl_once_token_15.49037
+- entityKeyMap.pl_once_token_15.7329
+- entityKeyMap.pl_once_token_16.32786
+- entityKeyMap.pl_once_token_16.45466
+- entityKeyMap.pl_once_token_16.51542
+- getSCSensitivityAnalysisClass.18316
+- getSCSensitivityAnalysisClass.35088
+- getSCSensitivityAnalysisClass.softClass.18317
+- getSCSensitivityAnalysisClass.softClass.21052
+- getSCSensitivityAnalysisClass.softClass.35094
+- identifierPropertiesToFetch.array.33903
+- identifierPropertiesToFetch.onceToken.33901
+- propertiesToFetch.pl_once_object_24.32504
+- propertiesToFetch.pl_once_token_24.32503
+- propertiesToFetchWithHint:.array.10315
+- propertiesToFetchWithHint:.array.10918
+- propertiesToFetchWithHint:.array.12799
+- propertiesToFetchWithHint:.array.22002
+- propertiesToFetchWithHint:.array.26446
+- propertiesToFetchWithHint:.array.27719
+- propertiesToFetchWithHint:.array.31397
+- propertiesToFetchWithHint:.array.34966
+- propertiesToFetchWithHint:.array.38816
+- propertiesToFetchWithHint:.array.44515
+- propertiesToFetchWithHint:.array.46305
+- propertiesToFetchWithHint:.array.48121
+- propertiesToFetchWithHint:.array.49066
+- propertiesToFetchWithHint:.array.7357
+- propertiesToFetchWithHint:.onceToken.10314
+- propertiesToFetchWithHint:.onceToken.10917
+- propertiesToFetchWithHint:.onceToken.12491
+- propertiesToFetchWithHint:.onceToken.12798
+- propertiesToFetchWithHint:.onceToken.21498
+- propertiesToFetchWithHint:.onceToken.22001
+- propertiesToFetchWithHint:.onceToken.26444
+- propertiesToFetchWithHint:.onceToken.27342
+- propertiesToFetchWithHint:.onceToken.27718
+- propertiesToFetchWithHint:.onceToken.31395
+- propertiesToFetchWithHint:.onceToken.32791
+- propertiesToFetchWithHint:.onceToken.34964
+- propertiesToFetchWithHint:.onceToken.38815
+- propertiesToFetchWithHint:.onceToken.44513
+- propertiesToFetchWithHint:.onceToken.46303
+- propertiesToFetchWithHint:.onceToken.48120
+- propertiesToFetchWithHint:.onceToken.49065
+- propertiesToFetchWithHint:.onceToken.7356
+- propertiesToFetchWithHint:.pl_once_object_15.45480
+- propertiesToFetchWithHint:.pl_once_object_15.51557
+- propertiesToFetchWithHint:.pl_once_token_15.45478
+- propertiesToFetchWithHint:.pl_once_token_15.51555
+- propertiesToFetchWithHint:.propertiesToFetchByHint.12494
+- propertiesToFetchWithHint:.propertiesToFetchByHint.21500
+- propertiesToFetchWithHint:.propertiesToFetchByHint.27345
+- propertiesToFetchWithHint:.propertiesToFetchByHint.32794
+- propertiesToFetchWithHint:.propertyQueue.12493
+- propertiesToFetchWithHint:.propertyQueue.21499
+- propertiesToFetchWithHint:.propertyQueue.27344
+- propertiesToFetchWithHint:.propertyQueue.32793
+- propertiesToPrefetch.onceToken.21070
+- propertiesToPrefetch.onceToken.27023
+- propertiesToPrefetch.onceToken.32480
+- propertiesToPrefetch.propertiesToPrefetch.21071
+- propertiesToPrefetch.propertiesToPrefetch.27024
+- propertiesToPrefetch.propertiesToPrefetch.32481
+- propertySetAccessorsByPropertySet.accessorByPropertySetName.12180
+- propertySetAccessorsByPropertySet.accessorByPropertySetName.27194
+- propertySetAccessorsByPropertySet.accessorByPropertySetName.32759
+- propertySetAccessorsByPropertySet.onceToken.12179
+- propertySetAccessorsByPropertySet.onceToken.27193
+- propertySetAccessorsByPropertySet.onceToken.32758
+- propertySetClassForPropertySet:.onceToken.12181
+- propertySetClassForPropertySet:.onceToken.27201
+- propertySetClassForPropertySet:.onceToken.32767
+- propertySetClassForPropertySet:.propertySetClassByPropertySetName.12182
+- propertySetClassForPropertySet:.propertySetClassByPropertySetName.27202
+- propertySetClassForPropertySet:.propertySetClassByPropertySetName.32768
+- sharedDecoder.s_onceToken.48242
+- sharedDecoder.s_shared.48244
+- transformValueExpression:forKeyPath:._passThroughSet.10278
+- transformValueExpression:forKeyPath:._passThroughSet.10907
+- transformValueExpression:forKeyPath:._passThroughSet.12477
+- transformValueExpression:forKeyPath:._passThroughSet.12770
+- transformValueExpression:forKeyPath:._passThroughSet.21484
+- transformValueExpression:forKeyPath:._passThroughSet.26412
+- transformValueExpression:forKeyPath:._passThroughSet.27328
+- transformValueExpression:forKeyPath:._passThroughSet.27705
+- transformValueExpression:forKeyPath:._passThroughSet.31378
+- transformValueExpression:forKeyPath:._passThroughSet.32775
+- transformValueExpression:forKeyPath:._passThroughSet.34949
+- transformValueExpression:forKeyPath:._passThroughSet.38784
+- transformValueExpression:forKeyPath:._passThroughSet.42780
+- transformValueExpression:forKeyPath:._passThroughSet.44493
+- transformValueExpression:forKeyPath:._passThroughSet.46298
+- transformValueExpression:forKeyPath:._passThroughSet.49016
+- transformValueExpression:forKeyPath:._passThroughSet.51505
+- transformValueExpression:forKeyPath:.onceToken.10277
+- transformValueExpression:forKeyPath:.onceToken.10906
+- transformValueExpression:forKeyPath:.onceToken.12476
+- transformValueExpression:forKeyPath:.onceToken.12769
+- transformValueExpression:forKeyPath:.onceToken.21483
+- transformValueExpression:forKeyPath:.onceToken.26411
+- transformValueExpression:forKeyPath:.onceToken.27327
+- transformValueExpression:forKeyPath:.onceToken.27704
+- transformValueExpression:forKeyPath:.onceToken.31377
+- transformValueExpression:forKeyPath:.onceToken.32774
+- transformValueExpression:forKeyPath:.onceToken.34948
+- transformValueExpression:forKeyPath:.onceToken.38783
+- transformValueExpression:forKeyPath:.onceToken.42779
+- transformValueExpression:forKeyPath:.onceToken.44492
+- transformValueExpression:forKeyPath:.onceToken.46297
+- transformValueExpression:forKeyPath:.onceToken.49015
+- transformValueExpression:forKeyPath:.onceToken.51504
+
+```

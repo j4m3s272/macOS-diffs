@@ -1,0 +1,79 @@
+## pmudiagnose
+
+> `/usr/libexec/pmudiagnose/pmudiagnose`
+
+```diff
+
+-608.80.18.0.0
+-  __TEXT.__text: 0x303c
++608.100.39.0.0
++  __TEXT.__text: 0x3018
+   __TEXT.__auth_stubs: 0x3c0
+   __TEXT.__gcc_except_tab: 0xe0
+-  __TEXT.__cstring: 0x412
+-  __TEXT.__unwind_info: 0x148
++  __TEXT.__cstring: 0x3f0
++  __TEXT.__unwind_info: 0x140
+   __DATA_CONST.__auth_got: 0x1e8
+   __DATA_CONST.__got: 0x60
+   __DATA_CONST.__cfstring: 0xa0
+
+   - /usr/lib/libSMC.dylib
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libc++.1.dylib
+-  UUID: 8F7F2BC3-A88E-35F4-90B9-892788156787
++  UUID: F982BCAF-670D-3755-A808-CBE49937DCF2
+   Functions: 43
+   Symbols:   331
+   CStrings:  0
+Symbols:
++ /AppleInternal/Library/BuildRoots/4~CKclugDJKjz4lOJ1G1-aNRRTkHcTWthf20JFL-c/Library/Caches/com.apple.xbs/TemporaryDirectory.ECtmrj/Binaries/ApplePMUFirmware/install/TempContent/Objects/build/pmudiagnose/obj/PTDObject.o
++ /AppleInternal/Library/BuildRoots/4~CKclugDJKjz4lOJ1G1-aNRRTkHcTWthf20JFL-c/Library/Caches/com.apple.xbs/TemporaryDirectory.ECtmrj/Binaries/ApplePMUFirmware/install/TempContent/Objects/build/pmudiagnose/obj/pmu_spmi.o
++ /AppleInternal/Library/BuildRoots/4~CKclugDJKjz4lOJ1G1-aNRRTkHcTWthf20JFL-c/Library/Caches/com.apple.xbs/TemporaryDirectory.ECtmrj/Binaries/ApplePMUFirmware/install/TempContent/Objects/build/pmudiagnose/obj/pmudiagnose.o
++ /AppleInternal/Library/BuildRoots/4~CKclugDJKjz4lOJ1G1-aNRRTkHcTWthf20JFL-c/Library/Caches/com.apple.xbs/TemporaryDirectory.ECtmrj/Binaries/ApplePMUFirmware/install/TempContent/Objects/build/pmudiagnose/obj/ptd.o
++ /AppleInternal/Library/BuildRoots/4~CKclugDJKjz4lOJ1G1-aNRRTkHcTWthf20JFL-c/Library/Caches/com.apple.xbs/TemporaryDirectory.ECtmrj/Binaries/ApplePMUFirmware/install/TempContent/Objects/build/pmudiagnose/obj/utilities.o
++ /AppleInternal/Library/BuildRoots/4~CKclugDJKjz4lOJ1G1-aNRRTkHcTWthf20JFL-c/Library/Caches/com.apple.xbs/TemporaryDirectory.ECtmrj/Sources/ApplePMUFirmware/tools/pmudiagnose/
++ __ZNKSt3__129_AllocatorDestroyRangeReverseINS_9allocatorI6regionEEPS2_EclB9nqe210106Ev
++ __ZNSt12length_errorC1B9nqe210106EPKc
++ __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1B9nqe210106ILi0EEEPKc
++ __ZNSt3__114__split_bufferI6regionRNS_9allocatorIS1_EEE17__destruct_at_endB9nqe210106EPS1_
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorI6regionEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
++ __ZNSt3__120__throw_length_errorB9nqe210106EPKc
++ __ZNSt3__127__insertion_sort_incompleteB9nqe210106INS_17_ClassicAlgPolicyERZ16get_ptmu_regionsjPK10__CFStringS4_E3$_0P6regionEEbT1_S9_T0_
++ __ZNSt3__128__exception_guard_exceptionsINS_29_AllocatorDestroyRangeReverseINS_9allocatorI6regionEEPS3_EEED2B9nqe210106Ev
++ __ZNSt3__134__uninitialized_allocator_relocateB9nqe210106INS_9allocatorI6regionEEPS2_EEvRT_T0_S7_S7_
++ __ZNSt3__16vectorI6regionNS_9allocatorIS1_EEE16__destroy_vectorclB9nqe210106Ev
++ __ZNSt3__16vectorI6regionNS_9allocatorIS1_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorI6regionNS_9allocatorIS1_EEE5clearB9nqe210106Ev
++ __ZNSt3__17__sort3B9nqe210106INS_17_ClassicAlgPolicyERZ16get_ptmu_regionsjPK10__CFStringS4_E3$_0P6regionLi0EEEbT1_S9_S9_T0_
++ __ZNSt3__17__sort4B9nqe210106INS_17_ClassicAlgPolicyERZ16get_ptmu_regionsjPK10__CFStringS4_E3$_0P6regionLi0EEEvT1_S9_S9_S9_T0_
++ __ZNSt3__17__sort5B9nqe210106INS_17_ClassicAlgPolicyERZ16get_ptmu_regionsjPK10__CFStringS4_E3$_0P6regionLi0EEEvT1_S9_S9_S9_S9_T0_
++ __ZNSt3__18_IterOpsINS_17_ClassicAlgPolicyEE9iter_swapB9nqe210106IRP6regionS6_EEvOT_OT0_
++ __ZSt28__throw_bad_array_new_lengthB9nqe210106v
+- /AppleInternal/Library/BuildRoots/4~CG91ugDoAfMSLJOozVLw_UFoDMuRpw2mxxzfXHE/Library/Caches/com.apple.xbs/Binaries/ApplePMUFirmware/install/TempContent/Objects/build/pmudiagnose/obj/PTDObject.o
+- /AppleInternal/Library/BuildRoots/4~CG91ugDoAfMSLJOozVLw_UFoDMuRpw2mxxzfXHE/Library/Caches/com.apple.xbs/Binaries/ApplePMUFirmware/install/TempContent/Objects/build/pmudiagnose/obj/pmu_spmi.o
+- /AppleInternal/Library/BuildRoots/4~CG91ugDoAfMSLJOozVLw_UFoDMuRpw2mxxzfXHE/Library/Caches/com.apple.xbs/Binaries/ApplePMUFirmware/install/TempContent/Objects/build/pmudiagnose/obj/pmudiagnose.o
+- /AppleInternal/Library/BuildRoots/4~CG91ugDoAfMSLJOozVLw_UFoDMuRpw2mxxzfXHE/Library/Caches/com.apple.xbs/Binaries/ApplePMUFirmware/install/TempContent/Objects/build/pmudiagnose/obj/ptd.o
+- /AppleInternal/Library/BuildRoots/4~CG91ugDoAfMSLJOozVLw_UFoDMuRpw2mxxzfXHE/Library/Caches/com.apple.xbs/Binaries/ApplePMUFirmware/install/TempContent/Objects/build/pmudiagnose/obj/utilities.o
+- /AppleInternal/Library/BuildRoots/4~CG91ugDoAfMSLJOozVLw_UFoDMuRpw2mxxzfXHE/Library/Caches/com.apple.xbs/Sources/ApplePMUFirmware/tools/pmudiagnose/
+- __ZNKSt3__129_AllocatorDestroyRangeReverseINS_9allocatorI6regionEEPS2_EclB8ne200100Ev
+- __ZNSt12length_errorC1B8ne200100EPKc
+- __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1B8ne200100ILi0EEEPKc
+- __ZNSt3__114__split_bufferI6regionRNS_9allocatorIS1_EEE17__destruct_at_endB8ne200100EPS1_
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorI6regionEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
+- __ZNSt3__120__throw_length_errorB8ne200100EPKc
+- __ZNSt3__127__insertion_sort_incompleteB8ne200100INS_17_ClassicAlgPolicyERZ16get_ptmu_regionsjPK10__CFStringS4_E3$_0P6regionEEbT1_S9_T0_
+- __ZNSt3__128__exception_guard_exceptionsINS_29_AllocatorDestroyRangeReverseINS_9allocatorI6regionEEPS3_EEED2B8ne200100Ev
+- __ZNSt3__134__uninitialized_allocator_relocateB8ne200100INS_9allocatorI6regionEEPS2_EEvRT_T0_S7_S7_
+- __ZNSt3__16vectorI6regionNS_9allocatorIS1_EEE16__destroy_vectorclB8ne200100Ev
+- __ZNSt3__16vectorI6regionNS_9allocatorIS1_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorI6regionNS_9allocatorIS1_EEE5clearB8ne200100Ev
+- __ZNSt3__17__sort3B8ne200100INS_17_ClassicAlgPolicyERZ16get_ptmu_regionsjPK10__CFStringS4_E3$_0P6regionLi0EEEbT1_S9_S9_T0_
+- __ZNSt3__17__sort4B8ne200100INS_17_ClassicAlgPolicyERZ16get_ptmu_regionsjPK10__CFStringS4_E3$_0P6regionLi0EEEvT1_S9_S9_S9_T0_
+- __ZNSt3__17__sort5B8ne200100INS_17_ClassicAlgPolicyERZ16get_ptmu_regionsjPK10__CFStringS4_E3$_0P6regionLi0EEEvT1_S9_S9_S9_S9_T0_
+- __ZNSt3__18_IterOpsINS_17_ClassicAlgPolicyEE9iter_swapB8ne200100IRP6regionS6_EEvOT_OT0_
+- __ZSt28__throw_bad_array_new_lengthB8ne200100v
+
+```

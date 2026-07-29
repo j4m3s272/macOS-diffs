@@ -1,0 +1,65 @@
+## com.apple.driver.AppleMesaSEPDriver
+
+> `com.apple.driver.AppleMesaSEPDriver`
+
+```diff
+
+-10252.60.2.0.0
++10252.100.11.0.0
+   __TEXT.__const: 0x140
+-  __TEXT.__cstring: 0x5b2a
+-  __TEXT.__os_log: 0x2c9f
+-  __TEXT_EXEC.__text: 0x2f920
++  __TEXT.__cstring: 0x5bac
++  __TEXT.__os_log: 0x2d16
++  __TEXT_EXEC.__text: 0x2d4f8
+   __TEXT_EXEC.__auth_stubs: 0x0
+   __DATA.__data: 0xcc
+   __DATA.__common: 0x278
+
+   __DATA_CONST.__const: 0x43f0
+   __DATA_CONST.__kalloc_type: 0x580
+   __DATA_CONST.__kalloc_var: 0x140
+-  UUID: 7E7E28D4-6E44-3D6E-8CB8-414A15A93CD2
+-  Functions: 533
+-  Symbols:   1500
++  UUID: E0116EE8-F502-3A29-A2B4-2AFE470354FA
++  Functions: 543
++  Symbols:   1511
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_12
++ _OUTLINED_FUNCTION_13
++ _OUTLINED_FUNCTION_14
++ _OUTLINED_FUNCTION_15
++ _OUTLINED_FUNCTION_16
++ _OUTLINED_FUNCTION_17
++ __ZZN18AppleMesaSEPDriver11handleMatchEbP17IOMesaCaptureDatabPbhE21kalloc_type_view_8265
++ __ZZN18AppleMesaSEPDriver11handleMatchEbP17IOMesaCaptureDatabPbhE21kalloc_type_view_8594
++ __ZZN18AppleMesaSEPDriver16sendEnrollResultEP16enroll_result_v2E21kalloc_type_view_6968
++ __ZZN18AppleMesaSEPDriver16sendEnrollResultEP16enroll_result_v2E21kalloc_type_view_6977
++ __ZZN18AppleMesaSEPDriver19applyPostponedMatchEP24postponed_match_result_tbE22kalloc_type_view_10240
++ __ZZN18AppleMesaSEPDriver19applyPostponedMatchEP24postponed_match_result_tbE22kalloc_type_view_10292
++ __ZZN18AppleMesaSEPDriver26sendTemplateListUpdatedMsgEP25template_update_info_v2_tE21kalloc_type_view_7038
++ __ZZN18AppleMesaSEPDriver26sendTemplateListUpdatedMsgEP25template_update_info_v2_tE21kalloc_type_view_7047
++ __ZZN18AppleMesaSEPDriver29sendTemplateListNotUpdatedMsgEP17bgops_result_v2_tE21kalloc_type_view_7070
++ __ZZN18AppleMesaSEPDriver29sendTemplateListNotUpdatedMsgEP17bgops_result_v2_tE21kalloc_type_view_7079
++ __ZZN18AppleMesaSEPDriver30sendBioStatusWithImgProcResultE14status_codes_tP28image_processing_result_fullE11_os_log_fmt
++ __ZZN18AppleMesaSEPDriver30sendBioStatusWithImgProcResultE14status_codes_tP28image_processing_result_fullE11_os_log_fmt_0
++ __ZZN18AppleMesaSEPDriver31sendEnrollProgresWithEnrollInfoEhP20enrollment_info_v2_tE21kalloc_type_view_6938
++ __ZZN18AppleMesaSEPDriver31sendEnrollProgresWithEnrollInfoEhP20enrollment_info_v2_tE21kalloc_type_view_6947
+- __ZZN18AppleMesaSEPDriver11handleMatchEbP17IOMesaCaptureDatabPbhE21kalloc_type_view_8251
+- __ZZN18AppleMesaSEPDriver11handleMatchEbP17IOMesaCaptureDatabPbhE21kalloc_type_view_8580
+- __ZZN18AppleMesaSEPDriver16sendEnrollResultEP16enroll_result_v2E21kalloc_type_view_6954
+- __ZZN18AppleMesaSEPDriver16sendEnrollResultEP16enroll_result_v2E21kalloc_type_view_6963
+- __ZZN18AppleMesaSEPDriver19applyPostponedMatchEP24postponed_match_result_tbE22kalloc_type_view_10226
+- __ZZN18AppleMesaSEPDriver19applyPostponedMatchEP24postponed_match_result_tbE22kalloc_type_view_10278
+- __ZZN18AppleMesaSEPDriver26sendTemplateListUpdatedMsgEP25template_update_info_v2_tE21kalloc_type_view_7024
+- __ZZN18AppleMesaSEPDriver26sendTemplateListUpdatedMsgEP25template_update_info_v2_tE21kalloc_type_view_7033
+- __ZZN18AppleMesaSEPDriver29sendTemplateListNotUpdatedMsgEP17bgops_result_v2_tE21kalloc_type_view_7056
+- __ZZN18AppleMesaSEPDriver29sendTemplateListNotUpdatedMsgEP17bgops_result_v2_tE21kalloc_type_view_7065
+- __ZZN18AppleMesaSEPDriver31sendEnrollProgresWithEnrollInfoEhP20enrollment_info_v2_tE21kalloc_type_view_6924
+- __ZZN18AppleMesaSEPDriver31sendEnrollProgresWithEnrollInfoEhP20enrollment_info_v2_tE21kalloc_type_view_6933
+
+```

@@ -1,0 +1,140 @@
+## SecurityUI
+
+> `/System/Library/Frameworks/SecurityUI.framework/Versions/A/SecurityUI`
+
+```diff
+
+-55210.80.2.0.0
+-  __TEXT.__text: 0x1c2cc
+-  __TEXT.__auth_stubs: 0x1200
++55210.100.6.0.0
++  __TEXT.__text: 0x1c748
++  __TEXT.__auth_stubs: 0x11d0
+   __TEXT.__objc_methlist: 0x624
+-  __TEXT.__const: 0x1334
++  __TEXT.__const: 0x1384
+   __TEXT.__oslogstring: 0x2be
+-  __TEXT.__cstring: 0xbea
+-  __TEXT.__swift5_typeref: 0x20c0
++  __TEXT.__cstring: 0x912
++  __TEXT.__swift5_typeref: 0x22c6
+   __TEXT.__swift5_capture: 0x190
+   __TEXT.__constg_swiftt: 0x700
+   __TEXT.__swift5_types: 0x68
+
+   __TEXT.__swift5_fieldmd: 0x3bc
+   __TEXT.__swift5_proto: 0x70
+   __TEXT.__swift5_builtin: 0x28
+-  __TEXT.__unwind_info: 0x780
++  __TEXT.__unwind_info: 0x818
+   __TEXT.__eh_frame: 0x48
+-  __TEXT.__objc_classname: 0x125
+-  __TEXT.__objc_methname: 0xd6c
+-  __TEXT.__objc_methtype: 0x32d
+-  __TEXT.__objc_stubs: 0x920
+-  __DATA_CONST.__got: 0x3c8
++  __TEXT.__objc_classname: 0x33a
++  __TEXT.__objc_methname: 0xdd9
++  __TEXT.__objc_methtype: 0x37d
++  __TEXT.__objc_stubs: 0xc60
++  __DATA_CONST.__got: 0x3c0
+   __DATA_CONST.__const: 0x190
+   __DATA_CONST.__objc_classlist: 0x78
+   __DATA_CONST.__objc_protolist: 0x28
+
+   __DATA_CONST.__objc_selrefs: 0x468
+   __DATA_CONST.__objc_protorefs: 0x10
+   __DATA_CONST.__objc_superrefs: 0x30
+-  __AUTH_CONST.__auth_got: 0x908
++  __AUTH_CONST.__auth_got: 0x8f0
+   __AUTH_CONST.__auth_ptr: 0x460
+   __AUTH_CONST.__const: 0xbe0
+   __AUTH_CONST.__cfstring: 0x260
+
+   __AUTH.__objc_data: 0x550
+   __AUTH.__data: 0x658
+   __DATA.__objc_ivar: 0x54
+-  __DATA.__data: 0x7e8
++  __DATA.__data: 0x828
+   __DATA.__bss: 0x1058
+   __DATA.__common: 0x50
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 32C7149F-59ED-3C46-A3C9-3E9EEAE5C19D
+-  Functions: 781
+-  Symbols:   2482
++  UUID: 280C2A63-697F-3849-8FD3-AE9A0185AB07
++  Functions: 778
++  Symbols:   2532
+   CStrings:  0
+ 
+Symbols:
++ _$s10SecurityUI22CertificateDetailsViewV9viewModelAA0cdeG0CvpfF
++ _$s10SecurityUI25CertificateChainViewModelC12certificatesSaySo03SecC3RefaGvpfF
++ _$s10SecurityUI27CertificateDetailsViewModelC8sectionsSayAA0C7SectionCGvpfF
++ _$s7SwiftUI15ModifiedContentVyACyAA4TextVAA14_PaddingLayoutVGAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGMR
++ _$s7SwiftUI15ModifiedContentVyACyAA4TextVAA14_PaddingLayoutVGAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGMd
++ _$s7SwiftUI15ModifiedContentVyACyAA5ImageVAA14_PaddingLayoutVGAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGMR
++ _$s7SwiftUI15ModifiedContentVyACyAA5ImageVAA14_PaddingLayoutVGAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGMd
++ _$s7SwiftUI15ModifiedContentVyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameH0VGMR
++ _$s7SwiftUI15ModifiedContentVyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameH0VGMd
++ _$s7SwiftUI15ModifiedContentVyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameH0VGWOcTm
++ _$s7SwiftUI15ModifiedContentVyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameH0VGWOhTm
++ _$s7SwiftUI15ModifiedContentVyACyACyAA5ImageVAA14_PaddingLayoutVGAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGAA011_BackgroundK0VyACyAlA11_ClipEffectVyAA6CircleVGGGGMR
++ _$s7SwiftUI15ModifiedContentVyACyACyAA5ImageVAA14_PaddingLayoutVGAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGAA011_BackgroundK0VyACyAlA11_ClipEffectVyAA6CircleVGGGGMd
++ _$s7SwiftUI15ModifiedContentVyACyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameH0VGAA16_OverlayModifierVyACyACyACyACyACyAeA08_PaddingH0VGAA022_EnvironmentKeyWritingK0VyAA5ColorVSgGGAA011_BackgroundK0VyACyAtA11_ClipEffectVyAA6CircleVGGGGAJGAA07_OffsetS0VGGGMR
++ _$s7SwiftUI15ModifiedContentVyACyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameH0VGAA16_OverlayModifierVyACyACyACyACyACyAeA08_PaddingH0VGAA022_EnvironmentKeyWritingK0VyAA5ColorVSgGGAA011_BackgroundK0VyACyAtA11_ClipEffectVyAA6CircleVGGGGAJGAA07_OffsetS0VGGGMd
++ _$s7SwiftUI15ModifiedContentVyACyACyACyAA5ImageVAA14_PaddingLayoutVGAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGAA011_BackgroundK0VyACyAlA11_ClipEffectVyAA6CircleVGGGGAA06_FrameG0VGMR
++ _$s7SwiftUI15ModifiedContentVyACyACyACyAA5ImageVAA14_PaddingLayoutVGAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGAA011_BackgroundK0VyACyAlA11_ClipEffectVyAA6CircleVGGGGAA06_FrameG0VGMd
++ _$s7SwiftUI15ModifiedContentVyACyACyACyACyAA5ImageVAA14_PaddingLayoutVGAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGAA011_BackgroundK0VyACyAlA11_ClipEffectVyAA6CircleVGGGGAA06_FrameG0VGAA07_OffsetO0VGMR
++ _$s7SwiftUI15ModifiedContentVyACyACyACyACyAA5ImageVAA14_PaddingLayoutVGAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGAA011_BackgroundK0VyACyAlA11_ClipEffectVyAA6CircleVGGGGAA06_FrameG0VGAA07_OffsetO0VGMd
++ _$s7SwiftUI6HStackVyAA9TupleViewVyAA15ModifiedContentVyAA5ImageVAA14_PaddingLayoutVG_AA6VStackVyAEyAA0E0PAAE19hyphenationDisabledyQrSbFQOyAA4TextV_Qo__AGyACyAEyAGyAiA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGG_AGyAGyAGyAsKGAVyAA4FontVSgGGAA010_FixedSizeJ0VGtGGAA010_FlexFrameJ0VGtGGtGGWOcTm
++ _$s7SwiftUI6HStackVyAA9TupleViewVyAA15ModifiedContentVyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGG_AGyAGyAGyAA4TextVAA14_PaddingLayoutVGAKyAA4FontVSgGGAA010_FixedSizeP0VGtGGMR
++ _$s7SwiftUI6HStackVyAA9TupleViewVyAA15ModifiedContentVyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGG_AGyAGyAGyAA4TextVAA14_PaddingLayoutVGAKyAA4FontVSgGGAA010_FixedSizeP0VGtGGMd
++ _$sSny10Foundation16AttributedStringV5IndexVGWObTm
++ _objc_msgSend$addChildViewController:
++ _objc_msgSend$addSubview:
++ _objc_msgSend$bounds
++ _objc_msgSend$certificates
++ _objc_msgSend$expiration
++ _objc_msgSend$expirationDateForCertificate:
++ _objc_msgSend$frame
++ _objc_msgSend$hostName
++ _objc_msgSend$init
++ _objc_msgSend$initWithCertificate:
++ _objc_msgSend$isQWAC
++ _objc_msgSend$isRoot
++ _objc_msgSend$issuerName
++ _objc_msgSend$linkColor
++ _objc_msgSend$mainScreen
++ _objc_msgSend$preferredFontForTextStyle:options:
++ _objc_msgSend$qwacTrust
++ _objc_msgSend$sectionTitles
++ _objc_msgSend$sections
++ _objc_msgSend$setAutoresizingMask:
++ _objc_msgSend$setDateStyle:
++ _objc_msgSend$setFrame:
++ _objc_msgSend$setTimeStyle:
++ _objc_msgSend$sizeWithAttributes:
++ _objc_msgSend$stringFromDate:
++ _objc_msgSend$view
++ _symbolic _____yAAyAAyAAyAAy__________G_____y_____SgGG_____yAAyAF_____y_____GGGG_____G_____G 7SwiftUI15ModifiedContentV AA5ImageV AA14_PaddingLayoutV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA011_BackgroundK0V AA11_ClipEffectV AA6CircleV AA06_FrameG0V AA07_OffsetO0V
++ _symbolic _____yAAyAAyAAy__________G_____y_____SgGG_____yAAyAF_____y_____GGGG_____G 7SwiftUI15ModifiedContentV AA5ImageV AA14_PaddingLayoutV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA011_BackgroundK0V AA11_ClipEffectV AA6CircleV AA06_FrameG0V
++ _symbolic _____yAAyAAy__________G_____G_____yAAyAAyAAyAAyAAyAB_____G_____y_____SgGG_____yAAyAK_____y_____GGGGAEG_____GGG 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameH0V AA16_OverlayModifierV AA08_PaddingH0V AA022_EnvironmentKeyWritingK0V AA5ColorV AA011_BackgroundK0V AA11_ClipEffectV AA6CircleV AA07_OffsetS0V
++ _symbolic _____yAAyAAy__________G_____y_____SgGG_____yAAyAF_____y_____GGGG 7SwiftUI15ModifiedContentV AA5ImageV AA14_PaddingLayoutV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA011_BackgroundK0V AA11_ClipEffectV AA6CircleV
++ _symbolic _____yAAy__________G_____G 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameH0V
++ _symbolic _____yAAy__________G_____y_____SgGG 7SwiftUI15ModifiedContentV AA4TextV AA14_PaddingLayoutV AA30_EnvironmentKeyWritingModifierV AA4FontV
++ _symbolic _____yAAy__________G_____y_____SgGG 7SwiftUI15ModifiedContentV AA5ImageV AA14_PaddingLayoutV AA30_EnvironmentKeyWritingModifierV AA5ColorV
++ _symbolic _____y_____y_____y__________y_____SgGG_ACyACyACy__________GAEy_____SgGG_____GtGG 7SwiftUI6HStackV AA9TupleViewV AA15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA4TextV AA14_PaddingLayoutV AA4FontV AA010_FixedSizeP0V
+- _$s7SwiftUI15ModifiedContentVyACyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameH0VGAA08_PaddingH0VGWOc
+- _$s7SwiftUI15ModifiedContentVyACyACyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameH0VGAA08_PaddingH0VGWOh
+- _$sIeg_SgWOy
+- _$sSny10Foundation16AttributedStringV5IndexVGWOb
+- _$sxRi_zRi0_zlyytIsegr_SgWOy
+- _malloc
+- _objc_retainAutoreleaseReturnValue
+
+```

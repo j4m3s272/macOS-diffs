@@ -1,0 +1,420 @@
+## AppleIDSetupUI
+
+> `/System/Library/PrivateFrameworks/AppleIDSetupUI.framework/Versions/A/AppleIDSetupUI`
+
+```diff
+
+-82.325.3.0.0
+-  __TEXT.__text: 0x57b48
+-  __TEXT.__auth_stubs: 0x2090
+-  __TEXT.__objc_methlist: 0x9b4
+-  __TEXT.__const: 0x4164
++90.475.20.0.0
++  __TEXT.__text: 0x64034
++  __TEXT.__auth_stubs: 0x2470
++  __TEXT.__objc_methlist: 0xbcc
++  __TEXT.__const: 0x4814
+   __TEXT.__gcc_except_tab: 0x58
+-  __TEXT.__cstring: 0x26fe
+-  __TEXT.__constg_swiftt: 0x15c4
+-  __TEXT.__swift5_typeref: 0x5018
+-  __TEXT.__swift5_fieldmd: 0xf98
++  __TEXT.__cstring: 0x186f
++  __TEXT.__constg_swiftt: 0x1a74
++  __TEXT.__swift5_typeref: 0x5952
++  __TEXT.__swift5_reflstr: 0x129a
++  __TEXT.__swift5_fieldmd: 0x11f4
+   __TEXT.__swift5_builtin: 0x64
+-  __TEXT.__swift5_reflstr: 0x109a
+-  __TEXT.__swift5_assocty: 0x3d8
+-  __TEXT.__swift5_proto: 0x1cc
+-  __TEXT.__swift5_types: 0x12c
+-  __TEXT.__swift5_capture: 0x58c
+-  __TEXT.__oslogstring: 0x17c5
+-  __TEXT.__swift_as_entry: 0x9c
+-  __TEXT.__swift_as_ret: 0x84
++  __TEXT.__swift5_assocty: 0x450
++  __TEXT.__swift5_proto: 0x1f0
++  __TEXT.__swift5_types: 0x154
++  __TEXT.__swift5_capture: 0x648
++  __TEXT.__oslogstring: 0x1f35
++  __TEXT.__swift_as_entry: 0xb8
++  __TEXT.__swift_as_ret: 0xa0
+   __TEXT.__swift5_protos: 0x20
+   __TEXT.__swift5_mpenum: 0x8
+-  __TEXT.__unwind_info: 0x14c8
+-  __TEXT.__eh_frame: 0x18c8
+-  __TEXT.__objc_classname: 0xa8
+-  __TEXT.__objc_methname: 0x19a0
+-  __TEXT.__objc_methtype: 0x2ce
+-  __TEXT.__objc_stubs: 0x10a0
+-  __DATA_CONST.__got: 0x900
+-  __DATA_CONST.__const: 0x298
+-  __DATA_CONST.__objc_classlist: 0xe0
++  __TEXT.__unwind_info: 0x17f8
++  __TEXT.__eh_frame: 0x1cf0
++  __TEXT.__objc_classname: 0x73e
++  __TEXT.__objc_methname: 0x2bdc
++  __TEXT.__objc_methtype: 0x97b
++  __TEXT.__objc_stubs: 0x1f00
++  __DATA_CONST.__got: 0x9e0
++  __DATA_CONST.__const: 0x2c0
++  __DATA_CONST.__objc_classlist: 0xf8
+   __DATA_CONST.__objc_catlist: 0x8
+-  __DATA_CONST.__objc_protolist: 0x80
++  __DATA_CONST.__objc_protolist: 0xa0
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x8b8
+-  __DATA_CONST.__objc_protorefs: 0x50
++  __DATA_CONST.__objc_selrefs: 0xa90
++  __DATA_CONST.__objc_protorefs: 0x60
+   __DATA_CONST.__objc_superrefs: 0x10
+   __DATA_CONST.__objc_arraydata: 0xb0
+-  __AUTH_CONST.__auth_got: 0x1058
+-  __AUTH_CONST.__auth_ptr: 0x940
+-  __AUTH_CONST.__const: 0x1fc0
++  __AUTH_CONST.__auth_got: 0x1248
++  __AUTH_CONST.__auth_ptr: 0x9f0
++  __AUTH_CONST.__const: 0x23c0
+   __AUTH_CONST.__cfstring: 0xac0
+-  __AUTH_CONST.__objc_const: 0x2d38
++  __AUTH_CONST.__objc_const: 0x3770
+   __AUTH_CONST.__objc_arrayobj: 0x48
+-  __AUTH.__objc_data: 0xbf0
+-  __AUTH.__data: 0x1ae0
++  __AUTH.__objc_data: 0xfb8
++  __AUTH.__data: 0x1d10
+   __DATA.__objc_ivar: 0x40
+-  __DATA.__data: 0x18d8
+-  __DATA.__bss: 0x3030
+-  __DATA.__common: 0x138
++  __DATA.__data: 0x1d48
++  __DATA.__bss: 0x34e8
++  __DATA.__common: 0x140
+   __DATA_DIRTY.__data: 0x158
+   __DATA_DIRTY.__bss: 0x100
+   - /System/Library/Frameworks/Accounts.framework/Versions/A/Accounts
+
+   - /System/Library/PrivateFrameworks/AppleIDSetup.framework/Versions/A/AppleIDSetup
+   - /System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/AuthKit
+   - /System/Library/PrivateFrameworks/AuthKitUI.framework/Versions/A/AuthKitUI
++  - /System/Library/PrivateFrameworks/FamilyCircleUI.framework/Versions/A/FamilyCircleUI
++  - /System/Library/PrivateFrameworks/OnBoardingKit.framework/Versions/A/OnBoardingKit
+   - /System/Library/PrivateFrameworks/RemoteUI.framework/Versions/A/RemoteUI
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 6A10FD1C-7C2F-3376-97F9-5B5974ABCAF8
+-  Functions: 1858
+-  Symbols:   1379
++  UUID: C30A93D4-0362-351A-B3CF-4B367C015272
++  Functions: 2120
++  Symbols:   1672
+   CStrings:  0
+ 
+Symbols:
++ -[AISSetupViewController cancelSetup]
++ _FACircleEventTypeParentalControls
++ _OBJC_CLASS_$_AISSafetySettingsResult
++ _OBJC_CLASS_$_AKAgeRangeSettingsProvider
++ _OBJC_CLASS_$_AKOSEligibilityManager
++ _OBJC_CLASS_$_AKSafetyScreenManager
++ _OBJC_CLASS_$_FACircleContext
++ _OBJC_CLASS_$_NSStackView
++ _OBJC_CLASS_$_OBTemplateView
++ _OBJC_CLASS_$__TtC14AppleIDSetupUI26AgeSelectionViewController
++ _OBJC_CLASS_$__TtC14AppleIDSetupUI26ReadyForUserViewController
++ _OBJC_METACLASS_$__TtC14AppleIDSetupUI26AgeSelectionViewController
++ _OBJC_METACLASS_$__TtC14AppleIDSetupUI26ReadyForUserViewController
++ _OUTLINED_FUNCTION_0
++ _OUTLINED_FUNCTION_1
++ __DATA__TtC14AppleIDSetupUI15AgeRangeHelpers
++ __DATA__TtC14AppleIDSetupUI26AgeSelectionViewController
++ __DATA__TtC14AppleIDSetupUI26ReadyForUserViewController
++ __INSTANCE_METHODS__TtC14AppleIDSetupUI26AgeSelectionViewController
++ __INSTANCE_METHODS__TtC14AppleIDSetupUI26ReadyForUserViewController
++ __IVARS_AISSafetySettingsFlowPresenter
++ __IVARS__TtC14AppleIDSetupUI15AgeRangeHelpers
++ __IVARS__TtC14AppleIDSetupUI26AgeSelectionViewController
++ __IVARS__TtC14AppleIDSetupUI26ReadyForUserViewController
++ __METACLASS_DATA__TtC14AppleIDSetupUI15AgeRangeHelpers
++ __METACLASS_DATA__TtC14AppleIDSetupUI26AgeSelectionViewController
++ __METACLASS_DATA__TtC14AppleIDSetupUI26ReadyForUserViewController
++ __MergedGlobals
++ __OBJC_$_INSTANCE_METHODS_AISSafetySettingsFlowPresenter(AppleIDSetupUI)
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_AISSafetySettingsFlowPresenterDelegate
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_MBSecondPartyHost
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_MBSecondPartyHost
++ __OBJC_$_PROTOCOL_METHOD_TYPES_AISSafetySettingsFlowPresenterDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_MBSecondPartyHost
++ __OBJC_$_PROTOCOL_REFS_AISSafetySettingsFlowPresenterDelegate
++ __OBJC_$_PROTOCOL_REFS_MBSecondPartyHost
++ __OBJC_LABEL_PROTOCOL_$_AISSafetySettingsFlowPresenterDelegate
++ __OBJC_LABEL_PROTOCOL_$_MBSecondPartyHost
++ __OBJC_PROTOCOL_$_AISSafetySettingsFlowPresenterDelegate
++ __OBJC_PROTOCOL_$_MBSecondPartyHost
++ __PROPERTIES_AISSafetySettingsFlowPresenter
++ ___assert_rtn
++ ___isOSVersionAtLeast
++ ___isPlatformOrVariantPlatformVersionAtLeast
++ ___isPlatformVersionAtLeast
++ __availability_version_check
++ __initializeAvailabilityCheck
++ __isOSVersionAtLeast.cold.1
++ __isPlatformOrVariantPlatformVersionAtLeast.cold.1
++ __isPlatformOrVariantPlatformVersionAtLeast.cold.2
++ __isPlatformOrVariantPlatformVersionAtLeast.cold.3
++ __isPlatformOrVariantPlatformVersionAtLeast.cold.4
++ __isPlatformVersionAtLeast.cold.1
++ __isPlatformVersionAtLeast.cold.2
++ _associated conformance 14AppleIDSetupUI13AgeOptionCellV05SwiftC04ViewAA4BodyAdEP_AdE
++ _associated conformance 14AppleIDSetupUI14TVSetupV2ModalVyxG05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 14AppleIDSetupUI15UserAgeCategoryOSHAASQ
++ _associated conformance 14AppleIDSetupUI16TVBackgroundViewV05SwiftC00E0AA4BodyAdEP_AdE
++ _associated conformance 14AppleIDSetupUI16TVModalContainerVyxG05SwiftC04ViewAA4BodyAeFP_AeF
++ _associated conformance 14AppleIDSetupUI26AgeSelectionViewControllerC0D6OptionVs12IdentifiableAA2IDsAFP_SH
++ _associated conformance 14AppleIDSetupUI27SafetySettingsFlowPresenterC0dE4ViewOSHAASQ
++ _compatibilityInitializeAvailabilityCheck
++ _dispatch_once_f
++ _dlsym
++ _fclose
++ _flat unique So17MBSecondPartyHost_p
++ _flat unique So38AISSafetySettingsFlowPresenterDelegate_p
++ _fopen
++ _fread
++ _fseek
++ _ftell
++ _initializeAvailabilityCheck
++ _keypath_getTm
++ _keypath_setTm
++ _objc_msgSend$aa_fullName
++ _objc_msgSend$aa_password
++ _objc_msgSend$aa_setFirstName:
++ _objc_msgSend$aa_setLastName:
++ _objc_msgSend$addArrangedSubview:
++ _objc_msgSend$addClip
++ _objc_msgSend$addToLayer:onTop:gravity:
++ _objc_msgSend$additionalParameters
++ _objc_msgSend$ageRangeCache
++ _objc_msgSend$ageRangeSettings
++ _objc_msgSend$altDSID
++ _objc_msgSend$appleID
++ _objc_msgSend$arrangedSubviews
++ _objc_msgSend$authenticateWithContext:completion:
++ _objc_msgSend$bezierPathWithOvalInRect:
++ _objc_msgSend$cachedChildCutOffResponse
++ _objc_msgSend$cancelSetup
++ _objc_msgSend$childSetupPresenter:didCompleteWithResult:
++ _objc_msgSend$childSetupPresenter:didFail:
++ _objc_msgSend$colorWithAlphaComponent:
++ _objc_msgSend$complete
++ _objc_msgSend$configurationWithHierarchicalColor:
++ _objc_msgSend$configurationWithPointSize:weight:
++ _objc_msgSend$controlAccentColor
++ _objc_msgSend$debugDescription
++ _objc_msgSend$drawInRect:fromRect:operation:fraction:
++ _objc_msgSend$dsid
++ _objc_msgSend$enableFindMyAfterSignInForAccount:window:shouldAvoidUI:completion:
++ _objc_msgSend$fetchMaxAgeForChildAccountWithCompletionHandler:
++ _objc_msgSend$firstName
++ _objc_msgSend$imageNamed:inBundle:
++ _objc_msgSend$imageWithSize:flipped:drawingHandler:
++ _objc_msgSend$imageWithSymbolConfiguration:
++ _objc_msgSend$imageWithSystemSymbolName:accessibilityDescription:
++ _objc_msgSend$init
++ _objc_msgSend$initWithAccount:password:authenticationResults:termsEntries:deviceOSVersion:
++ _objc_msgSend$initWithAccountType:
++ _objc_msgSend$initWithCoder:
++ _objc_msgSend$initWithEventType:
++ _objc_msgSend$initWithFileName:retinaScale:
++ _objc_msgSend$initWithIdentifier:description:
++ _objc_msgSend$initWithInt:
++ _objc_msgSend$initWithInteger:
++ _objc_msgSend$initWithIsSafetySettingsApplied:
++ _objc_msgSend$initWithNibName:bundle:
++ _objc_msgSend$initWithShieldFlowContext:
++ _objc_msgSend$initWithTitle:bodyText:symbol:contentLayoutStyle:
++ _objc_msgSend$labelColor
++ _objc_msgSend$lastName
++ _objc_msgSend$layer
++ _objc_msgSend$lightGrayColor
++ _objc_msgSend$markSafetyScreenSeenForAccount:
++ _objc_msgSend$memberType
++ _objc_msgSend$mp_setFillOfAllShapeLayersToColor:
++ _objc_msgSend$play
++ _objc_msgSend$primaryAuthKitAccount
++ _objc_msgSend$profilePicture
++ _objc_msgSend$publishedLayerWithKey:required:
++ _objc_msgSend$refreshAgeRangeWithCompletion:
++ _objc_msgSend$removeArrangedSubview:
++ _objc_msgSend$removeFromSuperview
++ _objc_msgSend$safetySettingsDidFinishWithResult:viewControllersToRemove:error:
++ _objc_msgSend$secondPartyHasNewTemplate
++ _objc_msgSend$secondPartySetupComplete
++ _objc_msgSend$secondarySystemFillColor
++ _objc_msgSend$setAccountProperty:forKey:
++ _objc_msgSend$setAdditionalParameters:
++ _objc_msgSend$setAlignment:
++ _objc_msgSend$setAnticipateEscrowAttempt:
++ _objc_msgSend$setAppProvidedContext:
++ _objc_msgSend$setAssistantNextButtonAction:
++ _objc_msgSend$setAssistantNextButtonEnabled:
++ _objc_msgSend$setAssistantNextButtonHidden:
++ _objc_msgSend$setAssistantPreviousButtonAction:
++ _objc_msgSend$setAssistantPreviousButtonEnabled:
++ _objc_msgSend$setAuthenticationType:
++ _objc_msgSend$setContentArea:
++ _objc_msgSend$setContents:
++ _objc_msgSend$setDelegate:
++ _objc_msgSend$setDistribution:
++ _objc_msgSend$setHostView:
++ _objc_msgSend$setIsCreateEnabled:
++ _objc_msgSend$setIsEphemeral:
++ _objc_msgSend$setIsUsernameEditable:
++ _objc_msgSend$setNumberStyle:
++ _objc_msgSend$setOrientation:
++ _objc_msgSend$setReason:
++ _objc_msgSend$setServiceType:
++ _objc_msgSend$setShouldOfferSecurityUpgrade:
++ _objc_msgSend$setShouldUpdatePersistentServiceTokens:
++ _objc_msgSend$setSpacing:
++ _objc_msgSend$setTitle:
++ _objc_msgSend$setTopImageSymbolName:withAccesibilityDescription:additionalConfiguration:animated:
++ _objc_msgSend$setTopImageTintColor:
++ _objc_msgSend$setUsername:
++ _objc_msgSend$setView:
++ _objc_msgSend$setWantsLayer:
++ _objc_msgSend$setupLocationServicesWithNextTaskInfo:completion:
++ _objc_msgSend$setupPasscodeForAccount:nextTaskInfo:completion:
++ _objc_msgSend$setupPerformAIDASignInWith:completion:
++ _objc_msgSend$sharedBag
++ _objc_msgSend$sharedInstance
++ _objc_msgSend$sharedManager
++ _objc_msgSend$sharedNetworkObserver
++ _objc_msgSend$sharedProfilePictureStoreForAccount:
++ _objc_msgSend$showTermsOfServiceDialogForWindow:completion:
++ _objc_msgSend$signInController:didFinishSignInWithResults:
++ _objc_msgSend$signInController:didFinishWithError:
++ _objc_msgSend$signInControllerDidSkip:
++ _objc_msgSend$stringFromNumber:
++ _objc_msgSend$u13Limit
++ _objc_msgSend$u18Limit
++ _objc_msgSend$userAgeRangeForAccount:
++ _objc_msgSend$waitUntilLoadedWithCompletionHandler:
++ _objc_msgSend$window
++ _rewind
++ _sscanf
++ _swift_bridgeObjectRelease_n
++ _swift_getExistentialTypeMetadata
++ _swift_getTupleTypeMetadata
++ _swift_getTupleTypeMetadata2
++ _swift_getTupleTypeMetadata3
++ _swift_initStackObject
++ _swift_setDeallocating
++ _symbolic IeAgH_
++ _symbolic IeghH_
++ _symbolic SDySSypGSg
++ _symbolic SS_ypt
++ _symbolic SbSo7NSErrorCSgIeyByy_
++ _symbolic SccySo18AKAgeRangeSettingsC______pG s5ErrorP
++ _symbolic So11NSStackViewCSg
++ _symbolic So14OBTemplateViewCSg
++ _symbolic So26AKAgeRangeSettingsProviderC
++ _symbolic _____ 10Foundation4UUIDV
++ _symbolic _____ 12AppleIDSetup21SafetySettingsContextC
++ _symbolic _____ 14AppleIDSetupUI13AgeOptionCellV
++ _symbolic _____ 14AppleIDSetupUI14TVSetupV2ModalV
++ _symbolic _____ 14AppleIDSetupUI15AgeRangeHelpersC
++ _symbolic _____ 14AppleIDSetupUI15UserAgeCategoryO
++ _symbolic _____ 14AppleIDSetupUI16TVBackgroundViewV
++ _symbolic _____ 14AppleIDSetupUI16TVModalContainerV
++ _symbolic _____ 14AppleIDSetupUI26AgeSelectionViewControllerC
++ _symbolic _____ 14AppleIDSetupUI26AgeSelectionViewControllerC0D6OptionV
++ _symbolic _____ 14AppleIDSetupUI26ReadyForUserViewControllerC
++ _symbolic _____ 14AppleIDSetupUI27SafetySettingsFlowPresenterC0dE4ViewO
++ _symbolic _____ 2os6LoggerV
++ _symbolic _____Sg 12AppleIDSetup21SafetySettingsContextC
++ _symbolic _____Sg 14AppleIDSetupUI26AgeSelectionViewControllerC
++ _symbolic _____Sg 14AppleIDSetupUI26ReadyForUserViewControllerC
++ _symbolic _____Sg 14AppleIDSetupUI29AISAppleIDSignInConfigurationC
++ _symbolic _____Sg 14FamilyCircleUI23FACircleStateControllerC
++ _symbolic _____Sg 7SwiftUI4FontV
++ _symbolic _____Sg So14AKUserAgeRangeV
++ _symbolic _____SgXw 14AppleIDSetupUI26AgeSelectionViewControllerC
++ _symbolic _____SgXw 14AppleIDSetupUI27SafetySettingsFlowPresenterC
++ _symbolic _____SgXwz_Xx 14AppleIDSetupUI26AgeSelectionViewControllerC
++ _symbolic ______p 12AppleIDSetup28OSEligibilityManagerProtocolP
++ _symbolic ______pSgXw So17MBSecondPartyHostP
++ _symbolic ______pSgXw So38AISSafetySettingsFlowPresenterDelegateP
++ _symbolic _____yAAyAAyAAy_____y_____yAAyAAyAAy__________y_____SgGGAEy_____SgGG_____G______yACy______AAyAQ_____GtGG_____AAyAAyAAyAD_____GALGAHGtGG_____G_____G_____y_____y_____AJGGG_____y_____yA7_AJ_____GGG 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA5ColorV AA12_FrameLayoutV AA6VStackV AA4TextV AA010_FixedSizeP0V AA6SpacerV AA17_FlipForRTLEffectV AA08_PaddingP0V AA05_FlexoP0V AA011_BackgroundL0V AA06_ShapeG0V AA16RoundedRectangleV AA08_OverlayL0V AA017StrokeBorderShapeG0V AA05EmptyG0V
++ _symbolic _____yAAyAAy__________G_____GAEG 7SwiftUI15ModifiedContentV AA4TextV AA16_FixedSizeLayoutV AA08_PaddingH0V
++ _symbolic _____yAAyAAy__________y_____SgGGACy_____SgGG_____G 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA5ColorV AA12_FrameLayoutV
++ _symbolic _____yAAyAAy_____y_____yAAyAAyAAy__________y_____SgGGAEy_____SgGG_____G______yACy______AAyAQ_____GtGG_____AAyAAyAAyAD_____GALGAHGtGG_____G_____G_____y_____y_____AJGGG 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA5ColorV AA12_FrameLayoutV AA6VStackV AA4TextV AA010_FixedSizeP0V AA6SpacerV AA17_FlipForRTLEffectV AA08_PaddingP0V AA05_FlexoP0V AA011_BackgroundL0V AA06_ShapeG0V AA16RoundedRectangleV
++ _symbolic _____yAAy__________G_____G 7SwiftUI15ModifiedContentV AA4TextV AA16_FixedSizeLayoutV AA08_PaddingH0V
++ _symbolic _____yAAy__________G_____G 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameH0V
++ _symbolic _____yAAy__________G_____G 7SwiftUI15ModifiedContentV AA9EmptyViewV AA16_FlexFrameLayoutV AA024_SafeAreaRegionsIgnoringI0V
++ _symbolic _____yAAy__________y_____SgGG_____G 7SwiftUI15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA5ColorV AA12_FrameLayoutV
++ _symbolic _____yAAy_____y_____yAAyAAyAAy__________y_____SgGGAEy_____SgGG_____G______yACy______AAyAQ_____GtGG_____AAyAAyAAyAD_____GALGAHGtGG_____G_____G 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA5ColorV AA12_FrameLayoutV AA6VStackV AA4TextV AA010_FixedSizeP0V AA6SpacerV AA17_FlipForRTLEffectV AA08_PaddingP0V AA05_FlexoP0V
++ _symbolic _____yAAy_____y_____y_____y__________G_AAyx_____GtGG_____G_____y_____GG 7SwiftUI15ModifiedContentV AA6ZStackV AA9TupleViewV AA06_ShapeG0V AA16RoundedRectangleV AA8MaterialV AA14_PaddingLayoutV AA06_FrameM0V AA11_ClipEffectV AA0J0V
++ _symbolic _____ySS_yptG s23_ContiguousArrayStorageC
++ _symbolic _____y_____G 7SwiftUI11_ClipEffectV AA9RectangleV
++ _symbolic _____y_____G 7SwiftUI13NSHostingViewC 012AppleIDSetupB013AgeOptionCellV
++ _symbolic _____y_____G 7SwiftUI21_TraitWritingModifierV AA010TransitionC3KeyV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 14AppleIDSetupUI26AgeSelectionViewControllerC0G6OptionV
++ _symbolic _____y__________G 7SwiftUI10_ShapeViewV AA16RoundedRectangleV AA8MaterialV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA7AnyViewV AA16_FlexFrameLayoutV
++ _symbolic _____y__________G 7SwiftUI15ModifiedContentV AA9EmptyViewV AA16_FlexFrameLayoutV
++ _symbolic _____y_______________G 7SwiftUI21StrokeBorderShapeViewV AA16RoundedRectangleV AA5ColorV AA05EmptyF0V
++ _symbolic _____y___________yAB_____GtG 7SwiftUI9TupleViewV AA4TextV AA15ModifiedContentV AA16_FixedSizeLayoutV
++ _symbolic _____y_____yAByAByABy_____y_____yAByAByABy__________y_____SgGGAFy_____SgGG_____G______yADy______AByAR_____GtGG_____AByAByAByAE_____GAMGAIGtGG_____G_____G_____y_____y_____AKGGG_____y_____yA8_AK_____GGGG 7SwiftUI6ButtonV AA15ModifiedContentV AA6HStackV AA9TupleViewV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA5ColorV AA12_FrameLayoutV AA6VStackV AA4TextV AA010_FixedSizeQ0V AA6SpacerV AA17_FlipForRTLEffectV AA08_PaddingQ0V AA05_FlexpQ0V AA011_BackgroundM0V AA06_ShapeH0V AA16RoundedRectangleV AA08_OverlayM0V AA017StrokeBorderShapeH0V AA05EmptyH0V
++ _symbolic _____y_____yAByABy__________y_____SgGGADy_____SgGG_____G______yAAy______AByAP_____GtGG_____AByAByAByAC_____GAKGAGGtG 7SwiftUI9TupleViewV AA15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA5ColorV AA12_FrameLayoutV AA6VStackV AA4TextV AA010_FixedSizeO0V AA6SpacerV AA17_FlipForRTLEffectV
++ _symbolic _____y_____y_____G_____G 7SwiftUI10_ShapeViewV AA08_StrokedC0V AA16RoundedRectangleV6_InsetV AA5ColorV
++ _symbolic _____y_____y__________GG 7SwiftUI19_BackgroundModifierV AA10_ShapeViewV AA16RoundedRectangleV AA5ColorV
++ _symbolic _____y_____y__________G_Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA08ProgressC0V AA4TextV AA05EmptyC0V
++ _symbolic _____y_____y__________G_____G 7SwiftUI15ModifiedContentV AA12ProgressViewV AA4TextV AA05EmptyF0V AA14_TaskModifier2V
++ _symbolic _____y_____y_______________GG 7SwiftUI16_OverlayModifierV AA21StrokeBorderShapeViewV AA16RoundedRectangleV AA5ColorV AA05EmptyH0V
++ _symbolic _____y_____y___________yAC_____GtGG 7SwiftUI6VStackV AA9TupleViewV AA4TextV AA15ModifiedContentV AA16_FixedSizeLayoutV
++ _symbolic _____y_____y___________yAC_____GtGG 7SwiftUI6VStackV AA9TupleViewV AA4TextV AA15ModifiedContentV AA16_FlexFrameLayoutV
++ _symbolic _____y_____y___________y__________G_____yADyx_____y_____GGGtGG 7SwiftUI6ZStackV AA9TupleViewV 012AppleIDSetupB0012TVBackgroundE0V AA15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AF16TVModalContainerV AA21_TraitWritingModifierV AA010TransitionQ3KeyV
++ _symbolic _____y_____y_____yAAyAAyAAy__________y_____SgGGAEy_____SgGG_____G______yACy______AAyAQ_____GtGG_____AAyAAyAAyAD_____GALGAHGtGG_____G 7SwiftUI15ModifiedContentV AA6HStackV AA9TupleViewV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA5ColorV AA12_FrameLayoutV AA6VStackV AA4TextV AA010_FixedSizeP0V AA6SpacerV AA17_FlipForRTLEffectV AA08_PaddingP0V
++ _symbolic _____y_____y_____yAByAByABy_____y_____yAByAByABy__________y_____SgGGAFy_____SgGG_____G______yADy______AByAR_____GtGG_____AByAByAByAE_____GAMGAIGtGG_____G_____G_____y_____y_____AKGGG_____y_____yA8_AK_____GGGG______Qo_ 7SwiftUI4ViewPAAE11buttonStyleyQrqd__AA015PrimitiveButtonE0Rd__lFQO AA0G0V AA15ModifiedContentV AA6HStackV AA05TupleC0V AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA5ColorV AA12_FrameLayoutV AA6VStackV AA4TextV AA010_FixedSizeT0V AA6SpacerV AA17_FlipForRTLEffectV AA08_PaddingT0V AA05_FlexsT0V AA011_BackgroundP0V AA06_ShapeC0V AA16RoundedRectangleV AA08_OverlayP0V AA017StrokeBorderShapeC0V AA05EmptyC0V AA05PlaingE0V
++ _symbolic _____y_____y_____yACyACy__________y_____SgGGAEy_____SgGG_____G______yABy______ACyAQ_____GtGG_____ACyACyACyAD_____GALGAHGtGG 7SwiftUI6HStackV AA9TupleViewV AA15ModifiedContentV AA5ImageV AA30_EnvironmentKeyWritingModifierV AA4FontV AA5ColorV AA12_FrameLayoutV AA6VStackV AA4TextV AA010_FixedSizeP0V AA6SpacerV AA17_FlipForRTLEffectV
++ _symbolic _____y_____y_____y_____G_____G_____y_____GG 7SwiftUI15ModifiedContentV AA10_ShapeViewV AA08_StrokedE0V AA16RoundedRectangleV6_InsetV AA5ColorV AA19_BackgroundModifierV AA05EmptyF0V
++ _symbolic qd__
++ _symbolic y_____c So14AKUserAgeRangeV
++ _symbolic ypSg
++ block_copy_helper.47
++ block_descriptor.49
++ block_destroy_helper.48
++ get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOQr.1
++ get_underlying_witness 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOqd__AaBHC.2
++ get_witness_table 7SwiftUI15ModifiedContentVyACyAA9EmptyViewVAA16_FlexFrameLayoutVGAA024_SafeAreaRegionsIgnoringI0VGAA0F0HPAhaLHPAeaLHPyHC_AgA0F8ModifierHPyHCHC_AjaMHPyHCHC.12
++ get_witness_table 7SwiftUI15ModifiedContentVyACyACyAA6HStackVyAA9TupleViewVyACyACyACyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGAA12_FrameLayoutVGAA08_PaddingO0VG_ACyAA6VStackVyAGyAA4TextV_ACyAzA05_FlexnO0VGtGGAUGAA6SpacerVACyApUGtGGAUGAA016_BackgroundStyleL0VyAMGGAA11_ClipEffectVyAA16RoundedRectangleVGGAA0G0HPA14_AAA21_HPA10_AAA21_HPA9_AAA21_HPyHC_AuA0gL0HPyHCHC_A13_AAA22_HPyHCHC_A19_AAA22_HPyHCHC.22
++ get_witness_table 7SwiftUI15NavigationStackVyAA0C4PathVAA4ViewPAAE21navigationDestination3for11destinationQrqd__m_qd_0_qd__ctSHRd__AaFRd_0_r0_lFQOyAA15ModifiedContentVyAA6VStackVyAA05TupleF0VyALyALyALyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameR0VGAA08_PaddingR0VG_AA4TextVALyALyALyALyA1_AA010_FixedSizeR0VGAZGAZGAA30_EnvironmentKeyWritingModifierVyAA0U9AlignmentOGGAgAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQOyAA7ForEachVySay012AppleIDSetupB012SignInOptionOGSSAA0C4LinkVyA17_16SignInOptionCellVs5NeverOGG_AA16PlainButtonStyleVQo_tGGAZG_A19_APyALyANyAA012_ConditionalL0VyA1_A17_07AuthKitF7WrapperVGGAA05_FlexsR0VG_AA6SpacerVtGQo_GAaFHPyHC.14
++ get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyADyAA6ZStackVyAA05TupleC0VyAA06_ShapeC0VyAA16RoundedRectangleVAA8MaterialVG_ADyxAA14_PaddingLayoutVGtGGAA06_FrameM0VGAA11_ClipEffectVyAA0J0VGGAaBHPAwaBHPAtaBHPyHC_AvA0C8ModifierHPyHCHC_A0_AAA2_HPyHCHC.13
++ get_witness_table 7SwiftUI4ViewRzlAA6ZStackVyAA05TupleC0Vy012AppleIDSetupB0012TVBackgroundC0V_AA15ModifiedContentVyAA5ImageVAA18_AspectRatioLayoutVGAG16TVModalContainerVyAKyxAA21_TraitWritingModifierVyAA010TransitionQ3KeyVGGGtGGAaBHPyHC.11
++ get_witness_table 7SwiftUI6VStackVyAA19_ConditionalContentVyAA9TupleViewVyAA08ModifiedE0VyAA4TextVAA14_PaddingLayoutVG_AKtGAKGGAA0G0HPyHC.18
++ get_witness_table 7SwiftUI6VStackVyAA9TupleViewVyAA15ModifiedContentVy012AppleIDSetupB0014SignInProgressE7WrapperVAA12_FrameLayoutVG_AH0jk6StatusE0VtGGAA0E0HPyHC.17
++ get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE11buttonStyleyQrqd__AA015PrimitiveButtonE0Rd__lFQOyAA0G0VyAA15ModifiedContentVyAIyAIyAIyAA6HStackVyAA05TupleC0VyAIyAIyAIyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAA4FontVSgGGAQyAA5ColorVSgGGAA12_FrameLayoutVG_AA6VStackVyAMyAA4TextV_AIyA6_AA010_FixedSizeT0VGtGGAA6SpacerVAIyAIyAIyAoA17_FlipForRTLEffectVGAZGAUGtGGAA08_PaddingT0VGAA05_FlexsT0VGAA011_BackgroundP0VyAA06_ShapeC0VyAA16RoundedRectangleVAXGGGAA08_OverlayP0VyAA017StrokeBorderShapeC0VyA32_AxA05EmptyC0VGGGG_AA05PlaingE0VQo_HO.31
++ get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA08ProgressC0VyAA4TextVAA05EmptyC0VG_Qo_HO.8
++ objectdestroy.33Tm
++ objectdestroy.35Tm
+- __INSTANCE_METHODS_AISSafetySettingsFlowPresenter
+- _symbolic _____y_____y_____Sg______yAEyAEyAEy__________G_____y_____GG_____G_____y_____GGAEyAEyAEyAfQGAOy_____GGAMG_____yAByAEyAEyAEyAEy__________GAKG_____y_____GGAGG_ACtGSgAByAEyAEy_____y_____yAFG______Qo_AGGAMG_AEyA11_AMGSgtGGtGG 7SwiftUI6VStackV AA9TupleViewV AA03AnyE0V AA15ModifiedContentV AA4TextV AA14_PaddingLayoutV AA24_ForegroundStyleModifierV AA017HierarchicalShapeM0V AA023AccessibilityAttachmentN0V AA022_EnvironmentKeyWritingN0V AA0I9AlignmentO 12CoreGraphics7CGFloatV AA012_ConditionalH0V AA7DividerV AA06_FrameK0V AA11_ClipEffectV AA7CapsuleV AA0E0PAAE06buttonM0yQrqd__AA015PrimitiveButtonM0Rd__lFQO AA6ButtonV AA023BorderedProminentButtonM0V
+- _symbolic _____y_____y__________G_Qo_ 7SwiftUI4ViewPAAE10fontWeightyQrAA4FontV0E0VSgFQO AA15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV
+- _symbolic _____y_____y__________G_____G 7SwiftUI15ModifiedContentV AA12ProgressViewV AA4TextV AA05EmptyF0V AA13_TaskModifierV
+- block_copy_helper.46
+- block_descriptor.48
+- block_destroy_helper.47
+- get_witness_table 7SwiftUI15ModifiedContentVyAA12ProgressViewVyAA4TextVAA05EmptyF0VGAA13_TaskModifierVGAA0F0HPAjaNHPyHC_AlA0fJ0HPyHCHC.7
+- get_witness_table 7SwiftUI15ModifiedContentVyACyACyAA6HStackVyAA9TupleViewVyACyACyACyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAA5ColorVSgGGAA12_FrameLayoutVGAA08_PaddingO0VG_ACyAA6VStackVyAGyAA4TextV_ACyAzA05_FlexnO0VGtGGAUGAA6SpacerVACyApUGtGGAUGAA016_BackgroundStyleL0VyAMGGAA11_ClipEffectVyAA16RoundedRectangleVGGAA0G0HPA14_AAA21_HPA10_AAA21_HPA9_AAA21_HPyHC_AuA0gL0HPyHCHC_A13_AAA22_HPyHCHC_A19_AAA22_HPyHCHC.21
+- get_witness_table 7SwiftUI15NavigationStackVyAA0C4PathVAA4ViewPAAE21navigationDestination3for11destinationQrqd__m_qd_0_qd__ctSHRd__AaFRd_0_r0_lFQOyAA15ModifiedContentVyAA6VStackVyAA05TupleF0VyALyALyALyAA5ImageVAA18_AspectRatioLayoutVGAA06_FrameR0VGAA08_PaddingR0VG_AA4TextVALyALyALyALyA1_AA010_FixedSizeR0VGAZGAZGAA30_EnvironmentKeyWritingModifierVyAA0U9AlignmentOGGAgAE11buttonStyleyQrqd__AA20PrimitiveButtonStyleRd__lFQOyAA7ForEachVySay012AppleIDSetupB012SignInOptionOGSSAA0C4LinkVyA17_16SignInOptionCellVs5NeverOGG_AA16PlainButtonStyleVQo_tGGAZG_A19_APyALyANyAA012_ConditionalL0VyA1_A17_07AuthKitF7WrapperVGGAA05_FlexsR0VG_AA6SpacerVtGQo_GAaFHPyHC.13
+- get_witness_table 7SwiftUI6VStackVyAA19_ConditionalContentVyAA9TupleViewVyAA08ModifiedE0VyAA4TextVAA14_PaddingLayoutVG_AKtGAKGGAA0G0HPyHC.17
+- get_witness_table 7SwiftUI6VStackVyAA9TupleViewVyAA15ModifiedContentVy012AppleIDSetupB0014SignInProgressE7WrapperVAA12_FrameLayoutVG_AH0jk6StatusE0VtGGAA0E0HPyHC.16
+- keypath_get.25Tm
+- objectdestroy.34Tm
+
+```

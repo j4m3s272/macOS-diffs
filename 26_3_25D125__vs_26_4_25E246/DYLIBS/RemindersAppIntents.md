@@ -1,0 +1,985 @@
+## RemindersAppIntents
+
+> `/System/Library/PrivateFrameworks/RemindersAppIntents.framework/Versions/A/RemindersAppIntents`
+
+```diff
+
+-3900.1.0.0.0
+-  __TEXT.__text: 0x2169d0
+-  __TEXT.__auth_stubs: 0x46f0
++3973.0.0.0.0
++  __TEXT.__text: 0x251e10
++  __TEXT.__auth_stubs: 0x4930
+   __TEXT.__objc_methlist: 0x1c4
+-  __TEXT.__const: 0x12f24
+-  __TEXT.__cstring: 0x10923
+-  __TEXT.__constg_swiftt: 0x3b50
+-  __TEXT.__swift5_typeref: 0x77f8
++  __TEXT.__const: 0x13d34
++  __TEXT.__swift5_typeref: 0x798c
++  __TEXT.__swift5_reflstr: 0x45cf
++  __TEXT.__swift5_assocty: 0x2130
++  __TEXT.__constg_swiftt: 0x3f4c
++  __TEXT.__swift5_fieldmd: 0x3a50
+   __TEXT.__swift5_builtin: 0xc8
+-  __TEXT.__swift5_reflstr: 0x3e7f
+-  __TEXT.__swift5_fieldmd: 0x35bc
+-  __TEXT.__swift5_assocty: 0x1ee8
+-  __TEXT.__swift5_proto: 0xd58
+-  __TEXT.__swift5_types: 0x348
++  __TEXT.__cstring: 0xeeca
++  __TEXT.__swift5_proto: 0xf24
++  __TEXT.__swift5_types: 0x39c
++  __TEXT.__swift_as_entry: 0x6f8
++  __TEXT.__swift_as_ret: 0x638
+   __TEXT.__swift5_capture: 0x27c
+-  __TEXT.__swift5_protos: 0x114
+-  __TEXT.__swift_as_entry: 0x6b0
+-  __TEXT.__swift_as_ret: 0x5ec
+-  __TEXT.__oslogstring: 0x538a
++  __TEXT.__swift5_protos: 0x134
++  __TEXT.__oslogstring: 0x59e3
+   __TEXT.__swift5_mpenum: 0x3c
+-  __TEXT.__unwind_info: 0x78f8
+-  __TEXT.__eh_frame: 0xb3cc
+-  __TEXT.__objc_classname: 0x58
+-  __TEXT.__objc_methname: 0x16d3
+-  __TEXT.__objc_methtype: 0x15d
+-  __DATA_CONST.__got: 0x11f8
+-  __DATA_CONST.__const: 0x1b38
+-  __DATA_CONST.__objc_classlist: 0x78
++  __TEXT.__unwind_info: 0x7818
++  __TEXT.__eh_frame: 0xbbe0
++  __TEXT.__objc_classname: 0xa43
++  __TEXT.__objc_methname: 0x2044
++  __TEXT.__objc_methtype: 0x1ce
++  __TEXT.__objc_stubs: 0x2100
++  __DATA_CONST.__got: 0x10b0
++  __DATA_CONST.__const: 0x1e90
++  __DATA_CONST.__objc_classlist: 0xa8
+   __DATA_CONST.__objc_protolist: 0x40
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x8b0
++  __DATA_CONST.__objc_selrefs: 0x8f8
+   __DATA_CONST.__objc_protorefs: 0x20
+-  __AUTH_CONST.__auth_got: 0x2378
+-  __AUTH_CONST.__auth_ptr: 0x1850
+-  __AUTH_CONST.__const: 0x7968
+-  __AUTH_CONST.__objc_const: 0x17a0
+-  __AUTH.__objc_data: 0x398
+-  __AUTH.__data: 0x19e0
+-  __DATA.__data: 0x4cb0
+-  __DATA.__bss: 0x12320
+-  __DATA.__common: 0xd0
+-  __DATA_DIRTY.__objc_data: 0xa0
+-  __DATA_DIRTY.__data: 0x14c0
+-  __DATA_DIRTY.__bss: 0x7580
+-  __DATA_DIRTY.__common: 0x70
++  __AUTH_CONST.__auth_got: 0x24a0
++  __AUTH_CONST.__auth_ptr: 0x1a00
++  __AUTH_CONST.__const: 0x82d8
++  __AUTH_CONST.__objc_const: 0x1f98
++  __AUTH.__objc_data: 0x560
++  __AUTH.__data: 0x2048
++  __DATA.__data: 0x49e8
++  __DATA.__bss: 0x14200
++  __DATA.__common: 0x110
++  __DATA_DIRTY.__objc_data: 0xf0
++  __DATA_DIRTY.__data: 0x1a80
++  __DATA_DIRTY.__bss: 0x8580
++  __DATA_DIRTY.__common: 0x98
+   - /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents
+   - /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+   - /System/Library/Frameworks/CloudKit.framework/Versions/A/CloudKit
+
+   - /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+   - /System/Library/Frameworks/CoreTransferable.framework/Versions/A/CoreTransferable
+   - /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
++  - /System/Library/Frameworks/GeoToolbox.framework/Versions/A/GeoToolbox
++  - /System/Library/Frameworks/MapKit.framework/Versions/A/MapKit
+   - /System/Library/Frameworks/UserNotifications.framework/Versions/A/UserNotifications
+   - /System/Library/Frameworks/_AppIntents_AppKit.framework/Versions/A/_AppIntents_AppKit
++  - /System/Library/Frameworks/_GeoToolbox_AppIntents.framework/Versions/A/_GeoToolbox_AppIntents
+   - /System/Library/PrivateFrameworks/AppIntentsServices.framework/Versions/A/AppIntentsServices
+   - /System/Library/PrivateFrameworks/ReminderKit.framework/Versions/A/ReminderKit
+   - /System/Library/PrivateFrameworks/ReminderKitInternal.framework/Versions/A/ReminderKitInternal
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: C577ABE9-7185-33F3-A1A8-64E6C8186274
+-  Functions: 9628
+-  Symbols:   2919
++  UUID: 6E8E1E6A-1F7F-31BE-A7BC-771186066093
++  Functions: 10083
++  Symbols:   3346
+   CStrings:  0
+ 
+Symbols:
++ _OBJC_CLASS_$_MKMapItemRequest
++ _OBJC_CLASS_$_NSError
++ _OBJC_CLASS_$_REMListSectionsDataView
++ _OBJC_CLASS_$_REMSmartListSectionsDataView
++ _REMErrorDomain
++ __DATA__TtC19RemindersAppIntents25MockIntentDonationManager
++ __DATA__TtC19RemindersAppIntents27AccountEntityRepresentation
++ __DATA__TtC19RemindersAppIntents29AppIntentInteractionPublisher
++ __DATA__TtC19RemindersAppIntents33AccountCapabilitiesRepresentation
++ __DATA__TtC19RemindersAppIntents33CreateSectionAppIntentInteraction
++ __DATA__TtC19RemindersAppIntents33UpdateSectionAppIntentInteraction
++ __DATA__TtC19RemindersAppIntents34CreateReminderAppIntentInteraction
++ __DATA__TtC19RemindersAppIntents34UpdateReminderAppIntentInteraction
++ __DATA__TtC19RemindersAppIntents35LocationTriggerEntityRepresentation
++ __IVARS__TtC19RemindersAppIntents27AccountEntityRepresentation
++ __IVARS__TtC19RemindersAppIntents29AppIntentInteractionPublisher
++ __IVARS__TtC19RemindersAppIntents33AccountCapabilitiesRepresentation
++ __IVARS__TtC19RemindersAppIntents33CreateSectionAppIntentInteraction
++ __IVARS__TtC19RemindersAppIntents33UpdateSectionAppIntentInteraction
++ __IVARS__TtC19RemindersAppIntents34CreateReminderAppIntentInteraction
++ __IVARS__TtC19RemindersAppIntents34UpdateReminderAppIntentInteraction
++ __IVARS__TtC19RemindersAppIntents35LocationTriggerEntityRepresentation
++ __METACLASS_DATA__TtC19RemindersAppIntents25MockIntentDonationManager
++ __METACLASS_DATA__TtC19RemindersAppIntents27AccountEntityRepresentation
++ __METACLASS_DATA__TtC19RemindersAppIntents29AppIntentInteractionPublisher
++ __METACLASS_DATA__TtC19RemindersAppIntents33AccountCapabilitiesRepresentation
++ __METACLASS_DATA__TtC19RemindersAppIntents33CreateSectionAppIntentInteraction
++ __METACLASS_DATA__TtC19RemindersAppIntents33UpdateSectionAppIntentInteraction
++ __METACLASS_DATA__TtC19RemindersAppIntents34CreateReminderAppIntentInteraction
++ __METACLASS_DATA__TtC19RemindersAppIntents34UpdateReminderAppIntentInteraction
++ __METACLASS_DATA__TtC19RemindersAppIntents35LocationTriggerEntityRepresentation
++ ___swift_destroy_boxed_opaque_existential_2Tm
++ ___swift_memcpy144_8
++ ___swift_memcpy152_8
++ ___swift_memcpy184_8
++ ___swift_memcpy208_8
++ ___swift_memcpy88_8
++ ___swift_memcpy96_8
++ ___swift_project_boxed_opaque_existential_0
++ ___swift_project_boxed_opaque_existential_2
++ ___unnamed_3
++ _associated conformance 10AppIntents21IntentDonationManagerV09RemindersaB00cD10PublishingAD14IdentifierTypeAdEP_AD0cdhI0
++ _associated conformance 19RemindersAppIntents014GetDefaultListB20IntentRepresentationVAA05TypedbG13RepresentableAA8BaseTypeAaDP_0bC00bG0
++ _associated conformance 19RemindersAppIntents014GetDefaultListB6IntentV0bC00bG0AA13PerformResultAdEP_AD0gI0
++ _associated conformance 19RemindersAppIntents014GetDefaultListB6IntentV0bC00bG0AA14SummaryContentAdEP_AD09ParameterH0
++ _associated conformance 19RemindersAppIntents014GetDefaultListB6IntentV0bC00bG0AaD09_SupportsB12Dependencies
++ _associated conformance 19RemindersAppIntents014GetDefaultListB6IntentV0bC00bG0AaD24PersistentlyIdentifiable
++ _associated conformance 19RemindersAppIntents0B22IntentInteractionTokenVSHAASQ
++ _associated conformance 19RemindersAppIntents10ListEntityV0D4TypeOAA26EnumRepresentationMappableAA0gH0AaFP_0bC8Services0bgH0
++ _associated conformance 19RemindersAppIntents10ListEntityV0bC0014_CollaborativeE0AaD0bE0
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC00B5ValueAaD07_IntentF0
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC00B5ValueAaD24PersistentlyIdentifiable
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC00B5ValueAaD24TypeDisplayRepresentable
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC00bE0AA12DefaultQueryAdEP_AD0eG0
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC00bE0AA2IDs12IdentifiableP_AD0E21IdentifierConvertible
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC00bE0AAs12Identifiable
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC00bE0AaD0B5Value
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC00bE0AaD20DisplayRepresentable
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC012_IntentValueAA0G4TypeAdEP_AdE
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC012_IntentValueAA13SpecificationAdEP_AD08ResolverH0
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC012_IntentValueAA13UnwrappedTypeAdEP_AdE
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC020DisplayRepresentableAaD04TypefG0
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC020DisplayRepresentableAaD08InstancefG0
++ _associated conformance 19RemindersAppIntents13AccountEntityV0bC028InstanceDisplayRepresentableAA10Foundation40CustomLocalizedStringResourceConvertible
++ _associated conformance 19RemindersAppIntents13AccountEntityVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 19RemindersAppIntents14ReminderEntityV0bC0014_CollaborativeE0AaD0bE0
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC00B4EnumAA8RawValueSY_s25LosslessStringConvertible
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC00B4EnumAASY
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC00B4EnumAaD0B5Value
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC00B4EnumAaD26StaticDisplayRepresentable
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC00B5ValueAaD07_IntentF0
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC00B5ValueAaD24PersistentlyIdentifiable
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC00B5ValueAaD24TypeDisplayRepresentable
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC012_IntentValueAA0G4TypeAdEP_AdE
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC012_IntentValueAA13SpecificationAdEP_AD08ResolverH0
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC012_IntentValueAA13UnwrappedTypeAdEP_AdE
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC024CaseDisplayRepresentableAA10Foundation40CustomLocalizedStringResourceConvertible
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC024CaseDisplayRepresentableAASH
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC024CaseDisplayRepresentableAAs0F8Iterable
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC026StaticDisplayRepresentableAaD04CasegH0
++ _associated conformance 19RemindersAppIntents14VehicleTriggerO0bC026StaticDisplayRepresentableAaD04TypegH0
++ _associated conformance 19RemindersAppIntents14VehicleTriggerOAA26EnumRepresentationMappableAA0fG0AaDP_0bC8Services0bfG0
++ _associated conformance 19RemindersAppIntents14VehicleTriggerOSHAASQ
++ _associated conformance 19RemindersAppIntents14VehicleTriggerOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 19RemindersAppIntents18AccountEntityQueryV0bC00eF0AA0E0AdEP_AD0bE0
++ _associated conformance 19RemindersAppIntents18AccountEntityQueryV0bC00eF0AaD22DynamicOptionsProvider
++ _associated conformance 19RemindersAppIntents18AccountEntityQueryV0bC00eF0AaD24PersistentlyIdentifiable
++ _associated conformance 19RemindersAppIntents18AccountEntityQueryV0bC022DynamicOptionsProviderAA12DefaultValueAdEP_AD07_IntentK0
++ _associated conformance 19RemindersAppIntents18AccountEntityQueryV0bC022DynamicOptionsProviderAA6ResultAdEP_AD17ResultsCollection
++ _associated conformance 19RemindersAppIntents18AccountEntityQueryV0bC022DynamicOptionsProviderAaD09_SupportsB12Dependencies
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC009TransientB6EntityAaD0bG0
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC00B5ValueAaD07_IntentF0
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC00B5ValueAaD24PersistentlyIdentifiable
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC00B5ValueAaD24TypeDisplayRepresentable
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC00B6EntityAA12DefaultQueryAdEP_AD0fH0
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC00B6EntityAA2IDs12IdentifiableP_AD0F21IdentifierConvertible
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC00B6EntityAAs12Identifiable
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC00B6EntityAaD0B5Value
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC00B6EntityAaD20DisplayRepresentable
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC012_IntentValueAA0G4TypeAdEP_AdE
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC012_IntentValueAA13SpecificationAdEP_AD08ResolverH0
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC012_IntentValueAA13UnwrappedTypeAdEP_AdE
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC020DisplayRepresentableAaD04TypefG0
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC020DisplayRepresentableAaD08InstancefG0
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesV0bC028InstanceDisplayRepresentableAA10Foundation40CustomLocalizedStringResourceConvertible
++ _associated conformance 19RemindersAppIntents19AccountCapabilitiesVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC00B4EnumAA8RawValueSY_s25LosslessStringConvertible
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC00B4EnumAASY
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC00B4EnumAaD0B5Value
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC00B4EnumAaD26StaticDisplayRepresentable
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC00B5ValueAaD07_IntentG0
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC00B5ValueAaD24PersistentlyIdentifiable
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC00B5ValueAaD24TypeDisplayRepresentable
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC012_IntentValueAA0H4TypeAdEP_AdE
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC012_IntentValueAA13SpecificationAdEP_AD08ResolverI0
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC012_IntentValueAA13UnwrappedTypeAdEP_AdE
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC024CaseDisplayRepresentableAA10Foundation40CustomLocalizedStringResourceConvertible
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC024CaseDisplayRepresentableAASH
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC024CaseDisplayRepresentableAAs0G8Iterable
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC026StaticDisplayRepresentableAaD04CasehI0
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventO0bC026StaticDisplayRepresentableAaD04TypehI0
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventOAA26EnumRepresentationMappableAA0gH0AaDP_0bC8Services0bgH0
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventOSHAASQ
++ _associated conformance 19RemindersAppIntents20LocationTriggerEventOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC009TransientbF0AaD0bF0
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC00B5ValueAaD07_IntentG0
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC00B5ValueAaD24PersistentlyIdentifiable
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC00B5ValueAaD24TypeDisplayRepresentable
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC00bF0AA12DefaultQueryAdEP_AD0fH0
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC00bF0AA2IDs12IdentifiableP_AD0F21IdentifierConvertible
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC00bF0AAs12Identifiable
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC00bF0AaD0B5Value
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC00bF0AaD20DisplayRepresentable
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC012_IntentValueAA0H4TypeAdEP_AdE
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC012_IntentValueAA13SpecificationAdEP_AD08ResolverI0
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC012_IntentValueAA13UnwrappedTypeAdEP_AdE
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC020DisplayRepresentableAaD04TypegH0
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC020DisplayRepresentableAaD08InstancegH0
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityV0bC028InstanceDisplayRepresentableAA10Foundation40CustomLocalizedStringResourceConvertible
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityVAA09TransientF22RepresentationMappableAA0fH0AaDP_0bC8Services01_gbfH0
++ _associated conformance 19RemindersAppIntents21LocationTriggerEntityVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 19RemindersAppIntents25MockIntentDonationManagerCAA0eF10PublishingAA14IdentifierTypeAaDP_AA0efiJ0
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationO0bC8Services0b4EnumF0AA8RawValueSY_s25LosslessStringConvertible
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationO0bC8Services0b4EnumF0AASY
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationO0bC8Services0b4EnumF0AAs12CaseIterable
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationO0bC8Services0b4EnumF0AaD27IntentValueTypeIdentifiable
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationO0bC8Services0b4EnumF0AaD28IntentValueOptionalWrappable
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationO0bC8Services11IntentValueAaD23EntityPropertyWrappable
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationO0bC8Services26IntentValueSequenceElementAaD0hI0
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationO0bC8Services27IntentValueTypeIdentifiableAaD0hI15SequenceElement
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationO0bC8Services28IntentValueOptionalWrappableAaD0hI0
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationOAA05TypedB17EnumRepresentableAA8BaseTypeAaDP_0bC00bH0
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationOAA0B12EnumMappableAA0G4TypeAaDP_0bC00bG0
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationOSHAASQ
++ _associated conformance 19RemindersAppIntents28VehicleTriggerRepresentationOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 19RemindersAppIntents33AccountCapabilitiesRepresentationC0bC8Services010_Transientb6EntityF0AaD0bI14TypeDescribing
++ _associated conformance 19RemindersAppIntents33AccountCapabilitiesRepresentationC0bC8Services010_Transientb6EntityF0AaD0biF0
++ _associated conformance 19RemindersAppIntents33AccountCapabilitiesRepresentationC0bC8Services010_Transientb6EntityF0AaD27IntentValueTypeIdentifiable
++ _associated conformance 19RemindersAppIntents33AccountCapabilitiesRepresentationC0bC8Services010_Transientb6EntityF0AaD28IntentValueOptionalWrappable
++ _associated conformance 19RemindersAppIntents33AccountCapabilitiesRepresentationC0bC8Services0b6EntityF0AaD11IntentValue
++ _associated conformance 19RemindersAppIntents33AccountCapabilitiesRepresentationC0bC8Services0b6EntityF0AaD18OriginIdentifiable
++ _associated conformance 19RemindersAppIntents33AccountCapabilitiesRepresentationC0bC8Services0b6EntityF0AaD22TransferableExportable
++ _associated conformance 19RemindersAppIntents33AccountCapabilitiesRepresentationC0bC8Services11IntentValueAaD23EntityPropertyWrappable
++ _associated conformance 19RemindersAppIntents33AccountCapabilitiesRepresentationC0bC8Services26IntentValueSequenceElementAaD0hI0
++ _associated conformance 19RemindersAppIntents33AccountCapabilitiesRepresentationC0bC8Services27IntentValueTypeIdentifiableAaD0hI15SequenceElement
++ _associated conformance 19RemindersAppIntents33AccountCapabilitiesRepresentationC0bC8Services28IntentValueOptionalWrappableAaD0hI0
++ _associated conformance 19RemindersAppIntents33AccountCapabilitiesRepresentationCAA014TypedTransientB19EntityRepresentableAA8BaseTypeAaDP_0bC00hbI0
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0bC8Services010_TransientbfG0AaD0bF14TypeDescribing
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0bC8Services010_TransientbfG0AaD0bfG0
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0bC8Services010_TransientbfG0AaD27IntentValueTypeIdentifiable
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0bC8Services010_TransientbfG0AaD28IntentValueOptionalWrappable
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0bC8Services0bfG0AaD11IntentValue
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0bC8Services0bfG0AaD18OriginIdentifiable
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0bC8Services0bfG0AaD22TransferableExportable
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0bC8Services11IntentValueAaD0F17PropertyWrappable
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0bC8Services26IntentValueSequenceElementAaD0iJ0
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0bC8Services27IntentValueTypeIdentifiableAaD0iJ15SequenceElement
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0bC8Services28IntentValueOptionalWrappableAaD0iJ0
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0O0bC8Services0b4EnumG0AA8RawValueSY_s25LosslessStringConvertible
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0O0bC8Services0b4EnumG0AASY
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0O0bC8Services0b4EnumG0AAs12CaseIterable
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0O0bC8Services0b4EnumG0AaF27IntentValueTypeIdentifiable
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0O0bC8Services0b4EnumG0AaF28IntentValueOptionalWrappable
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0O0bC8Services11IntentValueAaF0F17PropertyWrappable
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0O0bC8Services26IntentValueSequenceElementAaF0jK0
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0O0bC8Services27IntentValueTypeIdentifiableAaF0jK15SequenceElement
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0O0bC8Services28IntentValueOptionalWrappableAaF0jK0
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0OAA05TypedB17EnumRepresentableAA8BaseTypeAaFP_0bC00bJ0
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0OAA0B12EnumMappableAA0I4TypeAaFP_0bC00bI0
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0OSHAASQ
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0Os12CaseIterableAA8AllCasessAFP_Sl
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationCAA014TypedTransientbF13RepresentableAA8BaseTypeAaDP_0bC00ibF0
++ _associated conformance 19RemindersAppIntents35LocationTriggerEntityRepresentationCAA09TransientbF8MappableAA0F4TypeAaDP_0bC00hbF0
++ _keypath_get_selector_supportsGroceriesList
++ _objc_msgSend$_trackedReminderChangeItemForObjectID:
++ _objc_msgSend$account
++ _objc_msgSend$accountCapabilities
++ _objc_msgSend$accountID
++ _objc_msgSend$accountTypeHost
++ _objc_msgSend$addDueDateDeltaAlertWithDueDateDelta:
++ _objc_msgSend$addGroupWithName:toAccountGroupContextChangeItem:
++ _objc_msgSend$addListChangeItem:
++ _objc_msgSend$addListSectionWithDisplayName:toListSectionContextChangeItem:
++ _objc_msgSend$addListWithName:toAccountChangeItem:
++ _objc_msgSend$addListWithName:toListSublistContextChangeItem:
++ _objc_msgSend$addRecurrenceRuleWithFrequency:interval:firstDayOfTheWeek:daysOfTheWeek:daysOfTheMonth:monthsOfTheYear:weeksOfTheYear:daysOfTheYear:setPositions:end:
++ _objc_msgSend$addReminderWithTitle:toListChangeItem:
++ _objc_msgSend$addReminderWithTitle:toReminderSubtaskContextChangeItem:
++ _objc_msgSend$addSmartListChangeItem:
++ _objc_msgSend$addSmartListSectionWithDisplayName:toSmartListSectionContextChangeItem:
++ _objc_msgSend$addURLAttachmentWithURL:
++ _objc_msgSend$address
++ _objc_msgSend$advanceForwardRecurrenceAndCreateCompletedCloneWithoutRecurrenceRulesAndSubtasksAfterDate:
++ _objc_msgSend$alarms
++ _objc_msgSend$allDay
++ _objc_msgSend$alpha
++ _objc_msgSend$appearanceContext
++ _objc_msgSend$assigneeID
++ _objc_msgSend$attachmentContext
++ _objc_msgSend$attachments
++ _objc_msgSend$autoCategorizeContextChangeItem
++ _objc_msgSend$blue
++ _objc_msgSend$canBeIncludedInGroup
++ _objc_msgSend$canUndo
++ _objc_msgSend$capabilities
++ _objc_msgSend$cdEntityName
++ _objc_msgSend$cell
++ _objc_msgSend$changedKeys
++ _objc_msgSend$code
++ _objc_msgSend$color
++ _objc_msgSend$completionDate
++ _objc_msgSend$contactHandles
++ _objc_msgSend$coordinate
++ _objc_msgSend$count
++ _objc_msgSend$createShareForListWithID:appIconData:error:
++ _objc_msgSend$creationDate
++ _objc_msgSend$currentAssignment
++ _objc_msgSend$customContext
++ _objc_msgSend$daemonUserDefaults
++ _objc_msgSend$date
++ _objc_msgSend$dayOfTheWeek
++ _objc_msgSend$dayOfWeek:weekNumber:
++ _objc_msgSend$daysOfTheMonth
++ _objc_msgSend$daysOfTheWeek
++ _objc_msgSend$daysOfTheYear
++ _objc_msgSend$defaultWorkspace
++ _objc_msgSend$description
++ _objc_msgSend$displayDate
++ _objc_msgSend$displayName
++ _objc_msgSend$domain
++ _objc_msgSend$dueDateComponents
++ _objc_msgSend$dueDateDelta
++ _objc_msgSend$dueDateDeltaAlertContext
++ _objc_msgSend$emailAddresses
++ _objc_msgSend$emails
++ _objc_msgSend$emblem
++ _objc_msgSend$emoji
++ _objc_msgSend$endDate
++ _objc_msgSend$entityName
++ _objc_msgSend$event
++ _objc_msgSend$fetchAccountWithObjectID:error:
++ _objc_msgSend$fetchCustomSmartListWithObjectID:error:
++ _objc_msgSend$fetchCustomSmartListsWithError:
++ _objc_msgSend$fetchDefaultAccountWithError:
++ _objc_msgSend$fetchDefaultListRequiringCloudKitAccountWithAccountID:error:
++ _objc_msgSend$fetchDefaultListRequiringCloudKitWithError:
++ _objc_msgSend$fetchDefaultListWithError:
++ _objc_msgSend$fetchListSectionWithObjectID:error:
++ _objc_msgSend$fetchListSectionWithReminderID:error:
++ _objc_msgSend$fetchListSectionsWithObjectIDs:error:
++ _objc_msgSend$fetchListWithObjectID:error:
++ _objc_msgSend$fetchListsWithError:
++ _objc_msgSend$fetchListsWithObjectIDs:error:
++ _objc_msgSend$fetchOptionsIncludingDueDateDeltaAlerts
++ _objc_msgSend$fetchPrimaryActiveCloudKitAccountWithError:
++ _objc_msgSend$fetchReminderWithObjectID:error:
++ _objc_msgSend$fetchReminderWithObjectID:fetchOptions:error:
++ _objc_msgSend$fetchRemindersForMovingWithFetchOptions:error:
++ _objc_msgSend$fetchRemindersWithFetchOptions:error:
++ _objc_msgSend$fetchRemindersWithObjectIDs:error:
++ _objc_msgSend$fetchRemindersWithObjectIDs:fetchOptions:error:
++ _objc_msgSend$fetchShareForListWithID:error:
++ _objc_msgSend$fetchSmartListSectionWithObjectID:error:
++ _objc_msgSend$fetchSmartListSectionWithReminderID:smartListID:error:
++ _objc_msgSend$fetchSmartListSectionsWithObjectIDs:error:
++ _objc_msgSend$fetchTemplateSectionsWithObjectIDs:error:
++ _objc_msgSend$fetchedDueDateDeltaAlerts
++ _objc_msgSend$fileURL
++ _objc_msgSend$firstDayOfTheWeek
++ _objc_msgSend$firstName
++ _objc_msgSend$flagged
++ _objc_msgSend$flaggedContext
++ _objc_msgSend$frequency
++ _objc_msgSend$getMapItemWithCompletionHandler:
++ _objc_msgSend$green
++ _objc_msgSend$groceryContext
++ _objc_msgSend$groceryContextChangeItem
++ _objc_msgSend$groupContext
++ _objc_msgSend$groupsByEvent
++ _objc_msgSend$hasSubtasksWithError:
++ _objc_msgSend$hashtags
++ _objc_msgSend$identifier
++ _objc_msgSend$imageViewWithImage:
++ _objc_msgSend$init
++ _objc_msgSend$initRecurrenceRuleWithObjectID:accountID:reminderID:frequency:interval:firstDayOfTheWeek:daysOfTheWeek:daysOfTheMonth:monthsOfTheYear:weeksOfTheYear:daysOfTheYear:setPositions:end:
++ _objc_msgSend$initUserInteractive:
++ _objc_msgSend$initWithCKSymbolicColorName:hexString:
++ _objc_msgSend$initWithDASymbolicColorName:daHexString:
++ _objc_msgSend$initWithDebugIdentifier:
++ _objc_msgSend$initWithDueDateComponents:alarms:
++ _objc_msgSend$initWithEmblem:
++ _objc_msgSend$initWithEmoji:
++ _objc_msgSend$initWithEvent:
++ _objc_msgSend$initWithFrame:
++ _objc_msgSend$initWithHexString:
++ _objc_msgSend$initWithInteger:
++ _objc_msgSend$initWithPhones:emails:
++ _objc_msgSend$initWithStore:
++ _objc_msgSend$initWithString:
++ _objc_msgSend$initWithStringValue:
++ _objc_msgSend$initWithStructuredLocation:proximity:
++ _objc_msgSend$initWithUUID:entityName:
++ _objc_msgSend$initWithUnit:count:
++ _objc_msgSend$insertReminderChangeItem:afterReminderChangeItem:
++ _objc_msgSend$integerValue
++ _objc_msgSend$internalErrorWithDebugDescription:
++ _objc_msgSend$interval
++ _objc_msgSend$isCloudKit
++ _objc_msgSend$isCompleted
++ _objc_msgSend$isGroup
++ _objc_msgSend$isKeyAvailable:
++ _objc_msgSend$isMainThread
++ _objc_msgSend$isPinned
++ _objc_msgSend$isRecurrent
++ _objc_msgSend$isShared
++ _objc_msgSend$isSharedWithShareeCount:sharingStatus:
++ _objc_msgSend$isSubtask
++ _objc_msgSend$label
++ _objc_msgSend$lastModifiedDate
++ _objc_msgSend$lastName
++ _objc_msgSend$list
++ _objc_msgSend$listChangeItem
++ _objc_msgSend$listID
++ _objc_msgSend$mainRunLoop
++ _objc_msgSend$middleName
++ _objc_msgSend$monthsOfTheYear
++ _objc_msgSend$name
++ _objc_msgSend$namePrefix
++ _objc_msgSend$nameSuffix
++ _objc_msgSend$newCloudContainerForAccountID:
++ _objc_msgSend$newObjectID
++ _objc_msgSend$nickname
++ _objc_msgSend$nonUserInteractiveStore
++ _objc_msgSend$notes
++ _objc_msgSend$notesAsString
++ _objc_msgSend$objectID
++ _objc_msgSend$objectIDWithUUID:
++ _objc_msgSend$occurrenceCount
++ _objc_msgSend$optimisticallyMaterializeReminderChangeItem:
++ _objc_msgSend$parentList
++ _objc_msgSend$parentListID
++ _objc_msgSend$parentReminder
++ _objc_msgSend$parentReminderID
++ _objc_msgSend$phoneNumbers
++ _objc_msgSend$phones
++ _objc_msgSend$placemark
++ _objc_msgSend$preferredLocalizations
++ _objc_msgSend$priority
++ _objc_msgSend$proximity
++ _objc_msgSend$rawValue
++ _objc_msgSend$recurrenceEnd
++ _objc_msgSend$recurrenceEndWithEndDate:
++ _objc_msgSend$recurrenceEndWithOccurrenceCount:
++ _objc_msgSend$recurrenceRules
++ _objc_msgSend$red
++ _objc_msgSend$refreshReminder:
++ _objc_msgSend$region
++ _objc_msgSend$remObjectID
++ _objc_msgSend$rem_dateComponentsWithDate:timeZone:isAllDay:
++ _objc_msgSend$rem_dateComponentsWithDateUsingArchivingTimeZone:isAllDay:
++ _objc_msgSend$rem_dateWithDateComponents:timeZone:
++ _objc_msgSend$rem_dateWithDateComponentsUsingArchivingTimeZone:
++ _objc_msgSend$saveRequest
++ _objc_msgSend$saveSynchronouslyWithError:
++ _objc_msgSend$sectionsContextChangeItem
++ _objc_msgSend$setAccessibilityElement:
++ _objc_msgSend$setActionName:
++ _objc_msgSend$setBadge:
++ _objc_msgSend$setColor:
++ _objc_msgSend$setDataProvider:forTypes:
++ _objc_msgSend$setDisplayName:
++ _objc_msgSend$setDueDateComponentsWithAlarmsIfNeeded:
++ _objc_msgSend$setFlagged:
++ _objc_msgSend$setGroceryLocaleID:
++ _objc_msgSend$setIsPinned:
++ _objc_msgSend$setName:
++ _objc_msgSend$setNotes:
++ _objc_msgSend$setParentReminderID:
++ _objc_msgSend$setPositions
++ _objc_msgSend$setPriority:
++ _objc_msgSend$setSaveIsNoopIfNoChangedKeys:
++ _objc_msgSend$setShouldAutoCategorizeItems:
++ _objc_msgSend$setShouldCategorizeGroceryItems:
++ _objc_msgSend$setSortingStyle:
++ _objc_msgSend$setString:forType:
++ _objc_msgSend$setTranslatesAutoresizingMaskIntoConstraints:
++ _objc_msgSend$shareeContext
++ _objc_msgSend$sharees
++ _objc_msgSend$sharingStatus
++ _objc_msgSend$shouldAutoCategorizeItems
++ _objc_msgSend$shouldCategorizeGroceryItems
++ _objc_msgSend$smartList
++ _objc_msgSend$smartListID
++ _objc_msgSend$smartListType
++ _objc_msgSend$sortingStyle
++ _objc_msgSend$standardOptions
++ _objc_msgSend$status
++ _objc_msgSend$storage
++ _objc_msgSend$store
++ _objc_msgSend$storeContainerToken
++ _objc_msgSend$stringRepresentation
++ _objc_msgSend$stringValue
++ _objc_msgSend$structuredLocation
++ _objc_msgSend$sublistContext
++ _objc_msgSend$subtaskContext
++ _objc_msgSend$supportsCloudKitSync
++ _objc_msgSend$supportsCustomSmartLists
++ _objc_msgSend$supportsFlagged
++ _objc_msgSend$supportsGroceriesList
++ _objc_msgSend$supportsGroups
++ _objc_msgSend$supportsHashtags
++ _objc_msgSend$supportsListAppearance
++ _objc_msgSend$supportsPinnedLists
++ _objc_msgSend$supportsSections
++ _objc_msgSend$supportsSubtasks
++ _objc_msgSend$tertiaryLabelColor
++ _objc_msgSend$timeZone
++ _objc_msgSend$titleAsString
++ _objc_msgSend$trigger
++ _objc_msgSend$undoActionName
++ _objc_msgSend$unformattedInternationalStringValue
++ _objc_msgSend$unit
++ _objc_msgSend$updateAccount:
++ _objc_msgSend$updateList:
++ _objc_msgSend$updateListSection:
++ _objc_msgSend$updateReminder:
++ _objc_msgSend$updateSmartList:
++ _objc_msgSend$updateSmartListSection:
++ _objc_msgSend$url
++ _objc_msgSend$urlRepresentation
++ _objc_msgSend$uti
++ _objc_msgSend$uuid
++ _objc_msgSend$value
++ _objc_msgSend$valueForKey:
++ _objc_msgSend$weekNumber
++ _objc_msgSend$weeksOfTheYear
++ _objc_msgSend$whiteColor
++ _objc_msgSend$withActionName:block:
++ _swift_continuation_await
++ _swift_continuation_init
++ _swift_continuation_throwingResume
++ _swift_continuation_throwingResumeWithError
++ _swift_defaultActor_deallocate
++ _swift_defaultActor_destroy
++ _swift_defaultActor_initialize
++ _swift_getAtKeyPath
++ _swift_getDynamicType
++ _swift_getMetatypeMetadata
++ _swift_readAtKeyPath
++ _swift_setAtWritableKeyPath
++ _swift_willThrowTypedImpl
++ _symbolic $s19RemindersAppIntents0B17IntentInteractionP
++ _symbolic $s19RemindersAppIntents14CustomDumpableP
++ _symbolic $s19RemindersAppIntents24IntentDonationPublishingP
++ _symbolic $s19RemindersAppIntents28AccountEntityQueryPerformingP
++ _symbolic $s19RemindersAppIntents28FutureSchemaIntentPerformingP
++ _symbolic $s19RemindersAppIntents28IntentDonationIdentifierTypeP
++ _symbolic $s19RemindersAppIntents30GetDefaultListIntentPerformingP
++ _symbolic $s19RemindersAppIntents34ShoppingExperienceIntentPerformingP
++ _symbolic $s19RemindersAppIntents36ListEntityDeferredPropertyPerformingP
++ _symbolic $s19RemindersAppIntents39SectionEntityDeferredPropertyPerformingP
++ _symbolic $s19RemindersAppIntents40ReminderEntityDeferredPropertyPerformingP
++ _symbolic 14IdentifierType_____Qz 19RemindersAppIntents24IntentDonationPublishingP
++ _symbolic BD
++ _symbolic SDy___________pG 19RemindersAppIntents0B22IntentInteractionTokenV AA0bdE0P
++ _symbolic Say_____G 19RemindersAppIntents13AccountEntityV
++ _symbolic Say_____G 19RemindersAppIntents14VehicleTriggerO
++ _symbolic Say_____G 19RemindersAppIntents20LocationTriggerEventO
++ _symbolic Say_____G 19RemindersAppIntents28VehicleTriggerRepresentationO
++ _symbolic Say_____G 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0O
++ _symbolic SccySo9MKMapItemC______pG s5ErrorP
++ _symbolic So11REMObjectIDC_SSt
++ _symbolic So11REMObjectIDC______tSg 19RemindersAppIntents10ListEntityV
++ _symbolic So22REMAccountCapabilitiesC
++ _symbolic _____ 10AppIntents21IntentDonationManagerV
++ _symbolic _____ 10AppIntents24IntentDonationIdentifierV
++ _symbolic _____ 19RemindersAppIntents010OpenSearchB17IntentInteractionV
++ _symbolic _____ 19RemindersAppIntents011DeleteListsB17IntentInteractionV
++ _symbolic _____ 19RemindersAppIntents013CreateSectionB17IntentInteractionC
++ _symbolic _____ 19RemindersAppIntents013UpdateSectionB17IntentInteractionC
++ _symbolic _____ 19RemindersAppIntents014CreateReminderB17IntentInteractionC
++ _symbolic _____ 19RemindersAppIntents014DeleteSectionsB17IntentInteractionV
++ _symbolic _____ 19RemindersAppIntents014GetDefaultListB20IntentRepresentationV
++ _symbolic _____ 19RemindersAppIntents014GetDefaultListB6IntentV
++ _symbolic _____ 19RemindersAppIntents014UpdateReminderB17IntentInteractionC
++ _symbolic _____ 19RemindersAppIntents04MoveaB17IntentInteractionV
++ _symbolic _____ 19RemindersAppIntents04MoveaB17IntentInteractionV6TargetO
++ _symbolic _____ 19RemindersAppIntents06Deletea10ListGroupsB17IntentInteractionV
++ _symbolic _____ 19RemindersAppIntents06DeleteaB17IntentInteractionV
++ _symbolic _____ 19RemindersAppIntents0B22IntentInteractionTokenV
++ _symbolic _____ 19RemindersAppIntents0B26IntentInteractionPublisherC
++ _symbolic _____ 19RemindersAppIntents13AccountEntityV
++ _symbolic _____ 19RemindersAppIntents14VehicleTriggerO
++ _symbolic _____ 19RemindersAppIntents18AccountEntityQueryV
++ _symbolic _____ 19RemindersAppIntents18UpdatedSectionInfoV
++ _symbolic _____ 19RemindersAppIntents19AccountCapabilitiesV
++ _symbolic _____ 19RemindersAppIntents20LocationTriggerEventO
++ _symbolic _____ 19RemindersAppIntents21LocationTriggerEntityV
++ _symbolic _____ 19RemindersAppIntents25MockIntentDonationManagerC
++ _symbolic _____ 19RemindersAppIntents27AccountEntityRepresentationC
++ _symbolic _____ 19RemindersAppIntents28VehicleTriggerRepresentationO
++ _symbolic _____ 19RemindersAppIntents33AccountCapabilitiesRepresentationC
++ _symbolic _____ 19RemindersAppIntents35LocationTriggerEntityRepresentationC
++ _symbolic _____ 19RemindersAppIntents35LocationTriggerEntityRepresentationC0e5EventG0O
++ _symbolic _____ s11AnyHashableV
++ _symbolic _____Sg 10GeoToolbox15PlaceDescriptorV
++ _symbolic _____Sg 10GeoToolbox15PlaceDescriptorV0C14RepresentationO
++ _symbolic _____Sg 15RemindersUICore50TTRRemindersListInteractorSectionsCapabilityTargetO
++ _symbolic _____Sg 19ReminderKitInternal21CapabilityRequirementV
++ _symbolic _____Sg 19ReminderKitInternal24REMRemindersListDataViewO0E13SectionsModelV
++ _symbolic _____Sg 19ReminderKitInternal24REMRemindersListDataViewO11SectionLiteV
++ _symbolic _____Sg_ABt 19RemindersAppIntents0B8EntityIDV
++ _symbolic _____Sg______Sg8positiont 19RemindersAppIntents10ListEntityV AA25ReminderInsertionPositionO
++ _symbolic _____Sg______Sg8positiont 19RemindersAppIntents13SectionEntityV AA25ReminderInsertionPositionO
++ _symbolic ___________Sg8positiont 19RemindersAppIntents14ReminderEntityV AA0D17InsertionPositionO
++ _symbolic ____________pt 19RemindersAppIntents0B22IntentInteractionTokenV AA0bdE0P
++ _symbolic ___________pSg 19RemindersAppIntents36ListEntityDeferredPropertyPerformingP AA07SectionefgH0P
++ _symbolic ___________pSg 19RemindersAppIntents36ListEntityDeferredPropertyPerformingP AA08ReminderefgH0P
++ _symbolic ___________t 19RemindersAppIntents14VehicleTriggerO 0bC021DisplayRepresentationV
++ _symbolic ___________t 19RemindersAppIntents20LocationTriggerEventO 0bC021DisplayRepresentationV
++ _symbolic ______p 19RemindersAppIntents24IntentDonationPublishingP
++ _symbolic ______pSg 15RemindersUICore28TTRAttachmentContextProtocolP
++ _symbolic ______pSg 15RemindersUICore28TTRListShareeContextProtocolP
++ _symbolic ______pSg 15RemindersUICore29TTRListGroceryContextProtocolP
++ _symbolic ______pSg 15RemindersUICore33TTRReminderFlaggedContextProtocolP
++ _symbolic ______pSg 15RemindersUICore33TTRReminderHashtagContextProtocolP
++ _symbolic ______pSg 15RemindersUICore36TTRReminderAssignmentContextProtocolP
++ _symbolic ______pSg 19RemindersAppIntents0B17IntentInteractionP
++ _symbolic ______pSg 19RemindersAppIntents36ListEntityDeferredPropertyPerformingP
++ _symbolic ______pSg 19RemindersAppIntents39SectionEntityDeferredPropertyPerformingP
++ _symbolic ______pSg 19RemindersAppIntents40ReminderEntityDeferredPropertyPerformingP
++ _symbolic _____m 19RemindersAppIntents010OpenSearchB17IntentInteractionV
++ _symbolic _____m 19RemindersAppIntents011DeleteListsB17IntentInteractionV
++ _symbolic _____m 19RemindersAppIntents013CreateSectionB17IntentInteractionC
++ _symbolic _____m 19RemindersAppIntents013UpdateSectionB17IntentInteractionC
++ _symbolic _____m 19RemindersAppIntents014CreateReminderB17IntentInteractionC
++ _symbolic _____m 19RemindersAppIntents014DeleteSectionsB17IntentInteractionV
++ _symbolic _____m 19RemindersAppIntents014UpdateReminderB17IntentInteractionC
++ _symbolic _____m 19RemindersAppIntents04MoveaB17IntentInteractionV
++ _symbolic _____m 19RemindersAppIntents06Deletea10ListGroupsB17IntentInteractionV
++ _symbolic _____m 19RemindersAppIntents06DeleteaB17IntentInteractionV
++ _symbolic _____ySay_____GSgG 10AppIntents14EntityPropertyC 09RemindersaB004ListC0V
++ _symbolic _____ySay_____GSg_G 10AppIntents15IntentParameterC10ValueStateO 09RemindersaB014ReminderEntityV
++ _symbolic _____yShySSGSg_G 10AppIntents15IntentParameterC10ValueStateO
++ _symbolic _____ySo10REMHashtagC_G Sh5IndexV
++ _symbolic _____ySo11REMObjectIDCSSG s18_DictionaryStorageC
++ _symbolic _____ySo11REMObjectIDCSaySo11REMReminderCGG s18_DictionaryStorageC
++ _symbolic _____ySo11REMObjectIDCSay_____GG s18_DictionaryStorageC 19RemindersAppIntents13SectionEntityV
++ _symbolic _____ySo11REMObjectIDC_SStG s23_ContiguousArrayStorageC
++ _symbolic _____y_AAy_AAy______y______G_____G_____GSSG 10Foundation20PredicateExpressionsO7KeyPathV AC8VariableV 19RemindersAppIntents13SectionEntityV AH04ListK0V AH0hK2IDV
++ _symbolic _____y_AAy______y______G_____G_____G 10Foundation20PredicateExpressionsO7KeyPathV AC8VariableV 19RemindersAppIntents13SectionEntityV AH04ListK0V AH0hK2IDV
++ _symbolic _____y_SSG 10Foundation20PredicateExpressionsO5ValueV
++ _symbolic _____y_Say_____GGSg 18AppIntentsServices06CustomA24EntityRepresentationBaseC8DeferredV 09RemindersaB007SectioneF0C
++ _symbolic _____y_Say_____GGSg 18AppIntentsServices06CustomA24EntityRepresentationBaseC8DeferredV 09RemindersaB008RemindereF0C
++ _symbolic _____y_____AB_____020_AppIntentsServices_aB0yHCg_G 18AppIntentsServices14EntityPropertyC 10GeoToolbox15PlaceDescriptorV AA0dE9WrappableP
++ _symbolic _____y_____AB_____22_GeoToolbox_AppIntentsyHCg_G 10AppIntents14EntityPropertyC 10GeoToolbox15PlaceDescriptorV AA12_IntentValueP
++ _symbolic _____y_____G 10AppIntents010_TransientA11EntityQueryV 09RemindersaB0015LocationTriggerD0V
++ _symbolic _____y_____G 10AppIntents010_TransientA11EntityQueryV 09RemindersaB019AccountCapabilitiesV
++ _symbolic _____y_____G 10AppIntents14EntityPropertyC 09RemindersaB008ReminderC0V13PriorityLevelO
++ _symbolic _____y_____G 10AppIntents14EntityPropertyC 09RemindersaB019AccountCapabilitiesV
++ _symbolic _____y_____G 10AppIntents14EntityPropertyC 09RemindersaB020LocationTriggerEventO
++ _symbolic _____y_____G 10AppIntents26EmptyResolverSpecificationV 09RemindersaB013AccountEntityV
++ _symbolic _____y_____G 10AppIntents26EmptyResolverSpecificationV 09RemindersaB019AccountCapabilitiesV
++ _symbolic _____y_____G 10AppIntents26EmptyResolverSpecificationV 09RemindersaB021LocationTriggerEntityV
++ _symbolic _____y_____G 18AppIntentsServices14EntityPropertyC 09RemindersaB0015LocationTriggerD14RepresentationC
++ _symbolic _____y_____G 18AppIntentsServices14EntityPropertyC 09RemindersaB0015LocationTriggerD14RepresentationC0h5EventI0O
++ _symbolic _____y_____G 18AppIntentsServices14EntityPropertyC 09RemindersaB007SectionD14RepresentationC
++ _symbolic _____y_____G 18AppIntentsServices14EntityPropertyC 09RemindersaB028VehicleTriggerRepresentationO
++ _symbolic _____y_____G 18AppIntentsServices14EntityPropertyC 09RemindersaB033AccountCapabilitiesRepresentationC
++ _symbolic _____y_____G 18AppIntentsServices15IntentParameterC 09RemindersaB022ListTypeRepresentationO
++ _symbolic _____y_____G 18AppIntentsServices15IntentParameterC 09RemindersaB024ListEntityRepresentationC
++ _symbolic _____y_____G 18AppIntentsServices15IntentParameterC 09RemindersaB027SectionEntityRepresentationC
++ _symbolic _____y_____G 19RemindersAppIntents05TypedB20EntityRepresentationC AA07AccountE0V
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 10GeoToolbox15PlaceDescriptorV0F14RepresentationO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 19ReminderKitInternal21CapabilityRequirementV
++ _symbolic _____y_____GSg 10AppIntents17IntentItemSectionV 09RemindersaB00E6EntityV
++ _symbolic _____y_____SgG 10AppIntents14EntityPropertyC 09RemindersaB0015LocationTriggerC0V
++ _symbolic _____y_____SgG 10AppIntents14EntityPropertyC 09RemindersaB014VehicleTriggerO
++ _symbolic _____y_____SgG 10AppIntents15IntentParameterC 09RemindersaB014VehicleTriggerO
++ _symbolic _____y_____SgG 10AppIntents15IntentParameterC 09RemindersaB021LocationTriggerEntityV
++ _symbolic _____y_____SgG 18AppIntentsServices15IntentParameterC 09RemindersaB028VehicleTriggerRepresentationO
++ _symbolic _____y_____SgG 18AppIntentsServices15IntentParameterC 09RemindersaB035LocationTriggerEntityRepresentationC
++ _symbolic _____y_____SgG s23_ContiguousArrayStorageC 10GeoToolbox15PlaceDescriptorV0F14RepresentationO
++ _symbolic _____y_____SgG s23_ContiguousArrayStorageC 19ReminderKitInternal21CapabilityRequirementV
++ _symbolic _____y_____Sg_G 10AppIntents15IntentParameterC10ValueStateO 09RemindersaB013SectionEntityV
++ _symbolic _____y______GSg 18AppIntentsServices06CustomA24EntityRepresentationBaseC8DeferredV 09RemindersaB008RemindereF0C
++ _symbolic _____y______Qo_ 10AppIntents0A4EnumPAAE28defaultResolverSpecificationQrvpZQO 09RemindersaB014VehicleTriggerO
++ _symbolic _____y______Qo_ 10AppIntents0A4EnumPAAE28defaultResolverSpecificationQrvpZQO 09RemindersaB020LocationTriggerEventO
++ _symbolic _____y______Qo_ 10AppIntents0A6IntentPAAE16parameterSummaryQrvpZQO 09RemindersaB0014GetDefaultListaC0V
++ _symbolic _____y__________G s18_DictionaryStorageC 19RemindersAppIntents14VehicleTriggerO 0dE021DisplayRepresentationV
++ _symbolic _____y__________G s18_DictionaryStorageC 19RemindersAppIntents20LocationTriggerEventO 0dE021DisplayRepresentationV
++ _symbolic _____y___________pG s18_DictionaryStorageC 19RemindersAppIntents0D22IntentInteractionTokenV AC0dfG0P
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 19RemindersAppIntents14VehicleTriggerO 0eF021DisplayRepresentationV
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 19RemindersAppIntents20LocationTriggerEventO 0eF021DisplayRepresentationV
++ _symbolic _____y______pG 10AppIntents0A10DependencyC 09RemindersaB028AccountEntityQueryPerformingP
++ _symbolic _____y______pG 10AppIntents0A10DependencyC 09RemindersaB030GetDefaultListIntentPerformingP
++ _symbolic _____y______y_ABy_ABy______y______G_____G_____GSSG_____y_SSGG 10Foundation20PredicateExpressionsO5EqualV AC7KeyPathV AC8VariableV 19RemindersAppIntents13SectionEntityV AJ04ListL0V AJ0iL2IDV AC5ValueV
++ _symbolic _____y______y______G_____G 10Foundation20PredicateExpressionsO7KeyPathV AC8VariableV 19RemindersAppIntents13SectionEntityV AH04ListK0V
++ _symbolic _____y_____yAAyAAyAByAAySaySo8REMAlarmCGSo0A14VehicleTriggerCSgGGAGG_____SgGGALG s15LazyMapSequenceV s0a6FilterC0V 19RemindersAppIntents14VehicleTriggerO
++ _symbolic _____y_____yAAyAAyAByAAySaySo8REMAlarmCGSo0A15LocationTriggerCSgGGAGG_____SgGGALG s15LazyMapSequenceV s0a6FilterC0V 19RemindersAppIntents21LocationTriggerEntityV
++ _symbolic _____y_____y_Say_____GGG 18AppIntentsServices14EntityPropertyC AA06CustomaD18RepresentationBaseC8DeferredV 09RemindersaB007SectiondG0C
++ _symbolic _____y_____y_Say_____GGG 18AppIntentsServices14EntityPropertyC AA06CustomaD18RepresentationBaseC8DeferredV 09RemindersaB008ReminderdG0C
++ _symbolic _____y_____y______GG 18AppIntentsServices14EntityPropertyC AA06CustomaD18RepresentationBaseC8DeferredV 09RemindersaB008ReminderdG0C
++ get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB010ListEntityVAA13OpenURLIntentVs5NeverOAJGAA05OpensC0HPyHC.13
++ get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB010ListEntityVAA13OpenURLIntentVs5NeverOAJGAA12ReturnsValueHPyHC.14
++ get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB010ListEntityVs5NeverOA2HGAA12ReturnsValueHPyHC.31
++ get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB010ListEntityVs5NeverOA2HGAA12ReturnsValueHPyHC.7
++ get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB013SectionEntityVAA13OpenURLIntentVs5NeverOAJGAA05OpensC0HPyHC.11
++ get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB013SectionEntityVAA13OpenURLIntentVs5NeverOAJGAA12ReturnsValueHPyHC.12
++ get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB013SectionEntityVs5NeverOA2HGAA12ReturnsValueHPyHC.11
++ get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB014ReminderEntityVs5NeverOA2HGAA12ReturnsValueHPyHC.48
++ get_witness_table 10AppIntents22IntentParameterSummaryVy09RemindersaB0010CreateListaC0VGAA0dE0HPyHC.12
++ get_witness_table 10AppIntents22IntentParameterSummaryVy09RemindersaB0013CreateSectionaC0VGAA0dE0HPyHC.10
++ get_witness_table 8CloudKit29CKShareTransferRepresentationVy19RemindersAppIntents10ListEntityVG16CoreTransferable0dE0HPyHC.61
+- ___swift_memcpy104_8
+- ___swift_memcpy112_8
+- ___swift_memcpy216_8
+- ___swift_memcpy224_8
+- ___unnamed_4
+- _associated conformance 19RemindersAppIntents011OpenSectionB6IntentV0bC006SystemF0AaD0bF0
+- _associated conformance 19RemindersAppIntents011OpenSectionB6IntentV0bC00bF0AA13PerformResultAdEP_AD0fH0
+- _associated conformance 19RemindersAppIntents011OpenSectionB6IntentV0bC00bF0AA14SummaryContentAdEP_AD09ParameterG0
+- _associated conformance 19RemindersAppIntents011OpenSectionB6IntentV0bC00bF0AaD09_SupportsB12Dependencies
+- _associated conformance 19RemindersAppIntents011OpenSectionB6IntentV0bC00bF0AaD24PersistentlyIdentifiable
+- _associated conformance 19RemindersAppIntents011OpenSectionB6IntentV0bC00dF0AA5ValueAdEP_AD0bG0
+- _associated conformance 19RemindersAppIntents011OpenSectionB6IntentV0bC00dF0AaD06SystemF0
+- _associated conformance 19RemindersAppIntents014CreateReminderB6IntentV27SpatialEventOptionsProvider33_45EE784E9837B177A0FE65EE74CDCFA9LLV0bC007DynamiciJ0AA12DefaultValueAgHP_AG01_fT0
+- _associated conformance 19RemindersAppIntents014CreateReminderB6IntentV27SpatialEventOptionsProvider33_45EE784E9837B177A0FE65EE74CDCFA9LLV0bC007DynamiciJ0AA6ResultAgHP_AG17ResultsCollection
+- _associated conformance 19RemindersAppIntents014CreateReminderB6IntentV27SpatialEventOptionsProvider33_45EE784E9837B177A0FE65EE74CDCFA9LLV0bC007DynamiciJ0AaG09_SupportsB12Dependencies
+- _associated conformance 19RemindersAppIntents014UpdateListNameB6IntentV0bC0023_EntityPropertyUpdatingG0AA0I9ReferenceAdEP_AD01_g9UpdatablehI13Representable
+- _associated conformance 19RemindersAppIntents014UpdateListNameB6IntentV0bC0023_EntityPropertyUpdatingG0AaD0bG0
+- _associated conformance 19RemindersAppIntents014UpdateListNameB6IntentV0bC00bG0AA13PerformResultAdEP_AD0gI0
+- _associated conformance 19RemindersAppIntents014UpdateListNameB6IntentV0bC00bG0AA14SummaryContentAdEP_AD09ParameterH0
+- _associated conformance 19RemindersAppIntents014UpdateListNameB6IntentV0bC00bG0AaD09_SupportsB12Dependencies
+- _associated conformance 19RemindersAppIntents014UpdateListNameB6IntentV0bC00bG0AaD24PersistentlyIdentifiable
+- _associated conformance 19RemindersAppIntents014UpdateListTypeB6IntentV0bC0023_EntityPropertyUpdatingG0AA0I9ReferenceAdEP_AD01_g9UpdatablehI13Representable
+- _associated conformance 19RemindersAppIntents014UpdateListTypeB6IntentV0bC0023_EntityPropertyUpdatingG0AaD0bG0
+- _associated conformance 19RemindersAppIntents014UpdateListTypeB6IntentV0bC00bG0AA13PerformResultAdEP_AD0gI0
+- _associated conformance 19RemindersAppIntents014UpdateListTypeB6IntentV0bC00bG0AA14SummaryContentAdEP_AD09ParameterH0
+- _associated conformance 19RemindersAppIntents014UpdateListTypeB6IntentV0bC00bG0AaD09_SupportsB12Dependencies
+- _associated conformance 19RemindersAppIntents014UpdateListTypeB6IntentV0bC00bG0AaD24PersistentlyIdentifiable
+- _associated conformance 19RemindersAppIntents024UpdateSectionDisplayNameB6IntentV0bC0023_EntityPropertyUpdatingH0AA0J9ReferenceAdEP_AD01_h9UpdatableiJ13Representable
+- _associated conformance 19RemindersAppIntents024UpdateSectionDisplayNameB6IntentV0bC0023_EntityPropertyUpdatingH0AaD0bH0
+- _associated conformance 19RemindersAppIntents024UpdateSectionDisplayNameB6IntentV0bC00bH0AA13PerformResultAdEP_AD0hJ0
+- _associated conformance 19RemindersAppIntents024UpdateSectionDisplayNameB6IntentV0bC00bH0AA14SummaryContentAdEP_AD09ParameterI0
+- _associated conformance 19RemindersAppIntents024UpdateSectionDisplayNameB6IntentV0bC00bH0AaD09_SupportsB12Dependencies
+- _associated conformance 19RemindersAppIntents024UpdateSectionDisplayNameB6IntentV0bC00bH0AaD24PersistentlyIdentifiable
+- _associated conformance 19RemindersAppIntents08OpenTagsB6IntentV0bC00bF0AA13PerformResultAdEP_AD0fH0
+- _associated conformance 19RemindersAppIntents08OpenTagsB6IntentV0bC00bF0AA14SummaryContentAdEP_AD09ParameterG0
+- _associated conformance 19RemindersAppIntents08OpenTagsB6IntentV0bC00bF0AaD09_SupportsB12Dependencies
+- _associated conformance 19RemindersAppIntents08OpenTagsB6IntentV0bC00bF0AaD24PersistentlyIdentifiable
+- _associated conformance 19RemindersAppIntents13SectionEntityVAA0A10CollectionAA0aF4TypeAaDP_0bC007ResultsF0
+- _associated conformance 19RemindersAppIntents13SectionEntityVAA0A10CollectionAA12ReminderTypeAaDP_AA0G0
+- _associated conformance 19RemindersAppIntents14ReminderEntityVAA0A10CollectionAA0D4TypeAaDP_AA0D0
+- _associated conformance 19RemindersAppIntents14ReminderEntityVAA0A10CollectionAA0aF4TypeAaDP_0bC007ResultsF0
+- _associated conformance 19RemindersAppIntents14ReminderEntityVAA0D0AA06ParentD4TypeAaDP_AaD
+- _associated conformance 19RemindersAppIntents14ReminderEntityVAA0D0AA14ParentListTypeAaDP_AA0aG0
+- _associated conformance 19RemindersAppIntents14ReminderEntityVAA0D0AA17PriorityLevelTypeAaDP_AA0dfG0
+- _associated conformance 19RemindersAppIntents14ReminderEntityVAA0D0AA23SpatialEventTriggerTypeAaDP_AA0fgH0
+- _associated conformance 19RemindersAppIntents14ReminderEntityVAA0D0AA9FlagsTypeAaDP_AA0dF0
+- _malloc
+- _symbolic $s19RemindersAppIntents011OpenSectionB16IntentPerformingP
+- _symbolic $s19RemindersAppIntents08OpenTagsB16IntentPerformingP
+- _symbolic $s19RemindersAppIntents20OpenIntentPerformingP
+- _symbolic SaySSGSg
+- _symbolic Say_____G 19RemindersAppIntents19LocationAlarmEntityV
+- _symbolic Say_____GSg 19RemindersAppIntents10ListEntityV
+- _symbolic So11REMObjectIDCSg_SSSgt
+- _symbolic So11REMReminderC8reminder______Sg38afterDateForAdvancingForwardRecurrencetSg 10Foundation4DateV
+- _symbolic _____ 19RemindersAppIntents011OpenSectionB6IntentV
+- _symbolic _____ 19RemindersAppIntents014CreateReminderB6IntentV27SpatialEventOptionsProvider33_45EE784E9837B177A0FE65EE74CDCFA9LLV
+- _symbolic _____ 19RemindersAppIntents014UpdateListNameB6IntentV
+- _symbolic _____ 19RemindersAppIntents014UpdateListTypeB6IntentV
+- _symbolic _____ 19RemindersAppIntents024UpdateSectionDisplayNameB6IntentV
+- _symbolic _____ 19RemindersAppIntents08OpenTagsB6IntentV
+- _symbolic _____ 19RemindersAppIntents0a9AssistantC8ProviderV
+- _symbolic _____Sg 10AppIntents10IntentFileV
+- _symbolic _____Sg 19RemindersAppIntents14ReminderEntityV13PriorityLevelO
+- _symbolic _____ySaySSGG s23_ContiguousArrayStorageC
+- _symbolic _____ySaySSGSgG 10AppIntents14EntityPropertyC
+- _symbolic _____ySaySSGSg_G 10AppIntents15IntentParameterC10ValueStateO
+- _symbolic _____ySay_____GG 18AppIntentsServices14EntityPropertyC 09RemindersaB007SectionD14RepresentationC
+- _symbolic _____ySay_____GG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV
+- _symbolic _____ySay_____GG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV08NegativefG7PhrasesV
+- _symbolic _____ySay_____GG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV5ValueV
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0010CreateListdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0010OpenSearchdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0010UpdateListk6LayoutdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0011DeleteListsdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0011OpenSectiondG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0012OpenReminderdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0013CreateSectiondG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0013OpenSmartListdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0014CreateReminderdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0014DeleteSectionsdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0014UpdateListNamedG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0014UpdateListTypedG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0015AddOrRemoveTagsdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0015UpdateListBadgedG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0015UpdateListColordG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0016CompleteReminderdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0016UpdateListParentdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0018UpdateListIsPinneddG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0021CreateCustomSmartListdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0022UpdateListSortingStyledG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0023UpdateSmartListIsHiddendG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0024UpdateListShowsCompleteddG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE0024UpdateSectionDisplayNamedG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE004MoveidG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE006Deletei10ListGroupsdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE006DeleteidG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE008OpenListdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE008OpenTagsdG0V
+- _symbolic _____ySay_____y______GGG s23_ContiguousArrayStorageC 10AppIntents16_AssistantIntentV6PhraseV 09RemindersdE009OpenGroupdG0V
+- _symbolic _____ySo11REMObjectIDCSay_____GG s18_DictionaryStorageC 19RemindersAppIntents14ReminderEntityV
+- _symbolic _____ySo11REMObjectIDCSgSSSgG s18_DictionaryStorageC
+- _symbolic _____ySo11REMObjectIDCSgSay_____GG s18_DictionaryStorageC 19RemindersAppIntents13SectionEntityV
+- _symbolic _____ySo11REMObjectIDCSg_SSSgtG s23_ContiguousArrayStorageC
+- _symbolic _____y_AAy______y______G_____GSSG 10Foundation20PredicateExpressionsO7KeyPathV AC8VariableV 19RemindersAppIntents10ListEntityV AH0hK2IDV
+- _symbolic _____y_SSSgG 10Foundation20PredicateExpressionsO5ValueV
+- _symbolic _____y_____G 10AppIntents22IntentParameterSummaryV 09RemindersaB0011OpenSectionaC0V
+- _symbolic _____y_____G 10AppIntents22IntentParameterSummaryV 09RemindersaB0014UpdateListNameaC0V
+- _symbolic _____y_____G 10AppIntents22IntentParameterSummaryV 09RemindersaB0014UpdateListTypeaC0V
+- _symbolic _____y_____G 10AppIntents22IntentParameterSummaryV 09RemindersaB0024UpdateSectionDisplayNameaC0V
+- _symbolic _____y_____G 10AppIntents22IntentParameterSummaryV 09RemindersaB008OpenTagsaC0V
+- _symbolic _____y_____G 10AppIntents22ParameterSummaryStringV 09RemindersaB0011OpenSectionA6IntentV
+- _symbolic _____y_____G 10AppIntents22ParameterSummaryStringV 09RemindersaB0014UpdateListNameA6IntentV
+- _symbolic _____y_____G 10AppIntents22ParameterSummaryStringV 09RemindersaB0014UpdateListTypeA6IntentV
+- _symbolic _____y_____G 10AppIntents22ParameterSummaryStringV 09RemindersaB0024UpdateSectionDisplayNameA6IntentV
+- _symbolic _____y_____G 10AppIntents22ParameterSummaryStringV 09RemindersaB008OpenTagsA6IntentV
+- _symbolic _____y_____G 18AppIntentsServices14EntityPropertyC 09RemindersaB0013LocationAlarmD14RepresentationC
+- _symbolic _____y_____G 18AppIntentsServices14EntityPropertyC 09RemindersaB008ReminderD14RepresentationC
+- _symbolic _____y_____G 18AppIntentsServices14EntityPropertyC 09RemindersaB008ReminderD14RepresentationC05FlagsH0O
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 19RemindersAppIntents19LocationAlarmEntityV
+- _symbolic _____y_____SSSg_____G 10AppIntents30_IntentUpdatableEntityPropertyC 09RemindersaB007SectionE0V AD06Updateh11DisplayNameaC0V
+- _symbolic _____y_____SS_____G 10AppIntents30_IntentUpdatableEntityPropertyC 09RemindersaB004ListE0V AD06Updateh4NameaC0V
+- _symbolic _____y_____SgG 10AppIntents14EntityPropertyC 09RemindersaB0013LocationAlarmC0V
+- _symbolic _____y_____SgG 10AppIntents14EntityPropertyC 09RemindersaB004ListC0V
+- _symbolic _____y_____SgG 10AppIntents14EntityPropertyC 09RemindersaB008ReminderC0V5FlagsO
+- _symbolic _____y_____SgG 10AppIntents15IntentParameterC 09RemindersaB014ReminderEntityV5FlagsO
+- _symbolic _____y_____SgG 10AppIntents15IntentParameterC 09RemindersaB019LocationAlarmEntityV
+- _symbolic _____y_____SgG 10AppIntents15IntentParameterC AA0C4FileV
+- _symbolic _____y_____SgG 18AppIntentsServices15IntentParameterC 09RemindersaB028ReminderEntityRepresentationC05FlagsI0O
+- _symbolic _____y_____SgG 18AppIntentsServices15IntentParameterC 09RemindersaB033LocationAlarmEntityRepresentationC
+- _symbolic _____y_____Sg_G 10AppIntents15IntentParameterC10ValueStateO 09RemindersaB014ReminderEntityV5FlagsO
+- _symbolic _____y_____Sg_G 10AppIntents15IntentParameterC10ValueStateO 09RemindersaB019LocationAlarmEntityV
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0010CreateListaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0010OpenSearchaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0010UpdateListh6LayoutaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0011DeleteListsaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0011OpenSectionaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0012OpenReminderaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0013CreateSectionaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0013OpenSmartListaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0014CreateReminderaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0014DeleteSectionsaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0014UpdateListNameaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0014UpdateListTypeaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0015AddOrRemoveTagsaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0015UpdateListBadgeaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0015UpdateListColoraD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0016CompleteReminderaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0016UpdateListParentaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0018UpdateListIsPinnedaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0021CreateCustomSmartListaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0022UpdateListSortingStyleaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0023UpdateSmartListIsHiddenaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0024UpdateListShowsCompletedaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB0024UpdateSectionDisplayNameaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB004MovefaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB006Deletef10ListGroupsaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB006DeletefaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB008OpenListaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB008OpenTagsaD0V
+- _symbolic _____y______G 10AppIntents16_AssistantIntentV6PhraseV 09RemindersaB009OpenGroupaD0V
+- _symbolic _____y______G 10AppIntents22ParameterSummaryStringV0E13InterpolationV 09RemindersaB0011OpenSectionA6IntentV
+- _symbolic _____y______G 10AppIntents22ParameterSummaryStringV0E13InterpolationV 09RemindersaB0014UpdateListNameA6IntentV
+- _symbolic _____y______G 10AppIntents22ParameterSummaryStringV0E13InterpolationV 09RemindersaB0014UpdateListTypeA6IntentV
+- _symbolic _____y______G 10AppIntents22ParameterSummaryStringV0E13InterpolationV 09RemindersaB0024UpdateSectionDisplayNameA6IntentV
+- _symbolic _____y______G 10AppIntents22ParameterSummaryStringV0E13InterpolationV 09RemindersaB008OpenTagsA6IntentV
+- _symbolic _____y______G 10Foundation20PredicateExpressionsO8VariableV 19RemindersAppIntents10ListEntityV
+- _symbolic _____y______GSg 19ReminderKitInternal24REMRemindersListDataViewO6ResultV AC011CustomSmartE5ModelV
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0010CreateListaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0010OpenSearchaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0010UpdateListj6LayoutaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0011DeleteListsaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0011OpenSectionaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0012OpenReminderaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0013CreateSectionaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0013OpenSmartListaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0014CreateReminderaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0014DeleteSectionsaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0014UpdateListNameaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0014UpdateListTypeaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0015AddOrRemoveTagsaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0015UpdateListBadgeaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0015UpdateListColoraD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0016CompleteReminderaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0016UpdateListParentaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0018UpdateListIsPinnedaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0021CreateCustomSmartListaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0022UpdateListSortingStyleaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0023UpdateSmartListIsHiddenaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0024UpdateListShowsCompletedaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB0024UpdateSectionDisplayNameaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB004MovehaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB006Deleteh10ListGroupsaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB006DeletehaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB008OpenListaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB008OpenTagsaD0V
+- _symbolic _____y_______G 10AppIntents16_AssistantIntentV6PhraseV19StringInterpolationV 09RemindersaB009OpenGroupaD0V
+- _symbolic _____y__________Sg_____G 10AppIntents30_IntentUpdatableEntityPropertyC 09RemindersaB004ListE0V AF0H4TypeO AD06UpdatehiaC0V
+- _symbolic _____y__________ySSGG s7KeyPathC 19RemindersAppIntents014UpdateListNameD6IntentV 0dE00I9ParameterC
+- _symbolic _____y__________ySSGG s7KeyPathC 19RemindersAppIntents024UpdateSectionDisplayNameD6IntentV 0dE00J9ParameterC
+- _symbolic _____y__________ySaySSGSgGG s7KeyPathC 19RemindersAppIntents08OpenTagsD6IntentV 0dE00H9ParameterC
+- _symbolic _____y__________y_____GG s7KeyPathC 19RemindersAppIntents011OpenSectionD6IntentV 0dE00H9ParameterC AC0G6EntityV
+- _symbolic _____y__________y_____GG s7KeyPathC 19RemindersAppIntents014UpdateListNameD6IntentV 0dE00I9ParameterC AC0G6EntityV
+- _symbolic _____y__________y_____GG s7KeyPathC 19RemindersAppIntents014UpdateListTypeD6IntentV 0dE00I9ParameterC AC0G6EntityV
+- _symbolic _____y__________y_____GG s7KeyPathC 19RemindersAppIntents014UpdateListTypeD6IntentV 0dE00I9ParameterC AC0G6EntityV0gH0O
+- _symbolic _____y__________y_____GG s7KeyPathC 19RemindersAppIntents024UpdateSectionDisplayNameD6IntentV 0dE00J9ParameterC AC0G6EntityV
+- _symbolic _____y______pG 10AppIntents0A10DependencyC 09RemindersaB0011OpenSectionA16IntentPerformingP
+- _symbolic _____y______pG 10AppIntents0A10DependencyC 09RemindersaB008OpenTagsA16IntentPerformingP
+- _symbolic _____y______y______G_____G 10Foundation20PredicateExpressionsO7KeyPathV AC8VariableV 19RemindersAppIntents10ListEntityV AH0hK2IDV
+- _symbolic _____y______y______G_____SgG 10Foundation20PredicateExpressionsO7KeyPathV AC8VariableV 19RemindersAppIntents13SectionEntityV AH04ListK0V
+- _symbolic _____y______y______y______G_____SgGAfBy_ABy_ACy_AFG_____GSSGSSG 10Foundation20PredicateExpressionsO15OptionalFlatMapV AC7KeyPathV AC8VariableV 19RemindersAppIntents13SectionEntityV AJ04ListN0V AJ0kN2IDV
+- _symbolic _____y______y______y______y______G_____SgGAgCy_ACy_ADy_AGG_____GSSGSSG_____y_SSSgGG 10Foundation20PredicateExpressionsO5EqualV AC15OptionalFlatMapV AC7KeyPathV AC8VariableV 19RemindersAppIntents13SectionEntityV AL04ListO0V AL0lO2IDV AC5ValueV
+- get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB010ListEntityVAA13OpenURLIntentVs5NeverOAJGAA05OpensC0HPyHC.12
+- get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB010ListEntityVAA13OpenURLIntentVs5NeverOAJGAA12ReturnsValueHPyHC.13
+- get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB010ListEntityVs5NeverOA2HGAA12ReturnsValueHPyHC.38
+- get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB013SectionEntityVAA13OpenURLIntentVs5NeverOAJGAA05OpensC0HPyHC.12
+- get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB013SectionEntityVAA13OpenURLIntentVs5NeverOAJGAA12ReturnsValueHPyHC.13
+- get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB013SectionEntityVs5NeverOA2HGAA12ReturnsValueHPyHC.14
+- get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB014ReminderEntityVs5NeverOA2HGAA12ReturnsValueHPyHC.62
+- get_witness_table 10AppIntents21IntentResultContainerVy09RemindersaB014ReminderEntityVs5NeverOA2HGAA12ReturnsValueHPyHC.64
+- get_witness_table 10AppIntents21IntentResultContainerVys5NeverOA3EGAA0cD0HPyHC.7
+- get_witness_table 10AppIntents22IntentParameterSummaryVy09RemindersaB0010CreateListaC0VGAA0dE0HPyHC.14
+- get_witness_table 10AppIntents22IntentParameterSummaryVy09RemindersaB0011OpenSectionaC0VGAA0dE0HPyHC.8
+- get_witness_table 10AppIntents22IntentParameterSummaryVy09RemindersaB0013CreateSectionaC0VGAA0dE0HPyHC.14
+- get_witness_table 10AppIntents22IntentParameterSummaryVy09RemindersaB0014UpdateListNameaC0VGAA0dE0HPyHC.13
+- get_witness_table 10AppIntents22IntentParameterSummaryVy09RemindersaB0014UpdateListTypeaC0VGAA0dE0HPyHC.13
+- get_witness_table 10AppIntents22IntentParameterSummaryVy09RemindersaB0024UpdateSectionDisplayNameaC0VGAA0dE0HPyHC.13
+- get_witness_table 10AppIntents22IntentParameterSummaryVy09RemindersaB008OpenTagsaC0VGAA0dE0HPyHC.6
+- get_witness_table 8CloudKit29CKShareTransferRepresentationVy19RemindersAppIntents10ListEntityVG16CoreTransferable0dE0HPyHC.60
+- keypath_get.53Tm
+- keypath_get.57Tm
+
+```

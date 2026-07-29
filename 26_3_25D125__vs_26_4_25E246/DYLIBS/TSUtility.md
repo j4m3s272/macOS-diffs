@@ -1,0 +1,104 @@
+## TSUtility
+
+> `/System/iOSSupport/System/Library/PrivateFrameworks/TSUtility.framework/Versions/A/TSUtility`
+
+```diff
+
+ 761.0.0.0.0
+-  __TEXT.__text: 0x572b4
+-  __TEXT.__auth_stubs: 0x1c00
++  __TEXT.__text: 0x5753c
++  __TEXT.__auth_stubs: 0x1b90
+   __TEXT.__objc_methlist: 0x64ac
+-  __TEXT.__const: 0x590
+-  __TEXT.__gcc_except_tab: 0xef8
+-  __TEXT.__cstring: 0xbc1b
++  __TEXT.__const: 0x578
++  __TEXT.__gcc_except_tab: 0xec8
++  __TEXT.__cstring: 0xc385
+   __TEXT.__ustring: 0x4ba
+-  __TEXT.__unwind_info: 0x1ea0
++  __TEXT.__unwind_info: 0x1ea8
+   __TEXT.__objc_classname: 0xe02
+   __TEXT.__objc_methname: 0xbd62
+   __TEXT.__objc_methtype: 0x28bc
+
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x30a8
+   __DATA_CONST.__objc_superrefs: 0x3d0
+-  __AUTH_CONST.__auth_got: 0xe18
++  __AUTH_CONST.__auth_got: 0xde0
+   __AUTH_CONST.__auth_ptr: 0x30
+   __AUTH_CONST.__const: 0x320
+   __AUTH_CONST.__cfstring: 0x7520
+
+   - /usr/lib/libsqlite3.dylib
+   - /usr/lib/libxml2.2.dylib
+   - /usr/lib/libz.1.dylib
+-  UUID: D71D2697-8DB5-3BA3-B480-6311A645614F
+-  Functions: 2460
+-  Symbols:   6472
++  UUID: 9D3D8036-2421-3083-8FBC-58CC72E8145A
++  Functions: 2466
++  Symbols:   6470
+   CStrings:  0
+ 
+Symbols:
++ _OUTLINED_FUNCTION_0
++ _OUTLINED_FUNCTION_1
++ _OUTLINED_FUNCTION_2
++ _OUTLINED_FUNCTION_3
++ _OUTLINED_FUNCTION_4
++ __ZNKSt3__111__move_implINS_17_ClassicAlgPolicyEEclB9nqe210106IPNS_10shared_ptrI14TSUStringChunkEES7_S7_EENS_4pairIT_T1_EES9_T0_SA_
++ __ZNKSt3__120__move_backward_implINS_17_ClassicAlgPolicyEEclB9nqe210106IPNS_10shared_ptrI14TSUStringChunkEES7_S7_EENS_4pairIT_T1_EES9_T0_SA_
++ __ZNSt12length_errorC1B9nqe210106EPKc
++ __ZNSt3__110shared_ptrI14TSUStringChunkEC2B9nqe210106IS1_Li0EEEPT_
++ __ZNSt3__113__tree_removeB9nqn210106IPNS_16__tree_node_baseIPvEEEEvT_S5_
++ __ZNSt3__114__split_bufferINS_10shared_ptrI14TSUStringChunkEERNS_9allocatorIS3_EEE5clearB9nqe210106Ev
++ __ZNSt3__119__allocate_at_leastB9nqe210106INS_9allocatorINS_10shared_ptrI14TSUStringChunkEEEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS8_m
++ __ZNSt3__119__allocate_at_leastB9nqn210106INS_9allocatorI24TSUCustomFormatConditionEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
++ __ZNSt3__119__allocate_at_leastB9nqn210106INS_9allocatorIdEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS5_m
++ __ZNSt3__119__shared_weak_count16__release_sharedB9nqe210106Ev
++ __ZNSt3__120__throw_length_errorB9nqe210106EPKc
++ __ZNSt3__127__tree_balance_after_insertB9nqn210106IPNS_16__tree_node_baseIPvEEEEvT_S5_
++ __ZNSt3__16vectorI24TSUCustomFormatConditionNS_9allocatorIS1_EEE20__throw_length_errorB9nqn210106Ev
++ __ZNSt3__16vectorI24TSUCustomFormatConditionNS_9allocatorIS1_EEE20__throw_out_of_rangeB9nqn210106Ev
++ __ZNSt3__16vectorINS_10shared_ptrI14TSUStringChunkEENS_9allocatorIS3_EEE16__destroy_vectorclB9nqe210106Ev
++ __ZNSt3__16vectorINS_10shared_ptrI14TSUStringChunkEENS_9allocatorIS3_EEE20__throw_length_errorB9nqe210106Ev
++ __ZNSt3__16vectorINS_10shared_ptrI14TSUStringChunkEENS_9allocatorIS3_EEE5clearB9nqe210106Ev
++ __ZNSt3__16vectorINS_10shared_ptrI14TSUStringChunkEENS_9allocatorIS3_EEE9push_backB9nqe210106ERKS3_
++ __ZNSt3__16vectorIdNS_9allocatorIdEEE20__throw_length_errorB9nqn210106Ev
++ __ZSt28__throw_bad_array_new_lengthB9nqe210106v
++ __ZSt28__throw_bad_array_new_lengthB9nqn210106v
++ _objc_retainAutoreleasedReturnValue
+- __ZNKSt3__111__move_implINS_17_ClassicAlgPolicyEEclB8ne200100IPNS_10shared_ptrI14TSUStringChunkEES7_S7_EENS_4pairIT_T1_EES9_T0_SA_
+- __ZNKSt3__120__move_backward_implINS_17_ClassicAlgPolicyEEclB8ne200100IPNS_10shared_ptrI14TSUStringChunkEES7_S7_EENS_4pairIT_T1_EES9_T0_SA_
+- __ZNSt12length_errorC1B8ne200100EPKc
+- __ZNSt3__110shared_ptrI14TSUStringChunkEC2B8ne200100IS1_Li0EEEPT_
+- __ZNSt3__113__tree_removeB8nn200100IPNS_16__tree_node_baseIPvEEEEvT_S5_
+- __ZNSt3__114__split_bufferINS_10shared_ptrI14TSUStringChunkEERNS_9allocatorIS3_EEE5clearB8ne200100Ev
+- __ZNSt3__119__allocate_at_leastB8ne200100INS_9allocatorINS_10shared_ptrI14TSUStringChunkEEEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS8_m
+- __ZNSt3__119__allocate_at_leastB8nn200100INS_9allocatorI24TSUCustomFormatConditionEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS6_m
+- __ZNSt3__119__allocate_at_leastB8nn200100INS_9allocatorIdEEEENS_19__allocation_resultINS_16allocator_traitsIT_E7pointerEEERS5_m
+- __ZNSt3__119__shared_weak_count16__release_sharedB8ne200100Ev
+- __ZNSt3__120__throw_length_errorB8ne200100EPKc
+- __ZNSt3__127__tree_balance_after_insertB8nn200100IPNS_16__tree_node_baseIPvEEEEvT_S5_
+- __ZNSt3__16vectorI24TSUCustomFormatConditionNS_9allocatorIS1_EEE20__throw_length_errorB8nn200100Ev
+- __ZNSt3__16vectorI24TSUCustomFormatConditionNS_9allocatorIS1_EEE20__throw_out_of_rangeB8nn200100Ev
+- __ZNSt3__16vectorINS_10shared_ptrI14TSUStringChunkEENS_9allocatorIS3_EEE16__destroy_vectorclB8ne200100Ev
+- __ZNSt3__16vectorINS_10shared_ptrI14TSUStringChunkEENS_9allocatorIS3_EEE20__throw_length_errorB8ne200100Ev
+- __ZNSt3__16vectorINS_10shared_ptrI14TSUStringChunkEENS_9allocatorIS3_EEE5clearB8ne200100Ev
+- __ZNSt3__16vectorINS_10shared_ptrI14TSUStringChunkEENS_9allocatorIS3_EEE9push_backB8ne200100ERKS3_
+- __ZNSt3__16vectorIdNS_9allocatorIdEEE20__throw_length_errorB8nn200100Ev
+- __ZSt28__throw_bad_array_new_lengthB8ne200100v
+- __ZSt28__throw_bad_array_new_lengthB8nn200100v
+- _objc_claimAutoreleasedReturnValue
+- _objc_retainAutoreleaseReturnValue
+- _objc_retain_x26
+- _objc_retain_x3
+- _objc_retain_x4
+- _objc_retain_x5
+- _objc_retain_x6
+- _objc_retain_x9
+
+```
